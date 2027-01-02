@@ -1,0 +1,37 @@
+{
+  "term": "Step into",
+  "aka": [],
+  "meaning": "When paused on a line that calls another routine, go inside that routine and continue line by line there.",
+  "definition": "Debugger stepping command that enters the function called on the current line and pauses there.",
+  "phrases": [
+    "Go inside the function while debugging",
+    "Which debugger button follows the call into its code?",
+    "I pressed next and it skipped the function body",
+    "Walk into the helper to see why it returns wrong",
+    "The down arrow in the debug toolbar",
+    "F11 in my editor does what?",
+    "dive into a method when paused",
+    "Follow execution into a library call during a pause"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Overview of debugging tools — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/debug/overview_of_debugging_tools.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Visual Studio",
+      "url": "https://en.wikipedia.org/wiki/Visual_Studio",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "debugger from FOLDOC",
+      "url": "https://foldoc.org/debugger",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

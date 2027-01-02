@@ -1,0 +1,37 @@
+{
+  "term": "Bounding volume",
+  "aka": [],
+  "meaning": "Any simple shape, such as a box, ball or pill, that is wrapped around a detailed object so that a program can rule it out quickly.",
+  "definition": "Simple closed volume that completely encloses an object and substitutes for it in cheap intersection tests.",
+  "phrases": [
+    "wrap complicated models in simple shapes to speed up checks",
+    "general name for boxes and spheres drawn around 3D models",
+    "checking every triangle against every other is far too slow",
+    "my dragon has a million polygons, i need a crude stand-in for early rejection",
+    "the rough hulls that nvidia rtx cards test first before looking at any triangle",
+    "a rough crate or bubble around the tree, if you miss that you miss the tree",
+    "rough enclosing shape for culling",
+    "like looking at the parcel instead of unpacking the vase each time"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "3D Tiles Specification, Open Geospatial Consortium",
+      "url": "https://docs.ogc.org/cs/22-025r4/22-025r4.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bounding volume",
+      "url": "https://en.wikipedia.org/wiki/Bounding_volume",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Broad-Phase Collision Detection with CUDA - GPU Gems 3",
+      "url": "https://developer.nvidia.com/gpugems/gpugems3/part-v-physics-simulation/chapter-32-broad-phase-collision-detection-cuda",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

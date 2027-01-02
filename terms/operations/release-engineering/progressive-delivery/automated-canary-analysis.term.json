@@ -1,0 +1,25 @@
+{
+  "term": "Automated canary analysis",
+  "aka": ["ACA"],
+  "meaning": "A few users get the new version, and software, not a person staring at graphs, compares its errors and speed with the old one and decides whether to continue.",
+  "definition": "Statistical comparison of canary and baseline metrics that automatically passes or fails a release.",
+  "phrases": [
+    "compare error rates of new and old version by machine before wider rollout",
+    "tired of watching dashboards by hand after every partial release",
+    "system stopped our release at five percent because its numbers looked worse",
+    "let the pipeline judge the small rollout itself and roll back at night without me",
+    "netflix tool that scores a fresh release against the old one and stops it",
+    "report gave our new version 62 out of 100 and the rollout ended",
+    "machine compares new and old release",
+    "robot taster tries the new soup next to the old one and says serve or pour away"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Google Cloud Blog: Introducing Kayenta",
+      "url": "https://cloud.google.com/blog/products/gcp/introducing-kayenta-an-open-automated-canary-analysis-tool-from-google-and-netflix",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

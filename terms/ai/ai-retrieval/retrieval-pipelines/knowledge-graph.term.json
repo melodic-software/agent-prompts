@@ -1,0 +1,44 @@
+{
+  "term": "Knowledge graph",
+  "aka": ["KG"],
+  "meaning": "A web of facts in which people, places and things are linked by named relationships, such as \"was born in\" or \"works for\".",
+  "definition": "Graph-structured knowledge base of entities linked by typed relationships.",
+  "phrases": [
+    "store facts about people and companies together with how they are connected",
+    "answer questions that need several linked facts, not one matching text",
+    "the box beside web search results lists a person's spouse, birthplace and films",
+    "i want to ask which of our suppliers belong to the same owner, across all documents",
+    "wikidata, where every person links to a birthplace, a job and children",
+    "i draw bubbles for people and places and write on the arrows how they belong together",
+    "facts as linked people, places, things",
+    "the detective's wall with photos and red string, but in a computer"
+  ],
+  "examples": [
+    {
+      "work": "Google Search",
+      "kind": "website",
+      "year": null,
+      "how": "Shows fact boxes about people, places and things."
+    },
+    {
+      "work": "Wikidata",
+      "kind": "website",
+      "year": null,
+      "how": "Anyone can read and edit its linked facts."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Distractor Generation in Multiple-Choice Tasks: A Survey of Methods, Datasets, and Evaluation",
+      "url": "https://arxiv.org/html/2402.01512v2",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Knowledge graph",
+      "url": "https://en.wikipedia.org/wiki/Knowledge_graph",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

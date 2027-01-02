@@ -1,0 +1,31 @@
+{
+  "term": "Abbe number",
+  "aka": ["V-number"],
+  "meaning": "One number for a clear material such as glass that says how strongly it splits white light into colors. A low number means more rainbow fringes.",
+  "definition": "Optical measure of dispersion in a transparent material; higher values mean wavelengths separate less.",
+  "phrases": [
+    "rainbow edges around things seen through my glass model",
+    "number that sets how much a gem splits light into colors",
+    "why do my new spectacles show colored fringes near the rim",
+    "optician offers three thin plastics for my lenses, which one blurs colors least",
+    "prism like on the pink floyd cover, how wide does the rainbow fan out",
+    "when i look sideways through my glasses, white lamps get blue and orange borders",
+    "glass rainbow splitting strength value",
+    "i sell jewelry, which figure tells me how much colorful fire a stone has"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "OpenPBR Surface specification",
+      "url": "https://academysoftwarefoundation.github.io/OpenPBR/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Abbe number",
+      "url": "https://en.wikipedia.org/wiki/Abbe_number",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

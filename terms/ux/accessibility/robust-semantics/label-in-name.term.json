@@ -1,0 +1,37 @@
+{
+  "term": "Label in name",
+  "aka": [],
+  "meaning": "Someone steering a computer by speech says the word printed on a button, and nothing happens, because the hidden wording in the code is different. The two should match.",
+  "definition": "WCAG criterion requiring a control's accessible name to contain its visible label text.",
+  "phrases": [
+    "saying 'click Send' does nothing although the button says Send",
+    "hidden wording for a button must include the words people see",
+    "speech control ignores a button on our contact form",
+    "my customer talks to his pc and our search button won't listen",
+    "dragon naturallyspeaking won't press the button although i read out exactly what's on it",
+    "i say what is written there and the computer finds no such button",
+    "aria-label differs from printed text",
+    "the button has one name on its face and another in its passport"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Understanding Success Criterion 2.5.3: Label in Name - W3C",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/label-in-name",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WebAIM - Web Accessibility In Mind",
+      "url": "https://webaim.org/articles/label-name/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Label in Name",
+      "url": "https://www.browserstack.com/docs/app-accessibility/rule-repository/rules-list/accessibility-labels/label-in-name",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

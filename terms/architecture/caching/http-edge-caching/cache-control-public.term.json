@@ -1,0 +1,37 @@
+{
+  "term": "Cache-Control: public",
+  "aka": ["public"],
+  "meaning": "A label on a web response saying that anyone along the way, including servers used by everybody, may keep a copy and hand it to other visitors.",
+  "definition": "Cache-Control response directive permitting any cache to store the response, even if otherwise prohibited.",
+  "phrases": [
+    "allow the delivery network to keep this file for all visitors",
+    "servers in between refuse to keep responses for requests with a login",
+    "same logo for everyone should be stored close to the visitors",
+    "office proxy downloads the same font again for each employee, it should be shared",
+    "google fonts files come with a word that lets everybody store them",
+    "the word before max-age that means anyone may keep it",
+    "shared proxies may store this response",
+    "free newspaper on the train, read it and leave it for the next one, as a web setting"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 9111: HTTP Caching",
+      "url": "https://www.rfc-editor.org/rfc/rfc9111.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Django's cache framework",
+      "url": "https://docs.djangoproject.com/en/stable/topics/cache/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cache-Control header (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cache-Control",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "term": "Image generation",
+  "aka": ["AI image generation"],
+  "meaning": "Describing a picture in words, or giving a rough example, and having the computer make a brand-new one for you.",
+  "definition": "Synthesis of new pictures by a generative model from text, images or other conditions.",
+  "phrases": [
+    "type a sentence and get a picture that never existed",
+    "make a poster illustration without drawing it myself",
+    "my friend made fantasy portraits just by describing them",
+    "i need a picture for my party invitation and i cannot draw",
+    "like asking dall-e for an astronaut riding a horse",
+    "i write what i want in a box and four new pictures show up",
+    "text to picture, make new artwork",
+    "can the computer colour in a dragon that i only say out loud"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Video Generation from Single Semantic Label Map",
+      "url": "https://arxiv.org/pdf/1903.04480",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bias Amplification in Stable Diffusion’s Representation of Stigma Through Skin Tones and Their Homogeneity",
+      "url": "https://techpolicylab.uw.edu/wp-content/uploads/2026/02/2508.17465v1.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "User-Centred Artificial Intelligence for Game Design and Development with GAGeTx",
+      "url": "https://bura.brunel.ac.uk/bitstream/2438/30775/1/FulltextThesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Annotated Diffusion Model",
+      "url": "https://huggingface.co/blog/annotated-diffusion",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "term": "Operating envelope",
+  "aka": ["scalability envelope", "Capacity envelope"],
+  "meaning": "The tested area within which a system still keeps all its promises: up to this many users and this much stored data; beyond that, nothing is guaranteed.",
+  "definition": "Tested range of load and data volume within which a system meets its performance objectives.",
+  "phrases": [
+    "up to how many users and how much data is our system proven safe",
+    "map the combinations of traffic and database size that still work well",
+    "customer asks for which sizes we have shown that the product stays fast",
+    "sales needs a clear promise, this many users, this much data, and it stays quick",
+    "kubernetes page listing 5000 nodes and 150000 pods as supported, i want that for our product",
+    "table with users across and database size down, green boxes and red boxes",
+    "proven safe limits users and data",
+    "crane has a chart for how heavy at what reach, our software needs one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Map capacity envelope",
+      "url": "https://grafana.com/docs/learning-paths/find-k6-limits/map-capacity-envelope.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

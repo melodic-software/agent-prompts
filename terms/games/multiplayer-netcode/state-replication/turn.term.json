@@ -1,0 +1,44 @@
+{
+  "term": "TURN",
+  "aka": ["Traversal Using Relays around NAT"],
+  "meaning": "When two devices behind strict routers cannot reach each other directly, both send everything through a go-between server on the internet that passes it on.",
+  "definition": "Relay protocol that gives a client behind a NAT a public address on a server forwarding its traffic.",
+  "phrases": [
+    "video call fails in the company network unless a server forwards it",
+    "two devices cannot connect directly, need a server in the middle",
+    "direct connection between players fails behind strict routers, want a fallback",
+    "calls from hotel wifi never get sound, need some server to carry everything as a last resort",
+    "nextcloud talk works at home, for calls from outside it wants an extra server on 3478",
+    "trickle test page must show a line of type relay, mine shows none",
+    "webrtc media fallback server password",
+    "both are grounded at home, so auntie carries every word of the video call between them"
+  ],
+  "examples": [
+    {
+      "work": "RFC 8656",
+      "kind": "standard",
+      "year": 2020,
+      "how": "The current specification of the protocol."
+    },
+    {
+      "work": "WebRTC",
+      "kind": "software",
+      "year": null,
+      "how": "Falls back to such a relay when direct paths fail."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 8656: Traversal Using Relays around NAT (TURN)",
+      "url": "https://www.rfc-editor.org/rfc/rfc8656.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Traversal Using Relays around NAT",
+      "url": "https://en.wikipedia.org/wiki/Traversal_Using_Relays_around_NAT",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

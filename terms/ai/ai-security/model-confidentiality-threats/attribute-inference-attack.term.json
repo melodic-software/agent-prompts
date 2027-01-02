@@ -1,0 +1,31 @@
+{
+  "term": "Attribute inference attack",
+  "aka": ["AIA", "Attribute inference"],
+  "meaning": "Someone who already knows a few facts about a person uses a trained prediction system to work out a missing private detail, such as an illness or income.",
+  "definition": "Privacy attack that infers an unknown sensitive attribute of a record from model outputs and known attributes.",
+  "phrases": [
+    "can someone work out my illness from a prediction model's answers",
+    "protect private details of people whose records trained our model",
+    "hospital model lets outsiders guess a patient's missing genetic marker",
+    "worried that our credit scoring tool gives away what a customer earns",
+    "target guessed a girl was pregnant from her shopping, can strangers use our model like that",
+    "enter his age and town, try each disease, and the score gives him away",
+    "guess hidden personal detail using model",
+    "nosy neighbor gets my salary out of the bank's computer by knowing my age and job"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Privacy Risk in Machine Learning: Analyzing the Connection to Overfitting",
+      "url": "https://arxiv.org/abs/1709.01604",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Membership inference attack",
+      "url": "https://en.wikipedia.org/wiki/Membership_inference_attack",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

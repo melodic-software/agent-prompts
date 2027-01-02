@@ -1,0 +1,44 @@
+{
+  "term": "Locomotion",
+  "aka": [],
+  "meaning": "All the ways a character carries itself from place to place: walking, running, turning, starting, stopping, crawling or swimming.",
+  "definition": "Movement of a character from place to place, and the animation that portrays it.",
+  "phrases": [
+    "make my game character walk, run, turn and stop convincingly",
+    "the part of a game that moves legs when I push the stick",
+    "game where just staying on your feet while walking is the challenge",
+    "my player needs starts, bends, halts and a sprint that belong together",
+    "red dead redemption 2, arthur strolls, jogs and halts so heavily",
+    "push the stick a little he strolls, more he sprints, let go he halts",
+    "getting around: walk, run, crawl, swim",
+    "snakes slither, frogs hop, what is the word for how animals get about"
+  ],
+  "examples": [
+    {
+      "work": "QWOP",
+      "kind": "game",
+      "year": 2008,
+      "how": "Players move a runner's thighs and calves with separate keys."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Agent",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/agent.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Steering Behaviors For Autonomous Characters (Craig Reynolds)",
+      "url": "https://www.red3d.com/cwr/steer/gdc99/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Are meaningful choices for combat systems more relevant than polished gameplay?",
+      "url": "https://reposit.haw-hamburg.de/bitstream/20.500.12738/15849/1/MA_Meaningful_choices_combat_systems.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

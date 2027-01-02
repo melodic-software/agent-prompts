@@ -1,0 +1,31 @@
+{
+  "term": "Inertialization",
+  "aka": ["Inertial blending"],
+  "meaning": "A game character switches from one move to another instantly, yet nothing jumps: leftover speed from the old move dies away smoothly, without both moves being played at once.",
+  "definition": "Animation transition that cuts to the target at once and decays the pose and velocity offset.",
+  "phrases": [
+    "character changes moves with no jump and without playing both at once",
+    "make move changes smooth but cheaper than mixing two recordings",
+    "shooter hero stops running suddenly and the body still flows naturally",
+    "playing two clips at once costs too much, cut over and let the difference fade",
+    "gears of war 4, the switch between moves is immediate but never pops",
+    "the new move starts at once, but the arm still carries some old swing",
+    "immediate move switch, old momentum fades",
+    "the railway points flip at once, yet the carriages sway on a little"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Inertialization: High-Performance Animation Transitions in Gears of War",
+      "url": "https://www.gdcvault.com/play/1025331/Inertialization-High-Performance-Animation-Transitions",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Spring-It-On: The Game Developer's Spring-Roll-Call",
+      "url": "https://theorangeduck.com/page/spring-roll-call",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

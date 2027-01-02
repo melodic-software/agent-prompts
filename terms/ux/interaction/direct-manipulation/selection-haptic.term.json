@@ -1,0 +1,25 @@
+{
+  "term": "Selection haptic",
+  "aka": [],
+  "meaning": "While you turn a picker wheel on your phone, you feel a tiny, light tick in your fingers each time the next value is reached.",
+  "definition": "Subtle haptic tick played as a value changes, as in a turning picker wheel.",
+  "phrases": [
+    "phone gives tiny ticks while I turn the date wheel",
+    "light tick in the hand for every new value picked",
+    "feel each step when setting an alarm time on a phone",
+    "people should be able to count the values in my picker by touch alone",
+    "iphone camera zoom dial that clicks softly in my fingers at every step",
+    "it purrs a little under my finger while the numbers go by",
+    "soft vibration per picker step",
+    "safe cracker feels every notch of the lock, i want that on a phone"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Playing haptics",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/playing-haptics.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

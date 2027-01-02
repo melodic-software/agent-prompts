@@ -1,0 +1,44 @@
+{
+  "term": "Banned and restricted list",
+  "aka": ["ban list"],
+  "meaning": "The official roll of cards you may not play in tournaments, or may have only one copy of, because they are too strong.",
+  "definition": "Per-format list of cards banned from decks or restricted to one copy.",
+  "phrases": [
+    "where do I see which cards are not allowed in tournaments",
+    "one overpowered card ruins every match and the organizers should forbid it",
+    "my Yu-Gi-Oh deck was rejected at an event because of one card",
+    "before i buy this expensive card i want to know if i can bring it to the event",
+    "black lotus, only one allowed in magic vintage, where is that written",
+    "the judge looked into a table and took my card away",
+    "forbidden cards for official events",
+    "sports have a doping register, do playing cards have one too"
+  ],
+  "examples": [
+    {
+      "work": "Yu-Gi-Oh! Trading Card Game",
+      "kind": "game",
+      "year": 1999,
+      "how": "A regularly updated list marks cards as forbidden, limited or semi-limited."
+    },
+    {
+      "work": "Magic: The Gathering",
+      "kind": "game",
+      "year": 1993,
+      "how": "Each tournament format has its own list; Vintage restricts cards to one copy."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Banned and Restricted List",
+      "url": "https://magic.wizards.com/en/banned-restricted-list",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Booster draft",
+      "url": "https://en.wikipedia.org/wiki/Booster_draft",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

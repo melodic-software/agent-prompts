@@ -1,0 +1,25 @@
+{
+  "term": "Real-world texture scale",
+  "aka": ["Real-world scale", "real-world map size", "physical size"],
+  "meaning": "The bricks, threads or wood grain on a computer model should be as large as they are in life, or a house looks like a toy.",
+  "definition": "Size of a texture's pattern in physical units, rather than repeats across an object.",
+  "phrases": [
+    "my house render looks like a dollhouse because the bricks are huge",
+    "set the wood grain to its true size in centimeters",
+    "fabric weave looks gigantic on my sofa model",
+    "a brick is 24 centimeters long, how do i get that on any wall",
+    "the checkbox in 3ds max that sizes pictures in centimeters instead of stretching them",
+    "the planks on my floor are as wide as the bed",
+    "oversized planks, correct centimeters",
+    "tile is 30 by 30, room is 4 meters, why are there only five tiles"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Physical Size Panel",
+      "url": "https://helpx.adobe.com/substance-3d-sampler/interface/panels/physical-size-panel.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

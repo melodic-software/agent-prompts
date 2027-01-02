@@ -1,0 +1,31 @@
+{
+  "term": "NFD",
+  "aka": ["Normalization Form D"],
+  "meaning": "Every accented letter is stored as the bare letter followed by its separate accent, in a fixed order, so texts that look the same also compare as the same.",
+  "definition": "Unicode normalization form that applies canonical decomposition, leaving base characters and combining marks in canonical order.",
+  "phrases": [
+    "why does é count as two characters in this file name",
+    "split accented letters into plain letter and accent so I can strip accents",
+    "files copied from my old Mac have names that look right but never match",
+    "peel the squiggle off ñ so that my web addresses contain only n",
+    "old mac disks stored ü in file names as u plus two dots",
+    "i press backspace once and only the accent disappears, the e stays",
+    "letter and accent stored apart",
+    "pull the letter and its hat apart like two lego bricks"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "UAX #15: Unicode Normalization Forms",
+      "url": "https://www.unicode.org/reports/tr15/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unicode equivalence",
+      "url": "https://en.wikipedia.org/wiki/Unicode_equivalence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

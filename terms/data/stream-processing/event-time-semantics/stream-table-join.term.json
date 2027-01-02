@@ -1,0 +1,31 @@
+{
+  "term": "Stream-table join",
+  "aka": [],
+  "meaning": "Each event in a live feed gets extra details added from a list of current facts, such as the customer's address, as it passes by.",
+  "definition": "Join that enriches each stream record with the table's current row for its key.",
+  "phrases": [
+    "add customer details to every order as it comes in",
+    "look up the latest price for each incoming sale",
+    "a changed address should only affect orders that arrive afterwards",
+    "orders only contain a customer number, i need name and city added while they fly past",
+    "page views in kafka streams get the user's region filled in from a ktable",
+    "each new event picks up extra columns from a lookup list, the list itself triggers nothing",
+    "fill in details on passing events",
+    "receptionist looks up every arriving guest in the book and writes the room number on the card"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Join Event Streams with ksqlDB",
+      "url": "https://docs.ksqldb.io/en/latest/developer-guide/joins/join-streams-and-tables/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Kafka Streams Concepts (Confluent)",
+      "url": "https://docs.confluent.io/platform/current/streams/concepts.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

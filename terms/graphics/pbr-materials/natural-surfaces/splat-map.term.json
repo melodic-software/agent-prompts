@@ -1,0 +1,37 @@
+{
+  "term": "Splat map",
+  "aka": ["weight map", "control map"],
+  "meaning": "A picture whose red, green, blue and other values say how much grass, rock, sand or snow shows at each place of a landscape in a game.",
+  "definition": "Texture whose channels store blend weights of terrain material layers.",
+  "phrases": [
+    "colored image that decides where grass, rock and sand appear on land",
+    "paint a dirt path onto my game hills with soft edges",
+    "red is grass, green is rock, blue is sand on my landscape picture",
+    "want to export the painted ground layers of my landscape as one image file",
+    "7 days to die world folder has a red and green png for the roads",
+    "strange bright red and green picture that came with my game terrain",
+    "rgb image for ground types",
+    "gardener making a game, is there a color plan that tells where lawn and gravel go"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "How Terrain Works in Video Games: Heightmaps, Tiles, and More",
+      "url": "https://unity.com/en/blog/video-game-terrain-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sketch2Scene: Automatic Generation of Interactive 3D Game Scenes from User’s Casual Sketches",
+      "url": "https://huggingface.co/papers/2408.04567.md",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Texture splatting",
+      "url": "https://en.wikipedia.org/wiki/Texture_splatting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

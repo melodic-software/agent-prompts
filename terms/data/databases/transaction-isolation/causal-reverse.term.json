@@ -1,0 +1,31 @@
+{
+  "term": "Causal reverse",
+  "aka": ["causal reverse anomaly"],
+  "meaning": "One person finishes saving; only then does another save something elsewhere. A third person sees the second thing without the first, although jobs supposedly ran one at a time.",
+  "definition": "Anomaly in which a later transaction is serialized before an earlier committed one, violating strict serializability.",
+  "phrases": [
+    "reader sees the later post although the earlier one is missing",
+    "make sure nobody sees a newer change without the older one",
+    "on a worldwide distributed store, two saves appeared in swapped order",
+    "order 2 shows up in my read, but order 1, committed earlier on another node, doesn't",
+    "jepsen's comments test on cockroachdb, second comment visible without the first",
+    "i posted, told my friend, he posted, and someone else only sees his",
+    "serializable but later write seen first",
+    "someone gets the reply without the question, like letters arriving in the wrong order"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CockroachDB's consistency model",
+      "url": "https://www.cockroachlabs.com/blog/consistency-model/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Correctness Anomalies Under Serializable Isolation",
+      "url": "https://dbmsmusings.blogspot.com/2019/06/correctness-anomalies-under.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

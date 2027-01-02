@@ -1,0 +1,49 @@
+{
+  "term": "Key management",
+  "aka": [],
+  "meaning": "Looking after secret keys: making, storing, replacing and destroying them safely.",
+  "definition": "Handling of cryptographic keys across their lifecycle, from generation and distribution to rotation and destruction.",
+  "phrases": [
+    "where should I keep the encryption keys",
+    "we encrypted everything but the key is in the code",
+    "plan for replacing and retiring secrets over years",
+    "who can use which key and when",
+    "lost the key and the data is gone, prevent that",
+    "rules for creating and destroying crypto keys",
+    "how do companies look after their master secrets",
+    "lifecycle of keys from birth to deletion"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "PCI SSC Glossary",
+      "url": "https://www.pcisecuritystandards.org/glossary/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Envelope encryption, Google Cloud KMS",
+      "url": "https://cloud.google.com/kms/docs/envelope-encryption",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "2nd USENIX Conference on File and Storage Technologies",
+      "url": "https://www.usenix.org/legacy/event/fast03/tech/full_papers/kallahalla/kallahalla_html/index.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Key management",
+      "url": "https://en.wikipedia.org/wiki/Key_management",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Secure Code Review Cheat Sheet",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Secure_Code_Review_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

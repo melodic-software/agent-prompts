@@ -1,0 +1,44 @@
+{
+  "term": "Distributed consensus",
+  "aka": ["Consensus"],
+  "meaning": "Several machines must settle on one and the same decision and never change it, although some of them may crash and messages may come late or get lost.",
+  "definition": "Agreement problem in which processes irrevocably decide on one proposed value despite failures.",
+  "phrases": [
+    "how do several servers settle on one value when some crash",
+    "cluster must never end up with two different decisions",
+    "how do database servers all accept the same next entry",
+    "three servers each believe in a different setting, i need one final answer that sticks",
+    "the zookeeper servers settle together on every change, what is that problem called",
+    "they send votes around until all say the same value, even with one unplugged",
+    "servers agree despite crashes",
+    "friends pick one restaurant by text while some of their phones are dead"
+  ],
+  "examples": [
+    {
+      "work": "etcd",
+      "kind": "software",
+      "year": null,
+      "how": "Uses Raft to keep its key-value data identical on all members."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Consensus in the Presence of Partial Synchrony",
+      "url": "https://groups.csail.mit.edu/tds/papers/Lynch/jacm88.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Consensus (computer science)",
+      "url": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

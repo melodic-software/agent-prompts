@@ -1,0 +1,33 @@
+{
+  "term": "Primary button",
+  "aka": ["Primary action button"],
+  "meaning": "The one filled, strongly colored choice in a form or window that stands out from the paler ones and does the main thing.",
+  "definition": "Button with the strongest visual emphasis, for the main action in a view.",
+  "phrases": [
+    "one button is solid blue and the others are only outlines",
+    "make it obvious which button most people should press",
+    "the bold checkout button next to a pale keep shopping one",
+    "too many visitors leave the signup page without finding the main thing to press",
+    "netflix start page with the big red \"get started\" next to the email field",
+    "the blue filled one jumps at me, the rest is pale",
+    "most important action on screen",
+    "which of the things to click is the captain, paint that one",
+    "primary action",
+    "primary button"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Button usage, Carbon Design System",
+      "url": "https://carbondesignsystem.com/components/button/usage/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Button, GitLab Pajamas Design System",
+      "url": "https://design.gitlab.com/components/button/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Cgroup v2",
+  "aka": ["Unified cgroup hierarchy", "Control group v2"],
+  "meaning": "The redesigned Linux way to limit what bundles of programs use: one single tree for processor, memory and disk together, instead of a separate tree for each.",
+  "definition": "Second version of cgroup, with one unified hierarchy for all resource controllers and consistent interface rules.",
+  "phrases": [
+    "container tool complains that my Linux uses the old resource limit layout",
+    "one folder tree for processor, memory and disk limits together",
+    "limit disk writes correctly together with memory use on newer Linux",
+    "after upgrading to a newer distro my container memory flags stopped working",
+    "fedora 31 switched to it and docker wouldn't start anymore",
+    "there's only memory.max now, memory.limit_in_bytes is gone",
+    "linux resource limits new single tree",
+    "one household book instead of separate ones for power, water and gas, on newer linux"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "cgroups(7)",
+      "url": "https://man7.org/linux/man-pages/man7/cgroups.7.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "About cgroup v2",
+      "url": "https://kubernetes.io/docs/concepts/architecture/cgroups",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Möller-Trumbore algorithm",
+  "aka": ["Möller-Trumbore intersection algorithm", "Moller-Trumbore algorithm"],
+  "meaning": "A fast calculation that tells whether a straight beam hits a three-cornered surface, and where, without first working out the flat sheet it lies in.",
+  "definition": "Fast ray-triangle intersection method returning hit distance and barycentric coordinates without precomputing the triangle's plane.",
+  "phrases": [
+    "fast way to test whether a bullet ray hits a model's triangle",
+    "find the exact hit spot and distance on a triangle",
+    "the ray and triangle code that most beginner ray tracers use",
+    "my ray tracer spends all its time asking whether triangles are hit",
+    "the two-surname triangle formula from the scratchapixel ray tracing lessons",
+    "i put in a start, a direction and three corners and get the distance",
+    "quick ray hits triangle code",
+    "two people's names, something like miller and trombone, for light beams and triangles"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Triangle mesh",
+      "url": "https://en.wikipedia.org/wiki/Triangle_mesh",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Scratchapixel: Möller-Trumbore algorithm",
+      "url": "https://www.scratchapixel.com/lessons/3d-basic-rendering/ray-tracing-rendering-a-triangle/moller-trumbore-ray-triangle-intersection.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

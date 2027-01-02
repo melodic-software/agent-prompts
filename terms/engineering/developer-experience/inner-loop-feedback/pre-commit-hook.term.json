@@ -1,0 +1,31 @@
+{
+  "term": "Pre-commit hook",
+  "aka": [],
+  "meaning": "A small check that starts by itself on my computer the moment I try to save a step into the project's history, and refuses it if something is wrong.",
+  "definition": "Git hook that runs before a commit is created and can abort it.",
+  "phrases": [
+    "git refuses my commit because the formatter found a problem",
+    "automatically check code for passwords before it enters the repository",
+    "run the linter on my machine each time I commit",
+    "i keep recording leftover debug lines, my own computer should stop me right there",
+    "lint-staged looks at just the files i'm about to record and refuses if something's off",
+    "i typed git commit and got red text: nothing recorded, fix line 12",
+    "block git commit if linter fails",
+    "mom checks my hands before i may sit at the table, git does that too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Git hooks - Pro Git",
+      "url": "https://git-scm.com/book/en/v2/Customizing-Git-Git-Hooks",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pre-commit: Don’t git hooked! | Thoughtworks China",
+      "url": "https://www.thoughtworks.com/en-cn/insights/blog/pre-commit-don-t-git-hooked",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Conditioning image",
+  "aka": ["Control image", "Control map"],
+  "meaning": "A helper picture, such as a stick figure, outline or depth view, that tells the AI where things go but never appears in the result itself.",
+  "definition": "Spatial condition, such as an edge, depth or pose map, that guides generation without appearing in the output.",
+  "phrases": [
+    "use a stick figure to set the pose in my generated picture",
+    "give the AI my line drawing as a layout, not as artwork",
+    "a black and white depth picture that steers where the furniture goes",
+    "words cannot explain the layout, i want to hand over a drawing as orientation",
+    "in controlnet i upload a scribble, what do you call that upload",
+    "black picture with white lines goes in, colorful room comes out",
+    "helper sketch input, not shown later",
+    "like pencil lines under a watercolor that you rub out at the end"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "ControlNet, Diffusers documentation",
+      "url": "https://huggingface.co/docs/diffusers/using-diffusers/controlnet",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "VBench: Comprehensive Benchmark Suite for Video Generative Models",
+      "url": "https://arxiv.org/html/2311.17982",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

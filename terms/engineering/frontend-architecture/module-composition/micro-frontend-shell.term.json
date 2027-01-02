@@ -1,0 +1,31 @@
+{
+  "term": "Micro-frontend shell",
+  "aka": ["Application shell", "app shell", "container application"],
+  "meaning": "The thin outer frame of a website made of separately released parts: it holds the menu and sign-in, and loads the right team's part for each address.",
+  "definition": "Host application composing micro-frontends and providing shared layout, routing and authentication.",
+  "phrases": [
+    "which part loads the other teams' apps and holds the shared menu",
+    "need one host page that switches between separately built apps",
+    "menu stays in place while each section comes from another team's app",
+    "who handles login and the top menu when every team ships its own section",
+    "single-spa has a root project that starts and stops every team's app",
+    "the top bar never blinks, only the middle is swapped for another team's stuff",
+    "host app loading other teams' apps",
+    "like the mall building itself with entrance and signs, the shops inside belong to others"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Module Federation, webpack",
+      "url": "https://webpack.js.org/concepts/module-federation/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Micro Frontends, Martin Fowler",
+      "url": "https://martinfowler.com/articles/micro-frontends.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

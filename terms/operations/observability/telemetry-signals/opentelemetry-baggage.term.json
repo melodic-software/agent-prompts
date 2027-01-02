@@ -1,0 +1,31 @@
+{
+  "term": "OpenTelemetry baggage",
+  "aka": ["baggage"],
+  "meaning": "I want a detail such as the customer number to travel along with a request, so that every later service can read it and add it to its own records.",
+  "definition": "OpenTelemetry key-value store propagated with request context, readable by downstream services.",
+  "phrases": [
+    "pass the customer number along to all later services automatically",
+    "last service in the chain needs to know which shop the order came from",
+    "attach my own key and value to a request across all services",
+    "the payment service needs the tenant name, but only the front door knows it",
+    "jaeger had uberctx headers that carried my own values to everything further down",
+    "i set plan=gold at the start and want to read it five services later",
+    "custom key value travels with request",
+    "like a note pinned to a child's jacket that every teacher along the way can read"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Baggage, OpenTelemetry",
+      "url": "https://opentelemetry.io/docs/concepts/signals/baggage/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Propagation format for distributed context: Baggage, W3C",
+      "url": "https://www.w3.org/TR/baggage/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

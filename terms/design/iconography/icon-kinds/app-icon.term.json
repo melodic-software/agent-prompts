@@ -1,0 +1,38 @@
+{
+  "term": "App icon",
+  "aka": ["application icon", "launcher icon", "product icon"],
+  "meaning": "The picture you tap on a phone's home screen, or click on a computer, to open a program; it stands for the whole program.",
+  "definition": "Icon representing a whole application on home screen, dock, taskbar or app store.",
+  "phrases": [
+    "the little square picture I tap to open a program on my phone",
+    "want a picture that makes my program stand out in the store",
+    "the camera program's home screen picture changed after an update",
+    "nobody finds my program among the others on their phone, need a better picture",
+    "instagram's little colorful camera square on my phone screen",
+    "i press the green square with the telephone and whatsapp opens",
+    "picture of program on phone screen",
+    "grandma asks which little tile to press for the weather"
+  ],
+  "examples": [
+    {
+      "work": "Instagram",
+      "kind": "software",
+      "year": null,
+      "how": "A simplified camera on a color gradient stands for the app."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Web Application Manifest",
+      "url": "https://www.w3.org/TR/appmanifest/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Manually changing application icon for Windows — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/export/changing_application_icon_for_windows.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

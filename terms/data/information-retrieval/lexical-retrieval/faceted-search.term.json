@@ -1,0 +1,38 @@
+{
+  "term": "Faceted search",
+  "aka": ["Faceted navigation", "Faceted browsing", "Guided navigation", "faceted filtering"],
+  "meaning": "Narrowing down a long results list step by step by ticking properties such as brand, size, color and price in any order, with the choices adapting to what is left.",
+  "definition": "Search interface that narrows results by combining filters on independent facets, offering only values present in them.",
+  "phrases": [
+    "shop sidebar where I tick brand, size and color",
+    "let people narrow 5,000 products without typing another search",
+    "library catalog lets me limit hits by year, language and format",
+    "we sell 20,000 screws, and buyers know length, head and material but not the article number",
+    "on newegg i pick socket, memory and price in any order until few boards remain",
+    "on the left i click cotton, then size m, then blue, and the list shrinks",
+    "filter products by several properties",
+    "like guess who, has glasses, has a beard, until few faces are left, for shopping"
+  ],
+  "examples": [
+    {
+      "work": "WorldCat",
+      "kind": "website",
+      "year": null,
+      "how": "Library records can be narrowed by format, year and language."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Faceted search",
+      "url": "https://en.wikipedia.org/wiki/Faceted_search",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Filters vs. Facets: Definitions, Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/filters-vs-facets/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

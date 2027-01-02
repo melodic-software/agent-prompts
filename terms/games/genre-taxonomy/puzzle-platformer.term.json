@@ -1,0 +1,63 @@
+{
+  "term": "Puzzle platformer",
+  "aka": ["puzzle-platform game"],
+  "meaning": "You run and jump through levels, but the hard part is thinking: move boxes, flip switches or bend time to find out how to get through.",
+  "definition": "Platformer whose main challenge is puzzle solving rather than precise jumping.",
+  "phrases": [
+    "jumping game where you rewind time to solve rooms",
+    "I want run and jump levels that make me think",
+    "boy in a dark forest who drags boxes and dodges traps",
+    "just hopping is dull, i want to scratch my head about how to reach the exit",
+    "fez, where you turn the flat world sideways to find a way up",
+    "i pushed a crate onto a button so the gate stays open, then leapt across",
+    "jumping levels switches crates brain teaser",
+    "hopscotch for clever people, you must think before every leap"
+  ],
+  "examples": [
+    {
+      "work": "Inside",
+      "kind": "game",
+      "year": 2016,
+      "how": "A boy moves objects and controls bodies to get past obstacles."
+    },
+    {
+      "work": "Fez",
+      "kind": "game",
+      "year": 2012,
+      "how": "Turning a flat-looking world reveals new paths."
+    },
+    {
+      "work": "Limbo",
+      "kind": "game",
+      "year": 2010,
+      "how": "A boy in a dark forest gets past traps with objects."
+    },
+    {
+      "work": "Braid",
+      "kind": "game",
+      "year": 2008,
+      "how": "Time manipulation is needed to collect puzzle pieces."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Retro Evolved: Level Design Practice exemplified by the Contemporary Retro Game",
+      "url": "https://dl.digra.org/index.php/dl/article/download/578/578",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Puzzle platformer",
+      "url": "https://en.wikipedia.org/wiki/Puzzle_platformer",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Path to Monochroma: Platformer Design Elements",
+      "url": "https://www.gamedeveloper.com/design/the-path-to-monochroma-platformer-design-elements",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

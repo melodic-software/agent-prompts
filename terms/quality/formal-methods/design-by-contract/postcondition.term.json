@@ -1,0 +1,44 @@
+{
+  "term": "Postcondition",
+  "aka": [],
+  "meaning": "A written promise about what will be true when a piece of code has finished, provided that it was called correctly.",
+  "definition": "Condition guaranteed to hold after an operation, provided its precondition held when it was called.",
+  "phrases": [
+    "state what a function guarantees once it returns",
+    "check that the result of my sort is really sorted at the end",
+    "judge an agent by the final state and not by its steps",
+    "function says success but the file was not saved, i want to write down what success means",
+    "the ensures line in dafny, under the method name",
+    "before the return i put an assert about the value i hand back",
+    "guaranteed result after function finishes",
+    "plumber may leave only when the tap runs and nothing drips, how do coders write that"
+  ],
+  "examples": [
+    {
+      "work": "Dafny",
+      "kind": "software",
+      "year": null,
+      "how": "Methods state their promised results, and the verifier proves them."
+    },
+    {
+      "work": "Eiffel",
+      "kind": "software",
+      "year": null,
+      "how": "The language has an \"ensure\" part at the end of a routine."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Design by Contract and Assertions",
+      "url": "https://www.eiffel.org/doc/solutions/Design_by_Contract_and_Assertions",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Postcondition",
+      "url": "https://en.wikipedia.org/wiki/Postcondition",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

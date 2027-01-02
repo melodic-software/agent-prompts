@@ -1,0 +1,37 @@
+{
+  "term": "Parameter object",
+  "aka": [],
+  "meaning": "Instead of handing a piece of code many separate values, you bundle the ones that belong together into one named package and pass that.",
+  "definition": "Object that groups related function parameters and is passed as one argument.",
+  "phrases": [
+    "pass one bundle instead of eight separate values to my function",
+    "start and end date always travel together, can I combine them",
+    "in JavaScript people pass everything in curly braces as one thing",
+    "nobody remembers the order of our six optional arguments",
+    "jquery's $.ajax({url, type, data}) takes it all in a single thing",
+    "i put squiggly brackets around my arguments and then order didn't matter",
+    "single config argument named fields",
+    "hand over the whole folder, not page after page"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Configuring Jest · Jest",
+      "url": "https://jestjs.io/docs/configuration",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Introduce Parameter Object (Refactoring catalog)",
+      "url": "https://refactoring.com/catalog/introduceParameterObject.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "tile-extruder",
+      "url": "https://github.com/sporadic-labs/tile-extruder",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

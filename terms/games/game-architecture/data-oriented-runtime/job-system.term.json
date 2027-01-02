@@ -1,0 +1,31 @@
+{
+  "term": "Job system",
+  "aka": ["task system", "job scheduler"],
+  "meaning": "The game cuts its calculations into many small pieces and hands them to all processor cores, so that no core stands idle while another is overloaded.",
+  "definition": "Scheduler that distributes small jobs across a pool of worker threads, usually one per core.",
+  "phrases": [
+    "my game uses only one processor core and the others do nothing",
+    "spread thousands of enemy calculations over all cores",
+    "game stutters in big battles although the processor is mostly idle",
+    "i bought a 16 core processor and my own game only uses one of them",
+    "that thing in unity next to burst that spreads a loop over worker threads",
+    "i cut the big loop into packets of 64 and every core grabs one",
+    "split work across all cpu cores",
+    "many kids tidying one room, whoever is free takes the next box, but with processor cores"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Job system, Unity Manual",
+      "url": "https://docs.unity3d.com/Manual/job-system.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Photon Quantum 3 | Multithreading",
+      "url": "https://doc.photonengine.com/quantum/v3/manual/multithreading",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

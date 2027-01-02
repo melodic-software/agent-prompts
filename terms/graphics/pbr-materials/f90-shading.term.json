@@ -1,0 +1,31 @@
+{
+  "term": "F90 (shading)",
+  "aka": ["grazing reflectance"],
+  "meaning": "How strongly a surface reflects when you look at it almost edge on.",
+  "definition": "Fresnel reflectance at grazing incidence, where light skims the surface.",
+  "phrases": [
+    "reflection strength at the very edge of an object",
+    "setting for shine when seen sideways",
+    "Schlick formula has a second value for the edge",
+    "dim the bright rim reflections on my material",
+    "how mirror like a table looks at a low angle",
+    "edge reflectivity parameter in a renderer",
+    "counterpart of the straight-on reflectance value",
+    "glancing angle shine amount"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Physically Based Rendering in Filament",
+      "url": "https://google.github.io/filament/Filament.md.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "glTF 2.0 Specification",
+      "url": "https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

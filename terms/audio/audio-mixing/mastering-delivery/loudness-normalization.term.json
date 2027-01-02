@@ -1,0 +1,56 @@
+{
+  "term": "Loudness normalization",
+  "aka": [],
+  "meaning": "The streaming service turns each song up or down as a whole, so that an old quiet recording and a modern loud one play at a similar volume.",
+  "definition": "Static gain change applied to a whole recording so its integrated loudness meets a loudness target.",
+  "phrases": [
+    "why does my loud song play quieter on the streaming service",
+    "make all episodes of my podcast equally loud",
+    "playlist jumps in volume between songs, can that be evened out",
+    "i crushed my track for nothing, the app just turns it down",
+    "spotify switch for playing every track at the same volume",
+    "old jazz and new metal come out about the same, i no longer touch the volume",
+    "streaming turns loud songs down",
+    "barkeeper wants all songs of the evening equally loud without running to the amp"
+  ],
+  "examples": [
+    {
+      "work": "Spotify",
+      "kind": "software",
+      "year": null,
+      "how": "Evens out the volume between songs by default."
+    },
+    {
+      "work": "YouTube",
+      "kind": "website",
+      "year": null,
+      "how": "Turns down videos that are louder than its reference."
+    }
+  ],
+  "sources": [
+    {
+      "title": "How to master for streaming platforms: normalization, LUFS, and loudness",
+      "url": "https://izotope.com/community/blog/mastering-for-streaming-platforms",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Guidelines for Production of Programmes in accordance with EBU R 128",
+      "url": "https://tech.ebu.ch/docs/tech/tech3343.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Loudness normalization",
+      "url": "https://en.wikipedia.org/wiki/Loudness_normalization",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Master for Streaming Platforms: Spotify, Apple Music, YouTube & More",
+      "url": "https://www.masteringbox.com/learn/mastering-for-streaming",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

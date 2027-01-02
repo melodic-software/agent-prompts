@@ -1,0 +1,43 @@
+{
+  "term": "Fine-tuning",
+  "aka": ["FT"],
+  "meaning": "Giving an already trained AI extra lessons on your own examples so it gets better at your task or style.",
+  "definition": "Further training of a pretrained model on a smaller, task-specific dataset.",
+  "phrases": [
+    "teach the AI my company's writing style",
+    "train an existing model on my own examples",
+    "make a chatbot expert in my field",
+    "image AI that draws my character consistently",
+    "prompting is not enough, how do I change the model",
+    "adapt a downloaded model to my data",
+    "extra lessons for a finished AI",
+    "custom model without training from scratch"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Yuxuan wu thesis 2023",
+      "url": "https://www.cs.cmu.edu/%7Emusic/cmp/theses/yuxuan_wu_thesis_2023.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "A Comprehensive Survey on Automatic Text Summarization with Exploration of LLM-Based Methods",
+      "url": "https://arxiv.org/pdf/2403.02901v2.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "What is Fine-Tuning? | IBM",
+      "url": "https://www.ibm.com/think/topics/fine-tuning",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "TGI Multi-LoRA: Deploy Once, Serve 30 Models (Hugging Face)",
+      "url": "https://huggingface.co/blog/multi-lora-serving",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

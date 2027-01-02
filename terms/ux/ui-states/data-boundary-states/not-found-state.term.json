@@ -1,0 +1,31 @@
+{
+  "term": "Not found state",
+  "aka": ["404 page", "404 error page", "Not found page"],
+  "meaning": "You follow an old link and land on a page saying that what you wanted does not exist or has been removed.",
+  "definition": "Error page for a 404 response: the requested resource is missing, moved or deleted.",
+  "phrases": [
+    "old link says the page does not exist anymore",
+    "what to show when someone opens a wrong or dead address",
+    "clicked a bookmark and the article was gone",
+    "i renamed my pages and now old bookmarks lead nowhere",
+    "github cat in star wars clothes when the address is wrong",
+    "it says oops, this page is gone, and there's a button back home",
+    "dead link page missing message",
+    "rang the bell and they say nobody by that name lives here anymore"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Vercel Logo",
+      "url": "https://vercel.com/academy/nextjs-foundations/errors-and-not-found",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "404 Not Found, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

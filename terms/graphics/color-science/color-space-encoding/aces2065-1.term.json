@@ -1,0 +1,44 @@
+{
+  "term": "ACES2065-1",
+  "aka": [],
+  "meaning": "The film academy's color code for handing over and archiving movie pictures: plain values proportional to scene light, with room for every visible color.",
+  "definition": "ACES scene-linear color space with AP0 primaries, used for interchange and archiving.",
+  "phrases": [
+    "which film color format should I deliver masters in for archiving",
+    "I want to hand film shots to another studio without losing color",
+    "EXR files from a studio look odd and have huge color range",
+    "studio wants the shots back in the academy's exchange files, not in my editing colors",
+    "academy exr files that effects houses pass around for big movies",
+    "opened the exr, colors look weak and strange, sender says it is the widest film one",
+    "academy master exchange archive exr",
+    "museum keeper asking, which color recipe do film people store for the next hundred years"
+  ],
+  "examples": [
+    {
+      "work": "SMPTE ST 2065-1",
+      "kind": "standard",
+      "year": 2012,
+      "how": "Defines this encoding for exchanging motion picture images."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Color Management - Blender 4.5 LTS Manual",
+      "url": "https://docs.blender.org/manual/en/4.5/render/color_management.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OpenColorIO documentation: How to author a config",
+      "url": "https://opencolorio.readthedocs.io/en/latest/guides/authoring/authoring.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Academy Color Encoding System",
+      "url": "https://en.wikipedia.org/wiki/Academy_Color_Encoding_System",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

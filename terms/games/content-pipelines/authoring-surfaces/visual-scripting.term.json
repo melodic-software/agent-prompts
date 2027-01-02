@@ -1,0 +1,57 @@
+{
+  "term": "Visual scripting",
+  "aka": ["node-based scripting"],
+  "meaning": "I want to make game rules without typing code, by connecting boxes with lines: when this button is pressed, open that door.",
+  "definition": "Programming by connecting nodes in a graph instead of writing text code.",
+  "phrases": [
+    "make game logic by connecting boxes instead of typing code",
+    "I cannot program but want a switch to open a door",
+    "wires between blocks that decide what happens in the game",
+    "i'm an artist, code scares me, but my lamp should react to the player",
+    "that thing in unreal with blue and red boxes and white wires",
+    "i pull a wire from 'button pressed' to 'door opens' and it works",
+    "game rules with boxes and wires",
+    "i'm an electrician, i read wiring diagrams, not code, can i build a game that way"
+  ],
+  "examples": [
+    {
+      "work": "Game Builder Garage",
+      "kind": "game",
+      "year": 2021,
+      "how": "Players connect characters called Nodon to program their own games."
+    },
+    {
+      "work": "Dreams",
+      "kind": "game",
+      "year": 2019,
+      "how": "Players wire up gadgets to give their creations logic."
+    },
+    {
+      "work": "Unreal Engine",
+      "kind": "software",
+      "year": null,
+      "how": "Blueprints build gameplay logic from connected nodes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "About Visual Scripting | Visual Scripting | 1.9.13",
+      "url": "https://docs.unity3d.com/Packages/com.unity.visualscripting@1.9/manual/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Designer 01 Project Setup and Level Blockout in Unreal Engine | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/designer-01-project-setup-and-level-blockout-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Visual scripting",
+      "url": "https://en.wikipedia.org/wiki/Visual_scripting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

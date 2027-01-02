@@ -1,0 +1,31 @@
+{
+  "term": "Constraint programming",
+  "aka": [],
+  "meaning": "You tell the computer which rules the answer must obey, and it finds values that fit all of them.",
+  "definition": "Declarative programming paradigm in which relations between variables are stated and a solver finds satisfying values.",
+  "phrases": [
+    "make a work schedule that obeys all the rules automatically",
+    "tell the computer the rules of sudoku and let it solve it",
+    "software that finds a timetable where nothing clashes",
+    "i am stuck juggling staff shifts with loads of restrictions by hand",
+    "like a sudoku solver where you only enter the rules",
+    "i list limits such as all different and it fills in the numbers",
+    "solver satisfies rules between variables",
+    "as a wedding planner i want seating that keeps feuding guests apart automatically"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Tutorial on Static Inference of Numeric Invariants by Abstract Interpretation",
+      "url": "https://hal.science/hal-01657536/document",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

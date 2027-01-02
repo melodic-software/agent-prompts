@@ -1,0 +1,37 @@
+{
+  "term": "Sleep state",
+  "aka": [],
+  "meaning": "Whether the game currently treats an object as at rest and skips calculating it, or as awake and moving; often shown by a color in test views.",
+  "definition": "Flag on a body showing whether it is awake and simulated or asleep.",
+  "phrases": [
+    "crate hangs in the air after I removed the floor below it",
+    "see which objects the physics engine is currently skipping",
+    "boxes change color in the debug view when they stop moving",
+    "how do i read in code whether my crate is resting or active right now",
+    "in the box2d test program shapes turn gray once they rest",
+    "i wait and the box is marked off, i poke it and it is marked on",
+    "awake flag of physics object",
+    "is my block napping or up, can i ask it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Rigid Body Dynamics (NVIDIA PhysX documentation)",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.1.0/docs/RigidBodyDynamics.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Box2D documentation: Simulation",
+      "url": "https://box2d.org/documentation/md_simulation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Physics Debug visualization, Unity Manual",
+      "url": "https://docs.unity3d.com/Manual/PhysicsDebugVisualization.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

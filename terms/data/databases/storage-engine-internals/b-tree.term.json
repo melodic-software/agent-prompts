@@ -1,0 +1,50 @@
+{
+  "term": "B-tree",
+  "aka": [],
+  "meaning": "Sorted signposts in a few shallow levels lead to any record in a handful of steps, and stay balanced as records come and go.",
+  "definition": "Self-balancing search tree with many sorted keys per node, giving logarithmic search, insertion and deletion in few page reads.",
+  "phrases": [
+    "how can a lookup among a billion rows need only four disk reads",
+    "keep data sorted on disk while adding and removing entries quickly",
+    "default kind of index I get when I create one in PostgreSQL",
+    "ordinary search tree gets far too deep for a hard drive, what do people use instead",
+    "what sqlite uses inside its single file to find a row by number",
+    "diagram with wide boxes full of numbers and arrows to more boxes below",
+    "wide shallow sorted disk tree",
+    "like a department store directory, floor, then aisle, then shelf, for computer files"
+  ],
+  "examples": [
+    {
+      "work": "Organization and Maintenance of Large Ordered Indices",
+      "kind": "paper",
+      "year": 1972,
+      "how": "Introduced the structure."
+    },
+    {
+      "work": "PostgreSQL",
+      "kind": "software",
+      "year": null,
+      "how": "Its default index type."
+    },
+    {
+      "work": "SQLite",
+      "kind": "software",
+      "year": null,
+      "how": "Stores its tables and indexes in such trees."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PostgreSQL: B-Tree Indexes",
+      "url": "https://www.postgresql.org/docs/current/btree.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "B-tree",
+      "url": "https://en.wikipedia.org/wiki/B-tree",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Major incident",
+  "aka": [],
+  "meaning": "A breakdown so serious that normal handling is not enough, so a special procedure starts and a whole team with assigned roles is called together at once.",
+  "definition": "Incident severe enough to trigger a dedicated process with assigned roles and faster decisions.",
+  "phrases": [
+    "everything is down for all customers and normal support is not enough",
+    "what to call the worst outages that need the whole team",
+    "police announced that the big fire needs a special joint response",
+    "payments are down in the whole country, our usual help desk way is too slow",
+    "crowdstrike friday, when airports and hospitals all had blue screens",
+    "phones ring everywhere, the whole team is pulled in, all other work stops",
+    "worst kind of outage, special procedure",
+    "bus crash, every doctor in the hospital is called in, what's that day called"
+  ],
+  "examples": [
+    {
+      "work": "Grenfell Tower fire",
+      "kind": "event",
+      "year": 2017,
+      "how": "London emergency services declared one while fighting the tower block fire."
+    }
+  ],
+  "sources": [
+    {
+      "title": "What is an Incident?, PagerDuty Incident Response Documentation",
+      "url": "https://response.pagerduty.com/before/what_is_an_incident/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Incident Response, The Site Reliability Workbook",
+      "url": "https://sre.google/workbook/incident-response/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

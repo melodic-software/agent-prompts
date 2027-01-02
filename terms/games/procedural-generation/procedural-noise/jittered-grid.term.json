@@ -1,0 +1,43 @@
+{
+  "term": "Jittered grid",
+  "aka": ["Jittered sampling", "Jittered grid sampling"],
+  "meaning": "Scatter things by dividing the area into equal squares and putting one item at a random spot in each square, so it looks natural but never very clumpy.",
+  "definition": "Stratified sampling that places one point at a random position within each grid cell.",
+  "phrases": [
+    "place trees randomly but without big clumps or empty holes",
+    "one random point per square to avoid obvious rows",
+    "cheap way to scatter grass so that it does not look planted in lines",
+    "pure chance stacks my flowers, neat rows look fake, i want something simple in between",
+    "ray tracing book where each pixel is cut into squares with one random ray each",
+    "i draw boxes and put one dot somewhere in every box",
+    "one random item per cell",
+    "each child may sit anywhere, but only inside their own chalk square"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Shirley Physically%20based%20lighting%20calculations%20for%20computer%20graphics",
+      "url": "https://rose-hulman.edu/Class/csse/csse451/Papers-basic%20ray%20techniques/Shirley-Physically%20based%20lighting%20calculations%20for%20computer%20graphics.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Jittered grids (Red Blob Games)",
+      "url": "https://www.redblobgames.com/x/1830-jittered-grid/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems 2, Chapter 17: Efficient Soft-Edged Shadows Using Pixel Shader Branching",
+      "url": "https://developer.nvidia.com/gpugems/gpugems2/part-ii-shading-lighting-and-shadows/chapter-17-efficient-soft-edged-shadows-using",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Inigo Quilez: Filtering procedurals",
+      "url": "https://iquilezles.org/articles/filtering/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

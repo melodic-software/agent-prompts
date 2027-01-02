@@ -1,0 +1,38 @@
+{
+  "term": "Covert channel",
+  "aka": [],
+  "meaning": "Secrets get out through something never meant to carry messages, such as the timing of actions or how full a disk is, so nobody watching notices any communication.",
+  "definition": "Unintended communication path that leaks information through a mechanism not designed for it, such as timing.",
+  "phrases": [
+    "two programs that may not talk still pass each other information",
+    "stop data sneaking out through timing or harmless looking signals",
+    "can a locked down program leak secrets by changing its processor load",
+    "classified machine has no network, could a program still signal something to the one beside it",
+    "prisoner of war who blinked torture in morse on television, but with computers",
+    "one program makes the computer busy and idle, another reads it as ones and zeros",
+    "leak data through disk space signals",
+    "we knocked on the heating pipe to talk after bedtime, can programs do that"
+  ],
+  "examples": [
+    {
+      "work": "Trusted Computer System Evaluation Criteria",
+      "kind": "standard",
+      "year": 1983,
+      "how": "Demands a search for such hidden paths in highly trusted systems"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Covert channel, NIST glossary",
+      "url": "https://csrc.nist.gov/glossary/term/covert_channel",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Covert channel",
+      "url": "https://en.wikipedia.org/wiki/Covert_channel",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

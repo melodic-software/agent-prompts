@@ -1,0 +1,38 @@
+{
+  "term": "Natural convection",
+  "aka": ["free convection", "buoyant convection"],
+  "meaning": "Warm air or water rises by itself and cooler stuff flows in below, so a slow circulation starts without any fan or pump.",
+  "definition": "Convection driven only by buoyancy from density differences, without fan or pump.",
+  "phrases": [
+    "why does warm air above a radiator rise and circulate",
+    "my flame should pull in cool air from below",
+    "lava lamp style up and down circulation with no pump",
+    "cold feet and a hot head in my room though no fan is on",
+    "candle carousel at christmas that turns with no motor",
+    "ink in a pot on the stove climbs, crosses over and comes down again",
+    "warm up, cool down, by itself",
+    "my miso soup makes moving clouds though nobody stirs it"
+  ],
+  "examples": [
+    {
+      "work": "Lava lamp",
+      "kind": "device",
+      "year": null,
+      "how": "Heated wax rises, cools at the top and sinks again."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Natural convection",
+      "url": "https://en.wikipedia.org/wiki/Natural_convection",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Buoyancy? Computational Fluid Dynamics | SimScale",
+      "url": "https://www.simscale.com/docs/simwiki/cfd-computational-fluid-dynamics/what-is-buoyancy/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

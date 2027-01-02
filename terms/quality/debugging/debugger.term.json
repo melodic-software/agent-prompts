@@ -1,0 +1,49 @@
+{
+  "term": "Debugger",
+  "aka": [],
+  "meaning": "The tool that lets you freeze a running program, go through it line by line and look at the values.",
+  "definition": "Tool that controls a running program so execution can be paused, stepped and inspected.",
+  "phrases": [
+    "How can I pause my code and see what the variables hold?",
+    "I want to watch the program run one line at a time",
+    "Stop adding messages everywhere; what tool shows values live?",
+    "The red dot in the editor that halts my script, what runs it?",
+    "Something to inspect my game while it is frozen",
+    "Tool like gdb for stepping through code",
+    "the bug catcher window in programming apps",
+    "Find where a variable changes while the program runs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Debugger panel — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/debug/debugger_panel.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reading 13: Debugging",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/13-debugging/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Out-Of-Place debugging: a debugging architecture to reduce debugging interference",
+      "url": "https://arxiv.org/pdf/1811.02034",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Debugging",
+      "url": "https://en.wikipedia.org/wiki/Debugging",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Introduction to Debugging, The Debugging Book",
+      "url": "https://www.debuggingbook.org/html/Intro_Debugging.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

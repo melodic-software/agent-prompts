@@ -1,0 +1,47 @@
+{
+  "term": "Cellular automaton",
+  "aka": ["CA"],
+  "meaning": "A grid of little squares where each one changes at every tick by looking only at its neighbors, and surprising large patterns or flowing sand emerge.",
+  "definition": "Discrete model: grid of cells in finite states, all updated synchronously by one rule over their neighborhood.",
+  "phrases": [
+    "grid where every square changes depending on the squares around it",
+    "simple neighbor rules suddenly create moving shapes and complex patterns",
+    "how do sand, water and fire pixels work in Noita",
+    "i want fire that spreads from tree to tree on a grid with simple rules",
+    "that conway thing with little gliders crawling over graph paper",
+    "black and white squares blink and it looks as if they were alive",
+    "grid cells neighbor rules each step",
+    "like the wave in a stadium, everyone only looks at the people beside them",
+    "cellular automata",
+    "CA"
+  ],
+  "examples": [
+    {
+      "work": "Conway's Game of Life",
+      "kind": "software",
+      "year": null,
+      "how": "Cells live or die by their neighbor count and form moving patterns."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Memory-Efficient Object-Oriented Programming on GPUs",
+      "url": "https://arxiv.org/pdf/1908.05845",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Realtime Procedural Terrain Generation",
+      "url": "https://web.mit.edu/cesium/Public/terrain.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cellular automaton",
+      "url": "https://en.wikipedia.org/wiki/Cellular_automaton",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Mental model",
+  "aka": [],
+  "meaning": "The picture in someone's head of how a thing works, right or wrong, which they use to guess what will happen when they do something.",
+  "definition": "Person's internal, possibly incomplete or wrong, representation of how a system works, guiding prediction and action.",
+  "phrases": [
+    "users think deleting here only removes it from their phone",
+    "my app works differently from how people imagine it works",
+    "turning the thermostat way up does not heat the room faster",
+    "people use our software wrong because they imagine something else going on inside",
+    "people swipe away all their iphone apps because they believe that it saves battery",
+    "i thought the cloud was one big computer somewhere, so i expected it to fill up",
+    "what users believe happens inside",
+    "grandma thinks the internet lives in the little box with the lights"
+  ],
+  "examples": [
+    {
+      "work": "Mental Models",
+      "kind": "book",
+      "year": 1983,
+      "how": "Philip Johnson-Laird argues that people reason with inner models of situations."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mental model",
+      "url": "https://en.wikipedia.org/wiki/Mental_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mental Model | Laws of UX",
+      "url": "https://lawsofux.com/mental-model/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

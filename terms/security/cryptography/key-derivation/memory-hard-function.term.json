@@ -1,0 +1,38 @@
+{
+  "term": "Memory-hard function",
+  "aka": ["MHF"],
+  "meaning": "A calculation made to need lots of working storage, so password thieves cannot cheaply test billions of guesses with special chips.",
+  "definition": "Function whose cheap evaluation requires much memory, raising the cost of guessing with custom hardware.",
+  "phrases": [
+    "make password guessing expensive even for thieves with many graphics cards",
+    "why does my login check need 64 megabytes per attempt",
+    "password manager setting that asks how much RAM to use",
+    "crackers with mining chips go through our leaked logins, how do i make those chips useless",
+    "what argon2 and litecoin's mining recipe have in common, both eat ram on purpose",
+    "one single login makes my small server run out of ram for a moment",
+    "needs lots of ram slows cracking",
+    "every guess needs a whole kitchen table, so a thief can't do a thousand at once"
+  ],
+  "examples": [
+    {
+      "work": "Litecoin",
+      "kind": "software",
+      "year": null,
+      "how": "Uses scrypt as its mining calculation."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 9106: Argon2 Memory-Hard Function",
+      "url": "https://www.rfc-editor.org/rfc/rfc9106",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memory-hard function",
+      "url": "https://en.wikipedia.org/wiki/Memory-hard_function",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

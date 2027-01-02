@@ -1,0 +1,31 @@
+{
+  "term": "Gameplay heatmap",
+  "aka": ["heatmap"],
+  "meaning": "A level map with colors laid over it, from cool to hot, showing where a chosen thing happens most often among many players.",
+  "definition": "Level map colored by how often an event, such as deaths or visits, occurred at each location.",
+  "phrases": [
+    "color a level map by where players do something most often",
+    "thousands of position records, how can I see them on the map",
+    "red and blue clouds over a game map in a developer talk",
+    "i have a huge list of spots where grenades were thrown and can't read it",
+    "counter-strike analysis sites color the map by where shots were fired",
+    "the level from above with red blobs and blue blobs, red means a lot",
+    "map colors how often something happens",
+    "weather map, but instead of degrees it shows what players do there"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Generic Guard AI in Stealth Game with Composite Potential Fields",
+      "url": "https://arxiv.org/html/2508.18527v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Guiding with a Soft Touch: Directing Players in Nonlinear Levels Without UI",
+      "url": "https://press-start.gla.ac.uk/press-start/article/download/129/92/846",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

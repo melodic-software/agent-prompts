@@ -1,0 +1,38 @@
+{
+  "term": "Controller light bar",
+  "aka": ["light bar", "lightbar"],
+  "meaning": "A glowing strip on the gamepad changes color with the game, such as green when healthy and red when nearly dead.",
+  "definition": "Built-in gamepad lamp whose color games control to signal player number or status.",
+  "phrases": [
+    "gamepad glows red when my health is low",
+    "want the gamepad's glow to show which player I am",
+    "why does my PlayStation gamepad flash red and blue during police chases",
+    "drop the health display from the screen and let the pad glow instead",
+    "in the last of us the glow on my pad turns red as joel gets hurt",
+    "the shiny stripe on my pad turned from blue to red, am i dying",
+    "ps4 pad glowing color meaning",
+    "mood ring on the front of the playstation thing, what do the colors say"
+  ],
+  "examples": [
+    {
+      "work": "Grand Theft Auto V",
+      "kind": "game",
+      "year": 2013,
+      "how": "PlayStation gamepads flash like police lights while the player is wanted."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gamepad Support | Input System | 1.11.2",
+      "url": "https://docs.unity3d.com/Packages/com.unity.inputsystem@1.11/manual/Gamepad.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DualShock",
+      "url": "https://en.wikipedia.org/wiki/DualShock",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

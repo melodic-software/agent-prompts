@@ -1,0 +1,44 @@
+{
+  "term": "Radiance field",
+  "aka": [],
+  "meaning": "Describing a place by the light and color leaving every point in every direction, often learned from photos, so you can view it from new angles with lifelike reflections.",
+  "definition": "Function giving color and density at every scene point and viewing direction, often learned from photos.",
+  "phrases": [
+    "walk through a real room rebuilt from photos, with reflections that move correctly",
+    "get new camera angles from a few pictures without building a 3D model",
+    "3D capture looks real but I cannot edit its surfaces",
+    "want my shop online as a walk-in scene, and the window glare must move too",
+    "google maps flight through a restaurant that was only photographed",
+    "glass on the table glints differently as i circle it, though it is only photos",
+    "stored light and color per direction",
+    "air full of colored fog that looks different from each side"
+  ],
+  "examples": [
+    {
+      "work": "3D Gaussian Splatting for Real-Time Radiance Field Rendering",
+      "kind": "paper",
+      "year": 2023,
+      "how": "Renders scenes learned from photos in real time using soft blobs."
+    }
+  ],
+  "sources": [
+    {
+      "title": "SeaThru-NeRF: Neural Radiance Fields in Scattering Media",
+      "url": "https://arxiv.org/pdf/2304.07743",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "3D Gaussian Splatting for Real-Time Radiance Field Rendering",
+      "url": "https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Neural radiance field",
+      "url": "https://en.wikipedia.org/wiki/Neural_radiance_field",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

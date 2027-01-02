@@ -1,0 +1,44 @@
+{
+  "term": "CRDT",
+  "aka": ["Conflict-free replicated data type"],
+  "meaning": "A way to store shared information so everyone can change their own copy, even offline, and all copies automatically end up identical, in whatever order changes arrive, without a referee.",
+  "definition": "Replicated data type whose concurrently updated replicas always merge to the same state.",
+  "phrases": [
+    "copies edited offline that always end up the same",
+    "combine everyone's changes automatically without a central server deciding",
+    "two phones changed one shopping list offline and nothing got lost",
+    "i need shared notes that never clash, even when everybody was disconnected for days",
+    "how does apple notes join edits from my ipad and iphone without asking me",
+    "i changed things on both gadgets without wifi and afterwards they matched perfectly",
+    "self-merging shared data without boss server",
+    "grandma and i each cross things off our own paper and the papers magically agree"
+  ],
+  "examples": [
+    {
+      "work": "Automerge",
+      "kind": "software",
+      "year": null,
+      "how": "Library that merges JSON-like documents edited on different devices."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Extending JSON CRDTs with Move Operations",
+      "url": "https://arxiv.org/pdf/2311.14007",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Conflict-free replicated data type",
+      "url": "https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Architecture Of Local-First Web Development — Smashing Magazine",
+      "url": "https://smashingmagazine.com/2026/05/architecture-local-first-web-development/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

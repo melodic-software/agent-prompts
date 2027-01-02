@@ -1,0 +1,38 @@
+{
+  "term": "Calendar versioning",
+  "aka": ["CalVer"],
+  "meaning": "The number of a release should tell when it came out, with year and month in it, instead of counting up small and big changes.",
+  "definition": "Versioning convention that derives version numbers from the release date.",
+  "phrases": [
+    "why is this system called 24.04, is that April 2024",
+    "want release numbers that show at once how old the software is",
+    "numbering by year and month instead of 1, 2, 3",
+    "nobody can tell from version 7 whether our program is two months or six years old",
+    "jetbrains tools are called 2023.1 and 2023.2, how does that counting work",
+    "the number of the program looks like a date",
+    "version number with year and month",
+    "wine has the vintage on the bottle, can software do that too"
+  ],
+  "examples": [
+    {
+      "work": "Ubuntu",
+      "kind": "software",
+      "year": null,
+      "how": "Its release numbers are the year and month of release."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Calendar Versioning",
+      "url": "https://calver.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Software versioning",
+      "url": "https://en.wikipedia.org/wiki/Software_versioning",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "term": "Scroll container",
+  "aka": ["scroller"],
+  "meaning": "A panel with its own scrollbar, whose content moves inside it while the rest of the page stays put.",
+  "definition": "Box whose overflowing content is clipped and reached by scrolling inside the box.",
+  "phrases": [
+    "a panel that scrolls separately from the page",
+    "box with its own scrollbar inside the website",
+    "sticky header stopped working inside this wrapper",
+    "chat list moves but the rest stays still",
+    "keep the overflow hidden and let users swipe within",
+    "which element is actually doing the scrolling",
+    "scrollbar appears around only one section",
+    "area where long content can be moved up and down"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Overflow Module Level 4 (W3C)",
+      "url": "https://www.w3.org/TR/css-overflow-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS Box Sizing Module Level 4",
+      "url": "https://drafts.csswg.org/css-sizing-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "overflow CSS property - CSS | MDN",
+      "url": "https://developer.mozilla.org/en-us/docs/css/overflow",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Overflow Issues In CSS, Smashing Magazine",
+      "url": "https://www.smashingmagazine.com/2021/04/css-overflow-issues/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

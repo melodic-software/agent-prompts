@@ -1,0 +1,49 @@
+{
+  "term": "Hidden layer",
+  "aka": [],
+  "meaning": "A middle stage of a brain-inspired program: it receives numbers from the stage before and passes new ones on, and users never see them.",
+  "definition": "Neural network layer between the input layer and the output layer.",
+  "phrases": [
+    "middle columns of circles in a diagram of an AI brain",
+    "what happens between what goes in and what comes out of an AI",
+    "how many in-between stages should my small digit recognizer have",
+    "how many middle stages do i need so my network can learn curves",
+    "the purple columns you add with a plus button in the tensorflow playground",
+    "circles sit between the inputs on the left and the answer on the right",
+    "middle layer between input and output",
+    "the secret floors inside the computer brain that nobody looks at"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Complex seasonality - Forecasting: Principles and Practice",
+      "url": "https://otexts.com/fpp3/complexseasonality.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Recurrent Neural Network Implementation from Scratch (Dive into Deep Learning)",
+      "url": "https://d2l.ai/chapter_recurrent-neural-networks/rnn-scratch.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Quantifying Point-Prediction Uncertainty in Neural Networks via Residual Estimation with an I/O Kernel",
+      "url": "https://arxiv.org/pdf/1906.00588",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Legible Robot Motion Planning",
+      "url": "https://www.ri.cmu.edu/pub_files/2015/6/A_Dragan_Robotics_2015.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

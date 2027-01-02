@@ -1,0 +1,49 @@
+{
+  "term": "JSON",
+  "aka": ["JavaScript Object Notation"],
+  "meaning": "The common text format with curly braces and name-value pairs that programs use to send data to each other.",
+  "definition": "Text data format of nested objects and arrays, used to exchange structured data.",
+  "phrases": [
+    "text format with curly braces and key value pairs",
+    "what do web APIs usually send back",
+    "save settings in a readable structured file",
+    "have the AI answer in a machine readable format",
+    "data looks like name colon value in brackets",
+    "lighter alternative to XML",
+    "parse error because of a trailing comma",
+    "javascript object style data file"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 6902: JSON Patch",
+      "url": "https://www.rfc-editor.org/rfc/rfc6902.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Static Analysis Results Interchange Format (SARIF) Version 2.1.0, OASIS",
+      "url": "https://docs.oasis-open.org/sarif/sarif/v2.1.0/sarif-v2.1.0.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reading 25: Networking",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/25-networking/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "JSON Schema",
+      "url": "https://en.wikipedia.org/wiki/JSON_Schema",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "YAML vs JSON for translation files: Which should your team actually use? | SimpleLocalize",
+      "url": "https://simplelocalize.io/blog/posts/yaml-vs-json-translation-files/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

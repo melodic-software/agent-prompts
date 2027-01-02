@@ -1,0 +1,31 @@
+{
+  "term": "Greenfield development",
+  "aka": ["greenfield"],
+  "meaning": "Starting a project completely from scratch, with nothing old you have to fit in with.",
+  "definition": "Development of a new system with no existing code, data or architecture to constrain it.",
+  "phrases": [
+    "starting a brand new project from nothing",
+    "no old code to worry about",
+    "free choice of every technology for a new app",
+    "opposite of working on an inherited system",
+    "blank slate build",
+    "tell the agent there is nothing existing yet",
+    "new product with no users or data to migrate",
+    "green something project, means new"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Design Docs at Google",
+      "url": "https://www.industrialempathy.com/posts/design-docs-at-google/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Implementing SLOs",
+      "url": "https://sre.google/workbook/implementing-slos/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

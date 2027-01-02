@@ -1,0 +1,25 @@
+{
+  "term": "Skipped contents",
+  "aka": ["Skipping contents"],
+  "meaning": "Parts of a long page far off the screen exist, but the browser has not yet arranged or drawn what is inside them.",
+  "definition": "Element contents the browser currently neither lays out nor paints, as under content-visibility.",
+  "phrases": [
+    "long page loads slowly although I only see the top part",
+    "browser should not draw sections until I scroll near them",
+    "scrollbar jumps in a long article while sections appear",
+    "what do you call the part that content-visibility auto leaves undone for now",
+    "web.dev travel blog demo shows up seven times faster because lower posts wait",
+    "ctrl+f finds words in a part of the page that was never painted",
+    "offscreen section not rendered yet css",
+    "stage crew builds the third act only when it gets close, for web pages"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Containment Module Level 2",
+      "url": "https://www.w3.org/TR/css-contain-2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Lazy evaluation",
+  "aka": ["Call-by-need"],
+  "meaning": "A value is only worked out at the moment something really needs it, at most once, and never if nobody asks.",
+  "definition": "Evaluation strategy that delays an expression until first needed, then memoizes the result.",
+  "phrases": [
+    "don't compute this expensive value unless it is really used",
+    "work with an endless list but only calculate the first ten items",
+    "Haskell program does nothing until I print the result",
+    "my config has a costly number that most runs never look at, skip it then",
+    "polars does nothing with my table until i write collect",
+    "i wrote a division by zero in haskell and nothing happened because i never looked at it",
+    "compute on first use, then remember",
+    "the pupil only does the homework page when the teacher asks for that very page"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "LDML Part 9: MessageFormat (Unicode)",
+      "url": "https://www.unicode.org/reports/tr35/tr35-messageFormat.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Lazy evaluation",
+      "url": "https://en.wikipedia.org/wiki/Lazy_evaluation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

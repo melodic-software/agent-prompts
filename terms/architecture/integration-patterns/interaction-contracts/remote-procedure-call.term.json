@@ -1,0 +1,44 @@
+{
+  "term": "Remote procedure call",
+  "aka": ["RPC", "remote procedure invocation"],
+  "meaning": "A program runs a function on another computer almost as if it were its own, and the messages back and forth are hidden.",
+  "definition": "Invocation of a procedure on another computer, written much like a local call.",
+  "phrases": [
+    "use a function on a server as if it were in my program",
+    "two programs in different languages should use each other's functions",
+    "what does gRPC actually do between two services",
+    "i do not want to fiddle with web requests, just use something that lives on the other machine",
+    "java rmi, where i call a method and it runs on the server",
+    "i write one normal line of code and another computer does the work",
+    "call function on another computer",
+    "i order through the hatch and it feels as if i had cooked it myself"
+  ],
+  "examples": [
+    {
+      "work": "gRPC",
+      "kind": "software",
+      "year": null,
+      "how": "Generates the stand-ins for many languages from one interface description."
+    },
+    {
+      "work": "Network File System",
+      "kind": "software",
+      "year": null,
+      "how": "Runs file operations on a server in this way."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 5531: RPC: Remote Procedure Call Protocol Specification Version 2",
+      "url": "https://www.rfc-editor.org/rfc/rfc5531",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Remote procedure call",
+      "url": "https://en.wikipedia.org/wiki/Remote_procedure_call",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Side effect",
+  "aka": [],
+  "meaning": "Calling a function does more than return an answer: it also changes something elsewhere, such as a stored value, a file or the screen.",
+  "definition": "Observable change a function or expression makes beyond returning its value.",
+  "phrases": [
+    "calling this function twice gives different results and changes other data",
+    "I only asked for a total, but it also saved a file",
+    "a harmless-looking getter in my code changes the database",
+    "i only wanted to check the price and the function also emptied the cart",
+    "react tells me to put fetching and timers in useeffect, why are those special",
+    "i call the function, get my number, and there is also new text on the screen",
+    "function changes something outside itself",
+    "the medicine cures my cough but also makes me sleepy, what is that in a program"
+  ],
+  "examples": [
+    {
+      "work": "Haskell",
+      "kind": "software",
+      "year": null,
+      "how": "The type of a function shows whether it performs input or output."
+    },
+    {
+      "work": "React",
+      "kind": "software",
+      "year": null,
+      "how": "Components synchronize with outside systems in effects, separate from rendering."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Keeping Components Pure, React",
+      "url": "https://react.dev/learn/keeping-components-pure",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Side effect (computer science)",
+      "url": "https://en.wikipedia.org/wiki/Side_effect_(computer_science)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Scroll-driven animation",
+  "aka": ["Scroll-linked animation"],
+  "meaning": "Things on the page move exactly as far as I scroll: they stop when I stop and run backward when I scroll back up.",
+  "definition": "Animation whose progress follows scroll position instead of time, so it reverses with scrolling.",
+  "phrases": [
+    "animation moves only while I scroll and reverses when I go back",
+    "tie a picture's movement to how far the visitor has scrolled",
+    "product page where the headphones turn as I move down the page",
+    "the visitor's wheel should be gas pedal and reverse gear for my drawing",
+    "apple's macbook page where the lid opens going down and shuts going up",
+    "wheel down the flower opens, wheel up it closes, hands off and it freezes",
+    "wheel controls animation both directions",
+    "music box that only plays while i turn the crank, as a web page"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Scroll-driven Animations, W3C",
+      "url": "https://www.w3.org/TR/scroll-animations-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS scroll-triggered animations, Chrome for Developers",
+      "url": "https://developer.chrome.com/blog/scroll-triggered-animations",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Contributor license agreement",
+  "aka": ["CLA"],
+  "meaning": "Before a project accepts your first code change, you must agree once to a contract that says how it may use everything you send in.",
+  "definition": "Contract by which a contributor grants a project defined rights in their contributions.",
+  "phrases": [
+    "a bot on my pull request says I must sign something first",
+    "how do we get the rights to code that volunteers send us",
+    "Kubernetes wants a signature before it merges my fix",
+    "we want one signed paper from each helper before we take any code",
+    "google's open source projects won't take my patch until i agree to a legal form",
+    "red cross on my pull request, a link, i type my name, then it turns green",
+    "sign once before sending code",
+    "like signing the sports club's form once before i may help out, but for software"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "ASF Contributor Agreements",
+      "url": "https://www.apache.org/licenses/contributor-agreements.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Contributor license agreement",
+      "url": "https://en.wikipedia.org/wiki/Contributor_license_agreement",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

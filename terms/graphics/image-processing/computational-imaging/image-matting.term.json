@@ -1,0 +1,43 @@
+{
+  "term": "Image matting",
+  "aka": ["Alpha matting", "Matting"],
+  "meaning": "Lift a person out of a photo so that wispy hair, smoke and blurry edges stay partly see-through, instead of being cut hard like with scissors.",
+  "definition": "Estimation of per-pixel foreground opacity, so a subject can be composited onto another background.",
+  "phrases": [
+    "cut out a person without losing the fine loose hairs",
+    "video call background eats the edges of my hair",
+    "lift smoke or a veil from a photo and keep it see-through",
+    "my fluffy dog loses half his fur whenever i swap the backdrop",
+    "photoshop select and mask has a refine hair button, what is that job called",
+    "the mask has grays in the curls, not just black and white",
+    "soft transparent edges hair smoke",
+    "bride's veil must stay see-through when i move her to the beach"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Deep Image Matting: A Comprehensive Survey",
+      "url": "https://arxiv.org/pdf/2304.04672",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "2006 mattingSurvey",
+      "url": "https://cs.brown.edu/courses/csci1290/2011/results/final/ha4/index.files/2006_mattingSurvey.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Image Matting (Chapter 2) - Computer Vision for Visual Effects",
+      "url": "https://www.cambridge.org/core/books/computer-vision-for-visual-effects/image-matting/D874D70A9BDFA7F3C6835D02CFE12DB3",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "PyMatting: A Python library for alpha matting",
+      "url": "https://github.com/pymatting/pymatting",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

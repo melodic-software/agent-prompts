@@ -1,0 +1,31 @@
+{
+  "term": "Pickle deserialization attack",
+  "aka": ["Pickle exploit"],
+  "meaning": "You download a ready-made AI model file, and merely opening it secretly runs a stranger's program on your computer.",
+  "definition": "Deserialization attack in which a malicious Python pickle file executes arbitrary code when loaded.",
+  "phrases": [
+    "opening a downloaded AI model started a strange program on my computer",
+    "load model files from strangers without running their hidden code",
+    "warning about an unsafe file on a model sharing website",
+    "colleague loaded a .pt file from a forum, now his machine sends spam",
+    "word files ask me to enable macros, are pytorch files just as dangerous",
+    "python warns that loading these weights could run anything, what does it mean",
+    "virus inside downloaded model weights",
+    "took the lid off the jar with the robot's brain and something jumped out"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "pickle: Python object serialization",
+      "url": "https://docs.python.org/3/library/pickle.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pickle Scanning",
+      "url": "https://huggingface.co/docs/hub/security-pickle",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Cross-document view transition",
+  "aka": ["MPA view transition"],
+  "meaning": "I click a link to another real page, and instead of a hard cut, the small picture grows smoothly into the large one on the new page.",
+  "definition": "View transition animating between two same-origin documents during a navigation.",
+  "phrases": [
+    "animate smoothly from one web page to the next",
+    "make a thumbnail grow into the big photo after a link",
+    "app-like page changes on a normal website without a framework",
+    "plain html site, every click flashes white, i want a soft change",
+    "keynote's magic move, but from one page of my site to another",
+    "i click an album cover and it flies to the top of the next page",
+    "smooth fade between separate html pages",
+    "i cut films, can following a link be a dissolve instead of a hard cut"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Cross-document view transitions for multi-page applications, Chrome for Developers",
+      "url": "https://developer.chrome.com/docs/web-platform/view-transitions/cross-document",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS View Transitions Module Level 2",
+      "url": "https://drafts.csswg.org/css-view-transitions-2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "term": "Reentrant lock",
+  "aka": ["recursive lock", "recursive mutex"],
+  "meaning": "A lock that lets whoever already holds it lock it again without getting stuck waiting on themselves.",
+  "definition": "Lock that its owner may acquire again without deadlock, releasing it as many times.",
+  "phrases": [
+    "my function freezes when it calls itself while holding a lock",
+    "same thread needs to lock twice without hanging",
+    "Java class that counts how many times I locked",
+    "locked method calls another locked method and it hangs",
+    "lock that remembers its owner and a count",
+    "Python RLock, what is the general idea",
+    "recursion inside a protected section deadlocks",
+    "key holder can open the same door again"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary - Python documentation",
+      "url": "https://docs.python.org/3/glossary.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "reentrant_lock.rs - source",
+      "url": "https://doc.rust-lang.org/beta/src/std/sync/reentrant_lock.rs.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Analysis of Synchronization Mechanisms in Operating Systems",
+      "url": "https://arxiv.org/pdf/2409.11271",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Reentrant mutex",
+      "url": "https://en.wikipedia.org/wiki/Reentrant_mutex",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

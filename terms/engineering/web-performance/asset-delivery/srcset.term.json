@@ -1,0 +1,37 @@
+{
+  "term": "Srcset",
+  "aka": ["srcset attribute"],
+  "meaning": "The place in an image tag where you list several files of the same picture with their widths or sharpness levels, so the browser can choose one itself.",
+  "definition": "HTML attribute listing candidate images with width or pixel density descriptors for the browser to choose.",
+  "phrases": [
+    "list several sizes of one photo in the image tag",
+    "which bit of page code offers small and large picture files",
+    "gallery code names one file but I have three widths",
+    "browser always takes the big file because my img tag only names one",
+    "wordpress puts a long row of files with 300w 768w 1024w in my image code",
+    "i write 1x and 2x behind the file names in the picture code",
+    "img attribute with many widths",
+    "a menu of portions inside the picture tag, and the browser orders its own"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The picture element (web.dev)",
+      "url": "https://web.dev/learn/design/picture-element",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Resource Hints - W3C",
+      "url": "https://www.w3.org/TR/resource-hints/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Responsive images - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Responsive_images",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

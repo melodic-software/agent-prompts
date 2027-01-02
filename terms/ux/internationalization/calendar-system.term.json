@@ -1,0 +1,31 @@
+{
+  "term": "Calendar system",
+  "aka": [],
+  "meaning": "The method a culture uses to count years, months and days, so the same day can be a different date elsewhere.",
+  "definition": "System for reckoning and naming days, months and years, set by a culture or standard.",
+  "phrases": [
+    "my app must show dates the way other countries count years",
+    "why is it a different year in Thailand",
+    "support the Islamic months in a date picker",
+    "lunar versus solar way of counting dates",
+    "not everyone uses January to December",
+    "which kind of year numbering should the date widget use",
+    "Japanese era years in forms",
+    "different ways of counting days across cultures"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Unicode LDML Part 4: Dates",
+      "url": "https://www.unicode.org/reports/tr35/tr35-dates.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Calendar",
+      "url": "https://en.wikipedia.org/wiki/Calendar",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

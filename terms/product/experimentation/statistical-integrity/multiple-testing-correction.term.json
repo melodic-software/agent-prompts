@@ -1,0 +1,31 @@
+{
+  "term": "Multiple testing correction",
+  "aka": ["multiple comparisons correction", "multiplicity adjustment"],
+  "meaning": "When you check many things in one study, you demand stronger proof from each, so that lucky flukes do not pass as discoveries.",
+  "definition": "Adjustment to p-values or significance thresholds that limits false positives across many hypothesis tests.",
+  "phrases": [
+    "how strict should I be when testing 20 numbers at once",
+    "adjust results so lucky flukes don't count as wins",
+    "comparing five versions against the original, how to avoid false winners",
+    "the reviewer says my fifteen results need to be adjusted before he believes any",
+    "physicists wanted five sigma for the higgs because they searched in so many places",
+    "after the fix, only two of my ten stars were left in the table",
+    "raise the bar for many questions",
+    "the more lottery tickets you buy, the less one win should impress me"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Multiple testing correction",
+      "url": "https://en.wikipedia.org/wiki/Multiple_testing_correction",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Risk-Aware Product Decisions in A/B Tests with Multiple Metrics",
+      "url": "https://engineering.atspotify.com/2024/03/risk-aware-product-decisions-in-a-b-tests-with-multiple-metrics/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

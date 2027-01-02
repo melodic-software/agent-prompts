@@ -1,0 +1,44 @@
+{
+  "term": "Botting",
+  "aka": [],
+  "meaning": "Some characters are run by a program that gathers gold or materials day and night while no person is playing.",
+  "definition": "Using automated programs to play a game, usually to farm currency, items or experience.",
+  "phrases": [
+    "same character mines the same rocks all day and never answers",
+    "stop automated accounts from flooding the market with cheap materials",
+    "RuneScape characters chopping trees in perfect loops around the clock",
+    "a crowd of silent miners empties every rock on my server, how do i stop them",
+    "lost ark steam numbers were huge but lots of those players were not human",
+    "i said hello to him ten times and he only keeps chopping",
+    "script farms while owner sleeps",
+    "mom, is that a robot, he walks exactly the same circle every time"
+  ],
+  "examples": [
+    {
+      "work": "World of Warcraft",
+      "kind": "game",
+      "year": 2004,
+      "how": "Programs such as Glider once played characters automatically."
+    },
+    {
+      "work": "EVE Online",
+      "kind": "game",
+      "year": 2003,
+      "how": "Automated mining and hunting is banned and actively policed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Crafting in Games",
+      "url": "https://dhq-static.digitalhumanities.org/pdf/000339.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Market Interventions in a Large-Scale Virtual Economy",
+      "url": "https://arxiv.org/pdf/2210.07970.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

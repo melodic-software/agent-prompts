@@ -1,0 +1,31 @@
+{
+  "term": "ARIA role",
+  "aka": ["role"],
+  "meaning": "A word in a page's code that tells reading-aloud software what kind of thing an item is, such as a tab, alert or slider.",
+  "definition": "ARIA value telling assistive technology what type of element something is, without adding behavior.",
+  "phrases": [
+    "my homemade button is read as plain text by the screen reader",
+    "I want to tell screen readers that this box is a dialog",
+    "how does software for blind people know something is a tab",
+    "i made tabs from plain boxes and the blind tester heard only loose words",
+    "voiceover says \"tab, one of five\", where does the word tab come from",
+    "after every label the voice adds a word like link, slider or heading",
+    "code word what kind of element",
+    "who plays the button and who plays the menu in this web page theater"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Accessible Rich Internet Applications (WAI-ARIA) 1.2",
+      "url": "https://www.w3.org/TR/wai-aria-1.2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WAI-ARIA Roles",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Roles",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

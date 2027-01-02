@@ -1,0 +1,61 @@
+{
+  "term": "Subgroup",
+  "aka": ["wave", "wavefront", "warp"],
+  "meaning": "The small bunch of threads, often 32 or 64, that a graphics chip runs in lockstep, all doing the same instruction together and able to swap values directly.",
+  "definition": "Set of threads executing in lockstep on one SIMD unit, typically 4 to 128 wide.",
+  "phrases": [
+    "how many threads does my graphics card really run in lockstep",
+    "let neighboring threads share values without going through memory",
+    "why does code behave differently with 32 and 64 lanes on another card",
+    "i want to add up values among a few neighboring threads without touching shared memory",
+    "why cuda tutorials keep saying threads go in bundles of 32",
+    "my workgroup is 64, but the card actually runs it in two halves",
+    "threads in lockstep bundle size",
+    "rowing boat: 32 rowers, one shout, and all pull the same stroke"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "FidelityFX Super Resolution 2.3.3 (FSR2) | GPUOpen Manuals",
+      "url": "https://gpuopen.com/manuals/fidelityfx_sdk/techniques/super-resolution-temporal/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Subgroup Operations: The Hidden Power",
+      "url": "https://docs.vulkan.org/tutorial/latest/Advanced_Vulkan_Compute/04_Subgroup_Operations/01_introduction.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Published: February 26, 2025",
+      "url": "https://developer.chrome.com/blog/new-in-webgpu-134?authuser=2",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "W3C Workshop on Web and Machine Learning",
+      "url": "https://w3c.github.io/machine-learning-workshop/talks/simd_operations_in_webgpu_for_ml.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Sub-Groups and SIMD Vectorization",
+      "url": "https://www.intel.com/content/www/us/en/docs/oneapi/optimization-guide-gpu/2025-2/sub-groups-and-simd-vectorization.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Simt step",
+      "url": "https://mtzguido.github.io/pubs/simt-step.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Draft subgroup issue for gpuweb",
+      "url": "https://gist.github.com/raphlinus/b9adf5e50843263622604841298b4555",
+      "kind": "community",
+      "checked": "2027-01-02"
+    }
+  ]
+}

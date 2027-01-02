@@ -1,0 +1,31 @@
+{
+  "term": "Deterministic transaction execution",
+  "aka": ["Deterministic execution", "Deterministic concurrency control"],
+  "meaning": "A database spread over many machines fixes the order of jobs before running them, so each machine does its part alone and needs no final vote on keeping the changes.",
+  "definition": "Concurrency control that fixes transaction order before execution, so replicas reach identical states independently.",
+  "phrases": [
+    "agree on the order first, then every server does the same work",
+    "avoid servers asking each other for permission at the end of each change",
+    "ticket sales on many servers must all reach the same result",
+    "our distributed store spends most time on two phase commit, can we drop that step",
+    "age of empires style, every server gets the same commands in the same order, for databases",
+    "diagram with a sequencer that numbers all requests before any server starts working",
+    "preordered transactions, no commit vote",
+    "orchestra playing from one score, so nobody has to ask whether the others are finished"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Democratizing Scalable Cloud Applications: Transactional Stateful Functions on Streaming Dataflows",
+      "url": "https://arxiv.org/pdf/2512.17429",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Calvin: Fast Distributed Transactions for Partitioned Database Systems",
+      "url": "https://www.cs.umd.edu/~abadi/papers/calvin-sigmod12.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

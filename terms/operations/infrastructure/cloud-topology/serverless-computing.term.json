@@ -1,0 +1,38 @@
+{
+  "term": "Serverless computing",
+  "aka": ["serverless"],
+  "meaning": "I just upload my program and the cloud provider runs it whenever needed; I never set up, size or update a machine, and pay only for what is used.",
+  "definition": "Cloud model in which the provider provisions and scales servers; customers supply code and pay per use.",
+  "phrases": [
+    "run a small piece of code online without managing a machine",
+    "pay only for the milliseconds my code is running",
+    "cloud runs my function whenever a file is uploaded",
+    "i can write code but have no idea how to run or patch a linux box",
+    "aws lambda, where you hand in a function and it simply gets executed",
+    "i paste my code into a web page, press deploy, and never see a computer",
+    "upload code, provider handles the machines",
+    "i bring only the recipe, somebody else has the kitchen, the stove and the cleaning"
+  ],
+  "examples": [
+    {
+      "work": "AWS Lambda",
+      "kind": "software",
+      "year": null,
+      "how": "Runs uploaded functions in response to events and charges for use."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Serverless computing",
+      "url": "https://en.wikipedia.org/wiki/Serverless_computing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CNCF Glossary: Serverless",
+      "url": "https://glossary.cncf.io/serverless/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

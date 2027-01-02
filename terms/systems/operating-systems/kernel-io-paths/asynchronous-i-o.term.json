@@ -1,0 +1,38 @@
+{
+  "term": "Asynchronous I/O",
+  "aka": ["AIO", "Async I/O"],
+  "meaning": "A program starts a slow read or write, carries on with other work at once, and is told later when the data is ready.",
+  "definition": "I/O model in which a request returns immediately and completion is reported later, while the program continues.",
+  "phrases": [
+    "my program stands still while it waits for the disk",
+    "start many reads at once and keep computing meanwhile",
+    "server should handle other work while a file is still loading",
+    "window goes gray while my program loads a big file, i want it to stay usable",
+    "node.js reads files with a callback and just keeps going, what's that principle",
+    "i call read, it returns straight away, and the data shows up later",
+    "non waiting file read, notify later",
+    "like ordering at the counter and getting a buzzer while i find a table"
+  ],
+  "examples": [
+    {
+      "work": "Node.js",
+      "kind": "software",
+      "year": null,
+      "how": "Reads files and networks without stopping its main JavaScript thread"
+    }
+  ],
+  "sources": [
+    {
+      "title": "aio(7)",
+      "url": "https://man7.org/linux/man-pages/man7/aio.7.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Asynchronous I/O",
+      "url": "https://en.wikipedia.org/wiki/Asynchronous_I/O",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

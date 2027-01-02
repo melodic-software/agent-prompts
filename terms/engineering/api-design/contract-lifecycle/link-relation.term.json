@@ -1,0 +1,37 @@
+{
+  "term": "Link relation",
+  "aka": ["Link relation type"],
+  "meaning": "A pointer from one web page or record to another carries a standard word that says what the target is to it, such as next, author or license.",
+  "definition": "Link type naming how the target resource relates to the link's context.",
+  "phrases": [
+    "what does rel mean in a web page tag",
+    "want machines to know which address is the next page of results",
+    "GitHub reply has addresses marked next and last, what are those marks",
+    "my crawler finds ten addresses and cannot tell which one is the license",
+    "wordpress writes rel canonical into my posts, who decides on such words",
+    "beside the href there is a little word like stylesheet or icon",
+    "rel next prev allowed words",
+    "genealogist: a line between two people is useless unless it says mother or cousin"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 8288: Web Linking",
+      "url": "https://www.rfc-editor.org/rfc/rfc8288.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "JSON:API specification",
+      "url": "https://jsonapi.org/format/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Link relation",
+      "url": "https://en.wikipedia.org/wiki/Link_relation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

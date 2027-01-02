@@ -1,0 +1,57 @@
+{
+  "term": "Deathmatch",
+  "aka": ["DM"],
+  "meaning": "There is no goal but to defeat other players as often as possible; you come back after each death, and the highest count wins.",
+  "definition": "Free-for-all mode scoring kills with respawns, ending at a frag limit or time limit.",
+  "phrases": [
+    "everyone shoots everyone and the most kills wins",
+    "I want a simple mode with no objectives, just fighting and coming back",
+    "the multiplayer matches people played over office networks in Doom",
+    "no time for bombs and flags, we just want to shoot each other for ten minutes",
+    "four of us on one tv in goldeneye, hunting each other until the time is up",
+    "no task at all, you get shot, pop up somewhere and keep going",
+    "most kills wins, instant return",
+    "endless dodgeball with guns, you are never out and somebody counts the hits"
+  ],
+  "examples": [
+    {
+      "work": "Doom",
+      "kind": "game",
+      "year": 1993,
+      "how": "Players fight each other over a network for kills."
+    },
+    {
+      "work": "Quake III Arena",
+      "kind": "game",
+      "year": 1999,
+      "how": "Players fight in arenas and return at once after dying."
+    },
+    {
+      "work": "GoldenEye 007",
+      "kind": "game",
+      "year": 1997,
+      "how": "Friends fight each other on a split screen for kills."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Photon Fusion 2 | Architecture",
+      "url": "https://doc.photonengine.com/fusion/v2/game-samples/simple-fps/architecture",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Learning Team-Based Esport Games: Success Factors in Learning from Spectating",
+      "url": "https://etheses.whiterose.ac.uk/31146/1/LearningTeamBasedEsportGamesThesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deathmatch (video games)",
+      "url": "https://en.wikipedia.org/wiki/Deathmatch_(video_games)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

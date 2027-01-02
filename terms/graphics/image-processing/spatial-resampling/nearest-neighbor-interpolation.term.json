@@ -1,0 +1,41 @@
+{
+  "term": "Nearest-neighbor interpolation",
+  "aka": [
+    "Nearest-neighbor filtering",
+    "point filtering",
+    "Point sampling",
+    "Nearest-neighbor resampling",
+    "Nearest-neighbor sampling"
+  ],
+  "meaning": "When a picture is enlarged or turned, each new dot simply copies the closest original dot, so you see hard squares instead of a smooth blur.",
+  "definition": "Image interpolation that takes the value of the closest pixel, without blending.",
+  "phrases": [
+    "old 3D game walls look like hard squares up close, not blurry",
+    "stop my engine from smearing small pictures when drawn bigger",
+    "resize a label map without inventing in-between values",
+    "class numbers in my mask turn into 1.5 after resizing, they must stay whole",
+    "minecraft walls keep their square look when i stand right in front of them",
+    "i turned the sprite and the edge has stairs, but no new colors appeared",
+    "take closest pixel no mixing",
+    "asking only the house next door which color to paint, never the whole street",
+    "nearest-neighbor",
+    "nearest",
+    "point filtering",
+    "point sampling"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Nearest-neighbor interpolation",
+      "url": "https://en.wikipedia.org/wiki/Nearest-neighbor_interpolation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems: Fast Filter-Width Estimates with Texture Maps",
+      "url": "https://developer.nvidia.com/gpugems/gpugems/part-iv-image-processing/chapter-25-fast-filter-width-estimates-texture-maps",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Surface reconstruction",
+  "aka": ["mesh reconstruction"],
+  "meaning": "A scanner or a set of photos gives only a cloud of loose dots in space. I want the computer to join them into one solid skin.",
+  "definition": "Computing a continuous surface, usually a mesh, from a point cloud such as a laser scan.",
+  "phrases": [
+    "my 3D scan is just floating dots, not a solid object",
+    "turn loose scanned dots into a closed skin I can print",
+    "museum scanned a statue, how do the dots become a solid model",
+    "laser scan of my garage is a swarm of points, i need real walls",
+    "waving an xbox kinect around my room until it became a solid model",
+    "my scan looks like colored dust and i can see right through it",
+    "scan points to solid model",
+    "drone measured a million points of our quarry, we surveyors need continuous ground"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CGAL: Poisson Surface Reconstruction",
+      "url": "https://doc.cgal.org/latest/Poisson_surface_reconstruction_3/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Intelligent Generation of Graphical Game Assets",
+      "url": "https://arxiv.org/pdf/2311.10129v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Point cloud",
+      "url": "https://en.wikipedia.org/wiki/Point_cloud",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

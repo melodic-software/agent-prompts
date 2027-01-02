@@ -1,0 +1,44 @@
+{
+  "term": "Edge Side Includes",
+  "aka": ["ESI"],
+  "meaning": "Small placeholder tags in a page tell the in-between delivery servers to fetch other fragments and insert them, so one changing part doesn't stop the rest being stored.",
+  "definition": "XML-based markup language for assembling page fragments on CDN or caching edge servers.",
+  "phrases": [
+    "whole page can't be cached because one small box is personal",
+    "tag that makes the caching server insert another page fragment",
+    "Varnish should fill the cart box into a stored page",
+    "only the greeting with the customer's name changes, i still want to cache all the rest",
+    "akamai reads little xml tags in my page and swaps them for other files",
+    "i write a tag in the page and the proxy puts another file there",
+    "proxy tag pulls in page piece",
+    "printed letter with a blank that the post office fills in, for cached pages"
+  ],
+  "examples": [
+    {
+      "work": "ESI Language Specification 1.0",
+      "kind": "standard",
+      "year": 2001,
+      "how": "Defines the tags, published as a note by the W3C."
+    },
+    {
+      "work": "Varnish Cache",
+      "kind": "software",
+      "year": null,
+      "how": "Processes a subset of the tags while delivering cached pages."
+    }
+  ],
+  "sources": [
+    {
+      "title": "W3C: ESI Language Specification 1.0",
+      "url": "https://www.w3.org/TR/esi-lang/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Edge Side Includes",
+      "url": "https://en.wikipedia.org/wiki/Edge_Side_Includes",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

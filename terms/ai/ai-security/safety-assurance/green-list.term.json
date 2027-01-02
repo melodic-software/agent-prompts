@@ -1,0 +1,38 @@
+{
+  "term": "Green list",
+  "aka": [],
+  "meaning": "The secretly chosen half of a language model's vocabulary that it is nudged to favor at each word, so that counting those words later reveals machine-made text.",
+  "definition": "Pseudorandom vocabulary partition, reseeded each token, toward which an LLM watermarking scheme biases sampling.",
+  "phrases": [
+    "which words does an AI secretly favor so its writing can be recognized",
+    "set of preferred words that marks text as machine-made",
+    "paper where an AI's vocabulary is split into allowed and avoided words",
+    "which words do i tally to tell if our own bot wrote this",
+    "hugging face demo that coloured the words of an ai text in two colours",
+    "far more words from the favored pile than a person would use",
+    "favored words that betray ai text",
+    "marked cards, only the house knows which words the dealer likes"
+  ],
+  "examples": [
+    {
+      "work": "A Watermark for Large Language Models",
+      "kind": "paper",
+      "year": 2023,
+      "how": "Introduces the split into green and red tokens for marking generated text."
+    }
+  ],
+  "sources": [
+    {
+      "title": "A Watermark for Large Language Models",
+      "url": "https://ar5iv.labs.arxiv.org/html/2301.10226",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LLM watermarking",
+      "url": "https://en.wikipedia.org/wiki/LLM_watermarking",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

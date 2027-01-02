@@ -1,0 +1,31 @@
+{
+  "term": "Packet pacing",
+  "aka": ["pacing"],
+  "meaning": "The sender spreads its data evenly over time with small gaps, instead of firing everything at once, so that waiting lines along the way do not overflow.",
+  "definition": "Spacing packet transmissions evenly over time instead of sending bursts.",
+  "phrases": [
+    "sending everything at once overflows the router, spread it out",
+    "bursts from my server cause lost data although the average speed is fine",
+    "put small gaps between outgoing pieces of a video stream",
+    "my server has a 10 gigabit card, viewers have 50 megabit, the first second always loses data",
+    "youtube trickles video out steadily instead of firing volleys at my router",
+    "graph of my upload shows spikes and pauses, i want a flat line",
+    "even spacing between sent packets",
+    "ski lift: let people through one by one instead of the whole bus at once"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 9002: QUIC Loss Detection and Congestion Control",
+      "url": "https://www.rfc-editor.org/rfc/rfc9002",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Packet pacing: smoothing bursty WebRTC transmission",
+      "url": "https://bloggeek.me/webrtcglossary/packet-pacing/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

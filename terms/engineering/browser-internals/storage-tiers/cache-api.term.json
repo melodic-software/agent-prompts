@@ -1,0 +1,31 @@
+{
+  "term": "Cache API",
+  "aka": ["Cache Storage", "Cache Storage API"],
+  "meaning": "I want my script to put copies of web requests and their answers into named boxes, so the site opens without internet, and to throw old boxes away myself.",
+  "definition": "Origin-scoped storage of request-response pairs in named caches that site code manages explicitly.",
+  "phrases": [
+    "save pages and images so my website opens on the train",
+    "old files keep showing after I released a new version",
+    "store server answers from a script and serve them later",
+    "i want to choose which files are saved for offline and throw out last year's",
+    "like downloading an area in google maps before a trip, but my own site's pages",
+    "i look in the box first, only then my code goes to the server",
+    "store request and response pairs offline",
+    "squirrel hides nuts in labelled holes for winter, can my website do that with files"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Service Workers - W3C",
+      "url": "https://w3c.github.io/ServiceWorker/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cache - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Cache",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

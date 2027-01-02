@@ -1,0 +1,38 @@
+{
+  "term": "Topological sort",
+  "aka": ["Topological sorting", "topological ordering", "toposort"],
+  "meaning": "Putting tasks that depend on each other into one line, so that everything a task needs comes before it.",
+  "definition": "Linear ordering of a directed acyclic graph's nodes in which every edge points forward.",
+  "phrases": [
+    "order tasks so that prerequisites always come first",
+    "in which order must I build packages that need each other",
+    "plan university courses so that required ones come earlier",
+    "my database tables refer to each other, which one do i create first",
+    "advent of code 2018 day 7, steps that must wait for other steps",
+    "i draw arrows between chores and want one list where no arrow points backward",
+    "sort tasks by prerequisites graph",
+    "socks before shoes, shirt before jacket, how do i get one order for dressing"
+  ],
+  "examples": [
+    {
+      "work": "tsort",
+      "kind": "software",
+      "year": null,
+      "how": "A Unix command that prints such an order for given pairs."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Python: graphlib",
+      "url": "https://docs.python.org/3/library/graphlib.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Topological sorting",
+      "url": "https://en.wikipedia.org/wiki/Topological_sorting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

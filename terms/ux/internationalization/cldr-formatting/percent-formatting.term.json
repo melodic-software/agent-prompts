@@ -1,0 +1,31 @@
+{
+  "term": "Percent formatting",
+  "aka": ["percentage formatting"],
+  "meaning": "A share of a hundred is written as 50%, 50 % or %50, depending on the country: the sign changes sides, and a space comes or goes.",
+  "definition": "Locale-dependent formatting of a fraction as a percentage: digits, decimals, sign position and spacing.",
+  "phrases": [
+    "should there be a space before the % sign in French",
+    "Turkish users say the % sign is on the wrong side",
+    "discount label shows 0.25 instead of 25 with a % sign",
+    "our swedish shop needs a gap between 25 and the sign behind it",
+    "battery display reads %80 since i switched my phone to turkish",
+    "the sign with the two little circles sits in front of the number",
+    "% before or after number",
+    "i print sale stickers for germany, do i write 20% or 20 %"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Intl.NumberFormat() constructor (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat/NumberFormat",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Handling dates, times, numbers, and currencies in i18n | SimpleLocalize",
+      "url": "https://simplelocalize.io/blog/posts/handling-dates-times-numbers-localization/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

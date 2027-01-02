@@ -1,0 +1,37 @@
+{
+  "term": "Trace span",
+  "aka": ["span"],
+  "meaning": "One recorded step of a request, such as a single database query, with a name, a start and an end, drawn as one bar in a timeline.",
+  "definition": "Timed record of one operation within a trace, with attributes and parent reference.",
+  "phrases": [
+    "what is one bar in the request timeline called",
+    "measure how long one step of a request takes",
+    "nested bars showing database calls inside a web request",
+    "i want to time just the database part within a request and give it a name",
+    "zipkin shows get /users 120 ms, below it mysql 80 ms, what are these entries",
+    "i start something, give it a name, do the work, and call end",
+    "single timed operation within a trace",
+    "one leg of a relay race with start and finish time, but for a web request"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Traces | OpenTelemetry",
+      "url": "https://opentelemetry.io/docs/concepts/signals/traces/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Agent tracing overview - Microsoft Foundry | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/observability/concepts/trace-agent-concept",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Link traces to profiles with span profiles | Grafana Pyroscope",
+      "url": "https://grafana.com/docs/pyroscope/latest/configure-client/trace-span-profiles/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

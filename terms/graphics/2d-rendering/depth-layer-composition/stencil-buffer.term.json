@@ -1,0 +1,38 @@
+{
+  "term": "Stencil buffer",
+  "aka": [],
+  "meaning": "The graphics card keeps a hidden sheet of small whole numbers, one for each dot on screen, so later drawing steps can check where they may paint.",
+  "definition": "Per-pixel integer buffer, usually 8-bit, that rendering writes and tests to control where fragments pass.",
+  "phrases": [
+    "where does the graphics card remember which dots I marked earlier",
+    "store a small number per pixel to limit later drawing",
+    "how does a game remember the area inside a magic doorway",
+    "i need a per-dot note that says already drawn here, besides color and depth",
+    "doom 3 counted shadow sides per dot in some hidden layer, which layer",
+    "i write a 1 where my hero is, then read it back for the outline",
+    "eight bit number beside depth",
+    "invisible numbers like in paint by numbers, nobody sees them but they say where to paint"
+  ],
+  "examples": [
+    {
+      "work": "Doom 3",
+      "kind": "game",
+      "year": 2004,
+      "how": "Counts shadow shapes per pixel to find which areas are dark."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Stencil buffer",
+      "url": "https://en.wikipedia.org/wiki/Stencil_buffer",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Stencil testing",
+      "url": "https://learnopengl.com/Advanced-OpenGL/Stencil-testing",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

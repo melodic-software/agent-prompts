@@ -1,0 +1,57 @@
+{
+  "term": "Visibility meter",
+  "aka": ["Light gem", "visibility gem", "light meter"],
+  "meaning": "A small sign on the screen shows how well others can see you right now: dark when you are hidden, bright when you stand in light.",
+  "definition": "HUD indicator of how exposed the player character is, based mainly on light level.",
+  "phrases": [
+    "little jewel at the bottom of the screen gets brighter in light",
+    "show players how hidden they are in the dark",
+    "how do I know if this corner is dark enough",
+    "testers never know why they were seen, they need feedback about the light they stand in",
+    "splinter cell, the bar in the corner that tells how dark my spot is",
+    "i step under the lamp and the little bar jumps to full",
+    "dark bright indicator hiding screen",
+    "like a traffic light that tells me now everybody can see you"
+  ],
+  "examples": [
+    {
+      "work": "Tom Clancy's Splinter Cell",
+      "kind": "game",
+      "year": 2002,
+      "how": "A bar shows how visible Sam is in the current light."
+    },
+    {
+      "work": "Thief: The Dark Project",
+      "kind": "game",
+      "year": 1998,
+      "how": "A gem on the screen brightens as Garrett becomes more visible."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Stealth game",
+      "url": "https://en.wikipedia.org/wiki/Stealth_game",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Guides & Walkthroughs New Guides Popular RPG Action Strategy Adventure YouTube Guides Mobile App",
+      "url": "https://gamepressure.com/valheim/stealth/zce3a3",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "The unseen art of invisibility in games",
+      "url": "https://www.pcgamer.com/uk/the-unseen-art-of-invisibility-in-games",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "theHunter: Call of the Wild™",
+      "url": "https://steamcommunity.com/app/518790/discussions/0/3883850599449540442",
+      "kind": "community",
+      "checked": "2027-01-02"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

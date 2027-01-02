@@ -1,0 +1,31 @@
+{
+  "term": "ACEScg",
+  "aka": [],
+  "meaning": "The film academy's wide-range color setting for computer-made pictures: artists light, render and combine layers in it, with values proportional to light.",
+  "definition": "ACES scene-linear working color space with AP1 primaries, used for rendering and compositing.",
+  "phrases": [
+    "film color setting for rendering and layering computer-made images",
+    "I want my rendered creature to match the filmed background",
+    "which wide color space should my 3D renderer calculate in",
+    "bounce light in my render looks dull with normal web colors, which wider setting instead",
+    "maya uses it by default for rendering since a few years",
+    "i switch the render setting and colored lamps mix more naturally, textures need converting",
+    "wide color setting for 3d rendering",
+    "i build toy models on the computer, which academy color box is for us, not camera folk"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Academy Color Encoding System",
+      "url": "https://en.wikipedia.org/wiki/Academy_Color_Encoding_System",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OCIO, Display Transforms and Misconceptions",
+      "url": "https://chrisbrejon.com/articles/ocio-display-transforms-and-misconceptions/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

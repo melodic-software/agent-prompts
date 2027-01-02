@@ -1,0 +1,37 @@
+{
+  "term": "Git worktree",
+  "aka": ["linked worktree", "worktree"],
+  "meaning": "I want several folders of one project open at once, each on its own line of work, sharing one saved history instead of full copies.",
+  "definition": "Additional working tree linked to a repository, with its own checked-out branch and shared history.",
+  "phrases": [
+    "switching branches keeps forcing me to put away half-finished changes",
+    "have two branches of one repository open in separate folders",
+    "several coding agents overwrite each other's files in the same project folder",
+    "urgent bug comes in while i'm halfway through something, and cloning everything again is silly",
+    "cursor runs several ai helpers at once, each in its own folder of my project",
+    "three windows, each folder shows another branch, and a commit in one is there in all",
+    "second folder, other branch, same repository",
+    "one filing cabinet, three desks, a different draft of the same contract on each, for code"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "git-worktree documentation",
+      "url": "https://git-scm.com/docs/git-worktree",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Subagents (Claude Code documentation)",
+      "url": "https://code.claude.com/docs/en/sub-agents",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Short-Lived Feature Branches (Trunk Based Development)",
+      "url": "https://trunkbaseddevelopment.com/short-lived-feature-branches/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

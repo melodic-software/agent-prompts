@@ -1,0 +1,44 @@
+{
+  "term": "Story by credit",
+  "aka": ["story by", "story credit"],
+  "meaning": "The line in a movie's opening or closing names that honors who came up with the plot and characters, separate from whoever wrote the actual scenes and spoken lines.",
+  "definition": "WGA writing credit for a film's underlying story, distinct from the screenplay credit.",
+  "phrases": [
+    "movie names one person for the plot and another for the screenplay, why",
+    "I invented the plot but somebody else wrote the script, how am I named",
+    "George Lucas named for the idea but not the script of Raiders",
+    "my friend made up the characters and events, i typed the screenplay, what goes in the titles",
+    "the dark knight lists david goyer for the plot but not for the screenplay",
+    "at the end of the film there is one name for inventing it and another for writing it",
+    "plot inventor named in film titles",
+    "songs name composer and lyricist separately, how do movies name the person with the idea"
+  ],
+  "examples": [
+    {
+      "work": "Raiders of the Lost Ark",
+      "kind": "film",
+      "year": 1981,
+      "how": "Story by George Lucas and Philip Kaufman, screenplay by Lawrence Kasdan"
+    },
+    {
+      "work": "The Empire Strikes Back",
+      "kind": "film",
+      "year": 1980,
+      "how": "Story by George Lucas, screenplay by Leigh Brackett and Lawrence Kasdan"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Screen Credits Manual - Writers Guild of America West",
+      "url": "https://www.wga.org/contracts/credits/manuals/screen-credits-manual",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WGA screenwriting credit system",
+      "url": "https://en.wikipedia.org/wiki/WGA_screenwriting_credit_system",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "LeakSanitizer",
+  "aka": ["LSan"],
+  "meaning": "A checker built into a test run that lists, when the program ends, every piece of memory it took, never gave back and can no longer reach.",
+  "definition": "Runtime memory leak detector for C and C++, usable standalone or with AddressSanitizer, reporting allocation sites.",
+  "phrases": [
+    "program keeps taking memory and never returns it, which line is responsible",
+    "want a list of memory never freed when my C++ tests end",
+    "build server fails my tests because some allocated memory was never released",
+    "i want my c++ test to fail if i forgot a free somewhere",
+    "red block at the end: direct leak of 40 bytes in 1 object allocated from",
+    "program finishes, and then a list of forgotten mallocs with line numbers appears",
+    "report unfreed memory at program exit",
+    "hotel desk checks at closing which keys were never handed back, but for memory"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "LeakSanitizer, Clang documentation",
+      "url": "https://clang.llvm.org/docs/LeakSanitizer.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fuzzing",
+      "url": "https://en.wikipedia.org/wiki/Fuzzing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

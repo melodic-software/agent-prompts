@@ -1,0 +1,31 @@
+{
+  "term": "Effective connection type",
+  "aka": ["ECT"],
+  "meaning": "The browser rates the visitor's internet by how it currently performs, as like 2G, 3G or 4G, even when they are on Wi-Fi.",
+  "definition": "Browser's rating of measured connection quality as slow-2g, 2g, 3g or 4g, from round-trip time and throughput.",
+  "phrases": [
+    "Hotel Wi-Fi is as slow as an old phone network",
+    "Detect whether a visitor's internet is currently slow",
+    "Why does my wired computer report \"4g\" to websites",
+    "knowing it's wifi doesn't help, how fast is the line right now",
+    "facebook gave its staff 2g tuesdays, can my site notice lines that slow",
+    "i ask the browser about my network and it answers 3g, but i'm on cable",
+    "browser estimates network as 2g 3g",
+    "sign says highway but it drives like a dirt road, for internet lines"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Adaptive loading: improving web performance on slow devices - web.dev",
+      "url": "https://web.dev/articles/adaptive-loading-cds-2019",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Effective connection type - MDN Glossary",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Effective_connection_type",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

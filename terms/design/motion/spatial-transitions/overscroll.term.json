@@ -1,0 +1,31 @@
+{
+  "term": "Overscroll",
+  "aka": [],
+  "meaning": "I have reached the end of a page or list and keep pulling in the same direction, although there is nothing more to show.",
+  "definition": "Scrolling past a content boundary, and the effect shown there.",
+  "phrases": [
+    "what happens when I keep pulling at the top of a page",
+    "empty gap or glow shows after the last line of a list",
+    "decide what users see when they drag beyond the end",
+    "my website shows ugly white space when people tug past the top",
+    "older android phones lit up blue at the edge when the list was finished",
+    "i am at the bottom already but my finger still pushes up",
+    "scrolling past the end of page",
+    "scroll of parchment, read to the last line, and i still tug at it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Overscroll Behavior Module Level 1",
+      "url": "https://www.w3.org/TR/css-overscroll-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "overscroll-behavior",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/overscroll-behavior",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

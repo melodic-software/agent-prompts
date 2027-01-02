@@ -1,0 +1,43 @@
+{
+  "term": "Job story",
+  "aka": [],
+  "meaning": "A one-sentence need built around the moment it arises: \"when this happens, I want to do that, so I can get this result\", without naming a type of person.",
+  "definition": "Need statement in the form situation, motivation and expected outcome, replacing the user role with context.",
+  "phrases": [
+    "when ... I want to ... so I can ... sentence format",
+    "describe a need by the situation instead of by user type",
+    "alternative to as a user I want when personas feel made up",
+    "our made-up customer characters don't help, i want to write needs without them",
+    "intercom stopped writing as a user and begins with the moment instead",
+    "i begin the sentence with what just happened, like when my train is late",
+    "need sentence starting with situation",
+    "when guests are in a hurry, i want to split the bill, so they can leave"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Craft Job Statements",
+      "url": "https://trailhead.salesforce.com/content/learn/modules/jobs-to-be-done-framework-for-designers/craft-job-statements",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Luca keuk dalp brin 18 refsq",
+      "url": "https://webspace.science.uu.nl/~dalpi001/papers/luca-keuk-dalp-brin-18-refsq.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Designing features using Job Stories - Intercom blog",
+      "url": "https://www.intercom.com/blog/using-job-stories-design-features-ui-ux/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "> ## Content Index",
+      "url": "https://www.producttalk.org/product-requirements.md",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

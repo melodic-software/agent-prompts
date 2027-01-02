@@ -1,0 +1,49 @@
+{
+  "term": "Software testing",
+  "aka": ["testing"],
+  "meaning": "Trying out a program on purpose, in many ways, to find what is broken before the customers do.",
+  "definition": "Evaluation of software to find defects and check that it meets its requirements.",
+  "phrases": [
+    "how do I check that my app works before I release it",
+    "people or scripts that try every button to find what is broken",
+    "new version broke old features and nobody noticed beforehand",
+    "we found out from angry customers that checkout was broken",
+    "early access games where players report glitches before the full launch",
+    "a screen of green ticks and red crosses after clicking run",
+    "find bugs before release quality check",
+    "my job is like a food taster but for apps"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "SWE-066 - Perform Testing - SW Engineering Handbook Ver D - Global Site",
+      "url": "https://swehb.nasa.gov/spaces/SWEHBVD/pages/102695449/SWE-066+-+Perform+Testing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Automated Video Game Testing Using Synthetic and Human-Like Agents",
+      "url": "https://arxiv.org/pdf/1906.00317",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reading 3: Testing",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/03-testing/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "6 Steps To Build A DevOps Pipeline And How DevOps Is Changing In 2025 | Octopus",
+      "url": "https://octopus.com/devops/ci-cd/devops-pipeline/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

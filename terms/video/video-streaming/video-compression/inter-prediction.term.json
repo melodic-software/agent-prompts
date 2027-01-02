@@ -1,0 +1,44 @@
+{
+  "term": "Inter prediction",
+  "aka": ["Inter-frame prediction"],
+  "meaning": "Video gets much smaller because a picture is guessed from the ones before or after it: shifted patches are copied, and only what differs is stored.",
+  "definition": "Prediction of blocks from previously coded reference frames, storing motion and residual.",
+  "phrases": [
+    "why is a clip of a still room so much smaller than confetti",
+    "save space by reusing parts of the previous picture",
+    "sports broadcast turns to mush when everything moves at once",
+    "my talking head video wastes space by storing the same wall again and again",
+    "the tom scott video about snow ruining youtube quality, which trick breaks there",
+    "only the moving person is saved again, the wall behind is just taken over",
+    "guess picture from earlier, later ones",
+    "like a comic artist who traces the last panel and only redraws the arm"
+  ],
+  "examples": [
+    {
+      "work": "H.264/AVC",
+      "kind": "standard",
+      "year": 2003,
+      "how": "Predicts blocks of various sizes from several earlier or later frames."
+    },
+    {
+      "work": "H.261",
+      "kind": "standard",
+      "year": 1988,
+      "how": "Early video call standard that predicts pictures from the previous one."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 6184: RTP Payload Format for H.264 Video",
+      "url": "https://www.rfc-editor.org/rfc/rfc6184",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Inter-frame prediction",
+      "url": "https://en.wikipedia.org/wiki/Inter-frame_prediction",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

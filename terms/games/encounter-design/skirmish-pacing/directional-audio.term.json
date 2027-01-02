@@ -1,0 +1,52 @@
+{
+  "term": "Directional audio",
+  "aka": ["3D positional audio"],
+  "meaning": "You can tell with your eyes closed where a noise in a game comes from, such as footsteps behind you on the left.",
+  "definition": "Game audio that conveys the direction, and often distance, of a sound source to the player.",
+  "phrases": [
+    "hear which side the enemy footsteps come from",
+    "game sounds all seem to come from the middle, I want them placed",
+    "find opponents by ear in a competitive shooter",
+    "i keep getting shot because the game doesn't tell me which side the steps are on",
+    "counter-strike, i hear whether they run left or right of me",
+    "eyes shut, and i still turn my mouse right at the monster",
+    "hear which side noise is on",
+    "blind player wants to find the door in the game by ear",
+    "3D sound",
+    "positional audio"
+  ],
+  "examples": [
+    {
+      "work": "Thief: The Dark Project",
+      "kind": "game",
+      "year": 1998,
+      "how": "The thief listens to guards to know where they are."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Second Channel - Accessible Games",
+      "url": "https://accessible.games/accessible-player-experiences/access-patterns/second_channel/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is Spatial Audio? How It Works and Why It Matters",
+      "url": "https://unity.com/glossary/spatial-audio",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Positional audio",
+      "url": "https://en.wikipedia.org/wiki/Positional_audio",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Oculus Rift User Guide - Official TF2 Wiki | Official Team Fortress Wiki",
+      "url": "https://wiki.teamfortress.com/wiki/Oculus_Rift_User_Guide",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

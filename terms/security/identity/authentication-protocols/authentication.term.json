@@ -1,0 +1,31 @@
+{
+  "term": "Authentication",
+  "aka": ["AuthN"],
+  "meaning": "Before letting me in, the system wants proof that I really am who I say I am, for example a password or fingerprint.",
+  "definition": "Verification of a claimed identity of a user, device or program.",
+  "phrases": [
+    "how does a website check that I am really me",
+    "make visitors prove who they are before they get in",
+    "cash machine asks for my card and PIN",
+    "anyone can type my name, how does the site know it isn't someone else",
+    "face id on my iphone, checking it is me before it opens",
+    "it wants my thumb, then a code from my phone, then i'm in",
+    "prove it is really you",
+    "border guard: compare the face with the passport, but on a computer"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Protection of Information in Computer Systems",
+      "url": "https://web.mit.edu/Saltzer/www/publications/protection/Basic.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Authentication",
+      "url": "https://en.wikipedia.org/wiki/Authentication",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

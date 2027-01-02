@@ -1,0 +1,37 @@
+{
+  "term": "Feature branch",
+  "aka": ["topic branch"],
+  "meaning": "A separate line of work made just for one new thing, joined to the main code when done.",
+  "definition": "Branch dedicated to developing one feature or change before merging it back.",
+  "phrases": [
+    "Each new thing gets its own separate line of code",
+    "work on login screen without disturbing everyone else",
+    "naming like feature/dark-mode in Git",
+    "How should my team keep unfinished work apart?",
+    "one isolated line per task then combine",
+    "Agent should not commit straight to main",
+    "side copy for building a single addition",
+    "workflow with separate lines merged after review"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Branches and baselines, Chromatic",
+      "url": "https://www.chromatic.com/docs/branching-and-baselines/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Short-Lived Feature Branches (Trunk Based Development)",
+      "url": "https://trunkbaseddevelopment.com/short-lived-feature-branches/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Continuous Integration, Martin Fowler",
+      "url": "https://martinfowler.com/articles/continuousIntegration.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

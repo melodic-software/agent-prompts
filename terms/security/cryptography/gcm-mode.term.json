@@ -1,0 +1,49 @@
+{
+  "term": "GCM mode",
+  "aka": ["GCM", "Galois/Counter Mode"],
+  "meaning": "A way of using a block scrambler that both hides data and shows if anyone altered it.",
+  "definition": "Block cipher mode of operation providing AEAD through counter-mode encryption and Galois-field authentication.",
+  "phrases": [
+    "encrypt and notice tampering with the usual standard cipher",
+    "what does the ending of AES-256 something mean in TLS",
+    "Galois counter thing, what is it",
+    "modern replacement for chaining blocks without integrity",
+    "encryption that returns a tag to check",
+    "never reuse the starting number or everything breaks, which method",
+    "parallel encryption with built-in integrity check",
+    "recommended way to use AES in web crypto"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 5116: An Interface and Algorithms for Authenticated Encryption",
+      "url": "https://www.rfc-editor.org/rfc/rfc5116",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Why Constant-Time Crypto?",
+      "url": "https://www.bearssl.org/constanttime.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Envelope encryption, Google Cloud KMS",
+      "url": "https://cloud.google.com/kms/docs/envelope-encryption",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Galois/Counter Mode",
+      "url": "https://en.wikipedia.org/wiki/Galois/Counter_Mode",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Secrets Management Cheat Sheet (OWASP)",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

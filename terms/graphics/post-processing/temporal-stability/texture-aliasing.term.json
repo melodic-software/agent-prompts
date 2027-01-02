@@ -1,0 +1,37 @@
+{
+  "term": "Texture aliasing",
+  "aka": [],
+  "meaning": "Fine patterns on distant surfaces, such as floor tiles or bricks, turn into shimmering noise or false wavy stripes when you move.",
+  "definition": "Aliasing from texture detail finer than the pixel sampling rate, causing moiré and shimmer.",
+  "phrases": [
+    "distant floor tiles shimmer when I walk",
+    "brick wall far away shows strange wavy stripes",
+    "calm the crawling pattern on a long road surface",
+    "parquet floor sparkles like glitter when my camera flies over it",
+    "playstation 1 floors that crawl and sparkle in the distance",
+    "roof tiles far away dance and form odd rings when i walk",
+    "distant surface pattern glitters when moving",
+    "fine checks of my woven cloth turn into big wobbly waves from afar"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Texture Sampling and Antialiasing, Physically Based Rendering",
+      "url": "https://www.pbr-book.org/4ed/Textures_and_Materials/Texture_Sampling_and_Antialiasing",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems: Graphics Pipeline Performance",
+      "url": "https://developer.nvidia.com/gpugems/gpugems/part-v-performance-and-practicalities/chapter-28-graphics-pipeline-performance",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GodotOceanWaves (open source project)",
+      "url": "https://github.com/2Retr0/GodotOceanWaves",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

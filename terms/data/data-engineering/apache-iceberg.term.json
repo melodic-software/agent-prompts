@@ -1,0 +1,49 @@
+{
+  "term": "Apache Iceberg",
+  "aka": ["Iceberg"],
+  "meaning": "A way to treat a huge pile of data files as one reliable table that several different query tools can share safely.",
+  "definition": "Open table format that tracks data files through metadata snapshots for transactional, multi-engine access.",
+  "phrases": [
+    "Let several query engines share one table of files safely",
+    "Change how data is partitioned without rewriting it all",
+    "Roll a huge table back to an earlier snapshot",
+    "The open table layer that started at Netflix",
+    "avoid vendor lock-in for analytics tables in cloud storage",
+    "Listing thousands of files makes queries slow to start",
+    "Is it the one with data hidden under the surface?",
+    "Add a column to a giant file-based table without rebuilding"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "BigQuery: Data retention with time travel and fail-safe",
+      "url": "https://cloud.google.com/bigquery/docs/time-travel",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Apache Iceberg: Table Spec",
+      "url": "https://iceberg.apache.org/spec/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Snowflake: Understanding & using Time Travel",
+      "url": "https://docs.snowflake.com/en/user-guide/data-time-travel",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Databricks: Data skipping for Delta Lake",
+      "url": "https://docs.databricks.com/aws/en/delta/data-skipping",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Lakehouse: A New Generation of Open Platforms",
+      "url": "https://www.cidrdb.org/cidr2021/papers/cidr2021_paper17.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

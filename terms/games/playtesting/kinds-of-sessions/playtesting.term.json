@@ -1,0 +1,40 @@
+{
+  "term": "Playtesting",
+  "aka": ["Playtest"],
+  "meaning": "Letting people try an unfinished game and watching them, to learn whether it is understandable, fair and enjoyable before it is released.",
+  "definition": "Testing a game in development with players to find design flaws and gather feedback.",
+  "phrases": [
+    "find out whether our unfinished game is any good before we sell it",
+    "we think our game is clear, but is it for other people",
+    "friends tried my homemade card game and I watched where they got stuck",
+    "i've worked on my game for two years and can't see its flaws anymore",
+    "our class built a board game and the other class had to try it",
+    "my friends play my game and i sit there and write down where they frown",
+    "try unfinished game with real people",
+    "like a dress rehearsal with an audience, but for a game",
+    "playtest session",
+    "session"
+  ],
+  "examples": [
+    {
+      "work": "Portal",
+      "kind": "game",
+      "year": 2007,
+      "how": "Valve refined its puzzles by watching people play."
+    }
+  ],
+  "sources": [
+    {
+      "title": "How to playtest your video game: A beginner’s guide",
+      "url": "https://unity.com/blog/how-to-playtest-your-first-video-game",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Playtesting",
+      "url": "https://en.wikipedia.org/wiki/Playtesting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

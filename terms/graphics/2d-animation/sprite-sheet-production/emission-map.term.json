@@ -1,0 +1,37 @@
+{
+  "term": "Emission map",
+  "aka": ["emissive map"],
+  "meaning": "A picture wrapped around a model that marks which spots shine by themselves in the dark, such as windows, buttons or eyes, and in which color.",
+  "definition": "Texture defining which surface areas emit light, and in what color.",
+  "phrases": [
+    "only the buttons and screen of my model should light up",
+    "image that says which pixels stay bright when lights are off",
+    "city game where building windows light up at night",
+    "the whole dashboard is one object and only the dials may light up",
+    "tron style suit from one picture, all black but thin lines shine blue",
+    "one of the files is nearly all black with just the headlights painted in",
+    "image for lit up car dials",
+    "where do i color in so my robot's eyes shine but his tummy does not"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Unity Manual: Emission",
+      "url": "https://docs.unity3d.com/Manual/StandardShaderMaterialParameterEmission.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Texture map",
+      "url": "https://en.wikipedia.org/wiki/Texture_map",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LearnOpenGL: Lighting maps",
+      "url": "https://learnopengl.com/Lighting/Lighting-maps",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

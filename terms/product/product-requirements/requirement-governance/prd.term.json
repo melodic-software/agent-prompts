@@ -1,0 +1,37 @@
+{
+  "term": "PRD",
+  "aka": ["product requirements document"],
+  "meaning": "The detailed document a product manager writes before building starts, telling everyone what will be made, for whom, why, and what it has to do.",
+  "definition": "Document specifying a product's purpose, users, features and constraints, leaving implementation to engineering.",
+  "phrases": [
+    "document that tells engineers and designers what to build and why",
+    "template for describing a new product before development starts",
+    "product manager's long doc with goals, users, features and release plan",
+    "engineers keep asking me what exactly we're making and for whom",
+    "product manager interview, they want me to write up a new spotify feature in full",
+    "i write down the problem, the users, the features and everything it must do",
+    "full product description before development",
+    "an architect gets a long brief for a house, who writes that for an app"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "AI for Product Managers: Top Tools + Practical Tips | Figma",
+      "url": "https://www.figma.com/resource-library/ai-for-product-managers/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Product requirements document",
+      "url": "https://en.wikipedia.org/wiki/Product_requirements_document",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to Write a PRD: 9 Steps to Effective Requirements",
+      "url": "https://www.jamasoftware.com/requirements-management-guide/writing-requirements/how-to-write-an-effective-product-requirements-document/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

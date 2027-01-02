@@ -1,0 +1,31 @@
+{
+  "term": "Amplitude modulation",
+  "aka": ["AM"],
+  "meaning": "Making one tone louder and quieter following the shape of another, slowly for a wobble or quickly for new, rough tones.",
+  "definition": "Modulation in which a signal varies the amplitude of a carrier.",
+  "phrases": [
+    "make a tone pulse louder and softer automatically",
+    "one signal controls how strong another one is",
+    "rough metallic tones appear when volume wobbles very fast",
+    "i want a trembling effect that gets faster until it sounds like a robot",
+    "like old medium wave radio with its crackly talk stations",
+    "the volume wobbles and then strange extra pitches show up",
+    "carrier loudness controlled by another signal",
+    "child: making the sound go big small big small really fast"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Mic Dictionary – need an audio definition? Find it here",
+      "url": "https://www.dpamicrophones.com/dictionary/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Synthesis Chapter Four: Audio-rate AM and RM",
+      "url": "https://cmtext.com/synthesis/chapter4_am_rm.php",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

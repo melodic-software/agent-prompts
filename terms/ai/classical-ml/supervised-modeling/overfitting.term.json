@@ -1,0 +1,37 @@
+{
+  "term": "Overfitting",
+  "aka": ["Overtraining"],
+  "meaning": "The program is nearly perfect on the examples it practiced with but fails on new ones, as if it had learned the answers by heart.",
+  "definition": "Fitting noise in the training data, which degrades performance on new data.",
+  "phrases": [
+    "great results in training, terrible on new data",
+    "stop my program from memorizing the examples",
+    "my picture add-on copies the training pose into every image",
+    "my stock robot earns a fortune on old prices and loses everything on monday",
+    "google flu trends matched old flu seasons and then got the new ones badly wrong",
+    "one line in my chart keeps dropping while the other one turns back up",
+    "knows old examples, fails on fresh",
+    "my son memorized the answer sheet and is lost when the teacher changes the numbers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Machine Learning Testing: Survey, Landscapes and Horizons",
+      "url": "https://arxiv.org/pdf/1906.10742",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Overfitting",
+      "url": "https://en.wikipedia.org/wiki/Overfitting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deep Learning Tuning Playbook",
+      "url": "https://github.com/google-research/tuning_playbook",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

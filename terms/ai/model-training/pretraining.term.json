@@ -1,0 +1,43 @@
+{
+  "term": "Pretraining",
+  "aka": [],
+  "meaning": "The first and largest learning phase, where the AI reads enormous amounts of material to pick up general patterns.",
+  "definition": "Initial large-scale, usually self-supervised training that gives a model general knowledge before adaptation.",
+  "phrases": [
+    "the first huge training run on internet text",
+    "how does a model learn language at the start",
+    "expensive stage that takes months of GPUs",
+    "learning by guessing the next word billions of times",
+    "before any finetuning happens",
+    "where the model's general knowledge comes from",
+    "knowledge cutoff comes from which phase",
+    "bulk reading step for a new AI"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary - Hugging Face Transformers",
+      "url": "https://huggingface.co/docs/transformers/glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Hitchhiker’s Guide to Scaling Law Estimation",
+      "url": "https://arxiv.org/html/2410.11840v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Neural scaling law",
+      "url": "https://en.wikipedia.org/wiki/Neural_scaling_law",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What are vision language models (VLMs)?",
+      "url": "https://ibm.com/think/topics/vision-language-models",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

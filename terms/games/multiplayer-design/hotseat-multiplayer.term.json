@@ -1,0 +1,44 @@
+{
+  "term": "Hotseat multiplayer",
+  "aka": ["hotseat", "pass-and-play"],
+  "meaning": "Several people play on one computer, but never at once: you finish your turn, get up, and the next person sits down.",
+  "definition": "Local turn-based multiplayer on one device, passed between players after each turn.",
+  "phrases": [
+    "we only have one laptop and want to take turns",
+    "strategy game where we hand over the tablet after each turn",
+    "played Heroes with friends, swapping the chair every turn",
+    "long train ride, one laptop, two people who both want to play",
+    "Worms with the whole family, passing the keyboard after every shot",
+    "I do my move and then the screen says give it to player two",
+    "one computer, several people, alternating turns",
+    "nobody peeks, I'm not finished, then it's grandma's go on the same tablet"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Battle for Wesnoth Manual",
+      "url": "https://www.wesnoth.org/manual/stable/manual.en.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deterministic and Synchronous Computation Between Client and Server in Mobile Games",
+      "url": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/783d7d7c-8168-451b-a7e9-8de5a67db5a4/content",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game Design Patterns in Digital Card Games: A browser engine to an abstract card game model",
+      "url": "https://repositum.tuwien.at/bitstream/20.500.12708/2993/2/Steinboeck%20Matthias%20-%202017%20-%20Game%20design%20patterns%20in%20digital%20card%20games%20a...pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hotseat multiplayer",
+      "url": "https://en.wikipedia.org/wiki/Hotseat_multiplayer",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

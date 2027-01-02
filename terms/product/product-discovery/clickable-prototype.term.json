@@ -1,0 +1,37 @@
+{
+  "term": "Clickable prototype",
+  "aka": ["interactive prototype"],
+  "meaning": "A fake version of an app where buttons lead to other screens, so people can try it before anything is built.",
+  "definition": "Prototype of linked screens that responds to clicks or taps without real functionality behind it.",
+  "phrases": [
+    "fake app I can tap through before coding it",
+    "screens linked together so the buttons seem to work",
+    "demo for investors that looks real but does nothing",
+    "make my Figma pictures respond when pressed",
+    "let people try the design before developers build it",
+    "pretend website where you can move between pages",
+    "mockup but you can actually push things",
+    "testing the flow of an app without programming"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Best Practices for UI Design + How to Use Them | Figma",
+      "url": "https://www.figma.com/resource-library/ui-design-principles/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Clickable Prototypes: Test Flows Before You Code | The Real Startup Book",
+      "url": "https://kromatic.com/real-startup-book/4-evaluative-product-experiments/product-prototyping/clickable-prototype/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "UX Prototypes: Low Fidelity vs. High Fidelity (Nielsen Norman Group)",
+      "url": "https://www.nngroup.com/articles/ux-prototype-hi-lo-fidelity/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

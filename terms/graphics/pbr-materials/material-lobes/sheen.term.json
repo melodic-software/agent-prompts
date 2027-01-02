@@ -1,0 +1,37 @@
+{
+  "term": "Sheen",
+  "aka": ["cloth sheen", "fuzz", "sheen lobe"],
+  "meaning": "The soft, pale glow along the edges of velvet or felt, where tiny upright fibers catch the light.",
+  "definition": "Material layer adding a soft grazing-angle reflection that imitates fine fibers on cloth.",
+  "phrases": [
+    "velvet curtain should brighten softly toward its edges",
+    "my dark cloth looks like rubber, the fibers don't catch light",
+    "peach skin has a faint pale halo of tiny hairs",
+    "my felt hat looks like painted clay, its border should be lighter and fuzzy",
+    "green cloth of a poker table, paler where i look along it",
+    "i stroked the velvet cushion and the rim shone silvery, the middle stayed dark",
+    "fuzzy fabric whitish outline",
+    "corduroy and velvet catch light sideways, how does a tailor fake that in 3d"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Khronos: KHR_materials_sheen",
+      "url": "https://github.com/KhronosGroup/glTF/blob/main/extensions/2.0/Khronos/KHR_materials_sheen/README.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MtlXStandardSurface",
+      "url": "https://learn.foundry.com/nuke/17.1/content/reference_guide/3dnew_nodes/mtlxstandardsurface.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OpenPBR Surface specification",
+      "url": "https://academysoftwarefoundation.github.io/OpenPBR/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

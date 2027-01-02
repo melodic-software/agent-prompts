@@ -1,0 +1,31 @@
+{
+  "term": "Non-repeatable read",
+  "aka": ["fuzzy read"],
+  "meaning": "During one piece of work you look at the same record twice and get two different values, because someone else changed and saved it in between.",
+  "definition": "Anomaly in which a transaction rereads a row and finds it changed or deleted by a committed transaction.",
+  "phrases": [
+    "same row shows a different price the second time within one transaction",
+    "keep a value steady while my report reads it several times",
+    "balance changed between my check and my calculation",
+    "invoice shows two vat rates because someone edited the rate while it was being calculated",
+    "flight price jumps between the search page and payment, same inside my transaction",
+    "ran select on id 7, then once more, no commit, and the number had changed",
+    "same row, two values, one transaction",
+    "the question on the blackboard was altered while i was still copying it down"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "A Critique of ANSI SQL Isolation Levels",
+      "url": "https://arxiv.org/pdf/cs/0701157",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Isolation (database systems)",
+      "url": "https://en.wikipedia.org/wiki/Isolation_(database_systems)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

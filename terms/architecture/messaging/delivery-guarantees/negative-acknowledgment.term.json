@@ -1,0 +1,37 @@
+{
+  "term": "Negative acknowledgment",
+  "aka": ["nack"],
+  "meaning": "The receiving program tells the go-between \"I could not handle this one\", so the message is handed out again, set aside or thrown away.",
+  "definition": "Consumer's signal to the broker that a message was not processed successfully.",
+  "phrases": [
+    "worker should give a job back when it cannot do it",
+    "tell the message server that this one failed, try it elsewhere",
+    "database is down, so my worker must refuse jobs for now",
+    "my code hit an error on this message, how do i hand it back properly",
+    "rabbitmq has basic.reject with requeue true, what does that tell the server",
+    "i answer no instead of ok and the same message shows up again",
+    "consumer rejects message back to broker",
+    "waiter carries the plate back to the kitchen and says i can't serve this"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Consumer Acknowledgements and Publisher Confirms (RabbitMQ)",
+      "url": "https://www.rabbitmq.com/docs/confirms",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Messaging - Apache Pulsar",
+      "url": "https://pulsar.apache.org/docs/concepts-messaging/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Exactly-once delivery (Google Cloud Pub/Sub)",
+      "url": "https://cloud.google.com/pubsub/docs/exactly-once-delivery",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

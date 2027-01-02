@@ -1,0 +1,31 @@
+{
+  "term": "Domain adaptation",
+  "aka": [],
+  "meaning": "An AI learned in one setting and does worse in another, so you adjust it to the new setting, often with few or no labeled examples from there.",
+  "definition": "Transfer learning that adapts a model from a source data distribution to a different target distribution.",
+  "phrases": [
+    "my AI works on studio photos but fails on phone pictures",
+    "make a general language AI cope with hospital notes",
+    "street sign recognition trained in sunny places struggles with snowy roads",
+    "scanner at the new hospital is another brand and our tumor detector gets confused",
+    "gta 5 street scenes taught a car camera, then it was fitted to real cities",
+    "great on my clean test photos, but pointed at the warehouse it guesses wrong",
+    "transfer model to different camera unlabeled",
+    "british nurse starts in texas, knows the job but must get used to the talk"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Domain-robust VQA with diverse datasets and methods but no target labels",
+      "url": "https://arxiv.org/pdf/2103.15974.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Domain adaptation",
+      "url": "https://en.wikipedia.org/wiki/Domain_adaptation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

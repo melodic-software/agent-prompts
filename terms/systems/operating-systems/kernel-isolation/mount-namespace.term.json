@@ -1,0 +1,38 @@
+{
+  "term": "Mount namespace",
+  "aka": ["mntns"],
+  "meaning": "Each group of programs sees its own arrangement of attached disks and folders, so attaching a drive in one group stays invisible to the others.",
+  "definition": "Linux namespace isolating the set of mounts that processes see.",
+  "phrases": [
+    "A disk I attached is visible in one terminal but not in another",
+    "Give a program its own private view of the attached drives",
+    "Inside a Docker container the folder tree looks completely different",
+    "try out a disk image without other users on the machine seeing it",
+    "systemd's privatetmp, how can two services both have a different /tmp",
+    "i attach a drive after unshare -m and the other window shows an empty folder",
+    "own attached drives per program",
+    "tenants in one linux house, each sees other rooms, i mean other disks and folders"
+  ],
+  "examples": [
+    {
+      "work": "Docker",
+      "kind": "software",
+      "year": null,
+      "how": "Every container gets its own view of the mounted file systems."
+    }
+  ],
+  "sources": [
+    {
+      "title": "mount_namespaces(7) - Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man7/mount_namespaces.7.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cgroups",
+      "url": "https://en.wikipedia.org/wiki/Cgroups",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

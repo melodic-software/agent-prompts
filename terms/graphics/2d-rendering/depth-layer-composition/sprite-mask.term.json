@@ -1,0 +1,25 @@
+{
+  "term": "Sprite mask",
+  "aka": ["sprite masking"],
+  "meaning": "An invisible cutout shape in a 2D game that lets other flat pictures show only inside it, or only outside it, like looking through a keyhole.",
+  "definition": "Invisible sprite shape that confines other sprites' visibility to inside or outside it.",
+  "phrases": [
+    "show my character only inside a round hole",
+    "hide the part of a picture that is outside a shape",
+    "monster should appear only through the portal opening in my 2D game",
+    "red liquid should only be visible within the round bottle on my health display",
+    "oval portraits on hearthstone minions, the picture is cut off by the frame",
+    "i put a circle on top and the cat is only visible where the circle is",
+    "show picture only within shape",
+    "cookie cutter for pictures, i only want to see what is in the cutter"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Sprite Masks - Unity Manual",
+      "url": "https://docs.unity3d.com/2022.3/Documentation/Manual/class-SpriteMask.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Time-series database",
+  "aka": ["TSDB"],
+  "meaning": "A data store made for measurements that arrive nonstop, each with its moment, such as temperatures or server load, and for charting them over days.",
+  "definition": "Database optimized for storing, compressing and querying timestamped data points.",
+  "phrases": [
+    "store a sensor reading every second for years and chart it",
+    "our normal database gets slow with millions of metrics per minute",
+    "what stores the data behind the Grafana charts at work",
+    "thermometers in our greenhouse send values every ten seconds, where do i put them all",
+    "what home assistant people install for long temperature history, influx something",
+    "i want to draw a line of cpu load for the last ninety days",
+    "store timestamped sensor measurements long term",
+    "nurse wants every pulse value from the monitor kept and looked up by the hour"
+  ],
+  "examples": [
+    {
+      "work": "InfluxDB",
+      "kind": "software",
+      "year": null,
+      "how": "Stores and queries timestamped measurements."
+    },
+    {
+      "work": "Prometheus",
+      "kind": "software",
+      "year": null,
+      "how": "Collects metrics from servers and stores them by time."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Azure Monitor metrics aggregation and display explained - Azure Monitor | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/azure-monitor/metrics/metrics-aggregation-explained",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Time series database",
+      "url": "https://en.wikipedia.org/wiki/Time_series_database",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

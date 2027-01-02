@@ -1,0 +1,31 @@
+{
+  "term": "Incident responder",
+  "aka": ["responder"],
+  "meaning": "Anyone who is currently helping to fix an emergency in a running system.",
+  "definition": "Person actively working on an incident.",
+  "phrases": [
+    "people working the outage right now",
+    "who is on the emergency call fixing things",
+    "role name for whoever investigates the breakage",
+    "list of folks pulled in to help",
+    "the engineer who picks up the problem",
+    "how many hands do we need on this crisis",
+    "person who reacts when the alarm fires",
+    "not the boss of the emergency, just a fixer"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Getting Started — Incident Response | PagerDuty Docs",
+      "url": "https://docs.pagerduty.com/ops-guides/incident-response-guide/getting-started",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Incident Response, The Site Reliability Workbook",
+      "url": "https://sre.google/workbook/incident-response/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

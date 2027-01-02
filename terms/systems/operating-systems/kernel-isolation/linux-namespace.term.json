@@ -1,0 +1,44 @@
+{
+  "term": "Linux namespace",
+  "aka": ["namespace", "kernel namespace"],
+  "meaning": "A group of programs gets its own private view of the machine, with its own process numbers, network or folders, as if it were alone there.",
+  "definition": "Kernel feature that gives a group of processes an isolated view of one kind of system resource.",
+  "phrases": [
+    "inside a container only its own few processes are visible",
+    "want programs to believe they have the machine to themselves",
+    "how do containers work without a complete virtual machine",
+    "run a build so it cannot see my other programs, network or folders, no vm",
+    "what docker is really made of besides cgroups",
+    "i ran unshare and the shell thought it was alone on the computer",
+    "own private view of system resources",
+    "truman show for linux programs, the town looks complete but it is staged"
+  ],
+  "examples": [
+    {
+      "work": "Docker",
+      "kind": "software",
+      "year": null,
+      "how": "Builds its containers on them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "namespaces(7), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man7/namespaces.7.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Distributed System ToolKit: Patterns for Composite Containers",
+      "url": "https://kubernetes.io/blog/2015/06/the-distributed-system-toolkit-patterns/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cgroups",
+      "url": "https://en.wikipedia.org/wiki/Cgroups",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

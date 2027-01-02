@@ -1,0 +1,31 @@
+{
+  "term": "Inverse-square law",
+  "aka": ["Inverse-square falloff"],
+  "meaning": "Move twice as far from a small lamp and only a quarter of its light reaches you; three times as far, only a ninth.",
+  "definition": "Law that irradiance from a point source falls in proportion to distance squared.",
+  "phrases": [
+    "face near the lamp is too bright while the background goes black",
+    "how much dimmer does a lamp get at double the distance",
+    "why does my camera flash not reach the back of the room",
+    "my virtual lamp lights the far wall as strongly as the near one, how should it fade",
+    "school test with a card and a flashlight, twice as far covers four squares",
+    "i take one step back from the candle and my page gets much darker than i expected",
+    "double distance quarter brightness rule",
+    "why do i freeze two steps further from the campfire when it was hot just now"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Physically Based Rendering in Filament",
+      "url": "https://google.github.io/filament/Filament.md.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Inverse-square law",
+      "url": "https://en.wikipedia.org/wiki/Inverse-square_law",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Polygonal modeling",
+  "aka": ["poly modeling", "polygon modeling"],
+  "meaning": "Building a 3D shape by pushing, pulling and adding its corner points, lines and flat faces one by one.",
+  "definition": "3D modeling by directly creating and editing the vertices, edges and faces of a polygon mesh.",
+  "phrases": [
+    "make a 3D model by moving points and faces",
+    "Blender edit mode where I drag corners and edges",
+    "start from a cube and pull out faces to build things",
+    "the usual way game models are built, not clay style",
+    "I want clean low detail geometry I can control exactly",
+    "beginner tutorial extruding a box into a house",
+    "is this different from pushing virtual clay",
+    "construct an object face by face"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What Is 3D Modeling? Techniques and Workflow",
+      "url": "https://unity.com/glossary/3d-modeling",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "3D computer graphics",
+      "url": "https://en.wikipedia.org/wiki/3D_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hard Surface Modeling in Blender: Workflow, Tips & Techniques",
+      "url": "https://garagefarm.net/blog/hard-surface-modeling-in-blender",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "term": "SLSA",
+  "aka": ["Supply-chain Levels for Software Artifacts"],
+  "meaning": "We want a recognized ladder of requirements that shows how well a program is protected against tampering on its way from source code to finished download.",
+  "definition": "Framework of graded levels for supply chain integrity, protecting software artifacts against tampering.",
+  "phrases": [
+    "industry checklist for proving our releases were not tampered with",
+    "how trustworthy is our build process compared with a common standard",
+    "a customer asks which grade our software factory reaches",
+    "we want to protect our releases better step by step, is there a ladder",
+    "google started it, now the open source security foundation runs these rules for tamper-safe releases",
+    "a table with requirements for source and build, and we tick what we already do",
+    "framework for tamper-safe software delivery",
+    "sounds like the dip you eat with chips, some rulebook for safe software making"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "SLSA: Supply-chain Levels for Software Artifacts",
+      "url": "https://slsa.dev/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Artifact attestations - GitHub Docs",
+      "url": "https://docs.github.com/en/actions/concepts/security/artifact-attestations",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SoK: A Defense-Oriented Evaluation of Software Supply Chain Security",
+      "url": "https://www.arxiv.org/pdf/2405.14993",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Supply Chain Security With GitHub Actions And Octopus | Octopus",
+      "url": "https://octopus.com/devops/security/supply-chain-security-with-github-actions-and-octopus-deploy/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OWASP: Component Analysis",
+      "url": "https://owasp.org/www-community/Component_Analysis",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

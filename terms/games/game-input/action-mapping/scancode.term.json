@@ -1,0 +1,31 @@
+{
+  "term": "Scancode",
+  "aka": ["physical keycode"],
+  "meaning": "A number that says which spot on the keyboard was pressed, whatever letter is printed there, so movement keys stay in the same place on a French keyboard.",
+  "definition": "Keyboard code identifying a key's physical position, independent of layout and printed legend.",
+  "phrases": [
+    "movement keys are scattered on a French keyboard in my game",
+    "bind by key position, not by the printed letter",
+    "what number does the keyboard send for each physical button",
+    "french friends can't walk in my game because w sits somewhere else",
+    "sdl gives me two numbers per key, which one is about the place, not the letter",
+    "i changed the language, pressed the same spot, and the number stayed the same",
+    "physical key place number, not letter",
+    "like a seat number in the theatre: it stays, whoever sits there, for keys"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Keyboard Input Overview - Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/inputdev/about-keyboard-input",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Scancode",
+      "url": "https://en.wikipedia.org/wiki/Scancode",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

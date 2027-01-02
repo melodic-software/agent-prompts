@@ -1,0 +1,37 @@
+{
+  "term": "Floating origin",
+  "aka": ["origin shifting", "origin rebasing", "world origin rebasing", "World origin shifting"],
+  "meaning": "Far from the map's starting point, everything starts to shake. The game should quietly move the whole world back so the player is always near the center.",
+  "definition": "Periodically shifting the world so the camera stays near the origin, preserving floating-point precision.",
+  "phrases": [
+    "my character starts to shake when I walk very far from the start",
+    "move the whole world back to the middle without the player noticing",
+    "spaceship model wobbles when I fly millions of meters away in my space game",
+    "in my flight simulator the cockpit trembles after a few hundred kilometers, shift the map instead",
+    "kerbal space program keeps the ship in the middle and moves space around it",
+    "at position 100000 my model's hands jitter, back at zero all is fine",
+    "reset player to zero, shift everything",
+    "like the futurama ship that stays put while its engines move the universe"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Floating Origin",
+      "url": "https://dotstrafficcity.readthedocs.io/en/latest/_sources/floatingOrigin.rst.txt",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Floating Origin",
+      "url": "https://docs.coherence.io/0.10/coherence-sdk-for-unity/floating-origin",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Floating origin",
+      "url": "https://en.wikipedia.org/wiki/Floating_origin",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

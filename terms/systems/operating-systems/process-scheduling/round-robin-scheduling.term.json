@@ -1,0 +1,38 @@
+{
+  "term": "Round-robin scheduling",
+  "aka": ["SCHED_RR", "Round robin"],
+  "meaning": "Waiting tasks take turns on the processor in a fixed circle: each gets an equally short slice of time, then goes to the back of the line.",
+  "definition": "Scheduling in which ready tasks take turns in a cycle, each for at most one time slice.",
+  "phrases": [
+    "every task gets the same short turn, then the next one",
+    "simplest fair way to share one processor among equal tasks",
+    "textbook exercise with time slices where tasks go to the back",
+    "four equal jobs on one core, none should wait for another to finish first",
+    "freertos gives tasks of the same priority one tick each in turn",
+    "i print letters from three threads and get a b c a b c",
+    "equal time slices in a circle",
+    "children on one swing, two minutes each, then back of the line, for programs"
+  ],
+  "examples": [
+    {
+      "work": "FreeRTOS",
+      "kind": "software",
+      "year": null,
+      "how": "By default, ready tasks of equal priority take turns."
+    }
+  ],
+  "sources": [
+    {
+      "title": "sched(7), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man7/sched.7.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Round-robin scheduling",
+      "url": "https://en.wikipedia.org/wiki/Round-robin_scheduling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

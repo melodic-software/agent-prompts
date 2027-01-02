@@ -1,0 +1,31 @@
+{
+  "term": "Interaction feature",
+  "aka": ["Feature cross", "Interaction term"],
+  "meaning": "Two columns mean little separately but a lot together, so I want to add a new column that multiplies or joins them, such as weekday with hour.",
+  "definition": "Feature combining two or more others, often by product, to capture their joint effect.",
+  "phrases": [
+    "rush hour only matters on weekdays, how can a simple model learn that",
+    "multiply two columns to make a new useful one",
+    "combine latitude and longitude so the model sees neighborhoods",
+    "sunscreen sells when it is hot and a holiday, neither alone, my formula misses that",
+    "the star between two variables in an r formula",
+    "i put width times length in a new column and the price guess gets better",
+    "product of two columns as input",
+    "milk is fine, lemon is fine, both together curdle, how do i tell my spreadsheet"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Categorical data: Feature crosses",
+      "url": "https://developers.google.com/machine-learning/crash-course/categorical-data/feature-crosses",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Interaction (statistics)",
+      "url": "https://en.wikipedia.org/wiki/Interaction_(statistics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

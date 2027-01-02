@@ -1,0 +1,31 @@
+{
+  "term": "Extract function",
+  "aka": ["Extract method"],
+  "meaning": "A few lines inside a long routine do one recognizable job; you move them into a separate routine with a telling name and call it there.",
+  "definition": "Refactoring that turns a code fragment into its own function, named for its intent.",
+  "phrases": [
+    "take a block of lines out and give it its own name",
+    "shorten a long routine without changing what it does",
+    "comment above ten lines in the invoice routine explains what they do",
+    "this method is 80 lines and i want the validation part on its own",
+    "ctrl alt m in intellij does this for the lines you select",
+    "i marked some lines and the editor asked me for a name",
+    "selected lines into new method",
+    "take the sauce out of the recipe and give it its own card"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Extract Function - Refactoring catalog",
+      "url": "https://refactoring.com/catalog/extractFunction.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Extract Method - Refactoring.Guru",
+      "url": "https://refactoring.guru/extract-method",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

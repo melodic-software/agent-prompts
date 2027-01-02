@@ -1,0 +1,45 @@
+{
+  "term": "Contract bidding",
+  "aka": ["bidding", "auction"],
+  "meaning": "Before the first card is played, players outdo each other with promises of how much they will win; the highest promise must then be kept.",
+  "definition": "Auction opening some trick-taking games, where the winning bid sets the contract and often trump.",
+  "phrases": [
+    "they say things like two hearts, three clubs before anyone plays",
+    "how do we decide who picks trumps and how many to win",
+    "James Bond promises all thirteen in a card match against a cheat",
+    "we always quarrel over who gets to choose trumps",
+    "before playing they call out numbers and suits in agatha christie's cards on the table",
+    "grandma says four spades, grandpa says five clubs, and no card has been played yet",
+    "promise most tricks, name trump",
+    "whoever promises the boss most gets the job, only it's a card evening"
+  ],
+  "examples": [
+    {
+      "work": "Contract bridge",
+      "kind": "game",
+      "year": 1925,
+      "how": "Partners bid for the number of tricks and the trump suit."
+    },
+    {
+      "work": "Skat",
+      "kind": "game",
+      "year": 1810,
+      "how": "The highest bidder plays alone against the other two."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Contract bridge",
+      "url": "https://en.wikipedia.org/wiki/Contract_bridge",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Card Games: Trick Taking Games",
+      "url": "https://www.pagat.com/class/trick.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

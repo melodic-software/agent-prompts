@@ -1,0 +1,41 @@
+{
+  "term": "Free camera",
+  "aka": ["freecam", "free-fly camera", "flycam"],
+  "meaning": "You detach the view from the character and fly it anywhere, even through walls, to inspect or film the world.",
+  "definition": "Camera detached from any character that the user flies freely through the scene.",
+  "phrases": [
+    "fly around the level without my character, even through walls",
+    "let testers leave the hero and inspect any corner",
+    "fly around the match as a viewer instead of watching one player",
+    "need to check the back of a building my hero can never reach",
+    "fortnite replays, where i can float the view anywhere over the island",
+    "i press a key and drift out of my body like a ghost",
+    "unattached flying view through walls",
+    "i want to be a little bird that can look at everything in the game",
+    "debug camera",
+    "free camera",
+    "photo mode"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Free Camera",
+      "url": "https://docs.unity3d.com/Packages/com.unity.render-pipelines.core@14.0/manual/Free-Camera.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Learning Team-Based Esport Games: Success Factors in Learning from Spectating",
+      "url": "https://etheses.whiterose.ac.uk/31146/1/LearningTeamBasedEsportGamesThesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Best Debug Tools For Game Capture — Derek Lieu Creative - Game Trailer Editor",
+      "url": "https://www.derek-lieu.com/blog/2018/5/1/the-best-debug-tools-for-game-trailer-capture",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

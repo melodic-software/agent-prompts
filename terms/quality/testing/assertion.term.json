@@ -1,0 +1,31 @@
+{
+  "term": "Assertion",
+  "aka": ["assert"],
+  "meaning": "A line that says what must be true at this point, and raises the alarm at once if it is not.",
+  "definition": "Statement in code or a test that a condition must hold, failing otherwise.",
+  "phrases": [
+    "line in a test that checks the result equals what I expected",
+    "make the program stop immediately when something impossible happens",
+    "my check ran but never compared the result with anything",
+    "bad values slip through and blow up much later, catch them early",
+    "like junit's assertEquals in my java class",
+    "the line says expect this to be five, and goes red otherwise",
+    "condition must be true else fail",
+    "a tripwire in code shouting that this should never happen"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Static Program Analysis, Møller and Schwartzbach",
+      "url": "https://cs.au.dk/~amoeller/spa/spa.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

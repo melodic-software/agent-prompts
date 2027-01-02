@@ -1,0 +1,31 @@
+{
+  "term": "Draw list",
+  "aka": ["display list"],
+  "meaning": "Instead of painting at once, the program first writes down all drawing instructions in sequence, and the graphics chip then works through them.",
+  "definition": "Recorded sequence of drawing commands that is executed later, typically in one batch.",
+  "phrases": [
+    "collect all drawing instructions first, then send them together",
+    "record what to paint once and replay it later",
+    "interface library that hands my game a pile of shapes to draw",
+    "several threads should note what to paint and then hand it over in one go",
+    "opengl let me record a teapot once and call it by number later",
+    "program says circle here, text there, but nothing shows until i hand over the pile",
+    "recorded painting steps for graphics chip",
+    "waiter writes all orders on one slip before the kitchen starts, same for the screen"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Inspect GPU rendering speed and overdraw",
+      "url": "https://developer.android.com/topic/performance/rendering/inspect-gpu-rendering",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Display list",
+      "url": "https://en.wikipedia.org/wiki/Display_list",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

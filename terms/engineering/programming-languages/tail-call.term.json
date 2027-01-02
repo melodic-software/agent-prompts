@@ -1,0 +1,31 @@
+{
+  "term": "Tail call",
+  "aka": [],
+  "meaning": "When the very last thing a function does is call another and pass its answer straight back.",
+  "definition": "Function call that is the last action of its caller, whose result is returned unchanged.",
+  "phrases": [
+    "my recursive function crashes with too deep error",
+    "what is special when the function call is the final step",
+    "rewrite recursion so it does not pile up",
+    "call at the very end of a function with nothing after",
+    "functional languages loop by calling themselves last, why",
+    "interview asks to make factorial not grow the stack",
+    "return the function call directly without adding anything",
+    "last step recursion thing, beginner"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "WebAssembly tail calls",
+      "url": "https://v8.dev/blog/wasm-tail-call",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tail call",
+      "url": "https://en.wikipedia.org/wiki/Tail_call",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

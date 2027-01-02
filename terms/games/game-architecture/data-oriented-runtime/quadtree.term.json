@@ -1,0 +1,31 @@
+{
+  "term": "Quadtree",
+  "aka": [],
+  "meaning": "A flat map is cut into four squares, and each crowded square into four smaller ones again, so nearby things are found quickly and empty areas stay whole.",
+  "definition": "Tree that recursively subdivides 2D space into four quadrants where needed.",
+  "phrases": [
+    "divide a 2D map into four parts again and again where it is crowded",
+    "find nearby objects on a flat map without checking all of them",
+    "grid with small squares in the city and huge ones over the sea",
+    "a thousand zombies seen from above, most in one corner, finding neighbors takes too long",
+    "bing maps splits each square into four when i zoom in",
+    "i draw a cross through the square, then another cross where all the dots are",
+    "2d square split in four repeatedly",
+    "fold the sheet in quarters, then fold again only the quarter with many ants"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Quadtree",
+      "url": "https://en.wikipedia.org/wiki/Quadtree",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Spatial Partition - Game Programming Patterns",
+      "url": "https://gameprogrammingpatterns.com/spatial-partition.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

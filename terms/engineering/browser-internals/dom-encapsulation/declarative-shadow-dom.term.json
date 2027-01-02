@@ -1,0 +1,37 @@
+{
+  "term": "Declarative Shadow DOM",
+  "aka": ["DSD", "Declarative shadow root"],
+  "meaning": "Writing a widget's sealed-off inner markup and styles directly in the HTML sent by the server, so it shows correctly before any script runs.",
+  "definition": "Shadow root defined in HTML by a template element with the shadowrootmode attribute.",
+  "phrases": [
+    "my web widget is unstyled until the javascript loads",
+    "send a widget's private markup from the server without any script",
+    "server rendered page flashes empty widgets before they fill in",
+    "people without javascript see an empty box where my widget should be",
+    "next.js sends finished html, i want that for sealed web components too",
+    "a template tag in my html keeps its styles inside, with no script at all",
+    "server side sealed component html",
+    "web widget delivered like a finished chair, not as parts with a manual"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Declarative Shadow DOM (web.dev)",
+      "url": "https://web.dev/articles/declarative-shadow-dom",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Shadow DOM",
+      "url": "https://en.wikipedia.org/wiki/Shadow_DOM",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DOMPurify",
+      "url": "https://github.com/cure53/DOMPurify",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

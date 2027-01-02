@@ -1,0 +1,37 @@
+{
+  "term": "Coefficient of restitution",
+  "aka": ["restitution", "bounciness"],
+  "meaning": "A number from zero to one for how much speed is left after a bounce: a rubber ball springs back, a sandbag just lands dead.",
+  "definition": "Ratio of relative speed after impact to speed before it, from 0 (no bounce) to 1 (elastic).",
+  "phrases": [
+    "make the rubber ball jump back but the stone stay down",
+    "heavy crate hops like a toy when it lands",
+    "setting for how high something comes back after hitting the floor",
+    "my basketball should come back to three quarters of its height, which value gives that",
+    "golf drivers may not spring more than 0.83, what is that figure",
+    "zero is a wet towel, one is a ball that never stops hopping",
+    "speed after versus before impact",
+    "court builder asking how lively a tennis ball comes off the ground, as a decimal"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "PhysX: Rigid Body Dynamics",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.4.1/docs/RigidBodyDynamics.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Coefficient of restitution",
+      "url": "https://en.wikipedia.org/wiki/Coefficient_of_restitution",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game Physics: Resolution - Contact Constraints",
+      "url": "https://allenchou.net/2013/12/game-physics-resolution-contact-constraints/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

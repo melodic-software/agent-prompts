@@ -1,0 +1,31 @@
+{
+  "term": "Load shedding",
+  "aka": [],
+  "meaning": "When more requests arrive than the server can handle, it turns some away at once so that it can still answer the others properly.",
+  "definition": "Deliberate rejection of excess requests during overload so accepted ones still succeed with low latency.",
+  "phrases": [
+    "turn some visitors away so the site does not collapse",
+    "too many requests at once, server gets slower until nobody is served",
+    "ticket sale starts and some people immediately see 'try again later'",
+    "better to say no to a few people than be slow for all of them",
+    "old twitter showed a whale and said too many tweets, please wait",
+    "page says server busy right away instead of spinning forever",
+    "reject excess requests when overloaded",
+    "power company cuts off a few districts so the entire grid does not go dark"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Using load shedding to avoid overload (Amazon Builders' Library)",
+      "url": "https://aws.amazon.com/builders-library/using-load-shedding-to-avoid-overload/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Addressing Cascading Failures (Google SRE Book)",
+      "url": "https://sre.google/sre-book/addressing-cascading-failures/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

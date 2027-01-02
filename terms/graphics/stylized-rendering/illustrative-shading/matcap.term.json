@@ -1,0 +1,37 @@
+{
+  "term": "MatCap",
+  "aka": ["material capture", "lit sphere shading"],
+  "meaning": "A 3D model takes its whole look, such as clay, chrome or wax, from one picture of a shaded ball, and the shine stays put when the model turns.",
+  "definition": "Image-based shading that samples a lit sphere texture by view-space normal.",
+  "phrases": [
+    "make a sculpt look like red wax or clay without setting up lamps",
+    "picture of a ball that gives a 3D model its material and lighting",
+    "highlights stay in the same place on screen when I rotate my sculpture",
+    "i just want my sculpture to look nice while i work, without placing lights",
+    "zbrush, that red wax look everything has at the start",
+    "i spin the head, but the white spot always stays top left",
+    "one sphere picture gives model look",
+    "i'm a potter, can my digital bowl look like glazed clay from just one picture"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Viewport Shading, Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/editors/3dview/display/shading.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Lit Sphere: A Model for Capturing NPR Shading from Art",
+      "url": "https://users.cs.northwestern.edu/~bgooch/PDFs/LitSphere.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Style Transfer Functions for Illustrative Volume Rendering",
+      "url": "https://www.cg.tuwien.ac.at/research/publications/2007/bruckner-2007-STF/bruckner-2007-STF-Paper.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

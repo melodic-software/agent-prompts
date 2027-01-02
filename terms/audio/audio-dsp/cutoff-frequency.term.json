@@ -1,0 +1,43 @@
+{
+  "term": "Cutoff frequency",
+  "aka": ["corner frequency", "cutoff"],
+  "meaning": "The pitch point on a tone control where sounds beyond it start to get quieter or removed.",
+  "definition": "Filter frequency marking the passband edge, conventionally where the response is 3 dB down.",
+  "phrases": [
+    "the knob that makes synth sound muffled or bright",
+    "where does the filter start removing high sounds",
+    "sweep that opens up a dull sound in dance music",
+    "set the pitch above which everything gets quieter",
+    "how to make music sound underwater by turning one value",
+    "the dividing point between kept and removed pitches",
+    "which number do I lower to hide the hiss",
+    "the main dial on a synthesizer for darkness of tone"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Live Instrument Reference — Ableton Reference Manual Version 12 | Ableton",
+      "url": "https://www.ableton.com/en/live-manual/12/live-instrument-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Audio effects — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/audio/audio_effects.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "6 Electroacoustics",
+      "url": "https://www.tonmeister.ca/main/textbook/intro_to_sound_recordingch7.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Electronic Music Production Glossary: The Killer List of Every Term You Need",
+      "url": "https://www.edmprod.com/electronic-music-production-glossary/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Working color space",
+  "aka": ["grading space", "timeline color space", "Working space"],
+  "meaning": "The one common set of color values into which all clips or pictures are converted while you edit, before the result goes to a screen or printer.",
+  "definition": "Color space in which images are edited, composited or graded, distinct from input and output spaces.",
+  "phrases": [
+    "the same color slider reacts differently on clips from two cameras",
+    "bring all footage into one common color setup before editing",
+    "project settings ask which color setup to edit in",
+    "mixed drone, phone and cinema clips, into what do i turn them all before grading",
+    "photoshop color settings, top box with rgb, cmyk, gray, spot, what do i choose",
+    "everything i import is translated first, then i edit, then it is translated again",
+    "common color setup during editing",
+    "a meeting where all speak english though nobody is english, for clips from many cameras"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rendering intent",
+      "url": "https://en.wikipedia.org/wiki/Rendering_intent",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

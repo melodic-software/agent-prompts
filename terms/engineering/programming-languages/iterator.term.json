@@ -1,0 +1,31 @@
+{
+  "term": "Iterator",
+  "aka": [],
+  "meaning": "A thing you can ask for the next item again and again until there are none left.",
+  "definition": "Object that yields the items of a collection or stream one at a time on demand.",
+  "phrases": [
+    "go through items one by one without loading them all",
+    "what does next() return in Python",
+    "loop over results that arrive page by page",
+    "make my own object work in a for loop",
+    "huge file, read one line at a time",
+    "error that it was already used up on second loop",
+    "something that remembers where you are in a list",
+    "for each behind the scenes, what is doing it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary - Python documentation",
+      "url": "https://docs.python.org/3/glossary.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reading 8: Mutability & Immutability",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/08-immutability/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

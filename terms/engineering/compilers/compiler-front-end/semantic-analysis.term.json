@@ -1,0 +1,31 @@
+{
+  "term": "Semantic analysis",
+  "aka": ["Context-sensitive analysis"],
+  "meaning": "Code is spelled and punctuated correctly but makes no sense, such as adding a number to a list or using an undeclared name. This step catches that.",
+  "definition": "Compiler front-end phase checking name binding, types and other context-sensitive language rules after parsing.",
+  "phrases": [
+    "which step notices that I used a variable I never declared",
+    "code has no typos in its grammar but still gets rejected for mismatched types",
+    "check that a program makes sense after reading its structure",
+    "my homemade language happily adds a word to a number, where do i reject that",
+    "like 'colorless green ideas sleep furiously', perfect grammar but nonsense, in a program",
+    "java says cannot find symbol although all my brackets and semicolons are right",
+    "compiler stage after parsing type errors",
+    "proofreader for code who looks at the sense and not at the commas"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Fortnite Glossary | Fortnite Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/fortnite/fortnite-glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Semantic analysis (compilers)",
+      "url": "https://en.wikipedia.org/wiki/Semantic_analysis_(compilers)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

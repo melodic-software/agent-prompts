@@ -1,0 +1,37 @@
+{
+  "term": "Cryptography",
+  "aka": [],
+  "meaning": "The science of keeping messages secret, noticing when they were altered, and proving who sent them.",
+  "definition": "Discipline protecting the confidentiality, integrity and authenticity of information with mathematical techniques.",
+  "phrases": [
+    "science of secret codes and digital signatures",
+    "what math makes online banking safe",
+    "how can I prove that a message was not changed on the way",
+    "i want to know nobody faked or read what my bank sent",
+    "the code breaking stuff from the imitation game film",
+    "padlock icon, long random keys and signatures i don't understand",
+    "study of secure secret communication",
+    "the spy maths, is it the one about graveyards"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "PCI SSC Glossary",
+      "url": "https://www.pcisecuritystandards.org/glossary/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Architecture strategies for encryption - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/security/encryption",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

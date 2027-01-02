@@ -1,0 +1,37 @@
+{
+  "term": "Stacking context",
+  "aka": [],
+  "meaning": "I give an element a huge front-to-back number, yet it stays behind another, because its parent forms a closed group that is ordered as a whole.",
+  "definition": "Group of elements ordered along the z-axis together and painted as one unit.",
+  "phrases": [
+    "z-index 9999 does not bring my menu to the front",
+    "keep the layers of one component from mixing with the rest of the page",
+    "pop-up of my website sits behind the header whatever number I give",
+    "since i added opacity to the card, its tooltip slides under the next card",
+    "like photoshop folders: a layer in the lower folder never passes the upper one, in css",
+    "i put a transform on the parent and now things overlap in a strange order",
+    "z-index only counts inside parent",
+    "top card of the bottom pile is still below the whole top pile, in html"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Masking Module Level 1, W3C",
+      "url": "https://www.w3.org/TR/css-masking-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS Borders and Box Decorations Module Level 4",
+      "url": "https://drafts.csswg.org/css-borders-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Stacking context",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_positioned_layout/Stacking_context",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

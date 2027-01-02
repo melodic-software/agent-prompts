@@ -1,0 +1,31 @@
+{
+  "term": "Spectre",
+  "aka": ["Spectre attack", "Spectre vulnerability"],
+  "meaning": "A famous processor flaw published in 2018: the chip guesses ahead, and even after it discards a wrong guess, tiny timing differences reveal other programs' secrets.",
+  "definition": "Family of speculative execution side-channel attacks that leak secrets through traces of mispredicted instructions.",
+  "phrases": [
+    "2018 chip flaw where guessing ahead leaks passwords",
+    "why did processor updates slow down my computer in 2018",
+    "can a web page read secrets from memory by measuring time",
+    "which processor flaw can never be fully patched because chips keep predicting the next step",
+    "same name as the villain group in james bond, but about processors",
+    "i saw a ghost logo holding a twig in an article about computer chips",
+    "chip predicts branch, leaks other memory",
+    "the waiter brings my usual before i order, so a spy learns what i eat"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Spectre (security vulnerability)",
+      "url": "https://en.wikipedia.org/wiki/Spectre_(security_vulnerability)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Meltdown and Spectre",
+      "url": "https://spectreattack.com/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

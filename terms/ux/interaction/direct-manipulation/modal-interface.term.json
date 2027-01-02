@@ -1,0 +1,44 @@
+{
+  "term": "Modal interface",
+  "aka": ["Modal interaction"],
+  "meaning": "The same key or click does something different depending on the state the program is in, so I sometimes type letters and trigger commands instead.",
+  "definition": "Interface with modes: states in which the same input produces different results.",
+  "phrases": [
+    "I typed text and the editor ran commands instead",
+    "why does the same key do different things at different times",
+    "drawing app where clicking depends on which tool is active",
+    "my users make errors because they forget which setting the program is in right now",
+    "vim gave me garbage until somebody told me to press i first",
+    "i hit d to write a word and a whole line vanished",
+    "same key, different effect per state",
+    "like a digger where one lever lifts or steers depending on another switch"
+  ],
+  "examples": [
+    {
+      "work": "The Humane Interface",
+      "kind": "book",
+      "year": 2000,
+      "how": "Jef Raskin explains how modes cause errors."
+    },
+    {
+      "work": "Vim",
+      "kind": "software",
+      "year": null,
+      "how": "Letter keys give commands or insert text, depending on the active mode."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mode (user interface)",
+      "url": "https://en.wikipedia.org/wiki/Mode_(user_interface)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Modes in User Interfaces: When They Help and When They Hurt Users (Nielsen Norman Group)",
+      "url": "https://www.nngroup.com/articles/modes/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

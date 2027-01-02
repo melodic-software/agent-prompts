@@ -1,0 +1,57 @@
+{
+  "term": "Physics puzzle",
+  "aka": ["Physics-based puzzle"],
+  "meaning": "You solve it by making things fall, roll, swing or topple the way they would in real life, and a slightly different push gives another result.",
+  "definition": "Puzzle solved by exploiting simulated physics, such as gravity, momentum and collision.",
+  "phrases": [
+    "game where I knock down towers by launching birds",
+    "I want puzzles based on weight, swinging and balance",
+    "cut the string at the right moment so the candy swings over",
+    "solving things by knocking, rolling and tipping them, not with codes or keys",
+    "half-life 2 where i pile bricks on one end of a plank to get up",
+    "same throw, but this time the stone bounced differently and the tower fell",
+    "gravity, rolling, toppling, solve the level",
+    "science teacher seeks a game where seesaws, weights and marbles open the way"
+  ],
+  "examples": [
+    {
+      "work": "Human: Fall Flat",
+      "kind": "game",
+      "year": 2016,
+      "how": "A wobbly figure pushes, pulls and climbs to reach each exit."
+    },
+    {
+      "work": "Cut the Rope",
+      "kind": "game",
+      "year": 2010,
+      "how": "Players cut ropes so that swinging candy reaches a small monster."
+    },
+    {
+      "work": "Angry Birds",
+      "kind": "game",
+      "year": 2009,
+      "how": "Birds are launched by slingshot to topple structures."
+    },
+    {
+      "work": "World of Goo",
+      "kind": "game",
+      "year": 2008,
+      "how": "Structures of goo balls sway and fall under their own weight."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Physically based animation",
+      "url": "https://en.wikipedia.org/wiki/Physically_based_animation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Saturday Paper - Guaranteed Candy",
+      "url": "https://www.gamedeveloper.com/design/the-saturday-paper-guaranteed-candy",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

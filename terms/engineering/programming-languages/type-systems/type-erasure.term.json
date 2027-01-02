@@ -1,0 +1,50 @@
+{
+  "term": "Type erasure",
+  "aka": ["Erasure"],
+  "meaning": "The code says what a list contains, but the running program no longer knows, because the compiler removed that information after checking it.",
+  "definition": "Compiler removal of type information after type checking, leaving none at run time.",
+  "phrases": [
+    "at run time Java cannot tell a list of texts from numbers",
+    "why can I not ask whether this is a list of strings",
+    "two methods clash although their list contents are declared differently",
+    "i need the element class inside my generic method but it is gone",
+    "gson needs that odd TypeToken trick because java forgot what my list holds",
+    "i typed instanceof List<String> and java refused it",
+    "java generics lost after compiling",
+    "labels are peeled off the jars once the inspector has looked at them"
+  ],
+  "examples": [
+    {
+      "work": "Java",
+      "kind": "software",
+      "year": null,
+      "how": "Generic type arguments are checked by the compiler and then removed."
+    },
+    {
+      "work": "TypeScript",
+      "kind": "software",
+      "year": null,
+      "how": "Type annotations disappear when the code becomes JavaScript."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Generics: in, out, where - Kotlin documentation",
+      "url": "https://kotlinlang.org/docs/generics.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Type Erasure - The Java Tutorials",
+      "url": "https://docs.oracle.com/javase/tutorial/java/generics/erasure.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Type erasure",
+      "url": "https://en.wikipedia.org/wiki/Type_erasure",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

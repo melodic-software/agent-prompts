@@ -1,0 +1,31 @@
+{
+  "term": "Guidance distillation",
+  "aka": ["CFG distillation"],
+  "meaning": "Training a picture generator to imitate its own strongly steered results in one go, so each step no longer needs computing twice, with and without the text.",
+  "definition": "Diffusion distillation that reproduces classifier-free guidance output in one forward pass per step.",
+  "phrases": [
+    "make the image model stop running twice for every step",
+    "why does this fast model ignore my negative prompt",
+    "halve the computing time of each step without weaker prompt following",
+    "it calculates everything twice, with my words and with none, can that be baked in",
+    "flux dev has a strength number but still needs only one pass, how come",
+    "with this model i leave the text strength at 1, and it is quick and still obeys",
+    "one pass per step, not two",
+    "apprentice cooks the chef's strongly seasoned soup right away, without making the bland one first"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Efficient Distillation of Classifier-Free Guidance using Adapters",
+      "url": "https://arxiv.org/abs/2503.07274",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The paradox of diffusion distillation",
+      "url": "https://sander.ai/2024/02/28/paradox.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

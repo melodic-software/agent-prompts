@@ -1,0 +1,37 @@
+{
+  "term": "Weak character",
+  "aka": ["weakly directional character"],
+  "meaning": "Digits and signs such as plus or the decimal point that have only a slight direction of their own, so their place among Arabic or Hebrew letters depends on neighbors.",
+  "definition": "Character with weak bidirectional type, such as a digit or currency sign, resolved according to context.",
+  "phrases": [
+    "phone number in a Hebrew sentence shows its groups in the wrong order",
+    "why do numbers still run left to right inside Arabic writing",
+    "minus sign jumps to the other side of the number in Arabic",
+    "the plus of our phone numbers lands at the end on the arabic contact page",
+    "in my arabic whatsapp chat 10-20 turns into 20-10",
+    "the dollar sign hops to the other side of the price when i add a hebrew word",
+    "plus minus digits in hebrew line",
+    "like shy kids, digits have a small wish where to walk but follow the letters around them"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "UTS #35: Unicode Locale Data Markup Language",
+      "url": "https://www.unicode.org/reports/tr35/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bidirectional text",
+      "url": "https://en.wikipedia.org/wiki/Bidirectional_text",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Bidirectional Isolate element",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/bdi",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

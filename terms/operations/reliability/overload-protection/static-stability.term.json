@@ -1,0 +1,31 @@
+{
+  "term": "Static stability",
+  "aka": [],
+  "meaning": "When something it relies on breaks, the system simply carries on as before, because everything it needs, including spare machines, was already in place.",
+  "definition": "Property of a design that keeps working during dependency failure without making any changes.",
+  "phrases": [
+    "keep running even if we cannot start new servers",
+    "enough spare machines already on, so nothing must change in an outage",
+    "cloud console was down but our running servers were fine",
+    "cloud provider could not launch more machines exactly when we needed them",
+    "amazon ec2 machines that are on keep going even while launching others is impossible",
+    "the controlling service is dead and my programs do not even notice",
+    "nothing to do when something fails",
+    "plane already has enough fuel on board for the detour, no refueling in the storm"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Static stability (AWS Fault Isolation Boundaries)",
+      "url": "https://docs.aws.amazon.com/whitepapers/latest/aws-fault-isolation-boundaries/static-stability.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Some risks of coordinating only sometimes - Marc's Blog",
+      "url": "https://brooker.co.za/blog/2019/05/01/emergent.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

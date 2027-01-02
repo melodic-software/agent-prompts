@@ -1,0 +1,31 @@
+{
+  "term": "Modifiability",
+  "aka": [],
+  "meaning": "How cheaply and safely can we alter the software? Requests keep coming, and each one should be quick without causing new faults elsewhere.",
+  "definition": "Maintainability subcharacteristic: degree to which software can be changed without introducing defects or degrading quality.",
+  "phrases": [
+    "each new request costs more than the last one",
+    "altering one feature keeps breaking others",
+    "design so that future requests are cheap to carry out",
+    "client asks for a small alteration and we quote four weeks, why so much",
+    "chapter in len bass's architecture book on what alterations cost and how to lower that",
+    "i only wanted to add one field and now three other screens act up",
+    "low cost per change request",
+    "a dress with wide seams so the tailor can let it out quickly, but it's code"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "ISO/IEC 25010",
+      "url": "https://en.wikipedia.org/wiki/ISO%2FIEC_25010",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "- 3.1 Making Design Decisions",
+      "url": "https://www.informit.com/articles/article.aspx?p=3197432&seqNum=5",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "UDP",
+  "aka": ["User Datagram Protocol"],
+  "meaning": "A way of sending small messages over the internet without greeting first, without confirmation and without repeating lost ones. Fast, but pieces can vanish or arrive in the wrong order.",
+  "definition": "Connectionless transport protocol that sends datagrams without guaranteed delivery, ordering or duplicate protection.",
+  "phrases": [
+    "send game positions quickly, a lost one does not matter",
+    "live voice should skip missing bits instead of waiting for them",
+    "send a message without opening a connection first",
+    "my sensor shouts its temperature every second, old values are worthless if lost",
+    "router asks tcp or the other one when i open 19132 for minecraft bedrock",
+    "i send ten numbers to my other pc, sometimes 7 is missing or comes before 6",
+    "connectionless fire and forget messages",
+    "throwing postcards over the fence without checking whether anyone picks them up"
+  ],
+  "examples": [
+    {
+      "work": "RFC 768",
+      "kind": "standard",
+      "year": 1980,
+      "how": "Defines the protocol in three pages."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 768: User Datagram Protocol",
+      "url": "https://www.rfc-editor.org/rfc/rfc768.txt",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "User Datagram Protocol",
+      "url": "https://en.wikipedia.org/wiki/User_Datagram_Protocol",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

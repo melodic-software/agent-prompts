@@ -1,0 +1,50 @@
+{
+  "term": "Regulatory compliance",
+  "aka": ["Compliance"],
+  "meaning": "The system has to follow the laws and official rules for its industry or country, and you must be able to show that it does.",
+  "definition": "Conformance to applicable laws, regulations and binding standards, demonstrable with evidence.",
+  "phrases": [
+    "what legal rules must our app follow before we sell it in Europe",
+    "need to prove to an inspector that we handle card data as required",
+    "hospital software was fined for breaking the law on patient records",
+    "our lawyer asks whether the app may store the birthdays of children at all",
+    "those cookie banners everywhere since the european privacy law",
+    "we have to tick off a long list from the ministry before the app may go out",
+    "follow laws, pass inspection, avoid fines",
+    "a food stall needs its papers from the health office, what does a program need"
+  ],
+  "examples": [
+    {
+      "work": "General Data Protection Regulation",
+      "kind": "standard",
+      "year": 2016,
+      "how": "European law that sets duties for systems handling personal data."
+    },
+    {
+      "work": "PCI DSS",
+      "kind": "standard",
+      "year": 2004,
+      "how": "Industry rules for organizations that handle payment card data."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Regulatory compliance",
+      "url": "https://en.wikipedia.org/wiki/Regulatory_compliance",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Policy as code: What happens when you layer policy enforcement onto the automation you already have",
+      "url": "https://www.redhat.com/en/blog/policy-code-what-happens-when-you-layer-policy-enforcement-automation-you-already-have",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is data observability?",
+      "url": "https://www.ibm.com/think/topics/data-observability",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

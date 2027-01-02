@@ -1,0 +1,38 @@
+{
+  "term": "Buddy allocation",
+  "aka": ["buddy memory allocation", "buddy allocator"],
+  "meaning": "Memory is halved again and again until a piece just fits the request; when both halves are free again, they snap back together.",
+  "definition": "Allocation scheme that splits power-of-two blocks in halves and coalesces free buddy pairs.",
+  "phrases": [
+    "split memory in halves until the piece fits",
+    "quickly find the matching half to merge with after freeing",
+    "how Linux hands out pages in groups of 1, 2, 4 or 8",
+    "requests get rounded up to 64, 128 or 256, now cut a big piece down to that",
+    "linux says page allocation failure order 3, what are these orders",
+    "1024 splits into two 512, one of them into two 256, then back again",
+    "power of two splitting and merging",
+    "like breaking a chocolate bar in half, then half again, until the bit is small enough"
+  ],
+  "examples": [
+    {
+      "work": "Linux kernel",
+      "kind": "software",
+      "year": null,
+      "how": "Hands out physical memory pages with this method."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Physical Page Allocation",
+      "url": "https://www.kernel.org/doc/gorman/html/understand/understand009.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Buddy memory allocation",
+      "url": "https://en.wikipedia.org/wiki/Buddy_memory_allocation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

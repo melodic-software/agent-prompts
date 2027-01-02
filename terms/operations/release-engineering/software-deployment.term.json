@@ -1,0 +1,43 @@
+{
+  "term": "Software deployment",
+  "aka": ["deployment"],
+  "meaning": "Putting a new version of a program onto the computers where it will actually run.",
+  "definition": "Process of installing and activating a software version in an environment where it runs.",
+  "phrases": [
+    "get my finished code onto the live server",
+    "site was down while they installed the new version",
+    "last step after building and testing an app",
+    "we need to get this update out to customers tonight",
+    "pressing publish on vercel so everyone gets the newest build",
+    "i pushed a button and the new code went live",
+    "install new release on production machines",
+    "restaurant owner asking when the new till program gets switched on"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Ensuring rollback safety during deployments",
+      "url": "https://aws.amazon.com/builders-library/ensuring-rollback-safety-during-deployments/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Release Engineering",
+      "url": "https://sre.google/sre-book/release-engineering/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tools For Continuous Delivery | Octopus",
+      "url": "https://octopus.com/devops/continuous-delivery/continuous-delivery-tools/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

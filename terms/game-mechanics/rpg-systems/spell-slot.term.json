@@ -1,0 +1,39 @@
+{
+  "term": "Spell slot",
+  "aka": [],
+  "meaning": "A wizard can cast only a fixed number of magic effects of each level, and every use crosses off one box until the group has rested.",
+  "definition": "Expendable unit of spellcasting at a given spell level, restored by resting.",
+  "phrases": [
+    "my wizard ran out of level three magic until we sleep",
+    "limit casters by number of uses per level instead of points",
+    "the little boxes for wizard magic in Dungeons & Dragons",
+    "how do i keep my wizard from using the big magic in every single fight",
+    "little blue squares in baldur's gate 3 that come back after a long rest",
+    "healed three people and now the button is grey until we make camp",
+    "limited casts per level until rest",
+    "my lunch card has ten stamps, does the sorcerer have one of those for his tricks"
+  ],
+  "examples": [
+    {
+      "work": "Dungeons & Dragons",
+      "kind": "game",
+      "year": 1974,
+      "how": "Casters have a limited number of spells per level each day."
+    }
+  ],
+  "sources": [
+    {
+      "title": "System Reference Document 5.2.1",
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Spell slot",
+      "url": "https://en.wikipedia.org/wiki/Spell_slot",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

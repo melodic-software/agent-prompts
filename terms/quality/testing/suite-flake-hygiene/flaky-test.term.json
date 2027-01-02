@@ -1,0 +1,34 @@
+{
+  "term": "Flaky test",
+  "aka": ["flaky", "test flakiness", "flake"],
+  "meaning": "An automatic check sometimes passes and sometimes fails although nobody changed the code, so people just press rerun and stop trusting it.",
+  "definition": "Test that passes and fails nondeterministically on unchanged code.",
+  "phrases": [
+    "check fails, I run it again without changes and it passes",
+    "make our automatic checks give the same result every time",
+    "build server is red at random and everyone just presses rerun",
+    "my merge is blocked again by a test that only fails on some days",
+    "github actions is red, i click re-run jobs and the same commit turns green",
+    "green, green, red, green, and i didn't touch anything",
+    "test randomly fails without changes",
+    "is it called flappy test, when it's like a loose contact in a lamp",
+    "flakiness",
+    "flake",
+    "flaky test"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Flaky test",
+      "url": "https://en.wikipedia.org/wiki/Flaky_test",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Flaky Tests at Google and How We Mitigate Them",
+      "url": "https://testing.googleblog.com/2016/05/flaky-tests-at-google-and-how-we.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Image processing",
+  "aka": ["digital image processing"],
+  "meaning": "Letting a computer change or examine pictures, for example to sharpen, clean up, resize or find edges.",
+  "definition": "Algorithmic transformation or analysis of digital images.",
+  "phrases": [
+    "use code to sharpen and clean up photos automatically",
+    "field that covers blur, noise removal and finding edges",
+    "how a phone improves a photo after I take it",
+    "i have hundreds of scanned pages and want a program to straighten and clean them",
+    "what opencv is used for, working on photos with code",
+    "my script reads a photo, turns it grey and outlines the shapes",
+    "computer editing and analysing pictures",
+    "teaching the computer to fiddle with photos and find stuff in them"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Boris FX Post-Production Blog",
+      "url": "https://borisfx.com/blog/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is Computer Vision? How Machines See",
+      "url": "https://unity.com/glossary/computer-vision",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Feature (computer vision)",
+      "url": "https://en.wikipedia.org/wiki/Feature_(computer_vision)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

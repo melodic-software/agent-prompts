@@ -1,0 +1,37 @@
+{
+  "term": "WCAG AA",
+  "aka": ["Level AA", "WCAG Level AA"],
+  "meaning": "The middle of three grades in the official web rules for disabled visitors, and the one that most laws and contracts demand.",
+  "definition": "Middle WCAG conformance level, meeting all Level A and AA success criteria.",
+  "phrases": [
+    "which grade of the web rules does the law usually ask for",
+    "our contract needs the middle grade for disabled visitors, not the strictest",
+    "public office website has to meet two of the three grades",
+    "tender says the site must reach the grade in between, how much work is that",
+    "gov.uk sites must meet the second grade for disabled people, not the top one",
+    "the color checker says pass in the double box and fail in the triple box",
+    "double a website requirement",
+    "like a school mark between pass and excellent, for sites that disabled people use"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Understanding Conformance",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/conformance",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Information and communication technology: Revised 508 Standards",
+      "url": "https://www.access-board.gov/ict/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Text input (GOV.UK Design System)",
+      "url": "https://design-system.service.gov.uk/components/text-input/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

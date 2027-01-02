@@ -1,0 +1,44 @@
+{
+  "term": "Broadcast Wave Format",
+  "aka": ["BWF", "Broadcast WAV", "BWAV"],
+  "meaning": "A plain sound file from the film set also carries hidden notes: the exact clock time of its start, who recorded it and a description.",
+  "definition": "WAV file format extension that adds broadcast metadata, including origination details, description and timecode reference.",
+  "phrases": [
+    "sound files that remember the exact time they were recorded",
+    "line up set recordings with the camera footage automatically",
+    "audio from the field recorder with date and notes stored inside",
+    "forty clips from the recorder and nobody knows when each one started",
+    "pro tools puts my clip back at its exact spot, how does the file know",
+    "it looks like a normal wav but there is also a clock time in it",
+    "wav with start time and notes",
+    "letters have a postmark, do recordings have something like that"
+  ],
+  "examples": [
+    {
+      "work": "EBU Tech 3285",
+      "kind": "standard",
+      "year": 1997,
+      "how": "The European Broadcasting Union defines the format and its data block."
+    },
+    {
+      "work": "Pro Tools",
+      "kind": "software",
+      "year": null,
+      "how": "It records such files and uses their time stamps."
+    }
+  ],
+  "sources": [
+    {
+      "title": "EBU Tech 3285: Specification of the Broadcast Wave Format",
+      "url": "https://tech.ebu.ch/docs/tech/tech3285.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Broadcast Wave Format",
+      "url": "https://en.wikipedia.org/wiki/Broadcast_Wave_Format",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

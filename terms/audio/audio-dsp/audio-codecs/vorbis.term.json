@@ -1,0 +1,44 @@
+{
+  "term": "Vorbis",
+  "aka": ["Ogg Vorbis"],
+  "meaning": "A free, open music file type that makes songs much smaller by dropping what ears hardly notice; its files often end in .ogg.",
+  "definition": "Open, royalty-free lossy audio coding format from Xiph.Org, usually in an Ogg container.",
+  "phrases": [
+    "what are the .ogg sound files in my game folder",
+    "patent-free alternative to MP3 for game music",
+    "open compressed music format that loops without gaps",
+    "my indie game needs small music files without any license fees",
+    "spotify streamed this file type for years instead of mp3",
+    "the song i saved from wikipedia ends in ogg and my player refuses it",
+    "free mp3 rival, ogg songs",
+    "the music format that is named after a priest in a discworld book"
+  ],
+  "examples": [
+    {
+      "work": "Minecraft",
+      "kind": "game",
+      "year": 2009,
+      "how": "Its music and sound effects are stored as .ogg files."
+    },
+    {
+      "work": "Spotify",
+      "kind": "software",
+      "year": null,
+      "how": "Uses the format for much of its music streaming."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Xiph.Org: Vorbis",
+      "url": "https://xiph.org/vorbis/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Vorbis",
+      "url": "https://en.wikipedia.org/wiki/Vorbis",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

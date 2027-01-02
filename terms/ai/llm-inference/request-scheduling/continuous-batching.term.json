@@ -1,0 +1,31 @@
+{
+  "term": "Continuous batching",
+  "aka": ["iteration-level scheduling", "in-flight batching"],
+  "meaning": "On a shared AI server, a finished answer leaves the group at once and a waiting request takes its place mid-run, instead of everybody waiting for the longest answer.",
+  "definition": "Batching that admits and retires requests after every decoding iteration rather than after the whole batch.",
+  "phrases": [
+    "short answers must wait until the longest one in the group is done",
+    "let new requests join while other answers are still being written",
+    "graphics card sits half idle because finished answers block their place",
+    "twenty users share our gpu and i want freed places refilled right away",
+    "the orca paper and vllm made servers many times faster by swapping requests at every step",
+    "in the chart one bar ends early and another color starts right behind it in the same row",
+    "refill finished slots every step gpu",
+    "ski lift: a seat gets empty, the next person sits down, no waiting for the whole group"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "USENIX OSDI 22: Orca",
+      "url": "https://www.usenix.org/conference/osdi22/presentation/yu",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Continuous batching for LLM inference, Anyscale",
+      "url": "https://www.anyscale.com/blog/continuous-batching-llm-inference",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

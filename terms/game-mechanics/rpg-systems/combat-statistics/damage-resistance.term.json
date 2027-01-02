@@ -1,0 +1,33 @@
+{
+  "term": "Damage resistance",
+  "aka": ["resistance"],
+  "meaning": "A creature or a piece of gear makes one kind of attack, such as fire, hurt noticeably less, though it still hurts a bit.",
+  "definition": "Defense that reduces, without negating, damage of a particular type such as fire.",
+  "phrases": [
+    "fire hardly hurts this dragon but ice works fine",
+    "gear that makes me take less from lightning only",
+    "Diablo II hell monsters and the four elements I need protection from",
+    "the volcano level keeps cooking me, what can i wear against that",
+    "tieflings in baldur's gate 3 only take half from fire",
+    "there is a little flame with 40 percent next to it on my armor screen",
+    "takes half from one element",
+    "like wearing sunscreen against dragon breath, you still burn a bit"
+  ],
+  "examples": [
+    {
+      "work": "Diablo II",
+      "kind": "game",
+      "year": 2000,
+      "how": "Gear raises resistance to fire, cold, lightning and poison."
+    }
+  ],
+  "sources": [
+    {
+      "title": "System Reference Document 5.1",
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

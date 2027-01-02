@@ -1,0 +1,44 @@
+{
+  "term": "Pastel color",
+  "aka": ["pastel"],
+  "meaning": "Pale, milky, gentle colors, as if mixed with much white: baby pink, mint, light blue, cream.",
+  "definition": "Pale tint with high value and low to medium saturation, such as mint or lavender.",
+  "phrases": [
+    "soft baby pink and mint colors like in a candy shop",
+    "I want a sweet, light color scheme for a spring poster",
+    "pale pink hotel in a Wes Anderson film",
+    "i'm painting the nursery and want pink and blue, but very light and gentle",
+    "like the macarons in a french bakery window, light green, rose, lemon",
+    "as if someone had stirred a lot of milk into the paint",
+    "light soft pink mint baby blue",
+    "i sell ice cream, the strawberry and pistachio tones should be on my sign"
+  ],
+  "examples": [
+    {
+      "work": "The Grand Budapest Hotel",
+      "kind": "film",
+      "year": 2014,
+      "how": "The hotel and its pastry boxes appear in pale pinks."
+    },
+    {
+      "work": "Steven Universe",
+      "kind": "series",
+      "year": 2013,
+      "how": "Beach and sky backgrounds often use soft pinks and blues."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Color Module Level 4",
+      "url": "https://www.w3.org/TR/css-color-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pastel (color)",
+      "url": "https://en.wikipedia.org/wiki/Pastel_(color)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

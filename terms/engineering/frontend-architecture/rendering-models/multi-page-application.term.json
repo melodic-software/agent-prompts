@@ -1,0 +1,31 @@
+{
+  "term": "Multi-page application",
+  "aka": ["MPA", "multi-page app"],
+  "meaning": "A traditional website where every link click makes the browser fetch and open a completely new document, instead of rewriting parts of the current one.",
+  "definition": "Website of separate HTML documents, where each navigation loads a new document.",
+  "phrases": [
+    "every click on my site loads a whole new document from the server",
+    "classic website with separate documents, or one page that swaps its content",
+    "screen flashes white between pages on an old shop site",
+    "do i really need react if my shop is just ordinary pages linked together",
+    "like wikipedia or craigslist, where each link brings up a brand new page",
+    "the tab's loading circle spins every time i click something in the menu",
+    "website with real page loads",
+    "like turning to the next sheet in a binder instead of rubbing out the same one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Cross-document view transitions for multi-page applications, Chrome for Developers",
+      "url": "https://developer.chrome.com/docs/web-platform/view-transitions/cross-document",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "View Transition API, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

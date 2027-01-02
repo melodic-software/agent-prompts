@@ -1,0 +1,38 @@
+{
+  "term": "Character limit",
+  "aka": ["Maximum length", "Max length"],
+  "meaning": "The rule that my text may only be so long: after a set number of letters I cannot type more or cannot send it.",
+  "definition": "Maximum number of characters that a text field or message accepts.",
+  "phrases": [
+    "the box stopped accepting letters in the middle of my sentence",
+    "want to stop people from writing more than 200 letters in a comment",
+    "pasted my bio and the end was missing because it was too long",
+    "people paste whole novels into the name box, cap it somehow",
+    "tweets could only be 140 letters long back then",
+    "i keep hitting keys but nothing more shows up, the box is full",
+    "maximum text length for a box",
+    "the postcard is full and no more words fit on it, but in an app"
+  ],
+  "examples": [
+    {
+      "work": "Twitter",
+      "kind": "website",
+      "year": null,
+      "how": "Became known for posts restricted to a short fixed length."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Character count",
+      "url": "https://designsystem.digital.gov/components/character-count/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Character limit",
+      "url": "https://en.wikipedia.org/wiki/Character_limit",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

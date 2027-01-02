@@ -1,0 +1,31 @@
+{
+  "term": "Phonetic algorithm",
+  "aka": ["phonetic encoding", "phonetic hashing"],
+  "meaning": "Names that sound alike but are spelled differently get the same short code, so looking for one spelling also finds the others.",
+  "definition": "Algorithm that encodes words by pronunciation, so that similar-sounding words match.",
+  "phrases": [
+    "find Smith when someone types Smyth because they sound the same",
+    "look up a surname I only heard and cannot spell",
+    "family history site found my ancestor under another spelling that sounds alike",
+    "caller says her name is meier and i find no file, could be maier or mayer",
+    "old us census cards grouped families by one letter plus three digits",
+    "i type it the way i hear it and still get the right person",
+    "match names by sound not letters",
+    "catherine and kathryn belong in the same drawer because you say them the same"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Phonetic algorithm",
+      "url": "https://en.wikipedia.org/wiki/Phonetic_algorithm",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

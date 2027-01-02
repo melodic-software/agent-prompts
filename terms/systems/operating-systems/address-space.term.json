@@ -1,0 +1,43 @@
+{
+  "term": "Address space",
+  "aka": [],
+  "meaning": "All the memory locations a program is able to name, its own private map from lowest to highest.",
+  "definition": "Range of memory addresses that a process or device can refer to.",
+  "phrases": [
+    "32-bit program cannot use more than a few gigabytes",
+    "each process has its own map of memory",
+    "where do stack, heap and code sit in memory",
+    "out of memory although plenty of RAM is free",
+    "the whole range of pointers a program can use",
+    "diagram with kernel on top and code at bottom",
+    "same pointer value means different things in two programs",
+    "memory map area for an app"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Anonymous RPC",
+      "url": "https://static.usenix.org/publications/library/proceedings/cinci93/full_papers/yarvin.txt",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "address space from FOLDOC",
+      "url": "https://foldoc.org/address+space",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Single address space operating system",
+      "url": "https://en.wikipedia.org/wiki/Single_address_space_operating_system",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Memory Management Reference: glossary",
+      "url": "https://www.memorymanagement.org/glossary/m.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

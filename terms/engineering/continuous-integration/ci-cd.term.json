@@ -1,0 +1,49 @@
+{
+  "term": "CI/CD",
+  "aka": ["continuous integration and delivery"],
+  "meaning": "Automation that builds and tests every code change and gets it ready to ship, or ships it, without manual steps.",
+  "definition": "Practice of continuously integrating, testing and delivering or deploying code changes through an automated pipeline.",
+  "phrases": [
+    "automatically test and release my code when I push",
+    "stop deploying by copying files by hand",
+    "set up a pipeline from commit to live site",
+    "every change should be checked and shipped by a robot",
+    "green checkmarks on my commit before it goes out",
+    "what do people call automated build and release",
+    "run tests then publish the app automatically",
+    "workflow file that deploys after merging"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Continuous Integration and Continuous Delivery - Engineering Fundamentals Playbook",
+      "url": "https://microsoft.github.io/code-with-engineering-playbook/CI-CD/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "6 Steps To Build A DevOps Pipeline And How DevOps Is Changing In 2025 | Octopus",
+      "url": "https://octopus.com/devops/ci-cd/devops-pipeline/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Builders Library | Topics | Learn | AWS Builder Center",
+      "url": "https://builder.aws.com/learn/topics/builders-library",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What are Visual Bugs? | BrowserStack",
+      "url": "https://www.browserstack.com/percy/what-are-visual-bugs",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Vue.js i18n: The complete guide to localizing Vue and Nuxt apps | SimpleLocalize",
+      "url": "https://simplelocalize.io/blog/posts/vue-i18n-localization/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

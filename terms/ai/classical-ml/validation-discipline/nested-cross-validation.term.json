@@ -1,0 +1,31 @@
+{
+  "term": "Nested cross-validation",
+  "aka": ["Nested CV", "Double cross-validation"],
+  "meaning": "Choosing the best settings on the same checks that grade the result makes the grade too rosy, so put a tuning round inside every grading round.",
+  "definition": "Cross-validation with an inner loop for hyperparameter tuning and an outer loop for unbiased evaluation.",
+  "phrases": [
+    "my tuned result looked great but did worse on new data",
+    "pick settings and get an honest grade from little data",
+    "only 100 patients, and both tuning and testing need data",
+    "reviewer says i tuned and graded on the same rounds and wants it redone",
+    "scikit-learn example puts a grid search inside another round of testing, why",
+    "i have a loop inside a loop, inner one picks settings and outer one scores",
+    "tuning loop inside testing loop",
+    "russian dolls, a small practice exam hidden in every big exam, for a computer"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Nested versus non-nested cross-validation - scikit-learn",
+      "url": "https://scikit-learn.org/stable/auto_examples/model_selection/plot_nested_cross_validation_iris.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Nested cross-validation",
+      "url": "https://en.wikipedia.org/wiki/Nested_cross-validation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

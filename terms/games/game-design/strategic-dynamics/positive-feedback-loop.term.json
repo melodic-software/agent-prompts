@@ -1,0 +1,49 @@
+{
+  "term": "Positive feedback loop",
+  "aka": ["reinforcing loop", "reinforcing feedback loop"],
+  "meaning": "Whoever gets a little ahead gets the means to pull further ahead, so small leads grow by themselves and the end is soon decided.",
+  "definition": "Feedback loop that reinforces its own cause, compounding leads or losses.",
+  "phrases": [
+    "the rich player keeps getting richer and we all just wait",
+    "one early kill and the whole match is lost",
+    "success makes the next success easier, how to keep it in check",
+    "after ten minutes my match is decided and the rest is just waiting",
+    "monopoly: hotels bring rent, rent buys more hotels, the others go broke",
+    "i win a bit, get stronger, win more, get even stronger, nobody can stop me",
+    "leader gets stronger, keeps winning",
+    "a microphone too near the speaker howls louder and louder, my game does that with gold"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "5.6. Feedback Loops¶",
+      "url": "https://computerscience.chemeketa.edu/cis125greader/MechanicsDynamics/FeedbackLoops.html",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Level .03 - Feedback Loop",
+      "url": "https://kurzy.kpi.fei.tuke.sk/gamedev/en/lectures/feedback-loop.html",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Positive feedback",
+      "url": "https://en.wikipedia.org/wiki/Positive_feedback",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Designer's Notebook: Positive Feedback",
+      "url": "https://gamedeveloper.com/design/designer-s-notebook-positive-feedback",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "text stringlengths 2 333 |",
+      "url": "https://huggingface.co/datasets/taesiri/GMTK-Transcripts/viewer/default/train?p=38",
+      "kind": "community",
+      "checked": "2027-01-02"
+    }
+  ]
+}

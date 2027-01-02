@@ -1,0 +1,31 @@
+{
+  "term": "Policy enforcement point",
+  "aka": ["PEP"],
+  "meaning": "The gatekeeper that every request must pass: it asks a separate judge whether the request is allowed, then lets it through or blocks it, without making the rules.",
+  "definition": "Access control component that intercepts requests, queries the policy decision point and enforces its decision.",
+  "phrases": [
+    "Which part actually blocks the request after the rules say no?",
+    "Put a gate before every service that asks for permission first",
+    "Gateway stopped my request because a separate rule server said no",
+    "one service says yes or no, but what actually stops the request at the door",
+    "bouncer who radios the boss about each guest, then opens the rope or doesn't",
+    "my request hit envoy and got a 403 after it asked some other server",
+    "gateway asks, then blocks or forwards",
+    "border guard doesn't write the law, he phones and then lifts the barrier or not"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "NIST SP 800-207: Zero Trust Architecture",
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Attribute-Based Access Control",
+      "url": "https://en.wikipedia.org/wiki/Attribute-Based_Access_Control",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

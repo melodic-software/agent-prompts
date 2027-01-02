@@ -1,0 +1,49 @@
+{
+  "term": "Matrix (math)",
+  "aka": ["matrix"],
+  "meaning": "A grid of numbers in rows and columns that can move, turn or resize every point of a shape at once.",
+  "definition": "Rectangular array of numbers that can represent a linear transformation.",
+  "phrases": [
+    "grid of 16 numbers that stores where an object is",
+    "combine moving, turning and scaling in one calculation",
+    "rows and columns of numbers multiplied with a point",
+    "need one thing that applies rotate scale and shift to all vertices",
+    "the block of numbers in the movie the matrix, but for real maths",
+    "i see four rows of four decimals in the inspector",
+    "grid of numbers that transforms points",
+    "schoolchild asking about the square table of numbers you multiply"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Scalable Vector Graphics (SVG) 2: Coordinate Systems",
+      "url": "https://www.w3.org/TR/SVG2/coords.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FLIGHT MODEL PHYSICS",
+      "url": "https://docs.flightsimulator.com/html/Samples_And_Tutorials/Primers/Flight_Model_Physics.htm",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Introduction to Matrices - 3D Math Primer for Graphics and Game Development",
+      "url": "https://gamemath.com/book/matrixintro.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cascaded Shadow Mapping, LearnOpenGL",
+      "url": "https://learnopengl.com/Guest-Articles/2021/CSM",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Sound effects library",
+  "aka": ["SFX library", "sound library"],
+  "meaning": "A searchable collection of ready-made recordings, such as doors, rain and explosions, that you can take from instead of recording each noise yourself.",
+  "definition": "Cataloged collection of recorded or designed sound effects, tagged with metadata for search and licensed use.",
+  "phrases": [
+    "where do filmmakers get all those door and thunder noises",
+    "I need ready-made footsteps and explosions for my game",
+    "same scream turns up in many different movies, where is it from",
+    "no time to record my own creaks and gunshots, can i download them somewhere",
+    "the famous wilhelm scream from star wars, where do people grab clips like that",
+    "i type in dog bark and get fifty barks to choose from",
+    "download collection of recorded noises",
+    "like a stock photo website, only with bangs, splashes and squeaks"
+  ],
+  "examples": [
+    {
+      "work": "Freesound",
+      "kind": "website",
+      "year": null,
+      "how": "People share recordings under Creative Commons licenses."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Universal Category System",
+      "url": "https://universalcategorysystem.com/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sound editor (filmmaking)",
+      "url": "https://en.wikipedia.org/wiki/Sound_editor_(filmmaking)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

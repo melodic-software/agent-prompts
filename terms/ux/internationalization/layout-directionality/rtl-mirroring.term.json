@@ -1,0 +1,34 @@
+{
+  "term": "RTL mirroring",
+  "aka": ["UI mirroring", "Layout mirroring", "right-to-left mirroring"],
+  "meaning": "For Arabic or Hebrew users, the existing design is flipped like in a looking glass: sidebar, arrows and progress bars swap sides, but photos and logos do not.",
+  "definition": "Horizontal flipping of an interface for right-to-left languages, except elements with fixed orientation.",
+  "phrases": [
+    "flip the whole app horizontally when the user picks Arabic",
+    "which icons must turn around in the Hebrew version and which must not",
+    "back arrow still points left after switching the phone to Arabic",
+    "hebrew users say our loading bar fills the wrong way round",
+    "windows 7 set to arabic has the start button at the bottom right",
+    "everything on the screen swapped sides except the pictures",
+    "swap left and right whole interface",
+    "a glove for the other hand: same app, sides exchanged, logo untouched",
+    "bidirectionality",
+    "RTL",
+    "bidi"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Support different languages and cultures (Android)",
+      "url": "https://developer.android.com/training/basics/supporting-devices/languages",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Internationalizing games — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/i18n/internationalizing_games.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

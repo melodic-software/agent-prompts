@@ -1,0 +1,31 @@
+{
+  "term": "Staging environment",
+  "aka": ["staging", "pre-production environment"],
+  "meaning": "A private copy of the live website or system, set up as much like the real one as possible, for a last try-out before changes go public.",
+  "definition": "Production-like pre-production environment for final testing before release.",
+  "phrases": [
+    "test our website changes on a copy that customers can't see",
+    "it worked on my laptop but broke on the live site",
+    "rehearse the update somewhere safe that looks like the real system",
+    "i keep trying things on the real shop and customers see half-finished pages",
+    "my wordpress host offers a second hidden copy of my blog to try a new theme on",
+    "the address starts with test and everything looks like our real site, but orders aren't real",
+    "hidden copy of live site",
+    "actors have a rehearsal room with the same set, what do website people have"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Deployment environment",
+      "url": "https://en.wikipedia.org/wiki/Deployment_environment",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Software Engineering at Google: Continuous Integration",
+      "url": "https://abseil.io/resources/swe-book/html/ch23.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

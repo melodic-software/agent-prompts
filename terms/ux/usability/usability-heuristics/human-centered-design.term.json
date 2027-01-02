@@ -1,0 +1,50 @@
+{
+  "term": "Human-centered design",
+  "aka": ["HCD", "User-centered design", "UCD"],
+  "meaning": "The whole project starts from the people who will use the thing: study their lives and needs, shape solutions around them, check with them, and repeat until it fits.",
+  "definition": "Iterative design approach grounding interactive systems in users' needs and context, with user involvement throughout.",
+  "phrases": [
+    "our product was built without ever talking to the people using it",
+    "way of working that starts with people's needs, not technology",
+    "hospital redesigned a device by watching nurses first",
+    "engineers keep building what they like and the nurses hate it",
+    "the oxo peeler that began with a wife whose hands hurt from arthritis",
+    "we visited families first, sketched something, went back to them and changed it again",
+    "start with people's lives, then build",
+    "the tailor measures the person first and fits twice before sewing, do that for machines"
+  ],
+  "examples": [
+    {
+      "work": "ISO 9241-210",
+      "kind": "standard",
+      "year": 2010,
+      "how": "The international standard that describes the principles and activities of the approach."
+    },
+    {
+      "work": "The Design of Everyday Things",
+      "kind": "book",
+      "year": 1988,
+      "how": "Don Norman argues for design based on people's needs and abilities."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Involving Users in Web Projects for Better, Easier Accessibility",
+      "url": "https://www.w3.org/WAI/planning/involving-users/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Human-centered design",
+      "url": "https://en.wikipedia.org/wiki/Human-centered_design",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design as Communication",
+      "url": "https://jnd.org/design-as-communication/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

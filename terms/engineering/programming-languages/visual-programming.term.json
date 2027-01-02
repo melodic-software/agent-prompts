@@ -1,0 +1,63 @@
+{
+  "term": "Visual programming",
+  "aka": ["Graphical programming", "Visual programming language"],
+  "meaning": "A program is put together by connecting blocks or boxes on the screen with the mouse instead of typing lines of text.",
+  "definition": "Programming by arranging and connecting graphical elements instead of writing text.",
+  "phrases": [
+    "make a game by snapping colored blocks together instead of typing",
+    "let designers build game logic by drawing lines between boxes",
+    "what my child does in Scratch at school",
+    "i always forget the commands, is there coding where i just drag things together",
+    "unreal engine blueprints with wires between the nodes",
+    "i pull a blue piece under the yellow one and the cat walks",
+    "drag and drop coding without text",
+    "as an electrician i would rather wire up software than write it"
+  ],
+  "examples": [
+    {
+      "work": "Dreams",
+      "kind": "game",
+      "year": 2019,
+      "how": "Players create game logic by wiring gadgets together."
+    },
+    {
+      "work": "LabVIEW",
+      "kind": "software",
+      "year": null,
+      "how": "Engineers wire measurement programs as diagrams."
+    },
+    {
+      "work": "Scratch",
+      "kind": "software",
+      "year": null,
+      "how": "Children snap colored blocks together to animate characters."
+    },
+    {
+      "work": "Unreal Engine",
+      "kind": "software",
+      "year": null,
+      "how": "Blueprints describe game logic as connected nodes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Verse Glossary | Fortnite Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/fortnite/verse-glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Network types and node flags",
+      "url": "https://www.sidefx.com/docs/houdini/network/flags.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Visual programming language",
+      "url": "https://en.wikipedia.org/wiki/Visual_programming_language",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

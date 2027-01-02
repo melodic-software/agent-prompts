@@ -1,0 +1,49 @@
+{
+  "term": "DNS",
+  "aka": ["Domain Name System"],
+  "meaning": "The internet's phone book: it turns a website name you type into the number that machines use to find it.",
+  "definition": "Hierarchical distributed naming system that resolves domain names to network addresses and other records.",
+  "phrases": [
+    "how does my browser know where a website name leads",
+    "phone book of the internet",
+    "site opens by its number but not by its name",
+    "i bought a web name and need it to lead to my host",
+    "what you change to 8.8.8.8 when sites stop loading",
+    "browser says server ip address could not be found",
+    "website names to ip numbers",
+    "mum thinks it is the contacts list of the internet"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 6763: DNS-Based Service Discovery",
+      "url": "https://www.rfc-editor.org/rfc/rfc6763.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Multi-tenancy",
+      "url": "https://kubernetes.io/docs/concepts/security/multi-tenancy/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AWS Glossary - AWS Glossary",
+      "url": "https://docs.aws.amazon.com/glossary/latest/reference/glos-chap.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Architecting disaster recovery for cloud infrastructure outages | Cloud Architecture Center | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/architecture/disaster-recovery",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reading 25: Networking",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/25-networking/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

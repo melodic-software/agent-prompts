@@ -1,0 +1,31 @@
+{
+  "term": "Three-phase commit",
+  "aka": ["3PC"],
+  "meaning": "Several databases decide together whether to save, with an extra \"get ready\" round between the vote and the final order, so a crashed organizer leaves nobody stuck.",
+  "definition": "Atomic commitment protocol adding a pre-commit phase so participants can finish if the coordinator crashes.",
+  "phrases": [
+    "databases stay locked forever when the coordinator crashes after the vote",
+    "add a round so participants can finish without the coordinator",
+    "all-or-nothing save across servers that does not hang",
+    "databases should finish by themselves if the organizer dies after all the yes votes",
+    "dale skeen's answer from the eighties to databases that get stuck waiting",
+    "first can you, then get ready, then really save",
+    "commit with extra round, no blocking",
+    "ready, steady, go for databases, not just ready and go"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Three-phase commit",
+      "url": "https://en.wikipedia.org/wiki/Three-phase_commit",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

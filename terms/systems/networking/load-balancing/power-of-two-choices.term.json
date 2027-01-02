@@ -1,0 +1,31 @@
+{
+  "term": "Power of two choices",
+  "aka": ["P2C", "power of two random choices"],
+  "meaning": "For each new job, look at just a pair of servers picked by chance and give it to the less busy one, instead of checking them all.",
+  "definition": "Load-balancing algorithm that picks two backends at random and chooses the less loaded one.",
+  "phrases": [
+    "pick two servers at random and use the less loaded one",
+    "avoid everyone rushing to the same least busy server at once",
+    "spread work well without knowing how busy every machine is",
+    "asking all 500 machines how busy they are takes longer than the job itself",
+    "nginx config line random two, why only two",
+    "throwing balls into buckets, comparing a second bucket makes the piles surprisingly even",
+    "random pair compare load choose lower",
+    "supermarket: glance at two tills only and take the shorter, works almost as well"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Finagle: Clients, load balancing",
+      "url": "https://twitter.github.io/finagle/guide/Clients.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Load balancing (computing)",
+      "url": "https://en.wikipedia.org/wiki/Load_balancing_(computing)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

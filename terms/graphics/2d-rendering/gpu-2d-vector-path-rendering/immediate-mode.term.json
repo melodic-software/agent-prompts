@@ -1,0 +1,31 @@
+{
+  "term": "Immediate mode",
+  "aka": ["immediate-mode rendering", "immediate-mode graphics"],
+  "meaning": "The program tells the screen to draw every shape again for each picture, and nothing remembers the shapes afterwards.",
+  "definition": "Graphics API style in which the application reissues drawing commands each frame; the library retains no scene.",
+  "phrases": [
+    "my shapes vanish unless my code draws them again every frame",
+    "I want to draw a menu straight from code without keeping objects",
+    "game debug window where buttons are just function calls in the loop",
+    "no tree of objects to keep in sync, just paint what is true now",
+    "html canvas forgets my circle, i cannot click on it afterwards",
+    "i leave out one line of code and the button is gone in the next picture",
+    "nothing remembered, redraw everything always",
+    "writing on a steamed mirror, it is gone and i must write it anew each time"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Retained Mode Versus Immediate Mode",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/learnwin32/retained-mode-versus-immediate-mode",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Immediate mode (computer graphics)",
+      "url": "https://en.wikipedia.org/wiki/Immediate_mode_(computer_graphics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

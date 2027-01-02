@@ -1,0 +1,31 @@
+{
+  "term": "Additive change",
+  "aka": ["Additive-only change"],
+  "meaning": "An update to a service that only puts in new optional things and never removes, renames or alters what is there, so programs already using it keep working.",
+  "definition": "Nonbreaking interface change that only adds elements, such as optional fields or operations.",
+  "phrases": [
+    "how to add new fields without upsetting the apps already using our service",
+    "want to extend the data we send but never rename or remove anything",
+    "partner app kept working after the service introduced extra optional fields",
+    "i need a phone field in our answers, but old apps must not notice",
+    "stripe keeps putting new fields in its answers and my old code doesn't care",
+    "one more line showed up in the data, nothing else is different, and my program still runs",
+    "only add, never remove, service update",
+    "put new dishes on the menu but never strike or rename the old ones, for web services"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Breaking changes - GitHub Docs",
+      "url": "https://docs.github.com/en/rest/about-the-rest-api/breaking-changes",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Command Line Interface Guidelines",
+      "url": "https://clig.dev/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

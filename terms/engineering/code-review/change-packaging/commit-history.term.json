@@ -1,0 +1,44 @@
+{
+  "term": "Commit history",
+  "aka": ["Revision history"],
+  "meaning": "The list of all saved steps of a project, in order, that shows who altered what, when and why, back to the very beginning.",
+  "definition": "Chronological record of commits in a repository, each with author, date, message and parent commits.",
+  "phrases": [
+    "see who altered this line last year and what it looked like before",
+    "I want to look back at every saved step of our project",
+    "where on GitHub can I see all earlier versions of a project",
+    "something broke last tuesday and i want to see what was done that day",
+    "like version history in google docs with names and dates, but for a program",
+    "i type git log and a long list with names and dates runs down",
+    "timeline of all project changes",
+    "ship's captain keeps a logbook of every day, where is that one for software"
+  ],
+  "examples": [
+    {
+      "work": "Git",
+      "kind": "software",
+      "year": null,
+      "how": "The log command lists the saved steps, the newest first."
+    },
+    {
+      "work": "GitHub",
+      "kind": "software",
+      "year": null,
+      "how": "Every repository has a page that lists its commits by date."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Viewing the Commit History, Pro Git",
+      "url": "https://git-scm.com/book/en/v2/Git-Basics-Viewing-the-Commit-History",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How Claude Code works",
+      "url": "https://code.claude.com/docs/en/how-claude-code-works",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

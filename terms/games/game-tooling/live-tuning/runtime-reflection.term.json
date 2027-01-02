@@ -1,0 +1,38 @@
+{
+  "term": "Runtime reflection",
+  "aka": ["reflection"],
+  "meaning": "A running program can look at its own parts, such as listing an object's fields by name, and read or change them without knowing them beforehand.",
+  "definition": "Program's ability to inspect, and often modify, its own types and members at run time.",
+  "phrases": [
+    "list all fields of an object whose class I do not know",
+    "build an editor panel automatically from a class's fields",
+    "how does a test framework find my test methods by itself",
+    "i want to save any object to json without writing code for every class",
+    "java spring finds my classes and fills private fields, how does it know them",
+    "i typed the name of a function as text and the program called it",
+    "program inspects own classes while running",
+    "a robot that opens its own belly and reads out which parts are in there"
+  ],
+  "examples": [
+    {
+      "work": "Java",
+      "kind": "software",
+      "year": null,
+      "how": "A package named java.lang.reflect gives access to fields and methods."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Trail: The Reflection API, The Java Tutorials",
+      "url": "https://docs.oracle.com/javase/tutorial/reflect/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reflective programming",
+      "url": "https://en.wikipedia.org/wiki/Reflective_programming",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

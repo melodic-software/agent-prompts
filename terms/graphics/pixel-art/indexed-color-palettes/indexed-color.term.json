@@ -1,0 +1,50 @@
+{
+  "term": "Indexed color",
+  "aka": ["indexed palette", "palettized color", "palette-indexed color"],
+  "meaning": "The picture stores only a number for each dot, and a short numbered list says which color belongs to each number.",
+  "definition": "Color mode in which each pixel stores an index into a palette.",
+  "phrases": [
+    "change one entry in the color list and the whole picture changes",
+    "save a picture with at most 256 colors to make it smaller",
+    "how old games stored pictures with so little memory",
+    "one click should turn the red coat green everywhere in my file",
+    "gif pictures never have more than 256 colors, how does that work inside",
+    "when i open the old file, a strip of little boxes with numbers appears",
+    "numbered color table small file",
+    "paint by numbers, but as a computer file"
+  ],
+  "examples": [
+    {
+      "work": "PNG",
+      "kind": "standard",
+      "year": 1996,
+      "how": "One of its image types stores palette numbers instead of full colors."
+    },
+    {
+      "work": "GIF",
+      "kind": "standard",
+      "year": 1987,
+      "how": "Each image uses a table of up to 256 colors."
+    }
+  ],
+  "sources": [
+    {
+      "title": "W3C: Portable Network Graphics (PNG) Specification",
+      "url": "https://www.w3.org/TR/png-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Indexed color",
+      "url": "https://en.wikipedia.org/wiki/Indexed_color",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Lou's Pseudo 3d Page",
+      "url": "https://www.extentofthejam.com/pseudo/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

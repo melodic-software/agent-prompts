@@ -1,0 +1,31 @@
+{
+  "term": "Selection weight",
+  "aka": ["weight"],
+  "meaning": "A number given to each possible result that makes it turn up more or less often than the others.",
+  "definition": "Relative number that sets an item's probability in weighted random selection.",
+  "phrases": [
+    "make rare items drop less often than common ones",
+    "number in the loot list that decides how often something appears",
+    "random pick where some results are more likely",
+    "legendary items show up way too often and i want them rarer",
+    "like gacha pulls where five star has tiny odds beside three star",
+    "next to each reward there is a number such as 70 20 10",
+    "per item odds number weighted pick",
+    "baker asking how to make the raffle favour some tickets"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Chain",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/chain.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dual-Utility Reasoning - Game AI Pro 2",
+      "url": "https://www.gameaipro.com/GameAIPro2/GameAIPro2_Chapter03_Dual-Utility_Reasoning.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

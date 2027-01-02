@@ -1,0 +1,31 @@
+{
+  "term": "Bounce animation",
+  "aka": ["Bounce"],
+  "meaning": "A button or symbol hops up and down like a dropped ball, to say that something has happened or needs a response.",
+  "definition": "Attention-seeking animation in which an element hops or overshoots and settles like a dropped ball.",
+  "phrases": [
+    "program symbol that hops up and down until I click it",
+    "make the scroll-down arrow jump a little so people notice it",
+    "shopping cart symbol that hops when I add something",
+    "nobody sees that the program wants something, its sign should jump for attention",
+    "what programs do in the mac dock while they start",
+    "little arrow goes boing boing at the bottom of the page",
+    "hopping button attention css",
+    "the button should be like my rubber ball, hop, hop, hop, stop"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Animation, Tailwind CSS documentation",
+      "url": "https://tailwindcss.com/docs/animation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "F-Curve properties, Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/editors/graph_editor/fcurves/properties.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

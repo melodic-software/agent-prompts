@@ -1,0 +1,43 @@
+{
+  "term": "Higher-order function",
+  "aka": [],
+  "meaning": "A function that is given another function to use, or hands one back, like sorting with your own comparison rule.",
+  "definition": "Function that takes one or more functions as arguments or returns a function.",
+  "phrases": [
+    "what are map, filter and reduce in general",
+    "a function that wants another function as input",
+    "sort with my own rule for what comes first",
+    "wrap any function to add logging around it",
+    "function that builds and returns another function",
+    "apply the same action to every item without a loop",
+    "callback receiver, what is the proper name",
+    "advanced functions that work on functions, beginner explanation"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Reading 16: Map, Filter, Reduce",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/16-map-filter-reduce/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Static Program Analysis, Møller and Schwartzbach",
+      "url": "https://cs.au.dk/~amoeller/spa/spa.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Stlc - Software Foundations",
+      "url": "https://softwarefoundations.cis.upenn.edu/plf-current/Stlc.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Alpha equivalence",
+      "url": "https://en.wikipedia.org/wiki/Alpha_equivalence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

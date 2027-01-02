@@ -1,0 +1,37 @@
+{
+  "term": "Triplanar mapping",
+  "aka": ["triplanar projection", "triplanar texturing"],
+  "meaning": "Covering a rock or cliff with a picture from the front, the side and above at once, and blending the three, so nothing stretches and no unfolding is needed.",
+  "definition": "Texturing without UVs that projects along three axes and blends by surface normal.",
+  "phrases": [
+    "picture stretches badly on the steep cliffs of my landscape",
+    "put a rock image on a shape without unwrapping it first",
+    "blend images from top, front and side on one object",
+    "sculpted a huge cliff, no time to lay it out flat, just want stone everywhere",
+    "three slide projectors shining the same stone photo on a statue from different sides",
+    "rock photo turns into long streaks on the steep side of my hill",
+    "project image from three directions",
+    "gift wrapper question, cover a lumpy rock with paper from three sides and hide the edges"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Mask Editor",
+      "url": "https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/effects/generators/mask-editor",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Godot Docs: Standard Material 3D",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/standard_material_3d.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Triplanar Mapping - Catlike Coding",
+      "url": "https://catlikecoding.com/unity/tutorials/advanced-rendering/triplanar-mapping/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Shift-left testing",
+  "aka": ["Shift left"],
+  "meaning": "Look for faults much earlier in a project, already while planning and writing the software, instead of waiting until everything is finished.",
+  "definition": "Practice of moving testing earlier in the software development lifecycle.",
+  "phrases": [
+    "we always find the big problems just before release",
+    "catch mistakes while writing code rather than at the end",
+    "project plan where quality checks start in the first week",
+    "bugs found after launch cost a fortune, find them while still drawing plans",
+    "like word underlining mistakes while you type, not the teacher at the end",
+    "on our timeline the testing box moved from the far end toward the beginning",
+    "find faults early not last",
+    "why do they only look for mistakes when the app is already done"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Shift-left testing",
+      "url": "https://en.wikipedia.org/wiki/Shift-left_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Rise of Test Impact Analysis - Martin Fowler",
+      "url": "https://martinfowler.com/articles/rise-test-impact-analysis.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

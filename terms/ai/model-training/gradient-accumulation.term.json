@@ -1,0 +1,31 @@
+{
+  "term": "Gradient accumulation",
+  "aka": [],
+  "meaning": "Working through several small handfuls before changing anything, to act like one big handful when memory is short.",
+  "definition": "Summing gradients over several small batches before one weight update, simulating a larger batch size.",
+  "phrases": [
+    "out of memory but I want a big batch",
+    "update weights only every 8 mini batches",
+    "fake a larger batch on a small GPU",
+    "what is the accum steps setting",
+    "add up corrections before applying them",
+    "train on a consumer card with tiny batches",
+    "effective batch size is bigger than actual",
+    "collect several rounds then update once"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "ControlNet training",
+      "url": "https://huggingface.co/docs/diffusers/training/controlnet",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Performance Evaluation of Swin Vision Transformer Model using Gradient Accumulation Optimization Technique",
+      "url": "https://arxiv.org/pdf/2308.00197",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    }
+  ]
+}

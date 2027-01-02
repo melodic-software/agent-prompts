@@ -1,0 +1,37 @@
+{
+  "term": "Draw call",
+  "aka": [],
+  "meaning": "One single order from the main processor to the graphics chip to paint one batch of shapes; thousands of them in each picture slow a game down.",
+  "definition": "Command from the CPU telling the GPU to draw a batch of primitives with current state.",
+  "phrases": [
+    "each separate object costs the processor one more paint order",
+    "what is a single paint command sent to the graphics card",
+    "why do thousands of small separate objects slow my game",
+    "what exactly costs time when my program tells the graphics chip to paint a mesh",
+    "every drawelements line in my webgl tutorial, what does that one command do",
+    "one chair with three materials counts as three, why",
+    "single gpu paint instruction per mesh",
+    "like one phone order to the pizzeria, whether for one pizza or fifty"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Unity Manual: Optimizing draw calls",
+      "url": "https://docs.unity3d.com/Manual/optimizing-draw-calls.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Optimization using batching - Godot Engine",
+      "url": "https://docs.godotengine.org/en/3.5/tutorials/performance/batching.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "bgfx: Internals",
+      "url": "https://bkaradzic.github.io/bgfx/internals.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

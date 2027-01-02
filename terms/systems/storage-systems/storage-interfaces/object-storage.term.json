@@ -1,0 +1,44 @@
+{
+  "term": "Object storage",
+  "aka": ["object store", "blob storage"],
+  "meaning": "Cloud storage where every file is a whole item with a unique name and labels, fetched over the web, without real folders or editing in the middle.",
+  "definition": "Storage of data as objects with unique keys and metadata in a flat namespace, accessed by API.",
+  "phrases": [
+    "store millions of photos in the cloud and fetch each by web address",
+    "where should my app keep user uploads without managing disks",
+    "cloud bucket shows folders but they are only part of the name",
+    "server disk keeps running full with customer pictures, need somewhere endless for them",
+    "what kind of thing are Amazon S3 and Cloudflare R2",
+    "I upload a file, get a link, and can only replace it whole, never edit it",
+    "endless cloud bucket for files",
+    "cloakroom for data: hand in the coat, get a ticket, never see the shelves"
+  ],
+  "examples": [
+    {
+      "work": "Amazon S3",
+      "kind": "software",
+      "year": null,
+      "how": "Stores items by key in buckets over a web API."
+    },
+    {
+      "work": "Azure Blob Storage",
+      "kind": "software",
+      "year": null,
+      "how": "Keeps unstructured data as blobs in containers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Object storage",
+      "url": "https://en.wikipedia.org/wiki/Object_storage",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "File storage, block storage, or object storage?",
+      "url": "https://www.redhat.com/en/topics/data-storage/file-block-object-storage",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

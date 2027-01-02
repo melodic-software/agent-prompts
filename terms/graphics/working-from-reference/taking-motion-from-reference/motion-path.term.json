@@ -1,0 +1,31 @@
+{
+  "term": "Motion path",
+  "aka": ["motion trail"],
+  "meaning": "A line on the screen that shows where a hand, foot or nose travels over many frames, often with a dot per frame, so that kinks stand out.",
+  "definition": "Curve showing the positions of an object or joint across animation frames.",
+  "phrases": [
+    "show a line where the character's hand travels over time",
+    "find the bump in an arm swing that looks jerky",
+    "program draws dots behind a moving wrist to show its route",
+    "something in the swing wobbles, draw the route of the wrist on my screen",
+    "like the golf ball tracer on tv, but following my character's fist",
+    "i switched on a string of beads from his heel through the air",
+    "show trail of hand over frames",
+    "like a sparkler at night, you can see where the hand was"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Motion Paths (Blender Manual)",
+      "url": "https://docs.blender.org/manual/en/latest/animation/motion_paths.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Keyframes in Animation | How They Work and Mistakes to Avoid | FilmDaft",
+      "url": "https://filmdaft.com/what-are-keyframes-in-animation-definition/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

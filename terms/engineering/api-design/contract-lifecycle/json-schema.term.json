@@ -1,0 +1,31 @@
+{
+  "term": "JSON Schema",
+  "aka": [],
+  "meaning": "A rulebook file states which entries a piece of structured data must have, their types and their allowed values, so a tool can check any file against it.",
+  "definition": "JSON-based schema language for describing and validating the structure of JSON data.",
+  "phrases": [
+    "automatically check that a settings file has all required entries",
+    "how does my editor know which settings are allowed and suggest them",
+    "force a chatbot to answer in exactly the data layout I need",
+    "colleagues make typos in our config files and we notice only in production",
+    "vs code puts a squiggle under a wrong entry in package.json, how",
+    "file full of type, properties, required and enum, what is that for",
+    "rules for allowed keys and values",
+    "customs officer wants a master form saying which boxes are mandatory, for computer files"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "JSON Schema",
+      "url": "https://json-schema.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "JSON Schema",
+      "url": "https://en.wikipedia.org/wiki/JSON_Schema",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

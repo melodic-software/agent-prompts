@@ -1,0 +1,31 @@
+{
+  "term": "Fieldset",
+  "aka": ["fieldset element"],
+  "meaning": "The web page code that wraps several related boxes or choices together and gives them one shared caption, often drawn as a thin frame.",
+  "definition": "HTML element grouping related form controls under a legend.",
+  "phrases": [
+    "thin line around some choices with a caption sitting in the line",
+    "want screen readers to read the question before each of its choices",
+    "which page code wraps the day, month and year boxes as one unit",
+    "my radio buttons are read aloud without their question, what do i wrap them in",
+    "like the thin titled frames in old windows settings, but as html",
+    "there is a border around my checkboxes and the title sits right in the top line",
+    "html tag around related radio buttons",
+    "which tag is the fence around a bunch of boxes with a name sign on it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Fieldset",
+      "url": "https://design-system.service.gov.uk/components/fieldset/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "<fieldset>: The Field Set element",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/fieldset",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

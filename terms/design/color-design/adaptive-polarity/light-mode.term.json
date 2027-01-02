@@ -1,0 +1,37 @@
+{
+  "term": "Light mode",
+  "aka": ["light theme"],
+  "meaning": "An app or website shows dark text on a white or very pale background, the usual look by day, instead of its black version.",
+  "definition": "Color theme with dark text and icons on light surfaces.",
+  "phrases": [
+    "my app went black, how do I get the white background back",
+    "want dark writing on white because I work in bright sunlight",
+    "switch my chat app from black back to the normal white look",
+    "i can't read white on black because of my eyes, how do i turn that off",
+    "discord is almost black, i want it pale like a sheet of paper",
+    "my friend's phone menus are white and mine are black, i want his",
+    "white background setting instead of black",
+    "i measure land outdoors and a black phone screen is just a mirror in the sun"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Color Module Level 5",
+      "url": "https://www.w3.org/TR/css-color-5/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "prefers-color-scheme, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-color-scheme",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dark Mode vs. Light Mode: Which Is Better?",
+      "url": "https://www.nngroup.com/articles/dark-mode/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

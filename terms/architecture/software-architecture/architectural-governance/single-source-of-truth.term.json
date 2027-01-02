@@ -1,0 +1,31 @@
+{
+  "term": "Single source of truth",
+  "aka": ["SSOT"],
+  "meaning": "The same fact is stored in several places and the copies disagree. You want one official place that counts, from which every other place takes it.",
+  "definition": "Practice of mastering each piece of information in one authoritative place, referenced everywhere else.",
+  "phrases": [
+    "two spreadsheets show different prices and nobody knows which is right",
+    "how to keep one master copy that everything else reads from",
+    "our brand color differs between the website and the phone app",
+    "customer moved house and we had to correct the address in five systems",
+    "everyone in the office has their own copy of final_v3_really_final.xlsx",
+    "i changed the number here but over there it still shows the old one",
+    "one official record, no stray copies",
+    "mom's calendar says tuesday, dad's says thursday, which one is the boss calendar"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Single source of truth",
+      "url": "https://en.wikipedia.org/wiki/Single_source_of_truth",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Monorepo Explained",
+      "url": "https://monorepo.tools/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

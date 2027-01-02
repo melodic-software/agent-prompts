@@ -1,0 +1,44 @@
+{
+  "term": "Bloom",
+  "aka": ["light bloom", "glow"],
+  "meaning": "Light seems to spill softly over the edges of very bright things, such as lamps, windows or neon signs, so that they look brighter than the screen can show.",
+  "definition": "Post-processing effect that bleeds light from bright areas into surrounding pixels, imitating lens and eye scatter.",
+  "phrases": [
+    "soft haze of light around lamps and neon signs in games",
+    "make a magic sword look dazzlingly bright on a normal screen",
+    "everything bright looks smeared with light, as in games around 2006",
+    "my lamps have hard edges, the light should leak out around them",
+    "oblivion, where every sunny white wall had that dreamy shine",
+    "around the sun it's all milky and shiny and it goes over the roof",
+    "soft shine around bright lights",
+    "like fog around the street lamp, but there's no fog tonight"
+  ],
+  "examples": [
+    {
+      "work": "The Elder Scrolls IV: Oblivion",
+      "kind": "game",
+      "year": 2006,
+      "how": "Bright sky, stone and water shine with soft, spilling light."
+    },
+    {
+      "work": "Ico",
+      "kind": "game",
+      "year": 2001,
+      "how": "Sunlight spills softly through the castle's windows and doorways."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bloom (shader effect)",
+      "url": "https://en.wikipedia.org/wiki/Bloom_(shader_effect)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LearnOpenGL: Bloom",
+      "url": "https://learnopengl.com/Advanced-Lighting/Bloom",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

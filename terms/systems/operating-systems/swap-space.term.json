@@ -1,0 +1,31 @@
+{
+  "term": "Swap space",
+  "aka": ["swap"],
+  "meaning": "Part of the disk used as overflow when memory is full, which keeps things running but much slower.",
+  "definition": "Disk area or file holding memory pages moved out to free physical memory.",
+  "phrases": [
+    "computer becomes very slow and the disk is busy when memory fills",
+    "should my Linux server have overflow on disk",
+    "free -h shows a line besides Mem",
+    "how big should that partition be at install",
+    "move idle memory out to the drive",
+    "add a file so the server stops killing processes",
+    "vm.swappiness setting controls use of what",
+    "extra ram on disk"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Swap Management (Mel Gorman, Understanding the Linux Virtual Memory Manager)",
+      "url": "https://www.kernel.org/doc/gorman/html/understand/understand014.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "swap space from FOLDOC",
+      "url": "https://foldoc.org/swap+space",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

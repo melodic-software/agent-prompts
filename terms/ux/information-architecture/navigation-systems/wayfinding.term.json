@@ -1,0 +1,45 @@
+{
+  "term": "Wayfinding",
+  "aka": [],
+  "meaning": "How people work out where they are, where they can go and how to get there and back, and how a place helps them with it.",
+  "definition": "Orienting, choosing a route and following it to a destination; also design supporting this.",
+  "phrases": [
+    "testers keep getting lost and cannot find the next goal",
+    "help people find their route through a big building or game world",
+    "airport signs and floor lines that lead you to your gate",
+    "patients in our hospital ask at every corner how to get to x-ray",
+    "ikea floor arrows and little plans so you get through the store",
+    "i look for signs and familiar corners until i know how to reach the platform",
+    "finding the way around large building",
+    "how do mail carriers find house 14 in this maze and get out again"
+  ],
+  "examples": [
+    {
+      "work": "Ghost of Tsushima",
+      "kind": "game",
+      "year": 2020,
+      "how": "Gusts of wind show the direction of the chosen destination."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Making Content Usable for People with Cognitive and Learning Disabilities",
+      "url": "https://www.w3.org/TR/coga-usable/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wayfinding",
+      "url": "https://en.wikipedia.org/wiki/Wayfinding",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wayfinding, The Level Design Book",
+      "url": "https://book.leveldesignbook.com/process/blockout/wayfinding",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

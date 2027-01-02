@@ -1,0 +1,38 @@
+{
+  "term": "Suspension damping",
+  "aka": ["damping"],
+  "meaning": "After a bump, a car should settle quickly; this resistance to fast up-and-down movement stops it from bouncing on and on.",
+  "definition": "Resistance of dampers to suspension motion, dissipating energy so oscillation dies quickly.",
+  "phrases": [
+    "my car keeps bobbing up and down after every bump",
+    "make the body settle quickly after a landing",
+    "worn shock absorbers make the car float like a boat",
+    "after one speed bump it seesaws for half the street",
+    "the little knob on my bike fork, without it the thing is a pogo stick",
+    "i push the hood down, it goes up, down, up, down, and should stop at once",
+    "stop bouncing shock absorber resistance",
+    "our kitchen drawers have a thing that slows them softly, is that inside cars too"
+  ],
+  "examples": [
+    {
+      "work": "Assetto Corsa",
+      "kind": "game",
+      "year": 2013,
+      "how": "Car setup lets drivers adjust the shock absorbers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Shock absorber",
+      "url": "https://en.wikipedia.org/wiki/Shock_absorber",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to Drift: Techniques for Sustained Slides | drivingfast.net",
+      "url": "https://www.drivingfast.net/drifting/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

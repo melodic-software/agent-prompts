@@ -1,0 +1,31 @@
+{
+  "term": "pass@k",
+  "aka": ["pass at k"],
+  "meaning": "The chance that an AI solves a task at least once when it may try several times, so one success among the tries is enough.",
+  "definition": "Metric: probability that at least one of k attempts at a task succeeds.",
+  "phrases": [
+    "the AI fails at first but gets it right if I retry",
+    "score that counts a task as solved if any of ten attempts works",
+    "number with 1, 10 and 100 tries in tables of code-writing models",
+    "one of five tries usually works, how do i put that in a score",
+    "like three throws at a fairground stall, one hit and you get the teddy",
+    "it wrote ten versions, nine crashed, one ran, and they still gave it the point",
+    "at least one success, multiple attempts",
+    "fisherman: i cast my line ten times, what are the odds i catch anything at all"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Demystifying evals for AI agents (Anthropic)",
+      "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pass@k is Mostly Bunk - Marc's Blog",
+      "url": "https://brooker.co.za/blog/2026/01/21/pass-k.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "term": "Ciphertext",
+  "aka": [],
+  "meaning": "The scrambled result you get after encrypting something.",
+  "definition": "Encrypted form of plaintext, unintelligible without the key needed for decryption.",
+  "phrases": [
+    "what do you call the scrambled text",
+    "gibberish that comes out after locking a message",
+    "the output of encryption",
+    "data attackers see when intercepting a protected chat",
+    "unreadable version stored in the database",
+    "opposite of the readable original",
+    "cipher words versus plain words, which is which",
+    "the secret looking blob I get back"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 8452: AES-GCM-SIV: Nonce Misuse-Resistant Authenticated Encryption",
+      "url": "https://www.rfc-editor.org/rfc/rfc8452.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Archer Rohloff Security Privacy",
+      "url": "https://web.njit.edu/~rohloff/papers/2015/Archer_Rohloff_Security_Privacy.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Seny thesis",
+      "url": "https://www.cs.umd.edu/~jkatz/THESES/seny-thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Secure multi-party computation",
+      "url": "https://en.wikipedia.org/wiki/Secure_multi-party_computation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Building Searchable Encrypted Databases with PHP and SQL",
+      "url": "https://paragonie.com/blog/2017/05/building-searchable-encrypted-databases-with-php-and-sql",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

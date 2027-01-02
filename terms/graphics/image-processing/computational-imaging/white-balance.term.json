@@ -1,0 +1,44 @@
+{
+  "term": "White balance",
+  "aka": ["WB"],
+  "meaning": "Removing an orange or blue cast that comes from the lamp or daylight, so that paper looks like plain paper again.",
+  "definition": "Color adjustment compensating for the illuminant so neutral objects render neutral.",
+  "phrases": [
+    "indoor pictures come out orange, how do I fix that",
+    "snow looks blue in my winter pictures",
+    "camera setting with little sun, cloud and light bulb symbols",
+    "my paintings look yellow in every picture i take at home",
+    "the dress everybody fought about, blue and black or white and gold",
+    "i click on the wall with the pipette and the yellow is gone",
+    "remove yellow lamp color cast",
+    "butcher here, the meat looks greenish in my shop pictures because of the tube lights"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Lightroom Classic",
+      "kind": "software",
+      "year": null,
+      "how": "An eyedropper makes a clicked gray area neutral."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Color Grading Workflow Explained",
+      "url": "https://www.figma.com/resource-library/color-grading/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "White balance",
+      "url": "https://en.wikipedia.org/wiki/White_balance",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Color Correction in Animation (2026): The Secret to Polished Scenes - CGWire's Blog",
+      "url": "https://blog.cg-wire.com/color-correction-animation",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

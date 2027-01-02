@@ -1,0 +1,49 @@
+{
+  "term": "Sample size",
+  "aka": ["n"],
+  "meaning": "How many people or data points you measured, which decides how much you can trust the result.",
+  "definition": "Number of observations or participants included in a study or experiment.",
+  "phrases": [
+    "how many users do I need before trusting the result",
+    "only twelve people tried it, is that enough",
+    "number of participants in my survey",
+    "the little n equals in research reports",
+    "test ended too early with few visitors",
+    "how many playtesters should we recruit",
+    "beginner: how big the group being measured is",
+    "why do tiny studies give wild results"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Slow motion bias: Exploring the relation between time overestimation and increased perceived intentionality - PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837152",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Report full edit version",
+      "url": "https://projekter.aau.dk/projekter/files/414942586/Report_FULL_edit_version.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Understanding How We Make Accessible Games: Perspectives from The Games Industry and Players with Disabilities",
+      "url": "https://etheses.whiterose.ac.uk/id/eprint/36768/1/Kulik_206052439_Thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Power (statistics)",
+      "url": "https://en.wikipedia.org/wiki/Power_(statistics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A/B Testing for Startups: A Practical How-To Guide | The Real Startup Book",
+      "url": "https://kromatic.com/real-startup-book/5-out-of-the-box/ab-testing/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "term": "Constructive solid geometry",
+  "aka": ["CSG"],
+  "meaning": "Building an object entirely by adding, subtracting and overlapping simple solids such as blocks, balls and cylinders, and keeping that recipe instead of a finished skin.",
+  "definition": "Solid modeling method combining primitive solids through successive Boolean operations: union, difference and intersection.",
+  "phrases": [
+    "describe a machine part as block minus cylinder plus ball",
+    "build 3D objects in code from simple solids",
+    "how the vehicles in the first Tron film were put together",
+    "i would rather type my bracket as shapes plus and minus other shapes",
+    "the way openscad makes everything out of typed cubes, balls and cuts",
+    "everything in my design is just bricks and pipes stuck on or taken away",
+    "solids by adding and subtracting blocks",
+    "set theory from maths class, union and difference, but with solid bodies"
+  ],
+  "examples": [
+    {
+      "work": "Quake",
+      "kind": "game",
+      "year": 1996,
+      "how": "Its levels were assembled from simple solid blocks called brushes."
+    },
+    {
+      "work": "OpenSCAD",
+      "kind": "software",
+      "year": null,
+      "how": "Users write parts as code that adds and subtracts solids."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Solid modeling | Documentation - Roblox Creator Hub",
+      "url": "https://create.roblox.com/docs/parts/solid-modeling",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mathematical Topics",
+      "url": "https://gamemath.com/book/graphics.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Physics-Based Simulation",
+      "url": "https://phys-sim-book.github.io/print.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Constructive solid geometry",
+      "url": "https://en.wikipedia.org/wiki/Constructive_solid_geometry",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

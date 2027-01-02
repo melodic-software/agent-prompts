@@ -1,0 +1,43 @@
+{
+  "term": "Confusion matrix",
+  "aka": [],
+  "meaning": "A grid showing what the model guessed versus what was true, so you see which things it mixes up.",
+  "definition": "Table of predicted against actual classes, counting correct predictions and each kind of error.",
+  "phrases": [
+    "table of what my model mistakes for what",
+    "grid with true positives and false negatives",
+    "see which categories get mixed up",
+    "the colored squares chart with a dark diagonal",
+    "count false alarms against misses for a classifier",
+    "predicted versus actual in a two by two box",
+    "where does my image sorter get it wrong",
+    "the puzzled table thing from machine learning class"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Dissertation Sajedul",
+      "url": "https://www.cs.utep.edu/stalukder/publications/Dissertation_Sajedul.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Fuzzy Logic Testing Approach for Measuring Software Completeness",
+      "url": "https://mdpi.com/2073-8994/13/4/604",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Matthews correlation coefficient",
+      "url": "https://en.wikipedia.org/wiki/Matthews_correlation_coefficient",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is a confusion matrix? | IBM",
+      "url": "https://www.ibm.com/think/topics/confusion-matrix",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

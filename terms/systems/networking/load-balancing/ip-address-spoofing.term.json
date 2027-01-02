@@ -1,0 +1,31 @@
+{
+  "term": "IP address spoofing",
+  "aka": ["IP spoofing"],
+  "meaning": "Somebody sends internet traffic with a false sender number on it, so it seems to come from another computer and replies go to the wrong place.",
+  "definition": "Forging the source IP address of packets to impersonate another host or hide the sender.",
+  "phrases": [
+    "traffic claims to come from our own computer but we never sent it",
+    "stop strangers from faking where their internet messages come from",
+    "our game server is flooded and every sender number looks made up",
+    "we get complaints about attacks from our address though our machines were switched off",
+    "how kevin mitnick's 1994 christmas attack pretended to be a trusted machine",
+    "i watch the traffic and the answers go to someone who never asked",
+    "fake sender number internet packets",
+    "like writing the neighbour's return address on an envelope, only with computers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Guide to Integrating Forensic Techniques into Incident Response (NIST SP 800-86)",
+      "url": "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-86.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "IP address spoofing",
+      "url": "https://en.wikipedia.org/wiki/IP_address_spoofing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

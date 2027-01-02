@@ -1,0 +1,43 @@
+{
+  "term": "Undefined behavior",
+  "aka": ["UB"],
+  "meaning": "Code breaks a language rule so badly that anything at all may happen, including seeming to work.",
+  "definition": "Program behavior on which the language standard imposes no requirements, typically after a rule violation.",
+  "phrases": [
+    "Why does my C code work in debug but break when optimized?",
+    "Reading past an array gave a weird result, not a crash",
+    "The compiler removed my overflow check",
+    "Using a variable before setting it gives random things",
+    "What means anything can happen in C++?",
+    "Same code, different answers on different compilers",
+    "illegal code that still compiles and does strange stuff",
+    "Rust unsafe docs warn about it; what is it?"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CBMC",
+      "url": "https://www.cprover.org/cbmc/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "C++ Core Guidelines",
+      "url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RFC 9639: Free Lossless Audio Codec (FLAC)",
+      "url": "https://www.rfc-editor.org/rfc/rfc9639.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unreachable code",
+      "url": "https://en.wikipedia.org/wiki/Unreachable_code",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

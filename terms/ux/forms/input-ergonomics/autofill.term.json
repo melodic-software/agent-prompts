@@ -1,0 +1,38 @@
+{
+  "term": "Autofill",
+  "aka": ["Form autofill", "Browser autofill"],
+  "meaning": "My browser offers to put my saved name, home address and card details into an online form for me, all in one go.",
+  "definition": "Browser or password-manager feature that populates form fields with saved data.",
+  "phrases": [
+    "browser typed my name and address into the whole form for me",
+    "want people to complete checkout without typing details they saved before",
+    "shopping on my phone and my saved card details appeared with one tap",
+    "i am tired of typing the same shipping details in every shop",
+    "chrome remembers my street and card and drops them into every shop page",
+    "i tap my name above the keyboard, and all the boxes are suddenly full",
+    "browser completes form from saved data",
+    "like a secretary who knows my details already and does the paperwork in one go"
+  ],
+  "examples": [
+    {
+      "work": "Safari",
+      "kind": "software",
+      "year": null,
+      "how": "Fills in contact details, passwords and cards that you saved."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Autofill - Learn Forms",
+      "url": "https://web.dev/learn/forms/autofill/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Autofill",
+      "url": "https://en.wikipedia.org/wiki/Autofill",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

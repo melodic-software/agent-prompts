@@ -1,0 +1,37 @@
+{
+  "term": "Light absorption",
+  "aka": ["absorption"],
+  "meaning": "Light that is swallowed by smoke, water or colored glass and turned into heat, so what comes out is darker or tinted instead of redirected.",
+  "definition": "Loss of light in a medium as its energy converts to another form, often wavelength-dependent.",
+  "phrases": [
+    "black smoke should swallow light instead of glowing white",
+    "why does deep water look blue-green and darker further down",
+    "make thick colored glass darker than thin colored glass",
+    "my red wine renders pale however big i make the bottle",
+    "why was the smoke over the burning oil fields of kuwait so black",
+    "the thicker the pane, the less gets through, and the pane feels warm",
+    "light swallowed colored glass tint",
+    "a black t-shirt eats the sun and gets hot, does soot do that too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Nested dielectrics - Houdini documentation",
+      "url": "https://www.sidefx.com/docs/houdini/render/nested.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Physically Based Rendering: Volume Scattering Processes",
+      "url": "https://www.pbr-book.org/3ed-2018/Volume_Scattering/Volume_Scattering_Processes",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Translucency",
+      "url": "https://en.wikipedia.org/wiki/Translucency",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

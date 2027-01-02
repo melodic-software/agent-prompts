@@ -1,0 +1,50 @@
+{
+  "term": "Discrete cosine transform",
+  "aka": ["DCT"],
+  "meaning": "The math that describes each small square of a photo as a mix of smooth and ever finer wave patterns, so the finest can be dropped.",
+  "definition": "Transform that expresses a signal or pixel block as a sum of cosine basis functions.",
+  "phrases": [
+    "what math makes JPEG files so small",
+    "why does a heavily compressed photo break into little 8 by 8 squares",
+    "describe a picture block as a sum of stripe patterns",
+    "writing my own jpg encoder, what turns each 8x8 block into other numbers",
+    "computerphile video where a photo block is built from 64 striped tiles",
+    "a chart of 64 little squares going from plain to very fine checkers",
+    "math turning blocks into waves",
+    "like a recipe: lots of flat gray, some wide stripes, a pinch of fine stripes"
+  ],
+  "examples": [
+    {
+      "work": "JPEG",
+      "kind": "standard",
+      "year": 1992,
+      "how": "Transforms each 8 by 8 pixel block before rounding and packing it."
+    },
+    {
+      "work": "Discrete Cosine Transform",
+      "kind": "paper",
+      "year": 1974,
+      "how": "Ahmed, Natarajan and Rao introduce the transform."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Image forgery detection: a survey, Hany Farid",
+      "url": "https://farid.berkeley.edu/downloads/publications/spm09.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fourier Transform - HIPR2",
+      "url": "https://homepages.inf.ed.ac.uk/rbf/HIPR2/fourier.htm",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Discrete cosine transform",
+      "url": "https://en.wikipedia.org/wiki/Discrete_cosine_transform",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

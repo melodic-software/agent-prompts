@@ -1,0 +1,31 @@
+{
+  "term": "Optical flow motion blur",
+  "aka": ["pixel motion blur"],
+  "meaning": "Adding movement smear to finished footage that looks choppy, by letting software estimate how each part of the picture moves from frame to frame.",
+  "definition": "Motion blur synthesized on existing footage from per-pixel motion vectors estimated between frames.",
+  "phrases": [
+    "sped-up video looks choppy, add smear to the moving parts",
+    "filmed with a very fast shutter and the movement stutters",
+    "add natural streaks to a video that is already filmed",
+    "action cam footage in bright sun looks like a flipbook, can i smear it afterwards",
+    "the reelsmart plugin everyone recommends for choppy animation",
+    "switched the effect on and my frozen fan blades turned streaky",
+    "add streaks to stuttering finished video",
+    "my lego film is jerky, can the computer smear the men like real running"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Using time effects in After Effects | After Effects",
+      "url": "https://helpx.adobe.com/after-effects/using/time-effects.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Motion Blur | Shutter Angle, Uses and Film Examples | FilmDaft",
+      "url": "https://filmdaft.com/what-is-motion-blur-definition-and-film-examples/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

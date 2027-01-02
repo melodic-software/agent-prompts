@@ -1,0 +1,31 @@
+{
+  "term": "Triple buffering",
+  "aka": [],
+  "meaning": "Keeping a spare third picture in memory, so the graphics card can go on drawing while a finished one waits for the screen.",
+  "definition": "Buffering with three frame buffers, so rendering continues while a finished frame awaits display.",
+  "phrases": [
+    "frame rate drops to half when I turn on screen sync",
+    "graphics card waits for the monitor instead of drawing on",
+    "game option that uses one more stored picture for smoothness",
+    "turning on sync makes my game stutter between sixty and thirty",
+    "the extra smoothness switch beside vsync in pc game settings",
+    "the card finishes a picture and starts another while one waits its turn",
+    "third spare frame in memory",
+    "waiter keeps a spare plate ready so the chef never stops, for graphics"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Swap chain, Vulkan Tutorial",
+      "url": "https://vulkan-tutorial.com/Drawing_a_triangle/Presentation/Swap_chain",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

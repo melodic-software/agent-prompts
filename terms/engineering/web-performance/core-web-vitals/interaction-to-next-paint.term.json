@@ -1,0 +1,31 @@
+{
+  "term": "Interaction to Next Paint",
+  "aka": ["INP"],
+  "meaning": "One score for how quickly a page visibly reacts to clicks, taps and keys during the whole visit, judged by about the slowest one.",
+  "definition": "Core Web Vital for responsiveness: approximately the longest interaction latency of a visit, up to next paint.",
+  "phrases": [
+    "score for how fast a page reacts when people click",
+    "buttons feel sluggish, which number shows that for a whole visit",
+    "Google report says my site reacts too slowly on phones",
+    "customers say our filter boxes react like chewing gum, which score proves it",
+    "google brought it in march 2024 for clicks and keys, under 200 is good",
+    "i click through the whole page and the number shows about my worst click",
+    "google score for slowest click reaction",
+    "rate the web page like a waiter, by the longest you had to wave"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Interaction to Next Paint (INP)",
+      "url": "https://web.dev/articles/inp",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Event Timing API - W3C",
+      "url": "https://www.w3.org/TR/event-timing/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

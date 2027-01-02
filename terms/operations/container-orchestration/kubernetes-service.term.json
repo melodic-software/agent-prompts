@@ -1,0 +1,31 @@
+{
+  "term": "Kubernetes Service",
+  "aka": ["Service"],
+  "meaning": "A steady address in front of several copies of a program, so others can reach it as they come and go.",
+  "definition": "Kubernetes object giving a changing set of pods one stable network address and load balancing.",
+  "phrases": [
+    "pods change address, how do other apps find them",
+    "one stable name in front of many copies",
+    "connect my web app to the backend in the cluster",
+    "traffic should spread over identical pods",
+    "internal address that never changes after restarts",
+    "expose a port of my deployment to others",
+    "ClusterIP or NodePort, what are those part of",
+    "the sevice yaml beside my deployment"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Best practices for GKE scalability | Google Kubernetes Engine (GKE) | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/kubernetes-engine/docs/concepts/planning-scalability",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Kubernetes Ingress? | IBM",
+      "url": "https://www.ibm.com/think/topics/kubernetes-ingress",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

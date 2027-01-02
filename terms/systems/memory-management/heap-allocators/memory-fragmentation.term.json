@@ -1,0 +1,37 @@
+{
+  "term": "Memory fragmentation",
+  "aka": ["fragmentation", "heap fragmentation"],
+  "meaning": "Enough memory is free in total, but it is scattered in small gaps or wasted as padding, so a big request fails or the program takes more than it needs.",
+  "definition": "Memory waste from scattered free gaps or oversized allocations.",
+  "phrases": [
+    "plenty of free memory but a big request still fails",
+    "want my server's memory use to stop growing though it holds no more",
+    "game runs for hours, then cannot load a level despite free memory",
+    "server process is 3 gb but my data is only 1 gb, and the leak checker finds nothing",
+    "redis reports a ratio above 1.5 and says its ram is full of holes",
+    "i request and release different sizes for hours, then it fails although there is room",
+    "ram full of small unusable gaps",
+    "my wardrobe has space everywhere, just never enough in one spot for the winter coat"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Physical Page Allocation",
+      "url": "https://www.kernel.org/doc/gorman/html/understand/understand009.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memory fragmentation",
+      "url": "https://en.wikipedia.org/wiki/Memory_fragmentation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Object Pool, Game Programming Patterns",
+      "url": "https://gameprogrammingpatterns.com/object-pool.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

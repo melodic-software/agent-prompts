@@ -1,0 +1,31 @@
+{
+  "term": "GC write barrier",
+  "aka": ["write barrier"],
+  "meaning": "A tiny bit of extra code runs whenever the program saves a link inside data, so memory cleanup learns of it.",
+  "definition": "Compiler-inserted code run on reference stores into the heap, recording changes for the collector.",
+  "phrases": [
+    "why does storing a reference in an object cost extra in my language",
+    "tell the background cleanup when my code changes a pointer",
+    "cleanup of young objects must know which old objects point to them",
+    "saving an object into a field is slower than saving a number, why",
+    "go puts an extra flag check in front of pointer assignments because of its cleanup",
+    "i set one field in java, and the machine code also touches some other table",
+    "hook on pointer store for collector",
+    "whenever the librarian moves a card, she has to ring the cleaner's bell"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "LLVM Language Reference Manual",
+      "url": "https://llvm.org/docs/LangRef.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Write barrier",
+      "url": "https://en.wikipedia.org/wiki/Write_barrier",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

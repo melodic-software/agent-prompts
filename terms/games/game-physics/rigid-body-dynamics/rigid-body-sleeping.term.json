@@ -1,0 +1,31 @@
+{
+  "term": "Rigid body sleeping",
+  "aka": ["sleeping", "body deactivation", "body sleeping"],
+  "meaning": "The game stops calculating objects that have come to rest and starts again when something bumps them, so that a settled pile costs almost nothing.",
+  "definition": "Optimization that drops resting bodies or simulation islands from simulation until a contact, force or call wakes them.",
+  "phrases": [
+    "hundreds of fallen crates slow the game even when lying still",
+    "stop calculating objects that no longer move",
+    "crate hangs in the air after I removed the floor beneath it",
+    "cpu is still busy although every barrel on the level has been lying there for minutes",
+    "in garry's mod a big heap stops lagging once it has settled",
+    "the barrels freeze when nothing touches them and go on when i kick one",
+    "pause physics for resting things",
+    "like a screen going dark when nobody touches the mouse, but for bricks"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Box2D documentation: Simulation",
+      "url": "https://box2d.org/documentation/md_simulation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PhysX: Rigid Body Dynamics",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.4.1/docs/RigidBodyDynamics.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

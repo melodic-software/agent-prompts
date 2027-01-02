@@ -1,0 +1,43 @@
+{
+  "term": "Portrait orientation",
+  "aka": ["portrait", "vertical orientation"],
+  "meaning": "Taller than wide, like a phone held upright.",
+  "definition": "Orientation of a picture, screen or page that is higher than it is wide.",
+  "phrases": [
+    "hold the phone upright",
+    "taller than wide picture",
+    "make my page or screen stand up not sideways",
+    "game designed for one thumb held upright",
+    "monitor rotated to be tall",
+    "setting for a vertical document",
+    "upright shape like a painting of a face",
+    "person mode for photos"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Media Queries Level 5, W3C",
+      "url": "https://www.w3.org/TR/mediaqueries-5/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ooh, What’s This Button Do? Physical Requirements of Video Gaming",
+      "url": "https://macsphere.mcmaster.ca/bitstream/11375/24028/2/soraine_sasha_m_2018october_msc.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Display aspect ratio",
+      "url": "https://en.wikipedia.org/wiki/Display_aspect_ratio",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Ultimate Guide To Responsive Images On The Web",
+      "url": "https://www.debugbear.com/blog/responsive-images",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

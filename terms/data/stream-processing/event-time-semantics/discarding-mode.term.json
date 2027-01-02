@@ -1,0 +1,31 @@
+{
+  "term": "Discarding mode",
+  "aka": [],
+  "meaning": "Each time a live count for the same time period is sent again, I want only what came in since the last report, and the receiver adds it up.",
+  "definition": "Accumulation mode in which window contents are cleared after each pane, so each holds only new data.",
+  "phrases": [
+    "each update should contain only the new events since the last update",
+    "clear the contents after every early result to save memory",
+    "latest number for this hour is smaller than the previous one",
+    "my dashboard adds up the previews itself, so stop sending it the whole total again and again",
+    "apache beam setting that makes each early result start again from zero",
+    "first it said 5, then 3, then 2, and i have to add them to get 10",
+    "send only increase since last report",
+    "waiter brings a new bill for just the last round of drinks, not for the whole evening"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Apache Beam Programming Guide",
+      "url": "https://beam.apache.org/documentation/programming-guide/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Streaming 102: The world beyond batch",
+      "url": "https://www.oreilly.com/radar/the-world-beyond-batch-streaming-102/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

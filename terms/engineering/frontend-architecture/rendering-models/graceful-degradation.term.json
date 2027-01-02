@@ -1,0 +1,38 @@
+{
+  "term": "Graceful degradation",
+  "aka": [],
+  "meaning": "A product is built for the best, newest setup first, yet on older or weaker ones it loses extras while its main job still works.",
+  "definition": "Design approach that targets capable environments first, keeping core functions where features are missing.",
+  "phrases": [
+    "fancy site should still be usable in an old browser",
+    "animations fail on weak devices, but people can still order",
+    "plan a simpler fallback for browsers that lack a new feature",
+    "our 3d shop should still sell stuff on a ten year old tablet",
+    "gmail used to offer a plain html version for slow or old browsers",
+    "no animations on my old laptop, the page looks plainer, but i can still buy",
+    "still works without newest features",
+    "a broken escalator is still stairs, same idea for websites"
+  ],
+  "examples": [
+    {
+      "work": "Gmail",
+      "kind": "website",
+      "year": null,
+      "how": "Long offered a basic HTML view for browsers lacking support."
+    }
+  ],
+  "sources": [
+    {
+      "title": "MDN Glossary: Graceful degradation",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Graceful_degradation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Forward compatibility",
+      "url": "https://en.wikipedia.org/wiki/Forward_compatibility",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

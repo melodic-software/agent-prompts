@@ -1,0 +1,31 @@
+{
+  "term": "Sun disk",
+  "aka": [],
+  "meaning": "The round bright circle you see where the sun is in the sky, separate from the light and glow it gives.",
+  "definition": "Visible circle of the sun in a rendered sky, defined by angular size and limb darkening.",
+  "phrases": [
+    "the round sun in my game sky is too big",
+    "how do I make the actual sun circle visible in the sky",
+    "bright ball in the sky, change its size",
+    "my sky has light but no visible sun shape",
+    "the edge of the sun looks too hard, how to soften it",
+    "white circle where the light comes from in the skybox",
+    "separate the glow around the sun from the circle itself",
+    "beginner: sun sprite size in the sky shader"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "A Scalable and Production Ready Sky and Atmosphere Rendering Technique",
+      "url": "https://diglib7.eg.org/bitstream/handle/10.1111/cgf14050/v39i4pp013-022.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Night sky rendering",
+      "url": "https://dcgi.fel.cvut.cz/wp-content/wpallimport-dist/theses/pdf/theses-2022-poznimic-thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    }
+  ]
+}

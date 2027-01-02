@@ -1,0 +1,50 @@
+{
+  "term": "Monochrome",
+  "aka": [],
+  "meaning": "A picture made only of lighter and darker shades of one color, most often grays from black to white, without any other colors.",
+  "definition": "Image in one hue's values, in photography usually black-and-white.",
+  "phrases": [
+    "make the whole picture use shades of just one color",
+    "game world with only black, white and gray shadows",
+    "turn my photo into tones of blue only",
+    "my poster has too many colors, i want only blues from pale to navy",
+    "the film roma, no red or green anywhere, only grays",
+    "everything looks drawn with one brown crayon, sometimes pressed hard, sometimes lightly",
+    "single color light to dark shades",
+    "i knit with five yarns of the same green, what is that look called in pictures"
+  ],
+  "examples": [
+    {
+      "work": "Roma",
+      "kind": "film",
+      "year": 2018,
+      "how": "The whole film is told in black, white and grays."
+    },
+    {
+      "work": "Limbo",
+      "kind": "game",
+      "year": 2010,
+      "how": "A boy crosses a world of black silhouettes and gray mist."
+    },
+    {
+      "work": "Schindler's List",
+      "kind": "film",
+      "year": 1993,
+      "how": "Almost entirely in black and white, with a few colored exceptions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Video Game Art Styles: How to Pick One and Stay Consistent",
+      "url": "https://unity.com/blog/game-art-styles-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Monochrome",
+      "url": "https://en.wikipedia.org/wiki/Monochrome",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

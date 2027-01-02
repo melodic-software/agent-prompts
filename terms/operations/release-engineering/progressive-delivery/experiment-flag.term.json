@@ -1,0 +1,31 @@
+{
+  "term": "Experiment flag",
+  "aka": ["experiment toggle"],
+  "meaning": "A switch in the program shows one version to some randomly chosen users and another to the rest, only until it is clear which does better.",
+  "definition": "Feature flag that assigns user cohorts to variants for A/B or multivariate testing.",
+  "phrases": [
+    "my friend sees a different button than me in the same app",
+    "show half the visitors a new page and compare the sales",
+    "streaming site shows me other pictures than my sister, is it testing",
+    "we argue about which headline sells better, let chance decide who sees what",
+    "google tried dozens of blues for its links on different people",
+    "with my other account the page looks different, and next month both are the same",
+    "random user groups, compare two variants",
+    "doctor here, half the patients get the new pill, can a website do that with a button"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Feature Toggles (aka Feature Flags)",
+      "url": "https://martinfowler.com/articles/feature-toggles.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Statsig Glossary - Types Of Feature Flags",
+      "url": "https://www.statsig.com/glossary/types-of-feature-flags",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

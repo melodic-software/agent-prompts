@@ -1,0 +1,31 @@
+{
+  "term": "Accordion",
+  "aka": [],
+  "meaning": "A stack of headings on a page where clicking one unfolds the text beneath it, and often folds the one that was open before.",
+  "definition": "Stacked set of headings, each expanding or collapsing its own content panel.",
+  "phrases": [
+    "list of questions where the answer slides open when I click it",
+    "fit many sections on one page by folding them under their titles",
+    "help page where each heading has a plus sign that opens it",
+    "my faq page is endless, visitors should open only the answer they want",
+    "google's \"people also ask\" questions that fold open under the results",
+    "i press a title, text drops open under it, and the previous one shuts",
+    "folding questions and answers list",
+    "like a paper fan of headings, i pull one open and the other snaps shut"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Accordion Pattern, ARIA Authoring Practices Guide",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/accordion/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Accordion (GUI)",
+      "url": "https://en.wikipedia.org/wiki/Accordion_(GUI)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

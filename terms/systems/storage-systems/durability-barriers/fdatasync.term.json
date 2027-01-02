@@ -1,0 +1,38 @@
+{
+  "term": "Fdatasync",
+  "aka": [],
+  "meaning": "A command by which a program makes sure a file's contents really are on disk, skipping unimportant details such as the time of the last change to save work.",
+  "definition": "System call that flushes a file's data, and only retrieval-critical metadata, to durable storage.",
+  "phrases": [
+    "force file contents to disk but skip updating the modified time",
+    "faster way to make database log entries survive a power cut",
+    "flush a file safely without the extra write for its timestamps",
+    "each commit causes two disk writes and one of them is merely the file's date",
+    "what postgres takes by default on linux for wal_sync_method",
+    "trace shows my database waiting for a call that flushes the contents and nothing else",
+    "flush contents without modification time",
+    "bring the letter right now, the entry in the delivery book can wait"
+  ],
+  "examples": [
+    {
+      "work": "PostgreSQL",
+      "kind": "software",
+      "year": null,
+      "how": "Can use the call to make its write-ahead log durable."
+    }
+  ],
+  "sources": [
+    {
+      "title": "fdatasync(2), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man2/fdatasync.2.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fsync",
+      "url": "https://en.wikipedia.org/wiki/Fsync",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

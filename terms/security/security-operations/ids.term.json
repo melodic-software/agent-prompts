@@ -1,0 +1,49 @@
+{
+  "term": "IDS",
+  "aka": ["intrusion detection system"],
+  "meaning": "A burglar alarm for computers and networks: it watches traffic and warns when something looks like a break-in.",
+  "definition": "System that monitors network or host activity and alerts on signs of attack or policy violation.",
+  "phrases": [
+    "Alarm that warns when someone is attacking the network",
+    "monitor traffic and notify us of suspicious patterns",
+    "like a firewall but it only warns, what is it",
+    "Snort or Suricata is an example of what?",
+    "burglar alarm for servers",
+    "detect someone scanning our ports",
+    "watch a machine for files being tampered with",
+    "system raises a warning about a known exploit passing by"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Guide to Integrating Forensic Techniques into Incident Response (NIST SP 800-86)",
+      "url": "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-86.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSIRT Services Framework (FIRST)",
+      "url": "https://www.first.org/standards/frameworks/csirts/csirt_services_framework_v2.1",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Open Challenges in Multi-Agent Security: Towards Secure Systems of Interacting AI Agents",
+      "url": "https://arxiv.org/pdf/2505.02077",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DWagner DesignPrinciples",
+      "url": "https://home.uncg.edu/cmp/faculty/srtate/495.s15/DWagner-DesignPrinciples.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Computer security",
+      "url": "https://en.wikipedia.org/wiki/Computer_security",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

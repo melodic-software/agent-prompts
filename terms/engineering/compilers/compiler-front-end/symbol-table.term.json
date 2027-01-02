@@ -1,0 +1,44 @@
+{
+  "term": "Symbol table",
+  "aka": [],
+  "meaning": "While translating code, the tool keeps a directory of every name it has met: what it is, its type, and where it counts.",
+  "definition": "Compiler data structure mapping identifiers to attributes such as kind, type and scope.",
+  "phrases": [
+    "how does a compiler remember what each variable name means",
+    "same variable name in two functions, how are they kept apart",
+    "building my own language, where do I store declared names and types",
+    "my little compiler doesn't notice that a name was declared twice, what should it keep",
+    "college project where our c compiler had a hash map of all names per block",
+    "where is it written down that 'total' is an int and only exists inside these braces",
+    "compiler name lookup type scope",
+    "a phone book for a program, every name with what it is and where it lives"
+  ],
+  "examples": [
+    {
+      "work": "Compilers: Principles, Techniques, and Tools",
+      "kind": "book",
+      "year": 1986,
+      "how": "Describes it as a structure used by all phases."
+    },
+    {
+      "work": "Python",
+      "kind": "software",
+      "year": null,
+      "how": "Its standard library has a module for inspecting the compiler's symbol tables."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fuzzing with Generators - The Fuzzing Book",
+      "url": "https://www.fuzzingbook.org/html/GeneratorGrammarFuzzer.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Symbol table",
+      "url": "https://en.wikipedia.org/wiki/Symbol_table",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

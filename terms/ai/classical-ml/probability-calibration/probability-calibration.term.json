@@ -1,0 +1,37 @@
+{
+  "term": "Probability calibration",
+  "aka": ["Confidence calibration", "calibration", "Classifier calibration"],
+  "meaning": "When the model says seventy percent, it should come true about seven times in ten. I want its stated chances to match reality.",
+  "definition": "Agreement of predicted probabilities with observed frequencies, or post-processing that achieves it.",
+  "phrases": [
+    "model says ninety percent sure but is right only half the time",
+    "make the predicted chances match how often things really happen",
+    "does it rain on seven of ten days with a seventy percent forecast",
+    "it always says 99 percent, even when it is dead wrong, i cannot plan with that",
+    "fivethirtyeight checked whether its 70 percent favorites really won 70 percent of the time",
+    "i gathered all the 80 percent guesses and only 55 of 100 came true",
+    "make confidence numbers honest",
+    "my buddy is sure of everything and often wrong, how to fix a machine like that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Probability calibration",
+      "url": "https://scikit-learn.org/stable/modules/calibration.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Calibration Error",
+      "url": "https://lightning.ai/docs/torchmetrics/stable/classification/calibration_error.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Assessing the performance of prediction models: a framework for traditional and novel measures",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3575184/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

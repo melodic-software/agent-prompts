@@ -1,0 +1,44 @@
+{
+  "term": "Card zone",
+  "aka": ["game zone", "zone"],
+  "meaning": "One of the separate places where a card can be during play, such as the deck, your hand, the table or the used-cards pile.",
+  "definition": "Game area for cards, such as library or hand, with its own visibility and usage rules.",
+  "phrases": [
+    "does this card still work when it is in the used pile",
+    "name for deck, hand, table and discard pile all together",
+    "how do I program where each card is at any moment in my game",
+    "my rulebook needs one word for every place a card can sit",
+    "yu-gi-oh play mat with printed boxes for where each card goes",
+    "cards move from one area to another and different rules count there",
+    "areas where cards can be",
+    "like rooms in a house, but for cards, each with its own rules"
+  ],
+  "examples": [
+    {
+      "work": "Yu-Gi-Oh! Trading Card Game",
+      "kind": "game",
+      "year": 1999,
+      "how": "The printed mat marks places for monsters, spells and the graveyard."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Magic: The Gathering Comprehensive Rules",
+      "url": "https://media.wizards.com/2024/downloads/MagicCompRules%2020240206.txt",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Legends of Runeterra #2: A dive into its gameplay",
+      "url": "https://gamedeveloper.com/business/legends-of-runeterra-2-a-dive-into-its-gameplay",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Zone - Magic: The Gathering Wiki",
+      "url": "https://mtg.wiki/page/Zone",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

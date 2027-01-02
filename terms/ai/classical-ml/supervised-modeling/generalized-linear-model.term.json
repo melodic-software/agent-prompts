@@ -1,0 +1,38 @@
+{
+  "term": "Generalized linear model",
+  "aka": ["GLM"],
+  "meaning": "I want the simplicity of adding up weighted inputs, but my outcome is a count, a yes or no, or a cost never below zero, not a bell-shaped number.",
+  "definition": "Regression family linking a linear predictor through a link function to exponential-family outcomes.",
+  "phrases": [
+    "my straight-line formula predicts negative numbers of accidents",
+    "one family of simple formulas for counts, yes or no answers and costs",
+    "how insurers turn age and car type into an expected number of claims",
+    "broken windows per street can't go below zero, but my straight line does",
+    "the r command where you write family equals poisson or binomial",
+    "i pick the kind of outcome and a matching curve, then multiply and add as usual",
+    "weighted sum for counts and yes-no",
+    "vet: how many ticks will a dog have given its age, never minus two"
+  ],
+  "examples": [
+    {
+      "work": "Generalized Linear Models",
+      "kind": "paper",
+      "year": 1972,
+      "how": "Nelder and Wedderburn unite several regression methods under this name."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Linear Models",
+      "url": "https://scikit-learn.org/stable/modules/linear_model.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Generalized linear model",
+      "url": "https://en.wikipedia.org/wiki/Generalized_linear_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

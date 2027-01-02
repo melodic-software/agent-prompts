@@ -1,0 +1,38 @@
+{
+  "term": "Image segmentation",
+  "aka": ["Segmentation"],
+  "meaning": "The computer divides a whole picture into separate areas, such as sky, road and person, by deciding for every single dot which area it belongs to.",
+  "definition": "Partitioning of an image into regions by assigning a label to every pixel.",
+  "phrases": [
+    "the software colored in every region of my photo separately",
+    "split a picture into its parts automatically, dot by dot",
+    "medical scan where the tumor area is marked off from healthy tissue",
+    "i need to know how much of each drone photo is roof, lawn and road",
+    "meta's segment anything, what is that sort of thing called",
+    "street photo where the road is purple, cars blue and people red all over",
+    "label every pixel region photo",
+    "like a map of countries, every spot of my picture belongs to some area"
+  ],
+  "examples": [
+    {
+      "work": "Segment Anything",
+      "kind": "paper",
+      "year": 2023,
+      "how": "Presents a model that outlines objects from clicks or boxes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Clustering performance evaluation, scikit-learn",
+      "url": "https://scikit-learn.org/stable/modules/clustering.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Image segmentation",
+      "url": "https://en.wikipedia.org/wiki/Image_segmentation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

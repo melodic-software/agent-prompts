@@ -1,0 +1,31 @@
+{
+  "term": "Queueing theory",
+  "aka": ["queuing theory"],
+  "meaning": "The mathematics of standing in line: from how often people arrive and how long each one takes, it predicts how long the lines and the waits will be.",
+  "definition": "Mathematical study of waiting lines, relating arrivals, service times and servers to waits and lengths.",
+  "phrases": [
+    "math for predicting how long lines get at a checkout",
+    "why do waits explode when a server is almost fully busy",
+    "calculate how many counters or servers I need for random visitors",
+    "is there a science for planning lines at festival gates, hospitals and servers",
+    "danish telephone engineer who worked out how many lines an exchange needs",
+    "i watch people arrive, wait, get served and leave, and want to calculate all that",
+    "waiting lines mathematics, arrivals, crowding",
+    "why is the other line always faster, can you study that at university"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Queueing theory",
+      "url": "https://en.wikipedia.org/wiki/Queueing_theory",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Avoiding insurmountable queue backlogs | AWS Builder Center",
+      "url": "https://builder.aws.com/content/3EuRcgkTP1MI0c7zM8W6HL3WIqA/avoiding-insurmountable-queue-backlogs",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

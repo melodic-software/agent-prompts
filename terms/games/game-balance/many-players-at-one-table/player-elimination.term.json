@@ -1,0 +1,57 @@
+{
+  "term": "Player elimination",
+  "aka": ["elimination"],
+  "meaning": "Somebody loses everything and is out for good, then has to sit and watch while the others play on until the end.",
+  "definition": "Rule removing a player from further participation before the game ends.",
+  "phrases": [
+    "my friend went broke early and was bored for an hour",
+    "group game where nobody has to leave before the end",
+    "in Risk I lost my last army and had to watch",
+    "my daughter cried because she was out first and had nothing to do",
+    "musical chairs: once you're out you only get to watch",
+    "i've been dead for ten minutes and just fetch drinks for the others",
+    "out of the game early waiting",
+    "in boxing the loser can go home, in our game he sits there for two hours"
+  ],
+  "examples": [
+    {
+      "work": "Exploding Kittens",
+      "kind": "game",
+      "year": 2015,
+      "how": "Whoever draws an exploding kitten without a defuse card is out."
+    },
+    {
+      "work": "Coup",
+      "kind": "game",
+      "year": 2012,
+      "how": "Players who lose both their cards are out; the last one wins."
+    },
+    {
+      "work": "Risk",
+      "kind": "game",
+      "year": 1957,
+      "how": "A player who loses the last army is out of the game."
+    }
+  ],
+  "sources": [
+    {
+      "title": "topical media & game development",
+      "url": "https://math.vu.nl/~eliens/demo/pattern-playerelimination.html",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Eurogame",
+      "url": "https://en.wikipedia.org/wiki/Eurogame",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GAME ELEMENTS: ELIMINATION - League of Gamemakers",
+      "url": "https://leagueofgamemakers.com/game-elements-elimination",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

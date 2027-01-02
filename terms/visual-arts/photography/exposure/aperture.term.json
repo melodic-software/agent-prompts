@@ -1,0 +1,38 @@
+{
+  "term": "Aperture",
+  "aka": ["Lens aperture"],
+  "meaning": "The adjustable hole inside a lens that lets light through; making it wider brightens the picture and blurs what lies in front of and behind the subject.",
+  "definition": "Adjustable lens opening that controls how much light reaches the film or sensor, and depth of field.",
+  "phrases": [
+    "hole in the camera lens that gets bigger and smaller",
+    "which lens setting makes the picture brighter and the background blurry",
+    "little blades inside an old lens that close when I turn the ring",
+    "restaurant pictures too dark, what do i open up so i don't need the flash",
+    "the 1.8 in my phone's camera specs, lower is supposed to be better",
+    "i look into the lens and something opens and shuts like a cat's pupil",
+    "lens opening size light blur",
+    "plumber asks if there is a valve in the camera for more or less light"
+  ],
+  "examples": [
+    {
+      "work": "Barry Lyndon",
+      "kind": "film",
+      "year": 1975,
+      "how": "Candlelit scenes were filmed through lenses with an extremely wide opening."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Aperture",
+      "url": "https://en.wikipedia.org/wiki/Aperture",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Automatic Exposure Using a Luminance Histogram | Bruno Opsenica's Blog",
+      "url": "https://bruop.github.io/exposure/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Precondition",
+  "aka": [],
+  "meaning": "Something that must already be true before you may call a piece of code. If it is not, the code promises nothing, and the caller is to blame.",
+  "definition": "Condition the caller must satisfy before an operation; otherwise its behavior is not guaranteed.",
+  "phrases": [
+    "what must be true before my function may be called",
+    "say that the list must not be empty when somebody calls this",
+    "whose fault is it if a function gets a negative number",
+    "callers pass me a file they never opened and then complain that reading fails",
+    "kotlin's require at the top of a function that throws when the argument is wrong",
+    "the first lines of my function check the arguments before anything else happens",
+    "caller must ensure this before calling",
+    "you must be this tall to ride, but for a function"
+  ],
+  "examples": [
+    {
+      "work": "Dafny",
+      "kind": "software",
+      "year": null,
+      "how": "The verifier rejects a call that may break the method's stated demands."
+    },
+    {
+      "work": "Eiffel",
+      "kind": "software",
+      "year": null,
+      "how": "The language has a \"require\" part at the start of a routine."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Reading 12: Defining ADTs with Interfaces, Generics, Enums, and Functions",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/12-interfaces-generics-enums/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Symbolic Fuzzing - The Fuzzing Book",
+      "url": "https://www.fuzzingbook.org/html/SymbolicFuzzer.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Precondition",
+      "url": "https://en.wikipedia.org/wiki/Precondition",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

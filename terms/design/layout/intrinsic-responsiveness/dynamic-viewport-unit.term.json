@@ -1,0 +1,31 @@
+{
+  "term": "Dynamic viewport unit",
+  "aka": ["dynamic viewport-percentage unit"],
+  "meaning": "A full-height section on a phone always fits exactly the visible area, and adjusts when the browser's address bar slides away or comes back.",
+  "definition": "CSS viewport-percentage unit that tracks the viewport as browser toolbars expand and retract.",
+  "phrases": [
+    "The bottom button hides behind the address bar on my phone",
+    "I want a section to fill exactly the visible phone screen",
+    "My full-screen page is slightly too tall in the mobile browser",
+    "my 100vh block jumps when the bar at the top of the mobile browser slides off",
+    "safari on iphone cuts off the end of every full-height page i build",
+    "i scroll a bit, the web address disappears and the picture grows to fill the gap",
+    "phone screen height minus browser bar",
+    "the window gets taller when the blind goes up and my curtain should follow"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Values and Units Module Level 4 (W3C)",
+      "url": "https://www.w3.org/TR/css-values-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "length - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/length",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

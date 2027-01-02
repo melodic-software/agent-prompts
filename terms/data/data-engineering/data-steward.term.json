@@ -1,0 +1,31 @@
+{
+  "term": "Data steward",
+  "aka": ["steward"],
+  "meaning": "The person who looks after data day to day, keeping its meanings documented and its errors fixed.",
+  "definition": "Role responsible for the daily quality, definitions and correct use of a data domain.",
+  "phrases": [
+    "Who keeps the data definitions up to date?",
+    "Someone to chase and fix bad records daily",
+    "Role that maintains the glossary of business fields",
+    "The caretaker of a dataset, not the boss of it",
+    "person handling data quality issues for a department",
+    "Job posting mentions looking after master records",
+    "Is it the flight attendant of databases?",
+    "Analysts need someone to ask what a column means"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Data steward",
+      "url": "https://en.wikipedia.org/wiki/Data_steward",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "What is Data Governance? | IBM",
+      "url": "https://www.ibm.com/think/topics/data-governance",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

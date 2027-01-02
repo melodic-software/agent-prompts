@@ -1,0 +1,31 @@
+{
+  "term": "Input canonicalization",
+  "aka": ["canonicalization"],
+  "meaning": "Turn all the different spellings of the same file path or address into one standard form before checking it, so that disguised versions cannot slip past.",
+  "definition": "Converting input with multiple representations into one canonical form before validating or using it.",
+  "phrases": [
+    "blocked folder still reachable when the path is written in odd characters",
+    "bring all ways of writing an address into one form before checking",
+    "percent signs in the link got around our filter",
+    "our block on the admin folder fails if someone writes it in capitals or with %2e",
+    "microsoft's web server in 2000 missed slashes that were spelled in unicode",
+    "i wrote the same file name in five ways and only one was stopped",
+    "unify spelling before checking paths",
+    "first turn all nicknames into real names, then look at the guest list"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CWE-180: Incorrect Behavior Order: Validate Before Canonicalize",
+      "url": "https://cwe.mitre.org/data/definitions/180.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Canonicalization",
+      "url": "https://en.wikipedia.org/wiki/Canonicalization",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

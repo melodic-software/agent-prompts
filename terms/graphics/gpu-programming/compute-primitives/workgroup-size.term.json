@@ -1,0 +1,31 @@
+{
+  "term": "Workgroup size",
+  "aka": ["thread group size", "local size"],
+  "meaning": "The number of threads, written into the program as three numbers such as 8 by 8 by 1, that form one cooperating team on graphics cards.",
+  "definition": "Three-dimensional count of threads in each compute shader workgroup.",
+  "phrases": [
+    "what do the three numbers above my compute shader mean",
+    "should I pick 64 or 8 by 8 threads per group",
+    "my image effect only covers part of the picture after changing thread numbers",
+    "i start 100 groups and get 6400 threads, where does the 64 come from",
+    "the numthreads line in every new Unity compute shader, what should i put there",
+    "i wrote 1, 1, 1 in the square brackets and everything became terribly slow",
+    "threads per team x y z",
+    "how many kids should sit at one table when the class paints a giant poster"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "WebGPU Shading Language",
+      "url": "https://www.w3.org/TR/WGSL/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WebGPU Fundamentals: Compute Shader Basics",
+      "url": "https://webgpufundamentals.org/webgpu/lessons/webgpu-compute-shaders.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

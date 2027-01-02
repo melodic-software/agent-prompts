@@ -1,0 +1,31 @@
+{
+  "term": "Idempotent method",
+  "aka": ["Idempotent HTTP method"],
+  "meaning": "Some kinds of web request can be sent once or five times and leave the server in the same state, like pressing an elevator button that is already lit.",
+  "definition": "HTTP method whose intended server effect is identical for one or several identical requests.",
+  "phrases": [
+    "which web requests can I repeat without doing the thing twice",
+    "why is deleting twice fine but submitting twice is not",
+    "browser warns about resending a form but not about reloading a page",
+    "network is flaky, may my script just blindly fire put and delete again",
+    "pressing the crosswalk button ten times changes nothing, which http verbs are like that",
+    "i send put five times and have one record, with post i have five",
+    "put versus post, repeating harmless",
+    "math teacher: rounding a rounded number changes nothing, do web calls have that too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 9110: HTTP Semantics",
+      "url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Idempotent (MDN glossary)",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Idempotent",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

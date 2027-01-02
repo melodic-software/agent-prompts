@@ -1,0 +1,31 @@
+{
+  "term": "Camera rig (games)",
+  "aka": [],
+  "meaning": "The invisible setup of holders and rules that carries the game camera and decides where it goes.",
+  "definition": "Hierarchy of pivots, offsets and constraints that together position and aim a game camera.",
+  "phrases": [
+    "the setup that holds my game camera and moves it",
+    "camera needs separate parts for turning and tilting",
+    "where do I put follow and rotate logic for the view",
+    "invisible objects the camera is attached to",
+    "build a reusable camera setup for my game",
+    "orbiting view gets tangled, how to structure it",
+    "engine template object with camera inside other objects",
+    "beginner: the camera skeleton in the scene"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "XR Interaction Toolkit: Locomotion",
+      "url": "https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@2.5/manual/locomotion.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Gameplay Camera System Quick Start | Unreal Engine 5.9 ドキュメンテーション | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/ja-jp/unreal-engine/gameplay-camera-system-quick-start",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Deep compositing",
+  "aka": ["deep image compositing"],
+  "meaning": "Each pixel remembers many things at different distances, such as layers of smoke, so a creature can be placed inside the cloud later without cutting holes for it beforehand.",
+  "definition": "Compositing of deep images, whose pixels hold multiple samples with color, opacity and depth.",
+  "phrases": [
+    "put a character inside smoke after both were rendered separately",
+    "combine fur and fog renders without masks for who is in front",
+    "huge render files that remember every layer of smoke in each pixel",
+    "the cloud gets changed every day and i have to redo all the cutouts of the plane",
+    "how they put ape fur, rain and smoke together on the new planet of the apes films",
+    "my exr is two gigabytes and each pixel lists dozens of values from front to back",
+    "many distances per pixel smoke merge",
+    "photo of a layer cake where i can still push a cherry between the layers later"
+  ],
+  "examples": [
+    {
+      "work": "OpenEXR",
+      "kind": "software",
+      "year": null,
+      "how": "The file format can store many depth samples per pixel."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Deep Compositing",
+      "url": "https://learn.foundry.com/nuke/17.1/content/comp_environment/deep/deep_compositing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deep image compositing",
+      "url": "https://en.wikipedia.org/wiki/Deep_image_compositing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Chapter 5: Master Lighting - Chris Brejon",
+      "url": "https://chrisbrejon.com/cg-cinematography/chapter-5-master-lighting/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

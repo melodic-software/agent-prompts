@@ -1,0 +1,50 @@
+{
+  "term": "Business rule",
+  "aka": [],
+  "meaning": "A policy the company itself lives by, such as \"orders above 500 need a manager's approval\", which every form, program and employee has to follow.",
+  "definition": "Statement that defines or constrains how a business operates, independent of any software enforcing it.",
+  "phrases": [
+    "refunds only within 30 days, what are such company policies called",
+    "where to write down company policies that software must enforce",
+    "shop checkout refuses a discount because of a company policy",
+    "our cashiers all handle returns differently, where do we lay down how it works",
+    "netflix stops me after a certain number of screens, that's company policy built into software",
+    "the program says no because the order is over 500 and needs a signature",
+    "company policy every program follows",
+    "mom says no dessert before dinner, do firms have such house laws for their computers"
+  ],
+  "examples": [
+    {
+      "work": "Semantics of Business Vocabulary and Business Rules",
+      "kind": "standard",
+      "year": 2008,
+      "how": "An OMG standard for expressing them in structured natural language."
+    },
+    {
+      "work": "Drools",
+      "kind": "software",
+      "year": null,
+      "how": "A rules engine that keeps such rules apart from application code."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kimball Dimensional Modeling Techniques - Kimball Group",
+      "url": "https://www.kimballgroup.com/wp-content/uploads/2013/08/2013.09-Kimball-Dimensional-Modeling-Techniques11.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Use tactical DDD to design microservices",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/microservices/model/tactical-ddd",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Business rule",
+      "url": "https://en.wikipedia.org/wiki/Business_rule",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

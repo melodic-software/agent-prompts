@@ -1,0 +1,49 @@
+{
+  "term": "Facial capture",
+  "aka": ["facial motion capture", "facial mocap", "face capture"],
+  "meaning": "Filming an actor’s face and turning the expressions into movement for a computer character.",
+  "definition": "Motion capture of a performer’s face, producing data that drives a digital face.",
+  "phrases": [
+    "copy my face expressions onto a game character",
+    "helmet with a little camera in front of the actor face",
+    "phone app that makes an avatar mimic my mouth and brows",
+    "record an actor face to animate a creature",
+    "how films transfer smiles to computer characters",
+    "my character face should move like mine on webcam",
+    "tracking expressions instead of animating them by hand",
+    "beginner: motion capture but for the face"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What Is Face Tracking? How It Works and Uses",
+      "url": "https://unity.com/glossary/face-tracking",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Action unit intensity regression for facial MoCap aimed towards digital humans",
+      "url": "https://link.springer.com/article/10.1007/s11042-024-19400-8",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Visual effects",
+      "url": "https://technav.ieee.org/topic/visual-effects/",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Facial motion capture",
+      "url": "https://en.wikipedia.org/wiki/Facial_motion_capture",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CGI Meaning | History, Examples and CGI vs Practical | FilmDaft",
+      "url": "https://filmdaft.com/what-is-cgi-in-film-definition-meaning/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

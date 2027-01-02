@@ -1,0 +1,37 @@
+{
+  "term": "Log-based CDC",
+  "aka": ["Log-based change data capture"],
+  "meaning": "Another system learns of every insert, edit and removal by reading the running journal the database already keeps for itself, without repeatedly asking the tables what is new.",
+  "definition": "Change data capture method that reads committed changes from the source database's transaction log.",
+  "phrases": [
+    "follow every database edit without constantly querying the tables",
+    "polling for new rows misses removed ones, want those too",
+    "keep the search index current without slowing the shop's database",
+    "dba forbids extra load and extra triggers, how else do we hear about each row edit",
+    "debezium reading the mysql binlog so elasticsearch knows what happened",
+    "the tool never touches my tables, it reads some write-ahead file and knows each edit",
+    "read binlog to copy row changes",
+    "reading the ship's logbook rather than waking the crew every hour to ask what's new"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Debezium Features - Debezium Documentation",
+      "url": "https://debezium.io/documentation/reference/stable/features.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is change data capture?",
+      "url": "https://www.redhat.com/en/topics/integration/what-is-change-data-capture",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Confluent: What is change data capture?",
+      "url": "https://www.confluent.io/learn/change-data-capture/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

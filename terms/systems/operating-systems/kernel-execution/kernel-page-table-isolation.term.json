@@ -1,0 +1,38 @@
+{
+  "term": "Kernel page-table isolation",
+  "aka": ["KPTI", "Page table isolation", "PTI"],
+  "meaning": "A protection against a processor flaw: while an ordinary program runs, nearly all of the system's own memory is taken off its map, so it cannot be spied on.",
+  "definition": "Mitigation that unmaps nearly all kernel addresses from user-mode page tables, switching tables on kernel entry.",
+  "phrases": [
+    "computer became slower after the 2018 processor security update",
+    "want to stop programs from reading system secrets through the Meltdown flaw",
+    "server calls into the system cost more since a security patch",
+    "my old intel server handles fewer small disk calls after the january 2018 patches, why",
+    "the linux boot switch nopti that people add to get their speed back",
+    "lscpu prints a line about meltdown and a mitigation, what is that one doing",
+    "hide system memory from apps, meltdown",
+    "museum guard: staff floors are missing on the visitors' map since intel's trouble in 2018"
+  ],
+  "examples": [
+    {
+      "work": "Linux",
+      "kind": "software",
+      "year": null,
+      "how": "Turns it on at startup for processors that need it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Page Table Isolation (PTI) (Linux kernel documentation)",
+      "url": "https://docs.kernel.org/arch/x86/pti.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Kernel page-table isolation",
+      "url": "https://en.wikipedia.org/wiki/Kernel_page-table_isolation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

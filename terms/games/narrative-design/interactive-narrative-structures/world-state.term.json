@@ -1,0 +1,38 @@
+{
+  "term": "World state",
+  "aka": ["game world state"],
+  "meaning": "Everything the game currently remembers as true: who is alive, which doors are open, which side won, and what you decided.",
+  "definition": "Current values of all facts a game tracks about its world, characters and past decisions.",
+  "phrases": [
+    "where does the game keep track of everything that has happened",
+    "one place that records who is alive and which quests are done",
+    "carry all my decisions over into the sequel",
+    "after loading, the dead guard is alive again and the bridge is whole, what must i save",
+    "the dragon age keep website where you tick who lived and who rules",
+    "everything in the village is still how i left it, even the broken pot",
+    "list of all current facts in game",
+    "ward handover book at the hospital, all that is true right now, but for a game"
+  ],
+  "examples": [
+    {
+      "work": "The Witcher 3: Wild Hunt",
+      "kind": "game",
+      "year": 2015,
+      "how": "Can take decisions from the previous game into account."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Emergent Storytelling in Roguelike Games: From Digital Systems to Physical Play",
+      "url": "https://webthesis.biblio.polito.it/secure/38944/1/tesi.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Beyond Branching: Quality-Based, Salience-Based, and Waypoint Narrative Structures",
+      "url": "https://emshort.blog/2016/04/12/beyond-branching-quality-based-and-salience-based-narrative-structures/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

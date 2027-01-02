@@ -1,0 +1,55 @@
+{
+  "term": "Entity component system",
+  "aka": ["ECS"],
+  "meaning": "Things in a game are just numbers, their properties are plain data attached to them, and separate routines act on everything that has the right properties.",
+  "definition": "Data-oriented architecture with entities as identifiers, components as data and systems as behavior over matching entities.",
+  "phrases": [
+    "huge class tree of enemies is a mess, what else is there",
+    "want tens of thousands of units updating smoothly",
+    "want to make anything burnable just by attaching a property",
+    "my flying, swimming, shooting enemy fits into no parent class",
+    "how overwatch is programmed, heroes being only ids with data attached",
+    "in this tutorial the player is just an id and one movement routine handles everybody",
+    "ids with data, logic kept separately",
+    "dolls without a brain, you hang properties on them and helpers do all the moving"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Photon Quantum 3 | Getting Started in Unity",
+      "url": "https://doc.photonengine.com/quantum/v3/video-tutorials/beginner-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Study and Implementation of Turn-Based Combat Systems in Role-Playing Games",
+      "url": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/9eb57411-982e-4e64-ad57-377a5eb78f19/content",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Entity component system",
+      "url": "https://en.wikipedia.org/wiki/Entity_component_system",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "r/roguelikedev summer tutorial",
+      "url": "https://www.redblobgames.com/x/2025-roguelike-dev/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Component · Decoupling Patterns · Game Programming Patterns",
+      "url": "https://gameprogrammingpatterns.com/component.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ECS FAQ",
+      "url": "https://github.com/SanderMertens/ecs-faq",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

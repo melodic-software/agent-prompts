@@ -1,0 +1,53 @@
+{
+  "term": "Deck-building",
+  "aka": [],
+  "meaning": "While playing, you keep gaining better cards for your own pile and getting rid of weak ones, so that what you draw later gets stronger.",
+  "definition": "Game mechanic in which players improve their own deck during play, typically acquiring cards from a shared supply.",
+  "phrases": [
+    "card game where you start weak and buy better cards during play",
+    "I want a game where your cards improve as you play",
+    "games like Dominion",
+    "board game where everyone starts with the same ten bad cards and buys better ones",
+    "clank and star realms, where you purchase cards from a row into your own pile",
+    "i bought a card, it went to my used pile, later i shuffled and drew it",
+    "gain cards during game, grow stronger",
+    "like hiring new players in the middle of the match, but my team is cards",
+    "deck building",
+    "deckbuilder"
+  ],
+  "examples": [
+    {
+      "work": "Star Realms",
+      "kind": "game",
+      "year": 2014,
+      "how": "Players buy ships and bases from a shared trade row."
+    },
+    {
+      "work": "Dominion",
+      "kind": "game",
+      "year": 2008,
+      "how": "Players buy cards from shared piles into identical starting decks."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Genre Terms for Tabletop Games",
+      "url": "https://library.unt.edu/metadata/vocab/tabletop-game-genres.html",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Deck-building game",
+      "url": "https://en.wikipedia.org/wiki/Deck-building_game",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Negative optimization on Moon Base Callisto",
+      "url": "https://www.skeletoncodemachine.com/p/undaunted-callisto",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

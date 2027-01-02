@@ -1,0 +1,56 @@
+{
+  "term": "Open beta",
+  "aka": ["public beta", "OBT", "Open beta test"],
+  "meaning": "Before a game comes out, anyone who wants to may play the unfinished version for a short time, so its makers can find faults and see whether everything holds up.",
+  "definition": "Pre-release test of a nearly complete game that anyone may join without an invitation.",
+  "phrases": [
+    "anyone could download and play the game for a weekend before release",
+    "let everybody try our nearly finished game to find problems",
+    "played Diablo IV for free one weekend before it came out",
+    "we want thousands of strangers in at once to see if everything survives",
+    "battlefield 6 let everybody in for free in august before it came out",
+    "no key needed, just download, play till sunday, then my progress is wiped",
+    "free unfinished game test, anyone joins",
+    "can everybody just walk in and try it before the game is really ready"
+  ],
+  "examples": [
+    {
+      "work": "Battlefield 6",
+      "kind": "game",
+      "year": 2025,
+      "how": "Everyone could play selected maps and modes on certain days before release."
+    },
+    {
+      "work": "Diablo IV",
+      "kind": "game",
+      "year": 2023,
+      "how": "Everyone could play the opening part on a weekend before release."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Prerelease testing options - Game Publishing Guide",
+      "url": "https://learn.microsoft.com/en-us/gaming/game-publishing/publishing-processes/managed-creators/publishing-processes-prerelease",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "android developer story big fish games",
+      "url": "https://android-developers.googleblog.com/2018/01/android-developer-story-big-fish-games.html?debug=true",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Beta testing experiences",
+      "url": "https://create.roblox.com/docs/education/developer/beta-testing-experiences.md",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Path of Exile",
+      "url": "https://en.wikipedia.org/wiki/Path_of_Exile",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

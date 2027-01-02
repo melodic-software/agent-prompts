@@ -1,0 +1,37 @@
+{
+  "term": "Vibrance",
+  "aka": [],
+  "meaning": "I want to strengthen only the dull colors in a photo or video, while colors that are already strong, and people's skin, hardly change.",
+  "definition": "Saturation control that boosts muted colors more than saturated ones, usually protecting skin tones.",
+  "phrases": [
+    "boost pale colors without turning faces orange",
+    "colors are dull but the red shirt is already strong enough",
+    "second color slider in photo apps that is gentler on people",
+    "want the pale sky bluer but my wife should not end up looking like a carrot",
+    "lightroom has two color sliders, i mean the upper, careful one",
+    "faded jeans wake up while the red bus stays as it was",
+    "gentle color boost spares skin",
+    "salting only the bland potatoes and not the salty ones, for photo color"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Boris FX Post-Production Blog",
+      "url": "https://borisfx.com/blog/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "darktable 5.8 user manual - color balance rgb",
+      "url": "https://docs.darktable.org/usermanual/5.8/en/module-reference/processing-modules/color-balance-rgb/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "mFilmLook controls in Final Cut Pro for Mac - Apple Support",
+      "url": "https://support.apple.com/guide/final-cut-pro/mfilmlook-controls-verd9bf0001/mac",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

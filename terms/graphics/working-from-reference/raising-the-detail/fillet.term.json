@@ -1,0 +1,31 @@
+{
+  "term": "Fillet",
+  "aka": [],
+  "meaning": "The sharp edge or inside corner of a part is replaced by a smooth, round curve that runs from one face into the next.",
+  "definition": "Rounded blend replacing a sharp edge or corner between two surfaces.",
+  "phrases": [
+    "round off the hard edge where two surfaces meet",
+    "inside corner of my printed bracket keeps cracking, make it curved",
+    "button for rounding edges in a CAD program",
+    "my printed hook always snaps exactly at the sharp inner corner",
+    "solidworks tool that turns a hard edge into a quarter circle, not the slanted cut",
+    "i click an edge, drag the arrow and it turns round",
+    "rounded transition between two faces",
+    "like the smooth bead of silicone i wipe along the bathtub with my finger"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Attribute Transfer geometry node",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/attribtransfer.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fillet (mechanics)",
+      "url": "https://en.wikipedia.org/wiki/Fillet_(mechanics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

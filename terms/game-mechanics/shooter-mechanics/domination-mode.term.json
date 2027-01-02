@@ -1,0 +1,39 @@
+{
+  "term": "Domination mode",
+  "aka": ["Domination"],
+  "meaning": "Two teams fight over several marked places at once, often three; the more places a side owns, the faster its score climbs.",
+  "definition": "Team mode in which each held capture point adds score over time until a team reaches the limit.",
+  "phrases": [
+    "three places A, B and C, and holding more gives points faster",
+    "I want teams to spread out and hold several places",
+    "the Call of Duty mode where B is always fought over",
+    "everybody crowds into one spot, i want the teams to fight in several spots at the same time",
+    "arathi basin in world of warcraft, five flags, points trickle faster with each one you have",
+    "our points went up quicker because we had two letters and they had one",
+    "hold most flags, score ticks faster",
+    "like monopoly, more streets means more money coming in, only with soldiers standing on them"
+  ],
+  "examples": [
+    {
+      "work": "Unreal Tournament",
+      "kind": "game",
+      "year": 1999,
+      "how": "Teams score for as long as they hold several marked points."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unreal Tournament",
+      "url": "https://en.wikipedia.org/wiki/Unreal_Tournament",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Featured Blog | Designing maps that complement game mechanics",
+      "url": "https://gamedeveloper.com/design/designing-maps-that-complement-game-mechanics",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

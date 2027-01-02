@@ -1,0 +1,31 @@
+{
+  "term": "Group delay",
+  "aka": [],
+  "meaning": "How much later a filter or speaker lets each pitch range out, so that deep notes can arrive after high ones and a drum hit gets smeared.",
+  "definition": "Negative derivative of phase response with frequency: the time delay of a signal's amplitude envelope.",
+  "phrases": [
+    "Bass from my speakers seems to arrive later than the rest",
+    "Measure how late each pitch leaves my equalizer",
+    "Kick drum lost its tight hit after steep filtering, what should I check?",
+    "my subwoofer lags behind, i need a graph that shows how much at each frequency",
+    "the graph in room eq wizard with milliseconds that shoots up in the bass",
+    "i sent a click through my speaker box and the low part came out last",
+    "lateness in milliseconds per frequency",
+    "everybody starts together but the heavy ones arrive later, like deep notes through my box"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Group delay",
+      "url": "https://en.wikipedia.org/wiki/Group_delay",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

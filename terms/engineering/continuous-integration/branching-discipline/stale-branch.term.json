@@ -1,0 +1,31 @@
+{
+  "term": "Stale branch",
+  "aka": [],
+  "meaning": "A side copy of the code that nobody has touched for months still sits in the list, far behind the shared version, and no one knows whether to delete it.",
+  "definition": "Branch with no recent commits, often far behind the default branch.",
+  "phrases": [
+    "our repository lists hundreds of old side copies nobody works on",
+    "find and delete code copies that nobody touched for months",
+    "is this half-finished work from last year still needed by anyone",
+    "colleague left in march and his half-done login rewrite still hangs around",
+    "github list with a tab for the ones without commits in three months",
+    "it says 1432 commits behind main, last updated two years ago",
+    "old untouched code copy far behind",
+    "a rusty bike chained at the station for years, whose is it, but in git"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Branches (GitLab Docs)",
+      "url": "https://docs.gitlab.com/user/project/repository/branches/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Viewing branches in your repository (GitHub Docs)",
+      "url": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-branches-in-your-repository/viewing-branches-in-your-repository",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

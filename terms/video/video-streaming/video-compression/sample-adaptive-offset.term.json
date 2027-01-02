@@ -1,0 +1,31 @@
+{
+  "term": "Sample adaptive offset",
+  "aka": ["SAO"],
+  "meaning": "A cleanup step inside newer video compression that sorts the pixels of each area by brightness or edge shape and adds small corrections, to reduce ripples and faint steps.",
+  "definition": "HEVC and VVC in-loop filter adding offsets to classified samples after deblocking.",
+  "phrases": [
+    "Reduce ripples near edges after the block borders are already smoothed",
+    "Encoder setting that corrects pixels by small amounts per area",
+    "H.265 export looks slightly too soft, which cleanup step causes it",
+    "sky shows faint steps in my hevc file, nudge the pixel values a little to hide them",
+    "the x265 thing forum people joke about as smooth all objects",
+    "pixels get sorted into groups and each group is made a hair brighter or darker",
+    "hevc second cleanup after deblocking",
+    "after sanding the tile borders, touch up each patch with a dab of lighter paint"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "x265 command line options",
+      "url": "https://x265.readthedocs.io/en/master/cli.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "High Efficiency Video Coding",
+      "url": "https://en.wikipedia.org/wiki/High_Efficiency_Video_Coding",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

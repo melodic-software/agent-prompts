@@ -1,0 +1,38 @@
+{
+  "term": "Borrow checker",
+  "aka": ["Borrow checking"],
+  "meaning": "Before the program runs, a tool refuses code in which one part could change or discard data while another part is still looking at it.",
+  "definition": "Compiler analysis, notably Rust's, that rejects references violating borrowing rules or reference lifetimes.",
+  "phrases": [
+    "Rust says I cannot change this because something still refers to it",
+    "catch use of freed memory before running, without a garbage collector",
+    "compiler error: cannot borrow as mutable more than once",
+    "i loop over a list and push into it, and the rust compiler fights me all day",
+    "rust error e0502 when i keep a reference to the first element and then push",
+    "i only looked at the first item, then added one, and now it won't build",
+    "compiler forbids changing while still referenced",
+    "no rewriting a library book while somebody is still reading it, as a rule for memory"
+  ],
+  "examples": [
+    {
+      "work": "Rust",
+      "kind": "software",
+      "year": null,
+      "how": "Its compiler rejects programs with conflicting or dangling references."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Validating References with Lifetimes, The Rust Programming Language",
+      "url": "https://doc.rust-lang.org/book/ch10-03-lifetime-syntax.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Borrow checker",
+      "url": "https://en.wikipedia.org/wiki/Borrow_checker",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

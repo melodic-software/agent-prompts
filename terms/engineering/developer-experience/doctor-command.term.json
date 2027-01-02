@@ -1,0 +1,31 @@
+{
+  "term": "Doctor command",
+  "aka": ["doctor"],
+  "meaning": "A command that examines your setup, tells you what is missing or broken and how to repair it.",
+  "definition": "Command that checks a tool's environment and reports problems with suggested fixes.",
+  "phrases": [
+    "the tool will not start and I do not know what is missing",
+    "brew and flutter have a command that checks my setup",
+    "give my program a self check for installation problems",
+    "one command that diagnoses the environment",
+    "health check for my local tools",
+    "tool says run this to find issues",
+    "doctor subcommand idea for my CLI",
+    "verify everything is installed correctly"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Subagents (Claude Code documentation)",
+      "url": "https://code.claude.com/docs/en/sub-agents",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Single Command IDE Setup | Block Engineering Blog",
+      "url": "https://engineering.block.xyz/blog/single-command-ide-setup",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

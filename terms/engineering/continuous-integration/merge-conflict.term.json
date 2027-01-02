@@ -1,0 +1,43 @@
+{
+  "term": "Merge conflict",
+  "aka": [],
+  "meaning": "Two people changed the same spot, and the tool cannot decide which version to keep, so it asks you.",
+  "definition": "Overlapping changes that version control cannot combine automatically, requiring a person to choose.",
+  "phrases": [
+    "Git put <<<<<<< arrows all over my file",
+    "Two of us edited the same line and now it will not combine",
+    "It says automatic combining failed, what now?",
+    "Agent should resolve the clashing edits after updating my branch",
+    "my changes collide with a teammate's",
+    "website says this cannot be merged until fixed by hand",
+    "version control fight between two versions of a file",
+    "scary markers with equal signs in my code"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Source control in VS Code",
+      "url": "https://code.visualstudio.com/docs/sourcecontrol/overview",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Merge (version control)",
+      "url": "https://en.wikipedia.org/wiki/Merge_(version_control)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Local-first software: You own your data, in spite of the cloud",
+      "url": "https://www.inkandswitch.com/essay/local-first/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Software Engineering at Google: Large-Scale Changes",
+      "url": "https://abseil.io/resources/swe-book/html/ch22.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

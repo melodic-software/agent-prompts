@@ -1,0 +1,38 @@
+{
+  "term": "Serializable snapshot isolation",
+  "aka": ["SSI"],
+  "meaning": "Everyone works on a frozen view of the data without waiting, while the database watches for dangerous patterns of overlap and cancels one job if needed.",
+  "definition": "Snapshot isolation plus read-write dependency tracking that aborts transactions to guarantee serializability.",
+  "phrases": [
+    "Postgres cancelled my transaction because of read/write dependencies, please retry",
+    "full one-at-a-time correctness without readers and writers blocking each other",
+    "prevent two on-call doctors both signing off without locking the whole table",
+    "want the safest level in our database but all that locking makes it crawl",
+    "postgresql 9.1 made its strictest level work without making people wait",
+    "nobody blocked me, but at commit the database threw my work out",
+    "optimistic strict transactions abort and retry",
+    "referee lets everyone play on and only whistles when the moves tangle dangerously"
+  ],
+  "examples": [
+    {
+      "work": "PostgreSQL",
+      "kind": "software",
+      "year": null,
+      "how": "Uses it to implement the Serializable isolation level."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PostgreSQL documentation: Transaction Isolation",
+      "url": "https://www.postgresql.org/docs/current/transaction-iso.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Snapshot isolation",
+      "url": "https://en.wikipedia.org/wiki/Snapshot_isolation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

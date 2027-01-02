@@ -1,0 +1,37 @@
+{
+  "term": "Edge loop",
+  "aka": [],
+  "meaning": "A continuous ring or chain of connected lines running across a 3D model's surface, such as the rings around an eye, mouth or elbow.",
+  "definition": "Chain of connected mesh edges continuing straight through four-way vertices, often closing into a ring.",
+  "phrases": [
+    "rings of lines around the eyes and mouth on a 3D face",
+    "select a whole ring of lines around an arm at once",
+    "character's elbow collapses when it bends, where do I add rings",
+    "i need one more line all the way around the leg so it can bend",
+    "alt click in blender grabs the whole line round the mug",
+    "i click one line and the selection runs around the cup and back to the start",
+    "line going all around the model",
+    "like the hoops on a barrel, but on a wireframe arm"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary - Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/glossary/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Meshes, Spine User Guide",
+      "url": "https://esotericsoftware.com/spine-meshes",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Edge loop",
+      "url": "https://en.wikipedia.org/wiki/Edge_loop",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

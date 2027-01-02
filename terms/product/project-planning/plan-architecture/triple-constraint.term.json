@@ -1,0 +1,31 @@
+{
+  "term": "Triple constraint",
+  "aka": ["iron triangle", "project management triangle"],
+  "meaning": "The rule that how much you build, how long you have and what you can spend pull on each other: change one, and another must give.",
+  "definition": "Interdependence of scope, time and cost: changing one forces trade-offs in others or quality.",
+  "phrases": [
+    "client wants more features, same date, same money",
+    "explain why we can't have it fast, cheap and complete",
+    "triangle drawing about time, money and amount of work",
+    "boss cut the budget but still expects everything by friday, how do i argue back",
+    "sign at the print shop saying good, fast, cheap, pick two",
+    "when i pull one corner of the triangle the other corners move too",
+    "budget deadline size affect each other",
+    "kid wants a huge treehouse by tomorrow for ten dollars, why can't that work"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Project management Glossary | Terms used by project professional",
+      "url": "https://www.apm.org.uk/resources/glossary/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Project management triangle",
+      "url": "https://en.wikipedia.org/wiki/Project_management_triangle",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "term": "Fishbone diagram",
+  "aka": ["Ishikawa diagram", "cause-and-effect diagram"],
+  "meaning": "A drawing with the problem at the right end and slanted lines running into it, each for one group of possible causes, such as people or machines.",
+  "definition": "Cause-and-effect diagram with the problem at the head and categorized potential causes as branching bones.",
+  "phrases": [
+    "drawing that sorts possible reasons for a problem into branches",
+    "our team needs a chart to collect causes by category",
+    "workshop board with a long arrow and slanted lines full of notes",
+    "everyone in the meeting has another theory, how do we sort them all on one sheet",
+    "quality class drawing with man, machine, material, method",
+    "i draw a long line to the problem and side lines for people, tools, material",
+    "cause categories drawing spine and ribs",
+    "the herring skeleton with reasons written on it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Fishbone Diagram",
+      "url": "https://www.ams.usda.gov/services/grain-rice-pulse-inspection-services/internal-audit-program/fishbone-instructions",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Tools and Training",
+      "url": "https://www.health.state.mn.us/communities/practice/resources/phqitoolbox/fishbone.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Root Cause Analysis for Software Problems",
+      "url": "https://learn.microsoft.com/en-nz/archive/blogs/nickmalik/root-cause-analysis-for-software-problems",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Fishbone Diagram",
+      "url": "https://showmeexcellence.mo.gov/wp-content/uploads/Fishbone-Diagram.pdf",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Fishbone Diagram",
+      "url": "https://creativity.psu.edu/project/fishbone-diagram/",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Ishikawa diagram",
+      "url": "https://en.wikipedia.org/wiki/Ishikawa_diagram",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "fishbone diagram (Ishikawa cause and effect)",
+      "url": "https://whatis.techtarget.com/definition/fishbone-diagram",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

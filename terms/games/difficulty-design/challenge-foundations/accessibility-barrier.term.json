@@ -1,0 +1,31 @@
+{
+  "term": "Accessibility barrier",
+  "aka": ["barrier"],
+  "meaning": "Something in a game's design shuts out a person with a disability completely, although it was never meant to be the hard part.",
+  "definition": "Mismatch between game design and player abilities that prevents or impedes play.",
+  "phrases": [
+    "I can't get past this because of my hands, not my skill",
+    "what do you call design that locks disabled people out",
+    "deaf friend is stuck because a clue is only a sound",
+    "hold two triggers and shake the pad at once, i only have one arm, game over",
+    "zelda breath of the wild shrine where you tilt the controller, impossible with my tremor",
+    "the text is so tiny that i can't read the task and can't go on",
+    "disabled player stuck unfair design",
+    "wheelchair in front of stairs, but in a video game"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Introduction to Web Accessibility",
+      "url": "https://www.w3.org/WAI/fundamentals/accessibility-intro/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game accessibility guidelines: Why and how",
+      "url": "https://gameaccessibilityguidelines.com/why-and-how/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

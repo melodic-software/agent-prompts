@@ -1,0 +1,44 @@
+{
+  "term": "Clock skew",
+  "aka": [],
+  "meaning": "At the same moment, two computers show different times, so a later change can carry an earlier timestamp and events seem to happen in the wrong order.",
+  "definition": "Difference between the readings of two clocks at the same instant.",
+  "phrases": [
+    "newer edit was overwritten because the other server had the wrong time",
+    "log says the answer was sent before the question arrived",
+    "login token rejected as not yet valid on one server",
+    "my file is marked as changed in the future because the file server's time is off",
+    "amazon s3 rejects my signed request because my computer's time differs too much",
+    "one computer shows 10:02 and the one beside it 10:05",
+    "two servers different time now",
+    "my phone says noon, the church tower says five past, so who was first"
+  ],
+  "examples": [
+    {
+      "work": "CockroachDB",
+      "kind": "software",
+      "year": null,
+      "how": "Requires server clocks to stay within a configured maximum offset."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 9449: OAuth 2.0 Demonstrating Proof of Possession (DPoP)",
+      "url": "https://www.rfc-editor.org/rfc/rfc9449",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Clock synchronization",
+      "url": "https://en.wikipedia.org/wiki/Clock_synchronization",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

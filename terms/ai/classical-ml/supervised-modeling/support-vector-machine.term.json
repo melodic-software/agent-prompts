@@ -1,0 +1,38 @@
+{
+  "term": "Support vector machine",
+  "aka": ["SVM"],
+  "meaning": "Separating two kinds of data points by drawing the border that leaves the widest possible empty strip between them, fixed only by the closest points.",
+  "definition": "Supervised model separating classes by margin maximization, with the boundary set by support vectors.",
+  "phrases": [
+    "draw a line between two groups with the largest possible gap",
+    "classifier where only the points nearest the border matter",
+    "separate two classes with a curved border on a small dataset",
+    "plenty of lines separate my two groups, which is the safest one",
+    "scikit-learn picture with one solid line, two dashed ones and a few circled dots",
+    "only three dots touch the edge of the street and the rest do not count",
+    "widest street between two groups",
+    "farmer puts a fence as far as possible from both the sheep and the cows"
+  ],
+  "examples": [
+    {
+      "work": "LIBSVM",
+      "kind": "software",
+      "year": null,
+      "how": "Widely used library for training these models."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Support Vector Machines, scikit-learn",
+      "url": "https://scikit-learn.org/stable/modules/svm.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Support vector machine",
+      "url": "https://en.wikipedia.org/wiki/Support_vector_machine",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

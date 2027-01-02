@@ -1,0 +1,50 @@
+{
+  "term": "Extensibility",
+  "aka": [],
+  "meaning": "New functions can be added to a program later, even by outsiders, at prepared places, without changing the code that is already there.",
+  "definition": "Degree to which new functionality can be added with little or no modification of existing code.",
+  "phrases": [
+    "want other people to add their own features to our program",
+    "how to let new functions plug in without touching the core",
+    "browser that gains new abilities through small downloads from other authors",
+    "we can't build every wish ourselves, others should be able to hang their own bits on",
+    "wordpress and its thousands of plugins made by strangers",
+    "i download a little thing and suddenly the program has one more button",
+    "plugins, add-ons, hooks for outsiders",
+    "train set where you can always click on another track, but for programs"
+  ],
+  "examples": [
+    {
+      "work": "Firefox",
+      "kind": "software",
+      "year": null,
+      "how": "Add-ons give the browser new functions"
+    },
+    {
+      "work": "Visual Studio Code",
+      "kind": "software",
+      "year": null,
+      "how": "Gains languages and tools through extensions from other authors"
+    },
+    {
+      "work": "WordPress",
+      "kind": "software",
+      "year": null,
+      "how": "Plug-ins add functions without changing its core code"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Teaching Software Testing and Debugging with the Serious Game Sojourner under Sabotage",
+      "url": "https://arxiv.org/html/2504.19291v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Extensibility",
+      "url": "https://en.wikipedia.org/wiki/Extensibility",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

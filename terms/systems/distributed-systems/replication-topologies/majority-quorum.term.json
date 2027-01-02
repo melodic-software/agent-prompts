@@ -1,0 +1,31 @@
+{
+  "term": "Majority quorum",
+  "aka": [],
+  "meaning": "A decision counts only when more than half of all the machines agree, so two separated groups can never both decide.",
+  "definition": "Quorum consisting of more than half of all members, reachable or not.",
+  "phrases": [
+    "why do clusters have three or five servers and not four",
+    "stop two halves of a cluster from both accepting changes",
+    "two of our five servers died and everything still works",
+    "the cable between our two rooms broke and both sides thought they were in charge",
+    "etcd with three members stops taking changes when two are gone",
+    "2 of 5 said yes: nothing; the third yes came and it was saved",
+    "more than half must confirm",
+    "our club can only decide when over half of the members have come"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Majority Quorum",
+      "url": "https://martinfowler.com/articles/patterns-of-distributed-systems/majority-quorum.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Google SRE: Distributed Consensus algorithms and CAP Theorem",
+      "url": "https://sre.google/sre-book/managing-critical-state/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "term": "Solvability",
+  "aka": [],
+  "meaning": "Whether a brain-teaser can be finished at all from the way it is set up, or whether no series of moves will ever get you there.",
+  "definition": "Property of a puzzle or position: some sequence of legal moves reaches the goal.",
+  "phrases": [
+    "I tried for hours, is this tile picture even possible",
+    "make sure randomly made levels can always be finished",
+    "is every card deal in this solitaire game possible to win",
+    "before i waste my whole evening, tell me if this can even be done",
+    "windows freecell, game 11982, supposedly nobody can win it",
+    "i moved everything everywhere and it never ends, maybe there is no end",
+    "can this level be won",
+    "locksmith asks if there is any key for this lock or if it was built wrong",
+    "playability",
+    "solvability"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft FreeCell",
+      "kind": "software",
+      "year": null,
+      "how": "Nearly all of its numbered deals can be won."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Playing Games with Algorithms: Algorithmic Combinatorial Game Theory",
+      "url": "https://arxiv.org/pdf/cs/0106019",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Grammar Based Modular Level Generator for a Programming Puzzle Game",
+      "url": "https://ceur-ws.org/Vol-2862/paper12.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "15 puzzle",
+      "url": "https://en.wikipedia.org/wiki/15_puzzle",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Hash join",
+  "aka": [],
+  "meaning": "To match two big lists, sort the smaller one into numbered bins in memory first, then go through the larger one once and look in the right bin each time.",
+  "definition": "Join algorithm that builds a hash table on one input and probes it with the other.",
+  "phrases": [
+    "match millions of orders to customers without comparing every pair",
+    "combine two large unsorted lists quickly",
+    "report linking sales with products runs out of memory",
+    "neither table has an index and both are unsorted, what's the quick way of joining them",
+    "postgres plan shows buckets 1024 batches 4 under the step that combines my tables",
+    "memory jumped while the small table was loaded, then the big one flew through",
+    "build table, then probe table",
+    "mail room, first label pigeonholes with staff names, then drop each letter in the right one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "PostgreSQL documentation: Planner/Optimizer",
+      "url": "https://www.postgresql.org/docs/current/planner-optimizer.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Oracle: Query Optimizer Concepts",
+      "url": "https://docs.oracle.com/en/database/oracle/oracle-database/19/tgsql/query-optimizer-concepts.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hash join",
+      "url": "https://en.wikipedia.org/wiki/Hash_join",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

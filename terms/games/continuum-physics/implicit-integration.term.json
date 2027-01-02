@@ -1,0 +1,31 @@
+{
+  "term": "Implicit integration",
+  "aka": ["implicit time integration"],
+  "meaning": "A way to step a simulation by solving for where things will end up, staying stable with stiff materials and big steps.",
+  "definition": "Time stepping that solves for the next state using quantities evaluated at that next state.",
+  "phrases": [
+    "How can stiff cloth be simulated without exploding?",
+    "stable physics even with large time steps",
+    "solver that figures out the next frame by solving equations",
+    "my simulation looks damped and sluggish but never blows up",
+    "alternative to tiny time steps for very stiff springs",
+    "use future forces to compute the future position",
+    "film cloth solvers that take big steps safely",
+    "beginner: guess the answer backwards physics"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Physics-Based Simulation",
+      "url": "https://phys-sim-book.github.io/print.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fluid simulation",
+      "url": "https://en.wikipedia.org/wiki/Fluid_simulation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

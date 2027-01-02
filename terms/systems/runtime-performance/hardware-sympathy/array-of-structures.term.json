@@ -1,0 +1,37 @@
+{
+  "term": "Array of structures",
+  "aka": ["AoS", "array of structs"],
+  "meaning": "Data is stored item by item: everything about the first one sits together, then everything about the second, instead of one separate row for each property.",
+  "definition": "Memory layout storing whole records contiguously, each record's fields adjacent.",
+  "phrases": [
+    "store each particle's position, color and speed together, one particle after another",
+    "what is the normal way to lay out a list of records in memory",
+    "looping over only the health of all enemies drags their other data along",
+    "i usually need everything about one customer at once, how should records sit in memory",
+    "opengl buffer that goes position normal color, position normal color",
+    "name age city, name age city, name age city, all in one long row",
+    "complete records back to back memory",
+    "one folder per patient, not one folder with everybody's blood pressure, for program data"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Memory-Efficient Object-Oriented Programming on GPUs",
+      "url": "https://arxiv.org/pdf/1908.05845",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AoS and SoA",
+      "url": "https://en.wikipedia.org/wiki/AoS_and_SoA",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ECS FAQ",
+      "url": "https://github.com/SanderMertens/ecs-faq",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

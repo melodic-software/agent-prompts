@@ -1,0 +1,31 @@
+{
+  "term": "Team cognitive load",
+  "aka": [],
+  "meaning": "One group has to know and keep in mind so many systems, tools and rules that it slows down and errs. Give it only as much as it can handle.",
+  "definition": "Total mental effort a team needs to understand, build and operate everything it owns.",
+  "phrases": [
+    "our group looks after too many services and understands none of them",
+    "how to tell whether a group is responsible for too much",
+    "developers must learn ten tools before they can release anything",
+    "my developers are drowning in kubernetes, security, billing rules and three old apps",
+    "the team topologies book says limit how much a squad must carry in its heads",
+    "there is so much stuff our group is in charge of that i look up everything twice",
+    "too many systems for one squad",
+    "one crew of teachers for eight classes and nine subjects, how much can they hold in mind"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Team Topologies",
+      "url": "https://martinfowler.com/bliki/TeamTopologies.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Team cognitive load",
+      "url": "https://www.thoughtworks.com/de-de/radar/techniques/team-cognitive-load",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

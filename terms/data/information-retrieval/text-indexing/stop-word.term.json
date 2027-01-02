@@ -1,0 +1,37 @@
+{
+  "term": "Stop word",
+  "aka": ["stopword"],
+  "meaning": "A very common little word such as 'the', 'of' or 'and', which appears in almost every text and says little about what it is about.",
+  "definition": "Word so frequent that it barely discriminates between documents, often excluded from indexes.",
+  "phrases": [
+    "words like 'the' and 'and' that a search engine ignores",
+    "most frequent words in my text are all meaningless little ones",
+    "word cloud shows only 'the', 'of' and 'to'",
+    "which words can i safely leave out of my keywords because everybody uses them",
+    "python's nltk comes with a list of i, me, my, we, our",
+    "i counted the words in my essay and 'the' won by miles",
+    "tiny filler words everywhere in text",
+    "as a bricklayer i'd call them the mortar words: is, at, on, of"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Decoding billions of integers per second through vectorization",
+      "url": "https://arxiv.org/pdf/1209.2137",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Stop word",
+      "url": "https://en.wikipedia.org/wiki/Stop_word",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

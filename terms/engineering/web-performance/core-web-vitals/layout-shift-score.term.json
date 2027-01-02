@@ -1,0 +1,31 @@
+{
+  "term": "Layout shift score",
+  "aka": [],
+  "meaning": "A number for how bad one single jump of page content was: the share of screen touched, multiplied by how far things moved.",
+  "definition": "Score of a single layout shift: impact fraction multiplied by distance fraction.",
+  "phrases": [
+    "how is the severity of one page jump calculated",
+    "which number combines moved area and moved distance",
+    "late ad pushed the article down: how much does that count",
+    "the cookie banner moved things once, how many points does that single hop cost",
+    "chrome's recording shows a purple diamond with 0.08 for one hop, what is that",
+    "0.75 times 0.25, and that's the number for this one hop",
+    "area times distance of one jump",
+    "a ski judge gives one mark per jump, who marks my page's jumps"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Cumulative Layout Shift (CLS) - web.dev",
+      "url": "https://web.dev/articles/cls",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LayoutShift - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/LayoutShift",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

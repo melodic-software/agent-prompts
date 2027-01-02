@@ -1,0 +1,31 @@
+{
+  "term": "Compute dispatch",
+  "aka": ["dispatch"],
+  "meaning": "The command that starts a general calculation on the graphics card and says how many groups of threads to launch in width, height and depth.",
+  "definition": "Command that launches a compute shader over a three-dimensional grid of workgroups.",
+  "phrases": [
+    "which command starts my non-drawing program on the graphics card",
+    "only a corner of my image gets processed by the GPU program",
+    "how many thread groups do I start for a 1920 by 1080 picture",
+    "my kernel is ready and compiled but nothing ever makes it run",
+    "unity line with the kernel number and three ones or eights behind it",
+    "i type three numbers, x y z, and that many little teams begin working",
+    "launch thread groups x y z",
+    "foreman question: how do i send out 60 by 34 crews to work on one big wall"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "ID3D11DeviceContext::Dispatch method",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/api/d3d11/nf-d3d11-id3d11devicecontext-dispatch",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Interaktives Gras Rendering in Echtzeit unter Verwendung moderner OpenGL Methoden",
+      "url": "https://www.cg.tuwien.ac.at/research/publications/2016/JAHRMANN-2016-IGR/JAHRMANN-2016-IGR-thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "SnorriCam",
+  "aka": ["chestcam"],
+  "meaning": "The actor's face stays fixed in the middle of the picture while the whole world sways around them, as if drunk or panicking.",
+  "definition": "Camera rig strapped to the actor, facing them, so they stay fixed while the background moves.",
+  "phrases": [
+    "his face stays still but the street swings around him",
+    "film someone dizzy so the background lurches instead of them",
+    "strange face shots while walking in Requiem for a Dream",
+    "how do i tie the camera to my actor so he stays put and the party spins",
+    "harvey keitel drunk in the bar in mean streets, his head stays and the room reels",
+    "his head never moves in the picture but everything behind him goes up and down",
+    "camera strapped to actor's chest",
+    "hiker with a selfie stick screwed to his belly, what is that in the movies"
+  ],
+  "examples": [
+    {
+      "work": "Requiem for a Dream",
+      "kind": "film",
+      "year": 2000,
+      "how": "Characters walk in distress while their faces stay fixed on screen."
+    },
+    {
+      "work": "Mean Streets",
+      "kind": "film",
+      "year": 1973,
+      "how": "An early body-mounted camera follows a drunk man through a bar."
+    }
+  ],
+  "sources": [
+    {
+      "title": "SnorriCam",
+      "url": "https://en.wikipedia.org/wiki/SnorriCam",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Snorricam Shot in Film — Ultimate Guide",
+      "url": "https://www.studiobinder.com/camera-shots/camera-movements/snorricam-shot/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

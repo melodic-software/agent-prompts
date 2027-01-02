@@ -1,0 +1,31 @@
+{
+  "term": "Prolog",
+  "aka": [],
+  "meaning": "A coding language where you write down known facts and rules, then ask questions and it works out the answers.",
+  "definition": "Logic programming language in which programs consist of facts and rules that are queried.",
+  "phrases": [
+    "coding language where you enter facts and ask questions",
+    "language that works out family relations from rules",
+    "old AI language based on logic",
+    "i want to query rules about who is related to whom in real code",
+    "the language with colon dash that early japanese ai projects favoured",
+    "lines look like likes(mary, wine). ending with a full stop",
+    "rule and fact based query language",
+    "the detective language from my university ai course"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "ASP with applications to mazes and levels",
+      "url": "https://www.pcgbook.com/chapter08.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

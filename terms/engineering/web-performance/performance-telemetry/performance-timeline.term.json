@@ -1,0 +1,31 @@
+{
+  "term": "Performance Timeline",
+  "aka": ["Performance Timeline API"],
+  "meaning": "The browser keeps one common list in which all its speed measurements for a page, from file downloads to first display, are stored in the same format.",
+  "definition": "Browser's common buffer and interface for performance entries recorded by performance APIs.",
+  "phrases": [
+    "where does the browser store all its timing entries for a page",
+    "one list of every measured download and event, sorted by time",
+    "what does performance.getEntries give me back",
+    "downloads, clicks and first display are measured separately, i want them all from one place",
+    "firefox console prints one array with my marks, files and page load together",
+    "i see rows with name, start time and duration for everything the page did",
+    "browser speed records in common format",
+    "a ship's logbook where the browser writes down every event with its time"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Performance Timeline",
+      "url": "https://www.w3.org/TR/performance-timeline/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PerformancePaintTiming - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/PerformancePaintTiming",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "term": "RMS level",
+  "aka": ["RMS", "root mean square level"],
+  "meaning": "An average strength of a sound over a short stretch of time, closer to how strong it feels than the highest instant spike.",
+  "definition": "Signal level averaged as the square root of the mean squared sample values over a window.",
+  "phrases": [
+    "measure average volume instead of the highest spike",
+    "meter that moves slowly and shows how strong audio feels",
+    "two clips peak the same but one sounds much louder",
+    "how to compute the average strength of a waveform in code",
+    "make a character mouth move with how strong the voice is",
+    "what is the slower bar inside my volume meter",
+    "average power of sound samples over a short window",
+    "compressor option that reacts to average rather than peaks"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Mic Dictionary – need an audio definition? Find it here",
+      "url": "https://www.dpamicrophones.com/dictionary/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Acoustics Chapter One: Amplitude 2",
+      "url": "https://cmtext.com/acoustics/chapter1_amplitude2.php",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "2 Analog Electronics",
+      "url": "https://www.tonmeister.ca/main/textbook/intro_to_sound_recordingch3.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "R : Sound and Vibration Terms and Definitions",
+      "url": "https://www.acoustic-glossary.co.uk/definitions-r.htm",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Fundamentals of Amplitude and Loudness — Pro Audio Files",
+      "url": "https://theproaudiofiles.com/amplitude-and-loudness/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

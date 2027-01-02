@@ -1,0 +1,56 @@
+{
+  "term": "Physical modeling synthesis",
+  "aka": ["physical modeling"],
+  "meaning": "The computer calculates how a string, tube or drumskin would really vibrate when plucked, blown or struck, instead of playing back a recording of it.",
+  "definition": "Sound synthesis that computes waveforms from a mathematical model of a vibrating object and its excitation.",
+  "phrases": [
+    "virtual piano that calculates its strings instead of using recordings",
+    "create a flute that is impossibly long but still sounds blown",
+    "make each hit on a metal object sound slightly different without recordings",
+    "i don't want gigabytes of samples, i want a guitar the computer works out itself",
+    "pianoteq is only a few megabytes and still sounds like a grand, how",
+    "i set how thick the string is and where i pluck, out comes a tone",
+    "simulated string, tube or drum skin",
+    "i build violins, can i make one of glass in a computer and hear it"
+  ],
+  "examples": [
+    {
+      "work": "Pianoteq",
+      "kind": "software",
+      "year": null,
+      "how": "Calculates piano sound instead of playing recorded notes."
+    },
+    {
+      "work": "Yamaha VL1",
+      "kind": "device",
+      "year": null,
+      "how": "Early commercial synthesizer that models wind and string instruments."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Live Instrument Reference — Ableton Reference Manual Version 12 | Ableton",
+      "url": "https://www.ableton.com/en/live-manual/12/live-instrument-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "physmodels - Faust Libraries",
+      "url": "https://faustlibraries.grame.fr/libs/physmodels/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Acoustics Chapter One: Resonance",
+      "url": "https://cmtext.com/acoustics/chapter1_resonance.php",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Physical modeling synthesis",
+      "url": "https://en.wikipedia.org/wiki/Physical_modeling_synthesis",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Query complexity analysis",
+  "aka": ["Query cost analysis", "Complexity analysis"],
+  "meaning": "Before answering a flexible question from another program, the service adds up how much work every requested part would cause, and refuses it if the total is too high.",
+  "definition": "Demand control that estimates a GraphQL query's cost and rejects or meters queries exceeding a budget.",
+  "phrases": [
+    "one huge nested question from a client brings our whole service down",
+    "score how expensive a request will be before running it",
+    "GitHub charges points for each question my script sends, how is that calculated",
+    "want to put a price tag on each request and turn away the expensive ones",
+    "shopify says my request costs too many points before it even runs",
+    "i ask for 100 items with 100 comments each and it says too expensive",
+    "calculate request cost before execution",
+    "at the airport they weigh my suitcase first and refuse it, do that with graphql"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "GraphQL: Security",
+      "url": "https://graphql.org/learn/security/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OWASP GraphQL Cheat Sheet",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/GraphQL_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

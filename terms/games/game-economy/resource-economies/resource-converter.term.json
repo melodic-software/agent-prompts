@@ -1,0 +1,31 @@
+{
+  "term": "Resource converter",
+  "aka": ["converter"],
+  "meaning": "A machine, building or recipe that uses up one thing and gives you another, such as ore in and metal out.",
+  "definition": "Economy node or mechanic that consumes input resources to produce different ones at a set ratio.",
+  "phrases": [
+    "building that eats wheat and gives back bread",
+    "how do I show ore becoming metal in my economy plan",
+    "furnace that uses up sand and gives glass",
+    "players have too much raw wood, i want them to make something more valuable from it",
+    "the factorio machine that eats iron and copper wire and spits out circuit boards",
+    "i put one log in and four planks come out",
+    "one material in, another out",
+    "dough goes into grandma's oven and rolls come out, how do i build that in a game?"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Playing to Wait: A Taxonomy of Idle Games",
+      "url": "https://par.nsf.gov/servlets/purl/10061230",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Book Excerpt: Game Economy Design: Metagame, Monetization and Live Operations",
+      "url": "https://gamedeveloper.com/design/book-excerpt-game-economy-design-metagame-monetization-and-live-operations",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

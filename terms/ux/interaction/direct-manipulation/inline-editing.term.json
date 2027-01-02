@@ -1,0 +1,31 @@
+{
+  "term": "Inline editing",
+  "aka": ["In-place editing", "Edit in place"],
+  "meaning": "You click on a text or value right where it is shown, it turns into a field, and you change it there without opening a separate form.",
+  "definition": "Editing content where it is displayed, without a separate form or window.",
+  "phrases": [
+    "click a title and type over it right there",
+    "change one value without opening a whole form",
+    "renaming a card in Trello by clicking its name",
+    "to fix one typo in the price i have to open a page with twenty fields",
+    "like in excel, click the cell and write, but in our customer list",
+    "i clicked on the name and suddenly there was a blinking line in it",
+    "text becomes field when clicked",
+    "correcting with a pencil right in the book instead of sending in a slip"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Click to Edit (htmx)",
+      "url": "https://htmx.org/examples/click-to-edit/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mixxx User Manual: Library",
+      "url": "https://manual.mixxx.org/2.4/en/chapters/library.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

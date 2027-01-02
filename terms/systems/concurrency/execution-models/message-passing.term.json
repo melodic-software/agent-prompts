@@ -1,0 +1,38 @@
+{
+  "term": "Message passing",
+  "aka": ["Message-passing concurrency"],
+  "meaning": "Parts of a program work together by sending each other notes instead of reaching into the same data, so each one keeps its own things to itself.",
+  "definition": "Communication model in which processes or threads exchange data through messages instead of shared memory.",
+  "phrases": [
+    "let threads cooperate without sharing any variables",
+    "workers that only talk by sending each other data",
+    "avoid locks by giving each task its own data and an inbox",
+    "i am sick of locks, can my processes just write to each other",
+    "web workers in the browser and postmessage, what style is that",
+    "i copy the data into an envelope, send it off and the other side opens it",
+    "send data between processes no sharing",
+    "two offices that only talk by mail and never touch each other's files"
+  ],
+  "examples": [
+    {
+      "work": "Erlang",
+      "kind": "software",
+      "year": null,
+      "how": "Its processes share no memory and communicate only through messages."
+    }
+  ],
+  "sources": [
+    {
+      "title": "C++ Core Guidelines",
+      "url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Message queue",
+      "url": "https://en.wikipedia.org/wiki/Message_queue",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "term": "Validation set",
+  "aka": ["Dev set", "Development set", "Val set"],
+  "meaning": "Examples set aside, not learned from, that you check repeatedly while choosing settings, before the final exam.",
+  "definition": "Data held out from fitting, used to tune hyperparameters and compare models during development.",
+  "phrases": [
+    "Which data do I use to pick the best settings?",
+    "the middle slice between learning and testing",
+    "mock exam for the model during development",
+    "when should I stop training, checked against what",
+    "compare two versions without touching the final test",
+    "held-out examples I can peek at often",
+    "third pile of data besides train and test",
+    "val loss, what data is that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Nested versus non-nested cross-validation - scikit-learn",
+      "url": "https://scikit-learn.org/stable/auto_examples/model_selection/plot_nested_cross_validation_iris.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Language models scale reliably with over-training and on downstream tasks",
+      "url": "https://arxiv.org/html/2403.08540v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Training, validation, and test data sets",
+      "url": "https://en.wikipedia.org/wiki/Training,_validation,_and_test_data_sets",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LLM Evals: Everything You Need to Know (Hamel Husain and Shreya Shankar)",
+      "url": "https://hamel.dev/blog/posts/evals-faq/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

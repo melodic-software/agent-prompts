@@ -1,0 +1,43 @@
+{
+  "term": "Reinforcement schedule",
+  "aka": ["reward schedule", "schedule of reinforcement"],
+  "meaning": "The pattern for when a reward is given: every time, every few times, or unpredictably.",
+  "definition": "Rule that determines which responses are reinforced, by count, elapsed time or chance.",
+  "phrases": [
+    "how often should players get a prize",
+    "why do random rewards keep people coming back",
+    "decide when loot drops after how many kills",
+    "the rat in a box pressing a lever for food",
+    "pattern of payouts that hooks people",
+    "reward every tenth action or at surprise moments",
+    "timing of treats when training a habit",
+    "slot machine pays unpredictably, what is that pattern called"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Reward Preference in Video Games",
+      "url": "https://www.cs.princeton.edu/techreports/2012/931.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "6.3 Operant Conditioning - OpenStax Psychology 2e",
+      "url": "https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Positive reinforcement",
+      "url": "https://en.wikipedia.org/wiki/Positive_reinforcement",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Motivating-Uncertainty Effect - The Decision Lab",
+      "url": "https://thedecisionlab.com/biases/motivating-uncertainty-effect",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

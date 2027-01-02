@@ -1,0 +1,44 @@
+{
+  "term": "Critical angle",
+  "aka": [],
+  "meaning": "The exact slant at which light inside water or glass can no longer get out; any flatter, and the surface acts as a perfect mirror.",
+  "definition": "Angle of incidence beyond which light in the denser medium undergoes total internal reflection.",
+  "phrases": [
+    "at what slant does water seen from below become a mirror",
+    "find the tilt where light can no longer leave the glass",
+    "diving: the surface turns to silver beyond a certain slant",
+    "how flat must the beam hit so that nothing escapes from my acrylic rod",
+    "the round bright window above divers in underwater films, what sets its size",
+    "i turned the laser in the fish tank and suddenly it bounced back inside",
+    "degrees where light stays trapped",
+    "i cut gems, how steep must the bottom be to keep the light in"
+  ],
+  "examples": [
+    {
+      "work": "Optical fiber",
+      "kind": "device",
+      "year": null,
+      "how": "Light stays inside because it meets the wall beyond this limit."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dielectric BSDF, Physically Based Rendering, 4th edition",
+      "url": "https://pbr-book.org/4ed/Reflection_Models/Dielectric_BSDF",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Total internal reflection",
+      "url": "https://en.wikipedia.org/wiki/Total_internal_reflection",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Water drop 3a - Physically based wet surfaces",
+      "url": "https://seblagarde.wordpress.com/2013/03/19/water-drop-3a-physically-based-wet-surfaces/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

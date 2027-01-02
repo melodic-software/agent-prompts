@@ -1,0 +1,31 @@
+{
+  "term": "Linked brushing",
+  "aka": ["brushing and linking"],
+  "meaning": "You drag a box over some dots in one graph, and the same items light up in all the other graphs on the screen.",
+  "definition": "Interaction in which selecting items in one view highlights them in all linked views.",
+  "phrases": [
+    "select points in one graph and see them light up in the others",
+    "find out where these odd dots sit in my other graphs",
+    "data page where dragging over one plot highlights the rest",
+    "age, income and city in three plots, i want the same people marked in all",
+    "in Tableau i lasso some dots and the map next to it shows those too",
+    "i pull a frame around points here and over there some turn orange too",
+    "select here, marked everywhere",
+    "like underlining a name in one list and it's underlined in every other list"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Bokeh: Linked behavior",
+      "url": "https://docs.bokeh.org/en/latest/docs/user_guide/interaction/linking.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Brushing and linking",
+      "url": "https://en.wikipedia.org/wiki/Brushing_and_linking",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

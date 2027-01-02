@@ -1,0 +1,31 @@
+{
+  "term": "Inverse rendering",
+  "aka": [],
+  "meaning": "Start from ordinary photos and have the computer work backward to the shapes, surface colors and lamps that produced them, so each can be changed separately.",
+  "definition": "Estimation of scene geometry, materials and lighting from images by inverting the rendering process.",
+  "phrases": [
+    "separate an object's true color from the lighting in my photo",
+    "turn photos of an object into a 3D model I can relight",
+    "relighting a photographed statue as if at sunset",
+    "i only have snapshots of the vase and need its clean color and shape without the shadows",
+    "museum page where i drag a lamp around a vase that they only had photos of",
+    "i feed in pictures and get back a model, its paint and where the lamp stood",
+    "photos to shape, material and lamps",
+    "like a detective working out from a picture where the sun stood and how white the wall is"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Inverse rendering tutorials, Mitsuba 3",
+      "url": "https://mitsuba.readthedocs.io/en/stable/src/inverse_rendering_tutorials.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Surfel-based Gaussian Inverse Rendering for Fast and Relightable Dynamic Human Reconstruction from Monocular Videos",
+      "url": "https://arxiv.org/html/2407.15212v3",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

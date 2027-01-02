@@ -1,0 +1,31 @@
+{
+  "term": "Platform adoption",
+  "aka": [],
+  "meaning": "Whether the company's programmers really start using the shared in-house tools made for them, and keep using them, instead of ignoring them and building their own.",
+  "definition": "Uptake and sustained use of an internal platform by its intended teams.",
+  "phrases": [
+    "we built great internal tools and nobody uses them",
+    "get product teams to switch to our shared deployment system",
+    "convince developers at work to use the in-house toolset",
+    "half a year of building shared tools and people still run their own scripts",
+    "our in-house release tool feels like google plus, launched with noise and nobody stayed",
+    "more and more colleagues switch over to the shared tools and stay there",
+    "get coders hooked on in-house tooling",
+    "we built a new canteen and staff still bring sandwiches, same with our tools"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CNCF Platform Engineering Maturity Model",
+      "url": "https://tag-app-delivery.cncf.io/whitepapers/platform-eng-maturity-model/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Why platform engineering fails to scale: Product and adoption design in practice",
+      "url": "https://www.redhat.com/de/blog/why-platform-engineering-fails-scale-product-and-adoption-design-practice",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

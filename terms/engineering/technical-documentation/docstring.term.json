@@ -1,0 +1,43 @@
+{
+  "term": "Docstring",
+  "aka": ["Doc comment"],
+  "meaning": "The explanation written right above or inside a piece of code that pops up when someone hovers over it.",
+  "definition": "Description of a function, class or module, written within its source code and readable by tools.",
+  "phrases": [
+    "text that appears when hovering over my function",
+    "triple quotes under a Python function, what are they",
+    "the /** comment style that describes parameters",
+    "describe what this method does inside the code",
+    "help() shows a description, where does it come from",
+    "generate documentation pages from notes in source",
+    "AI added paragraphs at the top of every function",
+    "explain inputs and outputs next to the code"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "doctest, Python documentation",
+      "url": "https://docs.python.org/3/library/doctest.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of Common Terms and API Elements — scikit-learn 1.10.0 documentation",
+      "url": "https://scikit-learn.org/stable/glossary.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Class Diagrams - The Fuzzing Book",
+      "url": "https://www.fuzzingbook.org/html/ClassDiagram.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "STAC: When Innocent Tools Form Dangerous Chains for LLM Agents",
+      "url": "https://arxiv.org/pdf/2509.25624",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

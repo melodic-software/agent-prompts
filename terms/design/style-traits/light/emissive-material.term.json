@@ -1,0 +1,31 @@
+{
+  "term": "Emissive material",
+  "aka": ["emissive", "self-illumination", "Emissive surface"],
+  "meaning": "A surface that shines by itself, without a lamp on it, like lava, a neon tube or a screen, and stays bright when the room goes dark.",
+  "definition": "Material that emits its own light, independent of incoming light.",
+  "phrases": [
+    "object that glows on its own in a dark room",
+    "make lava or a neon tube give off its own light",
+    "horror game where the suit has a lit health bar on the back",
+    "the sign should light itself, i do not want lamps in front of it",
+    "glowstone in minecraft, a block that is bright all by itself",
+    "i turned off every light and the tv in my scene is still visible",
+    "glowing thing needs no lamp",
+    "like the stars on my bedroom ceiling when mommy turns off the light"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "glTF 2.0 Specification",
+      "url": "https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unity Manual: Emission",
+      "url": "https://docs.unity3d.com/Manual/StandardShaderMaterialParameterEmission.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

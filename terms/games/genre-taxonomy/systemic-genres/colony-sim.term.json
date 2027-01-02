@@ -1,0 +1,57 @@
+{
+  "term": "Colony sim",
+  "aka": ["colony simulation game", "colony simulator", "colony management game"],
+  "meaning": "You look after a handful of settlers in the wild. Each has their own needs and moods and works alone; you only set priorities and plan the base.",
+  "definition": "Management game about a settlement of autonomous inhabitants with needs and moods, directed indirectly.",
+  "phrases": [
+    "game where my little people starve or snap if I plan badly",
+    "I want to run a tiny settlement whose people have personalities",
+    "crash survivors on a distant planet, and stories go horribly wrong",
+    "caring for a few stubborn people and seeing whether they survive the winter",
+    "dwarf fortress, my folk dig great halls and then throw tantrums",
+    "i tell them cooking matters more than hauling, and bob still goes to bed sad",
+    "settlers with moods, priorities, base, survival",
+    "head of a summer camp where every camper has a breakdown, one after the other"
+  ],
+  "examples": [
+    {
+      "work": "Timberborn",
+      "kind": "game",
+      "year": 2021,
+      "how": "Beavers dam rivers to survive droughts."
+    },
+    {
+      "work": "Oxygen Not Included",
+      "kind": "game",
+      "year": 2017,
+      "how": "Workers inside an asteroid need air, food and cooling."
+    },
+    {
+      "work": "RimWorld",
+      "kind": "game",
+      "year": 2013,
+      "how": "Crash survivors with quirks build a base on a frontier planet."
+    },
+    {
+      "work": "Dwarf Fortress",
+      "kind": "game",
+      "year": 2006,
+      "how": "Dwarves with detailed personalities dig out a fortress."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Construction and management simulation",
+      "url": "https://en.wikipedia.org/wiki/Construction_and_management_simulation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The challenges of developing the colony sim, from Dungeon Keeper to Dwarf Fortress and beyond",
+      "url": "https://www.pcgamer.com/games/strategy/the-challenges-of-developing-the-colony-sim-from-dungeon-keeper-to-dwarf-fortress-and-beyond/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

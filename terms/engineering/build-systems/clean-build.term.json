@@ -1,0 +1,31 @@
+{
+  "term": "Clean build",
+  "aka": ["full build", "from-scratch build"],
+  "meaning": "Deleting all previous results and making the whole program again from nothing.",
+  "definition": "Build that starts with no earlier outputs and rebuilds everything.",
+  "phrases": [
+    "delete everything compiled and start over",
+    "it works after removing the old output folder",
+    "rebuild from zero to get rid of stale files",
+    "weird errors vanish when nothing old is reused",
+    "first compile on a new machine takes forever",
+    "make clean then make, what is that called",
+    "build without reusing any earlier results",
+    "fresh compile of the entire project"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Bazel Glossary",
+      "url": "https://bazel.build/reference/glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Add a production pipeline",
+      "url": "https://helpx.adobe.com/experience-manager/cloud-manager/using/configuring-pipeline.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

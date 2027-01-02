@@ -1,0 +1,37 @@
+{
+  "term": "Rotation (transform)",
+  "aka": [],
+  "meaning": "Turning an object around a point or axis without changing its size or shape.",
+  "definition": "Rigid transformation that turns points about a center or axis by an angle, preserving distances.",
+  "phrases": [
+    "How do I spin an object around its center?",
+    "Turn a sprite to face another way without stretching it",
+    "Make the door swing around its edge",
+    "Points circle around a pivot when I press a key",
+    "Change which way a model faces in 3D",
+    "My coin should keep turning on the spot",
+    "Which transform changes angle but not size or place?",
+    "Orbit a camera around the player"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Object manipulator",
+      "url": "https://learn.microsoft.com/en-us/windows/mixed-reality/mrtk-unity/mrtk2/features/ux-building-blocks/object-manipulator",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Matrices and Linear Transformations - 3D Math Primer for Graphics and Game Development",
+      "url": "https://gamemath.com/book/matrixtransforms.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

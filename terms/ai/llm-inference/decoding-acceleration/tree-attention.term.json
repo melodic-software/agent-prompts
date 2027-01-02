@@ -1,0 +1,31 @@
+{
+  "term": "Tree attention",
+  "aka": [],
+  "meaning": "An AI checks several branching guesses at once, with each guessed word seeing only the words on its own branch.",
+  "definition": "Attention masking that lets each drafted token see only the prompt and its ancestors, verifying branches together.",
+  "phrases": [
+    "check many alternative continuations at once without them seeing each other",
+    "mask so each guessed word sees only its own ancestors",
+    "how Medusa tests combinations of its heads' guesses together",
+    "i want to score four possible continuations in one run instead of four runs",
+    "like a choose your own adventure book where each ending only knows its own earlier pages",
+    "black and white square where the white cells follow the branches, not a plain triangle",
+    "ancestor-only mask for branching candidates",
+    "genealogist: each person may ask parents and grandparents, never the cousins"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Medusa: Simple framework for accelerating LLM generation, Together AI",
+      "url": "https://www.together.ai/blog/medusa",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "NVIDIA: An Introduction to Speculative Decoding",
+      "url": "https://developer.nvidia.com/blog/an-introduction-to-speculative-decoding-for-reducing-latency-in-ai-inference/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

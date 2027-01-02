@@ -1,0 +1,31 @@
+{
+  "term": "Countdown latch",
+  "aka": ["Latch"],
+  "meaning": "I want a part of my program to wait until a set number of other jobs have reported that they are done, and then go on, once only.",
+  "definition": "One-shot synchronization primitive that blocks waiting threads until its counter has been counted down to zero.",
+  "phrases": [
+    "wait until all five startup jobs are finished, then continue",
+    "one-time gate that opens when a number reaches zero",
+    "Java test should wait until several threads have finished",
+    "the game may only start after sound, map and player data have all loaded",
+    "nasa polls every station for a go before liftoff, as a tool for threads",
+    "each worker lowers the number by one and at zero my main code goes on",
+    "wait for n threads once",
+    "the guide counts heads and the bus leaves when all are aboard, just one trip"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CountDownLatch (Java Platform SE 8)",
+      "url": "https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/CountDownLatch.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Barrier (computer science)",
+      "url": "https://en.wikipedia.org/wiki/Barrier_(computer_science)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

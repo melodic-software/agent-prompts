@@ -1,0 +1,37 @@
+{
+  "term": "Consumer acknowledgment",
+  "aka": ["ack", "message acknowledgment", "consumer acknowledgement", "acknowledgement"],
+  "meaning": "The receiving program reports back \"got it, done\", and only then does the go-between delete the message instead of handing it out again.",
+  "definition": "Consumer's confirmation to the broker that a message is handled and can be removed.",
+  "phrases": [
+    "jobs disappear when a worker crashes halfway through",
+    "only remove a job from the list once it is really finished",
+    "the same finished job keeps coming back to my worker",
+    "server should keep the message until my program says it really worked",
+    "rabbitmq counts my messages as unacked, what should my program send back",
+    "i read the message, forgot to confirm, and after reconnecting it was there again",
+    "tell broker job is done",
+    "sign for the parcel, only then does the courier cross it off his list"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Consumer Acknowledgements and Publisher Confirms (RabbitMQ)",
+      "url": "https://www.rabbitmq.com/docs/confirms",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Exactly-once delivery (Google Cloud Pub/Sub)",
+      "url": "https://cloud.google.com/pubsub/docs/exactly-once-delivery",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Messaging - Apache Pulsar",
+      "url": "https://pulsar.apache.org/docs/concepts-messaging/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

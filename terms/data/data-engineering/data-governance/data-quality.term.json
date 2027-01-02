@@ -1,0 +1,37 @@
+{
+  "term": "Data quality",
+  "aka": [],
+  "meaning": "How far you can rely on the records you hold for the job at hand: overall, are they correct, complete, up to date, free of repeats and properly filled in?",
+  "definition": "Degree to which data is fit for its intended use, assessed along data quality dimensions.",
+  "phrases": [
+    "our customer records are full of mistakes, gaps and old addresses",
+    "how do I make sure our records are good enough to use",
+    "monthly report is wrong because the records behind it are a mess",
+    "nobody trusts our numbers anymore, where do we even begin cleaning up",
+    "garbage in, garbage out, how do i find out whether ours is garbage",
+    "i scroll through the list and find typos, doubles, blanks and ancient entries all mixed",
+    "are our records any good overall",
+    "is this address book in good enough shape to send invoices from"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Validate form input (Angular)",
+      "url": "https://angular.dev/guide/forms/form-validation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data quality",
+      "url": "https://en.wikipedia.org/wiki/Data_quality",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data quality dimensions - IBM",
+      "url": "https://www.ibm.com/think/topics/data-quality-dimensions",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

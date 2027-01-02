@@ -1,0 +1,49 @@
+{
+  "term": "max-content",
+  "aka": [],
+  "meaning": "The width something would need to show all its text on one single line without wrapping anywhere.",
+  "definition": "CSS intrinsic size of content laid out without any soft line breaks.",
+  "phrases": [
+    "make column as wide as its longest line",
+    "never wrap this label no matter how long",
+    "box grows to fit the whole sentence on one line",
+    "css keyword for unwrapped text width",
+    "table column sized by the longest entry",
+    "text spills out because the box refuses to break lines",
+    "what width would it be with unlimited room",
+    "ideal width of content before any wrapping"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Box Sizing Module Level 4",
+      "url": "https://drafts.csswg.org/css-sizing-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS Text Module Level 4 (W3C)",
+      "url": "https://www.w3.org/TR/css-text-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Animate to height: auto, Chrome for Developers",
+      "url": "https://developer.chrome.com/docs/css-ui/animate-to-height-auto",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Intrinsic size, MDN Glossary",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Intrinsic_Size",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Why text expansion breaks your UI and how to fix it | SimpleLocalize",
+      "url": "https://simplelocalize.io/blog/posts/text-expansion-ui-localization/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

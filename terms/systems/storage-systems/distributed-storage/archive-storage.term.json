@@ -1,0 +1,38 @@
+{
+  "term": "Archive storage",
+  "aka": ["archival storage", "archive tier"],
+  "meaning": "The cheapest place for data that you must keep for years but almost never open; getting it back can take hours.",
+  "definition": "Lowest-cost storage class for rarely accessed, long-retention data, with high retrieval cost and latency.",
+  "phrases": [
+    "cheapest way to keep old records for ten years",
+    "must keep medical files by law but nobody ever opens them",
+    "cloud says my file must be restored and takes hours before download",
+    "tax office may ask for papers from nine years ago, where do i keep them for pennies",
+    "amazon glacier, order your file in the evening and get it the next morning",
+    "i click download and it says come back in twelve hours",
+    "cheapest long term keep almost never open",
+    "like the sealed box in grandma's cellar that somebody fetches once in ten years"
+  ],
+  "examples": [
+    {
+      "work": "Amazon S3 Glacier",
+      "kind": "website",
+      "year": null,
+      "how": "Offers very cheap classes, some of which need hours for a restore."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Access tiers for blob data",
+      "url": "https://learn.microsoft.com/en-us/azure/storage/blobs/access-tiers-overview",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Site Reliability Engineering: Data Integrity",
+      "url": "https://sre.google/sre-book/data-integrity/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

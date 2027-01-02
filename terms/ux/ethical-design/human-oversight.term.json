@@ -1,0 +1,37 @@
+{
+  "term": "Human oversight",
+  "aka": [],
+  "meaning": "Making sure a person can watch what the automatic system does and correct or stop it.",
+  "definition": "Arrangements enabling people to monitor, intervene in, override or stop an automated system.",
+  "phrases": [
+    "someone must be able to stop the AI if it goes wrong",
+    "the law requires a person watching our automated decisions",
+    "who checks what the algorithm decides about loans",
+    "add an off switch and override for the automation",
+    "keep people in charge of the machine",
+    "monitoring an autonomous system without approving every step",
+    "requirement for humans supervising high risk AI",
+    "can a person overrule the computer"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "W3C: Web Sustainability Guidelines",
+      "url": "https://www.w3.org/TR/web-sustainability-guidelines/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Practical Approach to Verifying Code at Scale | OpenAI",
+      "url": "https://alignment.openai.com/scaling-code-verification/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Delegation Creep - The Decision Lab",
+      "url": "https://thedecisionlab.com/biases/delegation-creep",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

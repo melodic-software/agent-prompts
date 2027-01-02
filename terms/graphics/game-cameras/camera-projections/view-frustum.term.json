@@ -1,0 +1,37 @@
+{
+  "term": "View frustum",
+  "aka": ["camera frustum", "viewing frustum"],
+  "meaning": "The part of a 3D world that can appear in the picture: a pyramid with its tip cut off, spreading out from the viewer.",
+  "definition": "Truncated pyramid of space visible to a perspective camera, bounded by near, far and side planes.",
+  "phrases": [
+    "shape of the space that my 3D camera can see",
+    "why do objects disappear when they are too near or too far",
+    "show me which part of the level ends up in the picture",
+    "need to test whether a monster is inside the space my camera covers",
+    "unity, the white lines that spread out from the camera in the scene window",
+    "i see a shape like a square lamp shade coming out of the little camera",
+    "camera's visible space, chopped pyramid",
+    "the beam of a flashlight, only with square edges and a start and an end"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Understanding the view frustum",
+      "url": "https://docs.unity3d.com/Manual/UnderstandingFrustum.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Efficient View-Dependent Image-Based Rendering with Projective Texture-Mapping",
+      "url": "https://www.cs.princeton.edu/courses/archive/spr01/cs598b/papers/debevec98.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Viewing frustum",
+      "url": "https://en.wikipedia.org/wiki/Viewing_frustum",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

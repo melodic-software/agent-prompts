@@ -1,0 +1,44 @@
+{
+  "term": "Distraction",
+  "aka": ["lure", "diversion"],
+  "meaning": "Throwing a coin or whistling so a guard looks the other way or walks off to check, leaving the path clear for you.",
+  "definition": "Deliberate stimulus that draws a guard's attention or position away from the player's intended path.",
+  "phrases": [
+    "guard walks over to check where I threw a coin",
+    "how do I get a guard to leave the door he is watching",
+    "throwing bottles to pull enemies away in The Last of Us",
+    "he stares at the door the whole time, i need him interested in something else",
+    "saul fakes a heart attack in ocean's eleven so nobody watches the screens",
+    "i turned on the sink, he went to look and turned his back to me",
+    "make guard look elsewhere",
+    "one thief bumps into you while his friend takes the wallet, the bumping part"
+  ],
+  "examples": [
+    {
+      "work": "The Last of Us",
+      "kind": "game",
+      "year": 2013,
+      "how": "Thrown bottles and bricks draw enemies to the sound."
+    },
+    {
+      "work": "Metal Gear Solid",
+      "kind": "game",
+      "year": 1998,
+      "how": "Snake knocks on walls to lure guards from their posts."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Generic Guard AI in Stealth Game with Composite Potential Fields",
+      "url": "https://arxiv.org/pdf/2508.18527",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Examining the Essential Building Blocks of Stealth Play",
+      "url": "https://gamedeveloper.com/design/examining-the-essential-building-blocks-of-stealth-play",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

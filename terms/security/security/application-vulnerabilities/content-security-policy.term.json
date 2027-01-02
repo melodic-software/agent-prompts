@@ -1,0 +1,44 @@
+{
+  "term": "Content Security Policy",
+  "aka": ["CSP"],
+  "meaning": "A website gives the browser a list of places from which scripts, pictures and styles may come, so that code smuggled into the page is not run.",
+  "definition": "HTTP-delivered browser policy restricting the sources a page may load and run, mitigating XSS and framing.",
+  "phrases": [
+    "browser refuses to run a script because the site's rules forbid it",
+    "limit which places our page may load scripts from",
+    "even if someone sneaks code into a comment, the browser should not run it",
+    "a chat widget on our page got hacked, how do i make only my own scripts run",
+    "british airways card theft by a foreign script on the payment page, which header helps",
+    "console is red, refused to load the script because it violates the following directive",
+    "header with script-src and unsafe-inline",
+    "shop that only takes deliveries from suppliers on its list, but for a web page"
+  ],
+  "examples": [
+    {
+      "work": "GitHub",
+      "kind": "website",
+      "year": null,
+      "how": "Sends a strict policy that limits where scripts may come from."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Content Security Policy Level 3, W3C",
+      "url": "https://www.w3.org/TR/CSP3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Content Security Policy (CSP), MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Content Security Policy",
+      "url": "https://en.wikipedia.org/wiki/Content_Security_Policy",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

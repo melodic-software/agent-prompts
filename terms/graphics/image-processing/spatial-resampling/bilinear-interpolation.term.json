@@ -1,0 +1,39 @@
+{
+  "term": "Bilinear interpolation",
+  "aka": ["Bilinear resampling", "Bilinear filtering"],
+  "meaning": "Enlarged pictures or close-up game surfaces look soft and blurry instead of blocky, because each new pixel is a straight-line mix of the four nearest ones.",
+  "definition": "Image interpolation that linearly blends the four nearest pixels, first along one axis, then the other.",
+  "phrases": [
+    "my pixel art turns blurry when the game scales it up",
+    "quick way to smooth blocky pictures when they are stretched",
+    "walls in late nineties 3D games look soft and smeared up close",
+    "need cheap scaling for thumbnails that isn't blocky, quality doesn't matter much",
+    "quake with a voodoo card, walls suddenly soft instead of made of squares",
+    "zoomed in and there's soft fuzz between the pixels instead of hard squares",
+    "mix four nearest pixels when scaling",
+    "watercolor running between four dabs until you can't see the squares",
+    "bilinear",
+    "bilinear filtering"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "HTML Standard: The canvas element",
+      "url": "https://html.spec.whatwg.org/multipage/canvas.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bilinear interpolation",
+      "url": "https://en.wikipedia.org/wiki/Bilinear_interpolation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ImageMagick Examples - Resampling Filters",
+      "url": "https://usage.imagemagick.org/filter/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Opinionated software",
+  "aka": [],
+  "meaning": "A tool whose makers already decided the right way to do things. I start quickly if I follow along, but doing it differently is a fight.",
+  "definition": "Software that embodies its authors' preferred way of working and steers users toward it.",
+  "phrases": [
+    "this framework fights me whenever I leave its preferred way",
+    "want a tool that makes the decisions so I can just start",
+    "code formatter that hardly lets me change any style settings",
+    "i don't want to choose between twelve add-ons, someone should have decided for me",
+    "ruby on rails compares itself to a sushi menu where the chef picks",
+    "i wanted my folders arranged differently and the tool just wouldn't have it",
+    "framework dictates structure, few choices",
+    "grandma's kitchen: tasty, but only her way, are there programs like that"
+  ],
+  "examples": [
+    {
+      "work": "Ruby on Rails",
+      "kind": "software",
+      "year": null,
+      "how": "Assumes one best way to structure a web application."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Getting Started with Rails",
+      "url": "https://guides.rubyonrails.org/v7.0/getting_started.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Express/Node introduction, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/Express_Nodejs/Introduction",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

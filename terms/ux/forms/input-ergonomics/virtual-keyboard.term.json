@@ -1,0 +1,44 @@
+{
+  "term": "Virtual keyboard",
+  "aka": ["On-screen keyboard", "Soft keyboard", "Software keyboard"],
+  "meaning": "Letters and numbers to type on appear on the phone's glass when you tap a text field, often covering the lower half of the screen.",
+  "definition": "Software keyboard drawn on screen and operated by touch, pointer or remote.",
+  "phrases": [
+    "letters pop up on the phone screen when I tap a field",
+    "show only digits for typing when a phone number is needed",
+    "typing with a remote on a TV by picking letters on screen",
+    "when people tap the field, half of my page gets covered and the send button is gone",
+    "typing my name on the nintendo switch by poking letters on the display",
+    "i touch the search box and a to z jumps up from below",
+    "phone letters on glass typing",
+    "the typewriter that hides inside the tablet and comes out when you need to write"
+  ],
+  "examples": [
+    {
+      "work": "Gboard",
+      "kind": "software",
+      "year": null,
+      "how": "Google's keyboard app for phones adds swiping and search."
+    },
+    {
+      "work": "iPhone",
+      "kind": "device",
+      "year": null,
+      "how": "Letters appear on the glass when a text field is tapped."
+    }
+  ],
+  "sources": [
+    {
+      "title": "VirtualKeyboard API, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/VirtualKeyboard_API",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Virtual keyboard",
+      "url": "https://en.wikipedia.org/wiki/Virtual_keyboard",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

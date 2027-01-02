@@ -1,0 +1,31 @@
+{
+  "term": "Blackboard architecture",
+  "aka": ["blackboard pattern", "blackboard system"],
+  "meaning": "Several specialist programs work on a hard problem by reading and adding partial answers in one shared place, without talking to each other directly.",
+  "definition": "Architecture style: independent knowledge sources incrementally build a solution in shared memory, coordinated by a control component.",
+  "phrases": [
+    "several expert programs solve a puzzle together through one shared memory",
+    "combine uncertain hints from different algorithms when no fixed order works",
+    "early speech recognition where modules posted guesses to a common store",
+    "none of our programs can solve it alone, they should pool half-finished guesses",
+    "detectives pinning clues on one wall in a crime series, but the detectives are programs",
+    "each helper peeks at the common sheet and writes something when it knows more",
+    "many solvers, one shared workspace",
+    "doctors of different fields all scribbling on the same patient chart until someone sees the illness"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Orchestrating Game Generation",
+      "url": "https://pure.tudelft.nl/ws/portalfiles/portal/53687569/08466898.1.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Blackboard system",
+      "url": "https://en.wikipedia.org/wiki/Blackboard_system",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

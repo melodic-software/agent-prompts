@@ -1,0 +1,38 @@
+{
+  "term": "ZeRO",
+  "aka": ["Zero Redundancy Optimizer"],
+  "meaning": "Chips that train one model together each keep identical copies of everything; you remove them in three stages: first the update rule's notes, then the corrections, then the model itself.",
+  "definition": "Data parallelism memory optimization that partitions optimizer state, then gradients, then parameters, in three stages.",
+  "phrases": [
+    "optimizer memory is copied on every graphics card, what a waste",
+    "train a huge model with DeepSpeed when memory runs out",
+    "what do stage 1, 2 and 3 mean in DeepSpeed",
+    "adam's notes need more memory than the model itself, and that on each card again",
+    "how did microsoft fit turing-nlg with 17 billion parameters into memory",
+    "i changed the stage from 1 to 2 and memory per card went down",
+    "split optimizer gradients weights stages",
+    "five roommates own five equal toolboxes, better one tool each and borrow"
+  ],
+  "examples": [
+    {
+      "work": "DeepSpeed",
+      "kind": "software",
+      "year": null,
+      "how": "Offers the three stages as a setting for training."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Zero Redundancy Optimizer, DeepSpeed",
+      "url": "https://www.deepspeed.ai/tutorials/zero/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ZeRO: Memory Optimizations Toward Training Trillion Parameter Models",
+      "url": "https://arxiv.org/abs/1910.02054",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

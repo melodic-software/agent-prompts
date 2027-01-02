@@ -1,0 +1,37 @@
+{
+  "term": "Despill",
+  "aka": ["spill suppression", "spill removal"],
+  "meaning": "Skin, hair and shiny parts have picked up a green or blue tint from the studio backdrop, and I want that tint taken off without cutting anything away.",
+  "definition": "Color correction removing backing color reflected or bled onto the foreground subject.",
+  "phrases": [
+    "my blond hair looks green at the edges after filming in the studio",
+    "take the colored glow off the shoulders of the actor",
+    "white shirt has a strange tint from the wall behind",
+    "her cheeks look seasick because the studio cloth reflects on them",
+    "mandalorian armor would have mirrored the green cloth, how do other films fix that color",
+    "bald man has a lime shine on his head, i want normal skin again",
+    "lime cast on cheeks, neutralize",
+    "like a red sock in the wash, the wall's color got onto the white dress"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Keying Node (Blender Manual)",
+      "url": "https://docs.blender.org/manual/en/4.2/compositing/types/keying/keying.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Keylight (Foundry Nuke reference)",
+      "url": "https://learn.foundry.com/nuke/content/reference_guide/keyer_nodes/keylight.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Keying effects (Adobe After Effects)",
+      "url": "https://helpx.adobe.com/after-effects/using/keying-effects.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

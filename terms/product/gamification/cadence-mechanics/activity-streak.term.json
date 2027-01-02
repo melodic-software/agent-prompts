@@ -1,0 +1,44 @@
+{
+  "term": "Activity streak",
+  "aka": [],
+  "meaning": "The app counts how many days in a row I have done something, and the number drops back to zero if I skip one.",
+  "definition": "Count of consecutive periods, usually days, with a completed activity, reset by a missed one.",
+  "phrases": [
+    "number with a flame goes up every day I practice",
+    "make people come back daily by counting days in a row",
+    "language app says I have 50 days in a row",
+    "i need a counter that pushes me to write every single day without gaps",
+    "snapchat fire emoji with a number next to my best friend",
+    "the counter says 12 today, yesterday it said 11",
+    "unbroken daily habit counter",
+    "like the sign in our factory: 200 days without an accident"
+  ],
+  "examples": [
+    {
+      "work": "Duolingo",
+      "kind": "software",
+      "year": null,
+      "how": "Counts the days in a row on which the learner did a lesson."
+    },
+    {
+      "work": "Wordle",
+      "kind": "website",
+      "year": null,
+      "how": "Statistics show the current and longest run of solved daily puzzles."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Duolingo Blog: How the streak builds habit",
+      "url": "https://blog.duolingo.com/how-duolingo-streak-builds-habit/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to Add Gamification to a React Native App",
+      "url": "https://trophy.so/blog/how-to-add-gamification-to-a-react-native-app",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

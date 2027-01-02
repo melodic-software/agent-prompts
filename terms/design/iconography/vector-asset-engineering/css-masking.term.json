@@ -1,0 +1,31 @@
+{
+  "term": "CSS masking",
+  "aka": ["CSS mask"],
+  "meaning": "On a web page, using one picture as a stencil, so that the color or photo behind shows only through its shape.",
+  "definition": "CSS feature using images or gradients as masks to hide elements partially or fully.",
+  "phrases": [
+    "color a one-color picture on my website without editing its file",
+    "make a photo fade to nothing at the bottom of a web page",
+    "website photo that appears inside the shape of a paint splash",
+    "i want my site's symbols to take any color from one black picture",
+    "like the shrinking circle at the end of old cartoons, but over my website's photo",
+    "only the star-shaped part of my photo shows and the rest of it is see-through",
+    "stencil for website images",
+    "like painter's tape on the wall before you roll the paint, but in a browser"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Masking Module Level 1, W3C",
+      "url": "https://www.w3.org/TR/css-masking-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "mask-image, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/mask-image",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

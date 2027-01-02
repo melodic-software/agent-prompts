@@ -1,0 +1,31 @@
+{
+  "term": "Pixel snapping",
+  "aka": ["pixel grid snapping", "snap to pixel", "Snap to pixel grid"],
+  "meaning": "Moving thin lines and small pictures to the nearest whole dot of the screen, so they look crisp instead of smeared over two.",
+  "definition": "Rounding of positions or edges to whole pixels, so graphics align with the pixel grid.",
+  "phrases": [
+    "my thin line looks gray and two dots wide",
+    "keep icons and borders crisp instead of slightly blurry",
+    "small characters shimmer when the camera moves slowly in my retro game",
+    "one pixel border shows up as a fuzzy two pixel smudge",
+    "figma has a setting so my shapes never land on half pixels",
+    "my symbol sits at 10.5 and looks washed out",
+    "round position to full pixels",
+    "on grid paper my lines must fall exactly on the squares, not in between, same on a monitor"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "2D Pixel Perfect (Unity manual)",
+      "url": "https://docs.unity3d.com/Packages/com.unity.2d.pixel-perfect@5.0/manual/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Create pixel-perfect art in Illustrator",
+      "url": "https://helpx.adobe.com/illustrator/using/pixel-perfect.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

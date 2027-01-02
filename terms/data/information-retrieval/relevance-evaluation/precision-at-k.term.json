@@ -1,0 +1,37 @@
+{
+  "term": "Precision at k",
+  "aka": ["precision@k", "P@k"],
+  "meaning": "The share of the first few results, say the top ten, that are actually useful: seven good ones out of ten make 70 percent.",
+  "definition": "Fraction of the top k results that are relevant.",
+  "phrases": [
+    "how many of the first ten results are any good, as a percentage",
+    "measure how much junk is on the first page of our search",
+    "seven of ten hits were useful, what is that score called",
+    "boss wants to know how trustworthy the first page is, nobody scrolls further",
+    "of the 30 songs in spotify's discover weekly i liked 12, so what is its score",
+    "i count the hits that help me among the first five and divide by five",
+    "share of good hits on top",
+    "fisherman here: ten fish in the first net, how many are the kind i can sell"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Ragas: Context Precision",
+      "url": "https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/context_precision/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ir-measures: Measures",
+      "url": "https://ir-measur.es/en/latest/measures.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Evaluation measures (information retrieval)",
+      "url": "https://en.wikipedia.org/wiki/Evaluation_measures_(information_retrieval)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

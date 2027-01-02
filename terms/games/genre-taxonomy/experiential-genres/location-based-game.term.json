@@ -1,0 +1,63 @@
+{
+  "term": "Location-based game",
+  "aka": ["geolocation game", "GPS game", "location-based gaming"],
+  "meaning": "You have to go outside: where you really stand decides where your figure is on the phone's map, and you reach things by walking through your city.",
+  "definition": "Game whose play depends on the player's real-world location, usually via GPS.",
+  "phrases": [
+    "phone game where you must walk around outside to catch things",
+    "I want players to visit real places in town",
+    "why are crowds staring at phones in the park",
+    "i need a reason to walk the dog longer, something that rewards me for new streets",
+    "ingress, blue and green teams fighting over the statues in my town",
+    "my dot moves on the map when i walk, and at the fountain i can collect something",
+    "gps, walk outside, real places, map",
+    "the tourist office wants visitors to hunt stations across the old town with their phones"
+  ],
+  "examples": [
+    {
+      "work": "Monster Hunter Now",
+      "kind": "game",
+      "year": 2023,
+      "how": "You meet and hunt monsters while walking in the real world."
+    },
+    {
+      "work": "Pokémon GO",
+      "kind": "game",
+      "year": 2016,
+      "how": "You walk through real streets to find and catch Pokémon."
+    },
+    {
+      "work": "Ingress",
+      "kind": "game",
+      "year": 2012,
+      "how": "Two factions capture portals located at real landmarks."
+    }
+  ],
+  "sources": [
+    {
+      "title": "A Review of Location-based Games: Do They All Support Exercise,",
+      "url": "https://www.scitepress.org/PublishedPapers/2019/78012/pdf/index.html",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Augmented future: tracing the trajectory of location-based augmented reality gaming for the next ten years - PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293896",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Kiefer etal 2006 designspace",
+      "url": "https://www.uni-bamberg.de/fileadmin/kinf/Publikationen/kiefer_etal_2006_designspace.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Location-based game",
+      "url": "https://en.wikipedia.org/wiki/Location-based_game",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

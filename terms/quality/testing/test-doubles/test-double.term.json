@@ -1,0 +1,31 @@
+{
+  "term": "Test double",
+  "aka": [],
+  "meaning": "Any stand-in that replaces a real part of a program while it is being checked, like a stunt performer for an actor. The general word for all such stand-ins.",
+  "definition": "Generic stand-in for a real dependency in a test, such as a stub, mock object or fake.",
+  "phrases": [
+    "my checks send real emails and charge real cards every time",
+    "replace the real payment service with a pretend one during checks",
+    "what is the general word for mocks, stubs and fakes together",
+    "trying out my order code should not charge my own credit card each time",
+    "like the cardboard michael jordan in home alone, but for code parts",
+    "something else sits where the bank would be and my code doesn't notice",
+    "umbrella word pretend parts testing",
+    "we have understudies for sick actors, what is the understudy of a payment service"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Test double",
+      "url": "https://en.wikipedia.org/wiki/Test_double",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Test Double - Martin Fowler",
+      "url": "https://martinfowler.com/bliki/TestDouble.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

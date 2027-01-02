@@ -1,0 +1,31 @@
+{
+  "term": "Card pool",
+  "aka": [],
+  "meaning": "All the cards that you are allowed to choose from.",
+  "definition": "Set of cards available to players for building decks or drafting in a format or game.",
+  "phrases": [
+    "all cards you can pick from",
+    "which cards are legal to build with",
+    "collection available in this mode",
+    "total set of cards that can appear in a run",
+    "draft from a limited bunch of cards",
+    "new cards get added to the choices",
+    "how big should the list of possible cards be",
+    "rotating selection of usable cards"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "A Taxonomy of Collectible Card Games from a Game-Playing AI Perspective",
+      "url": "https://arxiv.org/pdf/2410.06299",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Booster draft",
+      "url": "https://en.wikipedia.org/wiki/Booster_draft",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

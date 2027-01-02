@@ -1,0 +1,25 @@
+{
+  "term": "Frame tag",
+  "aka": ["animation tag"],
+  "meaning": "In a long strip of small character pictures, a named marker says: these pictures are the walk, those are the jump, so that the game plays the right stretch.",
+  "definition": "Named frame range in a sprite file defining one animation, with playback direction and repeats.",
+  "phrases": [
+    "label which pictures in my sprite file belong to the walk",
+    "tell the game which part repeats and which plays once",
+    "name the idle and attack sections on the Aseprite timeline",
+    "game plays all 40 pictures in a row, it should stop after the jump",
+    "colored strip with a name over pictures 5 to 12 in pixelorama",
+    "i mark pictures 1 to 6 and write run on them",
+    "named picture range for each move",
+    "dvd films have chapters, how do i give my little pixel man chapters"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Command line interface, Aseprite documentation",
+      "url": "https://www.aseprite.org/docs/cli/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

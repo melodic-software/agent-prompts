@@ -1,0 +1,37 @@
+{
+  "term": "Mean average precision",
+  "aka": ["MAP"],
+  "meaning": "One number for how good a search is over many test questions, which rewards finding all fitting results and having them near the top.",
+  "definition": "Ranking metric averaging, over queries, the mean of precision values at each relevant result.",
+  "phrases": [
+    "compare two search engines when each question has many correct results",
+    "one score that drops when correct results are missing or too far down",
+    "which number do research contests report for ranked lists with yes-or-no ratings",
+    "each test question has about twenty correct documents, i want one figure for the whole system",
+    "trec contests print one number per run that looks at all correct papers in the list",
+    "at each correct hit i note the share correct so far, then average everything",
+    "average over questions, all correct hits",
+    "not the thing with streets on it, the three letter score for search lists"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "ir-measures: Measures",
+      "url": "https://ir-measur.es/en/latest/measures.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distractor Generation in Multiple-Choice Tasks: A Survey of Methods, Datasets, and Evaluation",
+      "url": "https://arxiv.org/html/2402.01512v2",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mean average precision",
+      "url": "https://en.wikipedia.org/wiki/Mean_average_precision",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

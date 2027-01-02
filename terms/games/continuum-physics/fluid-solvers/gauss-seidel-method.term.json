@@ -1,0 +1,37 @@
+{
+  "term": "Gauss-Seidel method",
+  "aka": ["Gauss-Seidel", "Gauss-Seidel iteration"],
+  "meaning": "Solving many linked equations by repeated passes, updating one unknown at a time and using each fresh value immediately for the next one.",
+  "definition": "Iterative solver for linear systems that updates unknowns one by one, using new values immediately.",
+  "phrases": [
+    "repeated solver passes where new values get used right away",
+    "my linked equations settle too slowly when I only use old values",
+    "why does the order of solving cloth links change the result",
+    "my crates settle quicker if each contact already sees the last fix",
+    "box2d goes through contacts one by one and each sees the newest speeds",
+    "i go down my table, overwrite a cell, and the next one uses it",
+    "overwrite in place, sweep, repeat",
+    "news passed down a queue, everybody knows what the person before just heard"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Gauss-Seidel method",
+      "url": "https://en.wikipedia.org/wiki/Gauss-Seidel_method",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sponsored Feature: Fluid Simulation for Video Games (Part 2)",
+      "url": "https://www.gamedeveloper.com/game-platforms/sponsored-feature-fluid-simulation-for-video-games-part-2-",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Position Based Fluids",
+      "url": "https://mmacklin.com/pbf_sig_preprint.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

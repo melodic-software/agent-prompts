@@ -1,0 +1,31 @@
+{
+  "term": "Back face",
+  "aka": ["Back-facing polygon"],
+  "meaning": "The side of a flat piece of a 3D model that looks away from you and is usually not drawn, so walls seem to vanish from inside.",
+  "definition": "Polygon side facing away from the viewer, usually identified by the screen-space winding order of its vertices.",
+  "phrases": [
+    "my 3D wall is invisible when I look from the other side",
+    "tell which side of a triangle points away from the camera",
+    "I clipped inside a character's head and could see straight through it",
+    "a leaf in my game can only be seen from above, from below it is gone",
+    "i glitched under the map in gta and could see up through the streets",
+    "i turn my paper-thin flag around and it disappears",
+    "wrong side of model invisible",
+    "does the game paint only the outside of the box and not the inside"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Face culling",
+      "url": "https://learnopengl.com/Advanced-OpenGL/Face-culling",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dwight house digipen master of science in computer science thesis non photorealistic real time edge rendering using non duplicate parallel detection and capping",
+      "url": "https://www.digipen.edu/sites/default/files/public/docs/theses/dwight-house-digipen-master-of-science-in-computer-science-thesis-non-photorealistic-real-time-edge-rendering-using-non-duplicate-parallel-detection-and-capping.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Packet fragmentation",
+  "aka": ["fragmentation"],
+  "meaning": "A message too big for the connection is cut into smaller pieces that travel separately and are put back together at the other end; one lost piece ruins the whole.",
+  "definition": "Splitting of a packet exceeding the MTU into fragments that are reassembled at the destination.",
+  "phrases": [
+    "large game updates fail more often than small ones",
+    "cut a big message into pieces and rebuild it on arrival",
+    "data too large for one package, split it before sending",
+    "my 5 kb game state over udp hardly ever arrives complete on bad wifi",
+    "wireshark shows pieces with the note reassembled in some later frame",
+    "pinged with 4000 bytes and the log shows three chunks with offsets",
+    "split datagram pieces offset reassembly",
+    "wardrobe is taken apart for the stairs, lose one board and it's useless"
+  ],
+  "examples": [
+    {
+      "work": "RFC 791",
+      "kind": "standard",
+      "year": 1981,
+      "how": "Lets routers split packets that are too large for the next network."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 8900: IP Fragmentation Considered Fragile",
+      "url": "https://www.rfc-editor.org/rfc/rfc8900",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "IP fragmentation",
+      "url": "https://en.wikipedia.org/wiki/IP_fragmentation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

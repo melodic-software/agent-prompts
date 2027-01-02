@@ -1,0 +1,51 @@
+{
+  "term": "Automap",
+  "aka": ["automapping"],
+  "meaning": "The game draws a floor plan of the places you have walked through, so unexplored parts stay blank until you go there.",
+  "definition": "Map the game draws automatically as the player explores, revealing visited areas.",
+  "phrases": [
+    "the floor plan fills in as I walk through the dungeon",
+    "I keep getting lost, draw the rooms I already visited for me",
+    "the line drawing of the level you could open in Doom",
+    "i used to draw dungeons on squared paper, can the game do that",
+    "squares turning pink on the super metroid plan when i enter a room",
+    "black page, and lines show up only where i have already been",
+    "map fills in while exploring",
+    "i explore real caves, the game should sketch the passages as we go"
+  ],
+  "examples": [
+    {
+      "work": "Doom",
+      "kind": "game",
+      "year": 1993,
+      "how": "A line drawing shows the walls seen so far."
+    },
+    {
+      "work": "Super Metroid",
+      "kind": "game",
+      "year": 1994,
+      "how": "Visited rooms are marked on a grid map."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Paper to Pixels: A Chronicle of Map Interfaces in Games",
+      "url": "https://par.nsf.gov/servlets/purl/10174384",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Automap",
+      "url": "https://en.wikipedia.org/wiki/Automap",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "No More Wrong Turns",
+      "url": "https://gamedeveloper.com/design/no-more-wrong-turns",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Event Timing API",
+  "aka": ["Event Timing"],
+  "meaning": "The browser hands my script a record of each slow click, tap or key press: when it happened, when my code ran, and when the screen changed.",
+  "definition": "Browser API reporting the latency of user interactions, from input through event handlers to next paint.",
+  "phrases": [
+    "get the browser to log which clicks were slow for visitors",
+    "which key press took so long before anything changed on screen",
+    "web form: record the delay of every tap with a script",
+    "users complain about laggy keys, i want their browsers to write down the culprits",
+    "digital foundry measures button to screen lag in games, same for clicks in browsers",
+    "list in the console: click at 3.2 seconds, code ran, picture changed later",
+    "javascript list of slow taps",
+    "hammer on the knee, when does the leg twitch, written down for every click"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Event Timing API - W3C",
+      "url": "https://www.w3.org/TR/event-timing/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PerformanceEventTiming - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/PerformanceEventTiming",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

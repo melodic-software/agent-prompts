@@ -1,0 +1,44 @@
+{
+  "term": "Keyboard shortcut",
+  "aka": ["Shortcut key", "Hotkey", "Keyboard accelerator"],
+  "meaning": "Instead of going through menus with the mouse, you press two or three keys together and the command runs at once.",
+  "definition": "Key or key combination that directly invokes a command.",
+  "phrases": [
+    "press keys together instead of clicking through menus",
+    "let fast users run commands without the mouse",
+    "Ctrl and C to copy, what is that called",
+    "my wrist hurts from the mouse, is there a faster way to save and paste",
+    "photoshop people who just tap b or v and never touch the toolbar",
+    "i hold one key, hit s, and my file is saved",
+    "quick key combo for a command",
+    "like a chord on the piano, but it makes the computer do something"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Photoshop",
+      "kind": "software",
+      "year": null,
+      "how": "Single keys and combinations choose tools and commands."
+    },
+    {
+      "work": "Microsoft Word",
+      "kind": "software",
+      "year": null,
+      "how": "Ctrl+B makes the selected text bold."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Menus - Windows design guidelines, Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/uxguide/cmd-menus",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Keyboard shortcut",
+      "url": "https://en.wikipedia.org/wiki/Keyboard_shortcut",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

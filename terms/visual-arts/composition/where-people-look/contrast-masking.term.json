@@ -1,0 +1,31 @@
+{
+  "term": "Contrast masking",
+  "aka": [],
+  "meaning": "A flaw that stands out on a smooth area becomes hard to see when it lies within busy, strongly patterned detail.",
+  "definition": "Visual masking in which strong contrast or texture hides weaker patterns of similar spatial frequency.",
+  "phrases": [
+    "why is noise visible in the sky but not in the grass",
+    "where can I hide a seam so that nobody notices it",
+    "compressed photo looks fine on gravel but bad on a plain wall",
+    "how hard can i squeeze the grass part of a photo before anyone sees it",
+    "where's wally pages are so crowded that a printing mistake would never show",
+    "the scratch jumps out on the white table but i can't find it on the patterned carpet",
+    "busy texture hides image errors",
+    "i hang wallpaper, why do bad seams vanish on floral paper but not on plain"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "x265 command line options",
+      "url": "https://x265.readthedocs.io/en/master/cli.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Structural similarity index measure",
+      "url": "https://en.wikipedia.org/wiki/Structural_similarity_index_measure",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

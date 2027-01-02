@@ -1,0 +1,49 @@
+{
+  "term": "First-class function",
+  "aka": [],
+  "meaning": "A language lets you handle a piece of code like any other value: keep it in a variable or hand it around.",
+  "definition": "Function treated as an ordinary value that can be stored, passed as an argument and returned.",
+  "phrases": [
+    "can I put a function inside a variable",
+    "passing an action to another piece of code to run later",
+    "list of functions I can pick from at runtime",
+    "javascript lets me hand a function around like a number",
+    "send behavior as an argument instead of data",
+    "function that gives back a new function, is that allowed",
+    "why can't my old language store code in a list",
+    "code as a value, what's the property called"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Reading 16: Map, Filter, Reduce",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/16-map-filter-reduce/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Static Program Analysis, Møller and Schwartzbach",
+      "url": "https://cs.au.dk/~amoeller/spa/spa.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Closure (Computer Science)",
+      "url": "https://en.wikipedia.org/wiki/Closure_(Computer_Science)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Implementation of Lua 5.0",
+      "url": "https://www.lua.org/doc/jucs05.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Closure conversion: How to compile lambda",
+      "url": "https://matt.might.net/articles/closure-conversion/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

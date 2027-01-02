@@ -1,0 +1,38 @@
+{
+  "term": "Cross-site request forgery",
+  "aka": ["CSRF", "XSRF", "session riding"],
+  "meaning": "While I am logged in to my bank, another page I open secretly makes my browser send the bank an order, and the bank believes I wanted it.",
+  "definition": "Attack in which a malicious site makes an authenticated user's browser send unwanted state-changing requests.",
+  "phrases": [
+    "visiting a strange page changed my account settings on another website",
+    "stop other websites from submitting forms as my logged in users",
+    "clicked a link and my router's settings changed by themselves",
+    "my blog got a new admin user right after i opened a link in another tab",
+    "old netflix hole where another site could add dvds to your queue",
+    "i only looked at a funny picture page and now my mail gets forwarded to someone",
+    "foreign page misuses my open login",
+    "someone slips an order under my hand and i sign without noticing, but with browsers"
+  ],
+  "examples": [
+    {
+      "work": "Django",
+      "kind": "software",
+      "year": null,
+      "how": "Ships with built-in protection that rejects forged form submissions"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cross-site request forgery",
+      "url": "https://en.wikipedia.org/wiki/Cross-site_request_forgery",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cross Site Request Forgery, OWASP",
+      "url": "https://owasp.org/www-community/attacks/csrf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

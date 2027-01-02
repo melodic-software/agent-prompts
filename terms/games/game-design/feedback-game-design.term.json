@@ -1,0 +1,31 @@
+{
+  "term": "Feedback (game design)",
+  "aka": [],
+  "meaning": "The sights, sounds and vibrations that tell you what your action just did.",
+  "definition": "Response by which a game shows the player the result of an action or state.",
+  "phrases": [
+    "I press the button and nothing seems to happen",
+    "players cannot tell whether they hit the enemy",
+    "make the game react clearly when you do something",
+    "flash and sound when you pick up a coin",
+    "how does the player know it worked",
+    "game feels mute and unresponsive to what I do",
+    "signals that tell you that you took damage",
+    "show players the consequence of their choices"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Deterministic and Synchronous Computation Between Client and Server in Mobile Games",
+      "url": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/783d7d7c-8168-451b-a7e9-8de5a67db5a4/content",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Principles of Virtual Sensation",
+      "url": "https://www.gamedeveloper.com/design/principles-of-virtual-sensation",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

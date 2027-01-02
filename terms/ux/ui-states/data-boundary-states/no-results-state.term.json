@@ -1,0 +1,39 @@
+{
+  "term": "No results state",
+  "aka": [
+    "No-results page",
+    "Zero-results page",
+    "No search results page",
+    "Zero results state",
+    "Empty search results"
+  ],
+  "meaning": "You type something into the search box, and the page tells you that nothing matches, perhaps with tips for trying again.",
+  "definition": "Empty state shown when a search or filter matches nothing, ideally offering recovery.",
+  "phrases": [
+    "search found nothing and the page is a dead end",
+    "what to show when a search finds nothing",
+    "shop says nothing matches after I set too many filters",
+    "customers leave our shop when they mistype a product and get a bare page",
+    "google says my words did not match any documents and suggests other keywords",
+    "i typed shoos and it says zero hits, try another word",
+    "search zero hits page tips",
+    "asked the librarian for a book and she shrugs, but kindly",
+    "no results",
+    "zero results"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "How to write UX copy | WFP Bridge",
+      "url": "https://bridge.designsystem.wfp.org/how-tos/how-to-write-ux-copy",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "3 Guidelines for Search Engine \"No Results\" Pages, Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/search-no-results-serp/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

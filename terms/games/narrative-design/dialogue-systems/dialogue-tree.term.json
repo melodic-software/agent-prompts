@@ -1,0 +1,45 @@
+{
+  "term": "Dialogue tree",
+  "aka": ["conversation tree", "branching dialogue"],
+  "meaning": "When talking to a character, you pick from several written replies, and each one leads to different answers and further replies.",
+  "definition": "Branching conversation structure of lines and player replies, whose paths may rejoin or loop.",
+  "phrases": [
+    "pick what my character says and the talk goes another way",
+    "game where you choose replies and people answer differently, like Disco Elysium",
+    "how do I plan a talk with many possible replies",
+    "my characters only give speeches, i want the player to be able to talk back",
+    "monkey island, where you pick guybrush's cheeky comeback from a list",
+    "four sentences at the bottom, i click one and the old man gets angry",
+    "choose replies in conversation game",
+    "call center style, if he says this, say that, now with a dragon please"
+  ],
+  "examples": [
+    {
+      "work": "Disco Elysium",
+      "kind": "game",
+      "year": 2019,
+      "how": "Most of the game is played through long conversations with reply options"
+    },
+    {
+      "work": "Mass Effect",
+      "kind": "game",
+      "year": 2007,
+      "how": "Players steer conversations by picking Shepard's replies"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dialogue tree",
+      "url": "https://en.wikipedia.org/wiki/Dialogue_tree",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Book Excerpt: Keeping the player at the heart of the story",
+      "url": "https://gamedeveloper.com/design/book-excerpt-keeping-the-player-at-the-heart-of-the-story",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

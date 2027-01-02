@@ -1,0 +1,40 @@
+{
+  "term": "Spring animation",
+  "aka": ["Spring-based animation"],
+  "meaning": "Things on the screen move as if pulled by an elastic coil: they start with energy, may shoot slightly past the goal, and settle without a fixed end time.",
+  "definition": "Physics-based animation in which a simulated spring drives a value to its target, without fixed easing.",
+  "phrases": [
+    "panel shoots a bit past its place and settles naturally",
+    "make app movement feel elastic instead of timed",
+    "phone screens that swing back softly when I let go",
+    "sliding in over exactly 300 milliseconds looks lifeless, give it weight and bounce",
+    "iphone's dynamic island that plops open a bit too wide and then calms down",
+    "the box comes in like on a rubber band and calms down",
+    "rubber band feel for panels",
+    "mattress seller: the window should land like someone dropping onto a good mattress",
+    "spring",
+    "spring animation",
+    "spring physics"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Animate movement using spring physics, Android Developers",
+      "url": "https://developer.android.com/develop/ui/views/animations/spring-animation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Motion design fundamentals: Easing – Figma Learn - Help Center",
+      "url": "https://help.figma.com/hc/en-us/articles/41238219562007",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Vue transitions | Configure Motion animations | Motion for Vue",
+      "url": "https://motion.dev/docs/vue-transitions",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

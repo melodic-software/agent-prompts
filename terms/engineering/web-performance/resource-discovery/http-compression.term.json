@@ -1,0 +1,31 @@
+{
+  "term": "HTTP compression",
+  "aka": ["Content encoding"],
+  "meaning": "The server squeezes pages, styles and scripts before sending them, and the browser unpacks them on arrival, so fewer bytes travel.",
+  "definition": "Content coding of HTTP responses, compressed by the server and decompressed by the browser.",
+  "phrases": [
+    "make my web pages smaller while they travel to the visitor",
+    "speed test says my text files are sent at full size",
+    "server setting that shrinks styles and scripts before sending",
+    "my html goes out at 300 kb untouched, what do i switch on",
+    "a zip file, only server and browser do it secretly for every page",
+    "the browser shows two numbers, 40 kb transferred and 200 kb in size",
+    "zip web pages during transfer",
+    "vacuum bag for blankets, flat in the mail, fluffy at home, for web pages"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "HTTP compression",
+      "url": "https://en.wikipedia.org/wiki/HTTP_compression",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Compression in HTTP - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Compression",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

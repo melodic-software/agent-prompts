@@ -1,0 +1,38 @@
+{
+  "term": "Continuous integration",
+  "aka": ["CI"],
+  "meaning": "Everyone on the team combines their code with everyone else's at least daily, and a machine builds and tests the result each time, so clashes show up early.",
+  "definition": "Practice of merging developers' changes into trunk at least daily, verified by automated build and tests.",
+  "phrases": [
+    "we combine our work only before release and everything breaks at once",
+    "have a machine build and test our code after every change",
+    "small check marks appear next to each change in a GitHub project",
+    "everything works at my desk and explodes when we put our parts together on friday",
+    "jenkins with the little butler who runs our tests whenever somebody commits",
+    "i upload code and a minute later a mail says if it works with the rest",
+    "automatic build test every commit team",
+    "taste the soup each time a cook adds something, not when it is on the table"
+  ],
+  "examples": [
+    {
+      "work": "Jenkins",
+      "kind": "software",
+      "year": null,
+      "how": "Server that builds and tests a project after changes"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Continuous integration",
+      "url": "https://en.wikipedia.org/wiki/Continuous_integration",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Continuous Integration, Martin Fowler",
+      "url": "https://martinfowler.com/articles/continuousIntegration.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

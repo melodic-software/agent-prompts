@@ -1,0 +1,43 @@
+{
+  "term": "Closed GOP",
+  "aka": [],
+  "meaning": "A stretch of compressed video whose pictures rely only on each other, never on the neighboring stretch, so it can be cut out or joined without broken pictures.",
+  "definition": "Group of pictures with no references outside itself, so it decodes independently.",
+  "phrases": [
+    "broken pictures right after the cut when I join video pieces",
+    "encode video so every piece can be played on its own",
+    "switching quality in my stream shows garbage for a few frames",
+    "i glue ads into a stream and the first moment afterward is full of grey smears",
+    "ffmpeg flag cgop, what does it do to the pieces of my video",
+    "each chunk starts clean and needs nothing from the chunk before",
+    "self-contained frame groups for splitting",
+    "train cars that each have their own engine, so you can uncouple anywhere, for video"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Group of pictures",
+      "url": "https://en.wikipedia.org/wiki/Group_of_pictures",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Closed GOP",
+      "url": "https://www.forasoft.com/learn/video-encoding/glossary/terms/closed-gop",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Closed / Open GOP - Glossary Terms - Streaming Media",
+      "url": "https://www.streamingmedia.com/Glossary/Terms/Closed%20/%20Open%20GOP",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Open and Closed GOPs – All You Need to Know",
+      "url": "https://streaminglearningcenter.com/articles/open-and-closed-gops-all-you-need-to-know.html",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

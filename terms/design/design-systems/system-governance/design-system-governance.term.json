@@ -1,0 +1,31 @@
+{
+  "term": "Design system governance",
+  "aka": ["governance", "governance model"],
+  "meaning": "Who may change a company's shared buttons, colors and rules, how somebody proposes a new one, and who says yes, so that the collection neither stalls nor turns into chaos.",
+  "definition": "Roles and processes deciding how a design system is changed, contributed to, extended and retired.",
+  "phrases": [
+    "nobody knows who decides whether a new button joins our shared kit",
+    "we need clear rules for who can change the shared design parts",
+    "our team asked for a new shared date picker and never got an answer",
+    "two teams want opposite changes to the same button and nobody has the final word",
+    "python has proposals and a council that says yes, we need that for our buttons",
+    "there is a form, a weekly meeting, and three people who approve the new menu",
+    "approval process changes shared ui kit",
+    "like a club's bylaws, but about who gets to touch our shared buttons"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "A Design System Governance Process - Brad Frost",
+      "url": "https://bradfrost.com/blog/post/a-design-system-governance-process/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design Systems 101 - Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/design-systems-101/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

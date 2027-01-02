@@ -1,0 +1,31 @@
+{
+  "term": "Permission",
+  "aka": [],
+  "meaning": "The yes or no for one thing someone is allowed to do, such as open this file or delete that record.",
+  "definition": "Right to perform a particular operation on a particular resource, granted to a user, role or program.",
+  "phrases": [
+    "control what each user is allowed to do in my app",
+    "list of things this account can and cannot touch",
+    "the app asks whether it may use my camera",
+    "stop the AI from deleting files without asking",
+    "why do I get access denied on this folder",
+    "give the intern read only rights",
+    "what a role is made of",
+    "allowed actions settings for my coding assistant"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 6749: The OAuth 2.0 Authorization Framework",
+      "url": "https://www.rfc-editor.org/rfc/rfc6749",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SoK: A Defense-Oriented Evaluation of Software Supply Chain Security",
+      "url": "https://arxiv.org/html/2405.14993v2",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Batch manifest",
+  "aka": ["manifest file"],
+  "meaning": "A small list that travels with a delivery of data files, saying which files belong to it and how many records or what totals to expect, so gaps are noticed.",
+  "definition": "File listing a delivery's data files, often with counts or checksums, for verification.",
+  "phrases": [
+    "how does the receiver know all files of tonight's delivery arrived",
+    "packing list for a data delivery with record counts and sums",
+    "import started although one of the files was still missing",
+    "we loaded tonight's files and noticed days later that one had been cut short",
+    "like the parts list in an ikea box, but for a set of csv files",
+    "next to the data there is a tiny extra file with names, row counts and totals",
+    "list of files with expected counts",
+    "the truck driver's note says twelve pallets, so you count before signing, for data"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Using a manifest to specify data files - Amazon Redshift",
+      "url": "https://docs.aws.amazon.com/redshift/latest/dg/loading-data-files-using-manifest.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RFC 8493: The BagIt File Packaging Format",
+      "url": "https://www.rfc-editor.org/rfc/rfc8493",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

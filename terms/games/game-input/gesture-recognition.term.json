@@ -1,0 +1,51 @@
+{
+  "term": "Gesture recognition",
+  "aka": [],
+  "meaning": "The computer works out which movement or shape you just made with your hand, finger or body, such as a wave, a circle or a swipe.",
+  "definition": "Software classification of motion, pose or stroke data into predefined gestures.",
+  "phrases": [
+    "computer understands when I wave my hand",
+    "tell a drawn circle from a drawn triangle in my game",
+    "menu that I control by moving my arm before a camera",
+    "how can my program know if that was a swipe or a circle",
+    "tom cruise sorting pictures with his hands in the air in minority report",
+    "i wave at the tv and it pauses",
+    "make software understand hand movements",
+    "sign language teacher: can a computer tell my hand signs apart"
+  ],
+  "examples": [
+    {
+      "work": "Black & White",
+      "kind": "game",
+      "year": 2001,
+      "how": "Identifies symbols that the player draws with the mouse."
+    },
+    {
+      "work": "Kinect",
+      "kind": "device",
+      "year": null,
+      "how": "Lets people control games and menus by moving in front of it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Blog | Meta Horizon OS Developers",
+      "url": "https://developers.meta.com/horizon/blog/hand-tracking-in-tiny-castles/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Design Framework for Awareness Cues in Distributed Multiplayer Games",
+      "url": "https://par.nsf.gov/biblio/10564899",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Gesture recognition",
+      "url": "https://en.wikipedia.org/wiki/Gesture_recognition",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

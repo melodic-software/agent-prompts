@@ -1,0 +1,31 @@
+{
+  "term": "Yield point",
+  "aka": ["elastic limit"],
+  "meaning": "The limit up to which bent metal springs back; push beyond it and the bend stays.",
+  "definition": "Point on the stress-strain curve where elastic deformation ends and plastic deformation begins.",
+  "phrases": [
+    "how far can I bend a paper clip before it stays bent",
+    "car body springs back like rubber instead of staying dented",
+    "set the force at which a metal part keeps its dent",
+    "my shelf bracket came back straight with ten kilos but not with twenty",
+    "slinky that got pulled too far and never closed up again",
+    "glasses sprang back at first, bent them a bit more and now they're crooked",
+    "when does bent steel stay bent",
+    "braces wire must go past a certain spot or it jumps back"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Yield point",
+      "url": "https://en.wikipedia.org/wiki/Yield_point",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Von Mises Stress in FEA? | SimWiki | SimScale",
+      "url": "https://www.simscale.com/docs/simwiki/fea-finite-element-analysis/what-is-von-mises-stress/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Partial dependence plot",
+  "aka": ["PDP", "Partial dependence"],
+  "meaning": "A chart that shows how the average answer of a trained program changes when I slide one input, such as temperature, and leave everything else as it is.",
+  "definition": "Plot of average model prediction against one or two features, marginalizing over the others.",
+  "phrases": [
+    "see how one input moves the result on average",
+    "chart of what my black box learned about temperature",
+    "does estimated bike rental rise or fall on hot days",
+    "my boss asks what happens to the estimate if only the price changes",
+    "scikit-learn draws a curve of house value against people per household, what is it",
+    "one line per input, left to right is the input and up is the average answer",
+    "average effect curve of one input",
+    "cook turns only the sugar up and down and watches the typical cake score"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Partial Dependence and Individual Conditional Expectation plots - scikit-learn",
+      "url": "https://scikit-learn.org/stable/modules/partial_dependence.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Partial Dependence Plot (PDP) - Interpretable Machine Learning",
+      "url": "https://christophm.github.io/interpretable-ml-book/pdp.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

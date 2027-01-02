@@ -1,0 +1,31 @@
+{
+  "term": "Opt-out",
+  "aka": [],
+  "meaning": "You are included automatically and must say no if you want to leave.",
+  "definition": "Choice model in which processing or participation applies unless a person declines or withdraws.",
+  "phrases": [
+    "users are subscribed unless they untick the box",
+    "how to let people say stop sending me this",
+    "we include everyone and they can leave later",
+    "the unsubscribe or do not sell my data link",
+    "difference between asking first and letting them refuse afterwards",
+    "the pre-checked style where silence means yes",
+    "way to withdraw from data sharing",
+    "you are in until you say no, what is it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "GitHub Terms of Service",
+      "url": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Choice architecture",
+      "url": "https://en.wikipedia.org/wiki/Choice_architecture",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

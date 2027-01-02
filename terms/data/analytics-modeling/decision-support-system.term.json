@@ -1,0 +1,31 @@
+{
+  "term": "Decision support system",
+  "aka": ["DSS"],
+  "meaning": "Software that shows a manager or doctor the facts and what-if results, while the person still makes the choice.",
+  "definition": "Information system that helps people make decisions by combining data, models and interactive analysis.",
+  "phrases": [
+    "software that helps managers choose between options",
+    "tool to compare what-if scenarios before deciding",
+    "program that suggests treatments but the doctor decides",
+    "our planners juggle too many factors and need software to weigh them",
+    "the dashboard a hospital uses that flags drug choices for the doctor",
+    "i move sliders for price and staff and see predicted profit change",
+    "interactive what if tool for managers",
+    "farmer wants a program that advises when to water but he decides"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "A Simulation-Optimization Technique for Service Level Analysis in Conjunction with Reorder Point Estimation and Lead-Time consideration: A Case Study in Sea Port",
+      "url": "https://arxiv.org/pdf/2106.00767",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

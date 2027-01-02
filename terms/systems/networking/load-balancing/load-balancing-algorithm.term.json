@@ -1,0 +1,31 @@
+{
+  "term": "Load-balancing algorithm",
+  "aka": ["load-balancing policy", "load-balancing method"],
+  "meaning": "The rule that decides which of several identical servers gets the next visitor, for example by taking turns, by chance, or by who is least busy.",
+  "definition": "Policy by which a load balancer selects a backend for each connection or request.",
+  "phrases": [
+    "how does the system decide which server gets my request",
+    "one server is overloaded while the others do nothing",
+    "pick a rule for sharing visitors between machines",
+    "added a third machine but it gets hardly any visitors, where do i set who gets what",
+    "haproxy line balance with choices like roundrobin, leastconn or source",
+    "i have to choose from a drop-down how traffic is shared and know none of the options",
+    "ways to pick next server",
+    "pe teacher deciding which team the next kid joins, but with computers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "HTTP Load Balancing, NGINX documentation",
+      "url": "https://docs.nginx.com/nginx/admin-guide/load-balancer/http-load-balancer/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Load balancing (computing)",
+      "url": "https://en.wikipedia.org/wiki/Load_balancing_(computing)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

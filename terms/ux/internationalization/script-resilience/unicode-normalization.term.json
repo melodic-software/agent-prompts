@@ -1,0 +1,31 @@
+{
+  "term": "Unicode normalization",
+  "aka": ["UAX #15"],
+  "meaning": "Two words look identical, but the computer stores the accented letter in different ways and calls them different; convert both to one agreed form first.",
+  "definition": "Conversion of text to a normalization form, so equivalent character sequences get identical code points.",
+  "phrases": [
+    "search cannot find José although the name is clearly in the list",
+    "make two identical-looking names with accents count as the same",
+    "two files with the same accented name sit in one folder",
+    "password with ü works on one computer and fails on the other",
+    "excel lookup says two cells with müller differ though i see no difference",
+    "i compare both words letter by letter, all the same, but the program says no",
+    "same looking accents not equal",
+    "twins in the same coat and the computer calls them strangers, é and é"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "UAX #15: Unicode Normalization Forms",
+      "url": "https://www.unicode.org/reports/tr15/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unicode normalization",
+      "url": "https://en.wikipedia.org/wiki/Unicode_normalization",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

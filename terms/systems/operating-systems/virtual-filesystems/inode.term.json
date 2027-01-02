@@ -1,0 +1,44 @@
+{
+  "term": "Inode",
+  "aka": ["Index node"],
+  "meaning": "The hidden record that the system keeps for every file, with its size, owner, permissions, dates and where its contents lie on the disk, but not its name.",
+  "definition": "File system record of a file's metadata and data location, excluding its name.",
+  "phrases": [
+    "disk says it is full although there are gigabytes free",
+    "want to know where owner, size and dates of a file are stored",
+    "what is the number before each name when I list files on Linux",
+    "millions of tiny mail files and now i cannot create new ones though space remains",
+    "df -i on linux shows 100 percent used, but of what",
+    "i renamed a file and its hidden number stayed the same",
+    "file owner size dates record on disk",
+    "librarian: the card that knows everything about a file except its title"
+  ],
+  "examples": [
+    {
+      "work": "ext4",
+      "kind": "software",
+      "year": null,
+      "how": "A file system that normally sets their number when the disk is formatted."
+    }
+  ],
+  "sources": [
+    {
+      "title": "2nd USENIX Conference on File and Storage Technologies",
+      "url": "https://www.usenix.org/legacy/event/fast03/tech/full_papers/kallahalla/kallahalla_html/index.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Inode",
+      "url": "https://en.wikipedia.org/wiki/Inode",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The File system, in The Linux Kernel (The Linux Documentation Project)",
+      "url": "https://tldp.org/LDP/tlk/fs/filesystem.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

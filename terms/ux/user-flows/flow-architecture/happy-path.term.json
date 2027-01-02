@@ -1,0 +1,31 @@
+{
+  "term": "Happy path",
+  "aka": ["happy flow"],
+  "meaning": "How a task runs when everything goes right: no mistakes, no missing data, no failures, just straight from start to finish.",
+  "definition": "Default scenario with valid input and no errors or exceptions, leading directly to success.",
+  "phrases": [
+    "designs only show what happens when nothing goes wrong",
+    "describe the perfect run of a task first, then add the errors",
+    "the demo worked because we clicked only the correct things",
+    "which version of the story should we build first, the one where everyone behaves",
+    "like a tv cooking show where every cake comes out of the oven flawless",
+    "i click everything in the right order and no red message ever comes up",
+    "ideal scenario without any errors",
+    "theater person: the evening when nobody forgets a line and every prop works"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Happy path",
+      "url": "https://en.wikipedia.org/wiki/Happy_path",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Happy Path: definition and examples",
+      "url": "https://uxcel.com/glossary/happy-path",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

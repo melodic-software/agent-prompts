@@ -1,0 +1,37 @@
+{
+  "term": "Euler rotation order",
+  "aka": ["Rotation order"],
+  "meaning": "The setting that decides which of a joint's three turning directions is applied first, second and third; the same three numbers then give another pose.",
+  "definition": "Sequence in which Euler rotations about the three axes are applied to form an orientation.",
+  "phrases": [
+    "same three angles but the arm points another way in another program",
+    "which axis should turn first so my shoulder control does not lock up",
+    "the xyz or zxy menu on a joint in Maya",
+    "my head control jams when it looks up, swap which axis goes first",
+    "the little box in blender that says xyz and can be changed to zxy",
+    "i pick other letters in a dropdown and the arm flies to a different pose",
+    "which axis turns first setting",
+    "nose up then roll is not the same flying as roll then nose up"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Using simulation effects in After Effects | After Effects",
+      "url": "https://helpx.adobe.com/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/simulation-effects.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Configure Joints",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/kinefx--configurejoints.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using 3D transforms — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/using_transforms.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

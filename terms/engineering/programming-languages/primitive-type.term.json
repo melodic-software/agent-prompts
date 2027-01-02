@@ -1,0 +1,49 @@
+{
+  "term": "Primitive type",
+  "aka": ["primitive data type"],
+  "meaning": "One of the simplest kinds of value that a language has ready from the start, such as a plain number or a single yes/no.",
+  "definition": "Data type that a programming language provides as a basic building block, not composed of other types.",
+  "phrases": [
+    "basic kinds of values built into a language",
+    "difference between int and Integer in Java",
+    "which values are not objects in JavaScript",
+    "i need to know which values are copied and which are shared by reference",
+    "java lowercase int char double versus the capital letter classes",
+    "the simplest kinds like number and character that have no parts inside",
+    "built in simplest value kinds",
+    "the lego single studs that everything else is built from"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Hibernate ORM User Guide",
+      "url": "https://docs.jboss.org/hibernate/orm/current/userguide/html_single/Hibernate_User_Guide.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Apache Iceberg: Table Spec",
+      "url": "https://iceberg.apache.org/spec/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LLVM Language Reference Manual",
+      "url": "https://llvm.org/docs/LangRef.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Verse Glossary | Fortnite Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/fortnite/verse-glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CWE-190: Integer Overflow or Wraparound",
+      "url": "https://cwe.mitre.org/data/definitions/190.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

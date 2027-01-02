@@ -1,0 +1,31 @@
+{
+  "term": "Specification pattern",
+  "aka": ["Specification"],
+  "meaning": "A business condition, such as 'customer is overdue', is made into its own small reusable piece that answers yes or no and combines with others by and, or, not.",
+  "definition": "Predicate object that encapsulates a business rule and combines with others by Boolean logic.",
+  "phrases": [
+    "the same eligibility check is copied into five places",
+    "combine yes-or-no business rules with and, or, not",
+    "use one rule both to check a customer and to search for matches",
+    "marketing keeps changing who counts as a good customer and i edit it everywhere",
+    "filter boxes in a webshop, cheap and in stock and not used, as code",
+    "i made a class with one method, issatisfiedby, that says true or false",
+    "reusable true or false rule objects",
+    "bouncer's checks, old enough, on the list, not drunk, each on its own card"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Specification pattern",
+      "url": "https://en.wikipedia.org/wiki/Specification_pattern",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Specifications (Evans and Fowler)",
+      "url": "https://martinfowler.com/apsupp/spec.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

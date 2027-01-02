@@ -1,0 +1,31 @@
+{
+  "term": "Exposed parameter",
+  "aka": ["exposed property", "promoted parameter"],
+  "meaning": "The maker of a complicated ready-made object shows other people only a few safe sliders and boxes to change, while everything else inside stays hidden.",
+  "definition": "Parameter that an asset, graph or script makes editable from outside its internals.",
+  "phrases": [
+    "let designers change only the color and height, not the whole setup",
+    "how do I make an inner setting adjustable from outside",
+    "level artist needs a few sliders on a building generator, nothing else",
+    "colleagues break my blueprint by touching the insides, i want to give them three knobs",
+    "unreal eye icon next to a variable so it shows up on the placed object",
+    "i click the ready-made tree and can only change height and leaf color",
+    "make inner variable editable from outside",
+    "washing machine has four buttons and hides the motor, i want my 3d object so"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Unity Manual: Audio Mixer Inspectors",
+      "url": "https://docs.unity3d.com/Manual/AudioMixerInspectors.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Notch Notch",
+      "url": "https://manual.notch.one/2026.1/en/docs/workflows/working-with-media-servers/exposed-parameters/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

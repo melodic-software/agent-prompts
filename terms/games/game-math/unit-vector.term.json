@@ -1,0 +1,55 @@
+{
+  "term": "Unit vector",
+  "aka": ["normalized vector"],
+  "meaning": "An arrow that only says which way something points, always equally long, so it never affects how far or how fast.",
+  "definition": "Vector of length one, used to express direction alone.",
+  "phrases": [
+    "my character moves faster diagonally than straight",
+    "how to store only which way something points, not how far",
+    "why divide x and y by the arrow's length before multiplying by speed",
+    "enemy chases faster when far away and i want constant speed",
+    "like twin stick shooters where the aim only cares about the angle",
+    "after calling normalize the numbers turn into things like 0.6 and 0.8",
+    "direction only arrow length one",
+    "hiker who thinks of a compass needle, points but no distance"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Vector math — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/math/vector_math.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "agentclipsamplerate",
+      "url": "https://www.sidefx.com/docs/houdini/vex/functions/agentclipsamplerate.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Physically Based Rendering: Spherical Geometry",
+      "url": "https://www.pbr-book.org/4ed/Geometry_and_Transformations/Spherical_Geometry",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Efficient View-Dependent Image-Based Rendering with Projective Texture-Mapping",
+      "url": "https://www.cs.princeton.edu/courses/archive/spr01/cs598b/papers/debevec98.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Vectors - 3D Math Primer for Graphics and Game Development",
+      "url": "https://gamemath.com/book/vectors.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ray Tracing in One Weekend",
+      "url": "https://raytracing.github.io/books/RayTracingInOneWeekend.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Testability",
+  "aka": [],
+  "meaning": "How easily you can set up a part of the program, try it on its own, and see clearly whether it did the right thing.",
+  "definition": "Maintainability subcharacteristic: degree to which test criteria can be established and tests can determine whether they pass.",
+  "phrases": [
+    "cannot check this function without starting the whole database",
+    "how to write code so that automatic checks are easy to add",
+    "old code at work has no checks because nothing can run alone",
+    "every small check needs a real printer and a real customer account",
+    "mythbusters tried one piece in the workshop first, can code be built for that",
+    "i wrote a function but from the outside i cannot tell if it worked",
+    "code parts easy to check separately",
+    "i'm an electrician, does software have spots where i can hold my meter"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Software testability",
+      "url": "https://en.wikipedia.org/wiki/Software_testability",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Debuggability (arc42 Quality Model)",
+      "url": "https://quality.arc42.org/qualities/debuggability",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Philosophy of Software Design vs. Clean Code",
+      "url": "https://github.com/johnousterhout/aposd-vs-clean-code",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

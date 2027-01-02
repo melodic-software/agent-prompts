@@ -1,0 +1,31 @@
+{
+  "term": "Usage guideline",
+  "aka": ["usage guidance"],
+  "meaning": "Written advice beside a ready-made screen element that says when to choose it, when not to, and shows right and wrong examples.",
+  "definition": "Design system documentation rule on when and how to use a component, style or UI pattern.",
+  "phrases": [
+    "people put our warning box everywhere, even for good news",
+    "write down when to use a pop-up and when not",
+    "do and don't pictures beside buttons in Google's Material Design",
+    "colleagues keep asking me when to take a dropdown and when radio buttons",
+    "apple has pages telling app makers when an alert is a bad idea",
+    "next to the button are two pictures, one with a green tick, one with a red cross",
+    "when to use which button advice",
+    "pharmacist here, medicine has a leaflet on when not to take it, do buttons have one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Component explorers – Visual Testing Handbook",
+      "url": "https://storybook.js.org/tutorials/visual-testing-handbook/react/en/component-explorers/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design Systems 101 - Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/design-systems-101/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

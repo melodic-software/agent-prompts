@@ -1,0 +1,49 @@
+{
+  "term": "Chrominance",
+  "aka": ["chroma"],
+  "meaning": "The color part of a video picture, stored apart from how light or dark it is.",
+  "definition": "Video signal component carrying color information separately from luma.",
+  "phrases": [
+    "why is video split into brightness and color",
+    "the color-only channel in a TV signal",
+    "compression throws away color detail but keeps light and shade",
+    "what are the Cb and Cr parts",
+    "color bleeding in old tapes, which part of signal",
+    "black and white TVs ignored which part of broadcast",
+    "colour information without the lightness",
+    "crominance or something in video settings"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary - Apple Support",
+      "url": "https://support.apple.com/guide/final-cut-pro/ver90ba496f/10.6/mac/11.5.1",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deep Learning, Machine Learning - Digital Signal and Image Processing: From Theory to Application",
+      "url": "https://arxiv.org/pdf/2410.20304",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Video codec",
+      "url": "https://en.wikipedia.org/wiki/Video_codec",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Theatrecrafts - Glossary of Multimedia Terms",
+      "url": "https://theatrecrafts.com/pages/home/topics/multimedia/glossary/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bit Depth | Definition and 8-Bit vs 10-Bit vs 12-Bit Video | FilmDaft",
+      "url": "https://filmdaft.com/what-is-bit-depth-definition-8-bit-vs-10-bit-vs-12-bit/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

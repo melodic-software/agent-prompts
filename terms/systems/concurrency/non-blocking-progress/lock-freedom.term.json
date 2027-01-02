@@ -1,0 +1,37 @@
+{
+  "term": "Lock-freedom",
+  "aka": ["Lock-free"],
+  "meaning": "A promise about shared data: even if some workers freeze halfway, at least one of the others always gets its work done, though an unlucky one may retry forever.",
+  "definition": "Progress guarantee that at least one thread completes its operation in a finite number of steps.",
+  "phrases": [
+    "guarantee that some thread always advances even if another is paused",
+    "whole system keeps moving but single threads may retry endlessly",
+    "what exactly is promised when a queue never blocks as a whole",
+    "one thread got killed in the middle, may the rest still go on with that list",
+    "in the herlihy book, the promise where at least someone succeeds, not everyone",
+    "my thread loses the retry every time, yet the total count keeps rising",
+    "someone always finishes, maybe not me",
+    "a buffet without a queue, somebody always gets food but i may go hungry"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Boost.Lockfree documentation",
+      "url": "https://www.boost.org/doc/libs/1_84_0/doc/html/lockfree.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Non-blocking algorithm",
+      "url": "https://en.wikipedia.org/wiki/Non-blocking_algorithm",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Multi-threaded executions and data races - cppreference",
+      "url": "https://en.cppreference.com/w/cpp/language/multithread",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

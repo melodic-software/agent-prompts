@@ -1,0 +1,31 @@
+{
+  "term": "Branch by abstraction",
+  "aka": [],
+  "meaning": "To swap out a big part of a live program, first put a common layer in front, then move users from old to new bit by bit.",
+  "definition": "Trunk-friendly migration technique: both implementations sit behind one abstraction layer while clients move over.",
+  "phrases": [
+    "replace a big library gradually while we keep releasing every week",
+    "swap the core of our app without a months-long separate copy",
+    "old and new database code live side by side during the switch",
+    "want to change our payment provider without freezing everyone else's work for two months",
+    "hotel keeps one reception desk while guests are moved from the old wing to the new",
+    "i put a cover over the old part and behind it i swap pieces one at a time",
+    "swap big part behind wrapper gradually",
+    "same light switch on the wall while the electrician rewires the house room by room"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Branch By Abstraction",
+      "url": "https://martinfowler.com/bliki/BranchByAbstraction.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Branch by abstraction",
+      "url": "https://trunkbaseddevelopment.com/branch-by-abstraction/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

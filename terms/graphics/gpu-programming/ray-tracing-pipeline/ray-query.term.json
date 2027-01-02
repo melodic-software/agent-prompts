@@ -1,0 +1,31 @@
+{
+  "term": "Ray query",
+  "aka": ["inline ray tracing"],
+  "meaning": "I want any ordinary graphics program to ask directly whether a straight line through the scene hits something, and get the answer on the spot, without launching separate hit programs.",
+  "definition": "Ray traversal called from any shader stage, with hits handled inline rather than by separate shaders.",
+  "phrases": [
+    "trace a shadow ray from a normal pixel shader",
+    "check if light is blocked without a whole ray tracing pipeline",
+    "simple hardware traced shadows in a mobile Vulkan renderer",
+    "my normal lighting code just needs a yes or no: is the lamp blocked",
+    "dxr 1.1 added a way to trace from any pixel or compute code",
+    "i loop until the ray is finished and read the result in the same function, no extra files",
+    "trace inside ordinary shader, answer immediately",
+    "can i peek round the corner myself, not send a messenger and wait for three others to report"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Vulkan Guide: Ray Tracing",
+      "url": "https://docs.vulkan.org/guide/latest/extensions/ray_tracing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DirectX Raytracing (DXR) Functional Spec",
+      "url": "https://microsoft.github.io/DirectX-Specs/d3d/Raytracing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

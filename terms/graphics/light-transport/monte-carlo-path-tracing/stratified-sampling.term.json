@@ -1,0 +1,31 @@
+{
+  "term": "Stratified sampling",
+  "aka": ["Jittered sampling"],
+  "meaning": "Divide an area into equal cells and pick one random point in each, so that the points stay random but never leave big gaps or clumps.",
+  "definition": "Sampling that divides the domain into strata and samples each one to reduce clumping.",
+  "phrases": [
+    "random dots that do not clump together or leave holes",
+    "less grainy render with the same number of random rays",
+    "scatter one tree at random in every square of a grid",
+    "pure chance leaves half my pixel untested, i want chance but spread fairly",
+    "survey that draws people from every age group instead of whoever picks up",
+    "i draw a checkerboard and toss exactly one pebble into each field",
+    "one random dot per cell",
+    "one raisin somewhere in every slice, never three in one and none in the next"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Improving Efficiency, Physically Based Rendering",
+      "url": "https://pbr-book.org/4ed/Monte_Carlo_Integration/Improving_Efficiency",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Path tracing",
+      "url": "https://en.wikipedia.org/wiki/Path_tracing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

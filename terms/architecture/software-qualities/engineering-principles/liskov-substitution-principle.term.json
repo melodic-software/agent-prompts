@@ -1,0 +1,49 @@
+{
+  "term": "Liskov substitution principle",
+  "aka": ["LSP"],
+  "meaning": "Code that works with the general type should keep working when handed any of its special kinds, without surprises or extra checks for the exact kind.",
+  "definition": "SOLID principle: subtype objects must be substitutable for base type objects without breaking program correctness.",
+  "phrases": [
+    "square inherits from rectangle and setting the width breaks things",
+    "subclass throws an error where the parent class worked",
+    "when is it wrong to inherit from a class",
+    "i passed in the child class and code that was fine for years blew up",
+    "the penguin that is a bird but can't fly, from programming class",
+    "i check everywhere which subclass it is, because one of them behaves oddly",
+    "subclass must honor parent's promises",
+    "whichever taxi comes, it should drive, not tell me this kind doesn't, but for classes"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Static typing in GDScript — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/static_typing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hibernate ORM User Guide",
+      "url": "https://docs.jboss.org/hibernate/orm/current/userguide/html_single/Hibernate_User_Guide.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Liskov substitution principle",
+      "url": "https://en.wikipedia.org/wiki/Liskov_substitution_principle",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Liskov substitution principle from FOLDOC",
+      "url": "https://foldoc.org/liskov+substitution+principle",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "The Essential Barbara Liskov - Marc's Blog",
+      "url": "https://brooker.co.za/blog/2014/09/21/liskov-pub.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

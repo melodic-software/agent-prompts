@@ -1,0 +1,38 @@
+{
+  "term": "Modifier key",
+  "aka": ["modifier"],
+  "meaning": "A button on the keyboard that does nothing by itself, but changes what another button or a click does while I hold it down.",
+  "definition": "Key that alters another key's or click's action while held, such as Shift, Control or Alt.",
+  "phrases": [
+    "what are Shift, Ctrl and Alt called as a group",
+    "I want a click to do something else while holding a button",
+    "which keys do nothing on their own in shortcuts",
+    "writing a manual, what do i call the keys you keep pressed while hitting another one",
+    "the command key on my mac, pressing it alone gives nothing",
+    "i press ctrl and nothing happens until i hit a letter as well",
+    "hold key to alter a click",
+    "the helper buttons in the keyboard corner that only work together with a friend"
+  ],
+  "examples": [
+    {
+      "work": "Space-cadet keyboard",
+      "kind": "device",
+      "year": null,
+      "how": "A keyboard famous for its unusually many modifier keys."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Accessible Rich Internet Applications (WAI-ARIA) 1.2",
+      "url": "https://www.w3.org/TR/wai-aria-1.2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Modifier key",
+      "url": "https://en.wikipedia.org/wiki/Modifier_key",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

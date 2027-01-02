@@ -1,0 +1,31 @@
+{
+  "term": "Assertive live region",
+  "aka": ["aria-live assertive"],
+  "meaning": "A spot on a page whose new text makes the screen reader break off at once and read it, meant only for urgent news.",
+  "definition": "Live region whose updates assistive technology announces immediately, normally interrupting current speech.",
+  "phrases": [
+    "screen reader should interrupt and say the session is about to expire",
+    "I want blind users to hear an urgent warning immediately",
+    "screen reader keeps cutting itself off to read new messages",
+    "blind customers miss that their payment failed, it must be said right away",
+    "emergency alert that cuts into a tv show, but for blind web users",
+    "the voice stopped in the middle of a sentence and said \"connection lost\"",
+    "interrupt voice speak urgent message now",
+    "kid shouting \"fire!\" in the middle of story time, but on a web page"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Accessible Rich Internet Applications (WAI-ARIA) 1.2",
+      "url": "https://www.w3.org/TR/wai-aria-1.2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "aria-live",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes/aria-live",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

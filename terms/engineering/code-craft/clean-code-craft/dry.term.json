@@ -1,0 +1,44 @@
+{
+  "term": "DRY",
+  "aka": ["Don't repeat yourself"],
+  "meaning": "Every rule or fact should be written down in only one place in the program, so that a change never has to be made twice.",
+  "definition": "Design principle that every piece of knowledge has one unambiguous, authoritative representation within a system.",
+  "phrases": [
+    "I fixed a rule in one place but the old version lives elsewhere",
+    "principle that says each fact belongs in exactly one place in the code",
+    "reviewer says the same tax rule should not be written in three files",
+    "the vat rate is defined in the shop, the invoice and the app, and they disagree",
+    "the pragmatic programmer book made this three letter rule famous",
+    "teacher says write it once and use it from everywhere",
+    "single source of truth no repetition",
+    "write the phone number on one list, not on ten sticky notes"
+  ],
+  "examples": [
+    {
+      "work": "The Pragmatic Programmer",
+      "kind": "book",
+      "year": 1999,
+      "how": "Introduced the principle and its name."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Getting Started with Rails",
+      "url": "https://guides.rubyonrails.org/v7.0/getting_started.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Don't repeat yourself",
+      "url": "https://en.wikipedia.org/wiki/Don%27t_repeat_yourself",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unit Testing, Software Engineering at Google",
+      "url": "https://abseil.io/resources/swe-book/html/ch12.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

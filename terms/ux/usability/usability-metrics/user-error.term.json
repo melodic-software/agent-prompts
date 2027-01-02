@@ -1,0 +1,44 @@
+{
+  "term": "User error",
+  "aka": ["Use error"],
+  "meaning": "Someone working with a device or program does something that leads to a result they did not want, and it is often blamed on the person instead of the design.",
+  "definition": "User's action, or omission, producing a result other than the intended or expected one.",
+  "phrases": [
+    "the machine is fine, the person pressed the wrong thing",
+    "support says it was my fault and not the software",
+    "joke that the problem sits between keyboard and chair",
+    "hotline hears it daily: device okay, customer did something odd, what goes in the ticket",
+    "iphone 4 reception story, you are holding it wrong",
+    "i pressed the wrong thing and now they say it's my own fault",
+    "customer's fault, not a defect",
+    "nurse set the pump to ten instead of one, the maker says she did it wrong"
+  ],
+  "examples": [
+    {
+      "work": "The Design of Everyday Things",
+      "kind": "book",
+      "year": 1988,
+      "how": "Don Norman argues that poor design causes most such errors."
+    }
+  ],
+  "sources": [
+    {
+      "title": "User error",
+      "url": "https://en.wikipedia.org/wiki/User_error",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Affordances, Interaction Design Foundation",
+      "url": "https://www.interaction-design.org/literature/topics/affordances",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Modes in User Interfaces: When They Help and When They Hurt Users (Nielsen Norman Group)",
+      "url": "https://www.nngroup.com/articles/modes/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

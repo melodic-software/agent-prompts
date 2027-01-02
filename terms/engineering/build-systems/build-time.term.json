@@ -1,0 +1,31 @@
+{
+  "term": "Build time",
+  "aka": ["build duration"],
+  "meaning": "How long you wait while your program is being put together before you can run it.",
+  "definition": "Elapsed time a build takes to turn source into usable output.",
+  "phrases": [
+    "Compiling takes forever every time I change something",
+    "speed up waiting for my app to be assembled",
+    "measure how long the pipeline takes to compile",
+    "my project takes twenty minutes before it runs",
+    "Agent should find why compiling got slower",
+    "duration of making the program from source",
+    "waiting bar when bundling my website",
+    "bild time too long"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Checker Framework Manual",
+      "url": "https://checkerframework.org/manual/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bytecode - Game Programming Patterns",
+      "url": "https://gameprogrammingpatterns.com/bytecode.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

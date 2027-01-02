@@ -1,0 +1,61 @@
+{
+  "term": "Relational database",
+  "aka": [],
+  "meaning": "Information kept in several linked tables, such as customers and orders, where each order points to its customer by a number.",
+  "definition": "Database that organizes data into tables of rows and columns, related through keys.",
+  "phrases": [
+    "store customers and orders in linked tables",
+    "avoid repeating the customer address on every order",
+    "tables connected to each other by ID numbers",
+    "changing a supplier phone number means editing hundreds of spreadsheet rows",
+    "what mysql and postgres are, the usual kind behind websites",
+    "i see a customer id column in the orders table pointing elsewhere",
+    "tables rows columns linked by keys",
+    "someone says several excel sheets that hold hands through numbers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Architecture strategies for designing for simplicity and efficiency - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/reliability/simplify",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Strategies and Movement Patterns for City-Wide Location-Based Games",
+      "url": "https://hci.rwth-aachen.de/publications/huch2013a.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Client-side storage",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Client-side_APIs/Client-side_storage",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Microservices",
+      "url": "https://martinfowler.com/articles/microservices.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "When do you need a persistence model? · Vladimir Khorikov",
+      "url": "https://khorikov.org/posts/2020-04-20-when-do-you-need-persistence-model/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

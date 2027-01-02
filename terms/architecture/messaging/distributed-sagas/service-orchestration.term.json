@@ -1,0 +1,31 @@
+{
+  "term": "Service orchestration",
+  "aka": ["orchestration"],
+  "meaning": "One central program directs a job across several others: it tells each one what to do and when, collects the answers and decides what comes next.",
+  "definition": "Centralized coordination in which an orchestrator tells services which operations to perform.",
+  "phrases": [
+    "one program should tell all the others what to do next",
+    "see the whole order process in one place",
+    "web shop needs something in charge of payment, stock and shipping",
+    "order logic is scattered over six services, i want a single one giving commands",
+    "camunda calls payment, then stock, then shipping from one diagram, what is that approach",
+    "one service says do this, waits for done, then turns to the next service",
+    "central coordinator commands other services",
+    "the man with the stick in front of the musicians, but for web services"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Saga design pattern - Azure Architecture Center",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/saga",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Service choreography",
+      "url": "https://en.wikipedia.org/wiki/Service_choreography",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

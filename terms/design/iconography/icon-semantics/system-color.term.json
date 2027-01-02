@@ -1,0 +1,31 @@
+{
+  "term": "System color",
+  "aka": ["CSS system color", "system color keyword"],
+  "meaning": "Instead of fixing an exact shade, the page's code asks for whatever shade the person's own device uses for text, buttons or links.",
+  "definition": "CSS color keyword resolving to the user agent, operating system or user color for a role.",
+  "phrases": [
+    "make my icons follow the shades the user picked in Windows",
+    "CSS keyword that means the user's normal text shade",
+    "my icons vanish when someone turns on the Windows contrast theme",
+    "my fixed gray vanishes on people's black desktops, i want whatever their machine has",
+    "windows 95 programs all took on the shades i picked in the display settings",
+    "i write canvastext in the css and the letters look different on every pc",
+    "css borrow shade from operating system",
+    "tailor here, don't choose the cloth yourself, take what the customer already wears, but for websites"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Color Module Level 4",
+      "url": "https://www.w3.org/TR/css-color-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "forced-colors",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/forced-colors",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

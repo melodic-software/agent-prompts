@@ -1,0 +1,31 @@
+{
+  "term": "Linear memory",
+  "aka": ["WebAssembly linear memory", "Wasm memory"],
+  "meaning": "Compiled code running in a web page keeps all its data in one long, growable row of numbered bytes, which the page's own script can also read and write.",
+  "definition": "WebAssembly's contiguous, growable, byte-addressable memory.",
+  "phrases": [
+    "where does my C program keep its data inside a web page",
+    "pass an image from JavaScript to compiled code without many copies",
+    "my Rust code in the browser returns a number instead of text",
+    "c function gives me a pointer, where in javascript do i look it up",
+    "emscripten has something named heapu8, what is that huge row of bytes",
+    "i open the module's buffer and see nothing but thousands of small numbers",
+    "wasm one big byte array",
+    "is compiled web code's data like one long street of numbered houses"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "WebAssembly Specification: Overview",
+      "url": "https://webassembly.github.io/spec/core/intro/overview.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WebAssembly",
+      "url": "https://en.wikipedia.org/wiki/WebAssembly",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Bag of words",
+  "aka": ["BoW", "bag-of-words model"],
+  "meaning": "Describing a text only by which words it contains and how often, as if you cut them out and shook them up.",
+  "definition": "Text representation that records how often each word occurs, ignoring order and grammar.",
+  "phrases": [
+    "compare texts by counting their words, ignoring order",
+    "turn an email into word counts to detect spam",
+    "simple way to make text into numbers",
+    "my classifier needs numbers but i only have product reviews",
+    "early gmail style spam filters that just tally suspicious words",
+    "i get a huge table with a column per word, mostly zeros",
+    "word counts ignore order text vector",
+    "like dumping all scrabble words of a letter in a sack and counting"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Feature extraction",
+      "url": "https://scikit-learn.org/stable/modules/feature_extraction.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Keyword (IEKO)",
+      "url": "https://www.isko.org/cyclo/keyword.htm",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

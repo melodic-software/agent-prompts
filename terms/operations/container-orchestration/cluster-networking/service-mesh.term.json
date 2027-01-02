@@ -1,0 +1,44 @@
+{
+  "term": "Service mesh",
+  "aka": [],
+  "meaning": "A shared layer handles all conversations between many small programs: it encrypts them, retries, steers and measures them, without changing the programs themselves.",
+  "definition": "Infrastructure layer managing service-to-service traffic through proxies configured by a control plane.",
+  "phrases": [
+    "Encrypt all traffic between our fifty small services without changing their code",
+    "See which internal service calls which, and how often it fails",
+    "Every team writes its own retry code for calls between services",
+    "we want timeouts, retries and mtls everywhere but not in each code base",
+    "istio and linkerd, what do you call that sort of software",
+    "i get a map with arrows between all our services and red ones where calls break",
+    "microservice traffic layer, mtls, retries",
+    "one phone company for all departments, so nobody has to lay their own cables"
+  ],
+  "examples": [
+    {
+      "work": "Istio",
+      "kind": "software",
+      "year": null,
+      "how": "Connects, secures and observes services, mostly on Kubernetes."
+    },
+    {
+      "work": "Linkerd",
+      "kind": "software",
+      "year": null,
+      "how": "Adds encryption and metrics to service traffic through small proxies."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Istio service mesh",
+      "url": "https://istio.io/latest/about/service-mesh/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Service mesh",
+      "url": "https://en.wikipedia.org/wiki/Service_mesh",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

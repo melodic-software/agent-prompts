@@ -1,0 +1,38 @@
+{
+  "term": "Brooks's law",
+  "aka": [],
+  "meaning": "A project is late, so the boss adds more people, and it gets even later, because newcomers need training and everyone has more coordinating to do.",
+  "definition": "Software project management law by Fred Brooks: adding people to a late project makes it later.",
+  "phrases": [
+    "we hired more developers and the late project slipped even further",
+    "why does doubling the team not halve the remaining time",
+    "saying about nine women not making a baby in one month",
+    "boss wants to throw five more programmers at it two weeks before the deadline",
+    "that rule from the mythical man-month about adding people",
+    "i spend all day explaining things to the new ones and get nothing done myself",
+    "late project, more people, even later",
+    "too many cooks spoil the broth, but for software projects that are behind"
+  ],
+  "examples": [
+    {
+      "work": "The Mythical Man-Month",
+      "kind": "book",
+      "year": 1975,
+      "how": "Fred Brooks states the law in this book of essays"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brooks's law",
+      "url": "https://en.wikipedia.org/wiki/Brooks's_law",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bliki",
+      "url": "https://martinfowler.com/bliki/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "term": "Random testing",
+  "aka": [],
+  "meaning": "Trying a program with inputs picked by chance instead of cases chosen by hand, and checking each result.",
+  "definition": "Testing that picks inputs at random from the input domain and checks results with a test oracle.",
+  "phrases": [
+    "Can I just throw random values at my function and check answers?",
+    "Test with numbers picked by chance instead of my own examples",
+    "I always choose the same easy test cases; any alternative?",
+    "Generate thousands of arbitrary inputs and verify the output",
+    "Roll dice to decide what to test",
+    "Unbiased way to sample inputs when I cannot guess where bugs hide",
+    "testing by luck",
+    "Baseline to compare a smart test generator against"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "QuickCheck - Hackage",
+      "url": "https://hackage.haskell.org/package/QuickCheck",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Program Analysis",
+      "url": "https://cmu-program-analysis.github.io/2024/resources/program-analysis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Boundary Value Exploration for Software Analysis",
+      "url": "https://arxiv.org/pdf/2001.06652",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Automated black-box boundary value detection - PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10702978",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Fuzzing",
+      "url": "https://en.wikipedia.org/wiki/Fuzzing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

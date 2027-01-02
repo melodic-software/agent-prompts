@@ -1,0 +1,37 @@
+{
+  "term": "Luminous flux",
+  "aka": [],
+  "meaning": "The total amount of visible light a lamp gives off in all directions together, as printed on the bulb's box, no matter where it shines.",
+  "definition": "Total visible light a source emits per unit time, measured in lumens.",
+  "phrases": [
+    "number on a light bulb box that says how much light it gives",
+    "set a virtual lamp to the same output as my real bulb",
+    "why two bulbs with equal watts give different amounts of light",
+    "my old 60 watt bulb is gone, which led gives the same brightness overall",
+    "the 800 printed large on led packaging since watts stopped helping",
+    "both boxes say 9 watts, but one says 600 and the other 900",
+    "total lumens bulb packaging number",
+    "like how much water a garden sprinkler throws out in all, no matter where it lands"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Physical Light Units - Unity HDRP",
+      "url": "https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@14.0/manual/Physical-Light-Units.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Physical light and camera units - Godot documentation",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/physical_light_and_camera_units.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Luminous flux",
+      "url": "https://en.wikipedia.org/wiki/Luminous_flux",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

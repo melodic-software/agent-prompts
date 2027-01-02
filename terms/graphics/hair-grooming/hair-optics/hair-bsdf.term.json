@@ -1,0 +1,31 @@
+{
+  "term": "Hair BSDF",
+  "aka": ["hair BCSDF", "hair scattering function"],
+  "meaning": "The formula that decides, for one single human strand, how much light it reflects, lets through and colors in each direction.",
+  "definition": "Scattering function for one hair fiber, covering reflection, transmission and internal paths.",
+  "phrases": [
+    "formula for shiny highlights and see-through glow of one strand",
+    "my strands look like plastic wires under the light",
+    "which material node makes strands look real in a 3D renderer",
+    "writing my own renderer, i need maths for one strand that glints and is see-through",
+    "the Blender node that is made only for strands, not for skin or metal",
+    "i shine a lamp at one strand and want to know how much goes where",
+    "single strand reflect transmit color formula",
+    "a tinted glass rod, super thin and on my head: where does the light go"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Fuzzy Not",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/vop/fuzzynot.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Scattering from Hair - Physically Based Rendering, 4th edition",
+      "url": "https://pbr-book.org/4ed/Reflection_Models/Scattering_from_Hair",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

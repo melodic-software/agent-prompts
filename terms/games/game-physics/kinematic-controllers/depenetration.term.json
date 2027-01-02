@@ -1,0 +1,31 @@
+{
+  "term": "Depenetration",
+  "aka": ["penetration recovery"],
+  "meaning": "Pushing a character or object back out after it has ended up partly inside a wall or another object, by the shortest way until they no longer overlap.",
+  "definition": "Correction step that moves overlapping colliders apart until they only touch.",
+  "phrases": [
+    "My character gets stuck halfway inside a wall",
+    "I want overlapping objects to be moved apart gently, not shot away",
+    "Crates that appear inside each other in my game explode apart",
+    "player teleports into a rock and stays trapped, how do i get him out cleanly",
+    "minecraft shoves you sideways when you end up inside a block",
+    "my foot is in the floor and then i get lifted onto it",
+    "push out of wall shortest way",
+    "like easing a splinter out of a finger, the game must free the hero from the stone"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Geometry Queries — physx 5.4.1 documentation",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.4.1/docs/GeometryQueries.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Photon Quantum 3 | KCC Movement",
+      "url": "https://doc.photonengine.com/quantum/v3/addons/kcc/movement",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

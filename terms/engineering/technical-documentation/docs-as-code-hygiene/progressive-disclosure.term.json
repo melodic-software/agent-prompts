@@ -1,0 +1,38 @@
+{
+  "term": "Progressive disclosure",
+  "aka": [],
+  "meaning": "Show me only the few things I need at first, and let me open the rest when I want it.",
+  "definition": "Design pattern showing essential options first and deferring advanced or rare ones until requested or needed.",
+  "phrases": [
+    "too many settings on one screen, beginners get lost",
+    "hide advanced options until someone asks for them",
+    "print window with a button that shows more details",
+    "our form scares people away because all forty fields are there at once",
+    "google starts with one empty box, the filters come only after i search",
+    "i pressed show more and then the difficult stuff came out",
+    "simple first, details on demand",
+    "teacher who explains just the next step and not the whole book"
+  ],
+  "examples": [
+    {
+      "work": "macOS",
+      "kind": "software",
+      "year": null,
+      "how": "Some dialogs start short and open further details on request."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Progressive disclosure",
+      "url": "https://en.wikipedia.org/wiki/Progressive_disclosure",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Progressive Disclosure, Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/progressive-disclosure/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

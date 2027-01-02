@@ -1,0 +1,38 @@
+{
+  "term": "Feature subsampling",
+  "aka": ["Feature bagging", "Random subspace method", "Column subsampling"],
+  "meaning": "Letting each of many small decision makers see only a random handful of the available columns, so that they do not all make the same mistakes.",
+  "definition": "Ensemble randomization restricting each tree or split to a random subset of features.",
+  "phrases": [
+    "all my trees look the same because one column dominates",
+    "make the many small predictors differ by hiding some columns from each",
+    "what does the setting for the fraction of columns per tree do",
+    "one strong column sits at the top of every tree, give the others a chance",
+    "the mtry number in r's random forest, what does it pick by chance",
+    "every tree is only shown 5 of my 40 columns, drawn by lottery",
+    "random columns for each tree",
+    "each juror hears only some of the witnesses, so they do not all think alike"
+  ],
+  "examples": [
+    {
+      "work": "Random Forests",
+      "kind": "paper",
+      "year": 2001,
+      "how": "Combines random choice of variables at each split with bagging."
+    }
+  ],
+  "sources": [
+    {
+      "title": "XGBoost: A Scalable Tree Boosting System (HTML)",
+      "url": "https://ar5iv.labs.arxiv.org/html/1603.02754",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Random subspace method",
+      "url": "https://en.wikipedia.org/wiki/Random_subspace_method",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

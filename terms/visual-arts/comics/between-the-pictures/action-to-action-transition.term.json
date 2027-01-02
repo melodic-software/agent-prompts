@@ -1,0 +1,31 @@
+{
+  "term": "Action-to-action transition",
+  "aka": ["action-to-action"],
+  "meaning": "From one picture to the next, the same person or thing goes on to the next step of what it does: raising the bat, then hitting the ball.",
+  "definition": "Comic panel transition that follows one subject through successive steps of an action.",
+  "phrases": [
+    "same character does one thing, then the next, in two pictures",
+    "show a fight step by step without drawing every tiny movement",
+    "adventure comic where each picture is the next thing the hero does",
+    "my cooking comic should show cracking the egg, then the egg in the pan",
+    "in tintin each box mostly shows what he does next, what is that kind of step",
+    "box one she lifts the cup, box two she has drunk it",
+    "same hero, next step, next box",
+    "like an ikea manual, screw goes in, then it is tight, but with heroes"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Narrative Visualization: Telling Stories with Data (PDF)",
+      "url": "https://idl.cs.washington.edu/files/2010-Narrative-InfoVis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Collaborative Comic Generation: Integrating Visual Narrative Theories with AI Models for Enhanced Creativity",
+      "url": "https://arxiv.org/pdf/2409.17263v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

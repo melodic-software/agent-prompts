@@ -1,0 +1,44 @@
+{
+  "term": "Center of pressure",
+  "aka": ["CoP"],
+  "meaning": "The one point on a plane or rocket where all the air's pushing seems to act; if it lies ahead of the balance point, the craft flips.",
+  "definition": "Point on a body where the resultant pressure force can be taken to act.",
+  "phrases": [
+    "my rocket flips over soon after launch, where does the air push",
+    "find the single point where the air forces act on a plane",
+    "why do fins at the back keep a model rocket straight",
+    "my homemade bottle rocket turns around in midair and dives, what do i move back",
+    "red dot in openrocket that must sit behind the blue one",
+    "i hang a paper dart on a thread and wonder where the wind grabs it",
+    "wind grip spot behind balance rocket",
+    "archery question: why feathers at the rear, where does the breeze catch the arrow"
+  ],
+  "examples": [
+    {
+      "work": "OpenRocket",
+      "kind": "software",
+      "year": null,
+      "how": "Marks the point on the rocket design beside the center of gravity."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Center of Pressure | Glenn Research Center | NASA",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/center-of-pressure/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Center of pressure (fluid mechanics)",
+      "url": "https://en.wikipedia.org/wiki/Center_of_pressure_(fluid_mechanics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is Aerodynamics? Forces, Equations & Examples | SimScale",
+      "url": "https://www.simscale.com/docs/simwiki/cfd-computational-fluid-dynamics/what-is-aerodynamics/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

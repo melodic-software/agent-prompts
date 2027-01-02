@@ -1,0 +1,37 @@
+{
+  "term": "Leader (replication)",
+  "aka": ["primary", "master", "leader"],
+  "meaning": "Among several copies of a server, the one in charge: it takes the changes first and tells the others what to apply.",
+  "definition": "Replica that accepts writes for its group and sets the order in which followers apply them.",
+  "phrases": [
+    "which database server is allowed to take writes",
+    "one machine in the cluster has to be in charge",
+    "the main node everyone else copies from",
+    "writes stopped because the boss server died",
+    "Raft diagram where one circle sends heartbeats to the others",
+    "have only one node decide the order of changes",
+    "the master database, what is the neutral word",
+    "two servers both think they are the boss"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "In Search of an Understandable Consensus Algorithm (Extended Version)",
+      "url": "https://raft.github.io/raft.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Multi-master replication",
+      "url": "https://en.wikipedia.org/wiki/Multi-master_replication",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Phase vocoder",
+  "aka": [],
+  "meaning": "A method that cuts sound into short overlapping snapshots of its frequencies and lines up their waves again, to change speed without changing pitch, or the reverse.",
+  "definition": "STFT-based analysis and resynthesis using phase information to change duration and pitch independently.",
+  "phrases": [
+    "slow down a song in code but keep the same pitch",
+    "stretched audio sounds smeared and echoey, which method causes that",
+    "freeze one instant of a voice into an endless sound",
+    "my program slows speech by editing frequency slices and it gets smeary, which method is that",
+    "ardour's rubber band library stretches songs with frequency snapshots, how does this work",
+    "i take snapshots of the frequencies, set them further apart and the song gets longer",
+    "respaced frequency snapshots, matched waves",
+    "turn a flip book slower, same drawings, but the waves must join up"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Synthesis Chapter Four: Phase Vocoding",
+      "url": "https://cmtext.com/synthesis/chapter4_pv.php",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Phase vocoder",
+      "url": "https://en.wikipedia.org/wiki/Phase_vocoder",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

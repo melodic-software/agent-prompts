@@ -1,0 +1,31 @@
+{
+  "term": "Data residency",
+  "aka": [],
+  "meaning": "Which country or region an organization's files are physically kept in, often because a customer or contract demands a particular one.",
+  "definition": "Geographic location where data is stored, as required or chosen for legal or contractual reasons.",
+  "phrases": [
+    "customer demands that their files stay on servers in Germany",
+    "choose which country our cloud provider keeps our files in",
+    "government contract asks where the servers physically stand",
+    "our swiss client will only sign if nothing is stored outside switzerland",
+    "project texas, where tiktok put american users' files on machines in the united states",
+    "when i open the account i must pick frankfurt or ireland",
+    "files must stay inside country",
+    "real champagne must come from champagne, our ministry wants that for computer files"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Architecture strategies for encryption - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/security/encryption",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "# Twilio Regions",
+      "url": "https://www.twilio.com/docs/global-infrastructure/understanding-twilio-regions.md",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

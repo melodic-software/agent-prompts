@@ -1,0 +1,49 @@
+{
+  "term": "Quadraphonic sound",
+  "aka": ["quadraphony", "quad"],
+  "meaning": "A 1970s home music idea with one speaker in each corner of the room, each playing its own part.",
+  "definition": "Four-channel sound reproduced by speakers at the corners of the listening area.",
+  "phrases": [
+    "1970s records made for four speakers",
+    "one speaker in each corner each playing something different",
+    "old hi-fi with two front and two back speakers",
+    "i bought old four channel vinyl and wonder what setup it needs",
+    "pink floyd era four speaker mixes from the seventies",
+    "there are four speakers, one per corner, and instruments jump between them",
+    "1970s four speaker stereo format",
+    "stereo but double, like a quad bike for sound"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Web Audio API (W3C)",
+      "url": "https://www.w3.org/TR/webaudio/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Spatialization Overview in Unreal Engine | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/spatialization-overview-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Introduction to ambisonic audio decoders • Ambisonic audio • 6000.7 • Unity Editor",
+      "url": "https://docs.unity.com/en-us/engine/6000.7/manual/audio/ambisonic/decoder",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HiFi",
+      "url": "https://en.wikipedia.org/wiki/HiFi",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deep Dive: Sound design for the living world in Avatar: Frontiers of Pandora",
+      "url": "https://www.gamedeveloper.com/audio/deep-dive-sound-design-for-the-living-world-in-avatar-frontiers-of-pandora",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Reflow",
+  "aka": ["Layout"],
+  "meaning": "When one thing on a web page changes size, the browser has to work out again where everything around it goes and how big it is.",
+  "definition": "Recalculation of element sizes and positions after a change affects layout.",
+  "phrases": [
+    "animating the width of a box makes my whole page stutter",
+    "stop the browser from recalculating all positions when one element grows",
+    "text on a news page moves down when a banner loads above it",
+    "one longer name in my table and all columns jump to new widths",
+    "like word, i add a line on page one and everything after moves on",
+    "i make the window narrower and all the lines break in new places",
+    "browser recalculates all positions sizes",
+    "one more guest on the bench and everybody shifts, why does my web page too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Scroll-driven Animations, W3C",
+      "url": "https://www.w3.org/TR/scroll-animations-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reflow",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Reflow",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

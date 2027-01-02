@@ -1,0 +1,31 @@
+{
+  "term": "Object-space normal map",
+  "aka": [],
+  "meaning": "A rainbow-colored picture that stores which way every spot of a model faces, measured from the whole model, so left, right, top and front have different colors.",
+  "definition": "Normal map storing directions relative to the object's axes instead of tangent space.",
+  "phrases": [
+    "bump image is rainbow colored instead of mostly light blue",
+    "bump image with fixed directions for a statue that never bends",
+    "why are the bumps lit wrongly after I mirror half the character",
+    "the purple bump image gives my statue seams, is there a kind without that",
+    "skyrim bodies have a rainbow bump file while the clothes have a purple one",
+    "one side of the face is reddish, the other turquoise and the top green",
+    "multicolored bump file, rigid props",
+    "directions by compass, not by your own left and right, saved as colors"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Normal mapping",
+      "url": "https://en.wikipedia.org/wiki/Normal_mapping",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Marmoset: Toolbag Baking Tutorial",
+      "url": "https://marmoset.co/posts/toolbag-baking-tutorial/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

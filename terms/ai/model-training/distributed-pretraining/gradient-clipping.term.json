@@ -1,0 +1,31 @@
+{
+  "term": "Gradient clipping",
+  "aka": [],
+  "meaning": "When an AI's learning step would suddenly become huge, it is cut down to a fixed maximum size, so that one odd example cannot wreck everything.",
+  "definition": "Capping of gradient magnitude before the weight update, by norm or by value.",
+  "phrases": [
+    "learning suddenly blows up and my network shows NaN, limit the step",
+    "put an upper limit on how strongly one batch may change the AI",
+    "text-writing network from a course explodes during learning",
+    "one weird batch sends my loss to the moon, want a ceiling on the update",
+    "pytorch line with max_norm=1.0 before optimizer.step, what does it protect against",
+    "loss was going down nicely, then one jump and it's all nan",
+    "cap exploding gradients rnn training",
+    "speed limiter on a truck, push the pedal hard but it goes no faster"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "On the difficulty of training Recurrent Neural Networks",
+      "url": "https://arxiv.org/abs/1211.5063",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Recurrent Neural Network Implementation from Scratch (Dive into Deep Learning)",
+      "url": "https://d2l.ai/chapter_recurrent-neural-networks/rnn-scratch.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

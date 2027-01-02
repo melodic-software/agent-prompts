@@ -1,0 +1,43 @@
+{
+  "term": "Markov decision process",
+  "aka": ["MDP"],
+  "meaning": "A way to write down a problem of repeated choices: situations, possible moves, uncertain results and points earned for each.",
+  "definition": "Model of sequential decision-making with states, actions, rewards and transition probabilities set by current state and action.",
+  "phrases": [
+    "describe a game as situations, moves, chances and points for an AI",
+    "math for making choices step by step when results are uncertain",
+    "how to set up a robot's task before it learns by reward",
+    "i want a computer to pick good moves even when dice decide part of it",
+    "like a board game where each square offers choices and the dice do the rest",
+    "i draw circles for situations and arrows with odds and prizes on them",
+    "states actions chances rewards, choose over time",
+    "my warehouse restocking is a chain of choices with uncertain demand, how to write it down"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Automated Video Game Testing Using Synthetic and Human-Like Agents",
+      "url": "https://arxiv.org/pdf/1906.00317",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Adventures of AI Directors Early in the Development of Nightingale",
+      "url": "https://ojs.aaai.org/index.php/AIIDE/article/download/21949/21718/26001",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Key Concepts in RL",
+      "url": "https://spinningup.openai.com/en/latest/spinningup/rl_intro.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

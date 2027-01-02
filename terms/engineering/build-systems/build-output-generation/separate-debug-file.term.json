@@ -1,0 +1,31 @@
+{
+  "term": "Separate debug file",
+  "aka": ["separate debug info", "detached debug symbols"],
+  "meaning": "The information that lets you trace a crash back to lines of source is kept in its own file, so the program you ship stays small.",
+  "definition": "File holding debug information stripped from a binary, loaded by the debugger when needed.",
+  "phrases": [
+    "crash report shows only addresses because the program was stripped",
+    "ship a small program but still get readable crash traces",
+    "Linux distribution offers extra -dbgsym packages, what are they for",
+    "app is 300 mb with line numbers inside, customers should get a slim one without them",
+    "visual studio puts a .pdb beside my exe, do users need it",
+    "gdb says no debugging symbols found, where do i get the missing part",
+    "crash line numbers outside the executable",
+    "answer key comes in another booklet so the exam stays thin, only it is about crash reports"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Debugging with GDB: Separate Debug Files",
+      "url": "https://sourceware.org/gdb/current/onlinedocs/gdb.html/Separate-Debug-Files.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distribution of debug information",
+      "url": "https://maskray.me/blog/2022-10-30-distribution-of-debug-information",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

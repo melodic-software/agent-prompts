@@ -1,0 +1,43 @@
+{
+  "term": "Audience claim",
+  "aka": ["aud", "aud claim"],
+  "meaning": "The part of a login token saying which service it is meant for.",
+  "definition": "JWT claim naming the intended recipients; any other recipient must reject the token.",
+  "phrases": [
+    "invalid aud error when calling my API",
+    "token meant for one service accepted by another, how to stop",
+    "who is this token intended for",
+    "field in the JWT naming the receiving API",
+    "my provider's token is rejected as wrong recipient",
+    "make sure a token from another app cannot be reused",
+    "the aud value, what should it be",
+    "check the token was issued for me"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "OpenID Connect Core 1.0",
+      "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RFC 7519: JSON Web Token (JWT)",
+      "url": "https://www.rfc-editor.org/rfc/rfc7519.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Microsoft identity platform and OAuth 2.0 On-Behalf-Of flow",
+      "url": "https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-on-behalf-of-flow",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "JSON web token (JWT) validation",
+      "url": "https://techdocs.akamai.com/api-gateway/docs/json-web-token-jwt-val",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

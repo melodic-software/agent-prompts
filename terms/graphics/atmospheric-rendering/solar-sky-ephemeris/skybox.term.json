@@ -1,0 +1,38 @@
+{
+  "term": "Skybox",
+  "aka": [],
+  "meaning": "The far background in a game, such as heavens and mountains, is just pictures on the inside of a huge cube around you that you can never reach.",
+  "definition": "Textured cube around the scene, drawn behind everything, depicting distant sky and landscape.",
+  "phrases": [
+    "game background with mountains that never get closer when I walk",
+    "want a cheap distant background on all sides of my level",
+    "seams show at the corners of the sky picture around my scene",
+    "around my level there is nothing but gray, i want a horizon painted there",
+    "the six pictures folded into a sky in quake ii",
+    "i fly toward the sunset for ten minutes and it stays exactly as far away",
+    "six pictures cube background",
+    "we live in a cardboard box and someone painted the outdoors on its walls"
+  ],
+  "examples": [
+    {
+      "work": "Half-Life 2",
+      "kind": "game",
+      "year": 2004,
+      "how": "Distant skies and city skylines surround the playable streets."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Skybox (video games)",
+      "url": "https://en.wikipedia.org/wiki/Skybox_(video_games)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cubemaps (LearnOpenGL)",
+      "url": "https://learnopengl.com/Advanced-OpenGL/Cubemaps",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

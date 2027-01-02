@@ -1,0 +1,31 @@
+{
+  "term": "Scene mesh",
+  "aka": ["spatial mesh"],
+  "meaning": "A rough digital shell that covers your real walls, floor and sofa with a net of small triangles, so virtual balls can bounce off them.",
+  "definition": "Triangle mesh of a real environment's surfaces, produced by spatial mapping.",
+  "phrases": [
+    "triangle net draped over my real furniture in the headset",
+    "make virtual balls bounce off my real couch",
+    "the wire grid that spread over my walls when the headset looked around",
+    "my digital marbles should roll under the couch and stop at the skirting board",
+    "hololens drew white triangles over my cupboards when i tapped the air",
+    "it looks like a fishing net thrown over my chairs",
+    "triangle skin of real room",
+    "plasterer puts one thin coat over walls and furniture, i need that digitally"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Spatial awareness getting started, MRTK2",
+      "url": "https://learn.microsoft.com/en-us/windows/mixed-reality/mrtk-unity/mrtk2/features/spatial-awareness/spatial-awareness-getting-started",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MIXED REALITY WITH SCENE MESH AND SCENE API",
+      "url": "https://developers.meta.com/horizon/discover/success-stories/first-encounters/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

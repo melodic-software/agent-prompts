@@ -1,0 +1,44 @@
+{
+  "term": "Scripting language",
+  "aka": [],
+  "meaning": "Small programs that tell an existing application or computer what to do, written quickly and run straight from their text, without a separate preparation step.",
+  "definition": "Programming language for automating or extending an existing system, usually interpreted.",
+  "phrases": [
+    "I edited a text file and the game behaved differently without rebuilding anything",
+    "easy language so players can add their own behavior to my game",
+    "what kind of language are World of Warcraft add-ons written in",
+    "i want to change a quest without compiling the whole engine for ten minutes",
+    "garry's mod and roblox, people write lua files and the game just runs them",
+    "a few lines in a text file, i double click it and it renames all my photos",
+    "lua, python, bash, quick automation code",
+    "i do theatre: a sheet that tells the computer what to do next, as with my actors"
+  ],
+  "examples": [
+    {
+      "work": "Roblox",
+      "kind": "game",
+      "year": 2006,
+      "how": "Creators write the behavior of their experiences in Luau, derived from Lua."
+    },
+    {
+      "work": "Bash",
+      "kind": "software",
+      "year": null,
+      "how": "Files of shell commands automate work on Linux systems."
+    }
+  ],
+  "sources": [
+    {
+      "title": "What is eBPF?",
+      "url": "https://ebpf.io/what-is-ebpf/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Scripting language",
+      "url": "https://en.wikipedia.org/wiki/Scripting_language",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

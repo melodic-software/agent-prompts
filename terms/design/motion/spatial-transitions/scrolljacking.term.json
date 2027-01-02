@@ -1,0 +1,31 @@
+{
+  "term": "Scrolljacking",
+  "aka": ["Scroll hijacking"],
+  "meaning": "A website takes control of my mouse wheel: the page moves at the wrong speed, jumps whole screens or goes sideways instead of moving as I expect.",
+  "definition": "Web design practice that overrides native scroll speed, direction or stopping points.",
+  "phrases": [
+    "website fights my mouse wheel and jumps a whole screen",
+    "stop a page from changing how fast it moves down",
+    "fancy product page that gets stuck and slides sideways instead of down",
+    "client site makes me seasick, one nudge of the wheel and i'm three screens further",
+    "apple's old mac pro page that snapped from picture to picture at every wheel turn",
+    "i roll down a bit and it drags me where it wants",
+    "site steals mouse wheel, annoying",
+    "website behaves like a shopping cart that rolls left when i push forward"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "ScrollTrigger, GSAP",
+      "url": "https://gsap.com/docs/v3/Plugins/ScrollTrigger/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Scrolljacking 101, Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/scrolljacking-101/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

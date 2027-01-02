@@ -1,0 +1,37 @@
+{
+  "term": "Photometric stereo",
+  "aka": [],
+  "meaning": "Keeping the camera still, lighting an object from a different side for each picture, and working out from the changing brightness which way every tiny spot faces.",
+  "definition": "Estimation of surface normals from images taken at one viewpoint under different known lighting directions.",
+  "phrases": [
+    "camera stays fixed, only the lamp moves, and software finds the surface bumps",
+    "capture the fine relief of fabric or skin using several lamps",
+    "read a worn coin by photographing it with light from different sides",
+    "i have one camera and eight flashes and want the weave of a fabric as bumps",
+    "museum dome full of little lamps for reading clay tablets",
+    "lamp left, click, lamp right, click, the camera never moves",
+    "same view, changing light, surface relief",
+    "detective shining a torch sideways at a footprint from all sides, done by software"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Stylized Depiction of Images with Normals",
+      "url": "https://www.cs.princeton.edu/techreports/2007/777.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Relightable Neural Human Assets from Multi-view Gradient Illuminations",
+      "url": "https://arxiv.org/pdf/2212.07648v3.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Photometric stereo",
+      "url": "https://en.wikipedia.org/wiki/Photometric_stereo",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

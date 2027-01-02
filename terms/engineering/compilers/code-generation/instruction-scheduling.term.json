@@ -1,0 +1,50 @@
+{
+  "term": "Instruction scheduling",
+  "aka": [],
+  "meaning": "The build tool reorders the small processor steps of a program, so useful work fills the time that would be spent waiting for a slow step, without changing the result.",
+  "definition": "Backend pass reordering machine instructions to reduce pipeline stalls without changing program semantics.",
+  "phrases": [
+    "machine code comes in a different order than what I wrote",
+    "keep the processor busy while it waits for a slow memory read",
+    "compiler output mixes steps of two unrelated calculations together",
+    "the processor sits idle after a load, can something useful go in that spot",
+    "on the first playstation you had to fill the slot after each load or jump",
+    "i wrote a, b, c and the assembly does a, c, b",
+    "reorder machine commands avoid stalls",
+    "put the kettle on first and cut the bread meanwhile, how does a compiler learn that"
+  ],
+  "examples": [
+    {
+      "work": "GCC",
+      "kind": "software",
+      "year": null,
+      "how": "Reorders instructions for the chosen processor to avoid stalls."
+    },
+    {
+      "work": "LLVM",
+      "kind": "software",
+      "year": null,
+      "how": "Orders machine instructions using a model of the target processor."
+    }
+  ],
+  "sources": [
+    {
+      "title": "What Every Computer Scientist Should Know About Floating-Point Arithmetic",
+      "url": "https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Generating Instruction Selectors For Large Pattern Sets",
+      "url": "https://i44vm2.informatik.kit.edu/uploads/publikationen/schlegel18masterarbeit.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Instruction scheduling",
+      "url": "https://en.wikipedia.org/wiki/Instruction_scheduling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

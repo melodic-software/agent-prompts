@@ -1,0 +1,43 @@
+{
+  "term": "Q-learning",
+  "aka": [],
+  "meaning": "A program learns by trial and error how good each move is in each situation, always assuming it will play its best move afterwards.",
+  "definition": "Model-free, off-policy reinforcement learning algorithm that learns the value of each action in each state.",
+  "phrases": [
+    "learn a table of how good each move is by trial",
+    "program finds its way through a maze from rewards alone",
+    "teach a bot a simple game without telling it the rules",
+    "i want a game character to get good just by winning and losing",
+    "those videos where a program plays atari breakout over and over and improves",
+    "a grid of numbers for every square and direction that slowly fills in",
+    "trial and error best move value table",
+    "the robot mouse scores each turn and imagines it will choose perfectly after"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Automated Video Game Testing Using Synthetic and Human-Like Agents",
+      "url": "https://arxiv.org/pdf/1906.00317",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Safely Interruptible Agents",
+      "url": "https://intelligence.org/files/Interruptibility.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deep Deterministic Policy Gradient, Spinning Up",
+      "url": "https://spinningup.openai.com/en/latest/algorithms/ddpg.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Chunked transfer encoding",
+  "aka": ["Chunked transfer"],
+  "meaning": "The web server starts sending a page piece by piece, each piece marked with its size, before it knows how long the whole will be.",
+  "definition": "HTTP/1.1 transfer coding that sends a body as size-prefixed chunks, without knowing the total length upfront.",
+  "phrases": [
+    "download shows no total size and no remaining time",
+    "send a web response before its full length is known",
+    "page appears in parts while the server is still working",
+    "report takes a minute to build, visitors should see the first rows right away",
+    "old php page that printed line after line while the import was running",
+    "strange hex numbers like 1a4 between the parts of the page in my capture",
+    "send response in pieces, size unknown",
+    "waiter brings each dish when it's done and won't say how many are coming"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 9112: HTTP/1.1",
+      "url": "https://www.rfc-editor.org/rfc/rfc9112.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Chunked transfer encoding",
+      "url": "https://en.wikipedia.org/wiki/Chunked_transfer_encoding",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

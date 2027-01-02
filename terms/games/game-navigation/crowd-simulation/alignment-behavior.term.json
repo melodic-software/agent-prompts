@@ -1,0 +1,31 @@
+{
+  "term": "Alignment behavior",
+  "aka": ["Alignment"],
+  "meaning": "Each animal or figure in a moving group turns to face and travel the same way, at about the same speed, as those close to it.",
+  "definition": "Flocking steering behavior matching a mover's velocity and heading to the average of its neighbors.",
+  "phrases": [
+    "why do all the birds in the swarm turn the same way together",
+    "make my fish point in the same direction as the fish beside them",
+    "my swarm stays together but everyone faces a different way",
+    "a turn should spread through my swarm from neighbor to neighbor, now everyone turns alone",
+    "starling clouds in nature films, one bird tilts and those beside it copy the direction",
+    "each fish looks where the nearby ones are heading and does the same",
+    "match neighbors heading and speed",
+    "on a busy sidewalk i fall into the direction and pace of people beside me"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Steering Behaviors For Autonomous Characters (Craig Reynolds)",
+      "url": "https://www.red3d.com/cwr/steer/gdc99/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Flocking",
+      "url": "https://en.wikipedia.org/wiki/Flocking",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Hidden costs",
+  "aka": ["drip pricing"],
+  "meaning": "The price looked good at first, but at the last step of checkout, fees appear that nobody mentioned before.",
+  "definition": "Deceptive pattern advertising a low headline price, then disclosing mandatory fees late in checkout.",
+  "phrases": [
+    "ticket got much more expensive on the very last page",
+    "show customers the full amount from the beginning",
+    "vacation rental adds cleaning and service fees just before I pay",
+    "the first page showed one price and i ended up paying a third more",
+    "las vegas hotels with the resort fee you only hear about at the desk",
+    "the number at the bottom jumps up after i type in my address",
+    "surprise charges at the very end",
+    "taxi driver says ten, then wants more for the bags and the bridge"
+  ],
+  "examples": [
+    {
+      "work": "Ticketmaster",
+      "kind": "website",
+      "year": null,
+      "how": "Long criticized for service fees that appeared late in the purchase."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Drip pricing",
+      "url": "https://en.wikipedia.org/wiki/Drip_pricing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deceptive Patterns: Hidden costs",
+      "url": "https://www.deceptive.design/types/hidden-costs",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

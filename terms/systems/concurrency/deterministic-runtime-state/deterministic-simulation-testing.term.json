@@ -1,0 +1,31 @@
+{
+  "term": "Deterministic simulation testing",
+  "aka": ["Deterministic simulation"],
+  "meaning": "Put the real server code in a pretend world where time, messages and disk errors all follow from one starting number, so the same bad run can be repeated.",
+  "definition": "Testing that runs the real code in a seeded, simulated environment, making every failure reproducible.",
+  "phrases": [
+    "same starting number should give exactly the same run, including every crash and delay",
+    "remove all real time and randomness so a server bug happens again on demand",
+    "our bug appears only when two messages arrive in an unlucky order",
+    "server fails one night in a hundred, i need that same night again",
+    "tigerbeetle has a simulator where you enter a number and get the same disaster",
+    "i type seed 4711 and it breaks at the same spot every time",
+    "fake clock, fake network, repeatable failure",
+    "same number in, same minecraft world out, can i have that for server trouble"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Simulation and Testing, FoundationDB documentation",
+      "url": "https://apple.github.io/foundationdb/testing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deterministic simulation testing",
+      "url": "https://antithesis.com/docs/resources/deterministic_simulation_testing/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "out-of-band signaling",
+  "aka": [],
+  "meaning": "Commands travel on their own separate path, apart from the conversation or content, so nothing said or sent there can be mistaken for a command.",
+  "definition": "Signaling that sends control information over a channel separate from the user data.",
+  "phrases": [
+    "keep control messages on a separate line from the data",
+    "make sure user content can never be read as a command",
+    "how phone networks stopped people from cheating with tones",
+    "our device ignores the stop command while a huge file uses the same channel, split them",
+    "ftp uses port 21 for orders and another connection for the file",
+    "phone rings and shows the caller before any sound line is open",
+    "control channel apart from voice, ss7",
+    "theatre crew whispers over headsets so the audience never hears the instructions"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Defending Against Indirect Prompt Injection Attacks With Spotlighting",
+      "url": "https://arxiv.org/pdf/2403.14720",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Out-of-band signaling",
+      "url": "https://en.wikipedia.org/wiki/Out-of-band_signaling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

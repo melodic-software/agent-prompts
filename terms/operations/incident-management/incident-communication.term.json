@@ -1,0 +1,37 @@
+{
+  "term": "Incident communication",
+  "aka": ["stakeholder communication", "stakeholder comms"],
+  "meaning": "Keeping bosses, other teams and customers informed about what is broken and what is being done.",
+  "definition": "Regular updates during an incident to the people it affects or concerns, beyond the responders.",
+  "phrases": [
+    "managers keep asking for updates while we fix",
+    "what do we tell people during an outage",
+    "template for progress messages when things are down",
+    "keep sales and support informed about the breakage",
+    "who talks while the engineers work",
+    "how often to post news during a crisis",
+    "stop everyone pinging the fixers for status",
+    "announce problems to clients honestly"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Develop an Incident Management Practice to Recover from Disruptions - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/design-guides/incident-management",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Major Incident Management: Process & Roles | Atlassian",
+      "url": "https://www.atlassian.com/incident-management/itsm/major-incident-management",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PagerDuty Documentation",
+      "url": "https://docs.pagerduty.com/llms.txt",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

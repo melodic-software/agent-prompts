@@ -1,0 +1,37 @@
+{
+  "term": "Sweep and prune",
+  "aka": ["SAP", "sort and sweep"],
+  "meaning": "Quickly finding which of many objects might touch: line them all up by their left and right ends, and compare only those whose ranges overlap.",
+  "definition": "Broad phase algorithm that sorts bounding intervals along an axis and keeps only overlapping pairs.",
+  "phrases": [
+    "sort objects by their left edge to skip most collision checks",
+    "reduce collision pairs when hundreds of objects barely move between frames",
+    "comparing start and end points of boxes along one axis",
+    "my things hardly change place each tick, can i keep an ordered list to find neighbors",
+    "the oldest choice in physx for finding pairs, with ordered ends on three axes",
+    "i write down where each one begins and ends on a ruler, then see which stretches cross",
+    "sorted intervals give candidate pairs",
+    "hotel clerk: order the stays by arrival and you see at once which guests overlap"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "MuJoCo documentation: Computation",
+      "url": "https://mujoco.readthedocs.io/en/stable/computation/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sweep and prune",
+      "url": "https://en.wikipedia.org/wiki/Sweep_and_prune",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Thinking Parallel, Part II: Tree Traversal on the GPU",
+      "url": "https://developer.nvidia.com/blog/thinking-parallel-part-ii-tree-traversal-gpu/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

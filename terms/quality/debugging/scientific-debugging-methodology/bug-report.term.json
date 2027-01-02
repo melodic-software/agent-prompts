@@ -1,0 +1,50 @@
+{
+  "term": "Bug report",
+  "aka": ["defect report"],
+  "meaning": "A written note to the makers of a program that says what went wrong, how to make it happen again and what should have happened.",
+  "definition": "Defect record giving steps to reproduce, expected result, actual result and environment, filed for those who fix it.",
+  "phrases": [
+    "how do I tell the developers that their app is broken",
+    "what to write so that they can fix the problem I found",
+    "found a glitch in an early access game, where do I send it",
+    "i found a mistake in an app and want to be taken seriously by its makers",
+    "what to fill in on the mojang tracker when i found a glitch in minecraft",
+    "i wrote 'it doesn't work' and they answered with twenty questions",
+    "template for telling developers about error",
+    "like the damage form at the car rental, only for software"
+  ],
+  "examples": [
+    {
+      "work": "Bugzilla",
+      "kind": "software",
+      "year": null,
+      "how": "Stores and tracks them for projects such as Firefox."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bug Writing Guidelines, Bugzilla",
+      "url": "https://bugzilla.mozilla.org/page.cgi?id=bug-writing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Category:Debugging - Fedora Project Wiki",
+      "url": "https://fedoraproject.org/wiki/Category:Debugging",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Xdebug: Support",
+      "url": "https://xdebug.org/reporting-bugs",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "<a id=\"evaluate-the-bug\"></a>",
+      "url": "https://ubuntu.com/project/docs/contributors/bug-fix/evalute-the-bug.md",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Facilitator prompt",
+  "aka": ["Facilitator", "Facilitator trigger"],
+  "meaning": "A reminder for people who already want to do it but find it hard, which also makes the step easier, for example with one tap.",
+  "definition": "Fogg Behavior Model prompt for high motivation but low ability; makes the behavior easier.",
+  "phrases": [
+    "users want to finish but give up because it seems complicated",
+    "reminder that also does most of the work for the person",
+    "update message with a single button that handles everything",
+    "they really want to donate but the form scares them, what should our message offer",
+    "the mac update notice where i just click tonight and it does the rest",
+    "message says your form is half filled in already, just press here",
+    "eager but struggling, message with shortcut",
+    "a hand reaching down to someone who wants up the wall but can't manage alone"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CyberCraft, a security serious game",
+      "url": "https://webthesis.biblio.polito.it/9474/1/tesi.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Prompts - Fogg Behavior Model",
+      "url": "https://behaviormodel.org/prompts/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

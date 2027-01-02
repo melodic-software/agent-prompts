@@ -1,0 +1,31 @@
+{
+  "term": "Fill rate",
+  "aka": ["pixel fill rate"],
+  "meaning": "How many dots a graphics chip can paint each second; screen-filling smoke or a higher resolution quickly uses it up.",
+  "definition": "GPU throughput measured as pixels written per second.",
+  "phrases": [
+    "game slows down when smoke fills the whole screen",
+    "how many dots per second can a graphics card paint",
+    "higher resolution makes my game slow although the scene is simple",
+    "which number in the spec sheet tells me if my graphics card can manage 4k",
+    "gigapixels per second entry in the techpowerup gpu list",
+    "the box says billions of pixels per second, what is that good for",
+    "gpu pixels per second throughput",
+    "like how many square meters a house painter can cover in an hour"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "GPU optimization — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/performance/gpu_optimization.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fillrate",
+      "url": "https://en.wikipedia.org/wiki/Fillrate",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

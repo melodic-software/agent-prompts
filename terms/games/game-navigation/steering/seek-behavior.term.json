@@ -1,0 +1,31 @@
+{
+  "term": "Seek behavior",
+  "aka": ["Seek", "Seek steering"],
+  "meaning": "A creature always turns toward the spot where its target is right now and heads there at full speed, often shooting past it and turning back.",
+  "definition": "Steering behavior accelerating toward a target's current position at full speed.",
+  "phrases": [
+    "simplest way to make an enemy move straight toward the player",
+    "monster runs at me, overshoots and has to swing around",
+    "moth that keeps turning toward the lamp and circles it",
+    "the first enemy of my first game should just come at me, no clever planning",
+    "bull's-eye bill in new super mario bros wii keeps turning toward me",
+    "the dot runs after my mouse, goes too far and comes back",
+    "go straight to target full speed",
+    "toddler runs to mom at full tilt and shoots right past her"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "POP Steer Seek",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/dop/popsteerseek.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Steering Behaviors For Autonomous Characters (Craig Reynolds)",
+      "url": "https://www.red3d.com/cwr/steer/gdc99/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Linear perspective",
+  "aka": [],
+  "meaning": "A flat drawing of a street or room looks truly deep, because edges that run away from you draw closer together and things shrink steadily with distance.",
+  "definition": "Geometric perspective from one fixed viewpoint, with receding parallel lines converging at vanishing points.",
+  "phrases": [
+    "how do I draw a road that gets narrower into the distance",
+    "my drawn room looks flat and the walls do not fit together",
+    "Renaissance painting of a hall where all floor lines run to one spot",
+    "my street drawing looks like a wall, the houses don't go back at all",
+    "the star wars opening text gets narrower and narrower as it flies off",
+    "i draw the road wide at the bottom and pinched at the top",
+    "drawing streets with shrinking lines",
+    "why do i have to draw the table crooked so that it looks straight"
+  ],
+  "examples": [
+    {
+      "work": "The Last Supper (Leonardo da Vinci)",
+      "kind": "artwork",
+      "year": 1498,
+      "how": "Walls and ceiling lines of the room lead to the head of Christ"
+    },
+    {
+      "work": "Holy Trinity (Masaccio)",
+      "kind": "artwork",
+      "year": 1427,
+      "how": "A painted barrel vault looks like a real chapel behind the wall"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Linear perspective",
+      "url": "https://en.wikipedia.org/wiki/Linear_perspective",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fundamentals of Isometric Pixel Art",
+      "url": "https://pixelparmesan.com/fundamentals-of-isometric-pixel-art/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

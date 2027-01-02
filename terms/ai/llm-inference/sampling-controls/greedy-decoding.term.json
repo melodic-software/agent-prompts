@@ -1,0 +1,37 @@
+{
+  "term": "Greedy decoding",
+  "aka": ["greedy search"],
+  "meaning": "The AI always takes the single likeliest next word, with no dice involved, so the same question gives nearly the same answer, often a bit dull or looping.",
+  "definition": "Decoding that always picks the most probable next token, without sampling or lookahead.",
+  "phrases": [
+    "want the same answer every time I ask the AI",
+    "turn off all randomness when the AI picks words",
+    "text gets stuck in a loop when only the likeliest word counts",
+    "my unit tests fail because the model words things differently on each run",
+    "openai playground at temperature 0, always the same dull reply",
+    "i see chances of 41, 30 and 12 percent, and it picks the 41 every time",
+    "always pick highest probability word",
+    "child who always grabs the biggest candy and never looks what comes after"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Hugging Face: Generation strategies",
+      "url": "https://huggingface.co/docs/transformers/generation_strategies",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Watermark for Large Language Models",
+      "url": "https://ar5iv.labs.arxiv.org/html/2301.10226",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Top-p sampling",
+      "url": "https://en.wikipedia.org/wiki/Top-p_sampling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

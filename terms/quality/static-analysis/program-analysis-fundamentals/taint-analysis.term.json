@@ -1,0 +1,38 @@
+{
+  "term": "Taint analysis",
+  "aka": ["Taint tracking", "Taint checking"],
+  "meaning": "Following untrusted input through the code to see whether it can arrive at a dangerous operation without being cleaned on the way.",
+  "definition": "Dataflow analysis that tracks untrusted data from taint sources and reports unsanitized flows into taint sinks.",
+  "phrases": [
+    "can text from a web form end up in a database command",
+    "want to trace where user input travels through my code",
+    "security scanner drew a path from a request to a shell command",
+    "afraid someone's comment field could land in an eval somewhere, want to follow it automatically",
+    "perl had a -T switch that refused to hand user input to the shell",
+    "numbered steps in the report walk from the login form through four files",
+    "track untrusted data through program",
+    "plumber puts dye in the water and sees which taps turn green, same for user input"
+  ],
+  "examples": [
+    {
+      "work": "Perl",
+      "kind": "software",
+      "year": null,
+      "how": "Its taint mode blocks unsafe use of outside data while running."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Taint checking",
+      "url": "https://en.wikipedia.org/wiki/Taint_checking",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Static Code Analysis (OWASP)",
+      "url": "https://owasp.org/www-community/controls/Static_Code_Analysis",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

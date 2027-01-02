@@ -1,0 +1,31 @@
+{
+  "term": "Proper scoring rule",
+  "aka": [],
+  "meaning": "I want to grade people's stated chances so that nobody can gain by exaggerating or hedging; honest belief must give the best expected grade.",
+  "definition": "Scoring rule for probabilistic forecasts whose expected score is optimized by reporting true beliefs.",
+  "phrases": [
+    "grade weather forecasters so that honesty pays off best",
+    "how to score percentage predictions without rewarding bluffing",
+    "forecasting tournament points that cannot be gamed",
+    "our office tipsters always shout 100 percent, i want points that punish showing off",
+    "good judgment project graded people on percent guesses so that bragging did not help, how",
+    "i say 70 percent, it happens, and i lose only a few points",
+    "fair points for percentage guesses",
+    "betting game for kids where saying what you truly think wins the most"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Metrics and scoring",
+      "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Scoring rule",
+      "url": "https://en.wikipedia.org/wiki/Scoring_rule",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "DPO",
+  "aka": ["direct preference optimization"],
+  "meaning": "Teaching a chatbot from pairs of answers, one that people preferred and one they rejected, by making the preferred one likelier, without a separate AI that gives scores.",
+  "definition": "Direct alignment algorithm that optimizes a classification loss on chosen and rejected response pairs.",
+  "phrases": [
+    "I have good and bad answer pairs, how do I teach my chatbot",
+    "make a chatbot prefer the nicer reply without training a judge first",
+    "Zephyr chatbot learned from chosen and rejected replies, what method was that",
+    "reward model training keeps failing, i just want to use my a-better-than-b list straight",
+    "meta tuned llama 3 on preferred and rejected pairs without ppo, which method was it",
+    "my file has prompt, chosen and rejected columns, and the trainer wants nothing else",
+    "preference pairs finetuning no reward model",
+    "show the pupil two essays, say this one's better, and he learns without any marks"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DPO Trainer (Hugging Face TRL)",
+      "url": "https://huggingface.co/docs/trl/dpo_trainer",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+      "url": "https://arxiv.org/abs/2305.18290",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reinforcement learning from human feedback",
+      "url": "https://en.wikipedia.org/wiki/Reinforcement_learning_from_human_feedback",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

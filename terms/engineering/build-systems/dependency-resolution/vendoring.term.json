@@ -1,0 +1,31 @@
+{
+  "term": "Vendoring",
+  "aka": ["dependency vendoring"],
+  "meaning": "Copying the source code of outside packages into your own project, so you can build without downloading anything.",
+  "definition": "Keeping copies of third-party source code in your own repository and building from them.",
+  "phrases": [
+    "keep copies of third-party code inside our own repository",
+    "build still works if the package server is down or deletes something",
+    "what is the folder named vendor in a Go project",
+    "customer wants every line of foreign code we ship checked in with ours",
+    "chromium has a third_party folder full of other people's projects",
+    "git clone already contains all the libraries, no install step needed",
+    "third party source copied into repo",
+    "grow the neighbor's herbs in my own garden so i never stand at a closed shop, with code"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Go Modules Reference",
+      "url": "https://go.dev/ref/mod",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "cargo vendor - The Cargo Book",
+      "url": "https://doc.rust-lang.org/cargo/commands/cargo-vendor.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

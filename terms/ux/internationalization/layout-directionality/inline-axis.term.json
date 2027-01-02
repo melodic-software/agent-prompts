@@ -1,0 +1,31 @@
+{
+  "term": "Inline axis",
+  "aka": ["inline dimension"],
+  "meaning": "The direction in which words follow each other within a line: sideways in English, but downward in vertical Japanese.",
+  "definition": "CSS logical axis along which text runs within a line; horizontal in horizontal writing modes.",
+  "phrases": [
+    "name for the direction a line of text runs in any language",
+    "set width along the writing direction, also for vertical Japanese",
+    "vertical Japanese book page where lines run down instead of across",
+    "width in css is wrong for mongolian text, i need the way the letters run",
+    "css says inline-size instead of width, measured along what",
+    "i follow the letters with my finger, sideways here, downward in the japanese book",
+    "direction letters run within line",
+    "words are wagons of a train, which way does the track go in each language"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Writing Modes Level 4",
+      "url": "https://www.w3.org/TR/css-writing-modes-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS logical properties and values (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_logical_properties_and_values",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

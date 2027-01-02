@@ -1,0 +1,31 @@
+{
+  "term": "TTML",
+  "aka": ["Timed Text Markup Language"],
+  "meaning": "An official tag-based file format for subtitles with rich control of place, color and style, used by broadcasters and film services to exchange them.",
+  "definition": "W3C XML timed text standard for captions and subtitles, with styling and positioning.",
+  "phrases": [
+    "subtitle file full of angle brackets that looks like a web page",
+    "deliver subtitles to a broadcaster with exact colors and positions",
+    "subtitle file type that a streaming service asks its suppliers for",
+    "the tv station rejected my srt, they want the xml kind with styling",
+    "netflix asks subtitle vendors for an xml file, dfxp or something",
+    "i opened the subtitles and saw tags with begin, end, region and color names",
+    "xml subtitles with position and color",
+    "the fancy subtitle paperwork the broadcaster wants, not the plain text one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Timed Text Markup Language 2 - W3C",
+      "url": "https://www.w3.org/TR/ttml2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Timed Text Markup Language",
+      "url": "https://en.wikipedia.org/wiki/Timed_Text_Markup_Language",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

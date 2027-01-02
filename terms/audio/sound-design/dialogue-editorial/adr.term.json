@@ -1,0 +1,38 @@
+{
+  "term": "ADR",
+  "aka": ["automated dialogue replacement", "additional dialogue recording", "looping"],
+  "meaning": "An actor speaks the words again in a studio after filming, watching their own lips, because the sound from the set was too noisy.",
+  "definition": "Post-production re-recording of dialogue in a studio, in sync with picture, to replace production sound.",
+  "phrases": [
+    "the voice does not quite fit the lips or the room",
+    "airplane noise ruined the actor's speech, how do we redo it",
+    "actor in headphones repeats sentences in front of a screen",
+    "wind was so loud on the beach that she must redo everything she said",
+    "lord of the rings actors had to say most lines again in a booth",
+    "he stands in a dark booth, watches himself and says it all again",
+    "speak own lines again to picture",
+    "my aunt says film stars mime to their own talking, is that true"
+  ],
+  "examples": [
+    {
+      "work": "Singin' in the Rain",
+      "kind": "film",
+      "year": 1952,
+      "how": "The story shows one actress secretly voicing another in a studio."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ADR (dubbing)",
+      "url": "https://en.wikipedia.org/wiki/ADR_(dubbing)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ADR: Automated Dialogue Replacement Tips and Tricks - The Beat: A Blog by PremiumBeat",
+      "url": "https://www.premiumbeat.com/blog/wp-json/wp/v2/posts/40940",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Conditional request",
+  "aka": ["HTTP conditional request"],
+  "meaning": "The browser asks for a file only if it has changed since last time, and otherwise gets a tiny \"nothing new\" answer instead of the whole file again.",
+  "definition": "HTTP request with precondition headers that determine whether the server performs the method.",
+  "phrases": [
+    "browser asks the server again but gets an almost empty reply",
+    "download a file again only if it is different from my copy",
+    "two people save the same record through a web API, reject the outdated save",
+    "phone users pay for data, so send the file only when there is really something new",
+    "github does not count api calls against my limit if nothing is different",
+    "i give curl a date or a code and get nothing back if the file is the same",
+    "http get only if changed",
+    "bring me a newspaper, but only if it is not the one i already have"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 9110: HTTP Semantics",
+      "url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTTP conditional requests (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Conditional_requests",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Raster image",
+  "aka": ["bitmap image", "raster graphic"],
+  "meaning": "A picture stored as a fixed grid of tiny colored squares, like any photo. Enlarge it a lot and it turns blurry or blocky.",
+  "definition": "Image represented as a rectangular grid of pixels.",
+  "phrases": [
+    "why does my logo get blurry when I make it bigger",
+    "picture made of tiny colored squares instead of drawn shapes",
+    "printer rejected my logo because it is only a small photo file",
+    "want my drawing on the side of a van, but it goes all pixelly",
+    "like ms paint, where i zoom in and color the little squares one by one",
+    "zoomed in until there were only colored tiles like in a bathroom",
+    "pixel based picture not shapes",
+    "this photo is like my mosaics, thousands of equal tiles in rows"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Photoshop",
+      "kind": "software",
+      "year": null,
+      "how": "Zooming far into a photo reveals its grid of colored squares."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Raster image",
+      "url": "https://en.wikipedia.org/wiki/Raster_image",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Including vector graphics in HTML, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Including_vector_graphics_in_HTML",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distorting Images, ImageMagick Examples",
+      "url": "https://usage.imagemagick.org/distorts/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "term": "Teacher model",
+  "aka": ["Teacher"],
+  "meaning": "The big, capable AI whose answers are used to teach a smaller one.",
+  "definition": "Model, usually larger, whose outputs train a student model in knowledge distillation.",
+  "phrases": [
+    "the big model that the small one copies",
+    "use a large AI to label data for a tiny one",
+    "who does the student learn from",
+    "source network when making a compact version",
+    "strong model generating training examples for mine",
+    "the expert half of the copy-the-big-model setup",
+    "which model supplies the soft targets",
+    "mentor network"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "A Comprehensive Survey on Automatic Text Summarization with Exploration of LLM-Based Methods",
+      "url": "https://arxiv.org/html/2403.02901v3",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Distillation attack",
+      "url": "https://en.wikipedia.org/wiki/Distillation_attack",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mastering LLM Techniques: Inference Optimization (NVIDIA)",
+      "url": "https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The paradox of diffusion distillation",
+      "url": "https://sander.ai/2024/02/28/paradox.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

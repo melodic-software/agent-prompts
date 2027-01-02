@@ -1,0 +1,37 @@
+{
+  "term": "Octree",
+  "aka": [],
+  "meaning": "Space is cut into a cube, that cube into eight smaller ones, and so on where much is happening, so the computer quickly finds what is nearby.",
+  "definition": "Tree that recursively subdivides 3D space into eight octants where needed.",
+  "phrases": [
+    "find nearby things in 3D without checking every single object",
+    "split a 3D room into eight cubes again and again",
+    "flying game gets slow with thousands of asteroids checking each other",
+    "space game with 10000 rocks, finding those close to the ship takes forever",
+    "potree shows billions of laser scan points by splitting space into eighths",
+    "i halve the big cube in every direction, get little cubes, and do it again",
+    "3d space split into eight parts",
+    "russian dolls, but every box has eight smaller boxes inside"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "3D Tiles Specification, Open Geospatial Consortium",
+      "url": "https://docs.ogc.org/cs/22-025r4/22-025r4.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Octree",
+      "url": "https://en.wikipedia.org/wiki/Octree",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Real-Time Dynamic Cover System for Unreal Engine 4",
+      "url": "https://www.gamedeveloper.com/programming/real-time-dynamic-cover-system-for-unreal-engine-4",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

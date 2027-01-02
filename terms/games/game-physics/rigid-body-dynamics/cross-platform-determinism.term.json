@@ -1,0 +1,31 @@
+{
+  "term": "Cross-platform determinism",
+  "aka": ["cross-platform deterministic simulation"],
+  "meaning": "A simulation giving exactly the same result on every kind of computer, phone or console, down to the last digit, so that players' games never drift apart.",
+  "definition": "Determinism in which identical inputs give bit-identical simulation results across processors, compilers and operating systems.",
+  "phrases": [
+    "My online game drifts apart between a phone and a PC",
+    "I want the same physics result on Windows, Mac and consoles",
+    "Why does a replay recorded on one machine end differently on another",
+    "crossplay match goes out of sync because the phone rounds decimals in another way",
+    "factorio players on linux and windows share one world and it never splits, how",
+    "same ball drop on my tablet and my laptop, it lands elsewhere",
+    "identical simulation on every device",
+    "baker: same recipe, any oven, same loaf to the crumb, but for game machines"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Box2D: Determinism",
+      "url": "https://box2d.org/posts/2024/08/determinism/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Photon Quantum 3 | Testing - Unit Tests, Replays And Desyncs",
+      "url": "https://doc.photonengine.com/quantum/v3/manual/testing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

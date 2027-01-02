@@ -1,0 +1,31 @@
+{
+  "term": "Page fault",
+  "aka": [],
+  "meaning": "A program reaches for a piece of its memory that is not ready at that moment, so the processor pauses it and calls the system for help.",
+  "definition": "Processor exception on access to a page with no valid mapping or insufficient permission.",
+  "phrases": [
+    "Task Manager counts thousands of memory faults: is my RAM broken?",
+    "Find out why a program stalls when it first touches its memory",
+    "My operating systems course pauses a program when data is not in RAM",
+    "what happens between my program touching an address and the data being there",
+    "windows blue screen that ends in in_nonpaged_area, what do the first words mean",
+    "i step through my program and a plain variable access jumps into the system",
+    "touched memory not there, system called",
+    "program grabs into empty air in its memory and shouts for help"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Page Tables - The Linux Kernel documentation",
+      "url": "https://docs.kernel.org/mm/page_tables.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Page fault",
+      "url": "https://en.wikipedia.org/wiki/Page_fault",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

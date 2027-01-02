@@ -1,0 +1,31 @@
+{
+  "term": "N+1 query problem",
+  "aka": ["N+1 problem", "N+1 selects problem"],
+  "meaning": "A page that lists a hundred items asks for the list once, then goes back a hundred more times for one detail of each, and so becomes slow.",
+  "definition": "Performance fault of one query for a list, then one more query per item.",
+  "phrases": [
+    "my page sends hundreds of tiny database requests to show one list",
+    "load all posts with their authors in one or two requests",
+    "list page was fast with ten rows and crawls with a thousand",
+    "orm fires one extra select per comment, how do i find and stop that",
+    "django debug toolbar says 101 queries, 100 similar",
+    "sql log scrolls by with the same line again and again, only the id differs",
+    "too many selects inside template loop",
+    "shopping with a list of twenty items and driving home after each one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Hibernate ORM User Guide",
+      "url": "https://docs.jboss.org/hibernate/orm/current/userguide/html_single/Hibernate_User_Guide.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Nested loops and the N+1 problem",
+      "url": "https://use-the-index-luke.com/sql/join/nested-loops-join-n1-problem",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

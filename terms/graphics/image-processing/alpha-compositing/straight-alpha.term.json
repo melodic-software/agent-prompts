@@ -1,0 +1,44 @@
+{
+  "term": "Straight alpha",
+  "aka": ["Unassociated alpha", "Unpremultiplied alpha"],
+  "meaning": "See-through pictures saved with each pixel's color at full strength and its opacity kept apart, not already dimmed. Read the wrong way, edges get dark or colored rims.",
+  "definition": "Alpha representation in which color channels are stored unmultiplied, independent of alpha.",
+  "phrases": [
+    "my cut-out picture gets a dark rim when I import it",
+    "export option that keeps colors undimmed and the see-through part separate",
+    "PNG edges look wrong in my game engine",
+    "bright colors nobody painted appear around my sticker once the see-through part is ignored",
+    "after effects asks unmatted or matted with black, what is the first one",
+    "switched off the see-through channel and the soft smoke became a hard bright block",
+    "opacity separate from full color",
+    "syrup and water in separate bottles, mixed only when pouring, but for picture colors"
+  ],
+  "examples": [
+    {
+      "work": "PNG",
+      "kind": "standard",
+      "year": 1996,
+      "how": "The format stores colors not multiplied by their opacity."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The OpenXR Specification",
+      "url": "https://registry.khronos.org/OpenXR/specs/1.1/html/xrspec.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary - Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/glossary/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Alpha compositing",
+      "url": "https://en.wikipedia.org/wiki/Alpha_compositing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

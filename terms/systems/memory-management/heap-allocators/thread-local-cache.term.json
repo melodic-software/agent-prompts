@@ -1,0 +1,31 @@
+{
+  "term": "Thread-local cache",
+  "aka": ["tcache", "thread cache"],
+  "meaning": "Each worker inside a program keeps its own small stock of free memory pieces, so workers need not queue at the shared store for every piece.",
+  "definition": "Per-thread store of free blocks serving most allocations without locks, refilled from the shared heap.",
+  "phrases": [
+    "many threads slow each other down when they all request memory",
+    "give every thread its own small supply of free blocks",
+    "program gets slower with more processor cores because of memory requests",
+    "sixteen threads all fight over one malloc lock, each should have its own stash",
+    "google's tcmalloc gives each worker its own drawer of blocks",
+    "i start eight threads and creating objects gets slower instead of faster",
+    "private block stash per thread",
+    "each bricklayer has a small pile of bricks beside him so he need not walk over"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "MallocInternals (glibc wiki)",
+      "url": "https://sourceware.org/glibc/wiki/MallocInternals",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "jemalloc manual page",
+      "url": "https://jemalloc.net/jemalloc.3.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

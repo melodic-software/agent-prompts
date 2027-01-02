@@ -1,0 +1,38 @@
+{
+  "term": "State transition diagram",
+  "aka": ["state diagram", "state machine diagram"],
+  "meaning": "A drawing of boxes joined by arrows that shows which conditions a thing can be in, such as ordered, paid or shipped, and what moves it between them.",
+  "definition": "Behavior diagram showing an entity's states and the event-triggered transitions between them.",
+  "phrases": [
+    "drawing with boxes and arrows for ordered, paid, shipped, returned",
+    "show which status can follow which, and what triggers the change",
+    "diagram of a traffic light going from red to green to yellow",
+    "orders jump from returned back to paid, how do i map what's allowed",
+    "pac-man ghosts chase, get scared, turn into eyes, i want to draw that with arrows",
+    "i draw circles for on, off and sleeping and an arrow for each button press",
+    "arrows between statuses drawing",
+    "caterpillar, cocoon, butterfly with arrows between, but for a program"
+  ],
+  "examples": [
+    {
+      "work": "Unified Modeling Language",
+      "kind": "standard",
+      "year": 1997,
+      "how": "Includes a diagram type for states and transitions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 793: Transmission Control Protocol",
+      "url": "https://www.rfc-editor.org/rfc/rfc793.txt",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "State diagram",
+      "url": "https://en.wikipedia.org/wiki/State_diagram",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

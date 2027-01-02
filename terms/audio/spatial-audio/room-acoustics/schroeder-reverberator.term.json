@@ -1,0 +1,37 @@
+{
+  "term": "Schroeder reverberator",
+  "aka": ["Schroeder reverb"],
+  "meaning": "The classic early computer recipe for fake room ringing: several looping delays side by side, followed by a few more that thicken the repeats without coloring them.",
+  "definition": "Early digital reverberator design combining parallel feedback comb filters with series all-pass filters.",
+  "phrases": [
+    "simple classic way to program fake room sound with delay loops",
+    "parallel delay loops followed by filters that smear the echoes",
+    "sixties computer method for artificial hall sound sounds metallic",
+    "want the easiest room echo to code myself before i try the fancy ones",
+    "freeverb code, eight combs next to each other and then four in a row",
+    "i run four delays side by side, two more in a chain, and get a hall",
+    "comb loops then allpass chain",
+    "who was the bell labs man who taught a computer to sound like a concert hall"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "reverbs - Faust Libraries",
+      "url": "https://faustlibraries.grame.fr/libs/reverbs/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Schroeder Reverberators (Julius O. Smith, Stanford)",
+      "url": "https://ccrma.stanford.edu/~jos/pasp/Schroeder_Reverberators.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Acoustics Chapter One: Reverb 2",
+      "url": "https://cmtext.com/acoustics/chapter1_reverb2.php",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

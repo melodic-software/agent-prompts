@@ -1,0 +1,31 @@
+{
+  "term": "Hreflang",
+  "aka": ["hreflang annotation", "hreflang tag"],
+  "meaning": "A hidden note in a web page that tells search engines where its versions for other languages or countries are, so each searcher gets the right one.",
+  "definition": "HTML, HTTP or sitemap annotation naming the language, and optionally region, of an alternate page version.",
+  "phrases": [
+    "Google shows our French page to visitors in Germany",
+    "tell search engines which page is for which country",
+    "Swiss customers find the German shop in search results",
+    "our uk and us pages compete with each other in the search results",
+    "ikea has a site per country and the search always gives me the one for mine",
+    "at the top of the page code is a list of links, each with a country code",
+    "link country versions for google",
+    "a signpost for the search robot, austrians this way, swiss that way"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Tell Google about localized versions of your page",
+      "url": "https://developers.google.com/search/docs/specialty/international/localized-versions",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hreflang",
+      "url": "https://en.wikipedia.org/wiki/Hreflang",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

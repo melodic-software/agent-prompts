@@ -1,0 +1,37 @@
+{
+  "term": "Scratchpad",
+  "aka": ["Agent scratchpad"],
+  "meaning": "While it works on a task, an AI has a place for rough jottings and half-finished results, which are not part of the answer and can be thrown away.",
+  "definition": "Temporary workspace, in context or file, for an agent's intermediate reasoning and notes.",
+  "phrases": [
+    "give the AI somewhere to jot down half-finished results",
+    "AI loses intermediate results halfway through a long calculation",
+    "rough working of the AI kept apart from its final answer",
+    "its rough sums end up in my customer's text, can they go somewhere else",
+    "claude got a think function that does nothing but give it room to scribble",
+    "there's a grey box with its messy notes, and below it the clean answer",
+    "place for ai's rough notes",
+    "back of an envelope for a computer, thrown in the bin afterwards"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training",
+      "url": "https://arxiv.org/html/2401.05566",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Context engineering for agents (LangChain)",
+      "url": "https://blog.langchain.com/context-engineering-for-agents/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to fix your context (Drew Breunig)",
+      "url": "https://www.dbreunig.com/2025/06/26/how-to-fix-your-context.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

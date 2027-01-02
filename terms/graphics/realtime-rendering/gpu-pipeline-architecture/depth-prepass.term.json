@@ -1,0 +1,31 @@
+{
+  "term": "Depth prepass",
+  "aka": ["Z-prepass"],
+  "meaning": "Drawing the whole scene once with only distances and no colors, so that the costly coloring afterward runs only on surfaces that stay visible.",
+  "definition": "Render pass that fills the depth buffer before shading, so hidden fragments are rejected early.",
+  "phrases": [
+    "draw only distances first, then color just what is visible",
+    "stop wasting graphics time coloring surfaces that get covered later",
+    "crowded city scene is slow because hidden walls get fully colored",
+    "expensive materials get computed and then hidden, can i find out beforehand what stays",
+    "doom 3 fills in the whole scene in black first and only then adds each light",
+    "in the debugger everything is drawn once without color, then all over again",
+    "position only first pass reduce overdraw",
+    "like marking in pencil who stands in front before using the expensive paint"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Bevy: DepthPrepass",
+      "url": "https://docs.rs/bevy/latest/bevy/core_pipeline/prepass/struct.DepthPrepass.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Counting Quads",
+      "url": "https://blog.selfshadow.com/2012/11/12/counting-quads/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

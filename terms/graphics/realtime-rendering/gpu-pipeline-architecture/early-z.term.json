@@ -1,0 +1,31 @@
+{
+  "term": "Early-Z",
+  "aka": ["early depth test", "early fragment test", "early-Z rejection"],
+  "meaning": "The graphics chip throws away dots that are hidden behind something nearer before it spends time working out their color.",
+  "definition": "Hardware depth testing before fragment shader execution, so occluded fragments are never shaded.",
+  "phrases": [
+    "graphics chip skips hidden dots before working out their color",
+    "why does cutting holes in leaves make drawing slower",
+    "avoid paying for surfaces that lie behind a nearer wall",
+    "does my pixel program still run for things that end up covered",
+    "writing my own depth value in a shader made everything slower, what got switched off",
+    "i drew the wall first, and the expensive statue behind it cost almost nothing",
+    "reject hidden pixels before pixel program",
+    "like a bouncer who turns people away before they pay for the coat check"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Vulkan Specification: Synchronization and Cache Control",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/synchronization.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems: Graphics Pipeline Performance",
+      "url": "https://developer.nvidia.com/gpugems/gpugems/part-v-performance-and-practicalities/chapter-28-graphics-pipeline-performance",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

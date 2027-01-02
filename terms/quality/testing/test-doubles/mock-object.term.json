@@ -1,0 +1,31 @@
+{
+  "term": "Mock object",
+  "aka": ["mock"],
+  "meaning": "A pretend helper that is told beforehand which calls to expect, and makes the check fail if the code does not call it exactly that way.",
+  "definition": "Test double preprogrammed with expected calls, which it verifies.",
+  "phrases": [
+    "check that my code really sends the mail, without sending one",
+    "a stand-in that complains when it is called with wrong values",
+    "make sure the payment service is called exactly once during checkout",
+    "test must fail if the invoice mail is requested twice or not at all",
+    "java test library that sounds like a cocktail, verify that save was called once",
+    "i tell the pretend mailer, you get one call with this address, otherwise complain",
+    "pretend helper expects exact calls",
+    "an extra with strict orders who storms off when the star says wrong lines"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Mock object",
+      "url": "https://en.wikipedia.org/wiki/Mock_object",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mocks Aren't Stubs",
+      "url": "https://martinfowler.com/articles/mocksArentStubs.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Cache hit rate",
+  "aka": ["cache hit ratio", "hit rate"],
+  "meaning": "The share of requests that could be answered from the quick store of saved copies instead of going to the slow original, such as 95 out of 100.",
+  "definition": "Fraction of cache lookups that are hits, the usual measure of cache effectiveness.",
+  "phrases": [
+    "how many requests are answered from fast memory instead of the database",
+    "measure whether storing copies is actually worth it",
+    "delivery network dashboard shows a percentage of requests it answered itself",
+    "boss asks if redis was worth the money, which number do i show",
+    "redis info shows keyspace_hits and keyspace_misses, what do i divide",
+    "out of a hundred lookups only forty found something in fast memory",
+    "percentage served without the database",
+    "how often the snack is already in my drawer and i need not walk to the shop"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Fastly: Shielding",
+      "url": "https://www.fastly.com/documentation/guides/concepts/shielding/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cache on Track (CoT): Decentralized Elastic Caches for Cloud Environments",
+      "url": "https://par.nsf.gov/servlets/purl/10297716",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cache hit ratio",
+      "url": "https://en.wikipedia.org/wiki/Cache_hit_ratio",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

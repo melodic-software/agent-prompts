@@ -1,0 +1,51 @@
+{
+  "term": "Procedural level generation",
+  "aka": ["random level generation"],
+  "meaning": "Every time you start again, the rooms, corridors and traps are in new places, because the game builds the stage itself from pieces and rules.",
+  "definition": "Algorithmic construction of playable levels from rules and prepared pieces.",
+  "phrases": [
+    "the dungeon has a different layout every time I die and restart",
+    "I want new rooms and corridors each run without designing every stage",
+    "I cannot learn the map by heart because it keeps changing",
+    "players know every corner after ten tries, the stage should be built anew each time",
+    "the binding of isaac has other rooms in every run",
+    "i died, pressed start, and the stairs were somewhere else",
+    "random rooms corridors new each run",
+    "a haunted house that moves its walls every night"
+  ],
+  "examples": [
+    {
+      "work": "Spelunky",
+      "kind": "game",
+      "year": 2008,
+      "how": "Builds new caves for every attempt, always with a way down."
+    },
+    {
+      "work": "Diablo",
+      "kind": "game",
+      "year": 1996,
+      "how": "Dungeon floors are arranged anew for each new game."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Constructive generation methods for dungeons and levels",
+      "url": "https://repository.tudelft.nl/file/File_e084f3c7-cedf-4fe5-93b7-8e1b20232fab",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Makes Game Capture So Much Work? — Derek Lieu Creative - Game Trailer Editor",
+      "url": "https://www.derek-lieu.com/blog/2023/4/30/what-makes-game-capture-so-much-work",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Constructive generation methods for dungeons and levels",
+      "url": "https://www.pcgbook.com/chapter03.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

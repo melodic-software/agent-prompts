@@ -1,0 +1,49 @@
+{
+  "term": "Single sign-on",
+  "aka": ["SSO"],
+  "meaning": "Logging in once and getting into many apps without typing passwords again.",
+  "definition": "Authentication scheme in which one login grants access to multiple independent applications.",
+  "phrases": [
+    "one login for all our company tools",
+    "employees have too many passwords",
+    "enterprise customers ask to use their work account",
+    "sign in once and jump between apps",
+    "the Okta dashboard of app tiles",
+    "add SAML or company login to my product",
+    "why does the other app not ask me to log in",
+    "one account opens everything"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "AWS Glossary - AWS Glossary",
+      "url": "https://docs.aws.amazon.com/glossary/latest/reference/glos-chap.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "NIST SP 800-63B",
+      "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Single Sign-On (SSO) | PagerDuty Docs",
+      "url": "https://docs.pagerduty.com/account-admin/sso",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Credential Management? | IBM",
+      "url": "https://www.ibm.com/topics/credential-management",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "QRLJacking",
+      "url": "https://owasp.org/www-community/attacks/Qrljacking",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "fit-content",
+  "aka": ["shrink-to-fit"],
+  "meaning": "A box is only as wide as what is inside it, but never wider than the room it has, instead of stretching the full row.",
+  "definition": "CSS sizing keyword that shrinks a box to its content, limited by the available space.",
+  "phrases": [
+    "make a button only as wide as its text",
+    "box hugs its label but still wraps when long",
+    "my heading background stretches across the whole page",
+    "css width that wraps around the words",
+    "container should not be full width",
+    "like hug contents in a design tool, but on web",
+    "shrink a div to what is inside it",
+    "center a block whose size depends on its text"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Box Alignment Module Level 3",
+      "url": "https://www.w3.org/TR/css-align-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS Box Sizing Module Level 4",
+      "url": "https://drafts.csswg.org/css-sizing-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Animate to height: auto, Chrome for Developers",
+      "url": "https://developer.chrome.com/docs/css-ui/animate-to-height-auto",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

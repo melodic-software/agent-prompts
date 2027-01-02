@@ -1,0 +1,44 @@
+{
+  "term": "Causal inference",
+  "aka": [],
+  "meaning": "The branch of statistics for finding out whether one thing really makes another happen, rather than the two just going together, even when no proper experiment was possible.",
+  "definition": "Estimation of the causal effect of a treatment on an outcome from experimental or observational data.",
+  "phrases": [
+    "Did our email really raise sales, or would they have risen anyway?",
+    "People who use this feature stay longer, but is that the reason?",
+    "Methods to prove what caused a change from existing data",
+    "boss wants to know whether the training helped, but only volunteers took it",
+    "ice cream sales and shark attacks rise together, how do scientists untangle such things",
+    "i draw arrows between things to show which one leads to which",
+    "what really causes what, from data",
+    "as a detective i ask who did it, not who stood nearby"
+  ],
+  "examples": [
+    {
+      "work": "The Book of Why",
+      "kind": "book",
+      "year": 2018,
+      "how": "Judea Pearl explains cause and effect to general readers"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Methodology, CausalML",
+      "url": "https://causalml.readthedocs.io/en/latest/methodology.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Causal AI-based Root Cause Identification: Research to Practice at Scale",
+      "url": "https://export.arxiv.org/pdf/2502.18240",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Causal inference",
+      "url": "https://en.wikipedia.org/wiki/Causal_inference",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Structural sharing",
+  "aka": [],
+  "meaning": "After a change, the new version of some data reuses all untouched parts of the old version, so both exist without a full copy.",
+  "definition": "Reuse of unchanged parts between versions of a persistent data structure instead of copying.",
+  "phrases": [
+    "keep every undo version without copying the whole document each time",
+    "changing one item should not copy the whole tree",
+    "unchanged parts should stay the same object so the screen skips them",
+    "copying my big game state every frame for a rewind button eats all the memory",
+    "how clojure makes changed vectors so cheaply",
+    "i replaced one entry, the old list is still there, yet memory hardly grew",
+    "immutable tree update keeps old nodes",
+    "new edition of the binder, but only one page was printed again"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Reading 8: Mutability & Immutability",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/08-immutability/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Covariance (computer science)",
+      "url": "https://en.wikipedia.org/wiki/Covariance_(computer_science)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

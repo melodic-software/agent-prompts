@@ -1,0 +1,31 @@
+{
+  "term": "Browser event loop",
+  "aka": ["Event loop", "HTML event loop"],
+  "meaning": "Why a page freezes while one script runs long: clicks, timers and screen updates all stand in one line, and only one is handled at a time.",
+  "definition": "Processing loop that runs tasks, performs microtask checkpoints and updates the rendering.",
+  "phrases": [
+    "why does my timer with zero delay not run immediately",
+    "buttons stop reacting while my script is calculating",
+    "in which order do promises, timers and clicks run",
+    "my progress bar jumps to full at the end instead of moving during the loop",
+    "that jsconf talk with animated boxes for the stack, timers and waiting callbacks",
+    "my log lines come out in another order than in my code",
+    "javascript one thing after another order",
+    "one cashier, many customers, is that how a website handles clicks and timers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "HTML Standard: Import maps",
+      "url": "https://html.spec.whatwg.org/multipage/webappapis.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Event loop",
+      "url": "https://en.wikipedia.org/wiki/Event_loop",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

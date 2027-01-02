@@ -1,0 +1,45 @@
+{
+  "term": "Visual landmark",
+  "aka": ["Landmark"],
+  "meaning": "A building, tree or mountain looks so different from everything around it that you remember it and use it to know where you are.",
+  "definition": "Distinctive, easily recognized object or place serving as a fixed reference for orientation.",
+  "phrases": [
+    "something memorable in each area so players know where they are",
+    "everything in my city looks the same and testers get lost",
+    "the giant tower you can see from almost everywhere in Half-Life 2",
+    "players say meet me at the thing, but my map has no such thing",
+    "golden tree in elden ring, wherever i am i see it and know the direction",
+    "as long as i see the crooked lighthouse i know how to get home",
+    "striking building to remember where",
+    "i drive a taxi, turn left at the big blue chimney, everybody knows it"
+  ],
+  "examples": [
+    {
+      "work": "Journey",
+      "kind": "game",
+      "year": 2012,
+      "how": "A mountain with a shining peak stands on the horizon."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Landmark",
+      "url": "https://en.wikipedia.org/wiki/Landmark",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Navigating the maze using Environmental Narratives",
+      "url": "https://gamedeveloper.com/design/navigating-the-maze-using-environmental-narratives",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wayfinding, The Level Design Book",
+      "url": "https://book.leveldesignbook.com/process/blockout/wayfinding",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Perceptual uniformity",
+  "aka": [],
+  "meaning": "equal steps in the numbers look like equal steps to the eye",
+  "definition": "Property of a color space or scale in which equal numeric steps appear equally different.",
+  "phrases": [
+    "gradient looks like it jumps in some places and stalls elsewhere",
+    "equal number steps do not look equally different",
+    "I want a heatmap that does not invent false edges",
+    "why does halfway grey not look halfway",
+    "even-looking palette steps from light to dark",
+    "viridis is praised for what quality",
+    "numbers match what eyes perceive, word for that",
+    "all colors at same lightness setting look different brightness"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Neutral Prompts, Non-Neutral People: Quantifying Gender and Skin-Tone Bias",
+      "url": "https://arxiv.org/pdf/2602.12133",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CIELUV",
+      "url": "https://en.wikipedia.org/wiki/CIELUV",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A perceptual color space for image processing",
+      "url": "https://bottosson.github.io/posts/oklab/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

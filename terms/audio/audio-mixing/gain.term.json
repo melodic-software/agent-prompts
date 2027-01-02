@@ -1,0 +1,43 @@
+{
+  "term": "Gain",
+  "aka": [],
+  "meaning": "How much a device boosts or reduces the sound passing through it, such as a quiet microphone that needs a strong lift at the input.",
+  "definition": "Ratio of output level to input level of a stage, usually expressed in decibels.",
+  "phrases": [
+    "knob that boosts a quiet microphone before recording",
+    "my voice records far too quietly even when I shout",
+    "difference between the input knob and the volume knob",
+    "my ribbon mic is so weak that i hear hiss when boosting",
+    "like the knob at the top of a guitar amp that gets crunchy",
+    "i turn the top knob and the input meter jumps higher",
+    "input boost amplification amount setting",
+    "child: the make it stronger knob before the sound goes in"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Adjust audio gain in Premiere | Premiere",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-audio-effects/adjust-volume-and-levels/adjust-gain-in-audio.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Live Audio Effect Reference (Ableton Reference Manual)",
+      "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "2 Analog Electronics",
+      "url": "https://www.tonmeister.ca/main/textbook/intro_to_sound_recordingch3.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Audio Gain Explained: Gain Staging & Input Gain Tips",
+      "url": "https://www.masteringbox.com/learn/audio-gain",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

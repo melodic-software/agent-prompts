@@ -1,0 +1,31 @@
+{
+  "term": "Transparency sorting",
+  "aka": ["translucency sorting"],
+  "meaning": "See-through things such as glass, smoke and water are put in order from far to near before drawing. Otherwise a rear pane suddenly appears in front.",
+  "definition": "Ordering transparent objects, usually back to front, so alpha blending composites correctly.",
+  "phrases": [
+    "glass pane behind another one suddenly appears in front",
+    "draw far smoke before near smoke so the colors mix correctly",
+    "water disappears when I look at it through a window in the game",
+    "which of my windows and smoke puffs has to go first, colors come out wrong",
+    "second life hair and lace keep jumping in front of each other",
+    "i walk to the other side of the fish tank and the bubbles vanish",
+    "draw far glass before near",
+    "lay the colored foils down from the back, or the front one hides the rest"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "3D rendering limitations",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/3d_rendering_limitations.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Temporal Super Resolution, Unreal Engine documentation",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/temporal-super-resolution-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

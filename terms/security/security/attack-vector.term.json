@@ -1,0 +1,43 @@
+{
+  "term": "Attack vector",
+  "aka": [],
+  "meaning": "The way in that an intruder uses: a booby-trapped email, a stolen password, an open connection and so on.",
+  "definition": "Path or method an attacker uses to gain access to or affect a system.",
+  "phrases": [
+    "How did the hackers get in, what do you call that?",
+    "list the ways someone could break into our app",
+    "Report says the route was a phishing email",
+    "what is the method of entry in a hack called",
+    "scoring asks whether it needs network or physical access",
+    "the door the attacker came through",
+    "malicious file upload as a way of getting in",
+    "beginner confuses it with all the exposed points"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Fonts Module Level 4 (W3C)",
+      "url": "https://www.w3.org/TR/css-fonts-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Computer Security Incident Handling Guide (NIST SP 800-61 Rev. 2)",
+      "url": "https://nvlpubs.nist.gov/nistpubs/specialpublications/nist.sp.800-61r2.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is Privilege Escalation? | IBM",
+      "url": "https://www.ibm.com/think/topics/privilege-escalation",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "When AI Remembers Too Much",
+      "url": "https://unit42.paloaltonetworks.com/indirect-prompt-injection-poisons-ai-longterm-memory/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Neo-Hookean model",
+  "aka": ["neo-Hookean elasticity", "neo-Hookean material"],
+  "meaning": "The simplest common formula for rubber or flesh that stretches a lot and springs back, and resists being squeezed flat to nothing.",
+  "definition": "Simplest hyperelasticity model for rubber-like solids, defined by very few material constants.",
+  "phrases": [
+    "simplest formula for rubber that stretches to twice its length",
+    "my squishy character turns inside out under strong squeezing",
+    "material setting for flesh that bulges instead of shrinking when pressed",
+    "which rubber recipe do i start with, i only have two stiffness values",
+    "pixar paper on character flesh that recovers even after being flattened",
+    "i pull the computer eraser to double, squash it, and it comes back",
+    "basic rubber formula two numbers",
+    "gummy bear math, the easiest kind, fat sideways when you press it"
+  ],
+  "examples": [
+    {
+      "work": "Abaqus",
+      "kind": "software",
+      "year": null,
+      "how": "Engineers can choose the model for rubber parts."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Physics-Based Simulation",
+      "url": "https://phys-sim-book.github.io/print.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Neo-Hookean solid",
+      "url": "https://en.wikipedia.org/wiki/Neo-Hookean_solid",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

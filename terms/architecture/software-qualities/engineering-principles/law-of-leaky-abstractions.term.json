@@ -1,0 +1,38 @@
+{
+  "term": "Law of leaky abstractions",
+  "aka": [],
+  "meaning": "A tool promises to hide the complicated stuff underneath, but sooner or later the hidden details break through, and I must understand them anyway.",
+  "definition": "Joel Spolsky's aphorism that all non-trivial abstractions leak, to some degree, the details they hide.",
+  "phrases": [
+    "why must I learn SQL although my library hides the database",
+    "network file acts like a local one until the connection drops",
+    "simple tool works until something goes wrong underneath",
+    "the framework was supposed to spare me the database, now i read query plans at midnight",
+    "joel spolsky essay about tcp pretending that the network is dependable",
+    "i only drag and drop boxes, but now the error talks about memory and sockets",
+    "hidden details seep through the layer",
+    "automatic car on ice, suddenly you need to know how gears and brakes work, in code"
+  ],
+  "examples": [
+    {
+      "work": "Joel on Software",
+      "kind": "website",
+      "year": null,
+      "how": "Joel Spolsky's essay there named the law"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Leaky abstraction",
+      "url": "https://en.wikipedia.org/wiki/Leaky_abstraction",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Law of Leaky Abstractions – Joel on Software",
+      "url": "https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

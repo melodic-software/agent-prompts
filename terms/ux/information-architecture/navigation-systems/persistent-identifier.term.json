@@ -1,0 +1,50 @@
+{
+  "term": "Persistent identifier",
+  "aka": ["PID"],
+  "meaning": "A permanent code for a document, person or dataset that keeps leading to the right thing, even after it is renamed or moved to another website.",
+  "definition": "Long-lasting unique reference to an object, resolving to its current location through maintained metadata.",
+  "phrases": [
+    "links in old papers are dead because the files moved elsewhere",
+    "give each document a code that never changes, even when it moves",
+    "that number starting with 10 at the end of a journal article reference",
+    "our reports move to a new server every few years and all references break",
+    "orcid gives a researcher one number for life, i need that for our datasets",
+    "the link in my old thesis still works although the library changed its whole website",
+    "permanent number for documents and data",
+    "like a social security number for a document, it keeps it wherever it lives"
+  ],
+  "examples": [
+    {
+      "work": "ISO 26324",
+      "kind": "standard",
+      "year": 2012,
+      "how": "Defines the digital object identifier system used for scholarly articles."
+    },
+    {
+      "work": "ORCID",
+      "kind": "website",
+      "year": null,
+      "how": "Each researcher gets one lasting number that survives changes of name and employer."
+    }
+  ],
+  "sources": [
+    {
+      "title": "What Is the Digital Thread? Connected Product Data",
+      "url": "https://unity.com/glossary/digital-thread",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Citation indexing and indexes (IEKO)",
+      "url": "https://www.isko.org/cyclo/citation.htm",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Persistent identifier",
+      "url": "https://en.wikipedia.org/wiki/Persistent_identifier",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

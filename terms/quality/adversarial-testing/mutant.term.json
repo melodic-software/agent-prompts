@@ -1,0 +1,37 @@
+{
+  "term": "Mutant",
+  "aka": [],
+  "meaning": "A copy of the code with a tiny bug planted on purpose, to see whether any test notices.",
+  "definition": "Program copy with one small deliberate change, used to check whether tests detect it.",
+  "phrases": [
+    "What is the altered copy of my code that tests should catch?",
+    "A tool flipped a plus to minus and reran tests; name that copy",
+    "How do I know my tests would notice a small bug?",
+    "The report says some were killed and some survived; what are they?",
+    "Planted bug versions used to grade a test suite",
+    "Deliberately broken variant of a function to check testing",
+    "the fake bug copy thing in test quality reports",
+    "I want to sneak small errors in and see what slips through"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Mutation Analysis - The Fuzzing Book",
+      "url": "https://www.fuzzingbook.org/html/MutationAnalysis.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Machine Learning Testing: Survey, Landscapes and Horizons",
+      "url": "https://arxiv.org/pdf/1906.10742",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mutation testing",
+      "url": "https://en.wikipedia.org/wiki/Mutation_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

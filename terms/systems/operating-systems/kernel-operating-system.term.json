@@ -1,0 +1,31 @@
+{
+  "term": "Kernel (operating system)",
+  "aka": ["kernel", "OS kernel"],
+  "meaning": "The innermost part of the system software, which alone may touch the hardware and decides which program gets what.",
+  "definition": "Core of an operating system that manages hardware, memory and processes.",
+  "phrases": [
+    "what exactly is Linux, if not the desktop I see",
+    "innermost part of Windows or Linux that controls the hardware",
+    "blue screen because a driver crashed the heart of the system",
+    "a driver bug takes down the whole machine and i wonder why",
+    "what linus torvalds started writing in 1991",
+    "a panic message with hex numbers fills the screen and everything stops",
+    "core controlling hardware and processes",
+    "the boss deep inside the computer that hands out memory"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Workqueue (Linux kernel documentation)",
+      "url": "https://docs.kernel.org/core-api/workqueue.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

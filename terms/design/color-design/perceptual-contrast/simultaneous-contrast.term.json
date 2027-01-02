@@ -1,0 +1,38 @@
+{
+  "term": "Simultaneous contrast",
+  "aka": ["simultaneous color contrast"],
+  "meaning": "The same color looks different depending on the color right beside or around it, for example a gray patch seems lighter on black than on white.",
+  "definition": "Perceptual effect in which adjacent colors alter each other's apparent lightness, hue or chroma.",
+  "phrases": [
+    "two identical gray squares look different on different backgrounds",
+    "my logo color looks wrong as soon as the background changes",
+    "optical illusion where both patches are really the same color",
+    "the sweater looked gray in the shop but greenish next to my red coat",
+    "josef albers' book where one brown square looks like two different browns",
+    "i move the same sticker onto black paper and it looks brighter",
+    "neighbor color changes how color looks",
+    "i fix teeth, they look whiter beside red lipstick than beside beige"
+  ],
+  "examples": [
+    {
+      "work": "Homage to the Square",
+      "kind": "artwork",
+      "year": 1950,
+      "how": "Nested squares change how each other's colors appear."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Simultaneous contrast",
+      "url": "https://en.wikipedia.org/wiki/Simultaneous_contrast",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OCIO, Display Transforms and Misconceptions",
+      "url": "https://chrisbrejon.com/articles/ocio-display-transforms-and-misconceptions/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

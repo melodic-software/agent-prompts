@@ -1,0 +1,31 @@
+{
+  "term": "Laplacian filter",
+  "aka": ["Laplacian operator"],
+  "meaning": "Each dot is compared with the average of its neighbors, so flat areas go blank and every sudden change lights up, whichever way the edge runs.",
+  "definition": "Second-derivative filter that responds to intensity changes in every direction, highlighting edges and detail.",
+  "phrases": [
+    "find edges in all directions in one pass instead of two",
+    "quick check whether a photo is blurry",
+    "outline shows up as double thin lines on both sides of an edge",
+    "throw out the unsharp shots from a folder of 3000, one number per photo",
+    "opencv focus check where you take the variance, variance of what",
+    "flat wall turned black and every border got a bright line, whatever its direction",
+    "kernel with minus four in middle",
+    "compare each kid with the four kids around him and see who sticks out, for dots"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Laplacian/Laplacian of Gaussian - HIPR2, University of Edinburgh",
+      "url": "https://homepages.inf.ed.ac.uk/rbf/HIPR2/log.htm",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Discrete Laplace operator",
+      "url": "https://en.wikipedia.org/wiki/Discrete_Laplace_operator",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

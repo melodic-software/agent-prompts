@@ -1,0 +1,31 @@
+{
+  "term": "Resource trader",
+  "aka": ["trader"],
+  "meaning": "In a diagram of a game's economy, the point where two owners swap different goods, so things change hands but nothing is created or used up.",
+  "definition": "Economy node that swaps resources between two owners, creating and destroying nothing.",
+  "phrases": [
+    "how do I draw two players swapping wood for gold in an economy diagram",
+    "diagram part that exchanges goods between two owners without destroying any",
+    "in Catan, cards change hands but the total stays the same",
+    "in my chart both sides should end up with something else, but the total must not change",
+    "the machinations symbol where gold goes one way and wood the other",
+    "two arrows cross in my drawing, sheep goes left, wheat goes right",
+    "swap point in economy diagram",
+    "i give eggs, you give milk, nothing gets lost, which sign do i draw for that?"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "How Video Game Economies are Designed",
+      "url": "https://gmtk.substack.com/p/how-video-game-economies-are-designed",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Book Excerpt: Game Economy Design: Metagame, Monetization and Live Operations",
+      "url": "https://gamedeveloper.com/design/book-excerpt-game-economy-design-metagame-monetization-and-live-operations",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "term": "Claim (identity)",
+  "aka": ["token claim"],
+  "meaning": "One fact inside a login token, such as the user's ID, email or role.",
+  "definition": "Statement about a subject, usually a name-value pair in a token or assertion.",
+  "phrases": [
+    "what are the fields inside a JWT called",
+    "add the user's role into the login token",
+    "sub, email, exp, what are these",
+    "facts the login provider asserts about a person",
+    "read department info from the token",
+    "custom data attached to the sign-in token",
+    "SAML or token attributes saying things about the user",
+    "the payload entries after decoding my token"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 7519: JSON Web Token (JWT)",
+      "url": "https://www.rfc-editor.org/rfc/rfc7519.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Critical vulnerabilities in JSON Web Token libraries",
+      "url": "https://auth0.com/blog/critical-vulnerabilities-in-json-web-token-libraries/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Secure applications and APIs by validating claims",
+      "url": "https://learn.microsoft.com/en-us/entra/identity-platform/claims-validation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "JWT attacks",
+      "url": "https://portswigger.net/web-security/jwt",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

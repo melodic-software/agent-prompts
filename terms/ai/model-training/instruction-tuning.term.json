@@ -1,0 +1,43 @@
+{
+  "term": "Instruction tuning",
+  "aka": ["Instruct tuning", "Instruction fine-tuning"],
+  "meaning": "Training a text predictor on many request-and-answer examples so that it does what you ask.",
+  "definition": "SFT on instruction and response pairs so that a model follows instructions.",
+  "phrases": [
+    "make a raw model follow commands",
+    "teach it to answer instead of continuing text",
+    "training on question and answer pairs for obedience",
+    "what makes the Instruct version different",
+    "turn a text completer into an assistant",
+    "dataset of tasks with ideal replies",
+    "it ignores what I tell it to do",
+    "lessons in doing what the user asks"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "SFT Trainer, Hugging Face TRL",
+      "url": "https://huggingface.co/docs/trl/sft_trainer",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "An Introduction to Vision-Language Modeling",
+      "url": "https://arxiv.org/html/2405.17247v1",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Playing Dialogue-Based Games with Large Language Models",
+      "url": "https://ai4lt.iar.kit.edu/334.php",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Fine-Tuning? | IBM",
+      "url": "https://www.ibm.com/think/topics/fine-tuning",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Unsaved changes",
+  "aka": ["Dirty state", "Dirty", "Unsaved state"],
+  "meaning": "You edited something but have not stored it yet; a dot or star shows this, and closing the window brings up a warning.",
+  "definition": "State of a document or form with edits that closing would lose.",
+  "phrases": [
+    "dot on the file tab after I typed something",
+    "warn people before they close and lose their edits",
+    "Word asks whether to keep my edits when I close it",
+    "i keep forgetting whether i already stored my last edits",
+    "notepad puts a star before the file name when i've typed something",
+    "i want to close it and it asks if i really want to throw my text away",
+    "edited not stored closing warning",
+    "cake batter mixed but not baked, leave the kitchen now and it's wasted"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Back/forward cache, web.dev",
+      "url": "https://web.dev/articles/bfcache",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Window: beforeunload event, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/beforeunload_event",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

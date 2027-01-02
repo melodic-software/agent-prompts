@@ -1,0 +1,56 @@
+{
+  "term": "Dynamic microphone",
+  "aka": ["moving-coil microphone", "dynamic mic"],
+  "meaning": "A sturdy stage device for picking up voices and loud drums needs no power, because sound moves a small coil of wire beside a magnet.",
+  "definition": "Microphone in which a diaphragm moves a coil within a magnetic field, generating the signal by induction.",
+  "phrases": [
+    "which tough mic do singers hold on stage at concerts",
+    "need something that survives drops and very loud guitar amps",
+    "broadcaster speaks close into a big mic that ignores the room",
+    "our drummer kills every mic, which sort can take a beating",
+    "the shure sm58 with the round metal grille, what type is that",
+    "i plug it in and it works at once, no button, and it is heavy",
+    "robust stage mic, no power needed",
+    "the van rolled over our mic and it still sings, which type survives that"
+  ],
+  "examples": [
+    {
+      "work": "Shure SM58",
+      "kind": "device",
+      "year": null,
+      "how": "A common handheld vocal microphone on concert stages."
+    },
+    {
+      "work": "Shure SM7B",
+      "kind": "device",
+      "year": null,
+      "how": "A broadcast microphone often seen in podcasts and radio studios."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Microphone technology - the essentials",
+      "url": "https://www.dpamicrophones.com/mic-university/technology/microphone-technology-the-essentials/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Microphone",
+      "url": "https://en.wikipedia.org/wiki/Microphone",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Phantom Power? When you need 48V",
+      "url": "https://www.masteringbox.com/learn/phantom-power-48v",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary | Teach Me Audio",
+      "url": "https://www.teachmeaudio.com/glossary",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Screen-space shadows",
+  "aka": ["Screen-space contact shadows"],
+  "meaning": "Small fine shadows under pebbles, grass or a nose, which the normal shadows miss, added by checking the finished picture's depth a short way toward the lamp.",
+  "definition": "Fine shadows ray marched toward each light through the depth buffer.",
+  "phrases": [
+    "small stones and grass look pasted on because they have no tiny shadows",
+    "add fine shadow detail using only the depth of the visible picture",
+    "thin dark line under objects vanishes when the blocker leaves the view",
+    "collars and buttons on my character have no shade because the sun's shadow picture is too coarse",
+    "fine twig and grass shadows in days gone",
+    "tiny dark slivers show up beneath each pebble when i turn it on",
+    "short fine shadows from depth picture",
+    "on my scale models every rivet has a little shadow, in the game they look glued on"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "3D lights and shadows - Godot documentation",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/lights_and_shadows.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Inside Bend: Screen Space Shadows",
+      "url": "https://www.bendstudio.com/blog/inside-bend-screen-space-shadows/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

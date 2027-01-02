@@ -1,0 +1,31 @@
+{
+  "term": "Sort indicator",
+  "aka": ["sort arrow", "sort icon"],
+  "meaning": "A small arrow beside a column's title tells you that the rows are arranged by this column, and whether they run up or down.",
+  "definition": "Column header icon showing the sorted column and sort direction.",
+  "phrases": [
+    "small triangle next to the column title, pointing up or down",
+    "show people which column the table is arranged by",
+    "clicked Date in my file list and a tiny arrow flipped",
+    "nobody sees why the list starts with zimmermann, it needs a sign at the heading",
+    "windows explorer puts a tiny hook over size or date when i click it",
+    "i click price, a little up sign shows, i click again and it flips",
+    "small arrow beside column heading",
+    "the up and down arrow over the elevator door, but on top of a list"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "QHeaderView Class, Qt Documentation",
+      "url": "https://doc.qt.io/qt-6/qheaderview.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Table, Ant Design",
+      "url": "https://ant.design/components/table/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

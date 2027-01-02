@@ -1,0 +1,38 @@
+{
+  "term": "ISRC",
+  "aka": ["International Standard Recording Code", "ISRC code"],
+  "meaning": "The unique twelve-character ID that each released song recording carries, so that plays can be counted and the right people get paid.",
+  "definition": "ISO standard identifier for an individual sound recording or music video recording.",
+  "phrases": [
+    "ID number for my song so streams are counted and paid",
+    "music distributor asks for a code for every track on my album",
+    "how do radio stations know which version of a song they played",
+    "my remix and the original got their plays mixed up, what keeps recordings apart",
+    "distrokid filled in a code starting with qz for my single",
+    "letters and numbers next to each track in the upload form, no idea what to type",
+    "track id for royalties",
+    "librarian asks, books have an isbn, what do single songs have"
+  ],
+  "examples": [
+    {
+      "work": "ISO 3901",
+      "kind": "standard",
+      "year": 1986,
+      "how": "The international standard that defines the code."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ISRC",
+      "url": "https://isrc.ifpi.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "International Standard Recording Code",
+      "url": "https://en.wikipedia.org/wiki/International_Standard_Recording_Code",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

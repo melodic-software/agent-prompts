@@ -1,0 +1,31 @@
+{
+  "term": "Card marking",
+  "aka": [],
+  "meaning": "Whenever a program changes a link inside a long-lived object, it flags that small stretch of memory, so the next quick cleanup checks only flagged stretches.",
+  "definition": "Write barrier method that dirties a card table entry, limiting later scanning to dirty cards.",
+  "phrases": [
+    "avoid searching all old objects just to clean up the new ones",
+    "note roughly where an old object started pointing to a new one",
+    "why does storing a reference in Java cost an extra write",
+    "an old list suddenly holds a brand new item, how does the quick cleanup notice",
+    "in .net, setting an object field quietly also marks that stretch of the heap",
+    "i assign a field and one extra instruction writes a zero somewhere else",
+    "write barrier flags dirty heap region",
+    "like putting a sticky note on a shelf i touched, so the cleaner looks there"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "A Unified Theory of Garbage Collection",
+      "url": "https://web.eecs.umich.edu/~weimerw/2008-415/reading/bacon-garbage.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memory Management Reference: Glossary C",
+      "url": "https://www.memorymanagement.org/glossary/c.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

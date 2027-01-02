@@ -1,0 +1,31 @@
+{
+  "term": "Inlining",
+  "aka": ["Function inlining", "Inline expansion"],
+  "meaning": "Instead of jumping away to a small helper function and back, the build tool pastes a copy of the helper's body right where it was called.",
+  "definition": "Optimization replacing a function call with a copy of the callee's body.",
+  "phrases": [
+    "my small helper function is missing from the finished program",
+    "get rid of the cost of calling a tiny function millions of times",
+    "debugger jumps strangely because a called function has no call of its own",
+    "i split my code into many tiny functions, does that make it slow",
+    "kotlin's foreach costs nothing extra because its body is copied into my code",
+    "there is no call in the assembly, the helper's lines just sit there in the middle",
+    "copy function body into caller",
+    "the recipe doesn't say 'see page 40', it repeats the sauce steps right there"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "LLVM's Analysis and Transform Passes",
+      "url": "https://llvm.org/docs/Passes.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Inline expansion",
+      "url": "https://en.wikipedia.org/wiki/Inline_expansion",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

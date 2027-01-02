@@ -1,0 +1,37 @@
+{
+  "term": "Contention",
+  "aka": ["resource contention"],
+  "meaning": "Several parts of a program want the same thing at the same moment, so they queue for it and get in each other's way.",
+  "definition": "Conflict among concurrent users of a shared resource that cannot serve them all at once.",
+  "phrases": [
+    "threads spend most of their time waiting for the same lock",
+    "stop many jobs from fighting over one disk",
+    "ticket shop crawls when everybody updates the same row in the database",
+    "twenty threads, one shared list, and adding threads only makes the line longer",
+    "python threads all grabbing for the one global lock",
+    "threads are drawn in red, all blocked, all waiting for the same thing",
+    "many threads fighting one shared resource",
+    "one bathroom, five kids, school starts at eight, but the kids are programs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Practical lock-freedom (Technical Report UCAM-CL-TR-579)",
+      "url": "https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-579.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Resource contention",
+      "url": "https://en.wikipedia.org/wiki/Resource_contention",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to Quantify Scalability",
+      "url": "https://www.perfdynamics.com/Manifesto/USLscalability.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

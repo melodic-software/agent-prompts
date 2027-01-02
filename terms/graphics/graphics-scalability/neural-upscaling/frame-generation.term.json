@@ -1,0 +1,38 @@
+{
+  "term": "Frame generation",
+  "aka": ["FG"],
+  "meaning": "Software inserts extra, artificially made pictures between the ones the game draws, so motion looks smoother although the game calculates no more.",
+  "definition": "Synthesis of intermediate frames between rendered ones for smoother motion.",
+  "phrases": [
+    "graphics card invents pictures in between to make the game smoother",
+    "double my images per second without a new graphics card",
+    "Cyberpunk 2077 option that adds AI pictures between real ones",
+    "my monitor can do 144 but the game only manages 70, fill the gaps somehow",
+    "Hogwarts Legacy option for rtx 40 cards that slips an invented picture in between",
+    "i switch it on and the number doubles, but the mouse feels just like before",
+    "ai in-between pictures doubled fps",
+    "like the television setting that makes films look like soap operas, but for games"
+  ],
+  "examples": [
+    {
+      "work": "Cyberpunk 2077",
+      "kind": "game",
+      "year": 2020,
+      "how": "Later updates of the PC version added this option."
+    }
+  ],
+  "sources": [
+    {
+      "title": "AMD GPUOpen Developer Portal - AMD GPUOpen",
+      "url": "https://gpuopen.com/?p=56763",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Frame generation",
+      "url": "https://en.wikipedia.org/wiki/Frame_generation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

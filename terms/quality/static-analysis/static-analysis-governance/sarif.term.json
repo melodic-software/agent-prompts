@@ -1,0 +1,31 @@
+{
+  "term": "SARIF",
+  "aka": ["Static Analysis Results Interchange Format"],
+  "meaning": "A shared file layout in which different code checkers write down the problems they found, so that other programs can read and show them all alike.",
+  "definition": "OASIS standard JSON format for exchanging the results of static analysis tools.",
+  "phrases": [
+    "every code scanner has its own report layout, is there a common one",
+    "want results from three code checkers in one list",
+    "JSON file to upload scanner findings to GitHub",
+    "our three scanners each spit out their own xml and my dashboard can't read any of it",
+    "file that codeql spits out and github shows in the security tab",
+    "opened a huge json with runs, results and ruleId in it, what is this",
+    "standard file for scanner results",
+    "the sheriff file that the code scanner exports, or seraph, something like that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Static Analysis Results Interchange Format (SARIF) Version 2.1.0, OASIS",
+      "url": "https://docs.oasis-open.org/sarif/sarif/v2.1.0/sarif-v2.1.0.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Source Code Analysis Tools, OWASP",
+      "url": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

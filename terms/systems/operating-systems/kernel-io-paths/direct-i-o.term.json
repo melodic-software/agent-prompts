@@ -1,0 +1,31 @@
+{
+  "term": "Direct I/O",
+  "aka": ["O_DIRECT", "Unbuffered I/O"],
+  "meaning": "A program reads and writes the disk straight from its own memory, skipping the copy that the system normally keeps of recently used files.",
+  "definition": "File I/O that bypasses the page cache, transferring data between storage device and the program's buffer.",
+  "phrases": [
+    "my database keeps data in memory twice, once in the system",
+    "read from disk without the system keeping its own copy",
+    "disk speed test shows impossible numbers because files come from memory",
+    "copying huge backups pushes everything else out of the file memory, how to bypass that",
+    "mysql innodb setting that stops linux from holding the data files a second time",
+    "my reads fail with invalid argument unless the buffer is aligned to 512 bytes",
+    "bypass page cache file access",
+    "farmer sells straight from the field to the buyer, no warehouse in between, for disk data"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "open(2), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man2/open.2.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

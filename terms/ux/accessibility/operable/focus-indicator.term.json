@@ -1,0 +1,37 @@
+{
+  "term": "Focus indicator",
+  "aka": ["Focus ring", "Visible focus indicator"],
+  "meaning": "The outline or highlight that shows which button, link or box will react if you press a key now.",
+  "definition": "Visible mark, often an outline, showing which element has keyboard focus.",
+  "phrases": [
+    "blue outline around a button when I press Tab",
+    "show people which item the keyboard is on",
+    "lost track of which tile is selected with my TV remote",
+    "our designer removed the ugly outline and now people without a mouse are lost",
+    "netflix on tv puts a white frame around the film i might pick",
+    "i press tab and a dotted frame hops from link to link",
+    "highlight shows where keyboard is",
+    "\"you are here\" dot on the hiking map, but for pressing tab"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Understanding Success Criterion 2.4.7: Focus Visible (W3C)",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": ":focus-visible (MDN Web Docs)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/:focus-visible",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Keyboard Accessibility - WebAIM",
+      "url": "https://webaim.org/techniques/keyboard/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Fake door test",
+  "aka": ["painted door test", "fake door testing"],
+  "meaning": "A button for something that does not exist yet is put in the real product to count who clicks; those who do read 'coming soon'.",
+  "definition": "Demand experiment offering an unbuilt feature inside a product and measuring how many users try it.",
+  "phrases": [
+    "clicked a new button and it just said coming soon",
+    "find out if people want a feature before we build it",
+    "app menu item that leads nowhere, only to count clicks",
+    "is dark mode worth the work? i want to count how many would press it first",
+    "like the tunnel that wile e. coyote paints on a rock, but to count who tries it",
+    "i press 'export' and a note says thanks for your interest, this isn't ready yet",
+    "button without feature, counting clicks",
+    "a shop puts an empty box on the shelf to see how many people pick it up"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Fake Door Test: Measure Real Demand Before You Build | The Real Startup Book",
+      "url": "https://kromatic.com/real-startup-book/2-evaluative-market-experiments/value-proposition-test/fake-door-smoke-test/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "# Painted Door Tests: Everything You Need to Know",
+      "url": "https://amplitude.com/explore/experiment/painted-door-testing.md",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Illustration by",
+      "url": "https://alistapart.com/article/discovery-on-a-budget-part-ii/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

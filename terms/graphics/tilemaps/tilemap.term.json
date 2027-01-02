@@ -1,0 +1,31 @@
+{
+  "term": "Tilemap",
+  "aka": [],
+  "meaning": "A level or background built on a grid, each square showing one of a small set of reusable pictures.",
+  "definition": "Grid whose cells each reference a tile, forming a level or background.",
+  "phrases": [
+    "build a level out of repeating square blocks",
+    "how old games made big worlds from little pictures",
+    "grid where every square is grass, wall or water",
+    "paint a 2D map with reusable squares",
+    "store my platformer level as numbers in a grid",
+    "background of a retro game made of blocks",
+    "level editor where I stamp squares onto a grid",
+    "2D world layout like a mosaic of small images"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Tilemap2D Module | Package Manager UI website",
+      "url": "https://docs.unity3d.com/Packages/com.unity.tiny@0.13/manual/module-tilemap2d.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tiles and tilemaps overview - Game development | MDN",
+      "url": "https://developer.mozilla.org/docs/Games/Techniques/Tilemaps",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

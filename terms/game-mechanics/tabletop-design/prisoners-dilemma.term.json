@@ -1,0 +1,45 @@
+{
+  "term": "Prisoner's dilemma",
+  "aka": [],
+  "meaning": "Two people secretly choose to help or cheat each other: cheating always pays more for yourself, yet if both cheat, both do worse.",
+  "definition": "Game theory dilemma where defecting pays each side, yet mutual cooperation beats mutual defection.",
+  "phrases": [
+    "both would be better off being honest, but each has a reason to cheat",
+    "game show where two people choose to split or steal the money",
+    "I want players to be tempted to betray each other",
+    "neither of us trusts the other, so we both do the thing that hurts us both",
+    "police offer two arrested friends the same deal in separate rooms, who talks first",
+    "we both turned our card over, both had picked the mean one, both got nearly nothing",
+    "both cheat both lose game theory",
+    "if we share we both get candy, but if only i grab, i get more"
+  ],
+  "examples": [
+    {
+      "work": "Zero Escape: Virtue's Last Reward",
+      "kind": "game",
+      "year": 2012,
+      "how": "Characters repeatedly vote to ally with or betray each other."
+    },
+    {
+      "work": "Golden Balls",
+      "kind": "show",
+      "year": 2007,
+      "how": "Two finalists secretly choose to split or steal the prize money."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Prisoner's dilemma",
+      "url": "https://en.wikipedia.org/wiki/Prisoner's_dilemma",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Prisoner's Dilemma",
+      "url": "https://plato.stanford.edu/entries/prisoner-dilemma/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

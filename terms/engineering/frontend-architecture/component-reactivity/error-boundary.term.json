@@ -1,0 +1,56 @@
+{
+  "term": "Error boundary",
+  "aka": [],
+  "meaning": "When one part of an app's screen crashes, only that part is replaced by a friendly message, while everything around it keeps working.",
+  "definition": "Component that catches rendering errors in its descendants and displays fallback UI instead.",
+  "phrases": [
+    "one broken widget turns my whole app into a blank white page",
+    "show a fallback message when just one panel crashes",
+    "the chat box failed but the rest of the page should survive",
+    "one bad comment from the database takes down the entire react page",
+    "facebook messenger keeps sidebar, chat and message box apart so one can crash alone",
+    "where the weather box was it now says something went wrong, the rest is fine",
+    "catch crash in one react part",
+    "fuse box, only the kitchen goes dark and not the entire house, in my app"
+  ],
+  "examples": [
+    {
+      "work": "React",
+      "kind": "software",
+      "year": null,
+      "how": "Lets a class component catch rendering errors from its children."
+    }
+  ],
+  "sources": [
+    {
+      "title": "React: Error Boundaries",
+      "url": "https://legacy.reactjs.org/docs/error-boundaries.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Documentation for automated readers",
+      "url": "https://grafana.com/docs/grafana-cloud/observe-and-act/monitor-applications/frontend-observability/instrument/faro-react/error-boundary/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Web Application Error Monitoring",
+      "url": "https://developers.sitecore.com/learn/accelerate/xm-cloud/implementation/developer-experience/web-application-error-handling",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Vercel Logo",
+      "url": "https://vercel.com/academy/nextjs-foundations/errors-and-not-found",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Building an Error Handling Layer in React",
+      "url": "https://semaphore.io/?p=20844",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

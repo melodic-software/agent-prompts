@@ -1,0 +1,50 @@
+{
+  "term": "Stream processing",
+  "aka": ["Event stream processing", "Data stream processing"],
+  "meaning": "Data is handled continuously, as soon as each piece arrives, and results stay up to date, instead of waiting for a nightly run over everything.",
+  "definition": "Continuous computation over unbounded data as it arrives, record by record or in micro-batches.",
+  "phrases": [
+    "get results as the data comes in, not the next morning",
+    "react within seconds to sensor readings that never stop arriving",
+    "keep live totals of orders during a big sale",
+    "our report runs at night, but the shop manager needs to know now what is selling out",
+    "the uber car keeps moving on the map while i wait, how is such data handled",
+    "the numbers keep changing on their own while new orders come in",
+    "handle endless data right on arrival",
+    "wash each plate as it comes instead of letting the dishes pile up until evening"
+  ],
+  "examples": [
+    {
+      "work": "Apache Flink",
+      "kind": "software",
+      "year": null,
+      "how": "Runs computations continuously over incoming events."
+    },
+    {
+      "work": "Kafka Streams",
+      "kind": "software",
+      "year": null,
+      "how": "A library for applications that process Kafka records continuously."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kafka Streams Concepts (Confluent)",
+      "url": "https://docs.confluent.io/platform/current/streams/concepts.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Lightweight Asynchronous Snapshots for Distributed Dataflows",
+      "url": "https://arxiv.org/abs/1506.08603",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Stream processing",
+      "url": "https://en.wikipedia.org/wiki/Stream_processing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

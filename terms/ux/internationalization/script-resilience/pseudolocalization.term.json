@@ -1,0 +1,38 @@
+{
+  "term": "Pseudolocalization",
+  "aka": ["pseudolocale testing", "pseudotranslation"],
+  "meaning": "Before any real translation, all English text is swapped for a longer, accented, still readable version to see what breaks: [Šééţţîñĝš one two].",
+  "definition": "Test method replacing source text with longer, accented, readable text to expose localization defects before translation.",
+  "phrases": [
+    "test whether our app survives translation before paying translators",
+    "why does this test build show Šåvé çhåñĝéš with brackets around it",
+    "find buttons that will cut off longer German words early",
+    "find forgotten english words in our screens before the translators even start",
+    "microsoft tried out windows with fake accented english before translating it",
+    "all buttons read like [Ļöğîñ one] and are a third longer than usual",
+    "fake longer accented english test",
+    "dress rehearsal for the foreign versions, with clown letters instead of real words"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft Windows",
+      "kind": "software",
+      "year": null,
+      "how": "Microsoft tested Windows with disguised text before translating it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pseudolocalization (Microsoft Learn)",
+      "url": "https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pseudolocalization",
+      "url": "https://en.wikipedia.org/wiki/Pseudolocalization",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

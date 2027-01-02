@@ -1,0 +1,31 @@
+{
+  "term": "Tick mark",
+  "aka": ["tick", "axis tick"],
+  "meaning": "The short little strokes along the edge of a graph, like those on a ruler, that show where each number sits.",
+  "definition": "Short line on a chart axis marking a value's position.",
+  "phrases": [
+    "small dashes along the side of a graph next to the numbers",
+    "how do I get fewer little lines and numbers on my axis",
+    "strokes on a ruler between the centimeters, but on a chart",
+    "my axis has a number at every 1, i'd like a little notch only every 10",
+    "little notches on my fever thermometer beside the degrees, same thing on a graph",
+    "tiny lines stick out of the axis and under each is a number",
+    "small notches on the axis",
+    "minute strokes around a clock face, but along the edge of a diagram"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "d3-axis - D3",
+      "url": "https://d3js.org/d3-axis",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Axis ticks - Matplotlib",
+      "url": "https://matplotlib.org/stable/users/explain/axes/axes_ticks.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

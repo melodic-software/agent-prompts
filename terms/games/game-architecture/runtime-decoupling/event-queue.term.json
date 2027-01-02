@@ -1,0 +1,31 @@
+{
+  "term": "Event queue",
+  "aka": [],
+  "meaning": "Things that happen are put in a waiting line and dealt with later, one after another in order, instead of interrupting what is running now.",
+  "definition": "First-in, first-out buffer of events, decoupling when they are sent from when they are processed.",
+  "phrases": [
+    "twenty sounds triggered at once make the game hitch",
+    "want to note what happened now and handle it next frame",
+    "key presses get lost when the program is busy",
+    "achievement popups overlap when three come at the same moment, should show one after another",
+    "when windows hangs, all my clicks happen afterwards in a row, where were they kept",
+    "i write down what happened in a list and work through it from the top later",
+    "store happenings in order, handle later",
+    "take a number at the bakery, but for things that happen in my game"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "UML state machine",
+      "url": "https://en.wikipedia.org/wiki/UML_state_machine",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Event Queue, Game Programming Patterns",
+      "url": "https://gameprogrammingpatterns.com/event-queue.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

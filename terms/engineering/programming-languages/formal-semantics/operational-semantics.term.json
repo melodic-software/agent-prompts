@@ -1,0 +1,31 @@
+{
+  "term": "Operational semantics",
+  "aka": [],
+  "meaning": "Explain exactly what a programming language means by giving precise rules for how each piece of code runs, as if on an imaginary machine.",
+  "definition": "Formal semantics that defines meaning through rules describing how programs execute.",
+  "phrases": [
+    "the manual is vague about what this code does when it runs",
+    "write exact rules for how my small language executes",
+    "inference rules with an arrow from one program state to the next",
+    "two interpreters for my language disagree, i need a written rulebook of what each line does",
+    "the webassembly spec with its little arrow rules for every instruction",
+    "the book has x := 5 with a memory s, then an arrow, then a changed s",
+    "formal rules for running each statement",
+    "a board game rulebook says what happens on each turn, is there that for code"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Smallstep - Software Foundations",
+      "url": "https://softwarefoundations.cis.upenn.edu/plf-current/Smallstep.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Operational semantics",
+      "url": "https://en.wikipedia.org/wiki/Operational_semantics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

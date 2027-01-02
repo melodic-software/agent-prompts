@@ -1,0 +1,38 @@
+{
+  "term": "Deconvolution sharpening",
+  "aka": ["Deconvolution"],
+  "meaning": "Making a blurry photo crisper by working out how the lens or motion smeared each point, then calculating that smear backwards.",
+  "definition": "Image sharpening that reverses a known or estimated point spread function.",
+  "phrases": [
+    "undo lens blur instead of just boosting the edges",
+    "recover detail from a slightly out of focus or shaken photo",
+    "how were the first blurry Hubble pictures improved by computer",
+    "my telescope pictures of jupiter are mushy, can math take the blur back out",
+    "photoshop once had a shake reduction filter, what method is behind that",
+    "every star is a smudge of the same shape and the program shrinks them back to dots",
+    "reverse known blur in photo",
+    "tv detective shouts enhance, but the real version that works out how the lens smeared it"
+  ],
+  "examples": [
+    {
+      "work": "Hubble Space Telescope",
+      "kind": "device",
+      "year": null,
+      "how": "Early images, blurred by a flawed mirror, were improved by deconvolution."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RawPedia - Sharpening",
+      "url": "https://rawpedia.pixls.us/sharpening/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deconvolution",
+      "url": "https://en.wikipedia.org/wiki/Deconvolution",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

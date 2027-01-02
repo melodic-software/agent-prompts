@@ -1,0 +1,31 @@
+{
+  "term": "PersistentVolume",
+  "aka": ["PV"],
+  "meaning": "A piece of disk in the cluster that keeps your data even after the program using it is gone.",
+  "definition": "Cluster storage resource whose lifetime is independent of any pod that uses it.",
+  "phrases": [
+    "my database loses data when the container restarts",
+    "disk that survives when the pod dies",
+    "how do containers keep files for good",
+    "storage an administrator offers to the cluster",
+    "attach a lasting drive to my app",
+    "saved files vanish after redeploy in the cluster",
+    "what backs a storage claim",
+    "permanent volume thing for containers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary | Kubernetes",
+      "url": "https://kubernetes.io/docs/reference/glossary/?all=true",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "About Cloud Storage FUSE CSI driver for GKE | Google Kubernetes Engine (GKE) | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/kubernetes-engine/docs/concepts/cloud-storage-fuse-csi-driver",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

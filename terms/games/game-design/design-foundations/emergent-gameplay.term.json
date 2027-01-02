@@ -1,0 +1,62 @@
+{
+  "term": "Emergent gameplay",
+  "aka": ["Emergence", "emergent play"],
+  "meaning": "Simple rules combine, and players do clever or funny things that nobody on the team planned or wrote into the game.",
+  "definition": "Unscripted play arising from interactions among simple game mechanics and objects.",
+  "phrases": [
+    "I solved it in a way the makers never thought of",
+    "let situations arise by themselves instead of scripting them",
+    "setting grass on fire in Zelda to fly over the enemy camp",
+    "i do not want to script every surprise, players should cause them themselves",
+    "skyrim, putting a bucket on the shopkeeper's head to rob him",
+    "i stacked boxes, a goat kicked one and the castle blew up, nobody wrote that",
+    "unplanned player tricks from simple rules",
+    "ants, each does something simple and suddenly there is a bridge"
+  ],
+  "examples": [
+    {
+      "work": "The Legend of Zelda: Breath of the Wild",
+      "kind": "game",
+      "year": 2017,
+      "how": "Fire, wind, metal and weather combine into unplanned solutions."
+    },
+    {
+      "work": "Minecraft",
+      "kind": "game",
+      "year": 2009,
+      "how": "Players built calculators and computers from simple redstone parts."
+    },
+    {
+      "work": "Dwarf Fortress",
+      "kind": "game",
+      "year": 2006,
+      "how": "Many simulated details collide into unexpected disasters."
+    },
+    {
+      "work": "Deus Ex",
+      "kind": "game",
+      "year": 2000,
+      "how": "Players climbed walls by sticking mines to them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Integrating Emergence and Progression",
+      "url": "https://dl.digra.org/index.php/dl/article/download/593/593",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Emergent gameplay",
+      "url": "https://en.wikipedia.org/wiki/Emergent_gameplay",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Emergent Mechanic Design for Video Games with Procedural Content",
+      "url": "https://www.gamedeveloper.com/design/emergent-mechanic-design-for-video-games-with-procedural-content",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

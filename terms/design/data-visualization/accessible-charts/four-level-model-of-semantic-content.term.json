@@ -1,0 +1,31 @@
+{
+  "term": "Four-level model of semantic content",
+  "aka": ["four levels of semantic content"],
+  "meaning": "A guide for describing a graph in words for blind readers, in stages: how it is built, its key numbers, its overall patterns, and what it means in the world.",
+  "definition": "Model classifying chart descriptions into construction, statistics, perceptual trends and domain context.",
+  "phrases": [
+    "what should the text for a graph tell a blind reader",
+    "describe a graph in words, from its axes up to its meaning",
+    "my image description lists numbers but never says what the graph shows",
+    "chart text for blind people, what do i write first and what last",
+    "MIT study that asked blind and sighted people which sentences about a chart help them",
+    "first i say it's a bar chart, then the highest number, then the trend, then why",
+    "steps for describing charts aloud",
+    "telling a graph on the radio, from plain facts up to the big story"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Accessible Visualization via Natural Language Descriptions: A Four-Level Model of Semantic Content",
+      "url": "https://arxiv.org/abs/2110.04406",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rich Screen Reader Experiences for Accessible Data Visualization - MIT Visualization Group",
+      "url": "https://vis.csail.mit.edu/pubs/rich-screen-reader-vis-experiences/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

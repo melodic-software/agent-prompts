@@ -1,0 +1,43 @@
+{
+  "term": "BMP",
+  "aka": ["Windows bitmap", "bitmap image file"],
+  "meaning": "An old, simple picture file from PC paint programs that stores every dot directly, so it gets very large.",
+  "definition": "Microsoft Windows raster image file format, usually uncompressed.",
+  "phrases": [
+    "old Windows picture file that is huge",
+    "Paint saved my drawing as a very big file",
+    "simple picture file without compression that is easy to read in code",
+    "my game loader only needs a picture format with no compression maths",
+    "the default save type in paint on windows 95",
+    "i saved a tiny drawing and the file came out several megabytes",
+    "old uncompressed windows picture file",
+    "the file ending that sounds like a car brand but is for drawings"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Texture settings - TexturePacker",
+      "url": "https://www.codeandweb.com/texturepacker/documentation/texture-settings",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary - Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/glossary/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Importing images — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/importing_images.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

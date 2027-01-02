@@ -1,0 +1,31 @@
+{
+  "term": "Design for manufacturability",
+  "aka": ["DFM", "design for manufacturing"],
+  "meaning": "Shaping a product from the start so that the factory can make it easily and cheaply, with fewer parts, simpler shapes and fewer steps.",
+  "definition": "Engineering practice of designing a product to make its manufacture easier and cheaper.",
+  "phrases": [
+    "factory says my product shape is too hard and expensive to make",
+    "change my plastic case so it comes out of the mold easily",
+    "prototype works, but each copy takes an hour to build",
+    "my gadget has 30 screws and the plant wants double the price",
+    "ikea shelves are a few flat boards, planned so that production stays cheap",
+    "i removed a curve and suddenly the part costs half as much to produce",
+    "easy to build, fewer parts",
+    "cute cookie shape but it breaks in the cutter every time, so change the shape"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "2025 Fall G8 SD2 Design Doc",
+      "url": "https://creol.ucf.edu/wp-content/uploads/sites/2/2025/12/2025_Fall_G8_SD2_Design_Doc.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design for manufacturability",
+      "url": "https://en.wikipedia.org/wiki/Design_for_manufacturability",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "lock-free programming",
+  "aka": [],
+  "meaning": "Writing code in which several parts of a program change shared data safely without ever making each other wait for a key, using small all-or-nothing updates instead.",
+  "definition": "Programming with atomic operations instead of locks so that a stalled thread cannot block system-wide progress.",
+  "phrases": [
+    "share data between threads without ever using a mutex",
+    "audio callback must never wait, how do I pass it data",
+    "write code where a paused thread cannot hold up the others",
+    "i want to learn to write shared lists that never make anyone wait",
+    "herb sutter's talk about juggling razor blades, what was it about",
+    "i threw out all my mutexes and now do everything with retry loops and atomics",
+    "no mutex shared structure coding",
+    "a roundabout instead of a traffic light, everyone keeps rolling, for program threads"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "C++ Core Guidelines",
+      "url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Practical lock-freedom (Technical Report UCAM-CL-TR-579)",
+      "url": "https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-579.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "An Introduction to Lock-Free Programming - Preshing on Programming",
+      "url": "https://preshing.com/20120612/an-introduction-to-lock-free-programming/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

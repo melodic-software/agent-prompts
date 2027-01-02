@@ -1,0 +1,31 @@
+{
+  "term": "Border color",
+  "aka": [],
+  "meaning": "The shade of the thin line around a box, card or text field, which separates it from the page or turns red when something is wrong.",
+  "definition": "Color of the line framing an element such as a card, table cell or input.",
+  "phrases": [
+    "thin line around my cards is too dark and looks heavy",
+    "how do I change the outline shade of a text box",
+    "form field whose outline turned red after I typed something wrong",
+    "my input boxes are invisible on the white page, what shade for their edges",
+    "excel puts a green frame around the cell i clicked, i want it red",
+    "there is a gray line around the picture and i want it blue",
+    "change box edge line shade",
+    "i frame pictures, which tone for the thin frame around photo tiles on a site"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Tables, Bootstrap",
+      "url": "https://getbootstrap.com/docs/5.3/content/tables/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "border-color",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/border-color",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

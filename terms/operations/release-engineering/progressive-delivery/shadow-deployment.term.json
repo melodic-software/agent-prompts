@@ -1,0 +1,37 @@
+{
+  "term": "Shadow deployment",
+  "aka": ["Traffic shadowing", "traffic mirroring"],
+  "meaning": "The new version gets a copy of what real users send, but its answers are thrown away, so users only ever see the old one.",
+  "definition": "Deployment that receives mirrored production traffic; its responses are recorded or discarded, never served.",
+  "phrases": [
+    "try the new version on real visitors without them noticing",
+    "copy live requests to a second system and ignore its answers",
+    "new model should see real questions but not answer customers yet",
+    "want to know if the rewritten service answers right, but no customer may get its answers",
+    "tesla let its new driving software decide silently in the background while people drove",
+    "every request goes to both, but only the old one's reply is sent back",
+    "copy live traffic, discard responses",
+    "the trainee writes his own diagnosis in secret, and the patient only hears the old doctor's"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Mirroring",
+      "url": "https://istio.io/latest/docs/tasks/traffic-management/mirroring/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Shadow Testing - Engineering Fundamentals Playbook",
+      "url": "https://microsoft.github.io/code-with-engineering-playbook/automated-testing/shadow-testing/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Kubernetes Deployment Strategies In 2026 | Octopus",
+      "url": "https://octopus.com/devops/kubernetes-deployments/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Mixed-initiative interaction",
+  "aka": ["Mixed initiative"],
+  "meaning": "Person and computer take turns leading the work: either one may step in, ask, suggest or act when it is best placed to do so.",
+  "definition": "Collaboration in which human and system can each take the initiative, contributing when best suited.",
+  "phrases": [
+    "computer and person both lead, whoever knows better at that moment",
+    "I want software that offers help itself but lets me take over",
+    "assistant suggests a calendar entry from my mail, I can correct it",
+    "either it does everything or nothing, i want us both to be able to jump in",
+    "like clippy offering help with my letter, but at a good moment and easy to wave off",
+    "sometimes i ask it things, sometimes it asks me, and we go back and forth",
+    "human and software both suggest, both act",
+    "like dancing where either partner can lead for a few steps"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Voice Extensible Markup Language (VoiceXML) Version 2.0",
+      "url": "https://www.w3.org/TR/voicexml20/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Designing Procedurally Generated Levels",
+      "url": "https://repository.tudelft.nl/file/File_4d2961c4-b974-4ad2-b63a-75a4f25d2881",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Chapter 11: Mixed-initiative content creation",
+      "url": "https://pcgbook.com/wp-content/uploads/chapter11.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

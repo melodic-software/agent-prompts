@@ -1,0 +1,44 @@
+{
+  "term": "Work package",
+  "aka": [],
+  "meaning": "The smallest piece in a project's breakdown that is still planned and tracked as a unit, with its own owner, cost estimate and result.",
+  "definition": "Lowest level of a work breakdown structure, where cost and duration are estimated and managed.",
+  "phrases": [
+    "how small should I split the project before assigning it",
+    "give one person a clear chunk with its own budget",
+    "smallest box at the bottom of the project tree chart",
+    "i want to hand a subcontractor one piece with a clear price and result",
+    "eu grant application where the project is cut into numbered blocks, each with a leader",
+    "i stop splitting when one person can own the box and say what it costs",
+    "lowest level project chunk with owner",
+    "at our school play one group gets only the costumes, with own money and deadline"
+  ],
+  "examples": [
+    {
+      "work": "PRINCE2",
+      "kind": "standard",
+      "year": 1996,
+      "how": "Hands work to teams in agreed units with this name."
+    },
+    {
+      "work": "OpenProject",
+      "kind": "software",
+      "year": null,
+      "how": "Uses this name for the items that teams plan and track."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Project management Glossary | Terms used by project professional",
+      "url": "https://www.apm.org.uk/resources/glossary/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Work package",
+      "url": "https://en.wikipedia.org/wiki/Work_package",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

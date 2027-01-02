@@ -1,0 +1,37 @@
+{
+  "term": "Lerp",
+  "aka": ["Linear interpolation"],
+  "meaning": "Getting a value a given share of the way between two others in a straight, even manner, such as a quarter of the way from 10 to 20.",
+  "definition": "Linear interpolation between two values by a parameter: 0 gives the first, 1 the second.",
+  "phrases": [
+    "move a platform evenly from point A to point B",
+    "blend red into blue by a percentage",
+    "function in Unity that gives a value halfway between two numbers",
+    "door should be 30 percent open, i only know the closed and open position",
+    "old flash animations, first and last picture given, the computer filled in even steps",
+    "i drag a slider and the number goes evenly from the first to the last",
+    "percentage between two values",
+    "paint shop, one part white to three parts blue, what shade exactly comes out"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Web Audio API (W3C)",
+      "url": "https://www.w3.org/TR/webaudio/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Linear interpolation",
+      "url": "https://en.wikipedia.org/wiki/Linear_interpolation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

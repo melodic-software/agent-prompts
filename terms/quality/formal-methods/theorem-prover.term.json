@@ -1,0 +1,31 @@
+{
+  "term": "Theorem prover",
+  "aka": [],
+  "meaning": "A program that establishes that a mathematical statement follows from given assumptions.",
+  "definition": "Software that proves logical statements, automatically or with human guidance.",
+  "phrases": [
+    "Which software can prove math statements for me?",
+    "Have the computer show this formula is always true",
+    "Tools like Vampire or ACL2 are what?",
+    "I want proof, not tests, that the property holds",
+    "Automatic reasoning program that derives conclusions from axioms",
+    "Check a mathematical argument by machine",
+    "proof making computer thing",
+    "Backend that verifiers hand logical goals to"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "TacticToe: Learning to Prove with Tactics",
+      "url": "https://arxiv.org/pdf/1804.00596",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Proof assistant",
+      "url": "https://en.wikipedia.org/wiki/Proof_assistant",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

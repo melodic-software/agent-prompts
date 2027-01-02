@@ -1,0 +1,31 @@
+{
+  "term": "Query depth limiting",
+  "aka": ["Depth limiting", "Query depth limit"],
+  "meaning": "Callers can ask for friends of friends of friends without end, so the service refuses any question that goes more than a set number of levels down.",
+  "definition": "Demand control that rejects GraphQL queries nested beyond a maximum depth.",
+  "phrases": [
+    "someone asks for authors of posts of authors of posts forever",
+    "stop requests that are nested too many levels deep",
+    "our GraphQL server hangs on circular relationships in one request",
+    "attacker puts the same two things inside each other fifty times and the server dies",
+    "a dream in a dream in a dream like in inception, graphql should stop at five",
+    "i added one more pair of curly braces inside and now it refuses",
+    "maximum nesting levels graphql request",
+    "my kid asks who is his father's father's father's father, i stop answering after four"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "GraphQL: Security",
+      "url": "https://graphql.org/learn/security/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OWASP GraphQL Cheat Sheet",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/GraphQL_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

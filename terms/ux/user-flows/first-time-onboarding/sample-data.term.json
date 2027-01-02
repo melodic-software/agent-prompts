@@ -1,0 +1,25 @@
+{
+  "term": "Sample data",
+  "aka": ["demo data"],
+  "meaning": "A brand-new app is already filled with made-up customers, projects or numbers, so you can see how it works before entering anything of your own.",
+  "definition": "Fictitious, realistic data preloaded so users can explore a product before adding their own.",
+  "phrases": [
+    "new account already contains fake customers and projects",
+    "let people try our charts before they enter their own numbers",
+    "sales tool trial full of invented companies I can delete",
+    "empty charts on day one make our program look useless, fill them with something",
+    "northwind traders in microsoft access, a pretend company you can play around with",
+    "just signed up and there is already a john doe with three orders in there",
+    "pretend records in fresh account",
+    "estate agent: we furnish an empty flat so buyers can picture living there, same for software"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Add or remove sample data (Microsoft Learn)",
+      "url": "https://learn.microsoft.com/en-us/power-platform/admin/add-remove-sample-data",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

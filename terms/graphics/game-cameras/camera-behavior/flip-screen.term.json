@@ -1,0 +1,51 @@
+{
+  "term": "Flip-screen",
+  "aka": ["flick-screen", "screen flipping"],
+  "meaning": "You see one room at a time. Walk off the border, and the picture jumps to the next room instead of gliding along with you.",
+  "definition": "Non-scrolling presentation of a world as single screens, switching when the player crosses an edge.",
+  "phrases": [
+    "old adventure where the picture jumps to the next room at the border",
+    "show the world one room at a time without smooth camera movement",
+    "how the overworld changes in the first Legend of Zelda",
+    "i want each room to be its own still picture, no sliding between them",
+    "jet set willy, you leave one room and the next one is just there",
+    "i walk past the edge and suddenly stand somewhere else on a new picture",
+    "one room per screen, instant change",
+    "like turning pages in a picture book, every page is another room"
+  ],
+  "examples": [
+    {
+      "work": "The Legend of Zelda",
+      "kind": "game",
+      "year": 1986,
+      "how": "The world is divided into areas shown one at a time."
+    },
+    {
+      "work": "Jet Set Willy",
+      "kind": "game",
+      "year": 1984,
+      "how": "The mansion is explored room by room, one picture each."
+    },
+    {
+      "work": "Pitfall!",
+      "kind": "game",
+      "year": 1982,
+      "how": "Running off one side of the jungle brings the next scene."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cameras (Phaser documentation)",
+      "url": "https://docs.phaser.io/phaser/concepts/cameras",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Flip-screen",
+      "url": "https://en.wikipedia.org/wiki/Flip-screen",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

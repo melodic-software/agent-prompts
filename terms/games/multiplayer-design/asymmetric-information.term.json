@@ -1,0 +1,39 @@
+{
+  "term": "Asymmetric information",
+  "aka": ["Information asymmetry"],
+  "meaning": "Players do not all know the same things: one sees or holds something that the others can only guess or ask about.",
+  "definition": "Information condition in which players hold different knowledge of the game state.",
+  "phrases": [
+    "I can see the problem but only my friend can see the instructions",
+    "give every player a different piece of the clue so they must talk",
+    "party game where one sees a bomb and others have the manual",
+    "in our team game the loudest solves it alone, everybody should hold a piece",
+    "we were here, i see symbols on the wall, my partner has the book",
+    "i have the numbers, she has the lock, and we can't peek at each other",
+    "each player holds secret clue",
+    "two witnesses who each saw half of the robbery, as a game"
+  ],
+  "examples": [
+    {
+      "work": "Keep Talking and Nobody Explodes",
+      "kind": "game",
+      "year": 2015,
+      "how": "Only one player sees the bomb; the others see the manual."
+    }
+  ],
+  "sources": [
+    {
+      "title": "topical media & game development",
+      "url": "https://math.vu.nl/~eliens/media/pattern-imperfectinformation.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Solving an emergent murder mystery - Skeleton Code Machine",
+      "url": "https://www.skeletoncodemachine.com/p/emergent-narrative",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

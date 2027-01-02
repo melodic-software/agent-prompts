@@ -1,0 +1,31 @@
+{
+  "term": "README",
+  "aka": ["readme file"],
+  "meaning": "The first page people read about a project: what it is, how to install it and how to start.",
+  "definition": "Introductory file of a project stating its purpose, setup and use.",
+  "phrases": [
+    "the front page text shown under the files on GitHub",
+    "Where do I explain how to run my project?",
+    "Agent should write setup instructions for newcomers",
+    "that file you are supposed to read first",
+    "introduction document at the top of a folder",
+    "read me text",
+    "nobody knows how to install my tool",
+    "project description with installation and examples"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "crdt_lf 3.2.1 | Dart package",
+      "url": "https://pub.dev/packages/crdt_lf/versions/3.2.1",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Install instructions for the studio systems | Blender Studio",
+      "url": "https://studio.blender.org/tools/gentoo/td/installation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

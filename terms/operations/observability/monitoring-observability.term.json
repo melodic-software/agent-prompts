@@ -1,0 +1,37 @@
+{
+  "term": "Monitoring (observability)",
+  "aka": ["monitoring"],
+  "meaning": "Keeping an eye on a live system with graphs and warnings so you notice when something is wrong.",
+  "definition": "Collecting and watching measurements of a running system to detect problems and trends.",
+  "phrases": [
+    "know when my website breaks before users tell me",
+    "graphs showing whether the servers are healthy",
+    "keep watch on the app after launch",
+    "dashboard with processor, memory and error numbers",
+    "we only find out about outages from angry emails",
+    "what should I set up to watch production",
+    "check continually that everything is still running",
+    "screens on the wall showing system health"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Reliability Maturity Model - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/reliability/maturity-model",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Monitoring Distributed Systems - Google SRE Book",
+      "url": "https://sre.google/sre-book/monitoring-distributed-systems/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "6 Steps To Build A DevOps Pipeline And How DevOps Is Changing In 2025 | Octopus",
+      "url": "https://octopus.com/devops/ci-cd/devops-pipeline/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

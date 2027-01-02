@@ -1,0 +1,31 @@
+{
+  "term": "Class weighting",
+  "aka": ["Class weights"],
+  "meaning": "I want each mistake on the rare group to count more during training than one on the common group, without copying or deleting any rows.",
+  "definition": "Imbalance remedy that scales each example's training loss by a weight for its class.",
+  "phrases": [
+    "make errors on rare cases count more while training",
+    "setting that balances fraud and normal cases without duplicating rows",
+    "my classifier ignores the rare category, can I make it matter more",
+    "my model shrugs off the few broken parts, it should hurt more to miss one",
+    "the xgboost setting people fill in with negatives divided by positives",
+    "i tell the training that one missed fraud counts as fifty ordinary slips",
+    "heavier penalty for rare group",
+    "like an exam that counts ten times as much as homework, for my few rare examples"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "compute_class_weight, scikit-learn",
+      "url": "https://scikit-learn.org/stable/modules/generated/sklearn.utils.class_weight.compute_class_weight.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Classification on imbalanced data, TensorFlow",
+      "url": "https://www.tensorflow.org/tutorials/structured_data/imbalanced_data",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

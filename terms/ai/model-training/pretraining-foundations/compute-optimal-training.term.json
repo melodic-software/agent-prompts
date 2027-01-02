@@ -1,0 +1,30 @@
+{
+  "term": "Compute-optimal training",
+  "aka": ["Chinchilla-optimal training"],
+  "meaning": "With a fixed budget of computing, you choose how big the AI should be and how much text it reads, in the balance that makes it as good as possible.",
+  "definition": "Training that balances parameter count and training tokens to minimize loss under a fixed compute budget.",
+  "phrases": [
+    "our model is huge but read too little text for its size",
+    "fixed computing budget, bigger model or more text to read",
+    "rule of about twenty words of text for each adjustable number",
+    "we can afford one million gpu hours, how many parameters and how many tokens",
+    "curve shows that for my money the smaller model with more reading wins",
+    "model size versus tokens fixed budget",
+    "same money, a bigger school or more years of lessons, what makes smarter pupils"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Training Compute-Optimal Large Language Models",
+      "url": "https://arxiv.org/abs/2203.15556",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Neural scaling law",
+      "url": "https://en.wikipedia.org/wiki/Neural_scaling_law",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

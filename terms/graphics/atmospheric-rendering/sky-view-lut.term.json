@@ -1,0 +1,31 @@
+{
+  "term": "Sky-view LUT",
+  "aka": ["sky-view lookup table"],
+  "meaning": "A small stored picture of the sky’s colors in all directions, recomputed as the sun moves, then stretched onto the screen.",
+  "definition": "Low-resolution lookup table of precomputed sky radiance by view direction, sampled to draw the sky.",
+  "phrases": [
+    "cache the sky in a small texture to save time",
+    "sky shader too expensive per pixel, precompute directions",
+    "Unreal atmosphere uses a tiny latitude longitude texture",
+    "Hillaire technique texture for sky colors",
+    "more detail near the horizon in a stored sky image",
+    "lookup image indexed by elevation and heading",
+    "render atmosphere cheaply on mobile",
+    "banding in the sky near horizon from small table"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Night sky rendering",
+      "url": "https://dcgi.fel.cvut.cz/wp-content/wpallimport-dist/theses/pdf/theses-2022-poznimic-thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "S2020 pbs hillaire slides",
+      "url": "https://blog.selfshadow.com/publications/s2020-shading-course/hillaire/s2020_pbs_hillaire_slides.pdf",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

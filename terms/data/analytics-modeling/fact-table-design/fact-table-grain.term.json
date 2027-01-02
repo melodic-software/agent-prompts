@@ -1,0 +1,31 @@
+{
+  "term": "Fact table grain",
+  "aka": ["Grain", "Fact table granularity"],
+  "meaning": "Before building a table of measurements, we must agree what exactly one row stands for: a receipt, one item on it, or a whole day's sales.",
+  "definition": "Declaration of exactly what one fact table row represents.",
+  "phrases": [
+    "does one row mean an order or an item in the order",
+    "decide how detailed the rows of a sales table should be",
+    "totals are wrong because some rows are daily and some are monthly",
+    "two colleagues built the same sales table, one has ten times as many lines",
+    "strava can show a run as one line or one per kilometre, which to store",
+    "i can't say if a line is a whole basket or just the milk",
+    "what does one line mean",
+    "do we count loaves or slices, baker asks before writing the list"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Grain – Kimball Group",
+      "url": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/grain/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fact table",
+      "url": "https://en.wikipedia.org/wiki/Fact_table",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

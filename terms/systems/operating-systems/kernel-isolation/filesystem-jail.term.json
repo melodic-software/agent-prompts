@@ -1,0 +1,38 @@
+{
+  "term": "Filesystem jail",
+  "aka": ["chroot jail"],
+  "meaning": "A program is shown one folder as if it were the whole disk, so it cannot see or open anything outside it.",
+  "definition": "Restricted file system view in which chroot makes a chosen directory the process's root.",
+  "phrases": [
+    "make a program believe one folder is the entire disk",
+    "keep upload users from browsing the rest of the server",
+    "logged in to a file server and cannot go above my folder",
+    "customers upload by sftp and can look around in /etc, how do i stop that",
+    "postfix runs parts of itself inside /var/spool/postfix and they see no other files",
+    "i type cd .. again and again and never get out of this place",
+    "trap program inside one directory",
+    "can i put a program in a playpen where one folder is its whole world"
+  ],
+  "examples": [
+    {
+      "work": "OpenSSH",
+      "kind": "software",
+      "year": null,
+      "how": "Can confine file transfer users to one directory."
+    }
+  ],
+  "sources": [
+    {
+      "title": "chroot(2), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man2/chroot.2.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Chroot",
+      "url": "https://en.wikipedia.org/wiki/Chroot",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

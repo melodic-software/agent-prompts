@@ -1,0 +1,37 @@
+{
+  "term": "Hero asset",
+  "aka": [],
+  "meaning": "One especially detailed object, made with far more care than the things around it, because viewers will see it up close.",
+  "definition": "Asset built to the project's highest quality because it is seen up close or matters to the story.",
+  "phrases": [
+    "which objects deserve the most detail when the budget is small",
+    "the weapon in my hands looks far better than the furniture around",
+    "one special object the camera will show in close-up",
+    "where should most of my time go, the sword on the cover or the background barrels",
+    "like the one ring in lord of the rings, the thing everybody will stare at",
+    "this lamp has scratches, fingerprints and dust, all the other stuff is plain",
+    "star prop for the close-up",
+    "the one cup on stage the audience really looks at, but for a game"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Reducing Draw Calls in Fortnite | Fortnite Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/fortnite/reducing-draw-calls-in-fortnite",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Texture streaming — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/rendering/texture_streaming.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hard Surface Modeling in Blender: Workflow, Tips & Techniques",
+      "url": "https://garagefarm.net/blog/hard-surface-modeling-in-blender",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

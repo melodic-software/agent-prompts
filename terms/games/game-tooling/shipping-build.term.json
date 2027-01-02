@@ -1,0 +1,37 @@
+{
+  "term": "Shipping build",
+  "aka": ["release build", "retail build"],
+  "meaning": "The final version of a program that customers get, made fast and with the team’s test tools removed.",
+  "definition": "Optimized build for customers, with debugging features stripped out.",
+  "phrases": [
+    "the version players actually download, without debug stuff",
+    "cheats and console still work in the released game",
+    "compile the final optimized copy for customers",
+    "crash only happens in the final version, not in testing",
+    "turn off all developer tools before release",
+    "which compile setting should go to the store",
+    "it runs faster after we remove testing code",
+    "last package we send out to buyers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Game Features and Modular Gameplay in Unreal Engine",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/game-features-and-modular-gameplay-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Best Practices Guide — physx 5.4.1 documentation",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.4.1/docs/BestPractices.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "/OPT (Optimizations)",
+      "url": "https://learn.microsoft.com/en-us/cpp/build/reference/opt-optimizations",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

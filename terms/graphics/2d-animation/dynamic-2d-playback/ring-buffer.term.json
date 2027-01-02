@@ -1,0 +1,44 @@
+{
+  "term": "Ring buffer",
+  "aka": ["circular buffer"],
+  "meaning": "A fixed row of slots is reused forever: after the last slot, writing continues at the first, so the newest items replace the oldest and nothing is ever moved.",
+  "definition": "Fixed-size array used circularly as a queue, with separate read and write positions that wrap around.",
+  "phrases": [
+    "keep only the last few seconds of data and overwrite the oldest",
+    "store a stream in fixed memory without ever shifting items",
+    "dashcam keeps recording over the oldest footage, how is that stored",
+    "the log must never fill the disk, just keep the newest thousand lines",
+    "nvidia shadowplay always has the last minutes of my game ready to save",
+    "when my index hits the end i set it to zero and write over the first",
+    "wrap around array oldest overwritten",
+    "clock face with twelve boxes, one thing in each, then start over at one"
+  ],
+  "examples": [
+    {
+      "work": "Linux kernel",
+      "kind": "software",
+      "year": null,
+      "how": "Keeps its log messages in a fixed buffer that overwrites the oldest."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Perf ring buffer (Linux kernel documentation)",
+      "url": "https://docs.kernel.org/userspace-api/perf_ring_buffer.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Circular buffer",
+      "url": "https://en.wikipedia.org/wiki/Circular_buffer",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The design and implementation of a lock-free ring-buffer with contiguous reservations - Ferrous Systems",
+      "url": "https://ferrous-systems.com/blog/lock-free-ring-buffer/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

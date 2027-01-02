@@ -1,0 +1,52 @@
+{
+  "term": "Parametric polymorphism",
+  "aka": [],
+  "meaning": "Write one piece of code, such as reversing a list, that works the same way for things of any kind, without knowing what they are.",
+  "definition": "Polymorphism in which one definition, using type variables, behaves uniformly for all types.",
+  "phrases": [
+    "I wrote the same list code for numbers and again for text",
+    "one function that works for every kind of element",
+    "what does the T in angle brackets mean",
+    "i have first_int, first_string and first_user and they are letter for letter the same",
+    "java's arraylist<e> takes anything and i never have to cast",
+    "i put a t where the type was and now it takes everything",
+    "same code for any type",
+    "a robot that stacks boxes and does not care what is in them, but a function",
+    "generics",
+    "parametric polymorphism"
+  ],
+  "examples": [
+    {
+      "work": "Haskell",
+      "kind": "software",
+      "year": null,
+      "how": "Functions such as map have types with type variables."
+    },
+    {
+      "work": "Java",
+      "kind": "software",
+      "year": null,
+      "how": "Generics let a class such as List work for any element type."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Odin overview",
+      "url": "https://odin-lang.org/docs/overview/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Checker Framework Manual",
+      "url": "https://checkerframework.org/manual/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Parametric polymorphism",
+      "url": "https://en.wikipedia.org/wiki/Parametric_polymorphism",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

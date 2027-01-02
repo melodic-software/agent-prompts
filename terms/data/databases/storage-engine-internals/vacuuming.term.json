@@ -1,0 +1,38 @@
+{
+  "term": "Vacuuming",
+  "aka": ["vacuum"],
+  "meaning": "Changed and removed rows leave dead leftovers in the table files, and a cleanup run clears them so the room can be used again.",
+  "definition": "Reclaiming space held by dead row versions no transaction can see, chiefly in PostgreSQL.",
+  "phrases": [
+    "Postgres table keeps growing although I delete as much as I insert",
+    "free the space of deleted rows for new ones",
+    "what is the autovacuum process that keeps running on my server",
+    "deleted half the rows but the disk is just as full as before",
+    "postgres warns about transaction id wraparound and wants me to clean up",
+    "counting says ten rows but the table file is still gigabytes big",
+    "clean up dead rows postgres bloat",
+    "who carries out the rubbish that old rows leave behind in the table"
+  ],
+  "examples": [
+    {
+      "work": "PostgreSQL",
+      "kind": "software",
+      "year": null,
+      "how": "VACUUM and the autovacuum process clean up dead rows."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PostgreSQL documentation: Routine Vacuuming",
+      "url": "https://www.postgresql.org/docs/current/routine-vacuuming.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Seven Years of Firecracker - Marc's Blog",
+      "url": "https://brooker.co.za/blog/2025/09/18/firecracker.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

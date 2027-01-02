@@ -1,0 +1,49 @@
+{
+  "term": "ABAC",
+  "aka": ["Attribute-based access control"],
+  "meaning": "Who may open something is decided by facts about the person, the item and the moment, such as department, sensitivity, location and time, instead of by a fixed job title.",
+  "definition": "Access control model that evaluates subject, object, action and environment attributes against policy.",
+  "phrases": [
+    "rules that let nurses open records only on their own ward during shifts",
+    "decide who gets in by department, place and time, not job title",
+    "our company file system blocks me when I work from abroad",
+    "sales should see contracts only from the office network and only in working hours",
+    "amazon's cloud, where tags on the person and on the server must match",
+    "i could open the file at my desk but not from the train",
+    "access depends on who, where, when",
+    "bouncer: depends on your age, your shoes, the hour and how full we are"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Role Based Access Control",
+      "url": "https://csrc.nist.gov/projects/role-based-access-control",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Next-Gen RAG: How Enriched Index Redefines Information Retrieval for LLMs",
+      "url": "https://engineering.salesforce.com/?p=7200",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SoK: A Defense-Oriented Evaluation of Software Supply Chain Security",
+      "url": "https://arxiv.org/html/2405.14993v2",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Attribute-Based Access Control",
+      "url": "https://en.wikipedia.org/wiki/Attribute-Based_Access_Control",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Authorization Cheat Sheet",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

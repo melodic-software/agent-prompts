@@ -1,0 +1,38 @@
+{
+  "term": "Counterexample trace",
+  "aka": ["error trace", "counterexample"],
+  "meaning": "The checking tool says my design can fail, and hands me the exact step-by-step story from the start to the moment where the rule breaks.",
+  "definition": "Sequence of states or steps from a checker demonstrating how a model violates a property.",
+  "phrases": [
+    "checker printed a list of states that ends where my rule breaks",
+    "show me exactly how the system gets into the bad state",
+    "read the steps that a model checker gives after a failed check",
+    "violated, it says, but i need to know how my design got there",
+    "tla+ toolbox window with state 1, state 2, state 3 and the changed values highlighted",
+    "red text, then a numbered list of what every variable was until it broke",
+    "step by step path to violation",
+    "the detective retells the crime minute by minute, but for a broken design"
+  ],
+  "examples": [
+    {
+      "work": "Principles of Model Checking",
+      "kind": "book",
+      "year": 2008,
+      "how": "Explains how checkers produce these as evidence of failure."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Model checking",
+      "url": "https://en.wikipedia.org/wiki/Model_checking",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Learn TLA+: Temporal Properties",
+      "url": "https://learntla.com/core/temporal-logic.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

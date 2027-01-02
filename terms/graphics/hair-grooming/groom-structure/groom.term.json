@@ -1,0 +1,37 @@
+{
+  "term": "Groom",
+  "aka": [],
+  "meaning": "The finished digital hairstyle, beard or coat of a character as one piece of work: all its strands, combed and shaped, with their settings.",
+  "definition": "Complete digital hairstyle, beard or coat: strand curves with attributes such as width and clumping.",
+  "phrases": [
+    "the file that holds a character's whole combed digital hairstyle",
+    "I want to put a finished strand hairstyle on my game character",
+    "what film artists call a creature's complete styled coat",
+    "i need to hand over our lion's finished mane to another studio as one thing",
+    "Unreal Engine imports the combed hairdo from Maya as a single asset",
+    "the character has a body file and a second one with all the styled strands",
+    "finished digital fur and beard asset",
+    "the wig maker's finished piece, only inside the computer"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Hair Rendering and Simulation - Unreal Engine documentation",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/hair-rendering-and-simulation-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Attribute Transfer geometry node",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/attribtransfer.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Blender Manual: Frizz Hair Curves",
+      "url": "https://docs.blender.org/manual/en/latest/modeling/geometry_nodes/hair/deformation/frizz_hair_curves.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

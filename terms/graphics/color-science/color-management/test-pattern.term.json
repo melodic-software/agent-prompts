@@ -1,0 +1,44 @@
+{
+  "term": "Test pattern",
+  "aka": ["Test card", "Test chart"],
+  "meaning": "An artificial picture with known color bars, fine lines and smooth ramps, shown to find out whether a screen, camera or processing step spoils the image.",
+  "definition": "Reference image of known colors, lines and ramps for checking cameras, displays and image processing.",
+  "phrases": [
+    "colored bars with a beep on TV at night",
+    "picture to check whether my monitor shows colors and sharpness correctly",
+    "find out which processing step damages the image",
+    "new beamer, which image do i put on to see if all is sharp and straight",
+    "bbc picture with the girl playing noughts and crosses with a clown",
+    "stripes in white, yellow, light blue, green, pink, red, blue, what are they for",
+    "known image to find faults",
+    "optician's letter chart, but for televisions"
+  ],
+  "examples": [
+    {
+      "work": "Test Card F",
+      "kind": "artwork",
+      "year": 1967,
+      "how": "BBC card with a girl and a clown, broadcast for many years."
+    },
+    {
+      "work": "Indian-head test pattern",
+      "kind": "artwork",
+      "year": 1939,
+      "how": "Shown by American television stations outside program hours."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Calibrate your HDR display using the Windows HDR Calibration app | Microsoft Support",
+      "url": "https://support.microsoft.com/topic/f30f4809-3369-43e4-9b02-9eabebd23f19",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Test card",
+      "url": "https://en.wikipedia.org/wiki/Test_card",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

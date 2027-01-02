@@ -1,0 +1,31 @@
+{
+  "term": "Signed distance field",
+  "aka": ["SDF", "Signed distance function"],
+  "meaning": "A shape is stored as the distance from every point to its nearest edge, negative inside, so letters stay sharp when enlarged and shapes melt together smoothly.",
+  "definition": "Function or grid giving each point's distance to the nearest surface, signed by inside or outside.",
+  "phrases": [
+    "text in the game stays sharp at any size from a small image",
+    "melt two shapes together smoothly with a formula",
+    "store how far each point is from the edge, minus inside",
+    "my game font gets mushy when zoomed, and i do not want ten sizes of it",
+    "team fortress 2 signs stay razor sharp from tiny images, valve wrote about it",
+    "letter picture looks blurry gray in the file but crisp in the game",
+    "blob shapes merge by distance formula",
+    "every spot on the map knows how far the coast is, minus if you stand in water"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Signed distance function",
+      "url": "https://en.wikipedia.org/wiki/Signed_distance_function",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Analytical Anti-Aliasing",
+      "url": "https://blog.frost.kiwi/analytical-anti-aliasing/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Responsive image art direction",
+  "aka": ["art direction"],
+  "meaning": "A web page shows a differently composed picture on phones than on large screens, for example a close-up instead of the wide scene, so that the subject stays recognizable.",
+  "definition": "Serving different crops or compositions of an image by viewport, typically with the picture element.",
+  "phrases": [
+    "people in my wide photo become tiny specks on a phone",
+    "show a close-up on small screens and the full scene on desktop",
+    "news site swaps the wide photo for a tighter one on my phone",
+    "when our panorama shrinks for phones nobody can see the product, we need another crop there",
+    "apple shows a tall product picture on an iphone and a wide one on a mac",
+    "i make the browser window narrow and suddenly a different, closer photo appears",
+    "different photo crop per screen size",
+    "i direct films, and a pocket screen needs a close-up while the cinema gets the wide shot"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The picture element (web.dev)",
+      "url": "https://web.dev/learn/design/picture-element",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Responsive images - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Responsive_images",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

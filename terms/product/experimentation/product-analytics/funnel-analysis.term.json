@@ -1,0 +1,44 @@
+{
+  "term": "Funnel analysis",
+  "aka": [],
+  "meaning": "Measure how many people make it from each step to the next, to find the step where most of them quit.",
+  "definition": "Behavioral analysis of user conversion and drop-off across an ordered sequence of events.",
+  "phrases": [
+    "At which checkout step do we lose the most customers?",
+    "Where in the tutorial do players stop playing?",
+    "Calculate the percentage of users who get from step to step",
+    "somewhere between the cart and the payment we bleed customers, find the spot",
+    "super mario maker shows where players died, i want that for our order form",
+    "bars get shorter from left to right and one drop is huge",
+    "drop-off rate between steps",
+    "plumber: water goes in at the top, where along the pipe is it lost"
+  ],
+  "examples": [
+    {
+      "work": "Google Analytics",
+      "kind": "software",
+      "year": null,
+      "how": "Its funnel exploration shows completion and abandonment for each step"
+    },
+    {
+      "work": "Mixpanel",
+      "kind": "software",
+      "year": null,
+      "how": "Its funnel report shows conversion between chosen events"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Funnel analysis",
+      "url": "https://en.wikipedia.org/wiki/Funnel_analysis",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Funnel Analysis? Definition and Metrics",
+      "url": "https://adapty.io/glossary/funnel-analysis/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

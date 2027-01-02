@@ -1,0 +1,37 @@
+{
+  "term": "Impulse response",
+  "aka": ["IR"],
+  "meaning": "The sound that a room or speaker gives back after one extremely short click, kept as a recording so any other sound can be placed there.",
+  "definition": "Output of a system fed a unit impulse, fully characterizing a linear time-invariant system.",
+  "phrases": [
+    "Record a church's echo and put it on my dry vocals",
+    "Balloon pop in a stairwell recorded to copy how the place sounds",
+    "Which file do I load to make my guitar sound like a real cabinet?",
+    "i love how my tiled bathroom sounds, how do i save that to use on songs",
+    "my line 6 helix wants a short wav of a speaker cabinet, what is that file",
+    "i open the file and it is just one tick with a fading tail",
+    "recorded tail of one click",
+    "architect here, i want to take a hall's clap home as a file"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Web Audio API (W3C)",
+      "url": "https://www.w3.org/TR/webaudio/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Schroeder Reverberators (Julius O. Smith, Stanford)",
+      "url": "https://ccrma.stanford.edu/~jos/pasp/Schroeder_Reverberators.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Impulse response",
+      "url": "https://en.wikipedia.org/wiki/Impulse_response",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

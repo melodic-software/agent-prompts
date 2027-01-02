@@ -1,0 +1,40 @@
+{
+  "term": "Game state snapshot",
+  "aka": ["world snapshot"],
+  "meaning": "A record of the whole game world at one exact moment: where everyone stands, their health, every flying shot. It can be sent to players or restored later.",
+  "definition": "Copy of all relevant game state at one tick, to be sent, compared or restored.",
+  "phrases": [
+    "save everything in the match at one instant and return to it",
+    "what does the server send so everyone sees the same world",
+    "store where everyone was at each moment of a match",
+    "i need to freeze the world at second 83 and get exactly that back",
+    "super nintendo emulator where i store mario mid-jump and go back there",
+    "one big list with every position and every health bar of right now",
+    "whole world one moment saved",
+    "take a photo of the chessboard so we can set up all the pieces again tomorrow",
+    "snapshot",
+    "world snapshot"
+  ],
+  "examples": [
+    {
+      "work": "Quake III Arena",
+      "kind": "game",
+      "year": 1999,
+      "how": "The server sends each client the world as numbered states."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Photon Fusion 2 | Network Simulation Loop & Ticks",
+      "url": "https://doc.photonengine.com/fusion/v2/concepts-and-patterns/network-simulation-loop",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Snapshot Interpolation - Gaffer On Games",
+      "url": "https://gafferongames.com/post/snapshot_interpolation/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

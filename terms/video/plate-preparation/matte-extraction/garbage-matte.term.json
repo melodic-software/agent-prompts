@@ -1,0 +1,31 @@
+{
+  "term": "Garbage matte",
+  "aka": ["garbage mask", "junk matte"],
+  "meaning": "Draw a quick, loose shape around the actor to throw away lights, stands and other clutter at the sides, before the careful cutting out begins.",
+  "definition": "Rough, loosely drawn matte excluding unwanted areas of the frame before keying.",
+  "phrases": [
+    "lamp stands at the side of the studio shot are still visible",
+    "quickly throw away everything far from the actor before cutting out",
+    "the colored cloth does not reach the corners of my picture",
+    "the studio ceiling and a tripod are in view, drop them before i touch the green",
+    "after effects beginners are told to click a quick pen outline around the person first",
+    "i click five points around him and all the junk outside is gone",
+    "crude crop shape around performer",
+    "like tearing the magazine page roughly before taking scissors to the star"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Keying Node (Blender Manual)",
+      "url": "https://docs.blender.org/manual/en/4.2/compositing/types/keying/keying.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Garbage matte",
+      "url": "https://en.wikipedia.org/wiki/Garbage_matte",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

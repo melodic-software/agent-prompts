@@ -1,0 +1,43 @@
+{
+  "term": "Differential (vehicle)",
+  "aka": ["diff", "differential"],
+  "meaning": "The part between the two powered wheels that lets the outer one spin faster in a turn.",
+  "definition": "Gear assembly that lets driven wheels turn at different speeds while sharing engine torque.",
+  "phrases": [
+    "outer wheel has to spin faster in turns",
+    "one wheel spins and the car goes nowhere",
+    "car setup option for how wheels share power",
+    "gearbox thing on the axle",
+    "diff slider in racing game tuning",
+    "why does my inside tire smoke out of corners",
+    "splitting engine power left and right",
+    "adjust how locked the back wheels are"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Vehicles — physx 5.4.1 documentation",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.4.1/docs/Vehicles.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Traction control",
+      "url": "https://en.wikipedia.org/wiki/Traction_control",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Differentials Explained: Open, LSD & Locking Diffs | drivingfast.net",
+      "url": "https://www.drivingfast.net/differentials-explained/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Racing and Motorsports Terms Glossary",
+      "url": "https://www.paradigmshiftracing.com/racing-basics/racing-and-motorsports-terms-glossary",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Fresnel effect",
+  "aka": ["Fresnel reflection", "Fresnel"],
+  "meaning": "Looking straight down into a lake you see the bottom, but toward the far shore it turns into a mirror: surfaces reflect more at a shallow angle.",
+  "definition": "Rise in specular reflectance as the viewing angle approaches grazing.",
+  "phrases": [
+    "why does water reflect more far away than at my feet",
+    "make the outline of a bubble shield brighter than its middle",
+    "floor only looks like a mirror when I look along it",
+    "my pond reflects the sky equally everywhere and looks like a metal plate",
+    "wet road at night mirrors the lights far ahead, but is black beside my car",
+    "my phone on the table mirrors the window only when i look from the side",
+    "mirror only from the side",
+    "i fish, beside the boat i see the bottom, further out only sky"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Unity Manual: The Fresnel effect",
+      "url": "https://docs.unity3d.com/Manual/StandardShaderFresnel.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Physically Based Rendering in Filament",
+      "url": "https://google.github.io/filament/Filament.md.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LearnOpenGL: PBR Theory",
+      "url": "https://learnopengl.com/PBR/Theory",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

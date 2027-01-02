@@ -1,0 +1,43 @@
+{
+  "term": "Dexterity (RPG)",
+  "aka": ["DEX"],
+  "meaning": "A character number for how nimble and precise they are, helping them hit, dodge and act quickly.",
+  "definition": "Character attribute for nimbleness and precision, typically governing accuracy, evasion and initiative.",
+  "phrases": [
+    "stat that makes my character better at dodging",
+    "which number helps archers and thieves hit more",
+    "how nimble and quick-handed a hero is",
+    "character sheet score for reflexes in tabletop games",
+    "points I put in to aim bows and pick locks",
+    "the rogue's main stat, not strength or intelligence",
+    "my game needs a number for agile fighting",
+    "higher value means going earlier in the turn order"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Basic Roleplaying - Universal Game Engine - ORC Content Document",
+      "url": "https://www.chaosium.com/content/orclicense/BasicRoleplaying-ORC-Content-Document.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Study and Implementation of Turn-Based Combat Systems in Role-Playing Games",
+      "url": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/9eb57411-982e-4e64-ad57-377a5eb78f19/content",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Roll to Hit: Comparative Mathematical Probability in Tabletop Role-Playing Games",
+      "url": "https://journalpub.escholarship.org/analoggamestudies/article/65636/galley/50402/download/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dungeons & Dragons gameplay",
+      "url": "https://en.wikipedia.org/wiki/Dungeons_%26_Dragons_gameplay",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

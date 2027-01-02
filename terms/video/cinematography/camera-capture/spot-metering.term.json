@@ -1,0 +1,31 @@
+{
+  "term": "Spot metering",
+  "aka": [],
+  "meaning": "Measuring the brightness of one tiny part of the scene, such as a face, so the bright window around it does not fool the camera.",
+  "definition": "Reflected-light exposure metering of a very small area of the scene.",
+  "phrases": [
+    "person in front of a bright window always turns out too dark",
+    "measure only the brightness of the face and not the background",
+    "photographing the moon gives a white blob because the sky is black",
+    "singer on the dark stage is always a white blob, camera looks at all the black",
+    "pentax pistol thing that landscape people aim at a single rock",
+    "i choose the little dot symbol and now only what's in the center counts",
+    "brightness of one point only",
+    "bird watcher, white egret on dark water comes out without feathers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Physically Based Rendering in Filament",
+      "url": "https://google.github.io/filament/Filament.md.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Spot metering",
+      "url": "https://en.wikipedia.org/wiki/Spot_metering",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

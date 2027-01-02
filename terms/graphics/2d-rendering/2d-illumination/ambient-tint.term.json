@@ -1,0 +1,31 @@
+{
+  "term": "Ambient tint",
+  "aka": ["ambient light"],
+  "meaning": "One color laid over a whole flat scene sets its base light: blue and dim at night, orange at sunset, before any lamps are added.",
+  "definition": "Base light color applied to a 2D scene, visible where no light reaches.",
+  "phrases": [
+    "turn my whole flat game scene bluish and dark for night",
+    "same artwork for noon, sunset and night, just by changing one color",
+    "farming game where everything slowly turns orange, then dark blue in the evening",
+    "without lamps my dungeon should be gloomy but not pitch black",
+    "pokemon gold, the whole town turns purple-blue at night",
+    "i set one color and everything, people and houses, goes reddish",
+    "whole scene one mood color",
+    "as if i wore blue sunglasses, the whole game village looks cold"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "2D lights and shadows - Godot Engine documentation",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/2d/2d_lights_and_shadows.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SplatRender",
+      "url": "https://learn.foundry.com/nuke/17.1/content/reference_guide/3dnew_nodes/splatrender.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

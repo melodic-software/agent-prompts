@@ -1,0 +1,31 @@
+{
+  "term": "Space-filling curve",
+  "aka": [],
+  "meaning": "One unbroken winding path that visits every cell of a grid, so that cells close together on the map mostly stay close together in a single long list.",
+  "definition": "Continuous curve filling a square or cube, used to order multidimensional cells along one dimension.",
+  "phrases": [
+    "one path that visits every square of a grid without lifting the pen",
+    "store map tiles in a list so that neighbors stay near each other",
+    "maze-like pattern of ever smaller U shapes that covers a whole square",
+    "reading my picture row by row jumps around in memory, keep close pixels close",
+    "xkcd map of the internet where the addresses wind through a big square",
+    "a line wriggles on until the entire paper is full and never crosses itself",
+    "winding line covers whole square",
+    "mow the lawn in one go, finish each corner completely before the next"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Space-filling curve",
+      "url": "https://en.wikipedia.org/wiki/Space-filling_curve",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Thinking Parallel, Part III: Tree Construction on the GPU",
+      "url": "https://developer.nvidia.com/blog/thinking-parallel-part-iii-tree-construction-gpu/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

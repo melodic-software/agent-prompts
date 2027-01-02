@@ -1,0 +1,31 @@
+{
+  "term": "Foot sliding",
+  "aka": ["foot skating", "foot skate"],
+  "meaning": "While a character walks or runs, its shoes drift over the floor as if on ice, because steps and travel speed do not match.",
+  "definition": "Animation artifact in which a planted foot slides across the ground instead of staying locked.",
+  "phrases": [
+    "my character seems to skate over the floor while walking",
+    "legs move too slowly for how fast the game character travels",
+    "after I put a recorded walk on a smaller body, the steps slip",
+    "my guy runs but the ground goes by at another speed, his steps never grip",
+    "in oblivion everybody looks like they are wearing roller skates",
+    "the shoe is down but the floor pattern moves away under it",
+    "shoes slipping during walk, ugly",
+    "my grandson's game man slips along as if somebody had soaped the street"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DeepPhase: Periodic Autoencoders for Learning Motion Phase Manifolds",
+      "url": "https://i.cs.hku.hk/~taku/deepphase.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mocap Technology: Optical, Markerless & AI Motion Capture | RebusFarm",
+      "url": "https://rebusfarm.net/blog/how-motion-capture-works-from-optical-markers-to-ai-powered-mocap",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

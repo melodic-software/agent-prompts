@@ -1,0 +1,31 @@
+{
+  "term": "Autotiling",
+  "aka": ["auto-tiling"],
+  "meaning": "I paint an area of grass or wall on a map, and the right edge and corner pieces appear by themselves.",
+  "definition": "Automatic selection of each cell's tile from which neighboring cells share its terrain.",
+  "phrases": [
+    "stop picking every corner and border piece by hand",
+    "paint a lake and have the shore drawn around it for me",
+    "walls in my map editor join up on their own as I draw",
+    "drawing one island costs me an evening because i hunt for the fitting shore each time",
+    "in rpg maker you just draw water and it gets its own shoreline",
+    "i drag the mouse and the fence closes itself, bends and all",
+    "smart brush for map borders",
+    "like wallpaper that knows where the wall ends and adds the trim"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "How to Use Tile Bitmasking to Auto-Tile Your Level Layouts",
+      "url": "https://code.tutsplus.com/how-to-use-tile-bitmasking-to-auto-tile-your-level-layouts--cms-25673t",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Beyond Basic Autotiling – BorisTheBrave.Com",
+      "url": "https://boristhebrave.com/2021/09/12/beyond-basic-autotiling",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

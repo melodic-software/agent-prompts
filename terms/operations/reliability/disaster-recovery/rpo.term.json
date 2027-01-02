@@ -1,0 +1,31 @@
+{
+  "term": "RPO",
+  "aka": ["recovery point objective"],
+  "meaning": "How much of the most recent work a company accepts to lose in a disaster, stated as time: for example, at most the last 15 minutes.",
+  "definition": "Maximum acceptable data loss after a disruption, measured as time since the last recovery point.",
+  "phrases": [
+    "how many minutes of data can we afford to lose",
+    "how often do we have to save copies of our orders",
+    "after the crash, everything since last night was gone",
+    "disk died at noon and the newest copy is from midnight, is that acceptable",
+    "game crash throws me back to the last save point, how much loss may a company have",
+    "emergency plan asks me to enter how old the newest copy may be",
+    "maximum data loss in minutes",
+    "how many pages of my diary may burn before i cry, but for company records"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Disaster recovery options in the cloud (AWS)",
+      "url": "https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-options-in-the-cloud.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Recovery Point Objective",
+      "url": "https://en.wikipedia.org/wiki/Recovery_Point_Objective",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

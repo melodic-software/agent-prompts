@@ -1,0 +1,37 @@
+{
+  "term": "Image-based lighting",
+  "aka": ["IBL"],
+  "meaning": "Light a digital object with an all-around picture of a place instead of separate lamps, so it seems to belong there and shiny parts mirror the surroundings.",
+  "definition": "Lighting a scene from an omnidirectional image, often an HDRI, treated as distant light.",
+  "phrases": [
+    "my 3D car looks pasted onto the background photo",
+    "use a 360 photo as the lamp for my model",
+    "chrome creatures in films that match the filmed street's light",
+    "i placed ten lamps and my robot still does not look like it stands in that street",
+    "how iron man's suit picks up the real set around him",
+    "i drop a surround photo behind the model and everything is lit without a single lamp",
+    "panorama as only lamp for model",
+    "a ring needs the whole room around it to sparkle, not just one bulb"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Physically Based Rendering in Filament",
+      "url": "https://google.github.io/filament/Filament.md.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Image-based lighting",
+      "url": "https://en.wikipedia.org/wiki/Image-based_lighting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Specular IBL - LearnOpenGL",
+      "url": "https://learnopengl.com/PBR/IBL/Specular-IBL",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

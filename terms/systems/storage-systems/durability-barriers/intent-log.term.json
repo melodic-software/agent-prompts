@@ -1,0 +1,38 @@
+{
+  "term": "Intent log",
+  "aka": ["write-intent log"],
+  "meaning": "Before an operation, storage makes a small lasting note of what it plans to do, and crosses it off when done; after a crash, only notes still open need attention.",
+  "definition": "Durable log of pending operations, written before they are applied, for crash recovery.",
+  "phrases": [
+    "computer writes a note of planned changes before touching the disk",
+    "finish interrupted disk changes after a sudden power cut",
+    "only check the areas that were being changed during the crash",
+    "don't want to scan the entire volume after each crash, only what was in progress",
+    "the small separate SSD people add to ZFS for forced saves, what is kept on it",
+    "system jots down 'about to do this' and ticks it off afterwards",
+    "to-do notes before disk changes",
+    "like a nurse who writes the planned dose on the chart before giving it, but for disks"
+  ],
+  "examples": [
+    {
+      "work": "ZFS",
+      "kind": "software",
+      "year": null,
+      "how": "Its intent log protects synchronous writes until they are stored in place."
+    }
+  ],
+  "sources": [
+    {
+      "title": "zpoolconcepts(7), OpenZFS",
+      "url": "https://openzfs.github.io/openzfs-docs/man/master/7/zpoolconcepts.7.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Intent log",
+      "url": "https://en.wikipedia.org/wiki/Intent_log",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

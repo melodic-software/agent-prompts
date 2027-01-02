@@ -1,0 +1,31 @@
+{
+  "term": "Line of internal interaction",
+  "aka": [],
+  "meaning": "In a service chart, the lowest border: above it, staff who deal with customers; below it, the other departments and systems that they rely on.",
+  "definition": "Service blueprint line separating contact employees' work from support processes.",
+  "phrases": [
+    "the border in a service chart between counter staff and supporting departments",
+    "show where customer-facing staff depend on other teams or computer systems",
+    "hotel reception needs the booking system, which border does that cross",
+    "our front desk keeps waiting for the it department, where does the chart show that handover",
+    "mcdonald's crew relies on delivery trucks and till software, what divides those rows on the chart",
+    "the bottom stripe on the poster, with computers and warehouse underneath it",
+    "divider between staff and back office systems",
+    "nurse asking: the boundary on the plan between us on the ward and the lab"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Service blueprint",
+      "url": "https://en.wikipedia.org/wiki/Service_blueprint",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Service Blueprints: Definition (Nielsen Norman Group)",
+      "url": "https://www.nngroup.com/articles/service-blueprints-definition/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

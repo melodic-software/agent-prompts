@@ -1,0 +1,37 @@
+{
+  "term": "Delay line",
+  "aka": ["digital delay line"],
+  "meaning": "A piece of memory that holds incoming sound for a set moment and then lets it out unchanged, the basic part inside echoes, room effects and swirling effects.",
+  "definition": "Buffer that outputs its input after a set number of samples, basic to delay-based effects.",
+  "phrases": [
+    "What stores sound briefly and plays it back a moment later inside an effect?",
+    "I want to code an echo by reading older sound from memory",
+    "Building a guitar echo pedal, which part holds the sound back?",
+    "my effect has to remember the last half second of sound, where do i keep it",
+    "a boss dd pedal keeps what i play for a moment, which part inside does that",
+    "i put sound in one end of an array and take it out later",
+    "memory that holds sound briefly",
+    "a conveyor belt for sound: goes on here, drops off there a moment later, nothing changed"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Live Audio Effect Reference (Ableton Reference Manual)",
+      "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Web Audio API (W3C)",
+      "url": "https://www.w3.org/TR/webaudio/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Digital delay line",
+      "url": "https://en.wikipedia.org/wiki/Digital_delay_line",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

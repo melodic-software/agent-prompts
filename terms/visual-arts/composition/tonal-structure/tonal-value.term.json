@@ -1,0 +1,31 @@
+{
+  "term": "Tonal value",
+  "aka": ["Value", "Color value"],
+  "meaning": "How light or dark a color is, regardless of whether it is red, blue or green; what is left of it in a black-and-white photo.",
+  "definition": "Lightness or darkness of a color, independent of hue and chroma.",
+  "phrases": [
+    "red and green look the same gray in a black-and-white photo",
+    "the word painters use for how light or dark a color is",
+    "my colors are pretty but everything looks equally bright and flat",
+    "i cannot tell which of my two tubes is darker, the blue or the red",
+    "ansel adams had numbered zones from black to white, what do painters go by",
+    "i squint and the colors go away, only bright and dim is left",
+    "brightness of a color, ignoring hue",
+    "my color-blind friend says my red and green are the same, what does he see there"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Lightness",
+      "url": "https://en.wikipedia.org/wiki/Lightness",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Material attributes of paints",
+      "url": "https://www.handprint.com/HP/WCL/pigmt3.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

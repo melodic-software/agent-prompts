@@ -1,0 +1,37 @@
+{
+  "term": "Phong shading",
+  "aka": ["Phong interpolation", "normal-vector interpolation shading"],
+  "meaning": "A model made of flat pieces looks round, with crisp shiny spots, because light is worked out at every dot instead of only at corners.",
+  "definition": "Shading method that interpolates vertex normals across a polygon and evaluates lighting per pixel.",
+  "phrases": [
+    "shiny spot on my round model looks blocky or vanishes between corners",
+    "make a low-detail ball look smooth with a clean highlight",
+    "calculate light at every dot instead of only at the corners",
+    "my low detail sphere shows faceted bands and i want a smooth glint",
+    "the smooth shading upgrade over gouraud in graphics class",
+    "i blend the surface directions across each face and colour every dot",
+    "per pixel light with blended normals",
+    "tricking a lumpy disco ball into looking perfectly round and glossy"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Mathematical Topics",
+      "url": "https://gamemath.com/book/graphics.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Basic Lighting, LearnOpenGL",
+      "url": "https://learnopengl.com/Lighting/Basic-Lighting",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

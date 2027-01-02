@@ -1,0 +1,31 @@
+{
+  "term": "Episodic memory",
+  "aka": [],
+  "meaning": "An AI helper's record of particular things that happened to it, such as what it tried last Tuesday and how that turned out.",
+  "definition": "Agent memory of specific past events, with their circumstances and outcomes.",
+  "phrases": [
+    "AI should recall what it tried last time and that it failed",
+    "let the assistant look up past sessions and what happened in them",
+    "assistant mentions a specific earlier conversation and when it took place",
+    "it went wrong last week, why can't the ai recall that day",
+    "chatgpt can dig up what we talked about on a certain day last month",
+    "i asked 'what did we do on friday' and it told the whole story",
+    "ai remembers what happened when",
+    "a diary for the robot, not an encyclopedia, monday tried this, tuesday it broke"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Cognitive Architectures for Language Agents",
+      "url": "https://arxiv.org/html/2309.02427",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is AI agent memory? (IBM)",
+      "url": "https://www.ibm.com/think/topics/ai-agent-memory",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

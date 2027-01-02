@@ -1,0 +1,37 @@
+{
+  "term": "Shapecast",
+  "aka": ["sweep query", "sweep test"],
+  "meaning": "Asking the game what a ball or box would bump into first if it were slid along a straight path, without really moving it.",
+  "definition": "Scene query that moves a shape along a path and reports the first hit, where and when.",
+  "phrases": [
+    "check whether a whole character fits along a path, not just a line",
+    "thin line check misses ledges, I need a thick one",
+    "camera should stop before its round volume bumps into a wall",
+    "my drone fits the gap according to the line check but its body hits the edges",
+    "godot has a node like the ray one, but with a ball or box pushed ahead",
+    "i roll an imaginary beach ball forward and it says where it would stop",
+    "wide probe first obstacle ahead",
+    "mover: push a cardboard copy of the sofa through the hallway first and see where it jams"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "ShapeCast3D (Godot Engine documentation)",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_shapecast3d.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Box2D documentation: Simulation",
+      "url": "https://box2d.org/documentation/md_simulation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Scene queries | Rapier",
+      "url": "https://rapier.rs/docs/user_guides/rust/scene_queries/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

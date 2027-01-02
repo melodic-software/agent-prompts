@@ -1,0 +1,31 @@
+{
+  "term": "Pulse animation",
+  "aka": ["Pulse", "Pulsing"],
+  "meaning": "A dot or gray placeholder gently fades dimmer and brighter again and again, without changing size, to show that something is live or still going on.",
+  "definition": "Looping animation that rhythmically fades an element's opacity to signal an ongoing state.",
+  "phrases": [
+    "gray boxes that keep getting lighter and darker while a page loads",
+    "red live dot that keeps dimming and brightening",
+    "show that recording is still running with a gentle repeating glow",
+    "visitors think the page froze while fetching data, let the blank spots breathe",
+    "sleeping macbook with the small white light that slowly breathes",
+    "the little circle goes pale, strong, pale, strong, and never stops",
+    "breathing light status dot",
+    "firefly that glows and dims in one place next to my name"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Animation, Tailwind CSS documentation",
+      "url": "https://tailwindcss.com/docs/animation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Apple WWDC24: What's new in SF Symbols 6",
+      "url": "https://developer.apple.com/videos/play/wwdc2024/10188/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

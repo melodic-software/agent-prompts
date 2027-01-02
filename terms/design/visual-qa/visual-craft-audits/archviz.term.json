@@ -1,0 +1,38 @@
+{
+  "term": "Archviz",
+  "aka": ["architectural visualization", "architectural rendering"],
+  "meaning": "Realistic computer pictures or walk-throughs of a house or interior that is not built yet, made so that clients and buyers can see it beforehand.",
+  "definition": "Visualization discipline producing images, animations and interactive walkthroughs of architectural designs.",
+  "phrases": [
+    "show a client the kitchen before the house is built",
+    "3D scene looks too clean and empty, like a property brochure",
+    "realistic pictures of unbuilt apartments on a developer's billboard",
+    "buyers can't read floor plans, i want to show them the flat beforehand",
+    "that unreal engine apartment in paris you can walk through, looks like a photo",
+    "i load my house plan and stroll through the rooms with sun coming in",
+    "photorealistic interior images for real estate",
+    "estate agent needs pictures of a house that is still a hole in the ground"
+  ],
+  "examples": [
+    {
+      "work": "Lumion",
+      "kind": "software",
+      "year": null,
+      "how": "Used by architects to make images and films of their designs"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Architectural rendering",
+      "url": "https://en.wikipedia.org/wiki/Architectural_rendering",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RebusArt featuring Hamid Reza Abbasi",
+      "url": "https://rebusfarm.net/blog/rebusart-featuring-hamid-reza-abbasi",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

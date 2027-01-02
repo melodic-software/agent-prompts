@@ -1,0 +1,31 @@
+{
+  "term": "Spatial conditioning",
+  "aka": ["Structural conditioning", "Spatial control"],
+  "meaning": "Giving a picture maker a map, such as an outline, stick figure or distance image, so that things land in exactly the place and pose you want.",
+  "definition": "Conditioning on spatially aligned inputs, such as edge, depth, pose or mask maps, to control layout.",
+  "phrases": [
+    "make the AI person stand in exactly this pose",
+    "keep the room layout from my sketch but change the style",
+    "rewording doesn't help, things are always in the wrong place",
+    "however i word it, the tower ends up in the middle, i want to fix the spot",
+    "gaugan from nvidia, paint a blob for the lake and the lake appears there",
+    "i draw lines for the walls and the finished room follows my lines",
+    "outline or skeleton fixes placement",
+    "on stage we tape marks on the floor for the actors, can i do that in ai images"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Adding Conditional Control to Text-to-Image Diffusion Models",
+      "url": "https://arxiv.org/abs/2302.05543",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sketch2Scene: Automatic Generation of Interactive 3D Game Scenes from User’s Casual Sketches",
+      "url": "https://huggingface.co/papers/2408.04567.md",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

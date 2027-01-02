@@ -1,0 +1,31 @@
+{
+  "term": "Input injection",
+  "aka": ["synthetic input", "simulated input"],
+  "meaning": "A program feeds made-up button presses, touches or mouse movements into a game or computer, which reacts as if a person had made them.",
+  "definition": "Programmatic generation of key, touch or controller input that software processes as user input.",
+  "phrases": [
+    "make a program press the controller buttons for me during checks",
+    "fake touches on a phone so that the app thinks a finger did it",
+    "move the mouse by code and have the game react normally",
+    "my check should press jump although no gamepad is plugged in",
+    "autohotkey pressing keys in a game while my hands are off the keyboard",
+    "the cursor moves and clicks by itself though nobody touches the mouse",
+    "fake key presses from code",
+    "a ghost finger on the touch screen, how do they do that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Simulate user input through input injection",
+      "url": "https://learn.microsoft.com/en-us/windows/apps/design/input/input-injection",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "src/lib/ui/input-synthesis/README.md - fuchsia - Git at Google",
+      "url": "https://fuchsia.googlesource.com/fuchsia/+show/main/src/lib/ui/input-synthesis/README.md",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

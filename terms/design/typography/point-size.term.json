@@ -1,0 +1,37 @@
+{
+  "term": "Point size",
+  "aka": ["type size"],
+  "meaning": "The number you pick to make letters bigger or smaller, like 12 in a text editor.",
+  "definition": "Size of type measured in points, nominally the height of the font’s em square.",
+  "phrases": [
+    "what does 12 mean next to the font name",
+    "how big should printed body text be",
+    "two fonts at the same number look different sizes",
+    "setting to make letters larger in a document",
+    "measurement unit for lettering height",
+    "number dropdown beside the typeface menu",
+    "printers measure of letter size, about 72 per inch",
+    "what size for headings on a flyer"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Arabic and Persian Layout Requirements",
+      "url": "https://www.w3.org/TR/alreq/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design Dictionary from Figma",
+      "url": "https://www.figma.com/dictionary/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Optical size",
+      "url": "https://en.wikipedia.org/wiki/Optical_size",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

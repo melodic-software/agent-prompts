@@ -1,0 +1,31 @@
+{
+  "term": "Expand and contract",
+  "aka": ["parallel change", "expand-and-contract pattern"],
+  "meaning": "To rename or reshape something that others rely on, first add the new form beside the old, move everybody over, and only then delete the old.",
+  "definition": "Pattern for breaking changes: add the new form, migrate consumers, then remove the old.",
+  "phrases": [
+    "renaming a database column broke the program that was still running",
+    "change a shared interface without breaking anybody who uses it",
+    "add new field, copy the data, remove the old field later",
+    "the old app still reads the old column while the new one needs a different name",
+    "martin fowler's site has a page about changing an interface in three steps",
+    "for two weeks both fields are filled, then i throw away the first one",
+    "add new, migrate, delete old",
+    "build the new bridge next to the old one, move the cars, then tear the old one down"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Using the expand and contract pattern",
+      "url": "https://www.prisma.io/dataguide/types/relational/expand-and-contract-pattern",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Parallel Change",
+      "url": "https://martinfowler.com/bliki/ParallelChange.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

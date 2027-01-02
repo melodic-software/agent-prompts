@@ -1,0 +1,44 @@
+{
+  "term": "Pixelation",
+  "aka": [],
+  "meaning": "The picture breaks into big, visible square blocks of single colors, by accident from enlarging, or on purpose for an old look or to hide a face.",
+  "definition": "Visible square pixel blocks from enlarging a low-resolution image, or applied deliberately as an effect.",
+  "phrases": [
+    "my picture turned into big squares when I enlarged it",
+    "make a 3D scene look like an old blocky game",
+    "face on the news hidden behind colored squares",
+    "number plate in my clip must be unreadable, cover it with little tiles",
+    "the sims puts colored squares over people in the shower",
+    "everything looks as if it were built from lego bricks",
+    "coarse mosaic squares instead of detail",
+    "i do cross-stitch and need my photo as a grid of plain colored squares"
+  ],
+  "examples": [
+    {
+      "work": "Westworld",
+      "kind": "film",
+      "year": 1973,
+      "how": "The robot gunslinger sees the world as coarse colored blocks."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Deriving and Evaluating a Detailed Taxonomy of Game Bugs",
+      "url": "https://arxiv.org/pdf/2311.16645.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pixelation",
+      "url": "https://en.wikipedia.org/wiki/Pixelation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Nonblurry integer-ratio scaling (Marat Tanalin)",
+      "url": "https://tanalin.com/en/articles/integer-scaling/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

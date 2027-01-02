@@ -1,0 +1,31 @@
+{
+  "term": "Potential field",
+  "aka": ["Artificial potential field"],
+  "meaning": "The goal pulls like a magnet and obstacles push away, so a character simply slides downhill toward the goal, but sometimes gets stuck in a dip.",
+  "definition": "Scalar field in which goals attract and obstacles repel, steering a mover down the combined gradient.",
+  "phrases": [
+    "goal attracts my robot and walls repel it, like magnets",
+    "units get stuck in a U-shaped wall because pull and push cancel out",
+    "move troops with attraction and repulsion instead of planning a route",
+    "my robot halts between two walls and trembles because everything pushes equally",
+    "berkeley's starcraft bot whose flyers were pushed and pulled by invisible forces",
+    "marble rolls down into the goal and every obstacle is a little hill",
+    "attract goal repel obstacles forces",
+    "toward the smell of bread, away from barking dogs, and in between i stand still"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Generic Guard AI in Stealth Game with Composite Potential Fields",
+      "url": "https://arxiv.org/pdf/2508.18527",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Motion planning",
+      "url": "https://en.wikipedia.org/wiki/Motion_planning",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

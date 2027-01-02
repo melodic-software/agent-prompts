@@ -1,0 +1,31 @@
+{
+  "term": "Convex hull",
+  "aka": [],
+  "meaning": "The tightest outline around a shape or set of points with no dents, like a rubber band stretched around nails on a board.",
+  "definition": "Smallest convex shape containing a given set of points or object.",
+  "phrases": [
+    "stretch a rubber band around my points and get the outline",
+    "simple shape without dents around a complicated model for collisions",
+    "outline that encloses all trees on my map",
+    "my physics engine refuses my star-shaped rock, i need a simpler shell around it",
+    "blender's rigid body shape setting that wraps the model without hollows",
+    "i lay a string around all my pins and pull it tight",
+    "shrink wrap outline, no hollows",
+    "like wrapping a bicycle as a gift, the paper bridges all the gaps"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Convex hull",
+      "url": "https://en.wikipedia.org/wiki/Convex_hull",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deep Dive: The soft body physics of JellyCar, explained",
+      "url": "https://gamedeveloper.com/programming/deep-dive-the-soft-body-physics-of-jelly-car-explained",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

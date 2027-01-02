@@ -1,0 +1,31 @@
+{
+  "term": "ReBAC",
+  "aka": ["Relationship-based access control"],
+  "meaning": "Who may open something follows from how people and things are connected: you can read this file because you belong to the team that owns its folder.",
+  "definition": "Access control model deriving permissions from a graph of relationships between subjects and resources.",
+  "phrases": [
+    "Access should follow who owns, shares or belongs to what",
+    "Let everyone in a team see whatever sits inside the team's folder",
+    "How do shared online documents know that my friend's friend may not look?",
+    "managers should see files of whoever reports to them, following the org chart",
+    "google drive lets me open a file because its folder was shared with my group",
+    "i got added to the team and suddenly could open all the projects under it",
+    "access through ownership, membership, folder links",
+    "come in the treehouse if you're a friend of somebody in my brother's club"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Relationship-based access control",
+      "url": "https://en.wikipedia.org/wiki/Relationship-based_access_control",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Authorization Cheat Sheet",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

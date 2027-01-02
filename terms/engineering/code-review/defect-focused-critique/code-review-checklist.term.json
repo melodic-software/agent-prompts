@@ -1,0 +1,33 @@
+{
+  "term": "Code review checklist",
+  "aka": ["Review checklist"],
+  "meaning": "A fixed list of points that a colleague ticks off while reading someone's program changes, such as empty input, error handling and tests, so nothing is forgotten.",
+  "definition": "List of items reviewers verify on each change, often distilled from recurring defects.",
+  "phrases": [
+    "what should I look at when checking a colleague's program changes",
+    "we keep overlooking the same mistakes, I want a list to tick off",
+    "new team member asks what to look for before approving a pull request",
+    "i approved something without thinking of the error case, how do i stop forgetting things",
+    "pilots go through a list before takeoff, i want that for reading someone's code",
+    "i go down the points, tests yes, names yes, passwords no, and then approve",
+    "points to check in colleague's code",
+    "nurse here, before surgery we tick off a sheet, is there one for checking programs",
+    "checklist",
+    "review checklist"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Subagents (Claude Code documentation)",
+      "url": "https://code.claude.com/docs/en/sub-agents",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Best practices for peer code review, SmartBear",
+      "url": "https://smartbear.com/learn/code-review/best-practices-for-peer-code-review/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

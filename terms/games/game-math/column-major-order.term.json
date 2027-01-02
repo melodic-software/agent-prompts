@@ -1,0 +1,43 @@
+{
+  "term": "Column-major order",
+  "aka": ["column-major"],
+  "meaning": "The grid of numbers is saved in memory going down each column first, then moving to the next column.",
+  "definition": "Memory layout that stores a matrix or multidimensional array one column after another.",
+  "phrases": [
+    "My matrix comes out flipped when sent to the shader",
+    "Numbers in the grid are stored down first, not across",
+    "Why does OpenGL want my array in a different order?",
+    "Position values end up in the wrong slots of the array",
+    "How are a table's cells laid out in memory?",
+    "Library A and library B read my 16 numbers differently",
+    "Is the translation at index 12 or index 3?",
+    "Convert grid storage between two math libraries"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "ARB_uniform_buffer_object extension specification",
+      "url": "https://registry.khronos.org/OpenGL/extensions/ARB/ARB_uniform_buffer_object.txt",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Odin overview",
+      "url": "https://odin-lang.org/docs/overview/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "3D Tiles Specification, Open Geospatial Consortium",
+      "url": "https://docs.ogc.org/cs/22-025r4/22-025r4.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LLVM Language Reference Manual",
+      "url": "https://llvm.org/docs/LangRef.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

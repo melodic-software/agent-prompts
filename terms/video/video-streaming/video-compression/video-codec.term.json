@@ -1,0 +1,44 @@
+{
+  "term": "Video codec",
+  "aka": ["Codec"],
+  "meaning": "The method that shrinks moving pictures for storage or sending and restores them for viewing. If a device does not know it, you hear sound but see nothing.",
+  "definition": "Format, software or hardware that compresses and decompresses digital video.",
+  "phrases": [
+    "video file plays sound but the picture stays black",
+    "shrink a huge recording so that it can be sent online",
+    "what H.264 and AV1 are, in general",
+    "tv says format not supported although the file ends in mp4",
+    "windows wanted me to pay a dollar to open my iphone video",
+    "i hear people talk but see nothing, it says i must install something",
+    "shrinks and unpacks moving pictures",
+    "secret language for films, sender and watcher both have to speak it"
+  ],
+  "examples": [
+    {
+      "work": "H.264/AVC",
+      "kind": "standard",
+      "year": 2003,
+      "how": "A widely used compression standard for web video and Blu-ray."
+    },
+    {
+      "work": "HandBrake",
+      "kind": "software",
+      "year": null,
+      "how": "Lets users choose the compression method of the new file."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Video codec",
+      "url": "https://en.wikipedia.org/wiki/Video_codec",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Web video codec guide - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Video_codecs",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

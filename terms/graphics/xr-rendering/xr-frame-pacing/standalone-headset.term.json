@@ -1,0 +1,44 @@
+{
+  "term": "Standalone headset",
+  "aka": ["all-in-one headset", "standalone VR headset"],
+  "meaning": "Virtual reality goggles with the computer and battery built in: you put them on and play, with no cable, PC or console.",
+  "definition": "Untethered headset with built-in compute, battery, displays and tracking.",
+  "phrases": [
+    "VR goggles that work without a gaming PC",
+    "want to try VR without cables or outside sensors",
+    "is there a VR set like Quest that needs no computer",
+    "take goggles on holiday and play in the hotel without lugging a tower",
+    "pico 4 works by itself, the old rift needed my big pc",
+    "i charge it, put it on my head and it starts, nothing plugged in",
+    "all in one goggles, own battery",
+    "grandpa has no computer, what goggles can i give him"
+  ],
+  "examples": [
+    {
+      "work": "Meta Quest 2",
+      "kind": "device",
+      "year": null,
+      "how": "Runs VR games by itself, without a PC."
+    },
+    {
+      "work": "Oculus Go",
+      "kind": "device",
+      "year": null,
+      "how": "An early headset with computer and battery built in."
+    }
+  ],
+  "sources": [
+    {
+      "title": "What Is a Headset? Definition and How It Works",
+      "url": "https://unity.com/glossary/headset",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Virtual reality headset",
+      "url": "https://en.wikipedia.org/wiki/Virtual_reality_headset",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

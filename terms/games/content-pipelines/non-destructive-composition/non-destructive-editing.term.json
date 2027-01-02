@@ -1,0 +1,44 @@
+{
+  "term": "Non-destructive editing",
+  "aka": ["Non-destructive workflow"],
+  "meaning": "However much you change a picture, film or model, the original stays untouched, and every single change can still be adjusted or removed later.",
+  "definition": "Editing method that stores changes separately from the original, which is never overwritten.",
+  "phrases": [
+    "change the photo's colors but keep the original underneath",
+    "undo one early change without losing everything I did after it",
+    "cut a film without altering the recorded camera files",
+    "client changes his mind every week, i must get back to the raw picture",
+    "lightroom lets me press reset and the photo looks like straight from the camera",
+    "i can still turn off the blur from yesterday and the rest stays",
+    "edit keep original adjust later",
+    "i draw on tracing paper over the plan, never on the plan, how in photos"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Lightroom",
+      "kind": "software",
+      "year": null,
+      "how": "Photo adjustments are stored as instructions while the original stays unchanged."
+    },
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Modifiers reshape a model while its basic shape stays editable."
+    }
+  ],
+  "sources": [
+    {
+      "title": "USD Basics: Stage, Prims, and Layers",
+      "url": "https://learn.foundry.com/nuke/17.1/content/comp_environment/usd-3d-comp/usd-basics.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Adobe Lightroom vs. Photoshop: decision guide | Adobe",
+      "url": "https://www.adobe.com/creativecloud/photography/lightroom-vs-photoshop.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

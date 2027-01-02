@@ -1,0 +1,25 @@
+{
+  "term": "Volumetric sound source",
+  "aka": ["volumetric emitter", "volumetric sound emitter"],
+  "meaning": "A large thing, such as a waterfall or a crowd, sounds as big as it is and surrounds you when you stand inside it.",
+  "definition": "Sound source with spatial extent, heard as wide up close, enveloping inside and narrower with distance.",
+  "phrases": [
+    "the waterfall sounds tiny, as if from a single dot",
+    "make a whole crowd sound wide and surround me",
+    "walking into a swarm of insects and hearing it all around",
+    "i stand in the middle of my stadium and the cheering still comes from one point",
+    "right below niagara falls the roar comes from everywhere, in my game it doesn't",
+    "i walk through the fire area and the crackling flips from my left ear to my right",
+    "big object, wide noise all around",
+    "an ocean is not a mosquito, so it shouldn't sound like a tiny dot"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Locale en gb",
+      "url": "https://developers.meta.com/vr/design/immersive_sound/?locale=en_GB",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

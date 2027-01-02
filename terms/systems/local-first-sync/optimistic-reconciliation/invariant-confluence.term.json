@@ -1,0 +1,31 @@
+{
+  "term": "Invariant confluence",
+  "aka": ["I-confluence"],
+  "meaning": "A test of whether copies may change separately without asking each other: if each obeys a business rule, does the combined result always still obey it?",
+  "definition": "Property that merging replica states that each satisfy an invariant always yields a state satisfying it.",
+  "phrases": [
+    "two offline cash desks each stayed within budget but together they overspent",
+    "which rules still hold after separately changed copies are combined",
+    "can both branches take withdrawals without a call and never go below zero",
+    "which of my business rules need a central check and which can every branch follow alone",
+    "peter bailis wrote a paper on databases that avoid coordination, the test in there",
+    "each copy is fine by itself, we merge them, and suddenly the rule is broken",
+    "merged copies still satisfy rule",
+    "two secretaries book rooms without talking to each other, when can that go wrong"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Coordination Avoidance in Database Systems",
+      "url": "https://arxiv.org/abs/1402.2237",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Conflict-free replicated data type",
+      "url": "https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

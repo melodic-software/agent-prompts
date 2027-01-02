@@ -1,0 +1,37 @@
+{
+  "term": "Affinity rule",
+  "aka": ["affinity"],
+  "meaning": "Says which programs should share a machine, stay apart, or prefer certain machines.",
+  "definition": "Scheduling rule that attracts pods to, or repels them from, particular nodes or other pods.",
+  "phrases": [
+    "keep my two copies on different machines",
+    "put the cache next to the app that uses it",
+    "make certain programs prefer the machines with graphics cards",
+    "one server died and took all copies with it",
+    "control which pods end up side by side",
+    "tell the scheduler who likes or avoids whom",
+    "placement preferences for containers",
+    "anti together rule for cluster programs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Tenant Isolation: Amazon EKS Best Practices",
+      "url": "https://docs.aws.amazon.com/eks/latest/best-practices/tenant-isolation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Kubernetes documentation: Resource Quotas",
+      "url": "https://kubernetes.io/docs/concepts/policy/resource-quotas/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Isolate your workloads in dedicated node pools | GKE security | Google Cloud Documentation",
+      "url": "https://cloud.google.com/kubernetes-engine/docs/how-to/isolate-workloads-dedicated-nodes",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

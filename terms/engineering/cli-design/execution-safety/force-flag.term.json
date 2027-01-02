@@ -1,0 +1,31 @@
+{
+  "term": "Force flag",
+  "aka": ["--force", "-f"],
+  "meaning": "An extra you type to make a command go ahead although it refuses or warns, for example to overwrite or delete something protected.",
+  "definition": "Option telling a command to override safety checks and act despite a warning or refusal.",
+  "phrases": [
+    "command refuses because the file already exists, do it anyway",
+    "how to push to Git after it rejects my rewritten history",
+    "tool protects the folder but I really want it gone",
+    "it says directory not empty and stops, but i know what i am doing",
+    "windows taskkill needs an extra letter when a frozen program will not close",
+    "i added one more letter and it stopped arguing and just did it",
+    "override warning and do it anyway",
+    "crowbar option, the door is locked but i am the owner"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "git-push documentation",
+      "url": "https://git-scm.com/docs/git-push",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Command Line Interface Guidelines",
+      "url": "https://clig.dev/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

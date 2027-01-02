@@ -1,0 +1,37 @@
+{
+  "term": "Gradient norm",
+  "aka": ["grad norm"],
+  "meaning": "A single number, watched on a chart while an AI learns, that tells how big the overall push to change its inner settings is at each step.",
+  "definition": "Magnitude, usually the L2 norm, of the gradient vector, monitored as a training stability signal.",
+  "phrases": [
+    "which number shows that my AI's learning is about to blow up",
+    "chart with sudden peaks just before the learning went wrong",
+    "measure how strongly each batch pulls on the whole network",
+    "want an early warning on the dashboard before the loss explodes",
+    "hugging face trainer prints loss, learning rate and a third number that spikes sometimes",
+    "a value in my training log jumps from 0.8 to 300 just before the crash",
+    "length of whole gradient vector",
+    "meter that shows how hard the teacher tugs the pupil's sleeve at every lesson"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "KTO Trainer - TRL",
+      "url": "https://huggingface.co/docs/trl/kto_trainer",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Small-scale proxies for large-scale Transformer training instabilities",
+      "url": "https://ar5iv.labs.arxiv.org/html/2309.14322",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deep Learning Tuning Playbook",
+      "url": "https://github.com/google-research/tuning_playbook",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

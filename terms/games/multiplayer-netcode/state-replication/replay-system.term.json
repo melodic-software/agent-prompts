@@ -1,0 +1,44 @@
+{
+  "term": "Replay system",
+  "aka": ["match replay"],
+  "meaning": "After an online match, you can watch it all again from any angle, pause it and look through other players' eyes, because the game saved the events, not a video.",
+  "definition": "Engine feature that records a match as game data and plays it back with free camera and time controls.",
+  "phrases": [
+    "watch my finished match again from the enemy's view",
+    "save matches in small files instead of recording video",
+    "free camera over a past round in a battle royale",
+    "how did he get me, i want to fly around and see it from his side afterwards",
+    "halo 3 theater, fly around my finished game and stop it anywhere",
+    "after the match i press watch and hop from one player to the next",
+    "rewatch finished match any camera",
+    "sports tv shows the goal again, but i want to pick where the camera stands"
+  ],
+  "examples": [
+    {
+      "work": "StarCraft II: Wings of Liberty",
+      "kind": "game",
+      "year": 2010,
+      "how": "Finished matches are saved as small files to study later."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Using the Replay System in Unreal Engine - Epic Games",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/using-the-replay-system-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Learning Team-Based Esport Games: Success Factors in Learning from Spectating",
+      "url": "https://etheses.whiterose.ac.uk/31146/1/LearningTeamBasedEsportGamesThesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "TGM Guide - TetrisWiki",
+      "url": "https://tetris.wiki/TGM_Guide",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

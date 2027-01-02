@@ -1,0 +1,44 @@
+{
+  "term": "Offline mode",
+  "aka": ["offline play"],
+  "meaning": "You can keep playing without an internet connection, for example on a train, because the game does not need to reach the company's computers.",
+  "definition": "Mode running a game without internet, handling rules, opponents and saves on the device.",
+  "phrases": [
+    "can I play this on a plane without any internet",
+    "want our game to stay playable after the servers are switched off",
+    "SimCity needed a connection at launch and later let you play without it",
+    "our cabin has no wifi, will the game even start",
+    "diablo 3 on pc always needed the internet, on playstation it didn't",
+    "i pulled the cable and the game still goes on happily",
+    "play alone without internet connection",
+    "grandma asks if the game needs the wifi box or runs by itself"
+  ],
+  "examples": [
+    {
+      "work": "Suicide Squad: Kill the Justice League",
+      "kind": "game",
+      "year": 2024,
+      "how": "A later update made it playable without a connection."
+    },
+    {
+      "work": "Redfall",
+      "kind": "game",
+      "year": 2023,
+      "how": "Its final update added play without a connection."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Always-on DRM",
+      "url": "https://en.wikipedia.org/wiki/Always-on_DRM",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dune: Awakening's survival systems might do the impossible: make smashing boulders and collecting water fun | PC Gamer",
+      "url": "https://www.pcgamer.com/games/mmo/dune-awakenings-survival-systems-might-do-the-impossible-make-smashing-boulders-and-collecting-water-fun",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "term": "For loop",
+  "aka": [],
+  "meaning": "Code that repeats the same steps for every item in a list, or a set number of times.",
+  "definition": "Loop that runs its body once per element of a sequence or per value of a counter.",
+  "phrases": [
+    "do the same thing for every item in a list",
+    "repeat code exactly ten times",
+    "rename all files in a folder with a script",
+    "i have hundreds of items and do not want to copy the line for each",
+    "the repeat block with a counter in game coding lessons",
+    "i see int i = 0, i < 10, i++ in brackets",
+    "repeat code for each element counted",
+    "go round the merry go round five times then stop, in code"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Odin overview",
+      "url": "https://odin-lang.org/docs/overview/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Auto-Vectorization in LLVM",
+      "url": "https://llvm.org/docs/Vectorizers.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GDScript: An introduction to dynamic languages — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_advanced.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dafny Reference Manual",
+      "url": "https://dafny.org/latest/DafnyRef/DafnyRef",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "C++ Core Guidelines",
+      "url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Additive synthesis",
+  "aka": [],
+  "meaning": "An electronic sound is built from nothing by stacking many pure, whistle-like tones, each with its own loudness, until they blend into an organ or a bell.",
+  "definition": "Sound synthesis that creates timbre by summing sine-wave partials, each with its own amplitude envelope and frequency.",
+  "phrases": [
+    "build a bell sound by stacking lots of simple pure tones",
+    "I want to control every overtone of my sound separately",
+    "how do organ drawbars make different sounds",
+    "i want to make an organ tone from scratch out of plain whistles",
+    "the hammond organ mixes nine plain tones per key, how do i copy that",
+    "i put one beep on top of another and slowly it becomes one rich sound",
+    "many plain beeps piled into one",
+    "lego bricks of clean sound, pile them up until it is a trumpet"
+  ],
+  "examples": [
+    {
+      "work": "Hammond organ",
+      "kind": "device",
+      "year": null,
+      "how": "Drawbars mix tones of different pitch into one organ sound."
+    },
+    {
+      "work": "Kawai K5000",
+      "kind": "device",
+      "year": null,
+      "how": "The synthesizer builds sounds from many separately controlled harmonics."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Acoustics Chapter One: Wave Shape 2",
+      "url": "https://cmtext.com/acoustics/chapter1_shape2.php",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Additive synthesis",
+      "url": "https://en.wikipedia.org/wiki/Additive_synthesis",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Electronic Music Production Glossary: The Killer List of Every Term You Need",
+      "url": "https://www.edmprod.com/electronic-music-production-glossary/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

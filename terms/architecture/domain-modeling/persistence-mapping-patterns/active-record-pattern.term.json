@@ -1,0 +1,44 @@
+{
+  "term": "Active record pattern",
+  "aka": ["Active record"],
+  "meaning": "Each object in the program stands for one row of a database table, holds the business rules for it, and can save, load or delete itself.",
+  "definition": "Data source pattern in which each object wraps one table row, combining data access with domain logic.",
+  "phrases": [
+    "Why does every object in this code have its own save button built in?",
+    "I want simple objects that store themselves without a separate storage class",
+    "In Ruby on Rails, each class matches a table and saves itself",
+    "for a small web shop i just want to write customer.save and be finished",
+    "laravel's eloquent, where the user class is the users table",
+    "i make a new object, set the name, call save, and a line is in the table",
+    "object equals row, saves itself",
+    "every index card in my box can file itself away and pull itself out"
+  ],
+  "examples": [
+    {
+      "work": "Patterns of Enterprise Application Architecture",
+      "kind": "book",
+      "year": 2002,
+      "how": "Describes and names the pattern."
+    },
+    {
+      "work": "Ruby on Rails",
+      "kind": "software",
+      "year": null,
+      "how": "Its database library is named after the pattern."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Active record pattern",
+      "url": "https://en.wikipedia.org/wiki/Active_record_pattern",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Active Record (Martin Fowler)",
+      "url": "https://www.martinfowler.com/eaaCatalog/activeRecord.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Toast notification",
+  "aka": ["Toast", "snackbar"],
+  "meaning": "A small message box pops up in a corner of the screen, tells you something such as a finished download or new mail, and fades after a few seconds.",
+  "definition": "Brief, non-modal message that appears over the interface and dismisses itself.",
+  "phrases": [
+    "little box slides into the corner and vanishes after seconds",
+    "tell users the file was saved without making them click OK",
+    "Windows popup in the lower right corner about a new email",
+    "i want small messages in the corner that go away on their own, no clicking needed",
+    "steam box at the bottom right telling me a friend has started a game",
+    "something pops up at the edge, i barely read it and it is gone again",
+    "corner pop-up disappears by itself",
+    "the breakfast bread thing that jumps up on the computer with a message"
+  ],
+  "examples": [
+    {
+      "work": "Android",
+      "kind": "software",
+      "year": null,
+      "how": "Apps can show a short text message over the screen."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Toasts overview, Android Developers",
+      "url": "https://developer.android.com/guide/topics/ui/notifiers/toasts",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Toast notification",
+      "url": "https://en.wikipedia.org/wiki/Toast_notification",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

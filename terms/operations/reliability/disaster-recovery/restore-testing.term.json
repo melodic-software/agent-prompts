@@ -1,0 +1,31 @@
+{
+  "term": "Restore testing",
+  "aka": ["restore test", "restore drill"],
+  "meaning": "Regularly bringing saved copies back to life on a spare machine, to prove that they really work before the day they are needed.",
+  "definition": "Periodic trial restoration of backups to verify completeness, usability and recovery time.",
+  "phrases": [
+    "our backups were empty when we finally needed them",
+    "how to know whether a backup can really be used",
+    "company lost data because nobody had ever tried its backups",
+    "backup job says success every night but nobody ever opened one of the files",
+    "pixar nearly lost toy story 2 because the stored copies turned out to be broken",
+    "i load last night's copy onto an empty computer and look if everything is there",
+    "practice recovering from backup",
+    "fire drill, but for getting our files back"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Restore testing (AWS Backup)",
+      "url": "https://docs.aws.amazon.com/aws-backup/latest/devguide/restore-testing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Architecture strategies for designing a reliability testing strategy - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/reliability/reliability-test",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Page token",
+  "aka": ["Opaque page token", "Continuation token", "Pagination token"],
+  "meaning": "Each batch of a long list comes with a meaningless-looking string; send it back unchanged to get the next batch, until no string comes anymore.",
+  "definition": "Opaque string returned with a page, which the client sends back to get the next page.",
+  "phrases": [
+    "reply has only 100 results and a strange string, how to get more",
+    "how do I fetch the next part of a list without page numbers",
+    "YouTube data reply ends with a random string for the following results",
+    "my script copies only the first batch of files and thinks that is everything",
+    "amazon s3 listing stops at 1000 files and says istruncated true",
+    "i paste the gibberish from the last answer into my next question and more comes",
+    "cursor string for next results",
+    "librarian gives me a slip, i hand it back and get the next pile of books"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "AIP-158: Pagination",
+      "url": "https://google.aip.dev/158",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AWS Glossary - AWS Glossary",
+      "url": "https://docs.aws.amazon.com/glossary/latest/reference/glos-chap.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "term": "Aggro",
+  "aka": ["hate", "threat", "enmity"],
+  "meaning": "Monsters choose whom to attack by how much each player has annoyed them, so hitting or healing too much makes them turn on you.",
+  "definition": "Enemy hostility toward a character, often tracked as a threat score that decides attack targets.",
+  "phrases": [
+    "monster suddenly leaves the knight and runs at me",
+    "make enemies attack the sturdy player instead of the healer",
+    "World of Warcraft boss turned around and killed our mage",
+    "i heal the group and every monster comes straight for me, what did i do",
+    "final fantasy xiv, the paladin must keep the boss's eyes on himself",
+    "i hit once too often, the big one turns round and looks at me",
+    "who the monster is angry at",
+    "kindergarten teacher: which child annoyed the dragon most, because that one gets chased"
+  ],
+  "examples": [
+    {
+      "work": "EverQuest",
+      "kind": "game",
+      "year": 1999,
+      "how": "Groups rely on a tank to hold a monster's attention."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Glossary of video game terms",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AGGRO Definition & Meaning | Dictionary.com",
+      "url": "https://www.dictionary.com/browse/aggro",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Threat",
+      "url": "https://warcraft.wiki.gg/wiki/Threat",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

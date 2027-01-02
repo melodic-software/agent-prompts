@@ -1,0 +1,37 @@
+{
+  "term": "Fault localization",
+  "aka": ["Bug localization", "Fault isolation"],
+  "meaning": "Working out which part of a large program or machine holds the mistake, before anyone starts to repair it.",
+  "definition": "Process of identifying the code or component responsible for a failure, manually or by ranking suspicious locations.",
+  "phrases": [
+    "which of our twenty files contains the mistake",
+    "narrow down where the problem sits before changing anything",
+    "is the error in the app, the server or the database",
+    "before i touch anything i want to know which module is to blame",
+    "tarantula, the research tool that paints suspicious lines red",
+    "i switch off one part after another to see which one makes the error",
+    "pinpoint faulty part of large system",
+    "plumber: it drips in the cellar, but which pipe behind the wall is it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Causal AI-based Root Cause Identification: Research to Practice at Scale",
+      "url": "https://export.arxiv.org/pdf/2502.18240",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deductive Verification",
+      "url": "https://en.wikipedia.org/wiki/Deductive_Verification",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Statistical Debugging, The Debugging Book",
+      "url": "https://www.debuggingbook.org/html/StatisticalDebugger.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

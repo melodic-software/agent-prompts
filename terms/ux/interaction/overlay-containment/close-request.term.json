@@ -1,0 +1,31 @@
+{
+  "term": "Close request",
+  "aka": [],
+  "meaning": "Pressing Escape on a computer, or using the back button or back swipe on a phone, both tell the open popup to go away.",
+  "definition": "Platform-standard user signal to close the topmost open element, such as Esc or Android's back gesture.",
+  "phrases": [
+    "pressing Escape does nothing when the popup is open",
+    "phone back button should shut the popup, not leave the page",
+    "one piece of code for Escape and the Android back gesture",
+    "android users lose their filled in form because going back leaves the site, not the popup",
+    "youtube on android, going back first shuts the comments and only then the video",
+    "i press esc and the little window in front goes away",
+    "esc key or back shuts popup",
+    "dad uses the corner key, on the phone he swipes, both make the box disappear"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Close requests and close watchers, HTML Living Standard",
+      "url": "https://html.spec.whatwg.org/multipage/interaction.html#close-requests-and-close-watchers",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CloseWatcher, MDN Web Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/CloseWatcher",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

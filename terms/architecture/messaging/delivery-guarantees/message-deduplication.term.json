@@ -1,0 +1,31 @@
+{
+  "term": "Message deduplication",
+  "aka": ["duplicate detection"],
+  "meaning": "The system spots that a message is a repeat of an earlier one, for instance by its number, and throws the extra copy away.",
+  "definition": "Detection and discarding of repeated messages, usually by message ID.",
+  "phrases": [
+    "same order was submitted twice because the sender tried again",
+    "throw away extra copies before they reach my program",
+    "shaky phone connection sends the same form several times",
+    "the same event gets passed on twice, i want only the first to get through",
+    "gmail shows one mail even if i get it directly and through a mailing list",
+    "i send two messages with the same number and only one comes out",
+    "drop repeated messages by id",
+    "grandma gets the same postcard twice and throws the second one away unread"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Duplicate detection (Azure Service Bus)",
+      "url": "https://learn.microsoft.com/en-us/azure/service-bus-messaging/duplicate-detection",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Messaging - Apache Pulsar",
+      "url": "https://pulsar.apache.org/docs/concepts-messaging/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

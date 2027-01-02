@@ -1,0 +1,31 @@
+{
+  "term": "Compute shader",
+  "aka": [],
+  "meaning": "A program that uses the graphics card for general parallel calculation, such as moving a million particles or blurring a picture, without drawing any triangles.",
+  "definition": "Shader stage outside the graphics pipeline for general-purpose work by workgroups, with read-write resource access.",
+  "phrases": [
+    "move a million particles on the graphics card instead of the processor",
+    "run my own calculation on the GPU without drawing anything",
+    "blur an image with many threads that can share their results",
+    "my fluid simulation crawls on the processor, could the video card do the math instead",
+    "the kind of program behind sebastian lague's slime mold and ant videos",
+    "i only want numbers back from the graphics card, no picture at all",
+    "general math program on graphics card",
+    "can the picture chip in my pc also do sums, like for my physics homework"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Direct3D 11: Compute Shader Overview",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/direct3d11/direct3d-11-advanced-stages-compute-shader",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Compute shader",
+      "url": "https://en.wikipedia.org/wiki/Compute_shader",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

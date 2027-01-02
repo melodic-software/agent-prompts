@@ -1,0 +1,50 @@
+{
+  "term": "Room template",
+  "aka": ["room prefab", "prefab room"],
+  "meaning": "A chamber designed by hand in advance, with its walls, doors and contents, that the computer picks and places in different arrangements to build each random level.",
+  "definition": "Reusable hand-authored room with marked door positions, placed and connected by a level generator.",
+  "phrases": [
+    "same hand-made chamber shows up again in a different random level",
+    "mix hand-designed chambers into randomly assembled levels",
+    "how Enter the Gungeon builds floors from ready-made pieces",
+    "fully random levels look like mush, i want to draw the good parts myself",
+    "spelunky levels are put together from small pieces that somebody drew beforehand",
+    "the same pit with the same three chests again, just somewhere else in the level",
+    "premade level pieces, shuffled",
+    "like ready-built classrooms that a crane drops wherever the school needs one"
+  ],
+  "examples": [
+    {
+      "work": "Enter the Gungeon",
+      "kind": "game",
+      "year": 2016,
+      "how": "Floors combine hand-made chambers into a new layout every run."
+    },
+    {
+      "work": "The Binding of Isaac",
+      "kind": "game",
+      "year": 2011,
+      "how": "Each floor draws its chambers from a pool of designed layouts."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Constructive generation methods for dungeons and levels",
+      "url": "https://repository.tudelft.nl/file/File_e084f3c7-cedf-4fe5-93b7-8e1b20232fab",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Room templates - Edgar for Unity",
+      "url": "https://ondrejnepozitek.github.io/Edgar-Unity/docs/basics/room-templates/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Constructive generation methods for dungeons and levels",
+      "url": "https://www.pcgbook.com/chapter03.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

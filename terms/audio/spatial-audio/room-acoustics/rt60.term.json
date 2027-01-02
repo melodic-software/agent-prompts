@@ -1,0 +1,31 @@
+{
+  "term": "RT60",
+  "aka": ["reverberation time", "reverb time", "decay time", "T60"],
+  "meaning": "How many seconds a room needs to go quiet after a sound stops, measured until the level has dropped by sixty decibels.",
+  "definition": "Reverberation time: seconds for sound level to decay 60 decibels after the source stops.",
+  "phrases": [
+    "how many seconds does a church keep ringing after the organ stops",
+    "number that says how echoey a room is",
+    "speech in our classroom is unclear because the room rings too long",
+    "builder says our canteen must get under one second, one second of what",
+    "inchindown oil tank in scotland holds the record, how is that ringing measured",
+    "i burst a balloon and the app shows 2.3 seconds",
+    "seconds until hall is silent",
+    "how do i prove with a number that the gym is too echoey to sing in"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Pyroomacoustics: Room Simulation",
+      "url": "https://pyroomacoustics.readthedocs.io/en/pypi-release/pyroomacoustics.room.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reverberation time",
+      "url": "https://en.wikipedia.org/wiki/Reverberation_time",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

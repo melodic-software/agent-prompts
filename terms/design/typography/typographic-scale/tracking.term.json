@@ -1,0 +1,31 @@
+{
+  "term": "Tracking",
+  "aka": ["letter-spacing"],
+  "meaning": "All the characters in a word or line sit evenly farther apart or closer together than normal, like a film title stretched wide across the screen.",
+  "definition": "Uniform adjustment of letterspacing across a range of text.",
+  "phrases": [
+    "every letter in this title is evenly spread far apart",
+    "add a little room between all letters of my capitals heading",
+    "the movie poster name with big equal gaps between the letters",
+    "all-caps heading looks cramped, i want the same bit of air between every pair",
+    "title at the start of the film alien, with loads of space between all letters",
+    "the word got longer but the letters stayed the same size",
+    "same gap everywhere in one word",
+    "everybody in the line take one step apart, same distance for each letter"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Text Module Level 3",
+      "url": "https://www.w3.org/TR/css-text-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Letter-spacing",
+      "url": "https://en.wikipedia.org/wiki/Letter-spacing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

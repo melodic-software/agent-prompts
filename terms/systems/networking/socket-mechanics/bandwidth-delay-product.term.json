@@ -1,0 +1,31 @@
+{
+  "term": "Bandwidth-delay product",
+  "aka": ["BDP"],
+  "meaning": "How much data is on its way at any moment when a long, fast line is completely full: its speed multiplied by the there-and-back time.",
+  "definition": "Link capacity multiplied by round-trip time: the amount of in-flight data needed to fill a path.",
+  "phrases": [
+    "fast line between continents but a single download stays slow",
+    "how large must the receive buffer be for a long distance link",
+    "how much data fits in the cable before the first reply returns",
+    "gigabit link to singapore but copying one file reaches 30 megabit, is my buffer too small",
+    "exam question, 100 megabit line, 80 ms there and back, how many bytes are underway",
+    "i multiply line speed by ping, what does that number tell me",
+    "bytes in flight speed times ping",
+    "how much water sits inside the garden hose while the tap is running"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 8289: Controlled Delay Active Queue Management",
+      "url": "https://www.rfc-editor.org/rfc/rfc8289",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bandwidth-delay product",
+      "url": "https://en.wikipedia.org/wiki/Bandwidth-delay_product",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

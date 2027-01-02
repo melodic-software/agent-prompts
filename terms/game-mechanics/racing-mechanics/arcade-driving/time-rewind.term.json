@@ -1,0 +1,57 @@
+{
+  "term": "Time rewind",
+  "aka": ["Rewind mechanic", "rewind", "time reversal"],
+  "meaning": "At the press of a button, the last seconds run backward before your eyes, so you can correct a mistake or use it to solve a problem.",
+  "definition": "Mechanic reversing recent game time so play resumes from an earlier moment.",
+  "phrases": [
+    "I crashed and could roll the race back a few seconds",
+    "let players run the last seconds backward after a mistake",
+    "girl in a school story who replays conversations by turning back time",
+    "i hate loading a save after each fall, just spool it back a bit",
+    "prince of persia with the sand dagger, oops, back up five seconds",
+    "i fell off the cliff, held the button and flew back up onto it",
+    "go back few seconds, fix mistake",
+    "old video recorder remote, zip zip, everybody walks backward, now in my game"
+  ],
+  "examples": [
+    {
+      "work": "The Gardens Between",
+      "kind": "game",
+      "year": 2018,
+      "how": "The player moves time forward and back as friends walk."
+    },
+    {
+      "work": "Life is Strange",
+      "kind": "game",
+      "year": 2015,
+      "how": "The heroine rewinds moments to change choices."
+    },
+    {
+      "work": "Braid",
+      "kind": "game",
+      "year": 2008,
+      "how": "Time can be run backward at will, even after death."
+    },
+    {
+      "work": "Prince of Persia: The Sands of Time",
+      "kind": "game",
+      "year": 2003,
+      "how": "A dagger turns back the last seconds after a fall."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Undo Redo - Accessible Games",
+      "url": "https://accessible.games/accessible-player-experiences/challenge-patterns/undo-redo/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Braid (video game)",
+      "url": "https://en.wikipedia.org/wiki/Braid_(video_game)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

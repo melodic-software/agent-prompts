@@ -1,0 +1,31 @@
+{
+  "term": "CAT02",
+  "aka": [],
+  "meaning": "The matrix inside the 2002 international color-look model that recalculates colors from one white light to another.",
+  "definition": "Chromatic adaptation transform of CIECAM02, von Kries scaling in sharpened cone-like responses.",
+  "phrases": [
+    "the white-change matrix that belongs to the 2002 color model",
+    "I want to convert colors between two whites as the CIE model does",
+    "which matrix came after Bradford for changing the white",
+    "old 2002 color model in my code, which 3x3 grid shifts the white inside it",
+    "davinci resolve's white-changing effect lists this one beside bradford",
+    "nine numbers from 2002, i multiply and lamp white becomes daylight white",
+    "2002 model white shift matrix",
+    "color math that sounds like a kitten and a year, it changes the lamp white"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RawPedia - Local Adjustments",
+      "url": "https://rawpedia.pixls.us/local_adjustments/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CIECAM02",
+      "url": "https://en.wikipedia.org/wiki/CIECAM02",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

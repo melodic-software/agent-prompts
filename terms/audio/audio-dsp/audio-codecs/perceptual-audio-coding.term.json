@@ -1,0 +1,44 @@
+{
+  "term": "Perceptual audio coding",
+  "aka": ["perceptual coding"],
+  "meaning": "Music files are made many times smaller by throwing away the parts of the sound that human ears would hardly notice anyway.",
+  "definition": "Lossy audio compression using a psychoacoustic model to coarsen or discard inaudible detail.",
+  "phrases": [
+    "how can an MP3 be ten times smaller and sound almost the same",
+    "shrink music by dropping only what nobody hears",
+    "cymbals sound watery and swishy in a low-quality download",
+    "how far can i shrink my radio show before listeners notice",
+    "they tuned the mp3 with suzanne vega's tom's diner, what idea were they testing",
+    "i subtract the mp3 from the original and hear a ghostly rest i never missed",
+    "drop sounds the ear misses",
+    "a stage painter skips details nobody sees from the seats, which files do that with songs"
+  ],
+  "examples": [
+    {
+      "work": "MiniDisc",
+      "kind": "device",
+      "year": null,
+      "how": "Fits an album on a small disc with the ATRAC method."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Glossary - Apple Support",
+      "url": "https://support.apple.com/guide/final-cut-pro/ver90ba496f/10.6/mac/11.5.1",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Acoustics Chapter One: Loudness",
+      "url": "https://cmtext.com/acoustics/chapter1_loudness.php",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Psychoacoustics",
+      "url": "https://en.wikipedia.org/wiki/Psychoacoustics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

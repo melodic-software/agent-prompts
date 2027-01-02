@@ -1,0 +1,31 @@
+{
+  "term": "Data transformation",
+  "aka": ["transformation"],
+  "meaning": "Cleaning, reshaping and recalculating data so that what comes out of one system fits what another needs.",
+  "definition": "Conversion of data from its source structure or values into the form its target needs.",
+  "phrases": [
+    "Convert messy exported records into a clean consistent shape",
+    "Dates come in five formats and must become one",
+    "The middle step between pulling data and using it",
+    "Combine and recalculate fields before they reach the report",
+    "reshape data from one system for another",
+    "Script that renames columns and fixes units on import",
+    "Is it data morphing into different data?",
+    "Where should the cleanup logic in our pipeline live?"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What Is Data Transformation? ETL, ELT & Types",
+      "url": "https://unity.com/glossary/data-transformation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Staging: Preparing our atomic building blocks - dbt Developer Hub",
+      "url": "https://docs.getdbt.com/best-practices/how-we-structure/2-staging",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "term": "Fate aspect",
+  "aka": ["aspect"],
+  "meaning": "My hero has a short written phrase like 'Can't resist a dare' that helps me when it fits and gets me into trouble when it backfires.",
+  "definition": "Short descriptive phrase in Fate that can be invoked for a bonus or compelled against someone.",
+  "phrases": [
+    "a sentence about my character gives bonuses but also causes problems",
+    "describe a hero in phrases instead of strength and dexterity numbers",
+    "roleplaying sheet with lines like 'Wizard for hire' instead of numbers",
+    "my hero is only numbers, i want his personality to count in play",
+    "wizard private eye on harry's sheet in the dresden files rpg",
+    "i wrote never leaves a friend behind on my sheet and now it's used against me",
+    "short phrase, hero, bonus and trouble",
+    "one sentence that sums up a character, as novelists do, with an effect on the dice"
+  ],
+  "examples": [
+    {
+      "work": "The Dresden Files Roleplaying Game",
+      "kind": "game",
+      "year": 2010,
+      "how": "Wizards and other characters are described by phrases that help or hinder."
+    },
+    {
+      "work": "Spirit of the Century",
+      "kind": "game",
+      "year": 2006,
+      "how": "Pulp heroes are built from a list of such phrases."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Aspects and Fate Points",
+      "url": "https://fate-srd.com/fate-core/aspects-fate-points",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Character-Driven Narratives in D&D5e and Fate: Core System",
+      "url": "https://todigra.org/index.php/todigra/article/download/2176/2174",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FATE RPG",
+      "url": "https://en.wikipedia.org/wiki/FATE_RPG",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

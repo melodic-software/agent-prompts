@@ -1,0 +1,31 @@
+{
+  "term": "Piecewise-linear easing",
+  "aka": ["linear() easing function", "linear()"],
+  "meaning": "Describing how a movement speeds up, slows down or bounces by joining many short straight pieces, close enough together to look like a smooth curve.",
+  "definition": "Easing function built from linear() stops joined by straight segments, approximating springs and bounces.",
+  "phrases": [
+    "make a web page element bounce without any script",
+    "copy a springy movement into a style sheet as a list of points",
+    "the usual four-number speed curve cannot bounce several times",
+    "css only gives me one swoop, i need three little hops at the end",
+    "jake archibald's generator that turns a javascript bounce into a row of css numbers",
+    "i paste forty numbers with percentages and the box hops like a ball",
+    "many dots make bouncy css timing",
+    "carpenter: i make a round edge from many small straight cuts, same for speed"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The linear() easing function, Chrome for Developers",
+      "url": "https://developer.chrome.com/docs/css-ui/css-linear-easing-function",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "linear(), MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/easing-function/linear",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

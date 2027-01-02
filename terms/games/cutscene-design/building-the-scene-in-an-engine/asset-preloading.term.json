@@ -1,0 +1,37 @@
+{
+  "term": "Asset preloading",
+  "aka": ["preloading"],
+  "meaning": "Getting sounds, models and pictures into memory ahead of the moment they are needed, so nothing hitches or appears late when a scene or effect starts.",
+  "definition": "Loading assets before they are needed, to avoid hitches on first use.",
+  "phrases": [
+    "game stutters the first time an explosion goes off",
+    "want everything ready before my cutscene starts playing",
+    "characters show up blurry in the first second of a cinematic",
+    "the first gunshot in my game always plays its sound too late",
+    "that godot command that fetches a scene when the script is read, not when used",
+    "the first time i cast the spell it jerks, the second time it is smooth",
+    "load sounds and effects before use",
+    "cook sets out all ingredients before guests arrive, want that for game files"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Logic preferences, Godot documentation",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/best_practices/logic_preferences.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Control when audio loads • Optimize audio loading and playback • 6000.7 • Unity Editor",
+      "url": "https://docs.unity.com/en-us/engine/6000.7/manual/audio/optimization/main-thread/control-loading",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Methodyca: A Study of the Development Process of a Game about Research Methods",
+      "url": "https://dlg.tlu.ee/methodyca/docs/MethodycaDev.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

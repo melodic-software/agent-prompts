@@ -1,0 +1,55 @@
+{
+  "term": "Batch processing",
+  "aka": [],
+  "meaning": "Work is collected and then done in one big go, often at night, without anybody attending, instead of handling each item the moment it arrives.",
+  "definition": "Non-interactive execution of accumulated data or jobs as one group, typically on a schedule.",
+  "phrases": [
+    "numbers only update once a night, after one big run",
+    "handle thousands of files in one go without clicking each one",
+    "why does my bank book all payments together at night",
+    "shop server crawls by day, can all the invoices be made after closing time",
+    "payroll at my old job: hours piled up until friday, then all payslips came out together",
+    "i start it, go home, and in the morning all the reports are finished",
+    "overnight run, big pile, nobody watching",
+    "like a bakery that gathers orders all day and bakes them together before dawn"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Batch processing",
+      "url": "https://en.wikipedia.org/wiki/Batch_processing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "BATCH PROCESSING | English meaning - Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/batch-processing",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "batch processing | meaning of batch processing in Longman Dictionary of Contemporary English | LDOCE",
+      "url": "https://www.ldoceonline.com/dictionary/batch-processing",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "batch processing from FOLDOC",
+      "url": "https://foldoc.org/batch+processing",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "BATCH PROCESSING Definition & Meaning | Dictionary.com",
+      "url": "https://www.dictionary.com/browse/batch-processing",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "What is Data Ingestion? | IBM",
+      "url": "https://www.ibm.com/think/topics/data-ingestion",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Subsurface scattering",
+  "aka": ["SSS"],
+  "meaning": "Light enters something like skin, wax or marble, bounces around inside, and comes out at a nearby spot, so the thing looks soft and shadow edges turn blurry.",
+  "definition": "Light transport that enters a translucent material, scatters inside, and exits at another point.",
+  "phrases": [
+    "why does my digital face look like hard plastic instead of soft skin",
+    "make a wax candle glow softly from within around the flame",
+    "how Gollum's skin was made to look alive in The Two Towers",
+    "my rendered grapes and milk look like painted stone",
+    "how did they make davy jones look like real wet flesh in pirates of the caribbean",
+    "light seems to soak into the cheek and spill out a bit beside it",
+    "soft fleshy look for digital skin",
+    "cheese in my picture looks like plastic, real cheese drinks the light a little"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Blender Manual: Subsurface Scattering",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/sss.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Subsurface scattering",
+      "url": "https://en.wikipedia.org/wiki/Subsurface_scattering",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems, Chapter 16: Real-Time Approximations to Subsurface Scattering",
+      "url": "https://developer.nvidia.com/gpugems/gpugems/part-iii-materials/chapter-16-real-time-approximations-subsurface-scattering",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

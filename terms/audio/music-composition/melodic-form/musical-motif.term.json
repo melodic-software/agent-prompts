@@ -1,0 +1,68 @@
+{
+  "term": "Musical motif",
+  "aka": ["Motif", "motive"],
+  "meaning": "The smallest musical idea that you still recognize, just a few notes with a distinct rhythm, which returns and serves as a building block for the piece.",
+  "definition": "Shortest recognizable melodic or rhythmic idea, recurring and open to development.",
+  "phrases": [
+    "Tiny group of notes that keeps coming back in a piece",
+    "What is the da-da-da-dum at the start of Beethoven's Fifth called?",
+    "I need a small musical seed to build my whole piece from",
+    "i want a handful of notes people know at once, even on a kazoo",
+    "close encounters, the five notes the scientists play to the spaceship",
+    "da-da-dum, that tiny bit is everywhere in this piece",
+    "shortest recognisable musical idea",
+    "what is the smallest lego brick of a melody"
+  ],
+  "examples": [
+    {
+      "work": "Close Encounters of the Third Kind",
+      "kind": "film",
+      "year": 1977,
+      "how": "Five notes serve as a greeting between humans and aliens."
+    },
+    {
+      "work": "Jaws",
+      "kind": "film",
+      "year": 1975,
+      "how": "Two alternating low notes announce the shark."
+    },
+    {
+      "work": "Symphony No. 5 (Beethoven)",
+      "kind": "music",
+      "year": 1808,
+      "how": "Four notes, three short and one long, open and fill the movement."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Motif-Centric Representation Learning for Symbolic Music",
+      "url": "https://arxiv.org/pdf/2309.10597",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Yuxuan wu thesis 2023",
+      "url": "https://www.cs.cmu.edu/%7Emusic/cmp/theses/yuxuan_wu_thesis_2023.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Motive (Motif)",
+      "url": "https://courses.lumenlearning.com/music-app-rford/chapter/motive/",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Motif (music)",
+      "url": "https://en.wikipedia.org/wiki/Motif_(music)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is a motif in music?",
+      "url": "https://www.classical-music.com/features/musical-terms/motif-in-music-meaning",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

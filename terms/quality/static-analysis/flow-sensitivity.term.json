@@ -1,0 +1,31 @@
+{
+  "term": "Flow sensitivity",
+  "aka": ["flow-sensitive analysis"],
+  "meaning": "A code checker that pays attention to the order of lines, knowing a value can differ before and after an assignment.",
+  "definition": "Property of a program analysis that respects statement order, computing facts per program point.",
+  "phrases": [
+    "Analyzer warns about null although I assigned it just before",
+    "Checker ignores the order of statements, what property is missing?",
+    "Track what a variable holds at each line",
+    "Why does one tool know the file was closed only afterward?",
+    "Precision that respects statement order",
+    "Analysis that gives different answers at different lines",
+    "order-aware code checking",
+    "Distinguish use-before-free from free-before-use"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Static Program Analysis, Møller and Schwartzbach",
+      "url": "https://cs.au.dk/~amoeller/spa/spa.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data-flow analysis",
+      "url": "https://en.wikipedia.org/wiki/Data-flow_analysis",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

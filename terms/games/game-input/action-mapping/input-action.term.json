@@ -1,0 +1,31 @@
+{
+  "term": "Input action",
+  "aka": ["logical action"],
+  "meaning": "The game's code says \"jump\" or \"open\" instead of naming a button, so any key, stick or pedal can be tied to that deed later.",
+  "definition": "Named, device-independent player action to which physical controls are bound.",
+  "phrases": [
+    "code checks for the space bar everywhere, how to avoid that",
+    "let players choose their own buttons without changing the game code",
+    "same jump from keyboard, gamepad and touch in my Unity project",
+    "i have to rewrite half my game whenever i change the jump key",
+    "minecraft's controls list has words like sneak and attack, how do i build that in code",
+    "my script asks whether jump happened and doesn't care what was pressed",
+    "named verb instead of fixed key",
+    "stage manager: i call lights off, no matter which switch does it, but for games"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Enhanced Input in Unreal Engine",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/enhanced-input-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unity Input System: Actions",
+      "url": "https://docs.unity3d.com/Packages/com.unity.inputsystem@1.8/manual/Actions.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

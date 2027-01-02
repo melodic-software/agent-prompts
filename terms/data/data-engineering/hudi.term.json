@@ -1,0 +1,37 @@
+{
+  "term": "Hudi",
+  "aka": ["Apache Hudi"],
+  "meaning": "A system over big file storage for changing individual records and reading only what changed since last time.",
+  "definition": "Open table format for data lakes, built around record-level upserts and incremental reads.",
+  "phrases": [
+    "Update single records in huge files in cloud storage",
+    "Only read rows changed since the last pipeline run",
+    "Stream database changes into file storage and keep them current",
+    "Apache project from Uber for upserts on data files",
+    "table layer built for frequent record updates",
+    "Rewriting whole folders for a few changed rows is wasteful",
+    "Is it a database that sits on top of files?",
+    "Choosing an open table layer for change-heavy ingestion"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Apache Hudi: Table & Query Types",
+      "url": "https://hudi.apache.org/docs/table_types",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Lakehouse: A New Generation of Open Platforms",
+      "url": "https://www.cidrdb.org/cidr2021/papers/cidr2021_paper17.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data lakehouse",
+      "url": "https://en.wikipedia.org/wiki/Data_lakehouse",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

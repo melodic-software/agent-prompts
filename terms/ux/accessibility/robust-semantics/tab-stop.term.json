@@ -1,0 +1,31 @@
+{
+  "term": "Tab stop",
+  "aka": [],
+  "meaning": "Each place where the selection halts when someone without a mouse presses the key that jumps to the next button, link or field.",
+  "definition": "Element that receives focus during sequential keyboard navigation with Tab.",
+  "phrases": [
+    "pressing the jump key halts at every single toolbar button",
+    "fewer key presses to get past a row of icons",
+    "filling in an online form and the cursor halts on something useless",
+    "our form needs forty presses because every bit of decoration counts as a halt",
+    "logging in to facebook one press lands on email, the next on password",
+    "i press the key with the two arrows and it lands on the next thing",
+    "places the tab key lands on",
+    "like a bus that stops at each house, that's what the cursor does in our form"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Toolbar Pattern, ARIA Authoring Practices Guide",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/toolbar/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Keyboard accessibility",
+      "url": "https://learn.microsoft.com/en-us/windows/apps/design/accessibility/keyboard-accessibility",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

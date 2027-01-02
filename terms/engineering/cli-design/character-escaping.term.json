@@ -1,0 +1,49 @@
+{
+  "term": "Character escaping",
+  "aka": ["escaping"],
+  "meaning": "Putting a mark such as a backslash before a symbol so it is treated as ordinary text instead of a command.",
+  "definition": "Marking of a special character so it is taken literally rather than interpreted.",
+  "phrases": [
+    "backslash before a character so it counts as text",
+    "quote inside a string breaks my command",
+    "filename with spaces or dollar signs confuses the terminal",
+    "stop symbols from being treated as special",
+    "how to print a literal asterisk in shell",
+    "user text with < > ruins my page",
+    "why so many backslashes in this path",
+    "make the computer read a symbol as itself"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "URL Pattern Standard",
+      "url": "https://urlpattern.spec.whatwg.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RFC 6763: DNS-Based Service Discovery",
+      "url": "https://www.rfc-editor.org/rfc/rfc6763.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CWE-78: OS Command Injection",
+      "url": "https://cwe.mitre.org/data/definitions/78.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SQL injection",
+      "url": "https://en.wikipedia.org/wiki/SQL_injection",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

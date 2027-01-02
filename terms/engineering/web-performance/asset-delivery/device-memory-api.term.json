@@ -1,0 +1,37 @@
+{
+  "term": "Device Memory API",
+  "aka": ["navigator.deviceMemory"],
+  "meaning": "A browser function that tells a site roughly how many gigabytes of working memory the visitor's phone or computer has.",
+  "definition": "Browser API reporting approximate device RAM, coarsened for privacy.",
+  "phrases": [
+    "Page crashes on cheap phones with little RAM",
+    "Find out how much RAM a visitor's phone has",
+    "Turn off the 3D view on phones with only two gigabytes",
+    "our photo editor kills weak phones, how do i ask how much ram there is",
+    "android go phones with 2 gb crash on my page, can it know beforehand",
+    "i ask the browser in the console and it answers 4, my phone's gigabytes",
+    "javascript read visitor's ram size",
+    "can a website ask a phone how much it keeps in its head at once"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Adaptive loading: improving web performance on slow devices - web.dev",
+      "url": "https://web.dev/articles/adaptive-loading-cds-2019",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Device Memory - W3C",
+      "url": "https://www.w3.org/TR/device-memory/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Device Memory API - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Device_Memory_API",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

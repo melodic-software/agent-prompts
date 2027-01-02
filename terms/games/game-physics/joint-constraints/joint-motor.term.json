@@ -1,0 +1,31 @@
+{
+  "term": "Joint motor",
+  "aka": ["joint drive"],
+  "meaning": "A built-in push where two linked parts meet, so that a wheel, arm or tail turns by itself toward a chosen speed or angle, yet gives way when bumped.",
+  "definition": "Joint actuator that applies limited force or torque to drive bodies toward a target velocity or position.",
+  "phrases": [
+    "make a wheel spin by itself in a physics engine",
+    "robot arm should move itself but still react when hit",
+    "floppy tail should hold a pose instead of hanging limp",
+    "my windmill only turns when something hits it, it should run on its own",
+    "steering hinge and powered wheels in besiege, how is that done under the hood",
+    "i switch it on and the axle turns, i hold it and it strains against me",
+    "self-turning hinge target speed",
+    "puppet with little engines in elbows and knees instead of strings"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Box2D documentation: Simulation",
+      "url": "https://box2d.org/documentation/md_simulation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PhysX: Articulations",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.4.1/docs/Articulations.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Occlusion culling",
+  "aka": [],
+  "meaning": "Things that are completely hidden behind other things, such as the rooms behind a wall, are left out before the computer spends time drawing them.",
+  "definition": "Visibility culling that skips objects hidden behind nearer occluders.",
+  "phrases": [
+    "do not draw the furniture in rooms behind closed walls",
+    "my city is slow although tall buildings block nearly everything",
+    "objects pop into view late when I step around a corner",
+    "hallway scene spends most of its time on furniture that no player can see through the wall",
+    "crash bandicoot had a list of what the jungle hides at every step of the path",
+    "i walk around the corner and the crates behind it only then exist",
+    "skip objects hidden behind walls",
+    "why paint the back of the stage set when a big curtain stands in front of it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Occlusion culling",
+      "url": "https://docs.unity3d.com/Manual/OcclusionCulling.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Occlusion culling",
+      "url": "https://en.wikipedia.org/wiki/Occlusion_culling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

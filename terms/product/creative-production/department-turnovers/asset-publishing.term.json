@@ -1,0 +1,31 @@
+{
+  "term": "Asset publishing",
+  "aka": ["publish", "publishing"],
+  "meaning": "Releasing a checked, fixed version of your file so that teammates can use it in the next step, while you keep changing your own copy.",
+  "definition": "Pipeline step releasing a versioned, fixed copy of a work file for downstream use.",
+  "phrases": [
+    "share my 3D model with the animators without them getting my messy file",
+    "colleagues' scenes break every time I save my file",
+    "how do studios pass a finished rig on to the next artist",
+    "how do i give out only the good copy while i go on tinkering",
+    "like pressing release on github, but for a character with bones",
+    "i press a button, it gets a number, and now the others can load it",
+    "release checked model to team",
+    "dough stays in the back, finished bread goes on the shelf, same with files"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Publish app, ShotGrid Toolkit",
+      "url": "https://developers.shotgridsoftware.com/tk-multi-publish2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pipeline proposal 2019 | Blender Studio",
+      "url": "https://studio.blender.org/tools/archive/pipeline-proposal-2019/introduction",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

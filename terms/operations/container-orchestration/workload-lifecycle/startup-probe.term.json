@@ -1,0 +1,31 @@
+{
+  "term": "Startup probe",
+  "aka": [],
+  "meaning": "A check that gives a slow program enough time to get going; until it succeeds once, the other health checks wait and do not restart the program too early.",
+  "definition": "Container probe that holds back liveness and readiness probes until the application starts.",
+  "phrases": [
+    "My old program needs three minutes to start and is killed before that",
+    "Delay the health checks until the program has finished loading",
+    "Program restarts forever because it never finishes its slow beginning",
+    "liveness check murders my spring app while it is still booting",
+    "kubernetes got a third health check for slow old apps, besides the other two",
+    "i set failurethreshold 30 and period 10, so my app has five minutes to boot",
+    "health check only during boot",
+    "don't ask me anything before my first coffee, after that check on me all you like"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Liveness, Readiness, and Startup Probes",
+      "url": "https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "About StatefulSets in GKE | Google Kubernetes Engine (GKE) | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/kubernetes-engine/docs/concepts/statefulset",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

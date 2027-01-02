@@ -1,0 +1,38 @@
+{
+  "term": "Flyweight pattern",
+  "aka": ["flyweight"],
+  "meaning": "Thousands of similar things, such as trees in a forest, use too much memory; what they have in common is stored once and shared by all.",
+  "definition": "Structural design pattern that saves memory by sharing intrinsic state among many fine-grained objects.",
+  "phrases": [
+    "a million trees fill the memory although they all look alike",
+    "store common data once and let many objects use it",
+    "every letter in my text editor carries its own font data",
+    "my particle game eats 8 gigs because every bullet carries its own picture",
+    "game programming patterns explains it with a forest full of trees",
+    "all my grass tiles load the same image again and again",
+    "share common state save memory",
+    "one rubber stamp for all the letters instead of carving each one"
+  ],
+  "examples": [
+    {
+      "work": "Design Patterns",
+      "kind": "book",
+      "year": 1994,
+      "how": "Introduces the pattern with the characters of a document editor."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Flyweight pattern",
+      "url": "https://en.wikipedia.org/wiki/Flyweight_pattern",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Flyweight - Refactoring.Guru",
+      "url": "https://refactoring.guru/design-patterns/flyweight",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

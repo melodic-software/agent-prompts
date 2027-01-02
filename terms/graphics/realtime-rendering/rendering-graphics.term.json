@@ -1,0 +1,43 @@
+{
+  "term": "Rendering (graphics)",
+  "aka": ["render"],
+  "meaning": "the computer working out the final picture or video from your project",
+  "definition": "Computation of a finished image or video frames from a scene, model or editing timeline.",
+  "phrases": [
+    "waiting while the computer makes the final video",
+    "turn my 3D scene into an actual picture",
+    "progress bar after I press export in the editor",
+    "why does each frame take minutes to produce",
+    "preview stutters until it calculates the effects",
+    "the step where the GPU draws the image",
+    "is it saving the file or computing the picture",
+    "I want the model to come out looking real"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary - Apple Support",
+      "url": "https://support.apple.com/guide/final-cut-pro/ver90ba496f/10.6/mac/11.5.1",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Production Workflow — OpenToonz 1.7.1 documentation",
+      "url": "https://opentoonz.readthedocs.io/en/latest/production_workflow.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "2D to 3D conversion",
+      "url": "https://en.wikipedia.org/wiki/2D_to_3D_conversion",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hard Surface Modeling in Blender: Workflow, Tips & Techniques",
+      "url": "https://garagefarm.net/blog/hard-surface-modeling-in-blender",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

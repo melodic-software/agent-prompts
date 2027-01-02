@@ -1,0 +1,37 @@
+{
+  "term": "Game complexity",
+  "aka": ["complexity"],
+  "meaning": "How much you have to learn and keep in your head to play: the number of rules, pieces, exceptions and things that affect each other.",
+  "definition": "Cognitive load of rules, components and interactions a player must learn and track.",
+  "phrases": [
+    "the rulebook is forty pages long and I keep forgetting exceptions",
+    "too many systems and menus, want to cut the rules down",
+    "explaining this board game takes longer than playing it",
+    "my friends give up before the first turn because there is so much to learn",
+    "twilight imperium, one evening for the rules and another to play",
+    "i have six kinds of tokens in front of me and no idea what they do",
+    "too many rules, pieces, exceptions",
+    "feels like filling in a tax form with dice"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Designing Better Exergames: Application of Flow Concepts and the FITT Principle",
+      "url": "https://ninercommons.charlotte.edu/record/3198/files/Nickel_uncc_0694D_10529.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Aalborg University Copenhagen",
+      "url": "https://projekter.aau.dk/projekter/files/260122451/Adaptive_Tutorials_for_Complex_Mechanics_in_Video_Games.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Makes Games Easy to Learn And Hard to Master",
+      "url": "https://www.gamedeveloper.com/design/what-makes-games-easy-to-learn-and-hard-to-master",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

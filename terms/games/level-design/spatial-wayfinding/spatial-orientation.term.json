@@ -1,0 +1,31 @@
+{
+  "term": "Spatial orientation",
+  "aka": ["orientation"],
+  "meaning": "While moving through a game world, you know where you are, which way you face and where other places lie from here. When it fails, you feel lost.",
+  "definition": "Player's sense of own position and heading relative to surrounding places; basis of wayfinding.",
+  "phrases": [
+    "I keep losing track of which way I am facing in this level",
+    "how to help players know where they are without opening the map",
+    "why do I get lost in games where every corridor looks the same",
+    "after every fight my testers have no idea which door they came through",
+    "descent made me dizzy, in those mines i never knew which way was up",
+    "i turned around twice and now i can't say where the castle is",
+    "knowing own position and direction",
+    "without sun or compass my scouts can't point to camp, same in games"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Beyond the HUD: User Interfaces for Increased Player Immersion in FPS Games",
+      "url": "https://publications.lib.chalmers.se/records/fulltext/111921.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wayfinding",
+      "url": "https://en.wikipedia.org/wiki/Wayfinding",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

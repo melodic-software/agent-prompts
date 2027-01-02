@@ -1,0 +1,49 @@
+{
+  "term": "Bytecode",
+  "aka": [],
+  "meaning": "A halfway form of a program, not human text and not processor instructions, run by another program.",
+  "definition": "Compact instruction format executed by a virtual machine rather than directly by the processor.",
+  "phrases": [
+    "What are those .pyc files Python creates?",
+    "code that runs anywhere because a program interprets it",
+    "Java class files are not readable, what are they?",
+    "I want a small scripting engine with compact instructions",
+    "intermediate instructions for a pretend computer",
+    "bite code",
+    "Why does this decompiler show strange opcodes?",
+    "compile once and run on any system"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary - Python documentation",
+      "url": "https://docs.python.org/3/glossary.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bytecode interpreter",
+      "url": "https://en.wikipedia.org/wiki/Bytecode_interpreter",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bytecode - Game Programming Patterns",
+      "url": "https://gameprogrammingpatterns.com/bytecode.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Virtual Machine",
+      "url": "https://craftinginterpreters.com/a-virtual-machine.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Baseline Interpreter: a faster JS interpreter in Firefox 70",
+      "url": "https://hacks.mozilla.org/2019/08/the-baseline-interpreter-a-faster-js-interpreter-in-firefox-70/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

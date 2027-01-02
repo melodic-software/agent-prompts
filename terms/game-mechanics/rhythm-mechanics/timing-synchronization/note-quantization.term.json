@@ -1,0 +1,50 @@
+{
+  "term": "Note quantization",
+  "aka": ["quantization", "quantize"],
+  "meaning": "You played a part slightly early and late; with one click, the computer moves every note onto the nearest exact beat or fraction of a beat.",
+  "definition": "Alignment of recorded or sequenced notes to a rhythmic timing grid.",
+  "phrases": [
+    "Fix sloppy timing of recorded keyboard notes automatically",
+    "Snap my notes to the beat in GarageBand",
+    "My drum part sounds stiff after I lined everything up perfectly",
+    "my finger drumming is a mess, can the program straighten it",
+    "timing fix on the old akai drum machine that j dilla left off",
+    "i press one button and all my crooked notes stand in line",
+    "auto-correct timing of played notes",
+    "spell checker, but for somebody who plays out of time"
+  ],
+  "examples": [
+    {
+      "work": "GarageBand",
+      "kind": "software",
+      "year": null,
+      "how": "A timing setting pulls recorded notes onto the beat."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fortnite Glossary | Fortnite Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/fortnite/fortnite-glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using Push 1 — Ableton Reference Manual Version 12 | Ableton",
+      "url": "https://www.ableton.com/en/live-manual/12/using-push-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Exploring 3D Gestural Interfaces for Music Creation in Video Games",
+      "url": "https://www.eecs.ucf.edu/~jjl/pubs/bott-50-final.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Quantization (music)",
+      "url": "https://en.wikipedia.org/wiki/Quantization_(music)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

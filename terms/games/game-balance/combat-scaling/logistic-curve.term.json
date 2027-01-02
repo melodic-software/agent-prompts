@@ -1,0 +1,31 @@
+{
+  "term": "Logistic curve",
+  "aka": ["S-curve", "sigmoid curve"],
+  "meaning": "Progress should begin slowly, then speed up strongly in the middle, and finally flatten out near a maximum.",
+  "definition": "S-shaped function with slow start, steep middle and plateau toward an upper limit.",
+  "phrases": [
+    "growth that starts slow, takes off, then levels out at the end",
+    "make leveling gentle at first, fast in the middle and slow near maximum",
+    "graph of how a new gadget spreads: few buyers, then many, then saturation",
+    "my growth formula either crawls or explodes, i want it to settle at a top value",
+    "rabbits on an island, first a few, then masses, then no more grass",
+    "the line on my graph looks like a stretched letter s",
+    "slow start, steep middle, flat end",
+    "yeast dough barely moves, then shoots up, then stops rising"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "How to design a game economy that supports IAP, hybrid, and D2C transactions",
+      "url": "https://unity.com/en/resources/game-economy-design-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Logistic function",
+      "url": "https://en.wikipedia.org/wiki/Logistic_function",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

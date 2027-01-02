@@ -1,0 +1,37 @@
+{
+  "term": "Changelist",
+  "aka": ["CL"],
+  "meaning": "A bundle of edits across files that is sent, checked and saved into the shared project as one package.",
+  "definition": "Set of file changes grouped and submitted as one unit, notably in Perforce and at Google.",
+  "phrases": [
+    "What does CL mean in a Google engineering document?",
+    "In Perforce, what is the bundle of edits I submit?",
+    "numbered group of file edits sent together",
+    "Studio tells me to shelve my pending edits, what are they?",
+    "one package of modifications waiting to be checked in",
+    "changes list in game studio version control",
+    "How do I group files so they go in together?",
+    "the unit that gets reviewed at some big companies"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Fortnite Glossary | Fortnite Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/fortnite/fortnite-glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "KBEC-00081 - Cloudbees CD (Cloudbees Flow) Preflight FAQ",
+      "url": "https://docs.cloudbees.com/docs/cloudbees-cd-kb/latest/cloudbees-cd-kb/kbec-00081-electricflow-preflight-faq",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Google SRE - SRE best practices for production environment",
+      "url": "https://sre.google/sre-book/production-environment/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

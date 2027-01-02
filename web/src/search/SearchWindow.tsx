@@ -1,60 +1,18 @@
-import { type KeyboardEvent, useDeferredValue, useMemo, useRef, useState } from "react";
+import { type KeyboardEvent, useMemo, useRef, useState } from "react";
 
 import { TAB_STARTS } from "../domain/addresses.ts";
 import { pluralizeLists } from "../domain/effectiveSettings.ts";
-import {
-  indexLibrary,
-  indexOwnItems,
-  indexSettings,
-  type SearchIndex,
-  type SearchKind,
-} from "../domain/searchIndex.ts";
 import { parseSlugListInput } from "../domain/vocabulary.ts";
 import { useApp } from "../frame/AppContext.tsx";
 import { Dialog } from "../frame/Dialog.tsx";
 import { useMediaQuery } from "../frame/useMediaQuery.ts";
-import { manifest } from "../library.ts";
 import { Icon } from "../look/Icon.tsx";
 import { KIND } from "../look/look.ts";
 import { isComposingEvent } from "../state/useAppShortcuts.ts";
 import { EarlierCopies } from "./EarlierCopies.tsx";
-import { type GroupedHits, groupHits, keyOfHit } from "./groupHits.ts";
-import { HitGroup } from "./HitGroup.tsx";
-import { KIND_SIGNS } from "./hitLooks.ts";
-import { SearchHit } from "./SearchHit.tsx";
-import { SearchPreview } from "./SearchPreview.tsx";
-import { SETTING_ENTRIES } from "./settingEntries.ts";
+import { ALL_CLOSED, describeHits, Hits, Preview, useShown } from "./Hits.tsx";
 
 const WIDE = "(width >= 1000px)";
-
-let libraryIndex: SearchIndex | null = null;
-function indexOnce(): SearchIndex {
-  libraryIndex ??= [...indexLibrary(manifest), ...indexSettings(SETTING_ENTRIES)];
-  return libraryIndex;
-}
-
-function useIndex(): SearchIndex {
-  const { allPrompts, vocab, cards, universalProfile, customProfiles } = useApp();
-  const { localVocabs, customVocabPresets } = vocab;
-  const { temporaryRules } = cards;
-  return useMemo(
-    () => [
-      ...indexOwnItems(
-        {
-          localPrompts: allPrompts.filter(({ isLocal }) => isLocal),
-          localVocabs,
-          customVocabPresets,
-          temporaryRules,
-          universalProfile,
-          customProfiles,
-        },
-        manifest,
-      ),
-      ...indexOnce(),
-    ],
-    [allPrompts, localVocabs, customVocabPresets, temporaryRules, universalProfile, customProfiles],
-  );
-}
 
 const PASTED = "pasted";
 const LIST_MARK = /[,;]/;
@@ -117,7 +75,7 @@ function FirstLine({ query, onType }: FirstLineProps) {
       <input
         type="search"
         aria-label="Search"
-        placeholder="Prompts, cards, rules, lists, guides"
+        placeholder="Name it, or describe what you mean"
         autoComplete="off"
         spellCheck={false}
         value={query}
@@ -128,63 +86,6 @@ function FirstLine({ query, onType }: FirstLineProps) {
       </button>
     </div>
   );
-}
-
-function describeResult({ total, groups }: GroupedHits): string {
-  if (total > 0) return `${total} hit${total === 1 ? "" : "s"}`;
-  return groups.length > 0
-    ? "Nothing has all these words. Nearest:"
-    : "Nothing on this page has these words.";
-}
-
-interface ResultsProps {
-  readonly found: GroupedHits;
-  readonly query: string;
-  readonly marked: string | undefined;
-  readonly open: readonly SearchKind[];
-  readonly onMark: (key: string) => void;
-  readonly onOpen: (open: readonly SearchKind[]) => void;
-}
-
-function Results({ found, query, marked, open, onMark, onOpen }: ResultsProps) {
-  return found.groups.map(({ kind, hits, total }) => {
-    const { look, title } = KIND_SIGNS[kind];
-    const isOpen = open.includes(kind);
-    return (
-      <HitGroup
-        key={kind}
-        look={look}
-        title={title}
-        count={total}
-        tools={
-          isOpen || total > hits.length ? (
-            <button
-              type="button"
-              className="quiet-button"
-              aria-expanded={isOpen}
-              aria-label={`Show all ${title.toLowerCase()}`}
-              onClick={() => onOpen(isOpen ? open.filter((k) => k !== kind) : [...open, kind])}
-            >
-              {isOpen ? "Show fewer" : "Show all"}
-            </button>
-          ) : null
-        }
-      >
-        {hits.map((hit) => {
-          const key = keyOfHit(hit);
-          return (
-            <SearchHit
-              key={key}
-              hit={hit}
-              query={query}
-              isMarked={key === marked}
-              onMark={() => onMark(key)}
-            />
-          );
-        })}
-      </HitGroup>
-    );
-  });
 }
 
 const STEPS: Readonly<Record<string, number>> = { ArrowDown: 1, ArrowUp: -1 };
@@ -210,24 +111,21 @@ function moveFocus(box: HTMLElement, step: number): void {
 export function SearchWindow({ query: asked = "" }: { readonly query?: string | undefined }) {
   const { closeWindow, copies, announcement } = useApp();
   const [query, setQuery] = useState(asked);
-  const [open, setOpen] = useState<readonly SearchKind[]>([]);
+  const [open, setOpen] = useState(ALL_CLOSED);
   const [chosen, setChosen] = useState<string | null>(null);
   const [heard, setHeard] = useState(announcement.id);
   const box = useRef<HTMLDivElement>(null);
   const isWide = useMediaQuery(WIDE);
-  const index = useIndex();
   const typed = query.trim();
-  const found = useMemo(() => groupHits(index, typed, open), [index, typed, open]);
+  const shown = useShown(typed, open);
   const pasted = usePastedLists(query);
-  const hits = found.groups.flatMap((group) => group.hits);
-  const shown = typed
-    ? [...(pasted ? [PASTED] : []), ...hits.map(keyOfHit)]
+  const keys = typed
+    ? [...(pasted ? [PASTED] : []), ...shown.keys]
     : copies.recent.map(({ id }) => id);
-  const marked = shown.find((key) => key === chosen) ?? shown[0];
-  const previewed = useDeferredValue(hits.find((hit) => keyOfHit(hit) === marked));
+  const marked = keys.find((key) => key === chosen) ?? keys[0];
   const type = (next: string) => {
     setQuery(next);
-    setOpen([]);
+    setOpen(ALL_CLOSED);
     setChosen(null);
     setHeard(announcement.id);
   };
@@ -257,7 +155,7 @@ export function SearchWindow({ query: asked = "" }: { readonly query?: string | 
       <div ref={box} className="search window-body">
         <FirstLine query={query} onType={type} />
         <p className="search-said" role="status">
-          {message || (typed ? describeResult(found) : "Type a name or any word.")}
+          {message || (typed ? describeHits(shown) : "Type a name or a description.")}
         </p>
         <div className="search-columns">
           <div className="search-results">
@@ -269,8 +167,8 @@ export function SearchWindow({ query: asked = "" }: { readonly query?: string | 
               />
             ) : null}
             {typed ? (
-              <Results
-                found={found}
+              <Hits
+                shown={shown}
                 query={typed}
                 marked={marked}
                 open={open}
@@ -281,7 +179,7 @@ export function SearchWindow({ query: asked = "" }: { readonly query?: string | 
               <EarlierCopies marked={marked} onMark={setChosen} />
             ) : null}
           </div>
-          {isWide && typed && previewed ? <SearchPreview hit={previewed} /> : null}
+          {isWide && typed ? <Preview shown={shown} marked={marked} /> : null}
         </div>
         <p className="search-keys">Enter opens · Ctrl+Shift+C copies · Esc closes</p>
       </div>

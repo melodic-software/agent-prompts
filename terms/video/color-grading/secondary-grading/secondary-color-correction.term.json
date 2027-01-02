@@ -1,0 +1,33 @@
+{
+  "term": "Secondary color correction",
+  "aka": ["secondary grading", "secondaries"],
+  "meaning": "The video looks right overall, but I want to change just one color or one part of it, such as only the sky or only a red jacket.",
+  "definition": "Color correction confined to a selected color range or area, usually after primary correction.",
+  "phrases": [
+    "change only the color of the grass in my video",
+    "sky should be bluer but everything else should stay",
+    "how did they turn green summer fields golden in a movie",
+    "overall it is fine now, but the sofa is an awful color, fix that alone",
+    "after the general fix the youtube tutorial moved on to just the sky",
+    "first they repaired the entire shot, now they only touch the green bottle",
+    "second step fix single object color",
+    "hairdresser, the whole head is done, now just the fringe, same job in a video",
+    "secondary correction",
+    "secondaries"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Color Grading Workflow Explained",
+      "url": "https://www.figma.com/resource-library/color-grading/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Color grading",
+      "url": "https://en.wikipedia.org/wiki/Color_grading",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

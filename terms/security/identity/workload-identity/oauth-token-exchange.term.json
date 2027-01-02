@@ -1,0 +1,37 @@
+{
+  "term": "OAuth token exchange",
+  "aka": ["OAuth 2.0 Token Exchange", "RFC 8693", "Token exchange"],
+  "meaning": "A program hands in the login pass it received and gets back a different one, made for the next service, with narrower rights or another name.",
+  "definition": "OAuth grant exchanging one security token for another suited to a different audience or purpose.",
+  "phrases": [
+    "Service received a user's pass but the next service refuses it",
+    "Swap one login pass for another that fits a different service",
+    "Build job trades its own signed proof for a temporary cloud pass",
+    "our gateway's pass is too powerful for the small service behind it, trade it down",
+    "like trading my festival ticket for a wristband that only opens some areas",
+    "i post a subject_token to the login server and get a different access_token back",
+    "swap token for different audience",
+    "money changer style, i hand in dollars and get pesos, but login passes"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 8693: OAuth 2.0 Token Exchange",
+      "url": "https://www.rfc-editor.org/rfc/rfc8693.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OAuth 2.0 Token Exchange",
+      "url": "https://oauth.net/2/token-exchange/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Workload Identity Federation, Google Cloud",
+      "url": "https://cloud.google.com/iam/docs/workload-identity-federation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Sealed-bid auction",
+  "aka": ["blind bidding", "blind auction"],
+  "meaning": "Everyone secretly decides how much to pay, all offers are shown at the same moment, and the highest one gets the item.",
+  "definition": "Auction of simultaneous secret bids, revealed together, with the best winning.",
+  "phrases": [
+    "all of us hide coins in our fists and open them together",
+    "want people to offer money without reacting to each other's offers",
+    "construction firms hand in closed envelopes with their price",
+    "the loudest always wins our bidding, i'd like everyone to write a number secretly",
+    "buying a house in scotland, everyone hands in one secret offer by noon",
+    "we all turned our number over, i had nine and paid way too much",
+    "secret offers revealed together highest wins",
+    "we write on paper how many marbles we'd give and nobody may peek"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Vickrey Auction - Game Theory .net",
+      "url": "https://www.gametheory.net/dictionary/Auctions/VickreyAuction.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sealed-bid auction",
+      "url": "https://en.wikipedia.org/wiki/Sealed-bid_auction",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Zero luck combat - by Exeunt Press - Skeleton Code Machine",
+      "url": "https://www.skeletoncodemachine.com/p/zero-luck-combat",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

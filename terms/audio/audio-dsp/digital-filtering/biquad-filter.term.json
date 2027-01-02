@@ -1,0 +1,37 @@
+{
+  "term": "Biquad filter",
+  "aka": ["biquad", "digital biquad filter"],
+  "meaning": "The small standard recipe that programmers use for nearly every bass, treble or tone knob: five multipliers applied to the newest and the last two values of the sound.",
+  "definition": "Second-order IIR filter with two poles and two zeros, typically defined by five coefficients.",
+  "phrases": [
+    "simplest code for one band of an equalizer",
+    "five numbers b0 b1 b2 a1 a2 for a tone control",
+    "one small formula for low cut, high cut and bell curves",
+    "want to write my own treble knob in c without studying math",
+    "the recipes in the audio eq cookbook that everyone copies",
+    "i keep the last two ins and outs, multiply, add up, and the bass is gone",
+    "five coefficient tone knob code",
+    "one base dough of sound for bass cut and treble boost alike"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Web Audio API (W3C)",
+      "url": "https://www.w3.org/TR/webaudio/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Digital biquad filter",
+      "url": "https://en.wikipedia.org/wiki/Digital_biquad_filter",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

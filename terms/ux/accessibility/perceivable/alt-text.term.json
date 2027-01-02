@@ -1,0 +1,31 @@
+{
+  "term": "Alt text",
+  "aka": ["alternative text"],
+  "meaning": "A short written replacement for a picture that is read aloud to blind people and appears when the picture does not load.",
+  "definition": "Text in an image's markup or settings conveying its content or purpose to people who cannot see it.",
+  "phrases": [
+    "describe a photo in words so blind followers know what it shows",
+    "words appear in place of a picture that will not load",
+    "where do I write what my picture shows when I post it",
+    "blind customers write that they cannot tell what our product photos show",
+    "little badge on twitter photos that opens a written description",
+    "slow internet, and instead of the photo i saw \"brown dog on beach\"",
+    "written picture description for blind people",
+    "telling grandpa on the phone what the photo shows, but for a web page"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Images Tutorial",
+      "url": "https://www.w3.org/WAI/tutorials/images/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Alt attribute",
+      "url": "https://en.wikipedia.org/wiki/Alt_attribute",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

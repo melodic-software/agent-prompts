@@ -1,0 +1,31 @@
+{
+  "term": "Cache consistency",
+  "aka": [],
+  "meaning": "Whether the saved quick copy still matches the real data, and for how long it may differ.",
+  "definition": "Degree to which cached data agrees with its source of truth and across copies.",
+  "phrases": [
+    "Users see the old price after I updated it",
+    "database and saved copy disagree",
+    "how stale can quick copies safely be",
+    "two servers show different values for the same item",
+    "keep the fast copy in step with the real one",
+    "profile change appears only after a refresh or two",
+    "order of writes leaves old data stuck",
+    "guarantee readers never get outdated values"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "shared memory from FOLDOC",
+      "url": "https://foldoc.org/shared+memory",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Cache made consistent",
+      "url": "https://engineering.fb.com/2022/06/08/core-data/cache-invalidation/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

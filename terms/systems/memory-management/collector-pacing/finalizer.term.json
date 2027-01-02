@@ -1,0 +1,50 @@
+{
+  "term": "Finalizer",
+  "aka": [],
+  "meaning": "A piece of code attached to an object that the system runs at some unknown time after nobody uses the object anymore, as a last chance to tidy up.",
+  "definition": "Method the garbage collector runs after an object becomes unreachable, typically to release resources.",
+  "phrases": [
+    "cleanup method of my object runs at random times or never",
+    "close a forgotten file automatically when its object is no longer used",
+    "Java warns that the method for cleanup before collection is deprecated",
+    "safety net that releases a native handle if the programmer forgets to do it",
+    "the method with the ~ in front in c# that runs who knows when",
+    "i put a print in the goodbye method of my java object and it never shows up",
+    "code runs before object gets collected",
+    "last will of an object, read out some time after everybody has forgotten it"
+  ],
+  "examples": [
+    {
+      "work": "Java",
+      "kind": "software",
+      "year": null,
+      "how": "Object.finalize plays this role and is deprecated."
+    },
+    {
+      "work": ".NET",
+      "kind": "software",
+      "year": null,
+      "how": "C# classes can declare one with a tilde before the class name."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Implement a Dispose method - .NET",
+      "url": "https://learn.microsoft.com/en-us/dotnet/standard/garbage-collection/implementing-dispose",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PEP 703 - Making the Global Interpreter Lock Optional in CPython",
+      "url": "https://peps.python.org/pep-0703/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Finalizer",
+      "url": "https://en.wikipedia.org/wiki/Finalizer",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

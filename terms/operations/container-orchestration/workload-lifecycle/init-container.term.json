@@ -1,0 +1,37 @@
+{
+  "term": "Init container",
+  "aka": ["initContainer"],
+  "meaning": "A small preparation job that must finish successfully before the real program is allowed to start, such as waiting for a database or fetching settings.",
+  "definition": "Container that runs to completion, sequentially, before a pod's app containers start.",
+  "phrases": [
+    "app starts before its database is ready, want something to wait first",
+    "run a one-time setup script before the main program launches",
+    "Kubernetes stuck at Init:0/1, what is it waiting for",
+    "migrations have to be done before the web server comes up, in the same pod",
+    "istio has a small istio-init that sets iptables and exits before my app runs",
+    "my pod shows podinitializing and my program has not begun yet",
+    "run once before main container",
+    "stage hands put up the chairs and leave, only then does the band come on"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Init Containers",
+      "url": "https://kubernetes.io/docs/concepts/workloads/pods/init-containers/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Preflight",
+      "url": "https://docs.nvidia.com/nvsentinel/components/preflight.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Vault Agent Injector (HashiCorp)",
+      "url": "https://developer.hashicorp.com/vault/docs/platform/k8s/injector",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

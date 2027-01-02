@@ -1,0 +1,38 @@
+{
+  "term": "Physical correctness",
+  "aka": ["physically correct"],
+  "meaning": "How faithfully the light in a computer picture obeys real nature, for example never bouncing back brighter than it arrived, rather than merely looking convincing.",
+  "definition": "Fidelity of rendering to physical laws, such as energy conservation, rather than visual plausibility alone.",
+  "phrases": [
+    "should my render obey real optics or just look good",
+    "picture where no surface gives back more light than it receives",
+    "compare a rendered room with a measurement of the real room",
+    "boss says it looks nice, but an engineer must be able to trust the brightness",
+    "cartoons cheat with light, a car headlight simulation may not, word for not cheating",
+    "my white wall gets brighter with each bounce, that cannot happen in real life",
+    "render true to nature, not faked",
+    "i keep the books, no light may appear from nowhere, in and out must match"
+  ],
+  "examples": [
+    {
+      "work": "LuxCoreRender",
+      "kind": "software",
+      "year": null,
+      "how": "A renderer built to simulate light according to physics."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Light Scattering from Human Hair Fibers",
+      "url": "https://graphics.stanford.edu/papers/hair/hair-sg03final.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Water drop 3a - Physically based wet surfaces",
+      "url": "https://seblagarde.wordpress.com/2013/03/19/water-drop-3a-physically-based-wet-surfaces/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

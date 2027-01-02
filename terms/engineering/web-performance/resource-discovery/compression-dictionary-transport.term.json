@@ -1,0 +1,31 @@
+{
+  "term": "Compression Dictionary Transport",
+  "aka": ["Shared dictionary compression"],
+  "meaning": "When a site updates a file, returning visitors receive little more than the changes, because both sides use the old saved copy as a reference.",
+  "definition": "HTTP mechanism that compresses responses against a shared dictionary, such as an earlier cached file version.",
+  "phrases": [
+    "One changed line makes every visitor download the whole code file again",
+    "Send only what changed since the visitor's saved copy",
+    "We release daily and returning customers keep downloading the same megabytes",
+    "can the browser's saved old version help make the new download tiny",
+    "steam fetches only the changed bits of a game, same for website scripts",
+    "the new file is 2 mb but the browser only fetched 30 kb of it",
+    "send file changes against cached version",
+    "don't reprint the book, mail the slip with corrected lines, for web files"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 9842: Compression Dictionary Transport",
+      "url": "https://www.rfc-editor.org/rfc/rfc9842",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Compression Dictionary Transport - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Compression_dictionary_transport",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

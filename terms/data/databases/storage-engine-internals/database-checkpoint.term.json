@@ -1,0 +1,31 @@
+{
+  "term": "Database checkpoint",
+  "aka": ["Checkpointing", "checkpoint"],
+  "meaning": "Every few minutes, changes held only in memory are written to their proper place on disk, so that a restart after a crash need not replay everything since the beginning.",
+  "definition": "Point up to which dirty pages are flushed and logged, bounding where crash recovery must start.",
+  "phrases": [
+    "restart after a crash takes forever because it replays all old changes",
+    "disk activity spikes every few minutes on our data server",
+    "limit how much must be replayed after a power cut",
+    "log files keep growing until something lets the server throw the old ones away",
+    "game save points but for a database server, so a crash does not mean starting over",
+    "postgres log hints i should increase max_wal_size because something happens too frequently",
+    "flush dirty pages to disk periodically",
+    "shopkeeper copying the scribbled notes into the proper ledger several times a day"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "WAL configuration (PostgreSQL documentation)",
+      "url": "https://www.postgresql.org/docs/current/wal-configuration.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Calvin: Fast Distributed Transactions for Partitioned Database Systems",
+      "url": "https://www.cs.umd.edu/~abadi/papers/calvin-sigmod12.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

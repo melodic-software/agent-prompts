@@ -1,0 +1,31 @@
+{
+  "term": "Documentation site",
+  "aka": ["docs site"],
+  "meaning": "A website where people read how to use something, with pages, a side menu and search.",
+  "definition": "Website publishing a product or system’s reference material and guides, usually searchable and versioned.",
+  "phrases": [
+    "I need a website that explains how to use our library",
+    "online manual with a sidebar and search box",
+    "where do developers read our component rules",
+    "turn a folder of markdown into a browsable website",
+    "the help pages for a programming tool",
+    "website with getting started and API pages",
+    "where should the design guidelines live online",
+    "read the docs page for a project"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Token Sets - Tokens Studio",
+      "url": "https://docs.tokens.studio/manage-tokens/token-sets",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design Systems 101 - Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/design-systems-101/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

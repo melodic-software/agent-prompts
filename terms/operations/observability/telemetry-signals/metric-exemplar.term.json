@@ -1,0 +1,31 @@
+{
+  "term": "Metric exemplar",
+  "aka": ["exemplar", "trace exemplar"],
+  "meaning": "The chart shows a spike, and I want to click a dot on it that opens one real request from that moment as an example.",
+  "definition": "Example measurement attached to a metric, linking by trace ID to a representative trace.",
+  "phrases": [
+    "click a spike in the chart and see one real slow request",
+    "what are the small dots on my response time chart that open a request",
+    "chart says some requests are slow, but I need an actual one to examine",
+    "p99 jumped at 14:03 and i want a concrete case behind it, not statistics",
+    "grafana's prometheus query has a switch that scatters clickable request points over the graph",
+    "behind the bucket number there's a # and then a trace_id, what is that",
+    "sample request attached to chart point",
+    "newspaper says rents rose and shows one real family as the case, same for a graph"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Metrics Data Model, OpenTelemetry",
+      "url": "https://opentelemetry.io/docs/specs/otel/metrics/data-model/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Introduction to exemplars, Grafana",
+      "url": "https://grafana.com/docs/grafana/latest/fundamentals/exemplars/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

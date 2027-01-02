@@ -1,0 +1,31 @@
+{
+  "term": "Furigana",
+  "aka": ["yomigana"],
+  "meaning": "Tiny Japanese syllable signs printed above or beside a difficult character, so that children and learners know how to say it.",
+  "definition": "Ruby text in small kana showing how Japanese kanji are read.",
+  "phrases": [
+    "small letters above the big characters in manga",
+    "show how to pronounce kanji right on the page",
+    "little signs next to the characters in One Piece in Japanese",
+    "my japanese pupils can't read the harder signs without a little help above them",
+    "shonen jump comics print tiny kana over each kanji",
+    "above the complicated character stand two or three very small curly ones",
+    "tiny reading help over kanji",
+    "baby letters riding on the backs of the grown-up letters"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Requirements for Japanese Text Layout",
+      "url": "https://www.w3.org/TR/jlreq/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Furigana",
+      "url": "https://en.wikipedia.org/wiki/Furigana",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

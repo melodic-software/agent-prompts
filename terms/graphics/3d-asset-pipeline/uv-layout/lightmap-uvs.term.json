@@ -1,0 +1,31 @@
+{
+  "term": "Lightmap UVs",
+  "aka": ["lightmap UV channel"],
+  "meaning": "A second flattened layout of a model in which no pieces overlap, so that precalculated light and shadow get their own place on every surface.",
+  "definition": "Dedicated UV channel without overlaps, giving every surface its own texture area for baked lighting.",
+  "phrases": [
+    "shadows from one wall appear on another after precalculating the light",
+    "second flattened layout without overlaps, just for stored shadows",
+    "Unity shows dark blotches on my house after calculating the lighting",
+    "after calculating the lighting my room has shadow spots where nothing stands",
+    "unreal engine warns about overlapping areas when i build the lights",
+    "my model has a second unfolded plan with every piece lying separately",
+    "second unwrap for stored shadows",
+    "every wall needs its own parking spot for its shadow, no double parking"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Lightmap UVs - Unity Manual",
+      "url": "https://docs.unity3d.com/Manual/LightingGiUvs.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Nanite Virtualized Geometry",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/nanite-virtualized-geometry-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

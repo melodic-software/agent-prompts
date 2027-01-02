@@ -1,0 +1,34 @@
+{
+  "term": "Style recalculation",
+  "aka": ["Recalculate style", "Style recalc"],
+  "meaning": "After a change, the browser works out again which design rules apply to each affected element and what final colors, fonts and sizes they give.",
+  "definition": "Rendering step matching CSS rules to affected elements and recomputing their computed styles.",
+  "phrases": [
+    "purple blocks in the performance recording take most of the time",
+    "make the browser spend less time matching CSS rules after changes",
+    "page with thousands of elements lags whenever a class changes",
+    "getcomputedstyle in a loop makes my script crawl",
+    "lighthouse says style & layout took 900 milliseconds on my page",
+    "i hover over a button and all its colors and fonts are worked out anew",
+    "computed css values refreshed after change",
+    "one actor changes role and wardrobe looks up everybody's costume rules again, for websites",
+    "style calculation",
+    "recalc style",
+    "style recalculation"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Reduce the scope and complexity of style calculations",
+      "url": "https://web.dev/articles/reduce-the-scope-and-complexity-of-style-calculations",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Analyze CSS selector performance during Recalculate Style events",
+      "url": "https://learn.microsoft.com/en-us/microsoft-edge/devtools/performance/selector-stats",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

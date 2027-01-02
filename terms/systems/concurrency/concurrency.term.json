@@ -1,0 +1,31 @@
+{
+  "term": "Concurrency",
+  "aka": [],
+  "meaning": "Several jobs are under way during the same stretch of time, even if only one is worked on at any instant.",
+  "definition": "Property of a system in which several tasks make progress in overlapping time periods.",
+  "phrases": [
+    "program that downloads a file while I keep typing",
+    "handle many visitors without making each wait for the one before",
+    "one cook who keeps three dishes going by switching between them",
+    "my app freezes while it saves and should stay usable meanwhile",
+    "like music still playing on your phone while you type a message",
+    "the log shows job a, then b, then a again, mixed together",
+    "many tasks overlapping in progress",
+    "waiter serving five tables by hopping between them, but for programs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "PEP 703 - Making the Global Interpreter Lock Optional in CPython",
+      "url": "https://peps.python.org/pep-0703/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

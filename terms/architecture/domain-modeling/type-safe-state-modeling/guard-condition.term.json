@@ -1,0 +1,31 @@
+{
+  "term": "Guard condition",
+  "aka": ["Guard", "Transition guard"],
+  "meaning": "A yes-or-no check attached to a step from one situation to the next: the step is only taken if the check is true at that moment.",
+  "definition": "Boolean expression on a state machine transition that must be true for it to fire.",
+  "phrases": [
+    "only allow going from draft to published if a title exists",
+    "same button should lead to different next steps depending on a check",
+    "what do the square brackets on arrows in state diagrams mean",
+    "the machine may only start when the door is shut, otherwise it stays where it is",
+    "xstate lets me put a condition on an arrow so it is only followed sometimes",
+    "i click submit, and only if all fields are filled does it move on",
+    "condition on transition arrow",
+    "the bouncer only lets you into the next room if you are eighteen"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Stately: Guards",
+      "url": "https://stately.ai/docs/guards",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "UML state machine",
+      "url": "https://en.wikipedia.org/wiki/UML_state_machine",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "I/O",
+  "aka": ["input/output"],
+  "meaning": "Everything a program reads in from or sends out to the outside: keyboard, disk, screen or internet.",
+  "definition": "Transfer of data between a program and devices, files or networks.",
+  "phrases": [
+    "program spends most of its time waiting for the disk",
+    "reading files and sending data, what is the word for both",
+    "how does a program get data in and out",
+    "my script is slow and i think it is all the reading and writing",
+    "what the disk and network graphs in task manager measure",
+    "the light blinks while the program loads and saves things",
+    "data in and out of programs",
+    "is it the eating and talking of a computer"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 793: Transmission Control Protocol",
+      "url": "https://www.rfc-editor.org/rfc/rfc793.txt",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Linux eBPF Tracing Tools",
+      "url": "https://www.brendangregg.com/ebpf.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "term": "In-app message",
+  "aka": ["in-app messaging"],
+  "meaning": "A small card or banner that appears while you are using an app, for example to explain something new or make an offer.",
+  "definition": "Message displayed inside a product during use, such as a banner, card or full-screen takeover.",
+  "phrases": [
+    "little card pops up inside the app about something new",
+    "tell people something while they have the app open",
+    "language app shows an offer right after I finish a lesson",
+    "users never read our emails, so talk to them while they are in there",
+    "slack shows a little box about what is new after i open it",
+    "small window slides up while i am tapping around, with an x in the corner",
+    "popup inside the app, not push",
+    "shop assistant who only talks to you while you are standing in the store"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Firebase In-App Messaging",
+      "url": "https://firebase.google.com/docs/in-app-messaging",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Braze vs HubSpot: Built for App Users or CRM Contacts?",
+      "url": "https://trophy.so/blog/braze-vs-hubspot",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MAU Full Form: Meaning and Explanation",
+      "url": "https://adapty.io/glossary/monthly-active-users-mau/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is \"in-app\"? | AppsFlyer mobile glossary",
+      "url": "https://www.appsflyer.com/glossary/in-app/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

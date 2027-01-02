@@ -1,0 +1,51 @@
+{
+  "term": "Menu-based combat",
+  "aka": ["command-based combat", "command battle"],
+  "meaning": "In fights, I do not swing the sword myself; I pick Attack, Magic, Item or Run from a list, and my hero carries it out.",
+  "definition": "Combat in which players choose commands from menus instead of directly controlling movements.",
+  "phrases": [
+    "pick attack, magic or run from a list during fights",
+    "fights for people with slow reflexes, choosing instead of pressing fast",
+    "old Japanese game where heroes line up and wait for my choice",
+    "i am bad with quick buttons, can i choose attacks from words instead",
+    "first dragon quest, you choose fight, spell, run or item",
+    "the monsters just stand there until i choose fight or bag",
+    "choose fight commands from list",
+    "like ordering in a restaurant: one attack please, and the hero does it"
+  ],
+  "examples": [
+    {
+      "work": "Honkai: Star Rail",
+      "kind": "game",
+      "year": 2023,
+      "how": "Players choose a basic attack, skill or ultimate for each character."
+    },
+    {
+      "work": "Pokémon Red and Blue",
+      "kind": "game",
+      "year": 1996,
+      "how": "Each turn offers Fight, Pokémon, Item or Run."
+    },
+    {
+      "work": "Dragon Quest",
+      "kind": "game",
+      "year": 1986,
+      "how": "Every fight is played through a small window of commands."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Real-time game",
+      "url": "https://en.wikipedia.org/wiki/Real-time_game",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "An Introduction to Utility Theory (Game AI Pro)",
+      "url": "https://www.gameaipro.com/GameAIPro/GameAIPro_Chapter09_An_Introduction_to_Utility_Theory.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

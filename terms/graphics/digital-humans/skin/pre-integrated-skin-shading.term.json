@@ -1,0 +1,31 @@
+{
+  "term": "Pre-integrated skin shading",
+  "aka": ["pre-integrated subsurface scattering"],
+  "meaning": "A cheap way to make game faces look soft: the color bleeding at shadow edges is read from a prepared picture, by light angle and curvature, without blurring.",
+  "definition": "Real-time subsurface scattering approximation using a precomputed lookup table indexed by light angle and surface curvature.",
+  "phrases": [
+    "cheap soft skin for a mobile game without blur passes",
+    "reddish shadow edge on the nose from a lookup picture",
+    "skin looks like hard plastic but I cannot afford a blur",
+    "our phone game can afford one texture read to make faces look fleshy, not more",
+    "the order: 1886 has soft faces on ps4 without a smoothing step, how",
+    "a small square picture with red in it, and the shader picks colors from it",
+    "cheap fleshy shadows, gradient texture lookup",
+    "multiplication table on the wall instead of calculating each time, but for soft cheeks"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Advances in Real-Time Rendering, SIGGRAPH 2011",
+      "url": "https://advances.realtimerendering.com/s2011/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Crafting a Next-Gen Material Pipeline for The Order: 1886",
+      "url": "https://blog.selfshadow.com/publications/s2013-shading-course/rad/s2013_pbs_rad_notes.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

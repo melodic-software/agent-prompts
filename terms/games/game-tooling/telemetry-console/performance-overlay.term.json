@@ -1,0 +1,33 @@
+{
+  "term": "Performance overlay",
+  "aka": ["Stats overlay", "performance HUD", "stats HUD"],
+  "meaning": "Small numbers in a corner of the screen show how hard the computer is working while I play: frames per second, processor, graphics card and memory use.",
+  "definition": "On-screen readout of live frame rate, frame time, processor load and memory metrics.",
+  "phrases": [
+    "show fps and graphics card usage in the corner while playing",
+    "game stutters, is it my processor or my graphics card",
+    "numbers on top of the game showing temperature and memory",
+    "bought a new graphics card and want to see during the game if it's really working",
+    "alt and r with my nvidia card brings up numbers in the corner",
+    "green numbers top left: 144, 67 degrees, 8 gb",
+    "fps temperature memory corner numbers",
+    "speedometer and engine temperature like in my lorry, but for the computer while gaming",
+    "stat display",
+    "stats"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Flutter performance profiling",
+      "url": "https://docs.flutter.dev/perf/ui-performance",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reducing Draw Calls in Fortnite | Fortnite Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/fortnite/reducing-draw-calls-in-fortnite",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

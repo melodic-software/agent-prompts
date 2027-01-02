@@ -1,0 +1,31 @@
+{
+  "term": "Acceleration (game feel)",
+  "aka": [],
+  "meaning": "How quickly your character gets up to full speed after you start moving.",
+  "definition": "Rate at which a controlled character or vehicle gains speed after movement input.",
+  "phrases": [
+    "my character takes too long to start running",
+    "movement feels sluggish when I push the stick",
+    "should the hero reach top speed instantly",
+    "make the car pick up speed gradually",
+    "starting to walk feels heavy like wading",
+    "snappy start versus slow build up of speed",
+    "tune how fast the jumper gets going",
+    "character jumps straight to full speed and feels robotic"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Photon Quantum 3 | Simple Brawler Tutorial Part 5",
+      "url": "https://doc.photonengine.com/quantum/v3/video-tutorials/simple-brawler/part-5",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Platformer Game Design (Definition, Fundamentals, Mechanics)",
+      "url": "https://gamedesignskills.com/game-design/platformer/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

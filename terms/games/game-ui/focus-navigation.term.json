@@ -1,0 +1,31 @@
+{
+  "term": "Focus navigation",
+  "aka": [],
+  "meaning": "Moving the highlight from button to button in menus with arrows or a stick, so you can pick things without a mouse.",
+  "definition": "Moving a highlighted selection between interface elements with a controller or keys instead of a pointer.",
+  "phrases": [
+    "my menus do not work with a controller, only mouse",
+    "move the highlighted button with arrow keys or stick",
+    "pressing down on the pad jumps to the wrong option",
+    "how do I pick menu items without a pointer",
+    "the selection glow disappears and I cannot get it back",
+    "make all screens usable from the couch with a gamepad",
+    "order in which buttons light up as you press directions",
+    "console version needs menus you can drive without a cursor"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Spatial Navigation Level 1",
+      "url": "https://www.w3.org/TR/css-nav-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using the Popover API, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Popover_API/Using",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

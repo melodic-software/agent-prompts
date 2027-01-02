@@ -1,0 +1,31 @@
+{
+  "term": "Articulation barrier",
+  "aka": [],
+  "meaning": "I know roughly what I want from the chatbot, but I cannot put it into written words well enough to get it.",
+  "definition": "Usability barrier of prompt-based AI: users cannot express their intent well enough in written prose.",
+  "phrases": [
+    "I stare at the empty chat box and cannot explain what I want",
+    "help people who write poorly get good results from a chatbot",
+    "I can picture the image but not describe it to the generator",
+    "i know it when i see it, but i can't type what i'm after",
+    "like telling the hairdresser what cut you want and you just don't have the words",
+    "i type, delete, type, delete, and the picture still isn't what's in my head",
+    "can't put wish into prompt",
+    "my dad isn't good at writing, so the computer never gets what he needs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Articulation Barrier: Prompt-Driven AI UX Hurts Usability",
+      "url": "https://www.uxtigers.com/post/ai-articulation-barrier",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Prompt Controls in GenAI Chatbots: 4 Main Uses and Best Practices",
+      "url": "https://www.nngroup.com/articles/prompt-controls-genai/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

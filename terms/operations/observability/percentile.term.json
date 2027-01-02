@@ -1,0 +1,43 @@
+{
+  "term": "Percentile",
+  "aka": [],
+  "meaning": "The number that a chosen share of results stays under, such as the slowest time almost all users get.",
+  "definition": "Value below which a given percentage of measurements fall.",
+  "phrases": [
+    "average looks fine but some users wait forever",
+    "what does p99 mean on my latency chart",
+    "speed that ninety five of a hundred requests beat",
+    "measure the slow tail instead of the mean",
+    "report how bad the worst one percent gets",
+    "graph has lines called p50 and p95",
+    "state a target that most page loads finish within",
+    "better than average for describing response times"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to view Chrome UX Report data on PageSpeed Insights",
+      "url": "https://developer.chrome.com/docs/crux/guides/pagespeed-insights?hl=en",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Architecture strategies for monitoring workload performance - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/performance-efficiency/monitoring",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Key metrics for LLM inference",
+      "url": "https://handbook.modular.com/llm-inference-basics/llm-inference-metrics/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

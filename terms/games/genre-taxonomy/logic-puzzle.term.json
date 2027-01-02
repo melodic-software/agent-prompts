@@ -1,0 +1,45 @@
+{
+  "term": "Logic puzzle",
+  "aka": [],
+  "meaning": "You get a few clues or numbers and fill in the rest by pure reasoning; there is exactly one right answer, and you never need to guess.",
+  "definition": "Puzzle solved purely by deduction from given rules and clues, typically with a unique solution.",
+  "phrases": [
+    "brain teaser with a grid you solve only by thinking",
+    "I want puzzles that never force me to guess",
+    "who owns the fish riddle with five houses",
+    "i want to think hard for twenty minutes and know there is exactly one answer",
+    "the newspaper page with sudoku and the like",
+    "if the red one isn't here, it must be there, so i put a cross",
+    "deduction, grid, clues, no guessing",
+    "i teach proofs at university and need small nuts for my students to crack"
+  ],
+  "examples": [
+    {
+      "work": "Hexcells",
+      "kind": "game",
+      "year": 2014,
+      "how": "You uncover a hexagonal grid using number clues, without guessing."
+    },
+    {
+      "work": "Mario's Picross",
+      "kind": "game",
+      "year": 1995,
+      "how": "Number clues at the grid's edges reveal a hidden picture."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Logic puzzle",
+      "url": "https://en.wikipedia.org/wiki/Logic_puzzle",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What game devs can learn from Japan's most interesting puzzle magazine",
+      "url": "https://gamedeveloper.com/design/what-game-devs-can-learn-from-japan-s-most-interesting-puzzle-magazine",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

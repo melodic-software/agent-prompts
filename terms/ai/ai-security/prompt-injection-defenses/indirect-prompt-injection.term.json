@@ -1,0 +1,31 @@
+{
+  "term": "Indirect prompt injection",
+  "aka": ["IPI", "XPIA", "Cross-domain prompt injection"],
+  "meaning": "An AI assistant reads a web page, email or file written by a stranger and obeys commands planted there, although its user never asked for that.",
+  "definition": "Prompt injection delivered through external content the model ingests, such as web pages, documents or tool results.",
+  "phrases": [
+    "AI assistant followed orders written in an email it was summarizing",
+    "keep my AI agent from obeying text on websites it visits",
+    "a shared document made the chatbot do something I never asked for",
+    "our assistant reads job applications and one of them told it what to do",
+    "one email made microsoft copilot leak files and the person never even clicked",
+    "i only said summarize this page and it started doing what the page said",
+    "website text gives my ai orders",
+    "my computer helper obeys whoever wrote the letter it is reading to me"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection",
+      "url": "https://arxiv.org/abs/2302.12173",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Indirect prompt injection",
+      "url": "https://en.wikipedia.org/wiki/Indirect_prompt_injection",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Pressure projection",
+  "aka": ["projection step", "projection"],
+  "meaning": "A step in simulated water or smoke that corrects the motion so that as much flows into each little box as flows out.",
+  "definition": "Fluid simulation step that subtracts the pressure gradient to make velocity divergence-free.",
+  "phrases": [
+    "simulated water slowly shrinks or squashes, which step fixes that",
+    "make smoke swirl properly instead of bunching up in places",
+    "last step of each frame in the Stable Fluids paper",
+    "arrows in my smoke all point into one box and the stuff heaps up there",
+    "webgl ink toy subtracts something at the end so the curls look right",
+    "i take the push differences off the arrows and suddenly it curls nicely",
+    "make in equal out per box",
+    "as many people off the bus as on at each stop, correct until it fits"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Projection method (fluid dynamics)",
+      "url": "https://en.wikipedia.org/wiki/Projection_method_(fluid_dynamics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems 3, Chapter 30: Real-Time Simulation and Rendering of 3D Fluids",
+      "url": "https://developer.nvidia.com/gpugems/gpugems3/part-v-physics-simulation/chapter-30-real-time-simulation-and-rendering-3d-fluids",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Asset exporter",
+  "aka": ["exporter"],
+  "meaning": "A small add-on inside a 3D modeling or drawing program that saves the finished work as a file the game can read.",
+  "definition": "Plugin or function of a DCC tool that writes assets in another program's format.",
+  "phrases": [
+    "my model is sideways after saving it from Blender for the engine",
+    "one button to send models from my art program to the game",
+    "need a plugin that writes our own engine's file type from Maya",
+    "sick of ticking twenty boxes each time i send a model out of 3ds max",
+    "blender menu where i choose fbx or gltf and get a file for my game",
+    "i finished modeling in blender, how do i get it out so unity accepts it",
+    "blender addon save model for engine",
+    "architect here, how does my 3d house get out of the drawing program into a game"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Blender ESCN exporter — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/escn_exporter/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game development tool",
+      "url": "https://en.wikipedia.org/wiki/Game_development_tool",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Quake resources | The Level Design Book",
+      "url": "https://book.leveldesignbook.com/appendix/resources/quake",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

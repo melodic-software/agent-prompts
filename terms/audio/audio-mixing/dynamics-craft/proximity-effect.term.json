@@ -1,0 +1,56 @@
+{
+  "term": "Proximity effect",
+  "aka": [],
+  "meaning": "A voice gets boomier and deeper the closer the person moves to the microphone, and thinner as they back away.",
+  "definition": "Bass boost from a directional microphone as the sound source moves very close.",
+  "phrases": [
+    "why does my voice sound boomy when I get close to the mic",
+    "I want that deep radio announcer voice from speaking very close",
+    "singer almost touches the microphone and suddenly sounds much bassier",
+    "my voice changes each time i lean back in my chair, deep, thin, deep, thin",
+    "streamers hug their shure sm7b to get a deep voice, why does that work",
+    "i move my lips right up to it and suddenly i sound like a bear",
+    "closer to mic means more bass",
+    "comedian, my voice gets fat when i eat the microphone and skinny when i hold it away"
+  ],
+  "examples": [
+    {
+      "work": "Electro-Voice RE20",
+      "kind": "device",
+      "year": null,
+      "how": "This broadcast microphone is built to keep bass steady at changing distances."
+    },
+    {
+      "work": "Shure SM58",
+      "kind": "device",
+      "year": null,
+      "how": "Singers get a fuller, bassier voice by moving very close to it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Directional vs. Omnidirectional microphones",
+      "url": "https://www.dpamicrophones.com/mic-university/technology/directional-vs-omnidirectional-microphones/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "6 Electroacoustics",
+      "url": "https://www.tonmeister.ca/main/textbook/intro_to_sound_recordingch7.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Proximity effect (audio)",
+      "url": "https://en.wikipedia.org/wiki/Proximity_effect_(audio)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Recording Considerations | Teach Me Audio",
+      "url": "https://www.teachmeaudio.com/recording/sound-reproduction/recording-considerations",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

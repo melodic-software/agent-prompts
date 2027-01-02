@@ -1,0 +1,31 @@
+{
+  "term": "Subgrid",
+  "aka": ["CSS subgrid"],
+  "meaning": "Titles, prices and buttons inside separate cards should line up across all cards, because each card's inside uses the rows of the structure around it.",
+  "definition": "Nested CSS grid that adopts its parent grid's row or column tracks.",
+  "phrases": [
+    "buttons in my cards sit at different heights, line them up",
+    "make the inside of a box follow the columns of its parent",
+    "price cards in a web shop where titles of different length break alignment",
+    "one card has a two line title and now its price sits lower",
+    "recipe site with cards whose pictures, names and cooking times all share the same rows",
+    "the things inside my boxes follow the lines of the big box outside",
+    "card parts aligned across neighboring cards",
+    "children should use the parents' shelves instead of building their own, in css"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Grid Layout Module Level 2",
+      "url": "https://www.w3.org/TR/css-grid-2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Subgrid",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout/Subgrid",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "term": "Ahead-of-time compilation",
+  "aka": ["AOT", "AOT compilation"],
+  "meaning": "The whole program is turned into the machine's own instructions before anyone starts it, so it opens fast and needs no translating while it runs.",
+  "definition": "Compilation of a program to machine code before execution, typically at build or install time.",
+  "phrases": [
+    "make my app start instantly instead of warming up first",
+    "translate everything to machine code at build time, not while running",
+    "phone app is translated during installation so that it opens faster",
+    "my command line tool takes half a second to wake up, i want that work done beforehand",
+    "graalvm native image lets my java service start in milliseconds",
+    "a c program is already finished when i double-click it, nothing gets translated then",
+    "native binary before first run",
+    "cook everything the day before, so guests only have to eat, can programs do that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "A new way to bring garbage collected programming languages efficiently to WebAssembly",
+      "url": "https://v8.dev/blog/wasm-gc-porting",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Flutter performance profiling",
+      "url": "https://docs.flutter.dev/perf/ui-performance",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ahead-of-time compilation",
+      "url": "https://en.wikipedia.org/wiki/Ahead-of-time_compilation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What's up with monomorphism?",
+      "url": "https://mrale.ph/blog/2015/01/11/whats-up-with-monomorphism.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

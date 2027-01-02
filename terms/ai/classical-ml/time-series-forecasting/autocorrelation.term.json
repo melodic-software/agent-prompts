@@ -1,0 +1,31 @@
+{
+  "term": "Autocorrelation",
+  "aka": ["Serial correlation"],
+  "meaning": "I notice that values measured over time resemble their own earlier values: today looks like yesterday, or like the same weekday last week, and I want to measure how strongly.",
+  "definition": "Correlation of a time series or signal with a lagged copy of itself.",
+  "phrases": [
+    "measure how much today depends on yesterday in my data",
+    "errors of my forecast come in runs instead of looking random",
+    "daily temperatures always resemble those of the day before",
+    "my weekly data looks more certain than it is because neighboring weeks are so alike",
+    "praat finds the pitch of a voice by sliding the recording over itself",
+    "spiky bar chart with a tall bar at 7, 14 and 21 days",
+    "series compared with its shifted copy",
+    "grandma says rain follows rain, how can i put a number on that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Autocorrelation, Forecasting: Principles and Practice",
+      "url": "https://otexts.com/fpp3/acf.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Autocorrelation",
+      "url": "https://en.wikipedia.org/wiki/Autocorrelation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

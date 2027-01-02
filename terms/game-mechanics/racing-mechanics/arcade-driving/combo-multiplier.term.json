@@ -1,0 +1,45 @@
+{
+  "term": "Combo multiplier",
+  "aka": ["Chain multiplier", "streak multiplier"],
+  "meaning": "Each success in a row without a mistake makes every further point worth more, until I slip and it falls back to one.",
+  "definition": "Score multiplier that grows with an unbroken chain of successful actions and resets when the chain breaks.",
+  "phrases": [
+    "points count double, then triple, if I never miss",
+    "reward players for keeping a streak alive",
+    "the x4 that appears in Guitar Hero after many correct notes",
+    "players play too safely, i want unbroken runs to be worth much more",
+    "tony hawk, linking tricks so the number behind the points keeps climbing",
+    "i hit five in a row and it says x5, then i miss and it is gone",
+    "points grow with unbroken streak",
+    "bowling evening where every strike after a strike pays extra"
+  ],
+  "examples": [
+    {
+      "work": "Guitar Hero",
+      "kind": "game",
+      "year": 2005,
+      "how": "Long runs of correct notes raise the points per note."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Game mode / osu! (game mode) · wiki | osu!",
+      "url": "https://osu.ppy.sh/wiki/en/Game_mode/osu%21",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Guitar Hero (video game)",
+      "url": "https://en.wikipedia.org/wiki/Guitar_Hero_(video_game)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Grade Recognition System - TetrisWiki",
+      "url": "https://tetris.wiki/Grade_Recognition_System",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

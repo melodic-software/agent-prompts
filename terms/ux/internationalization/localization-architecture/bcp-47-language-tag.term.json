@@ -1,0 +1,42 @@
+{
+  "term": "BCP 47 language tag",
+  "aka": ["IETF language tag"],
+  "meaning": "A short standard code such as pt-BR or zh-Hant-TW that says exactly which language, writing system and country a text is meant for.",
+  "definition": "Standard BCP 47 code identifying a language, built from hyphen-separated subtags for language, script, region and variants.",
+  "phrases": [
+    "what does en-GB or pt-BR mean in software",
+    "mark a text as Brazilian rather than European Portuguese for computers",
+    "codes like zh-Hant in a web page's source code",
+    "my program must know that this text is canadian french and not the french of france",
+    "windows lists serbian as sr-Latn-RS, what are these three pieces",
+    "two small letters, a dash and two capitals at the start of a page's source",
+    "short code for language, script, country",
+    "like a postcode, only it says in which tongue a text is written",
+    "language tag",
+    "BCP 47 tag",
+    "locale code",
+    "locale identifier"
+  ],
+  "examples": [
+    {
+      "work": "RFC 5646",
+      "kind": "standard",
+      "year": 2009,
+      "how": "Defines how the codes are built"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Language tags in HTML and XML (W3C)",
+      "url": "https://www.w3.org/International/articles/language-tags/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "IETF language tag",
+      "url": "https://en.wikipedia.org/wiki/IETF_language_tag",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

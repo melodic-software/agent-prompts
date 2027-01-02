@@ -1,0 +1,31 @@
+{
+  "term": "System context diagram",
+  "aka": ["C4 context diagram"],
+  "meaning": "One simple picture for everybody: your whole program as a single box in the middle, and around it the people who use it and the other programs it talks to.",
+  "definition": "Diagram showing the system as one box with its users and external systems.",
+  "phrases": [
+    "how to draw our program for managers who do not know technology",
+    "a picture that shows who uses our program and what it connects to",
+    "the most zoomed-out drawing in the architecture documentation",
+    "new colleague asks what our system talks to and all i have are fifty detailed drawings",
+    "first level of simon brown's c4 pictures, the one before containers",
+    "i draw one box in the center, stick figures around it and arrows to other systems",
+    "one box, users, outside systems, drawing",
+    "a map where our town is just a dot with roads to the neighbors, but for an app"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "System context diagram",
+      "url": "https://en.wikipedia.org/wiki/System_context_diagram",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "System context diagram",
+      "url": "https://c4model.com/diagrams/system-context",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

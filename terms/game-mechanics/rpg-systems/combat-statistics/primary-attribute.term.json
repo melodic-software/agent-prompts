@@ -1,0 +1,44 @@
+{
+  "term": "Primary attribute",
+  "aka": ["primary stat", "core attribute", "ability score"],
+  "meaning": "One of a few basic numbers that describe a character, such as strength or intelligence, from which many other values are calculated.",
+  "definition": "Basic character stat, such as strength, from which derived stats are calculated.",
+  "phrases": [
+    "basic numbers like strength and dexterity on my character sheet",
+    "which number do I raise so that health and damage follow",
+    "the six scores you write down first in Dungeons & Dragons",
+    "which of these few starting values matters most for an archer",
+    "elden ring vigor, mind, strength, dexterity, what are these called together",
+    "i can raise strength, agility or brains and lots of small numbers move too",
+    "strength agility intelligence basic values",
+    "cook asking: the few main ingredients a hero is made of, strong, quick, clever"
+  ],
+  "examples": [
+    {
+      "work": "Dungeons & Dragons",
+      "kind": "game",
+      "year": 1974,
+      "how": "Six values from strength to charisma describe each adventurer."
+    },
+    {
+      "work": "Fallout",
+      "kind": "game",
+      "year": 1997,
+      "how": "Seven basic values, from strength to luck, shape the character."
+    }
+  ],
+  "sources": [
+    {
+      "title": "System Reference Document 5.1",
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ability score",
+      "url": "https://en.wikipedia.org/wiki/Ability_score",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

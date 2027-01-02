@@ -1,0 +1,31 @@
+{
+  "term": "Local-first software",
+  "aka": ["Local-first", "Local-first architecture"],
+  "meaning": "Apps where your files really live on your own device, work without internet and outlast the company, yet still let you share and edit together across devices.",
+  "definition": "Software keeping the primary copy of data on users' devices, using servers for sync and collaboration.",
+  "phrases": [
+    "app that keeps my files with me but still syncs between devices",
+    "work together online without depending on a company's servers",
+    "notes app that keeps working even if the company shuts down",
+    "tired of apps that lock my work on their servers, but i want sharing",
+    "obsidian keeps plain files in my own folder and still syncs to my phone",
+    "no loading circle, it is all mine, and my partner still sees my changes",
+    "own device storage plus online collaboration",
+    "farm program should live on my own tablet forever, yet my wife edits too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Local-first software",
+      "url": "https://en.wikipedia.org/wiki/Local-first_software",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Local-first software: You own your data, in spite of the cloud",
+      "url": "https://www.inkandswitch.com/essay/local-first/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

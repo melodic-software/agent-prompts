@@ -1,0 +1,31 @@
+{
+  "term": "Fragment shader",
+  "aka": ["pixel shader"],
+  "meaning": "A small program on the graphics chip that runs for every covered dot of a surface and works out its color.",
+  "definition": "Shader that runs per fragment to compute its color and other outputs.",
+  "phrases": [
+    "small program that decides the color of every dot on a surface",
+    "make water or metal by calculating each dot's color",
+    "the code people write on Shadertoy to paint moving pictures",
+    "i want to write my own code that makes lava ripple and change color",
+    "godot's fragment function where i write albedo, what is it",
+    "i type a formula with x and y and the whole square turns into a rainbow",
+    "per pixel color gpu program",
+    "like giving every mosaic tile its own tiny worker who picks the color"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Fragment shader",
+      "url": "https://en.wikipedia.org/wiki/Fragment_shader",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LearnOpenGL: Shaders",
+      "url": "https://learnopengl.com/Getting-started/Shaders",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

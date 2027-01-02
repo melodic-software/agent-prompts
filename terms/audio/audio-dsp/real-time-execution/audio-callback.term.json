@@ -1,0 +1,38 @@
+{
+  "term": "Audio callback",
+  "aka": ["audio process callback"],
+  "meaning": "The piece of a program that the sound system calls again and again, many times a second, to get the next bit of sound, and that must never be late.",
+  "definition": "Function the audio system calls periodically to fill the next sample buffer before a hard deadline.",
+  "phrases": [
+    "function the sound card calls whenever it needs more samples",
+    "why must I not allocate memory or lock while filling sound",
+    "where do I put my own synth code so the speakers play it",
+    "my generated tone stutters as soon as i print something in that function",
+    "that processblock function in juce that runs hundreds of times a second",
+    "it keeps asking me for 512 more numbers and i have to hand them over fast",
+    "function fills next sound samples",
+    "a waiter who returns every few milliseconds wanting the next plate, in sound code"
+  ],
+  "examples": [
+    {
+      "work": "PortAudio",
+      "kind": "software",
+      "year": null,
+      "how": "Audio library in which programs supply such a function."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Web Audio API (W3C)",
+      "url": "https://www.w3.org/TR/webaudio/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sync the gameplay with audio and music — Godot Engine (4.x) documentation in English",
+      "url": "https://docs.godotengine.org/cs/4.x/tutorials/audio/sync_with_audio.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

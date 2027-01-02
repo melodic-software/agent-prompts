@@ -1,0 +1,38 @@
+{
+  "term": "ML functor",
+  "aka": ["Functor"],
+  "meaning": "I hand a whole bundle of code to something like a function, and it returns a new finished bundle built on top of it.",
+  "definition": "ML function from modules to modules, taking an ML structure that matches an ML signature.",
+  "phrases": [
+    "build a dictionary module for any key type that can be compared",
+    "pass a whole module as a parameter and get a module back",
+    "OCaml's Map.Make takes a module, what is that called",
+    "i have a cache module in ocaml and want it again on top of another storage module",
+    "set.make with string in ocaml looks like calling a function on a module",
+    "i wrote module m = something(othermodule) and got a new module full of functions",
+    "module in, module out",
+    "a cookie machine where you plug in one machine and get a third machine, for code"
+  ],
+  "examples": [
+    {
+      "work": "OCaml",
+      "kind": "software",
+      "year": null,
+      "how": "Map.Make and Set.Make build collections from a module with a comparison."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Functors, OCaml",
+      "url": "https://ocaml.org/docs/functors",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Modular programming",
+      "url": "https://en.wikipedia.org/wiki/Modular_programming",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

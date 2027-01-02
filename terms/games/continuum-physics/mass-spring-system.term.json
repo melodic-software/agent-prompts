@@ -1,0 +1,37 @@
+{
+  "term": "Mass-spring system",
+  "aka": ["mass-spring model"],
+  "meaning": "Imitating cloth, jelly or rope as many little weights joined by stretchy links that pull back into shape.",
+  "definition": "Deformable model made of point masses connected by damped springs.",
+  "phrases": [
+    "make a flag wave using dots joined by elastic links",
+    "simple way to fake wobbly jelly in code",
+    "cloth made from a net of little weights",
+    "bouncy soft creature built from points and stretchy sticks",
+    "the fabric demo where you drag a grid of dots",
+    "hair strands that jiggle using tiny connected balls",
+    "rubbery bridge that sags when characters walk across",
+    "I want a squishy ball but springs between particles"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Physics-Based Simulation",
+      "url": "https://phys-sim-book.github.io/print.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Soft-body dynamics",
+      "url": "https://en.wikipedia.org/wiki/Soft-body_dynamics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Position Based Dynamics",
+      "url": "https://matthias-research.github.io/pages/publications/posBasedDyn.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

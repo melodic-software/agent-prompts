@@ -1,0 +1,37 @@
+{
+  "term": "Compression threshold",
+  "aka": ["threshold"],
+  "meaning": "The loudness level at which an automatic volume reducer starts to work; everything quieter than this passes unchanged.",
+  "definition": "Compressor setting for the level above which gain reduction begins.",
+  "phrases": [
+    "my volume-evening effect does nothing at all",
+    "only turn down the shouts and leave quiet speech alone",
+    "dial that sets how loud is too loud",
+    "the needle never moves on my vocal leveler, which knob do i lower until it reacts",
+    "obs microphone filter, the value at minus 18 db where it starts squeezing",
+    "i slide it down and suddenly it grabs every word instead of only the shouted ones",
+    "point where volume squeezing starts",
+    "traffic cop question, at what loudness does the speed camera flash and the fine begin"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Live Audio Effect Reference (Ableton Reference Manual)",
+      "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dynamic range compression",
+      "url": "https://en.wikipedia.org/wiki/Dynamic_range_compression",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

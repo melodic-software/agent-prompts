@@ -1,0 +1,51 @@
+{
+  "term": "2D platformer",
+  "aka": ["side-scrolling platformer"],
+  "meaning": "You see a little hero from the side, on a flat picture, and run and jump over gaps and onto ledges until you reach the end of the level.",
+  "definition": "Platformer played on a two-dimensional plane, usually in side view.",
+  "phrases": [
+    "game seen from the side where you jump over pits",
+    "I want to make a jumping game like the old Mario ones",
+    "flat picture, hero runs right and hops from ledge to ledge",
+    "something simple for the train: run to the right, hop, don't fall in the hole",
+    "celeste, or the first sonic, what are those games called",
+    "i watch my figure from the side and jump from block to block",
+    "old jump and run, sideways view",
+    "the game where the little plumber bumps boxes with his head"
+  ],
+  "examples": [
+    {
+      "work": "Super Mario Bros. Wonder",
+      "kind": "game",
+      "year": 2023,
+      "how": "Side-view levels full of jumps, secrets and surprising changes"
+    },
+    {
+      "work": "Super Mario Bros.",
+      "kind": "game",
+      "year": 1985,
+      "how": "Run and jump to the right until the flagpole"
+    }
+  ],
+  "sources": [
+    {
+      "title": "2D platformer",
+      "url": "https://en.wikipedia.org/wiki/2D_platformer",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Platformer Game Design (Definition, Fundamentals, Mechanics)",
+      "url": "https://gamedesignskills.com/game-design/platformer/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Genre - Super Mario Wiki, the Mario encyclopedia",
+      "url": "https://www.mariowiki.com/Genre",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

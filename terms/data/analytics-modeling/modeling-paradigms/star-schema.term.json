@@ -1,0 +1,38 @@
+{
+  "term": "Star schema",
+  "aka": [],
+  "meaning": "Reporting data is arranged with one central list of events, such as sales, surrounded by flat lists that say who, what, where and when.",
+  "definition": "Dimensional schema of a central fact table joined directly to denormalized dimension tables.",
+  "phrases": [
+    "arrange sales data so reports by shop and month are easy",
+    "one list of sales with customers, products and dates around it",
+    "simple database layout for a Power BI report",
+    "my sales spreadsheet is a mess, how should i split it so charts are easy to build",
+    "microsoft's adventureworks picture with sales in the middle and customer, product and date boxes around",
+    "in the diagram one big box sits in the center and lines go out to smaller boxes",
+    "central sales table, descriptions around it",
+    "spider shaped thing with numbers in the body and who, what, when on the legs"
+  ],
+  "examples": [
+    {
+      "work": "Power BI",
+      "kind": "software",
+      "year": null,
+      "how": "Microsoft recommends this layout for report models."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Understand star schema and the importance for Power BI - Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/power-bi/guidance/star-schema",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Star schema",
+      "url": "https://en.wikipedia.org/wiki/Star_schema",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

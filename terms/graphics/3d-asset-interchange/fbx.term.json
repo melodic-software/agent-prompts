@@ -1,0 +1,37 @@
+{
+  "term": "FBX",
+  "aka": [],
+  "meaning": "The common file for moving a 3D character with its bones and movements from one program into another or into a game.",
+  "definition": "Proprietary Autodesk file format for exchanging meshes, skeletons, animation and materials between 3D tools.",
+  "phrases": [
+    "file type for moving an animated character into a game engine",
+    "export my rigged model from Blender to Unity",
+    "download gives a model with animations, which format is it",
+    "send a 3D scene between two modeling programs",
+    "the Autodesk exchange file for meshes and bones",
+    "my animation is lost when I export as OBJ",
+    "mocap clips come in what kind of file",
+    "model arrives in the engine rotated and scaled wrong after export"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What Are Interchange Formats? FBX, OBJ, STL and 3MF",
+      "url": "https://unity.com/glossary/interchange-formats",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Available 3D formats — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/importing_3d_scenes/available_formats.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "User-Centred Artificial Intelligence for Game Design and Development with GAGeTx",
+      "url": "https://bura.brunel.ac.uk/bitstream/2438/30775/1/FulltextThesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

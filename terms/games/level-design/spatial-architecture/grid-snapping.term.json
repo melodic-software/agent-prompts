@@ -1,0 +1,38 @@
+{
+  "term": "Grid snapping",
+  "aka": ["snap to grid"],
+  "meaning": "When I place walls or furniture, each piece jumps to the nearest evenly spaced position, so that everything lines up without gaps.",
+  "definition": "Snapping that places or moves objects at regular grid increments.",
+  "phrases": [
+    "pieces jump into place instead of moving smoothly when I drag them",
+    "make wall pieces line up exactly with no gaps",
+    "how furniture jumps from square to square in The Sims",
+    "there are always little cracks between my floor tiles, i can't place them exactly",
+    "fortnite walls always land in neat squares however badly i aim",
+    "i drag the chair and it hops in steps as if the floor had invisible squares",
+    "line up pieces even squares",
+    "like lego on a plate, pieces only sit on the bumps, but on screen"
+  ],
+  "examples": [
+    {
+      "work": "The Sims",
+      "kind": "game",
+      "year": 2000,
+      "how": "Walls and furniture line up with the square tiles of the lot."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Grid snapping - Unity Manual",
+      "url": "https://docs.unity3d.com/Manual/GridSnapping.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Designer 01 Project Setup and Level Blockout in Unreal Engine | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/designer-01-project-setup-and-level-blockout-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

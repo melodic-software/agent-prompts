@@ -1,0 +1,38 @@
+{
+  "term": "Trust anchor",
+  "aka": [],
+  "meaning": "Something your computer believes without proof, such as a built-in issuer's key, and uses to judge other digital IDs.",
+  "definition": "Public key or certificate trusted in advance, from which certificate validation starts.",
+  "phrases": [
+    "where does the chain of digital IDs stop and why believe it",
+    "make company laptops accept IDs issued by our own office",
+    "browser warns about unknown issuer because its root is not installed",
+    "our homemade issuer is unknown to every phone, where do i have to put it in",
+    "symantec got thrown out of chrome's list and sites broke, what kind of entry was that",
+    "android settings show a long list of trusted credentials with on and off switches",
+    "built in list of believed issuers",
+    "i believe it because grandma said so, and nobody asks who told grandma"
+  ],
+  "examples": [
+    {
+      "work": "Firefox",
+      "kind": "software",
+      "year": null,
+      "how": "Ships with a list of root certificates that it trusts."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Trust anchor, NIST CSRC Glossary",
+      "url": "https://csrc.nist.gov/glossary/term/trust_anchor",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Trust anchor",
+      "url": "https://en.wikipedia.org/wiki/Trust_anchor",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

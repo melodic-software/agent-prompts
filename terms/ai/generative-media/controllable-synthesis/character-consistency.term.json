@@ -1,0 +1,38 @@
+{
+  "term": "Character consistency",
+  "aka": ["Consistent character generation"],
+  "meaning": "The same invented person, with the same face, hair and clothes, appears in every new picture or scene, instead of looking slightly different each time.",
+  "definition": "Subject consistency of one character's face, body, outfit and style across generated images or shots.",
+  "phrases": [
+    "my comic hero gets a different face in every panel",
+    "keep one invented person looking the same in all my pictures",
+    "picture book where the girl's hair and dress must never change",
+    "i am making a children's book and the fox is another fox on each page",
+    "midjourney's cref option, so my heroine stays herself",
+    "she had freckles in the first scene and none in the second",
+    "same made-up face in every image",
+    "casting agent: it looks like a different actress in every shot"
+  ],
+  "examples": [
+    {
+      "work": "Midjourney",
+      "kind": "website",
+      "year": null,
+      "how": "Accepts a picture of a character as reference for new pictures."
+    }
+  ],
+  "sources": [
+    {
+      "title": "developers.googleblog.com",
+      "url": "https://developers.googleblog.com/en/introducing-gemini-2-5-flash-image/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Chosen One: Consistent Characters in Text-to-Image Diffusion Models",
+      "url": "https://arxiv.org/abs/2311.10093",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

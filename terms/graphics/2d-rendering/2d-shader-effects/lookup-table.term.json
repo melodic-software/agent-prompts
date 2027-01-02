@@ -1,0 +1,31 @@
+{
+  "term": "Lookup table",
+  "aka": ["LUT"],
+  "meaning": "Each color is swapped for a new one read from a ready-made list, so a film look or a new team color is applied instantly, without calculating.",
+  "definition": "Precomputed table mapping inputs to outputs; in imaging, usually remapping colors.",
+  "phrases": [
+    "small file that gives my video a film look in one click",
+    "same game character in red and blue from one drawing",
+    "swap every color for another using a prepared list",
+    "all my clips should get the same teal and orange look without redoing each",
+    "those .cube files you drop on a clip in davinci resolve",
+    "i load a small file and the whole video looks like an old film",
+    "swap colors by prepared list",
+    "paint shop chart: old number in, new number out, no math"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Lookup table",
+      "url": "https://en.wikipedia.org/wiki/Lookup_table",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using Lookup Tables to Accelerate Color Transformations - GPU Gems 2, NVIDIA",
+      "url": "https://developer.nvidia.com/gpugems/gpugems2/part-iii-high-quality-rendering/chapter-24-using-lookup-tables-accelerate-color",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Temporal locality",
+  "aka": [],
+  "meaning": "The tendency of a program to need the same piece of data again shortly after using it, which makes it worth keeping recently used data close at hand.",
+  "definition": "Locality of reference in which recently accessed data is likely to be accessed again soon.",
+  "phrases": [
+    "data I just used will probably be needed again soon",
+    "reorder work so values are reused before they get thrown out",
+    "why does keeping recently used items nearby speed things up",
+    "my values get thrown out of fast memory before i need them a second time",
+    "like the recent files menu, what you opened last you'll open again, but for memory",
+    "i use a value, then the same one again three lines later and it's instant",
+    "recently used, soon used again",
+    "i leave the salt on the table because i'll want it again in a minute"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Temporal locality",
+      "url": "https://en.wikipedia.org/wiki/Temporal_locality",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Locality, and Temporal-Spatial Hypothesis - Marc's Blog",
+      "url": "https://brooker.co.za/blog/2025/10/05/locality.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

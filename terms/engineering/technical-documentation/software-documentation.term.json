@@ -1,0 +1,31 @@
+{
+  "term": "Software documentation",
+  "aka": ["documentation", "docs"],
+  "meaning": "The written guides and explanations that come with a program and tell people how to use it or work on it.",
+  "definition": "Written material that explains what software does and how to use, operate or change it.",
+  "phrases": [
+    "where is the manual for this code",
+    "nobody on the team knows how this program works",
+    "write instructions so others can use my tool",
+    "a new hire has no guide to how our system works",
+    "the readme page on a github project that says how to install",
+    "i see a help folder full of pages explaining each command",
+    "written guide explaining a program",
+    "the instruction booklet for an app, asking as a shop owner"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reference - Diátaxis",
+      "url": "https://diataxis.fr/reference/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

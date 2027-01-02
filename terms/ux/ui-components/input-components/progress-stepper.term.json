@@ -1,0 +1,43 @@
+{
+  "term": "Progress stepper",
+  "aka": ["Stepper", "step indicator", "Progress tracker"],
+  "meaning": "A row of numbered circles joined by a line at the top of a long form, showing which stage you are at and which are still to come.",
+  "definition": "Ordered display of a multistep process marking completed, current and remaining steps.",
+  "phrases": [
+    "numbered circles joined by a line above the checkout form",
+    "show people which part of a long application they are in",
+    "shop page with address, delivery, payment in a row at the top",
+    "people quit our five-page application because they don't know how many pages are left",
+    "domino's pizza tracker with prep, bake and quality check lighting up in turn",
+    "1 and 2 have check marks, 3 is blue, 4 and 5 are still gray",
+    "step 2 of 5 form",
+    "like the stops on a subway line, i see where i am and what's still ahead"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Step indicator (U.S. Web Design System)",
+      "url": "https://designsystem.digital.gov/components/step-indicator/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Accessible Rich Internet Applications (WAI-ARIA) 1.2",
+      "url": "https://www.w3.org/TR/wai-aria-1.2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Progress Indicator UI Design: Best practices, Design variants & Examples",
+      "url": "https://mobbin.com/glossary/progress-indicator",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RTL design guide for developers: Bidirectional layout done right | SimpleLocalize",
+      "url": "https://simplelocalize.io/blog/posts/rtl-design-guide-developers/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

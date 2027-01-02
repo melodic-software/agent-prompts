@@ -1,0 +1,37 @@
+{
+  "term": "Constant folding",
+  "aka": [],
+  "meaning": "The compiler does sums of fixed numbers itself, so writing 60 * 60 * 24 costs nothing when the program runs: the finished result is already in it.",
+  "definition": "Optimization evaluating constant expressions at compile time.",
+  "phrases": [
+    "does writing 60 * 60 * 24 make my program slower",
+    "compiler replaced my formula with the finished number",
+    "work out fixed arithmetic at build time instead of every run",
+    "should i type 86400 or can i leave the multiplication in for readability",
+    "i return 2 + 3 in compiler explorer and the output just says 5",
+    "there is no plus left in the built program, only the answer",
+    "compiler precalculates literal numbers",
+    "the sum was already solved before the computer got to it, who did that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Microsoft Learn: Query processing architecture guide",
+      "url": "https://learn.microsoft.com/en-us/sql/relational-databases/query-processing-architecture-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Options That Control Optimization (GCC)",
+      "url": "https://gcc.gnu.org/onlinedocs/gcc/Optimize-Options.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Constant folding",
+      "url": "https://en.wikipedia.org/wiki/Constant_folding",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

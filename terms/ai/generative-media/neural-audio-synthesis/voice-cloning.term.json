@@ -1,0 +1,44 @@
+{
+  "term": "Voice cloning",
+  "aka": [],
+  "meaning": "From a short recording of a person, an AI learns to say any new sentence so that it sounds just like them.",
+  "definition": "Speech synthesis that reproduces a specific speaker's voice from recordings, saying arbitrary new words.",
+  "phrases": [
+    "scammer called and sounded exactly like my daughter",
+    "I recorded one minute, now AI should read my book sounding like me",
+    "documentary where a dead man seems to speak lines he never recorded",
+    "my father is losing his voice to illness, can we save how he sounds",
+    "elevenlabs, upload a minute and it talks like you",
+    "i type something and hear myself say it, though i never said it",
+    "ai copies my voice from sample",
+    "i host a radio show, can the machine read the news as me while i'm on holiday"
+  ],
+  "examples": [
+    {
+      "work": "Roadrunner: A Film About Anthony Bourdain",
+      "kind": "film",
+      "year": 2021,
+      "how": "A few lines by Bourdain were spoken by an AI voice."
+    },
+    {
+      "work": "ElevenLabs",
+      "kind": "software",
+      "year": null,
+      "how": "Makes a speaking copy of a voice from recordings."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Neural Voice Cloning with a Few Samples",
+      "url": "https://arxiv.org/abs/1802.06006",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Voice cloning",
+      "url": "https://en.wikipedia.org/wiki/Voice_cloning",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Object-based audio",
+  "aka": [],
+  "meaning": "Each sound is stored separately with its position in the room, and the playback device works out which speakers should play it, whatever setup you own.",
+  "definition": "Audio format carrying sounds as objects with positional metadata, rendered to whatever playback layout is present.",
+  "phrases": [
+    "helicopter sound that flies overhead on any speaker setup",
+    "store each sound with its position instead of mixing it for fixed speakers",
+    "cinema sound where single noises move across the ceiling",
+    "want one mix that works in a cinema, on a soundbar and on earbuds",
+    "dolby atmos film where a bee has its own path across the room",
+    "i drag a dot with the helicopter through a 3d room on the screen",
+    "each sound carries own position",
+    "noises come with a floor plan and my living room sets them up itself"
+  ],
+  "examples": [
+    {
+      "work": "Dolby Atmos",
+      "kind": "software",
+      "year": null,
+      "how": "Combines fixed channels with freely placed moving sounds."
+    }
+  ],
+  "sources": [
+    {
+      "title": "View in English",
+      "url": "https://developer-mdn.apple.com/videos/play/meet-with-apple/223/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Object-Based Audio",
+      "url": "https://frl.nyu.edu/object-based-audio",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Research project: Describing sound scenes for next-generation audio",
+      "url": "https://southampton.ac.uk/vaae/research/projects/vaae-describing-sound-scenes-for-next-generation-audio.page",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Dolby Atmos",
+      "url": "https://en.wikipedia.org/wiki/Dolby_Atmos",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

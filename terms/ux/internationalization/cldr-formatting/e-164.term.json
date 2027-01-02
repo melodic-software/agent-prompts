@@ -1,0 +1,38 @@
+{
+  "term": "E.164",
+  "aka": ["E.164 number", "E.164 format"],
+  "meaning": "Phone numbers written one worldwide way: a plus sign, the country's number, then the rest, without spaces or a leading zero, at most fifteen digits.",
+  "definition": "ITU-T international telephone numbering plan: country code plus national number, at most 15 digits.",
+  "phrases": [
+    "store phone numbers so they work from any country",
+    "text message service rejects my number unless it starts with plus",
+    "sign-up form turned my 0171 number into +49171",
+    "our address book has 0049, +49 and plain 0 versions of the same phone",
+    "whatsapp finds my friend abroad only when i save him with plus and country",
+    "i typed spaces and brackets and the form made one long number with a plus",
+    "worldwide phone number style with plus",
+    "grandpa writes his phone with slashes, the machine wants the country in front"
+  ],
+  "examples": [
+    {
+      "work": "WhatsApp",
+      "kind": "software",
+      "year": null,
+      "how": "Accounts are tied to phone numbers that include the country code."
+    }
+  ],
+  "sources": [
+    {
+      "title": "E.164: The international public telecommunication numbering plan, ITU",
+      "url": "https://www.itu.int/rec/T-REC-E.164",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "E.164",
+      "url": "https://en.wikipedia.org/wiki/E.164",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

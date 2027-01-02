@@ -1,0 +1,31 @@
+{
+  "term": "I-frame",
+  "aka": ["intra frame", "Intra-coded frame"],
+  "meaning": "In shrunken video, a picture stored complete in itself, like a photo, while its neighbors store only changes. Delete it and the old scene smears into the new one.",
+  "definition": "Frame coded using only intra prediction, without reference to other frames.",
+  "phrases": [
+    "video turns into smeared colors until a clean picture suddenly appears",
+    "remove the full pictures so one scene melts into the next",
+    "which pictures in my video file are complete ones",
+    "i want to pull the few untouched photos out of my compressed clip",
+    "what did they delete in chairlift's evident utensil video to make faces melt together",
+    "a few pictures in my clip are huge in bytes, all the others are tiny",
+    "self-contained picture inside compressed video",
+    "the one page in the flip book that is drawn completely, not just what moved"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "HTTP Live Streaming 2nd Edition (IETF draft)",
+      "url": "https://datatracker.ietf.org/doc/html/draft-pantos-hls-rfc8216bis",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "I-frame",
+      "url": "https://en.wikipedia.org/wiki/I-frame",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

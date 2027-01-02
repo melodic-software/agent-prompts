@@ -1,0 +1,31 @@
+{
+  "term": "Asset importer",
+  "aka": ["importer"],
+  "meaning": "The part of a game engine that takes your art or audio files and turns them into something usable inside it.",
+  "definition": "Engine tool that converts source assets into engine-ready data using configurable import settings.",
+  "phrases": [
+    "I dragged a file into my engine and it changed",
+    "how do outside models get into the game editor",
+    "apply the same settings to every new texture automatically",
+    "my character arrives sideways and tiny in the engine",
+    "script that runs when a new file is added to project",
+    "engine converting my files before I can use them",
+    "bring 3D files into the game program correctly",
+    "beginner: the thing that loads my pictures into unity"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Importer | Documentation - Roblox Creator Hub",
+      "url": "https://create.roblox.com/docs/studio/importer",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Managing importers with scripts • Importing assets • 6000.7 • Unity Editor",
+      "url": "https://docs.unity.com/en-us/engine/6000.7/manual/assets-and-media/import-assets/scripted-importers",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

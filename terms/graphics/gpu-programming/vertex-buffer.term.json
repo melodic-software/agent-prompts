@@ -1,0 +1,49 @@
+{
+  "term": "Vertex buffer",
+  "aka": ["VBO", "vertex buffer object"],
+  "meaning": "A block of graphics card memory that holds the corner points of a 3D shape, ready for drawing.",
+  "definition": "GPU buffer holding the per-vertex attributes of geometry.",
+  "phrases": [
+    "where are the corner points of a 3D model stored",
+    "send the points of my shape to the graphics card once",
+    "memory on the graphics card for positions of model corners",
+    "uploading my shape every frame is slow and i want it kept on the card",
+    "the thing you make with glgenbuffers in the first triangle tutorial",
+    "i put an array of x y z numbers onto the card and draw them",
+    "gpu storage for corner point data",
+    "the drawer in the video card where the shape's dots are kept"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Vulkan specification: Acceleration Structures",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/accelstructures.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Spatial shaders — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/shader_reference/spatial_shader.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dwight house digipen master of science in computer science thesis non photorealistic real time edge rendering using non duplicate parallel detection and capping",
+      "url": "https://www.digipen.edu/sites/default/files/public/docs/theses/dwight-house-digipen-master-of-science-in-computer-science-thesis-non-photorealistic-real-time-edge-rendering-using-non-duplicate-parallel-detection-and-capping.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WebGPU Fundamentals: Vertex Buffers",
+      "url": "https://webgpufundamentals.org/webgpu/lessons/webgpu-vertex-buffers.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

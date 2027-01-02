@@ -1,0 +1,31 @@
+{
+  "term": "Meshopt compression",
+  "aka": ["meshopt", "EXT_meshopt_compression"],
+  "meaning": "A way to shrink a 3D model’s shape and movement data that unpacks very quickly in the viewer.",
+  "definition": "Compression of glTF vertex, index and animation buffers using the meshoptimizer library’s fast-decoding codecs.",
+  "phrases": [
+    "compress my glb so it decodes really fast",
+    "shrink animation data as well as geometry in a web model",
+    "alternative to heavy geometry decoders for 3D websites",
+    "gltfpack option for smaller models",
+    "morph targets make my file huge, pack them",
+    "load times for 3D scene dominated by decompression",
+    "glTF extension with the word optimizer in it",
+    "quick to unpack mesh squeezing for mobile"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "3D Tiles Specification, Open Geospatial Consortium",
+      "url": "https://docs.ogc.org/cs/22-025r4/22-025r4.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "About meshoptimizer decompression for Unity | meshoptimizer decompression for Unity | 0.1.0-preview.7",
+      "url": "https://docs.unity3d.com/Packages/com.unity.meshopt.decompress@0.1/manual/index.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

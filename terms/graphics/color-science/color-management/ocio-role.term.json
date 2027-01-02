@@ -1,0 +1,31 @@
+{
+  "term": "OCIO role",
+  "aka": ["OpenColorIO role"],
+  "meaning": "A job title, such as \"for rendering\", that a studio's color settings assign to an actual color space, so that programs ask for the job and not the space.",
+  "definition": "Named alias in an OCIO config assigning a function, such as scene_linear, to a color space.",
+  "phrases": [
+    "program complains that scene_linear is not defined in the color settings",
+    "change the rendering color space once for all programs",
+    "what do color_picking and compositing_log mean in a .ocio file",
+    "we switch to acescg and i do not want to retype the space in fifty scripts",
+    "how does maya know by itself which entry of our color file is meant for rendering",
+    "near the top of the text file is a list, default: raw, data: raw, what is it",
+    "nickname pointing to a color space",
+    "like goalkeeper on the team sheet, whoever stands there today, but for color settings"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "OpenColorIO documentation: How to author a config",
+      "url": "https://opencolorio.readthedocs.io/en/latest/guides/authoring/authoring.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OCIO Color Management",
+      "url": "https://learn.foundry.com/nuke/17.1/content/comp_environment/configuring_nuke/using_ocio_config_files.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

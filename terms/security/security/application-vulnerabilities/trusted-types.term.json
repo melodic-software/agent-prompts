@@ -1,0 +1,37 @@
+{
+  "term": "Trusted Types",
+  "aka": ["Trusted Types API"],
+  "meaning": "A browser setting that refuses plain text at the risky spots where a page turns text into live content, unless an approved function has made it safe first.",
+  "definition": "Browser API that makes DOM injection sinks accept only values created by approved policies, not strings.",
+  "phrases": [
+    "browser blocks innerHTML with plain strings, what is that protection",
+    "make the browser reject unsafe text in risky page functions",
+    "console error says this document requires a special HTML object",
+    "hundreds of innerhtml spots in our code, can the browser itself forbid raw strings there",
+    "chrome 83 feature that throws an error when i set innerhtml from a string",
+    "writing text into the page with javascript gives a typeerror until i use a policy",
+    "browser forbids raw strings innerhtml",
+    "the printer only takes sheets with the proofreader's stamp, plain ones get spat out"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "HTML Standard: Scripting",
+      "url": "https://html.spec.whatwg.org/multipage/scripting.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Trusted Types API",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Trusted_Types_API",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OWASP Cross Site Scripting Prevention Cheat Sheet",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

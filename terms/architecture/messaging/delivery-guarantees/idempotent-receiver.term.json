@@ -1,0 +1,31 @@
+{
+  "term": "Idempotent receiver",
+  "aka": ["idempotent consumer"],
+  "meaning": "The receiving program can get the same message twice without harm, because it notices the repeat or ends up with the same result anyway.",
+  "definition": "Receiver that can safely handle the same message more than once with the same effect.",
+  "phrases": [
+    "customer was charged twice because one message came in two times",
+    "make my program safe against getting the same message again",
+    "payment notice is sent again and must not ship a second parcel",
+    "sender tries again after a timeout, my side must not book the payment again",
+    "stripe tells me to remember event ids so that a repeat does nothing",
+    "i set the status to paid instead of adding money, so repeats do not matter",
+    "receiver safely handles repeated message",
+    "elevator button: press it ten times and it still comes once, for incoming orders"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Architecture design patterns that support reliability - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/reliability/design-patterns",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Idempotent Receiver (Enterprise Integration Patterns)",
+      "url": "https://www.enterpriseintegrationpatterns.com/patterns/messaging/IdempotentReceiver.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

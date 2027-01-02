@@ -1,0 +1,31 @@
+{
+  "term": "Tile chunk",
+  "aka": ["tilemap chunk", "chunk"],
+  "meaning": "A fixed-size block of a big map, for example sixteen by sixteen squares, that the game loads, draws and saves as one package.",
+  "definition": "Fixed-size block of a tilemap that is stored, loaded, drawn or updated as one unit.",
+  "phrases": [
+    "split a giant 2D world into blocks that load separately",
+    "world appears in big square blocks while I walk",
+    "sixteen by sixteen regions of the world in Minecraft",
+    "the computer should keep only the nearby pieces of my huge map in memory",
+    "minecraft draws border lines around these world sections when i press f3 and g",
+    "there is a big square hole in the world until that part has finished loading",
+    "huge map cut into equal packages",
+    "i only unfold one sheet of the atlas at a time, never the whole country"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "TMX Map Format, Tiled documentation",
+      "url": "https://doc.mapeditor.org/en/stable/reference/tmx-map-format/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Chunk Loader - Godot Asset Store",
+      "url": "https://store.godotengine.org/asset/little-fern-studio/chunk-loader/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Blend container",
+  "aka": [],
+  "meaning": "A grouped sound that layers several recordings and fades between them as a game value changes, like engine speed.",
+  "definition": "Audio middleware container that plays its child sounds together, crossfading them by a parameter.",
+  "phrases": [
+    "engine sound should shift smoothly from idle to high revs",
+    "mix light and heavy rain based on a value",
+    "group that fades between layers as speed rises",
+    "wind gets from breeze to storm without a jump",
+    "play several layers at once and balance them live",
+    "car audio made of loops for each speed",
+    "object in the sound tool that morphs between recordings",
+    "footsteps blending from dry to wet ground"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Engine Audio Setup |",
+      "url": "https://docs.flightsimulator.com/msfs2024/retail/sound/aircraft-audio/engine-audio-setup/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Deep Dive: Sound design for the living world in Avatar: Frontiers of Pandora",
+      "url": "https://www.gamedeveloper.com/audio/deep-dive-sound-design-for-the-living-world-in-avatar-frontiers-of-pandora",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

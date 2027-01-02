@@ -1,0 +1,31 @@
+{
+  "term": "Dual scattering",
+  "aka": ["dual scattering approximation"],
+  "meaning": "A shortcut that makes blond hair glow by splitting light bouncing among thousands of strands into two parts: light arriving through the whole hairstyle, and light returned by nearby strands.",
+  "definition": "Hair multiple scattering approximation split into global forward scattering and local backscattering.",
+  "phrases": [
+    "blond hair looks dark and dull because light does not bounce between strands",
+    "fast fake for light passing through lots of hairs, split in two parts",
+    "make light hair glow without simulating every bounce between strands",
+    "platinum hair in my game should shine like in films, but i have only milliseconds",
+    "2008 hair paper by Zinke and Yuksel with a global and a local part",
+    "i switch on a global and a local term and the blonde braid lights up",
+    "global plus local light blond shortcut",
+    "guess what gets through the whole crowd, then add the whispers between neighbors, done"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Dual Scattering Approximation for Fast Multiple Scattering in Hair",
+      "url": "https://www.cemyuksel.com/research/dualscattering/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Scalable and Production Ready Sky and Atmosphere Rendering Technique",
+      "url": "https://sebh.github.io/publications/egsr2020.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

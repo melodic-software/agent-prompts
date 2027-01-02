@@ -1,0 +1,31 @@
+{
+  "term": "Particle-in-cell",
+  "aka": ["PIC"],
+  "meaning": "Simulated drops hand their speed to a grid, the grid computes, and they take its smoothed answer back: stable, but splashes look sluggish and syrupy.",
+  "definition": "Hybrid method where particles carry material and take new velocities from a grid solve.",
+  "phrases": [
+    "my particle and grid liquid loses its energy and looks syrupy",
+    "particles copy averaged speed back from the grid, motion dies out",
+    "oldest method that mixes moving particles with a fixed grid",
+    "waves in my tank die after two seconds though it is set to plain water",
+    "low end of the flip ratio slider in blender, where water gets calm and thick",
+    "each drop takes the mean speed of its square and soon all crawl together",
+    "dots take averaged box speed",
+    "choir where all sing the average note until it is one hum, same with my water"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Particle-in-cell",
+      "url": "https://en.wikipedia.org/wiki/Particle-in-cell",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sponsored Feature: Fluid Simulation for Video Games (Part 2)",
+      "url": "https://www.gamedeveloper.com/game-platforms/sponsored-feature-fluid-simulation-for-video-games-part-2-",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

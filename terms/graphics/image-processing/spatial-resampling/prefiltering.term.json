@@ -1,0 +1,31 @@
+{
+  "term": "Prefiltering",
+  "aka": ["Anti-aliasing prefilter", "Low-pass prefiltering"],
+  "meaning": "Blur away detail that is too fine before shrinking or coarsely measuring a picture, so that it does not turn into false stripes and jagged edges.",
+  "definition": "Low-pass filtering before sampling that removes frequencies the new grid cannot represent.",
+  "phrases": [
+    "striped shirt shows strange waves after I shrank the photo",
+    "should I blur a picture slightly before making it smaller",
+    "distant floor tiles in my game sparkle and crawl",
+    "brick wall gets odd bands in my thumbnail, what to do before reducing its size",
+    "cameras have softening glass against false patterns, what is that in software",
+    "i make the picture a little soft, then shrink it, and the stripes behave",
+    "soften first then shrink",
+    "i cut the highs before recording at a lower rate, do photos need that too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Physically Based Rendering: Sampling Theory",
+      "url": "https://pbr-book.org/4ed/Sampling_and_Reconstruction/Sampling_Theory",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems: Fast Filter-Width Estimates with Texture Maps",
+      "url": "https://developer.nvidia.com/gpugems/gpugems/part-iv-image-processing/chapter-25-fast-filter-width-estimates-texture-maps",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Plan cache",
+  "aka": ["query plan cache"],
+  "meaning": "The place where the system keeps the worked-out way of answering a question, so that it need not work it out again when the same question returns.",
+  "definition": "Memory store of compiled execution plans, reused to avoid repeating query optimization.",
+  "phrases": [
+    "where does the database remember how it decided to run my query",
+    "avoid working out the same query from scratch on every call",
+    "the second run starts faster because the route was already figured out",
+    "server spends more time compiling queries than running them, can it keep the outcome",
+    "what dbcc freeproccache empties in sql server",
+    "some list in sql server shows my query with usecounts 57, reused from where",
+    "reuse compiled query, no replanning",
+    "like knowing the road to grandma's by heart, no studying the map each visit"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Microsoft Learn: Query processing architecture guide",
+      "url": "https://learn.microsoft.com/en-us/sql/relational-databases/query-processing-architecture-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MongoDB Manual: Query Plans",
+      "url": "https://www.mongodb.com/docs/manual/core/query-plans/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

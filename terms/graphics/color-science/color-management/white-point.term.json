@@ -1,0 +1,37 @@
+{
+  "term": "White point",
+  "aka": [],
+  "meaning": "The exact shade that a screen, file or lighting setup treats as neutral, whether slightly bluish or slightly yellowish; all other colors are judged against it.",
+  "definition": "Chromaticity that a color space, display or illuminant defines as white, such as D65 or D50.",
+  "phrases": [
+    "one monitor looks yellowish and the other bluish on an empty page",
+    "set two screens so blank pages look the same",
+    "monitor menu with warm, cool and 6500K choices",
+    "two laptops side by side, snow is pinkish on one",
+    "what exactly does true tone on my iphone shift when the page turns creamy",
+    "an empty document should have no tint, mine looks faintly green",
+    "neutral screen white, kelvin setting",
+    "tuning fork for colors, the note all others are measured from"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary - Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/glossary/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS Color Module Level 4",
+      "url": "https://www.w3.org/TR/css-color-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "White point",
+      "url": "https://en.wikipedia.org/wiki/White_point",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

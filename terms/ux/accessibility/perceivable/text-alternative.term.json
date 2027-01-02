@@ -1,0 +1,37 @@
+{
+  "term": "Text alternative",
+  "aka": [],
+  "meaning": "Written words that do the same job as a picture, chart or icon, so that software can read them aloud to someone who cannot see it.",
+  "definition": "Text programmatically associated with non-text content that serves an equivalent purpose.",
+  "phrases": [
+    "blind visitors hear nothing when they reach our pictures",
+    "words that replace a chart for someone who cannot see",
+    "my phone reads out image123.jpg instead of saying what the photo shows",
+    "our shop photos are silent for blind people, i need something to write behind them",
+    "twitter has a small badge on photos and behind it somebody has typed what's in it",
+    "the image didn't load and a few words stood in the empty box",
+    "words standing in for photo",
+    "i'm a museum guide, where do i type what a painting shows for blind guests online"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Understanding Success Criterion 1.1.1: Non-text Content",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-content.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data visualisation: charts (Government Analysis Function)",
+      "url": "https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-charts/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Xbox Accessibility Guideline 106: Screen narration",
+      "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/106",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

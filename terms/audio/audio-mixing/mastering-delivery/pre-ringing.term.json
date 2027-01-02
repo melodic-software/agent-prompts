@@ -1,0 +1,31 @@
+{
+  "term": "Pre-ringing",
+  "aka": [],
+  "meaning": "After strong tone shaping, a faint swelling tone or smear is heard just before each drum hit, as if the hit were announcing itself.",
+  "definition": "Artifact of linear-phase filters in which ringing is audible before the transient that causes it.",
+  "phrases": [
+    "weird little sound just before every kick after equalizing",
+    "drum hits lost their punch when I switched the EQ mode",
+    "waveform shows ripples in front of the hit that were not there before",
+    "since i cut the bass very steeply every snare has a soft sucking sound before it",
+    "pro-q's slow mode puts a little whisper before each kick",
+    "i zoom in and there are tiny wiggles before the drum even starts",
+    "ghost sound before the hit",
+    "the echo comes before the shout, how can a drum do that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "De-hum - iZotope RX 9 documentation",
+      "url": "https://s3.amazonaws.com/izotopedownloads/docs/rx9/en/de-hum/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Equalization in Mastering: Find Perfect Tonal Balance",
+      "url": "https://www.masteringbox.com/learn/mastering-eq-guide",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

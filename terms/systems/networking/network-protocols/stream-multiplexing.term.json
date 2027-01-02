@@ -1,0 +1,44 @@
+{
+  "term": "Stream multiplexing",
+  "aka": ["multiplexed streams"],
+  "meaning": "Many separate downloads and uploads share one connection between two computers at the same time, cut into labeled pieces that are mixed on the way and sorted again on arrival.",
+  "definition": "Interleaving of frames from independent streams over one connection, each tagged with a stream identifier.",
+  "phrases": [
+    "send many files at once without opening a new connection for each",
+    "one big download blocks all the small ones on the same connection",
+    "how does a page load a hundred images over a single connection",
+    "only one port is open in the firewall but i need a dozen channels through it",
+    "ssh controlmaster lets several terminals share one login",
+    "every piece in my log has a number like 1, 3, 5 that tells whose it is",
+    "many logical channels one link",
+    "ten conversations on one phone line, every word tagged with the speaker's name"
+  ],
+  "examples": [
+    {
+      "work": "RFC 7540",
+      "kind": "standard",
+      "year": 2015,
+      "how": "Defines HTTP/2, which interleaves many requests on one connection."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 9000: QUIC",
+      "url": "https://www.rfc-editor.org/rfc/rfc9000.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "QUIC",
+      "url": "https://en.wikipedia.org/wiki/QUIC",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Connection coalescing experiments (Cloudflare)",
+      "url": "https://blog.cloudflare.com/connection-coalescing-experiments/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

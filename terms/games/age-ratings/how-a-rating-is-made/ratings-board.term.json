@@ -1,0 +1,44 @@
+{
+  "term": "Ratings board",
+  "aka": ["age rating board", "classification board"],
+  "meaning": "The office or organization in a country that looks at games and films and officially decides from what age they are suitable.",
+  "definition": "Organization that sets rating criteria and assigns age ratings for a country or region.",
+  "phrases": [
+    "who decides that a game is only for adults",
+    "where do I send my game for its official German age label",
+    "which organization prints the letters E, T and M on games",
+    "i think this game got the wrong number, which office can i complain to",
+    "who put the 18 on grand theft auto, the government or somebody else",
+    "some people sit and watch all the games, then say who may play them",
+    "office that sets age for games",
+    "my grandfather talks about film censors, who does that job for games now"
+  ],
+  "examples": [
+    {
+      "work": "Entertainment Software Rating Board",
+      "kind": "standard",
+      "year": 1994,
+      "how": "Rates games for the United States and Canada."
+    },
+    {
+      "work": "Unterhaltungssoftware Selbstkontrolle",
+      "kind": "standard",
+      "year": 1994,
+      "how": "Rates games in Germany, with state representatives involved."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Content Survey (Steamworks Documentation)",
+      "url": "https://partner.steamgames.com/doc/gettingstarted/contentsurvey",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Entertainment Software Rating Board",
+      "url": "https://en.wikipedia.org/wiki/Entertainment_Software_Rating_Board",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

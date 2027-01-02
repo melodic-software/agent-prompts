@@ -1,0 +1,31 @@
+{
+  "term": "TCP receive window",
+  "aka": ["receive window", "rwnd", "advertised window"],
+  "meaning": "The receiving computer keeps telling the sender how much more data it has room for right now. If that number drops to zero, the sender must pause.",
+  "definition": "Receiver's advertised limit on unacknowledged data it can currently accept.",
+  "phrases": [
+    "sender pauses because the other computer says it has no room left",
+    "fast line but one long-distance download stays slow, receiver limit too small",
+    "how does a slow computer tell a fast one to stop sending",
+    "our tablet is slow at saving, so how does it keep the server from drowning it",
+    "wireshark marks zerowindow in black and the upload stands still",
+    "number behind win= shrinks in every line until it says 0",
+    "flow control free space advertised",
+    "holding up my hand to the person pouring: this much more fits in the glass"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 5681: TCP Congestion Control",
+      "url": "https://www.rfc-editor.org/rfc/rfc5681.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Transmission Control Protocol",
+      "url": "https://en.wikipedia.org/wiki/Transmission_Control_Protocol",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

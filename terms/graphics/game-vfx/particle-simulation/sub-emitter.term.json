@@ -1,0 +1,31 @@
+{
+  "term": "Sub-emitter",
+  "aka": [],
+  "meaning": "A flying spark itself sets off more sparks when it appears, hits something or dies, like a rocket that bursts into stars.",
+  "definition": "Emitter triggered by another emitter's particles on birth, collision or death.",
+  "phrases": [
+    "rocket goes up, then bursts into many smaller sparks",
+    "each drop should make its own little spray when it lands",
+    "leave smoke puffs behind every flying piece of debris",
+    "want a second burst at the spot where each ember burns out",
+    "new year's fireworks where every falling star pops once more",
+    "one dot flies up and then lots of little dots come out of it",
+    "particles that spawn other particles",
+    "the sparkle has babies when it hits the floor"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Unity Manual: Sub Emitters module",
+      "url": "https://docs.unity3d.com/2022.3/Documentation/Manual/PartSysSubEmitModule.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Godot documentation: GPUParticles3D",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_gpuparticles3d.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

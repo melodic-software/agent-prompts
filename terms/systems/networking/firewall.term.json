@@ -1,0 +1,49 @@
+{
+  "term": "Firewall",
+  "aka": [],
+  "meaning": "A gatekeeper between a computer or network and the outside that lets only approved connections through and turns the rest away.",
+  "definition": "Network security control that allows or blocks traffic according to rules.",
+  "phrases": [
+    "how do I block strangers from connecting to my server",
+    "something stops my app from being reached from outside",
+    "only allow traffic on certain ports to my machine",
+    "a wall that filters internet connections coming in",
+    "my connection times out until I open the port",
+    "cloud server rules for who may connect to it",
+    "computer asked whether to allow this program through the network",
+    "protect my home network from hackers getting in"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Architecture strategies for building a segmentation strategy - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/security/segmentation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PCI SSC Glossary",
+      "url": "https://www.pcisecuritystandards.org/glossary/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RFC 8656: Traversal Using Relays around NAT (TURN)",
+      "url": "https://www.rfc-editor.org/rfc/rfc8656.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using the Toonz Farm — OpenToonz 1.7.1 documentation",
+      "url": "https://opentoonz.readthedocs.io/en/latest/using_the_toonz_farm.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Computer security",
+      "url": "https://en.wikipedia.org/wiki/Computer_security",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

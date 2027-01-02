@@ -1,0 +1,31 @@
+{
+  "term": "Core matte",
+  "aka": ["inner matte", "core key"],
+  "meaning": "The person turns partly see-through in the middle when the backdrop is removed. I want a separate solid shape just for the body, a bit smaller than the outline.",
+  "definition": "Solid, slightly choked matte keeping a subject's interior fully opaque while another key handles edges.",
+  "phrases": [
+    "holes in the shirt after I removed the colored backdrop",
+    "keep the body solid without ruining the soft hair",
+    "singer in a shiny jacket, the new background shows through his chest",
+    "if i push the slider her dress fills in but her curls turn into a hard helmet",
+    "weather lady in green on st patrick's day, map in her belly, fill just the inside",
+    "i put a smaller filled shape inside the man so nothing shines through",
+    "filled inside, fuzzy contour handled separately",
+    "like the cardboard glued inside a paper doll so it isn't flimsy"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Keying Node (Blender Manual)",
+      "url": "https://docs.blender.org/manual/en/4.2/compositing/types/keying/keying.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ToolSets Nodes",
+      "url": "https://learn.foundry.com/nuke/17.1/content/reference_guide/toolsets_nodes/toolsets_nodes.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

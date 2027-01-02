@@ -1,0 +1,31 @@
+{
+  "term": "Corotational elasticity",
+  "aka": ["corotational FEM"],
+  "meaning": "A squashy object is calculated with simple springiness math, but each small piece's turning is removed first, so it does not swell up when it bends or twists.",
+  "definition": "Elasticity model that removes each element's rotation, then applies linear elasticity to the remaining stretch.",
+  "phrases": [
+    "rubber bar balloons at the end when it bends far",
+    "fast squishy object math that survives large turning",
+    "jelly character grows strangely whenever it rotates in my simulation",
+    "my bendy pillar gets fatter the more it leans, cheap fix please",
+    "matthias müller paper where each little pyramid is turned back before the springs",
+    "i spin my jelly cube and it grows although nobody pulls on it",
+    "undo turning, then easy stiffness math",
+    "untwist each brick, measure the squeeze, twist it back again"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Soft Bodies — physx 5.4.1 documentation",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.4.1/docs/SoftBodies.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Physics-Based Simulation",
+      "url": "https://phys-sim-book.github.io/print.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

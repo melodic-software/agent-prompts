@@ -1,0 +1,44 @@
+{
+  "term": "sRGB transfer function",
+  "aka": ["sRGB curve", "Piecewise sRGB"],
+  "meaning": "The exact brightness formula for ordinary computer pictures: a short straight line near black, then a curve, close to but not the same as a plain 2.2 exponent.",
+  "definition": "Piecewise transfer function of sRGB: linear segment near black, offset power curve above it.",
+  "phrases": [
+    "shadows shift a little when I convert pixels with a simple 2.2 exponent",
+    "correct formula to turn normal web picture values into real light",
+    "why does the conversion code have an if for very dark values",
+    "my shader is off by a hair in the blacks compared to the graphics card",
+    "0.04045 and 12.92 in some unity code, what are they for",
+    "plus 0.055, divided by 1.055, then to the 2.4, but everybody says 2.2",
+    "12.92 slope then 2.4 power",
+    "like a ramp before the hill, a flat start and then the bend, for pixel brightness"
+  ],
+  "examples": [
+    {
+      "work": "IEC 61966-2-1",
+      "kind": "standard",
+      "year": 1999,
+      "how": "The document that defines the curve."
+    },
+    {
+      "work": "OpenGL",
+      "kind": "software",
+      "year": null,
+      "how": "Its sRGB texture formats are decoded with this curve."
+    }
+  ],
+  "sources": [
+    {
+      "title": "High dynamic range lighting — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/high_dynamic_range.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SRGB",
+      "url": "https://en.wikipedia.org/wiki/SRGB",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

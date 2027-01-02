@@ -1,0 +1,43 @@
+{
+  "term": "Game performance",
+  "aka": ["performance"],
+  "meaning": "Whether a game runs smoothly on your machine or stutters, slows down and reacts late.",
+  "definition": "Frame rate, frame-time consistency and responsiveness that a game achieves on given hardware.",
+  "phrases": [
+    "game stutters and runs slowly on my computer",
+    "make my game run smoothly on weak machines",
+    "picture jerks when many enemies appear",
+    "my old laptop chugs whenever i play and i want it playable",
+    "the fps counter in the corner of counter-strike dropping during fights",
+    "i press jump and the character reacts a moment late while the picture hitches",
+    "lag stutter frame rate smoothness",
+    "dad asks why the shooting game goes all jerky and slow"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "AMD GPUOpen Developer Portal - AMD GPUOpen",
+      "url": "https://gpuopen.com/?p=56763",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of video game terms",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game Programming Patterns",
+      "url": "https://gameprogrammingpatterns.com/sample.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PlayStation 2 Architecture",
+      "url": "https://www.copetti.org/writings/consoles/playstation-2/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

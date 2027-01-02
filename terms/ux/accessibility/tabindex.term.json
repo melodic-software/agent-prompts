@@ -1,0 +1,49 @@
+{
+  "term": "tabindex",
+  "aka": ["tabindex attribute"],
+  "meaning": "A setting on a page element that decides whether keyboard users can reach it, and in what order.",
+  "definition": "HTML attribute setting whether an element can receive focus and its place in sequential keyboard navigation.",
+  "phrases": [
+    "pressing Tab skips over my custom button completely",
+    "make a plain box reachable with the keyboard",
+    "the Tab key jumps around the page in a weird order",
+    "what number do I put on a div so keyboard users reach it",
+    "remove an item from keyboard navigation but still focus it from code",
+    "a minus one value on an element, what does it do",
+    "keyboard highlight never lands on my clickable card",
+    "web setting for the order of jumping with the Tab key"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Understanding Success Criterion 2.4.3: Focus Order",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/focus-order.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Managing Focus of Page Elements",
+      "url": "https://www.telerik.com/design-system/docs/foundation/guides/accessibility/manage-focus/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "HTML Standard: User interaction",
+      "url": "https://html.spec.whatwg.org/multipage/interaction.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Focus md",
+      "url": "https://web.dev/learn/accessibility/focus.md.txt",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Keyboard Accessibility - WebAIM",
+      "url": "https://webaim.org/techniques/keyboard/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

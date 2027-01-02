@@ -1,0 +1,31 @@
+{
+  "term": "Gameplay programmer",
+  "aka": ["gameplay engineer"],
+  "meaning": "The programmer who writes the code for what players directly do and feel in a game, such as jumping, shooting, picking things up and scoring.",
+  "definition": "Programmer who implements game mechanics: player actions, abilities, cameras, quests and scoring.",
+  "phrases": [
+    "who codes the jumping, shooting and doors in a game",
+    "the designer has an idea for a grappling hook, who makes it work",
+    "I want to program what the player does, not the technology underneath",
+    "the double jump is on paper and now someone has to make it work with the controller",
+    "who coded mario to jump higher when you hold the button longer",
+    "i write code so that pressing x opens the chest and adds ten points",
+    "codes player actions, weapons and pickups",
+    "the computer man who makes the hero do something when i push the buttons"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Identifying Video Game Debugging Bottlenecks: An Industry Perspective",
+      "url": "https://arxiv.org/pdf/2510.08834v2",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game programmer",
+      "url": "https://en.wikipedia.org/wiki/Game_programmer",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

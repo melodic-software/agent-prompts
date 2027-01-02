@@ -1,0 +1,39 @@
+{
+  "term": "One-hit death",
+  "aka": [],
+  "meaning": "There is no health to lose bit by bit: a single touch from a bullet, spike or enemy kills you, and you start that stretch again.",
+  "definition": "Rule under which any single hit kills the player character, with no health buffer.",
+  "phrases": [
+    "one bullet and my character is dead, no health bar at all",
+    "make every mistake fatal but let players retry instantly",
+    "old arcade shooter where touching anything kills you",
+    "i want players scared of every bullet, so no life points at all",
+    "in celeste i brush a single spike and madeline bursts",
+    "i only tapped the thorn a tiny bit and my guy is gone",
+    "no life bar, every touch fatal",
+    "he is a soap bubble, one little poke and pop, all the way back"
+  ],
+  "examples": [
+    {
+      "work": "Super Meat Boy",
+      "kind": "game",
+      "year": 2010,
+      "how": "Any saw blade kills, and the level restarts immediately."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Health (game terminology)",
+      "url": "https://en.wikipedia.org/wiki/Health_(game_terminology)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game Design Deep Dive: One-hit kills in Titan Souls",
+      "url": "https://gamedeveloper.com/design/game-design-deep-dive-one-hit-kills-in-i-titan-souls-i-",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Technical design document",
+  "aka": ["Design doc", "TDD", "Technical design doc", "Software design document"],
+  "meaning": "Before coding, an engineer writes down how the planned software will be built: its parts, data, alternatives and risks, so colleagues can check the plan.",
+  "definition": "Document setting out a planned software design, its trade-offs and the alternatives considered.",
+  "phrases": [
+    "write down how we will build it before anyone starts coding",
+    "plan showing the components, the data and why we rejected other options",
+    "what engineers at Google write before starting a larger project",
+    "we found the big flaw after three months of programming, should have put the plan on paper",
+    "like the 'design twitter' interview question, but written down for the real project",
+    "boxes and arrows and text about how we will program it",
+    "written software plan before coding",
+    "nobody pours concrete without drawings, what do programmers have instead"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "docs/cl_tips.md - chromium/src - Git at Google",
+      "url": "https://chromium.googlesource.com/chromium/src/+show/dde7637fb2fe94de4c02dbe684070a83463e0708/docs/cl_tips.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design Docs at Google",
+      "url": "https://www.industrialempathy.com/posts/design-docs-at-google/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

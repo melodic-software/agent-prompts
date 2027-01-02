@@ -1,0 +1,31 @@
+{
+  "term": "Viewable impression",
+  "aka": [],
+  "meaning": "An advertisement on a web page counts only if enough of it was really on the screen for a moment, not hidden further down the page.",
+  "definition": "Ad impression counted only if enough of the ad was on screen long enough.",
+  "phrases": [
+    "Am I paying for adverts at the bottom that nobody scrolls to?",
+    "I want to count only adverts that were really on screen",
+    "Report says half our banners never appeared within the browser window",
+    "do i owe money for a banner that was loaded but out of sight",
+    "google ads rule that half the banner must be seen for a second",
+    "i left before scrolling down, so the ad down there shouldn't count",
+    "ad really visible, half, one second",
+    "my billboard stood behind a tree and they still charged me, online too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Viewable Impression",
+      "url": "https://en.wikipedia.org/wiki/Viewable_Impression",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is an ad impression? | AppsFlyer mobile glossary",
+      "url": "https://www.appsflyer.com/glossary/ad-impression/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

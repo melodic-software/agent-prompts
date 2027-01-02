@@ -1,0 +1,63 @@
+{
+  "term": "Drafting",
+  "aka": ["draft"],
+  "meaning": "Everyone takes turns picking one card or piece from a limited offer, or picks one and passes the rest on, so each choice takes it away from others.",
+  "definition": "Mechanism of taking cards or pieces one at a time from a limited, shared or passed offer.",
+  "phrases": [
+    "pick one card and pass the rest to the next player",
+    "choosing one of three cards after every fight",
+    "game like Sushi Go where hands move around the table",
+    "handing out random cards is unfair, i want players to choose by turns",
+    "before the season we take turns picking players in fantasy football",
+    "five cards lie open, she grabs the one i wanted, i take another",
+    "take turns picking, limited choice",
+    "two captains choose their teams in gym class, one kid at a time"
+  ],
+  "examples": [
+    {
+      "work": "Azul",
+      "kind": "game",
+      "year": 2017,
+      "how": "Players take tiles of one color from shared displays."
+    },
+    {
+      "work": "7 Wonders",
+      "kind": "game",
+      "year": 2010,
+      "how": "Players keep one card and pass the hand to a neighbor."
+    },
+    {
+      "work": "Magic: The Gathering",
+      "kind": "game",
+      "year": 1993,
+      "how": "In one way to play, packs are passed around the table."
+    }
+  ],
+  "sources": [
+    {
+      "title": "A Taxonomy of Collectible Card Games from a Game-Playing AI Perspective",
+      "url": "https://arxiv.org/pdf/2410.06299",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "7 Wonders (board game)",
+      "url": "https://en.wikipedia.org/wiki/7_Wonders_(board_game)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Commercial Card Games",
+      "url": "https://www.pagat.com/com/index.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Ultimate Guide to Modern - Draftsim",
+      "url": "https://draftsim.com/mtg-modern/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

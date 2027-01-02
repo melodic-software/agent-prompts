@@ -1,0 +1,37 @@
+{
+  "term": "MCP",
+  "aka": ["Model Context Protocol"],
+  "meaning": "A common plug that lets any AI assistant connect to outside apps, files and services without custom wiring for each pair.",
+  "definition": "Open client-server protocol that connects AI applications to external tools and data sources.",
+  "phrases": [
+    "how do I let my AI assistant use my own app",
+    "one standard way to plug services into chatbots",
+    "stop writing a different connector for every AI tool",
+    "the thing that lets Claude read my calendar and files",
+    "USB port but for AI assistants and software",
+    "open standard connecting language models to outside data",
+    "is it a plugin system that every AI app understands",
+    "my coding agent says it can connect external servers, how"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "How the agent loop works (Claude Agent SDK documentation)",
+      "url": "https://platform.claude.com/docs/en/agent-sdk/agent-loop",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Model Context Protocol (MCP) | Video Glossary | Mux",
+      "url": "https://www.mux.com/video-glossary/mcp",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Model Context Protocol (MCP)? | IBM",
+      "url": "https://www.ibm.com/think/topics/model-context-protocol",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

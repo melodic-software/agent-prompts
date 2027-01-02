@@ -1,0 +1,44 @@
+{
+  "term": "EN 301 549",
+  "aka": [],
+  "meaning": "The official European document listing what websites, apps, machines and other digital products must do so that disabled people can use them, cited in public purchasing.",
+  "definition": "European standard of accessibility requirements for ICT products and services, incorporating WCAG for web content.",
+  "phrases": [
+    "which European document lists technical requirements for disabled users of software",
+    "prove our ticket machine meets European rules for disabled people",
+    "public tender in Germany asks for conformity with a European accessibility norm",
+    "french ministry wants a norm number proving our app works for disabled people",
+    "section 508 is american, what is the european paper with the technical demands",
+    "a pdf with numbered requirements, chapter 9 is web and chapter 11 is software",
+    "european norm number disabled software purchasing",
+    "european paper on how wheelchair users must reach the buttons of my kiosk"
+  ],
+  "examples": [
+    {
+      "work": "EN 301 549",
+      "kind": "standard",
+      "year": 2014,
+      "how": "The document itself, published by the European standards bodies and revised since."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Website Accessibility Conformance Evaluation Methodology (WCAG-EM) 1.0",
+      "url": "https://www.w3.org/TR/WCAG-EM/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Information and communication technology: Revised 508 Standards",
+      "url": "https://www.access-board.gov/ict/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "EN 301 549",
+      "url": "https://en.wikipedia.org/wiki/EN_301_549",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

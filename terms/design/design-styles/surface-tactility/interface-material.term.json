@@ -1,0 +1,31 @@
+{
+  "term": "Interface material",
+  "aka": ["Material"],
+  "meaning": "What a panel on screen seems to be made of: solid, milky, tinted or see-through, which decides how much of the content behind shows.",
+  "definition": "Surface treatment defining how an interface layer blurs, tints, transmits or reflects what lies behind.",
+  "phrases": [
+    "decide whether my app’s panels look solid, milky or see-through",
+    "text is unreadable on a see-through panel, make it thicker",
+    "Mac sidebar picks up colors from the wallpaper behind it",
+    "can't decide if my menus should hide what's behind them or let it shine through",
+    "windows 11 choice between mica and acrylic for a window's surface",
+    "the same menu looks thick and dark on one computer and glassy on the other",
+    "ui surface type opaque or frosted",
+    "like picking curtains, blinds or clear glass, but for the boxes in an app"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Materials used in Windows apps",
+      "url": "https://learn.microsoft.com/en-us/windows/apps/design/signature-experiences/materials",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Liquid Glass",
+      "url": "https://en.wikipedia.org/wiki/Liquid_Glass",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

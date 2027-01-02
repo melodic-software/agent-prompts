@@ -1,0 +1,37 @@
+{
+  "term": "OWASP Top 10",
+  "aka": [],
+  "meaning": "A well-known ranked list of the ten biggest safety problems in websites, used as a checklist.",
+  "definition": "Periodically updated OWASP list of the most critical security risks to web applications.",
+  "phrases": [
+    "What are the most common website security holes?",
+    "Checklist to review my web app for big security risks",
+    "Client asks whether we cover the famous ten web risks",
+    "ranked list of worst vulnerabilities developers should know",
+    "security training starts with ten web app dangers",
+    "standard list to test my site against",
+    "which attacks should a beginner web developer learn first",
+    "audit mentions a top ten list of web flaws"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Architecture strategies for networking and connectivity - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/security/networking",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SQL injection",
+      "url": "https://en.wikipedia.org/wiki/SQL_injection",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Authorization Cheat Sheet",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

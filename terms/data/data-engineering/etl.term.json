@@ -1,0 +1,49 @@
+{
+  "term": "ETL",
+  "aka": ["extract, transform, load"],
+  "meaning": "Pulling data out of various systems, cleaning and reshaping it, and then putting it into a central store.",
+  "definition": "Data integration process that extracts from data sources, applies data transformation, then loads a target.",
+  "phrases": [
+    "Nightly job that copies and cleans data into the reporting database",
+    "Combine data from several apps into one place",
+    "Pipeline that pulls, reshapes and saves records",
+    "Reports are stale because the overnight import failed",
+    "move data from old system to new with cleanup",
+    "Job description asks for building data import pipelines",
+    "Is it the thing that downloads spreadsheets and fixes them?",
+    "Need sensitive fields removed before data reaches the warehouse"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "AWS Glossary - AWS Glossary",
+      "url": "https://docs.aws.amazon.com/glossary/latest/reference/glos-chap.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is Data Transformation? ETL, ELT & Types",
+      "url": "https://unity.com/glossary/data-transformation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data migration",
+      "url": "https://en.wikipedia.org/wiki/Data_migration",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Data Ingestion? | IBM",
+      "url": "https://www.ibm.com/think/topics/data-ingestion",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Google SRE - Improve and Optimize Data Processing Pipelines",
+      "url": "https://sre.google/workbook/data-processing/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

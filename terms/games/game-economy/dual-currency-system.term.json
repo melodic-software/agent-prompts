@@ -1,0 +1,51 @@
+{
+  "term": "Dual currency system",
+  "aka": ["Dual currency"],
+  "meaning": "The game has two kinds of money: one you earn easily by playing, and a rarer one that is mostly bought with real cash.",
+  "definition": "Economy pairing soft currency for routine spending with premium currency for shortcuts and exclusive goods.",
+  "phrases": [
+    "Why does this game have both coins and gems?",
+    "I want free players to earn money while I sell a rarer kind",
+    "My farm game pays coins for crops but wants diamonds to hurry",
+    "everything in my shop costs the same coins, so nobody has a reason to pay",
+    "league of legends, blue essence from playing, riot points from my card",
+    "yellow ones i get all the time, purple ones hardly ever unless dad pays",
+    "free coins plus paid gems",
+    "a country with one sort of cash for locals and another for tourists with credit cards"
+  ],
+  "examples": [
+    {
+      "work": "Hay Day",
+      "kind": "game",
+      "year": 2012,
+      "how": "Coins come from selling goods; diamonds buy shortcuts."
+    },
+    {
+      "work": "League of Legends",
+      "kind": "game",
+      "year": 2009,
+      "how": "One currency is earned by playing, another is bought."
+    }
+  ],
+  "sources": [
+    {
+      "title": "How to design a game economy that supports IAP, hybrid, and D2C transactions",
+      "url": "https://unity.com/en/resources/game-economy-design-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How To Build A Smart Game Economy",
+      "url": "https://techcrunch.com/2015/08/05/how-to-build-a-smart-game-economy/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Types of game currencies in mobile free-to-play",
+      "url": "https://www.gamedeveloper.com/business/types-of-game-currencies-in-mobile-free-to-play",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

@@ -1,0 +1,37 @@
+{
+  "term": "MSAA",
+  "aka": ["multisample anti-aliasing"],
+  "meaning": "Stair-stepped outlines of 3D objects become smooth because each dot checks several points for which shape covers it, but works out the color only once per shape.",
+  "definition": "Anti-aliasing that samples coverage and depth several times per pixel, usually shading once per triangle.",
+  "phrases": [
+    "smooth the staircase outlines of 3D objects without blurring the whole picture",
+    "edges look clean but shiny spots and fence pictures still flicker",
+    "crisp outlines in a VR headset without smeary movement",
+    "roof lines look like stairs, but i do not want the soft smeary look other options give",
+    "counter-strike video setting with 2x, 4x and 8x that cleans up the railings",
+    "turned it to 4x and the edges of the boxes got clean but the leaves did not",
+    "several coverage points per pixel edges",
+    "ask four people at the border which side they are on, then mix the colors"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Anti-aliasing in the Universal Render Pipeline | Universal RP | 14.0.12",
+      "url": "https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@14.0/manual/anti-aliasing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Multisample anti-aliasing",
+      "url": "https://en.wikipedia.org/wiki/Multisample_anti-aliasing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FXAA",
+      "url": "https://catlikecoding.com/unity/tutorials/advanced-rendering/fxaa/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

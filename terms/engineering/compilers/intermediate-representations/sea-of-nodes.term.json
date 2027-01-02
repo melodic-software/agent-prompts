@@ -1,0 +1,50 @@
+{
+  "term": "Sea of nodes",
+  "aka": ["Sea-of-nodes IR"],
+  "meaning": "Inside a code translator, the program is one web of operations linked only by what truly needs what, without a fixed order of lines.",
+  "definition": "Graph intermediate representation merging data and control dependences, leaving most operations unscheduled.",
+  "phrases": [
+    "program represented as floating operations with no fixed order inside a translator",
+    "graph where both data and control are just edges between operations",
+    "Java's optimizing compiler draws huge graphs of my method, what are they",
+    "my compiler keeps calculations stuck in the order i typed them, how do i set them free",
+    "the tangled web chrome's javascript engine used for years before they moved away from it",
+    "opened the picture of my compiled function, arrows everywhere and no lines of code",
+    "compiler graph unordered instructions dependencies only",
+    "a recipe where each step just waits for its ingredients, no step numbers, but it's code"
+  ],
+  "examples": [
+    {
+      "work": "GraalVM",
+      "kind": "software",
+      "year": null,
+      "how": "The Graal compiler uses a graph with floating nodes."
+    },
+    {
+      "work": "HotSpot JVM",
+      "kind": "software",
+      "year": null,
+      "how": "Its optimizing compiler C2 works on such a graph."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pointer compression in V8",
+      "url": "https://v8.dev/blog/pointer-compression",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HotSpot Glossary of Terms",
+      "url": "https://openjdk.org/groups/hotspot/docs/HotSpotGlossary.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sea of nodes",
+      "url": "https://en.wikipedia.org/wiki/Sea_of_nodes",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

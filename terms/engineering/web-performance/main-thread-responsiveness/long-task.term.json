@@ -1,0 +1,31 @@
+{
+  "term": "Long task",
+  "aka": [],
+  "meaning": "One uninterrupted piece of work keeps the browser busy for more than a twentieth of a second, so clicks and typing have to wait until it ends.",
+  "definition": "Uninterrupted main-thread task longer than 50 milliseconds, delaying input handling and rendering.",
+  "phrases": [
+    "page ignores my clicks while it is busy with one big job",
+    "code runs too long in one go and freezes the page",
+    "red marked block over 50 ms in the browser's recording",
+    "typing in the search field lags because some script won't let go of the browser",
+    "gray bar with a red striped end in chrome's performance panel",
+    "i press the button three times, nothing, then all three presses happen at once",
+    "javascript hogs browser over 50 milliseconds",
+    "one giant shopping cart holds up the whole checkout line, but in the browser"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Optimize long tasks - web.dev",
+      "url": "https://web.dev/articles/optimize-long-tasks",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Long task - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Long_task",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

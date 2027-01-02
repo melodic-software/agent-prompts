@@ -1,0 +1,49 @@
+{
+  "term": "Debugging",
+  "aka": [],
+  "meaning": "Hunting down why a program misbehaves, step by step, until you find the cause and can put it right.",
+  "definition": "Process of finding, analyzing and removing the causes of software failures.",
+  "phrases": [
+    "my program does something wrong, how do I find out why",
+    "tracking down the line of code that causes the crash",
+    "what programmers do for hours after something breaks",
+    "it worked yesterday and now it just spits out nonsense",
+    "grace hopper's team taping a moth into the logbook",
+    "i put print statements everywhere and run it again and again",
+    "find fix cause of program crash",
+    "my mum thinks i spend all day getting insects out of computers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Fortnite Glossary | Fortnite Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/fortnite/fortnite-glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "rr: lightweight recording and deterministic debugging",
+      "url": "https://rr-project.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Out-Of-Place debugging: a debugging architecture to reduce debugging interference",
+      "url": "https://arxiv.org/pdf/1811.02034",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Reducing Failure-Inducing Inputs - The Fuzzing Book",
+      "url": "https://www.fuzzingbook.org/html/Reducer.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

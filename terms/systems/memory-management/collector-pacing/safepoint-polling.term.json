@@ -1,0 +1,31 @@
+{
+  "term": "Safepoint polling",
+  "aka": ["safepoint poll", "GC poll"],
+  "meaning": "Running code regularly and very quickly checks whether it has been asked to stop for memory cleanup, and pauses itself at that spot if so.",
+  "definition": "Compiler-inserted checks that let a running thread notice a safepoint request and stop.",
+  "phrases": [
+    "how does a running thread notice that cleanup wants it to stop",
+    "tight loop never pauses and holds up all other threads",
+    "what is the tiny extra check the Java compiler puts into loops",
+    "my compiled code needs a cheap question in each loop: should i stop now",
+    "java's compiled loops read a strange memory page again and again for no visible reason",
+    "my counting loop never looks up, so every other thread has to wait for it",
+    "thread regularly checks stop request",
+    "swimmer who lifts his head every few strokes to hear if the whistle was blown"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Garbage Collection Safepoints in LLVM",
+      "url": "https://llvm.org/docs/Statepoints.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "JVM Anatomy Quark #22: Safepoint Polls",
+      "url": "https://shipilev.net/jvm/anatomy-quarks/22-safepoint-polls/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

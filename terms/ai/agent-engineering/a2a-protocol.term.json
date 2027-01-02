@@ -1,0 +1,31 @@
+{
+  "term": "A2A protocol",
+  "aka": ["Agent2Agent protocol", "A2A", "agent-to-agent protocol"],
+  "meaning": "A shared way for AI workers built by different companies to find each other, pass jobs along and send back answers.",
+  "definition": "Open protocol through which independent AI agents discover each other, delegate tasks and exchange results.",
+  "phrases": [
+    "how can my bot ask another company’s bot for help",
+    "standard language for AI workers to talk to each other",
+    "connect agents built with different frameworks",
+    "one assistant hands a job to a different vendor’s assistant",
+    "like a phone system between separate AI services",
+    "advertise what my agent can do so others find it",
+    "Google’s open standard for bots cooperating",
+    "is there something like the tool connector standard but between bots"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Open Challenges in Multi-Agent Security: Towards Secure Systems of Interacting AI Agents",
+      "url": "https://arxiv.org/pdf/2505.02077",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is Agent2Agent (A2A) Protocol? | IBM",
+      "url": "https://www.ibm.com/think/topics/agent2agent-protocol",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

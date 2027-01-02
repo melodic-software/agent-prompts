@@ -1,0 +1,31 @@
+{
+  "term": "Delegated authorization",
+  "aka": ["Delegated access"],
+  "meaning": "I allow an app to do certain things in my name at another service, without giving it my password, and can take that permission back.",
+  "definition": "Authorization for a client to act on a user's behalf within limited scope, without their password.",
+  "phrases": [
+    "let a printing site fetch my photos without telling it my password",
+    "screen asks whether this app may read my calendar for me",
+    "let an assistant act for me, but only for certain things",
+    "accountant's software should pull my bank statements but i won't hand over my bank login",
+    "like a valet key that starts the car but won't open the trunk",
+    "i clicked allow so the app can post for me, later i took that back",
+    "let app act for me, limited",
+    "gave the neighbour a note so she can fetch my parcel, same with apps"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Understanding delegated access",
+      "url": "https://learn.microsoft.com/en-us/entra/identity-platform/delegated-access-primer",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OAuth",
+      "url": "https://en.wikipedia.org/wiki/OAuth",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Grapheme cluster",
+  "aka": ["user-perceived character"],
+  "meaning": "What a reader sees as one letter or one emoji, although the computer stores it as several pieces that must never be cut apart.",
+  "definition": "Sequence of one or more code points that users perceive as a single character.",
+  "phrases": [
+    "deleting one family emoji leaves separate people behind",
+    "count letters the way a human would, including accents and emoji",
+    "shortened user name ends with a broken flag or a lost accent",
+    "my text field counts a brown thumbs-up as two letters",
+    "swift says a flag is one character and javascript says it is four",
+    "i cut the name after ten signs and the last smiley turned into a box",
+    "one visible letter, many codes",
+    "the scissors must never go through the middle of a smiley"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "UAX #29: Unicode Text Segmentation",
+      "url": "https://www.unicode.org/reports/tr29/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Character Model for the World Wide Web: String Matching",
+      "url": "https://www.w3.org/TR/charmod-norm/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Levenshtein distance",
+      "url": "https://en.wikipedia.org/wiki/Levenshtein_distance",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

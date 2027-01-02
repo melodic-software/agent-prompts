@@ -1,0 +1,31 @@
+{
+  "term": "Changelog",
+  "aka": ["change log"],
+  "meaning": "I want one file in the project where I can read, version by version and with dates, what was added, changed, fixed or removed.",
+  "definition": "Curated, chronologically ordered file of notable changes in each version of a project.",
+  "phrases": [
+    "file in a project that lists what is different in each version",
+    "what has been fixed since the version that I have installed",
+    "how to record changes so users see them, newest version on top",
+    "updated the program and now want to read what they did to it",
+    "that text file next to the readme on github with versions, dates and fixes",
+    "long page with version numbers as headings and small bullet points under each",
+    "version history file added fixed removed",
+    "a ship has a logbook, where does a computer program keep its own"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Keep a Changelog",
+      "url": "https://keepachangelog.com/en/1.1.0/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Changelog",
+      "url": "https://en.wikipedia.org/wiki/Changelog",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

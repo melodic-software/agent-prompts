@@ -1,0 +1,31 @@
+{
+  "term": "Heading hierarchy",
+  "aka": ["heading structure"],
+  "meaning": "The titles on a page are ranked like an outline: one main title, sections below it, subsections below those, so people can jump to the right part.",
+  "definition": "Nested ranking of marked-up headings that conveys a document's outline and supports navigation.",
+  "phrases": [
+    "titles are only bold text, so blind readers cannot jump between sections",
+    "arrange page titles and subtitles like a table of contents",
+    "Wikipedia article sections and subsections, how is that ranking made in code",
+    "our handbook is a wall of writing and nobody can tell which bit belongs under which",
+    "google docs lists my chapters and subchapters on the left, i want that on a website",
+    "big letters, then medium letters, then smaller ones above each piece of writing",
+    "h1 h2 h3 nested properly",
+    "i'm a librarian, i want book, chapter and paragraph ranks on my web page"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Resource Hints - W3C",
+      "url": "https://www.w3.org/TR/resource-hints/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Semantic structure",
+      "url": "https://webaim.org/techniques/semanticstructure/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "SharedArrayBuffer",
+  "aka": ["SAB"],
+  "meaning": "Several background scripts of a page need to read and change the very same piece of memory directly, instead of sending copies back and forth.",
+  "definition": "Fixed-length or growable raw binary buffer whose memory several threads access simultaneously.",
+  "phrases": [
+    "copying big data between my page and its workers takes too long",
+    "let several JavaScript threads work on the same memory",
+    "threaded WebAssembly fails in the browser because shared memory is not available",
+    "threads of my browser simulation must see each other's numbers immediately",
+    "ffmpeg in the browser demands coop and coep headers before it runs, for what",
+    "i change a number in one script and the other sees it without a message",
+    "javascript threads common memory atomics",
+    "two bookkeepers write in the same open ledger instead of mailing photocopies, in javascript"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Resource Hints - W3C",
+      "url": "https://www.w3.org/TR/resource-hints/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SharedArrayBuffer",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/SharedArrayBuffer",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

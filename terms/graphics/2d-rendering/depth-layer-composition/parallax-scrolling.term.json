@@ -1,0 +1,50 @@
+{
+  "term": "Parallax scrolling",
+  "aka": ["Parallax", "Multiplane scrolling", "Parallax effect"],
+  "meaning": "When the view moves sideways, far hills slide slowly and near trees slide fast, so a flat picture seems deep.",
+  "definition": "Scrolling in which distant layers move more slowly than near ones, creating depth in 2D.",
+  "phrases": [
+    "the background moves slower than the foreground in a side-view game",
+    "make my flat scenery feel deep when the player walks",
+    "website where pictures move at different speeds as I move down the page",
+    "my running game looks like a cardboard strip passing by, how do i add distance",
+    "sonic on the sega, hills behind drift gently while he races",
+    "from the train window close poles fly by and the moon stays, i want that in my game",
+    "background drifts slower while walking",
+    "that paradox effect where the landscape glides along behind the hero"
+  ],
+  "examples": [
+    {
+      "work": "Sonic the Hedgehog",
+      "kind": "game",
+      "year": 1991,
+      "how": "Distant scenery moves more slowly than the ground."
+    },
+    {
+      "work": "Shadow of the Beast",
+      "kind": "game",
+      "year": 1989,
+      "how": "Many landscape layers slide at different speeds as the hero runs."
+    },
+    {
+      "work": "Moon Patrol",
+      "kind": "game",
+      "year": 1982,
+      "how": "Hills and mountains pass more slowly than the moon surface."
+    }
+  ],
+  "sources": [
+    {
+      "title": "2D Parallax",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/2d/2d_parallax.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Parallax scrolling",
+      "url": "https://en.wikipedia.org/wiki/Parallax_scrolling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

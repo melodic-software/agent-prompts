@@ -1,0 +1,37 @@
+{
+  "term": "API gateway",
+  "aka": [],
+  "meaning": "Apps should call one front door that checks who they are, limits how often they call, and passes each request to the right one of many services behind it.",
+  "definition": "Single entry point that routes client requests to backend services and handles cross-cutting concerns.",
+  "phrases": [
+    "my app has to know the address of every little backend service",
+    "one entry point for login checks and call limits across all services",
+    "phone app calls ten services just to show one screen",
+    "every one of our twenty services checks the login by itself, that should happen once",
+    "something like kong or apigee that sits in front of all our backends",
+    "all the app's requests go to one address although many programs are behind it",
+    "single front door for backend services",
+    "a hotel reception that checks your id and sends you to the right floor, for programs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Microsoft: Web API design best practices",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Stateless Sessions for Stateful Minds: JWTs Explained and How You Can Make The Switch",
+      "url": "https://auth0.com/blog/stateless-auth-for-stateful-minds/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pattern: API Gateway / Backends for Frontends",
+      "url": "https://microservices.io/patterns/apigateway.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

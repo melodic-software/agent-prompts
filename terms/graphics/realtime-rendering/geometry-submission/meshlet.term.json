@@ -1,0 +1,31 @@
+{
+  "term": "Meshlet",
+  "aka": ["mesh cluster"],
+  "meaning": "A detailed model is cut into many small patches of about a hundred neighboring triangles each, so the graphics card can handle or skip them one by one.",
+  "definition": "Small cluster of a mesh's vertices and triangles, processed and culled as one unit.",
+  "phrases": [
+    "model shown as a patchwork of small randomly colored areas",
+    "split a large model into small patches that can be skipped separately",
+    "debug view where a statue is covered in colored triangle groups",
+    "my engine handles the dragon as one giant lump, i want it in bite-size triangle bundles",
+    "unreal 5 chops every rock into bits of 128 triangles, what are those bits",
+    "statue looks like it is sewn together from lots of little colored rags",
+    "small bundle of neighboring triangles",
+    "like a football made of many little leather patches, but for a computer figure"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Mesh Shader, DirectX Specs",
+      "url": "https://microsoft.github.io/DirectX-Specs/d3d/MeshShader.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Introduction to Turing Mesh Shaders, NVIDIA",
+      "url": "https://developer.nvidia.com/blog/introduction-turing-mesh-shaders/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

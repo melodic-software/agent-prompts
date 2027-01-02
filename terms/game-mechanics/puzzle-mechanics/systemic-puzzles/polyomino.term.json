@@ -1,0 +1,50 @@
+{
+  "term": "Polyomino",
+  "aka": [],
+  "meaning": "A flat shape made of equal squares joined side by side, like falling-block game pieces, with any number of squares.",
+  "definition": "Plane figure of equal squares joined edge to edge, such as a domino or tetromino.",
+  "phrases": [
+    "what are shapes made of several joined squares called",
+    "I need piece shapes built from grid cells for my board game",
+    "the falling blocks all have four squares, what about five",
+    "how many different ways can you glue five little squares together",
+    "blokus pieces, what is the general word for shapes like those",
+    "i colored in some neighboring boxes on graph paper and cut them out",
+    "shapes from squares, edges touching",
+    "quilt maker here, patches that are only whole squares sewn side by side"
+  ],
+  "examples": [
+    {
+      "work": "Patchwork",
+      "kind": "game",
+      "year": 2014,
+      "how": "Players fill a quilt board with fabric pieces made of squares."
+    },
+    {
+      "work": "Blokus",
+      "kind": "game",
+      "year": 2000,
+      "how": "Each player places pieces of one to five squares."
+    },
+    {
+      "work": "Tetris",
+      "kind": "game",
+      "year": 1989,
+      "how": "All falling pieces are made of four squares."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Polyomino",
+      "url": "https://en.wikipedia.org/wiki/Polyomino",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Polyomino - Wolfram MathWorld",
+      "url": "https://mathworld.wolfram.com/Polyomino.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

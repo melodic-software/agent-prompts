@@ -1,0 +1,31 @@
+{
+  "term": "Linear velocity",
+  "aka": [],
+  "meaning": "How fast and in which direction an object as a whole travels from place to place, leaving aside any spinning.",
+  "definition": "Vector rate of change of a body's position, usually measured at its center of mass.",
+  "phrases": [
+    "set how fast and which way an object travels, not its spin",
+    "get the speed and direction of a thrown crate in code",
+    "my ball spins but does not go anywhere",
+    "i want to give my puck 5 metres per second to the north right away",
+    "the asteroids ship drifts one way while its nose whirls, what is the drifting part called",
+    "a top whirling in place has none of this, a toy car driving off has",
+    "speed with direction without rotation",
+    "pilot: ground speed plus heading in one arrow, what do programmers say"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Box2D documentation: Simulation",
+      "url": "https://box2d.org/documentation/md_simulation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PhysX: Rigid Body Dynamics",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.4.1/docs/RigidBodyDynamics.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "term": "Clip handles",
+  "aka": ["handles", "edit handles"],
+  "meaning": "The clips that I pass on need some spare seconds before the start and after the end, so others can still lengthen or blend them.",
+  "definition": "Extra media beyond a clip's used range, kept for trims and transitions.",
+  "phrases": [
+    "cannot add a fade because the clip has no extra footage",
+    "how many spare frames should I send with each shot",
+    "effects team asks for more footage before and after the shot",
+    "premiere says insufficient media when i want a soft change between two clips",
+    "davinci resolve asks how many extra frames to add when i deliver single shots",
+    "i trimmed it right to the edge and now there is nothing to pull out",
+    "extra frames head and tail",
+    "tailors leave seam allowance at both ends of the cloth, do films have that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Boris FX Post-Production Blog",
+      "url": "https://borisfx.com/blog/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Clip handles settings in Premiere | Premiere",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-video-effects/apply-video-transitions/clip-handles-settings.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary - Apple Support",
+      "url": "https://support.apple.com/guide/final-cut-pro/ver90ba496f/10.6/mac/11.5.1",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

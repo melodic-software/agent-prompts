@@ -1,0 +1,38 @@
+{
+  "term": "Functional testing",
+  "aka": ["functional test"],
+  "meaning": "Check whether the software does what it is supposed to do, such as saving, calculating and sending, regardless of how fast, safe or pretty it is.",
+  "definition": "Testing of whether software meets its functional requirements, typically as a black box.",
+  "phrases": [
+    "page looks perfect but the save button does nothing",
+    "check that every feature does what the requirements say",
+    "does the thermostat really switch the heating on at the set temperature",
+    "before we hand it over, go through each feature and see if it works",
+    "like trying horn, lights and wipers on a used car, but for an app",
+    "i press save, open it again and look if my text is still there",
+    "does each feature do its job",
+    "i'm the shop owner, i just want to know that every button does its job"
+  ],
+  "examples": [
+    {
+      "work": "Selenium",
+      "kind": "software",
+      "year": null,
+      "how": "Often used to check that the features of a web app work."
+    }
+  ],
+  "sources": [
+    {
+      "title": "How Pact works (Pact documentation)",
+      "url": "https://docs.pact.io/getting_started/how_pact_works",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Functional testing",
+      "url": "https://en.wikipedia.org/wiki/Functional_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

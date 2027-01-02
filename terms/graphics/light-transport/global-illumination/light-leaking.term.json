@@ -1,0 +1,31 @@
+{
+  "term": "Light leaking",
+  "aka": ["Light leak"],
+  "meaning": "Bright streaks or patches appear inside a closed, dark digital room, as if light came through solid walls or under them.",
+  "definition": "Artifact in which light appears where geometry should block it, often through thin walls.",
+  "phrases": [
+    "bright line along the floor where my wall meets it",
+    "stop outside sun from glowing through thin walls indoors",
+    "closed cellar in a game that is lit along its edges",
+    "sealed bunker in my level has glowing seams though no lamp is inside",
+    "like daylight creeping around a hotel blackout blind, but in my game and with solid walls",
+    "thin white stripe at the bottom of the wall in my dark room",
+    "sunlight through closed walls glitch",
+    "my 3d house is watertight but not daylight-tight where roof and wall meet"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Lumen Technical Details in Unreal Engine",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/lumen-technical-details-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Light field probes final",
+      "url": "https://research.nvidia.com/sites/default/files/pubs/2017-02_Real-Time-Global-Illumination/light-field-probes-final.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

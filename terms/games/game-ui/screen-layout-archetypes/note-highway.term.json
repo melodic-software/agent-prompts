@@ -1,0 +1,44 @@
+{
+  "term": "Note highway",
+  "aka": ["Highway"],
+  "meaning": "The strip on a music game screen along which the notes slide toward you, until they reach the spot where you have to play them.",
+  "definition": "Scrolling lanes, often in perspective, carrying notes toward the line where players hit them.",
+  "phrases": [
+    "guitar neck on screen with colored notes coming toward me",
+    "track that notes slide down in Guitar Hero",
+    "layout where notes come from the distance to a line",
+    "i am building a guitar game and need the long road the gems ride on",
+    "rock band has one moving road with gems for each player",
+    "a long runway goes from the back of the screen to the front and gems ride on it",
+    "scrolling road with gems toward player",
+    "the conveyor belt that brings the colored buttons to the front"
+  ],
+  "examples": [
+    {
+      "work": "Rock Band",
+      "kind": "game",
+      "year": 2007,
+      "how": "Each player has a scrolling track for their instrument."
+    },
+    {
+      "work": "Guitar Hero",
+      "kind": "game",
+      "year": 2005,
+      "how": "Colored notes slide down a guitar neck toward the player."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Designing Innovative and Engaging Rhythm Games – Jam Session",
+      "url": "https://project-archives.etc.cmu.edu/2019/fall/jam-session/index.php/2019/12/06/innovative-and-engaging-rhythm-games",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Guitar Hero",
+      "url": "https://en.wikipedia.org/wiki/Guitar_Hero",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

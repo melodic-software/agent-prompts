@@ -1,0 +1,31 @@
+{
+  "term": "Memory pool",
+  "aka": ["fixed-size block allocation", "pool allocator"],
+  "meaning": "Set aside one big piece of memory in advance, cut into equal slots, then hand out and take back slots instantly instead of asking the system each time.",
+  "definition": "Preallocated block divided into equal-size slots, allocated and freed through a free list.",
+  "phrases": [
+    "reserve equal-sized slots up front and reuse them for thousands of bullets",
+    "want getting and returning memory to take the same short time every time",
+    "small device must never run out of memory in the middle of work",
+    "malloc in my audio loop sometimes takes too long, i want everything prepared beforehand",
+    "like casino chips, all the same, stacked before opening, handed out and taken back all night",
+    "i make one large array at startup and give out equal pieces of it myself",
+    "preallocated equal blocks fast reuse",
+    "towel stack at the swimming bath: borrow one, give it back, for a program's memory"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Boost.Lockfree documentation",
+      "url": "https://www.boost.org/doc/libs/1_84_0/doc/html/lockfree.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memory pool",
+      "url": "https://en.wikipedia.org/wiki/Memory_pool",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

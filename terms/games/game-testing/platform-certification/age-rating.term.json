@@ -1,0 +1,44 @@
+{
+  "term": "Age rating",
+  "aka": ["content rating"],
+  "meaning": "The small official label on a game box or store page that tells parents from how many years up it is suitable.",
+  "definition": "Classification of a game, film or app by the ages its content suits.",
+  "phrases": [
+    "the number in a colored square on the front of game boxes",
+    "how do I get the 12+ label for my game",
+    "what does the letter M on a Grand Theft Auto box mean",
+    "grandma buys a game for a nine-year-old, how can she see if it's okay",
+    "call of duty has an 18 on the cover, what is that sign",
+    "there is a small number in the corner of the cover, like 7 or 12",
+    "game suitable from what age label",
+    "our cinema writes fsk 16 under the film, what do video games have"
+  ],
+  "examples": [
+    {
+      "work": "Entertainment Software Rating Board",
+      "kind": "standard",
+      "year": 1994,
+      "how": "Labels games in North America with letters such as E, T and M."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Parental Controls - Tools for Parents | ESRB Ratings",
+      "url": "https://www.esrb.org/tools-for-parents/parental-controls/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "App Review Guidelines",
+      "url": "https://developer.apple.com/app-store/review/guidelines/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Content rating",
+      "url": "https://en.wikipedia.org/wiki/Content_rating",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

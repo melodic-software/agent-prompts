@@ -1,0 +1,31 @@
+{
+  "term": "Unchecked state",
+  "aka": [],
+  "meaning": "How a tick box or toggle looks and counts when it is not ticked or turned on.",
+  "definition": "Off state of a checkbox, radio button or similar control.",
+  "phrases": [
+    "empty tick box appearance",
+    "what is a checkbox called when it is not ticked",
+    "design the off look of a small square option",
+    "the box with nothing in it on a form",
+    "should options start unticked",
+    "form sends nothing when the box is left blank",
+    "how a radio circle looks before choosing",
+    "not selected version of a toggle"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Radio Group Pattern (ARIA Authoring Practices Guide)",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/radio/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Basic native form controls (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Basic_native_form_controls",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

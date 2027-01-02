@@ -1,0 +1,31 @@
+{
+  "term": "Inverse document frequency",
+  "aka": ["IDF"],
+  "meaning": "A score that makes rare words count for more than words found in almost every text.",
+  "definition": "Term weight that rises as the term’s document frequency falls.",
+  "phrases": [
+    "Rare words should count more than common ones in search",
+    "Why does 'the' barely affect the ranking?",
+    "The rarity half of the classic word scoring formula",
+    "Give unusual keywords extra weight",
+    "log of total documents over documents with the word",
+    "Keyword extractor favors filler words, what weighting is missing?",
+    "Is it counting documents backwards?",
+    "Boost distinctive terms when comparing articles"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Feature extraction",
+      "url": "https://scikit-learn.org/stable/modules/feature_extraction.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

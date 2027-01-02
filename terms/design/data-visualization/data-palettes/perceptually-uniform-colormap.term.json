@@ -1,0 +1,31 @@
+{
+  "term": "Perceptually uniform colormap",
+  "aka": [],
+  "meaning": "A color scale for numbers in which equal steps in the data also look like equal steps to the eye, without sudden bright bands that are not real.",
+  "definition": "Colormap in which equal data steps appear as equal perceived color differences.",
+  "phrases": [
+    "colors that change evenly so no fake edges appear",
+    "want a color scale that still works printed in gray",
+    "purple to yellow colors in many Python science plots",
+    "i need colors where twice the difference also looks like twice the difference",
+    "SciPy 2015 talk about why matplotlib got new default colors",
+    "the colors get brighter little by little, no jump anywhere",
+    "evenly changing colors for numbers",
+    "piano keys sound equally far apart, i want color steps that look equally far apart"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Choosing Colormaps in Matplotlib",
+      "url": "https://matplotlib.org/stable/users/explain/colors/colormaps.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Choosing color palettes - seaborn",
+      "url": "https://seaborn.pydata.org/tutorial/color_palettes.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

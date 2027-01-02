@@ -1,0 +1,51 @@
+{
+  "term": "Captions",
+  "aka": [],
+  "meaning": "Words on screen show what people say and also other sounds, such as a door slamming or music, in time with the video, for people who cannot hear it.",
+  "definition": "Synchronized text of speech, speaker identification and relevant non-speech audio for viewers who cannot hear it.",
+  "phrases": [
+    "text under the video that also says things like door creaks",
+    "make our videos understandable for deaf people",
+    "words on YouTube videos that show speech when the sound is off",
+    "i am hard of hearing and never know who is speaking in the show",
+    "stranger things had funny lines like \"tentacles squelching wetly\" on the screen",
+    "words at the bottom say \"tense music\" while nobody is talking",
+    "words under video for deaf viewers",
+    "speech bubbles for tv, with the door bangs too"
+  ],
+  "examples": [
+    {
+      "work": "Half-Life 2",
+      "kind": "game",
+      "year": 2004,
+      "how": "Can show text for sound effects as well as for dialogue."
+    },
+    {
+      "work": "The French Chef",
+      "kind": "show",
+      "year": 1963,
+      "how": "Its 1972 rebroadcasts were an early milestone for deaf viewers in the US."
+    },
+    {
+      "work": "YouTube",
+      "kind": "website",
+      "year": null,
+      "how": "Viewers can turn on uploaded or automatically generated text."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Captions/Subtitles, W3C WAI",
+      "url": "https://www.w3.org/WAI/media/av/captions/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Closed captioning",
+      "url": "https://en.wikipedia.org/wiki/Closed_captioning",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

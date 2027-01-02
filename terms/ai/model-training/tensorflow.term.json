@@ -1,0 +1,49 @@
+{
+  "term": "TensorFlow",
+  "aka": [],
+  "meaning": "Google's free toolkit for building brain-inspired AI programs and running them on servers, phones and in the browser.",
+  "definition": "Open-source machine learning framework from Google for building, training and deploying models.",
+  "phrases": [
+    "Google's free library for training AI models",
+    "toolkit to run a trained AI on a phone",
+    "what does the Keras tutorial run on underneath",
+    "i need to put my trained model inside a website and a mobile app",
+    "the library behind the coloured playground demo's name and tensorboard graphs",
+    "my tutorial starts with import tf and builds layers",
+    "google machine learning framework deployment",
+    "that google thing with flowing tensors, how do i install it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Post-training quantization (TensorFlow Model Optimization)",
+      "url": "https://www.tensorflow.org/model_optimization/guide/quantization/post_training",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Intel Open Image Denoise Documentation",
+      "url": "https://www.openimagedenoise.org/documentation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ray Serve: Dynamic Request Batching",
+      "url": "https://docs.ray.io/en/latest/serve/advanced-guides/dyn-req-batch.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Machine Learning Testing: Survey, Landscapes and Horizons",
+      "url": "https://arxiv.org/pdf/1906.10742",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

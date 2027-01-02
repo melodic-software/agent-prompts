@@ -1,0 +1,37 @@
+{
+  "term": "Gradient mapping",
+  "aka": ["gradient map", "gradient remapping"],
+  "meaning": "Take a gray picture and give every brightness its own color from a chosen strip, so darks become purple, middles orange and brights yellow, for example.",
+  "definition": "Recoloring that maps each pixel's luminance to a color along a gradient.",
+  "phrases": [
+    "turn a black and white smoke texture into fiery colors",
+    "recolor a whole photo in two or three brand colors",
+    "one gray monster texture, many different color versions",
+    "i painted my smoke in black and white, now it should glow like fire",
+    "spotify posters with singers in only pink and blue",
+    "dark parts became navy, light parts peach and the middle turned pink",
+    "brightness to color strip",
+    "weather map: low numbers blue, high numbers red, now do that to my gray photo"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Free vs. Paid Drawing Apps: Find the Right App for You | Art Rocket",
+      "url": "https://www.clipstudio.net/how-to-draw/archives/176894",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Joe-proofing Temple of Yog",
+      "url": "https://gamedeveloper.com/art/joe-proofing-temple-of-yog",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fallout 4 – The Mushroom Case | Simonschreibt.",
+      "url": "https://simonschreibt.de/gat/fallout-4-the-mushroom-case/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

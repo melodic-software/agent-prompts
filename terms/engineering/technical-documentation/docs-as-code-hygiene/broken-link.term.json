@@ -1,0 +1,44 @@
+{
+  "term": "Broken link",
+  "aka": ["Dead link"],
+  "meaning": "Clicking a reference on a page leads to an error page, because the target was moved, renamed or deleted.",
+  "definition": "Hyperlink whose target can no longer be reached.",
+  "phrases": [
+    "clicked a source in the docs and got page not found",
+    "find every address on our site that leads nowhere",
+    "old article's references all open error pages",
+    "customer says the download address in our manual shows an error",
+    "clicked something in a readme and got github's 'not the web page you are looking for'",
+    "blue underlined text goes to a page that says oops",
+    "url 404 target page deleted",
+    "the street sign still points there but the house was torn down, only on a website"
+  ],
+  "examples": [
+    {
+      "work": "Wikipedia",
+      "kind": "website",
+      "year": null,
+      "how": "Editors tag references whose web address no longer works."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Fonts Module Level 4 (W3C)",
+      "url": "https://www.w3.org/TR/css-fonts-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Broken link",
+      "url": "https://en.wikipedia.org/wiki/Broken_link",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "404 Not Found, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

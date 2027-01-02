@@ -1,0 +1,31 @@
+{
+  "term": "Modularity",
+  "aka": [],
+  "meaning": "The system is built from separate, self-contained parts with clear connections, so that I can work on or swap one part with little effect on the others.",
+  "definition": "Degree to which a system comprises discrete components, so changing one minimally affects the others.",
+  "phrases": [
+    "everything is tangled, I want clean separate building blocks",
+    "laptop whose parts can be swapped one by one",
+    "divide a program so that teams can work independently",
+    "one part of our system is bad, yet we can't take it out because all hangs together",
+    "the space station was put together from separate pieces that dock, software should be like that",
+    "my program is like a bowl of spaghetti and i want it in neat boxes",
+    "independent parts, clear connections, swappable",
+    "hi-fi tower with separate radio, amp and player instead of one big box, for software"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Modular Monolith: A Primer",
+      "url": "https://www.kamilgrzybek.com/blog/posts/modular-monolith-primer",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Patterns for Managing Source Code Branches",
+      "url": "https://martinfowler.com/articles/branching-patterns.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

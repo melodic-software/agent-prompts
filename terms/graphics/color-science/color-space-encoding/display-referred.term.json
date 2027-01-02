@@ -1,0 +1,49 @@
+{
+  "term": "Display-referred",
+  "aka": ["Display-referred color"],
+  "meaning": "Describes picture data whose numbers say how bright a screen should shine, with a fixed maximum white, instead of how much light was in front of the camera.",
+  "definition": "Image state whose values encode light intended from a particular display, between its black and peak white.",
+  "phrases": [
+    "image numbers that stop at white and are made for a screen",
+    "brightening my finished photo only gives flat white, the sky detail is gone",
+    "how to call a picture already prepared for the monitor, not raw light",
+    "pulling the exposure down on my jpeg turns the window gray, nothing comes back",
+    "darktable preference for the old editing style with base curve instead of filmic",
+    "the picture is already cooked for my monitor, where 255 is as high as it goes",
+    "finished pixels capped at monitor maximum",
+    "like a painting where bare paper is the lightest thing i have, but for pixels"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Color Module Level 4",
+      "url": "https://www.w3.org/TR/css-color-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "darktable 5.8 user manual - filmic rgb",
+      "url": "https://docs.darktable.org/usermanual/5.8/en/module-reference/processing-modules/filmic-rgb/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OpenColorIO documentation: How to author a config",
+      "url": "https://opencolorio.readthedocs.io/en/latest/guides/authoring/authoring.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "KTX File Format Specification 2.0",
+      "url": "https://registry.khronos.org/KTX/specs/2.0/ktxspec.v2.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CG Cinematography, Chapter 1: Color Management",
+      "url": "https://chrisbrejon.com/cg-cinematography/chapter-1-color-management/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

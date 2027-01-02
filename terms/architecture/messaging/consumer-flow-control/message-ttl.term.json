@@ -1,0 +1,31 @@
+{
+  "term": "Message TTL",
+  "aka": ["message expiration", "message time-to-live", "TTL"],
+  "meaning": "A message carries a use-by date: if nobody has picked it up in time, it is thrown away or set aside instead of being acted on too late.",
+  "definition": "Lifetime limit after which an unconsumed message is discarded or dead-lettered.",
+  "phrases": [
+    "old alerts arrive hours later when they no longer matter",
+    "throw a message away if nobody reads it within a minute",
+    "login code should not be sent once it is out of date",
+    "customers get your taxi is here the next morning, don't deliver it that late",
+    "firebase push setting for how long it keeps trying while the phone is off",
+    "i left my worker off overnight and the waiting messages were gone",
+    "queued message expires after seconds",
+    "best before date on the milk, but for notes waiting in a computer line"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Time-to-Live and Expiration (RabbitMQ)",
+      "url": "https://www.rabbitmq.com/docs/ttl",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Message expiration (Azure Service Bus)",
+      "url": "https://learn.microsoft.com/en-us/azure/service-bus-messaging/message-expiration",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

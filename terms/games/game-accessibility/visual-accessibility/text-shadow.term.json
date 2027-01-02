@@ -1,0 +1,31 @@
+{
+  "term": "Text shadow",
+  "aka": [],
+  "meaning": "A dark, often blurred copy of the letters lies slightly offset behind them, so the words lift off the background.",
+  "definition": "Offset, optionally blurred copy of text drawn behind the glyphs.",
+  "phrases": [
+    "dark blurry copy behind the letters",
+    "make white words over a photo easier to read",
+    "letters seem to float above the picture on a website banner",
+    "heading vanishes on the bright photo, i'd like something dark underneath to lift it",
+    "wordart from the nineties with the grey double behind the word",
+    "looks like a lamp shines on the letters from the top left",
+    "letters cast shade on background",
+    "like peter pan, every word has its dark twin stuck to its heels"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Boris FX Post-Production Blog",
+      "url": "https://borisfx.com/blog/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "text-shadow",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/text-shadow",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

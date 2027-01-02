@@ -1,0 +1,31 @@
+{
+  "term": "Socket buffer",
+  "aka": [],
+  "meaning": "The waiting area in the operating system where network data sits until the program picks it up, or until it can be sent.",
+  "definition": "Per-socket kernel memory holding data queued for sending or received but not yet read.",
+  "phrases": [
+    "fast line to a faraway server, but transfers reach only a fraction",
+    "incoming data is dropped because my program reads it too slowly",
+    "where does data wait between the network card and my program",
+    "my recorder loses udp data whenever the disk is busy for a moment",
+    "netstat columns recv-q and send-q keep growing",
+    "send returns at once although the other side hasn't got anything yet",
+    "kernel network memory rmem_max size",
+    "letterbox in the door: postman drops it, i empty it later, too small and mail falls out"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "tcp(7): Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man7/tcp.7.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Open Versus Closed: A Cautionary Tale (paper)",
+      "url": "https://www.usenix.org/legacy/event/nsdi06/tech/full_papers/schroeder/schroeder.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

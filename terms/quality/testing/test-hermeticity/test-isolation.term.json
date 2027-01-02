@@ -1,0 +1,31 @@
+{
+  "term": "Test isolation",
+  "aka": [],
+  "meaning": "Each check runs as if it were the only one: nothing left behind by another check can change its result, whatever the order.",
+  "definition": "Property of tests sharing no state, so none can affect another's result.",
+  "phrases": [
+    "a check passes alone but fails when everything runs together",
+    "stop one check's leftover data from breaking the next",
+    "why does Playwright open a fresh browser profile for every check",
+    "yesterday's test user ruins today's result, each test needs its own world",
+    "like groundhog day, every test wakes up to the same fresh morning",
+    "each test gets its own empty database and throws it away",
+    "tests do not influence each other",
+    "every test should wash its hands and use a clean plate"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Isolation - Playwright",
+      "url": "https://playwright.dev/docs/browser-contexts",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Test Isolation - Cypress Documentation",
+      "url": "https://docs.cypress.io/app/core-concepts/test-isolation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

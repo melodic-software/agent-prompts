@@ -1,0 +1,31 @@
+{
+  "term": "STRIDE",
+  "aka": ["STRIDE threat model"],
+  "meaning": "A six-letter checklist for asking what could go wrong in a system: faking identity, altering data, denying actions, leaking information, blocking service and gaining extra rights.",
+  "definition": "Threat categorization mnemonic: spoofing, tampering, repudiation, information disclosure, denial of service, elevation of privilege.",
+  "phrases": [
+    "six-letter memory aid for kinds of attacks on a design",
+    "checklist to brainstorm what attackers could do to our app diagram",
+    "Microsoft's six categories of threats, from faking identity to gaining rights",
+    "we stare at the drawing and forget half of the dangers, give me letters to follow",
+    "microsoft's elevation of privilege card game, what do the six suits stand for",
+    "at every arrow i ask: could someone pretend, tamper, deny, peek, jam or climb up",
+    "six attack types, first letters, microsoft",
+    "the word that means taking a big step, for remembering what hackers can do"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Microsoft Threat Modeling Tool threats",
+      "url": "https://learn.microsoft.com/en-us/azure/security/develop/threat-modeling-tool-threats",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "STRIDE model",
+      "url": "https://en.wikipedia.org/wiki/STRIDE_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

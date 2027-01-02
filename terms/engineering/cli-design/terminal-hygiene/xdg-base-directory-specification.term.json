@@ -1,0 +1,31 @@
+{
+  "term": "XDG Base Directory Specification",
+  "aka": ["XDG base directories"],
+  "meaning": "A shared Linux agreement on which folders hold programs' settings, data and temporary copies, so that they do not clutter your home folder with hidden files.",
+  "definition": "freedesktop.org specification of where Unix-like programs keep user configuration, data, state and cache.",
+  "phrases": [
+    "my home folder is full of hidden settings files",
+    "where should my Linux program store its settings",
+    "why do many programs use a .config folder",
+    "i want to back up all my app configs without hunting through dotfiles",
+    "the rule behind ~/.local/share and ~/.cache",
+    "what is XDG_CONFIG_HOME and do i have to set it",
+    "linux dotfiles standard config cache folders",
+    "a plan that says which drawer each program should put its stuff in"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "XDG Base Directory Specification",
+      "url": "https://specifications.freedesktop.org/basedir-spec/latest/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "XDG Base Directory Specification",
+      "url": "https://en.wikipedia.org/wiki/XDG_Base_Directory_Specification",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

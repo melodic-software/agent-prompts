@@ -1,0 +1,44 @@
+{
+  "term": "Failover",
+  "aka": [],
+  "meaning": "When the main machine dies, a second one that was standing by takes over its work automatically, and users notice a short hiccup at most.",
+  "definition": "Switching of work from a failed primary to a standby, usually automatically.",
+  "phrases": [
+    "backup server should take over by itself when the main one dies",
+    "database went down and another copy took over within a minute",
+    "what happens to my website when its only main server crashes",
+    "want our site to stay up even if the main computer dies in the night",
+    "my fritzbox uses the mobile stick as soon as dsl is gone",
+    "the screen froze for a few seconds, then went on, and now another server is answering",
+    "standby takes over automatically",
+    "when the pilot faints, the copilot grabs the stick"
+  ],
+  "examples": [
+    {
+      "work": "Amazon RDS",
+      "kind": "software",
+      "year": null,
+      "how": "Databases with a standby switch to it when the main one fails."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Democratizing Scalable Cloud Applications: Transactional Stateful Functions on Streaming Dataflows",
+      "url": "https://arxiv.org/pdf/2512.17429",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Failover",
+      "url": "https://en.wikipedia.org/wiki/Failover",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

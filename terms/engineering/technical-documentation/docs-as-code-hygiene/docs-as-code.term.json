@@ -1,0 +1,31 @@
+{
+  "term": "Docs as code",
+  "aka": ["Documentation as code"],
+  "meaning": "Writing and publishing manuals with the same tools programmers use: plain text files, version history, peer review and automatic checks.",
+  "definition": "Documentation practice using software development tools and workflow: plain-text markup, version control, review and automated tests.",
+  "phrases": [
+    "write our manual in Markdown with Git and pull requests",
+    "can we review help pages the same way programmers review changes",
+    "help site with an \"edit this page on GitHub\" button",
+    "writers mail word files around while developers have everything in git",
+    "read the docs rebuilds the handbook each time someone pushes a change",
+    "i fix a typo in a text file, someone approves, the site updates itself",
+    "markdown manual in git with review",
+    "i write novels, could programmers' version tools also work for a handbook"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "AsciiDoc",
+      "url": "https://en.wikipedia.org/wiki/AsciiDoc",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Docs as Code, Write the Docs",
+      "url": "https://www.writethedocs.org/guide/docs-as-code/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

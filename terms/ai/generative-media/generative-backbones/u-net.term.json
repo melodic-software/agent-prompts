@@ -1,0 +1,44 @@
+{
+  "term": "U-Net",
+  "aka": ["UNet"],
+  "meaning": "The network that squeezes a picture down to grasp the whole, then builds it back up, with shortcuts straight across that return the fine detail lost on the way.",
+  "definition": "Encoder-decoder convolutional network with skip connections between matching resolutions, producing image-sized output.",
+  "phrases": [
+    "network drawn like a letter with copies going straight across",
+    "outline tumors exactly in scans with few training pictures",
+    "which network did the early picture generators use to remove noise",
+    "i have only thirty microscope photos and need every cell outlined",
+    "the freiburg network that won the cell contest, drawn as a big letter",
+    "the drawing goes down on the left, up on the right, with arrows across",
+    "down, up, arrows across, cell outlines",
+    "diver goes down for the overview and comes up again with notes from every depth"
+  ],
+  "examples": [
+    {
+      "work": "U-Net: Convolutional Networks for Biomedical Image Segmentation",
+      "kind": "paper",
+      "year": 2015,
+      "how": "Introduced the network for outlining cells in microscope images."
+    },
+    {
+      "work": "Stable Diffusion",
+      "kind": "software",
+      "year": null,
+      "how": "Its early generations removed noise with this network."
+    }
+  ],
+  "sources": [
+    {
+      "title": "U-Net: Convolutional Networks for Biomedical Image Segmentation",
+      "url": "https://arxiv.org/abs/1505.04597",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "U-Net",
+      "url": "https://en.wikipedia.org/wiki/U-Net",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

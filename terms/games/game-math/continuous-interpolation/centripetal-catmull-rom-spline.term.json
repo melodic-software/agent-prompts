@@ -1,0 +1,31 @@
+{
+  "term": "Centripetal Catmull-Rom spline",
+  "aka": ["Centripetal Catmull-Rom"],
+  "meaning": "A smooth curve through all given points that makes no tiny loops or sharp spikes, even where some points are close together and others far apart.",
+  "definition": "Catmull-Rom spline parameterized by the square root of point spacing, preventing cusps and self-intersections within segments.",
+  "phrases": [
+    "my smooth path makes little loops where points are close together",
+    "curve through uneven points without overshooting or crossing itself",
+    "smooth pen stroke gets knots when I draw slowly",
+    "racing line through my cones makes a knot wherever two cones stand close",
+    "three.js default curve type that avoids little knots between uneven points",
+    "i place two dots very near each other and the line does a curly pigtail",
+    "round path, uneven dots, no knots",
+    "i embroider by machine, tight stitches next to long ones make the line loop"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RawPedia - Exposure",
+      "url": "https://rawpedia.pixls.us/exposure/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Centripetal Catmull-Rom spline",
+      "url": "https://en.wikipedia.org/wiki/Centripetal_Catmull-Rom_spline",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

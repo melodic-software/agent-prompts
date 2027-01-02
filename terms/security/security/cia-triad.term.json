@@ -1,0 +1,49 @@
+{
+  "term": "CIA triad",
+  "aka": ["confidentiality, integrity and availability"],
+  "meaning": "The three basic aims of protecting information: keep it secret from outsiders, keep it correct and keep it reachable when needed.",
+  "definition": "Model naming confidentiality, integrity and availability as the core goals of information security.",
+  "phrases": [
+    "What are the three main goals of keeping data safe?",
+    "secret, accurate and always available, what is that called",
+    "Security course triangle with three words on its corners",
+    "I need a framework to rate what a hack would damage",
+    "the spy agency sounding thing in security class",
+    "basic three part model for protecting information",
+    "how do experts sum up what security protects",
+    "exam question about secrecy, correctness and uptime"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "NIST SP 800-92: Guide to Computer Security Log Management",
+      "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-92.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Architecture strategies for security testing - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/security/test",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Open Challenges in Multi-Agent Security: Towards Secure Systems of Interacting AI Agents",
+      "url": "https://arxiv.org/pdf/2505.02077",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Information security",
+      "url": "https://en.wikipedia.org/wiki/Information_security",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ISO 21434: Automotive Cybersecurity Engineering Guide",
+      "url": "https://www.jamasoftware.com/requirements-management-guide/automotive-engineering/iso-21434/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Soft hyphen",
+  "aka": ["discretionary hyphen"],
+  "meaning": "An invisible mark placed inside a long word that shows a dash only if the word has to split there at the end of a line.",
+  "definition": "Invisible character marking a permitted hyphenation point, shown only when the line breaks there.",
+  "phrases": [
+    "hidden mark that tells a long word where it may split",
+    "long German word runs out of the box on my phone",
+    "dash appears in a word only when the line ends there",
+    "product is called donaudampfschiffkapitän and i want to decide myself where it splits",
+    "ctrl+hyphen in word adds something i only see when the line ends there",
+    "i put &shy; in the word and nothing shows until i make the window narrow",
+    "invisible optional split mark",
+    "perforated line in a word: it only tears there if it must"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Unicode Line Breaking Algorithm (UAX #14)",
+      "url": "https://www.unicode.org/reports/tr14/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Character Model for the World Wide Web: String Matching",
+      "url": "https://www.w3.org/TR/charmod-norm/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Soft hyphen",
+      "url": "https://en.wikipedia.org/wiki/Soft_hyphen",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

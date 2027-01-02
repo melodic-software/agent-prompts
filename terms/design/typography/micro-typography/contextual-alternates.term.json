@@ -1,0 +1,37 @@
+{
+  "term": "Contextual alternates",
+  "aka": ["calt"],
+  "meaning": "Letters change their shape by themselves depending on which letters stand next to them, so that handwriting fonts join up naturally.",
+  "definition": "OpenType feature, on by default, that substitutes glyphs according to neighboring characters.",
+  "phrases": [
+    "letters change shape when I type another one after them",
+    "script font where the strokes connect properly between letters",
+    "coding font turns a dash and greater-than sign into an arrow",
+    "connecting strokes in my wedding font miss each other depending on what comes before",
+    "that thing in fira code where != becomes one crossed-out equals sign",
+    "i typed a b, then an o, and the b suddenly got another tail",
+    "font adapts letters to their neighbors",
+    "letters like chameleons, they look different depending on who sits beside them"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "OpenType registered features, a to e",
+      "url": "https://learn.microsoft.com/en-us/typography/opentype/spec/features_ae",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS Fonts Module Level 4 (W3C)",
+      "url": "https://www.w3.org/TR/css-fonts-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Speech balloon",
+      "url": "https://en.wikipedia.org/wiki/Speech_balloon",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

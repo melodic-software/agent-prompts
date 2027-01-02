@@ -1,0 +1,44 @@
+{
+  "term": "Single point of failure",
+  "aka": ["SPOF"],
+  "meaning": "The one part, or the one person, without a spare: if it is lost, everything stops.",
+  "definition": "Component or person without redundancy whose failure stops the whole system.",
+  "phrases": [
+    "everything stopped because one cable was cut",
+    "only one colleague knows how it works, what if she leaves",
+    "one small hole destroys the entire space station",
+    "we have two of everything except the router, and the router just died",
+    "lord of the rings, destroy one ring and all of sauron's power is gone",
+    "i pulled one plug and the entire office went dark",
+    "only one, no backup, everything depends",
+    "mom is sick and nobody else knows how anything in the house works"
+  ],
+  "examples": [
+    {
+      "work": "Star Wars",
+      "kind": "film",
+      "year": 1977,
+      "how": "One small exhaust port is enough to destroy the Death Star."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Strangler Fig pattern",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/strangler-fig",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Single point of failure",
+      "url": "https://en.wikipedia.org/wiki/Single_point_of_failure",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

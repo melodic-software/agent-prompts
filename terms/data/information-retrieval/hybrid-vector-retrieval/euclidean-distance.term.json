@@ -1,0 +1,37 @@
+{
+  "term": "Euclidean distance",
+  "aka": ["L2 distance"],
+  "meaning": "The ordinary straight-line length between two points, as measured with a ruler, also used to tell how alike two things described by many numbers are.",
+  "definition": "Straight-line distance between two points or vectors, also called the L2 norm of their difference.",
+  "phrases": [
+    "how far apart are two points in a straight line",
+    "root of the summed squared differences between two lists of numbers",
+    "which setting measures straight-line closeness in my vector database",
+    "i have height and weight of my customers and want to see who is closest to whom",
+    "in minecraft, how far is my house from the spawn, straight through the air",
+    "i square the differences, add them and take the root, pythagoras with more numbers",
+    "straight line between points formula",
+    "carpenter here, like a stretched string between two nails, but with numbers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Clustering performance evaluation, scikit-learn",
+      "url": "https://scikit-learn.org/stable/modules/clustering.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Machine Learning Testing: Survey, Landscapes and Horizons",
+      "url": "https://arxiv.org/pdf/1906.10742",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Euclidean distance",
+      "url": "https://en.wikipedia.org/wiki/Euclidean_distance",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Build cache",
+  "aka": [],
+  "meaning": "Saved results of earlier compiling work, which the tool reuses whenever nothing relevant has changed, so the second run finishes much faster than the first.",
+  "definition": "Cache of outputs from earlier builds, reused when a step's inputs are unchanged.",
+  "phrases": [
+    "second compile should be fast when nothing changed",
+    "reuse compile results after I switch branches back and forth",
+    "Gradle prints FROM-CACHE next to a task; what does that mean",
+    "i deleted my output folder and do not want to wait twenty minutes again",
+    "docker prints cached beside most steps the second time",
+    "first run four minutes, next run three seconds, where does it keep that",
+    "reuse earlier compile output, save time",
+    "yesterday's rice is still good, no need to boil it again, for compiling programs"
+  ],
+  "examples": [
+    {
+      "work": "ccache",
+      "kind": "software",
+      "year": null,
+      "how": "Keeps compiler results and returns them for identical compilations."
+    },
+    {
+      "work": "Gradle",
+      "kind": "software",
+      "year": null,
+      "how": "Restores task outputs from a local or remote cache."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Build Cache - Gradle User Manual",
+      "url": "https://docs.gradle.org/current/userguide/build_cache.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Understanding the image layers",
+      "url": "https://docs.docker.com/get-started/docker-concepts/building-images/understanding-image-layers/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Go Modules Reference",
+      "url": "https://go.dev/ref/mod",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

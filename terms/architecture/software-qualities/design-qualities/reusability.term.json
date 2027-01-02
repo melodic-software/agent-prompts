@@ -1,0 +1,31 @@
+{
+  "term": "Reusability",
+  "aka": [],
+  "meaning": "A piece built for one program can be taken as it is and put to work in other programs, instead of being written again.",
+  "definition": "Maintainability subcharacteristic: degree to which an asset can be used in multiple systems or to build others.",
+  "phrases": [
+    "we keep writing the same date picker in every project",
+    "how to build a part once and use it across all our apps",
+    "copied code into a third project and it dragged everything along",
+    "three teams wrote three login forms this year, one would have done",
+    "bootstrap buttons that you can drop into any website",
+    "i want to take the high score code from my last game into the new one",
+    "write once, use in many projects",
+    "grandma's basic dough goes into pizza, buns and pie, i want code like that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "C++ Core Guidelines",
+      "url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reusability",
+      "url": "https://en.wikipedia.org/wiki/Reusability",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

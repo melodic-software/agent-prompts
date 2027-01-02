@@ -1,0 +1,38 @@
+{
+  "term": "Projectile travel time",
+  "aka": ["Travel time", "Bullet travel time"],
+  "meaning": "The moment of delay between pulling the trigger and the shot reaching a distant target, which gives the target a chance to move away.",
+  "definition": "Time a projectile takes to get from weapon to target.",
+  "phrases": [
+    "my rocket needs a second to get there and they step aside",
+    "why does the hit come later the farther away the enemy is",
+    "give players time to dodge a shot that is already flying",
+    "by the time my arrow gets there he has already walked on",
+    "pharah in overwatch, from far away everyone just steps away from her rockets",
+    "i click, i can count one two, and then it goes boom over there",
+    "delay between trigger and impact",
+    "postman here, how long is the letter on its way, just with rockets"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Design Elements",
+      "url": "https://www.cs.cornell.edu/courses/cs3152/2025sp/lectures/lecture2/slides-2.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hitscan",
+      "url": "https://en.wikipedia.org/wiki/Hitscan",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bullets in Games: Hitscan and Projectile Ballistics",
+      "url": "https://80.lv/articles/how-does-shooting-work-in-games-hitscan-and-projectile-ballistics",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

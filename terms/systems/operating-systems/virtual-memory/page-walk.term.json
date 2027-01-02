@@ -1,0 +1,31 @@
+{
+  "term": "Page walk",
+  "aka": ["Page table walk"],
+  "meaning": "The processor does not remember where an address really lies in memory, so it follows several lists, one after another, until it finds the place.",
+  "definition": "Traversal of page table levels to translate an address, usually by hardware after a TLB miss.",
+  "phrases": [
+    "Random access over huge data is slow even though it fits in RAM",
+    "Cut the time the processor spends on looking up addresses",
+    "perf on Linux reports many cycles spent on address lookups",
+    "jumping around in a 100 gb hash map costs more than the ram delay explains",
+    "dtlb_load_misses.walk_active in intel vtune, what is the processor doing there",
+    "one read of my variable causes four more reads before it",
+    "cpu climbs down address tables",
+    "processor asks town hall, then district, then street office where the memory lives"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Page Tables - The Linux Kernel documentation",
+      "url": "https://docs.kernel.org/mm/page_tables.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Page walk",
+      "url": "https://en.wikipedia.org/wiki/Page_walk",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

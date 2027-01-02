@@ -1,0 +1,31 @@
+{
+  "term": "Register pressure",
+  "aka": [],
+  "meaning": "At one point in a program, so many values are needed at once that the processor's few fastest slots nearly run out.",
+  "definition": "Demand for registers at a program point, measured as simultaneously live values against available registers.",
+  "phrases": [
+    "too many temporary values alive at once makes my shader slow",
+    "graphics card runs fewer threads because each one needs too much fast storage",
+    "unrolling my loop more made it slower because of too many variables",
+    "my shader keeps too much in its head at one time, what do i cut down",
+    "amd's radeon gpu analyzer counts how many vector registers are busy on each line",
+    "when i hold twenty results until the end it gets slow, with five it's fine",
+    "cpu slots nearly all occupied",
+    "juggling too many balls when the processor only has sixteen hands"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "AMD GPUOpen: Occupancy explained",
+      "url": "https://gpuopen.com/learn/occupancy-explained/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Register pressure",
+      "url": "https://en.wikipedia.org/wiki/Register_pressure",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

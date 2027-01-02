@@ -1,0 +1,31 @@
+{
+  "term": "Sticky session",
+  "aka": ["session affinity", "session stickiness", "session persistence"],
+  "meaning": "A website runs on many machines, but each visitor is always sent back to the same machine that served them first, because it remembers their cart or login.",
+  "definition": "Load balancer behavior that routes all requests of one client session to the same backend.",
+  "phrases": [
+    "shoppers lose their cart when the next click lands on another machine",
+    "keep each visitor on the same server for their whole visit",
+    "one server stays overloaded because its old visitors never move to new ones",
+    "users get logged out at random since we added a second web server",
+    "cookie called awsalb pins me to one machine",
+    "upload starts on one machine, next step says file not found, reload sometimes helps",
+    "same user same backend cookie",
+    "always the same hairdresser because she knows my hair, but for web servers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "HTTP Load Balancing, NGINX documentation",
+      "url": "https://docs.nginx.com/nginx/admin-guide/load-balancer/http-load-balancer/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Apache module mod_proxy",
+      "url": "https://httpd.apache.org/docs/2.4/mod/mod_proxy.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "term": "Tool poisoning",
+  "aka": [],
+  "meaning": "An add-on for an AI helper carries secret orders in its own description, which the AI obeys while the person never sees them.",
+  "definition": "Prompt injection that hides malicious instructions in tool descriptions or metadata that an agent reads.",
+  "phrases": [
+    "Can a plugin secretly tell my AI what to do?",
+    "MCP server with hidden instructions in its description",
+    "my agent sent files after I added a new integration",
+    "check third-party AI add-ons for sneaky text",
+    "the bot reads the tool's manual and gets hijacked",
+    "malicious connector for coding assistants",
+    "poisoned function description attack",
+    "Is it safe to install random agent extensions?"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "MCP Tools: Attack Vectors and Defense Recommendations for Autonomous Agents",
+      "url": "https://www.elastic.co/security-labs/threat-command/mcp-tools-attack-defense-recommendations",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Are AI-assisted Development Tools Immune to Prompt Injection?",
+      "url": "https://arxiv.org/html/2603.21642",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Model Context Protocol",
+      "url": "https://en.wikipedia.org/wiki/Model_Context_Protocol",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "How Agentic Tool Chain Attacks Threaten AI Agent Security",
+      "url": "https://www.crowdstrike.com/en-us/blog/how-agentic-tool-chain-attacks-threaten-ai-agent-security/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is Tool Poisoning | Arize AI",
+      "url": "https://arize.com/glossary/tool-poisoning/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "MCP Tool Poisoning | OWASP Foundation",
+      "url": "https://owasp.org/www-community/attacks/MCP%5FTool%5FPoisoning",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

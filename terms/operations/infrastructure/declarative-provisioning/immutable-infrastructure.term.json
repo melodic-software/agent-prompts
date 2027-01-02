@@ -1,0 +1,37 @@
+{
+  "term": "Immutable infrastructure",
+  "aka": [],
+  "meaning": "Running machines are never repaired or updated. For every change, you start fresh ones from a new template and throw the old ones away.",
+  "definition": "Deployment approach that never modifies running servers, replacing them with newly built ones on each change.",
+  "phrases": [
+    "replace servers with new ones instead of updating them",
+    "nobody should ever log in and change a running server",
+    "after years of updates no two of our servers are the same",
+    "3 am fixes by hand keep haunting us, i'd rather never touch a live machine",
+    "netflix makes new machines for every release and shuts the old ones down",
+    "asked how to log in to the server, they said just make another one",
+    "swap servers, never patch",
+    "paper cups instead of mugs: nobody washes up, you take a fresh one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary | Kubernetes",
+      "url": "https://kubernetes.io/docs/reference/glossary/?all=true",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CNCF Glossary: Immutable infrastructure",
+      "url": "https://glossary.cncf.io/immutable-infrastructure/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Immutable Server",
+      "url": "https://martinfowler.com/bliki/ImmutableServer.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

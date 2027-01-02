@@ -1,0 +1,40 @@
+{
+  "term": "Pinch gesture",
+  "aka": ["pinch"],
+  "meaning": "I put two fingers on the screen and move them apart or together to make the picture or map bigger or smaller.",
+  "definition": "Two-finger touch gesture, moving together or apart, typically to zoom out or in.",
+  "phrases": [
+    "make a map bigger with two fingers",
+    "zoom into a photo by spreading thumb and finger",
+    "two fingers moving together makes my picture smaller",
+    "the writing on this website is tiny on my phone, how do i get closer",
+    "angry birds, two fingers toward each other to see the whole level",
+    "i squeeze with thumb and finger and everything gets small",
+    "two finger zoom touchscreen",
+    "like picking up a crumb from the glass and the town shrinks",
+    "pinch to zoom",
+    "pinch"
+  ],
+  "examples": [
+    {
+      "work": "iPhone",
+      "kind": "device",
+      "year": null,
+      "how": "Photos and web pages zoom with two fingers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Multi-touch",
+      "url": "https://en.wikipedia.org/wiki/Multi-touch",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pinch zoom gestures",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Pointer_events/Pinch_zoom_gestures",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

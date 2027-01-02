@@ -1,0 +1,44 @@
+{
+  "term": "Full table scan",
+  "aka": ["sequential scan", "table scan"],
+  "meaning": "To answer a question, the system reads every single row from first to last, like leafing through a whole phone book to find one number.",
+  "definition": "Access path that reads every row of a table and tests each against the predicate.",
+  "phrases": [
+    "looking up one customer reads millions of rows",
+    "stop the search from going through everything from top to bottom",
+    "one order lookup gets slower as the shop grows",
+    "forgot the index, now each login check plows through the entire users table",
+    "mysql explain shows type all, is that the bad one",
+    "disk light blinks nonstop for a query that returns one line",
+    "no index used, reads everything",
+    "looking for my red sock by emptying the wardrobe piece by piece"
+  ],
+  "examples": [
+    {
+      "work": "PostgreSQL",
+      "kind": "software",
+      "year": null,
+      "how": "Shows it in query plans as \"Seq Scan\"."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PostgreSQL documentation: Table Partitioning",
+      "url": "https://www.postgresql.org/docs/current/ddl-partitioning.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Oracle Database SQL Tuning Guide: Optimizer Statistics Concepts",
+      "url": "https://docs.oracle.com/en/database/oracle/oracle-database/19/tgsql/optimizer-statistics-concepts.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Full table scan",
+      "url": "https://en.wikipedia.org/wiki/Full_table_scan",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

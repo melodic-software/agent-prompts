@@ -1,0 +1,31 @@
+{
+  "term": "Faux small caps",
+  "aka": ["fake small caps", "synthetic small caps", "synthesized small caps"],
+  "meaning": "Little capitals that were just shrunk from the big ones, so they look too thin and weak beside the letters around them.",
+  "definition": "Small caps synthesized by scaling down full capitals when the font supplies none.",
+  "phrases": [
+    "why do my little capitals look thinner than the rest of the text",
+    "I want miniature capitals that match the strokes of normal letters",
+    "Word just shrinks the big letters when I tick that box",
+    "my mini capitals look anemic because the program only scaled them down",
+    "indesign makes tiny capitals by scaling when the font has none, and they look spindly",
+    "first letter of the name is strong, the others look written with a hard pencil",
+    "fake mini capitals too thin",
+    "a photo of a grown-up made smaller isn't a child, same problem with my tiny capitals"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "raw.githubusercontent.com",
+      "url": "https://raw.githubusercontent.com/google/fonts/main/cc-by-sa/knowledge/glossary/terms/small_caps/content.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Small caps - Butterick's Practical Typography",
+      "url": "https://practicaltypography.com/small-caps.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

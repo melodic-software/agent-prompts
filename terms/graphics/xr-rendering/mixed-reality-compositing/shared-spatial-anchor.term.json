@@ -1,0 +1,32 @@
+{
+  "term": "Shared spatial anchor",
+  "aka": ["shared anchor", "Shared AR anchor"],
+  "meaning": "Several people in one real room see the same virtual object at the same real spot, because their devices agree on one fixed reference point.",
+  "definition": "Spatial anchor shared across devices so co-located users see content in the same real place.",
+  "phrases": [
+    "my friend sees the virtual chessboard in a different spot than I do",
+    "let two headsets show the same hologram on the same table",
+    "several people with phones looking at one virtual building on a table",
+    "second phone should place the statue on the same floor tile as mine",
+    "minecraft earth let my friends and me build on one table together",
+    "i point at the digital vase and my wife looks at the very same corner",
+    "one common point for several devices",
+    "surveyors all measure from one brass bolt in the ground, do goggles have that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Shared Spatial Anchors",
+      "url": "https://developers.meta.com/horizon/documentation/unity/unity-shared-spatial-anchors",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Photon Extended Reality | Meta Quest Multiplayer",
+      "url": "https://doc.photonengine.com/arvr/current/meta-quest/quest-intro",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

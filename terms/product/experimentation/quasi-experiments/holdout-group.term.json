@@ -1,0 +1,37 @@
+{
+  "term": "Holdout group",
+  "aka": ["holdout", "holdback group"],
+  "meaning": "A small share of users is deliberately kept without all the new features for months, so you can see later what everything launched since then really added up to.",
+  "definition": "Users withheld from new features or campaigns long term, as a baseline for their cumulative effect.",
+  "phrases": [
+    "every launch was a win but the yearly total barely moved",
+    "keep some users on the old version for months to compare",
+    "some customers never get our marketing emails so we can measure them",
+    "finance doubts that all our tiny improvements together are worth anything, i need proof",
+    "facebook keeps a few people on older features for half a year to see the total gain",
+    "my friends got all the new stuff months ago and my app looks old",
+    "small share kept without updates",
+    "one strip of lawn gets no fertilizer all summer, to see what it all brought"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "External Validity of Online Experiments: Can We Predict the Future? - Microsoft Research",
+      "url": "https://www.microsoft.com/en-us/research/articles/external-validity-of-online-experiments-can-we-predict-the-future/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "10 Best Airship Alternatives and Competitors for Consumer Apps (2027)",
+      "url": "https://trophy.so/blog/airship-alternatives",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Statsig Glossary - Holdout Group",
+      "url": "https://www.statsig.com/glossary/holdout-group",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

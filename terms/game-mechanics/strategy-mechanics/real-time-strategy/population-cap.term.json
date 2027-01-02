@@ -1,0 +1,43 @@
+{
+  "term": "Population cap",
+  "aka": ["Supply cap", "pop cap", "population limit"],
+  "meaning": "I cannot train more soldiers, because my houses only support so many and there is a fixed maximum for everyone.",
+  "definition": "Maximum number of units a player may own, raised by buildings up to a hard limit.",
+  "phrases": [
+    "the game says I need more houses before I can train soldiers",
+    "why can I not have more than 200 units",
+    "limit on how big my army can get in Age of Empires",
+    "i have tons of gold but the train button is grey and says 200 of 200",
+    "starcraft voice nagging me to construct additional pylons",
+    "top right says 50/50 and nobody comes out of the barracks any more",
+    "max army size houses limit",
+    "lift with a sign for eight people, the ninth soldier has to wait outside",
+    "supply",
+    "pop cap",
+    "population",
+    "supply cap"
+  ],
+  "examples": [
+    {
+      "work": "Age of Empires II: The Age of Kings",
+      "kind": "game",
+      "year": 1999,
+      "how": "Houses and town centers allow more units up to a maximum."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Territories - 0 A.D. Design Document",
+      "url": "https://docs.wildfiregames.com/design/gameplay/main/territories.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Age of Empires II",
+      "url": "https://en.wikipedia.org/wiki/Age_of_Empires_II",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Synthetic data generation",
+  "aka": [],
+  "meaning": "You have too few real examples to teach or test a model, so you let a program or another AI make new ones.",
+  "definition": "Creation of artificial data with models, rules or simulators for training or testing.",
+  "phrases": [
+    "not enough real examples to train my model",
+    "let a chatbot write practice questions for a smaller model",
+    "need fake patient records because the real ones are private",
+    "only 40 fraud cases in our files, i need thousands for training",
+    "the tinystories for microsoft's tiny models were all written by gpt",
+    "my script writes invented customers with names, ages and orders into a table",
+    "create artificial examples for training",
+    "can a robot make its own homework to get smarter"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Understanding Trade-offs When Conditioning Synthetic Data",
+      "url": "https://arxiv.org/pdf/2507.02217",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Synthetic data",
+      "url": "https://en.wikipedia.org/wiki/Synthetic_data",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Extrinsic Hallucinations in LLMs",
+      "url": "https://lilianweng.github.io/posts/2024-07-07-hallucination/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

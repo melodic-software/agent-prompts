@@ -1,0 +1,38 @@
+{
+  "term": "Atomic operation",
+  "aka": [],
+  "meaning": "I want a change to shared data to happen completely or not at all, so that nobody else can ever see it half done.",
+  "definition": "Indivisible operation on shared data: other threads observe its state before or after, never in between.",
+  "phrases": [
+    "two threads add one, but the counter goes up only once",
+    "make read, change and write happen as one indivisible step",
+    "page view counter loses counts when many requests arrive together",
+    "likes go missing when two people tap the heart at the same moment",
+    "redis incr never loses a count, what property is that",
+    "i write count plus plus in two threads and end up with 1873 instead of 2000",
+    "uninterruptible all at once memory update",
+    "like a light switch, on or off, never stuck in the middle, for computer data"
+  ],
+  "examples": [
+    {
+      "work": "Redis",
+      "kind": "software",
+      "year": null,
+      "how": "Executes single commands, such as increasing a counter, atomically."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Atomics - The Rustonomicon",
+      "url": "https://doc.rust-lang.org/nomicon/atomics.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Atomic operation",
+      "url": "https://en.wikipedia.org/wiki/Atomic_operation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

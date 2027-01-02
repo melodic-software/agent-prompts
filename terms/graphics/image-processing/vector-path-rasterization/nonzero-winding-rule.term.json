@@ -1,0 +1,31 @@
+{
+  "term": "Nonzero winding rule",
+  "aka": ["nonzero fill rule", "nonzero", "Nonzero rule"],
+  "meaning": "Decide which areas of a self-crossing outline get colored by counting direction: loops drawn the same way stay solid, and a hole needs its loop drawn the other way.",
+  "definition": "Fill rule: point is inside if the path's winding number around it is not zero.",
+  "phrases": [
+    "the hole in my letter O is filled in solid",
+    "star drawn in one line: I want its middle colored too",
+    "icon has its hole in the browser but not in the app",
+    "my donut has no hole until i trace the inner ring backwards",
+    "illustrator button that keeps the center of a self-crossing star filled, not empty",
+    "drew one pretzel line and the color went into every loop, even the center",
+    "path direction clockwise counterclockwise fill",
+    "i cut signs, which way round must i trace the inside of a ring"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "W3C: SVG 2, Painting",
+      "url": "https://www.w3.org/TR/SVG2/painting.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Nonzero-rule",
+      "url": "https://en.wikipedia.org/wiki/Nonzero-rule",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

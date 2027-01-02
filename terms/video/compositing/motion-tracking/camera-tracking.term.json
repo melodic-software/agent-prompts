@@ -1,0 +1,43 @@
+{
+  "term": "Camera tracking",
+  "aka": ["3D camera tracking", "camera solve", "camera solving"],
+  "meaning": "From ordinary video, software works out where the real camera was in space at every moment and how it moved, so virtual objects can stand firmly in the scene.",
+  "definition": "Solving the filming camera's 3D position, orientation and lens from feature motion in footage.",
+  "phrases": [
+    "3D object slides over the ground instead of staying put in my video",
+    "work out how the camera moved from a finished clip",
+    "colored crosses scattered over footage before a monster is added",
+    "i want to put 3d letters on the street in a clip i shot while walking",
+    "after effects says 'analyzing in background' and then 'solving', and colored targets appear",
+    "software drew a line through the air showing where i walked while filming",
+    "recover real camera path from video",
+    "detective work, find out from the film alone where the cameraman stood each second"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Tracking 3D camera movement",
+      "url": "https://helpx.adobe.com/after-effects/using/tracking-3d-camera-movement.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Camera Tracking",
+      "url": "https://learn.foundry.com/NUKE/content/comp_environment/cameratracker/camera_tracking.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Camera Tracking",
+      "url": "https://help.autodesk.com/cloudhelp/2018/ENU/Flame-Compositingin3d/files/GUID-70B64EE8-0402-4842-ACF6-10D8492CCFC4.htm",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Match moving",
+      "url": "https://en.wikipedia.org/wiki/Match_moving",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

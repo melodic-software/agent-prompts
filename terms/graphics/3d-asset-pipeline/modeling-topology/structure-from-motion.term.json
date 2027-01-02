@@ -1,0 +1,37 @@
+{
+  "term": "Structure from motion",
+  "aka": ["SfM"],
+  "meaning": "Software looks at many unordered photos of a place and works out where each camera stood, along with a rough scatter of points showing the shape.",
+  "definition": "Reconstruction of camera poses and a sparse point cloud together from overlapping photographs.",
+  "phrases": [
+    "find out where each holiday photo of a cathedral was taken from",
+    "software cannot work out the camera positions from my blurry pictures",
+    "rebuild a place from hundreds of strangers' photos on the internet",
+    "folder of random castle shots, from which spots were they taken",
+    "microsoft photosynth, tourist photos placed around notre dame",
+    "little pyramids for each photo float around a thin sprinkle of dots",
+    "camera spots from unordered photos",
+    "work out where each witness stood from their snapshots"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Tutorial - COLMAP",
+      "url": "https://colmap.github.io/tutorial.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Attribute Transfer geometry node",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/attribtransfer.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Structure from motion",
+      "url": "https://en.wikipedia.org/wiki/Structure_from_motion",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Upstream dependency",
+  "aka": ["upstream"],
+  "meaning": "The thing yours relies on: when it changes, you have to cope, but your changes do not affect it.",
+  "definition": "Component, team or project whose output or interface another depends on.",
+  "phrases": [
+    "the other team’s service we rely on changed",
+    "the original project our fork came from",
+    "thing my code depends on broke my build",
+    "system that feeds data into ours",
+    "who is above us in the chain of services",
+    "send our patch back to the original library",
+    "the source side of a dependency, not the consumer",
+    "up the river from my code, what is it called"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Upgrade Transition Records",
+      "url": "https://docs.nvidia.com/aicr/v1.3.0/contributor-guide/upgrade-transition-records.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "When it breaks, it breaks: How ecosystem developers reason about the stability of dependencies",
+      "url": "https://www.cs.cmu.edu/~ckaestne/pdf/scgse15.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "What Is Stale Data? | IBM",
+      "url": "https://www.ibm.com/think/topics/stale-data",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

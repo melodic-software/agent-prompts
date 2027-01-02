@@ -1,0 +1,44 @@
+{
+  "term": "Demosaicing",
+  "aka": ["Debayering", "CFA interpolation"],
+  "meaning": "Calculating the full color of every point in a photo, because the camera chip measured only red, green or blue at each one.",
+  "definition": "Raw processing step that reconstructs full color at each pixel from color filter array samples.",
+  "phrases": [
+    "how does a raw file with one color per pixel become a normal photo",
+    "fix odd colored maze patterns on fine fabric in my raw photos",
+    "turn raw camera chip data into a full color picture",
+    "i am writing my own raw converter and all i get is a green checkered picture",
+    "lightroom enhance details redoes this step for my fuji raw files",
+    "my raw file opened as a gray grid of little squares, where are the colors",
+    "bayer raw data to rgb",
+    "each kid in class saw only one of three colors, now guess the whole painting together"
+  ],
+  "examples": [
+    {
+      "work": "darktable",
+      "kind": "software",
+      "year": null,
+      "how": "Has a demosaic module that offers several methods for raw photos."
+    },
+    {
+      "work": "dcraw",
+      "kind": "software",
+      "year": null,
+      "how": "Decodes raw camera files and interpolates their missing colors."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Image forgery detection: a survey, Hany Farid",
+      "url": "https://farid.berkeley.edu/downloads/publications/spm09.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Demosaicing",
+      "url": "https://en.wikipedia.org/wiki/Demosaicing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

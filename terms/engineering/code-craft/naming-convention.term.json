@@ -1,0 +1,43 @@
+{
+  "term": "Naming convention",
+  "aka": ["naming scheme"],
+  "meaning": "A shared rule for how things get their names, so everyone can guess and recognize them.",
+  "definition": "Agreed rules for how files, identifiers or other items are named.",
+  "phrases": [
+    "Everyone names files differently and it is chaos",
+    "rules for what to call variables and files",
+    "why do textures start with T underscore?",
+    "I want consistent names across the whole project",
+    "should it be camel case or underscores for our team",
+    "an AI keeps naming things randomly, I want one pattern",
+    "prefixes and suffixes that show what type a file is",
+    "beginner: how to name stuff properly"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Voice Extensible Markup Language (VoiceXML) Version 2.0",
+      "url": "https://www.w3.org/TR/voicexml20/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sentence case",
+      "url": "https://en.wikipedia.org/wiki/Sentence_case",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to Create Requirements Traceability Matrix (RTM)",
+      "url": "https://www.jamasoftware.com/requirements-management-guide/requirements-traceability/how-to-create-and-use-a-requirements-traceability-matrix-rtm/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Let's Define Exactly What Atomic CSS is",
+      "url": "https://css-tricks.com/lets-define-exactly-atomic-css/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Predictive analytics",
+  "aka": [],
+  "meaning": "Using records of the past to estimate what will probably happen next, such as which customers will leave.",
+  "definition": "Branch of analytics that estimates future or unknown outcomes from historical data with statistical models.",
+  "phrases": [
+    "guess which customers will cancel next month",
+    "use past sales to estimate next season",
+    "know which machine will break before it does",
+    "i run a gym and want to spot members about to quit",
+    "how a shopping site seems to know what you will need before you do",
+    "the dashboard shows a risk score next to every customer for next month",
+    "forecast future outcomes from past data",
+    "is it like a weather forecast but for what shoppers will do"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "What is predicted lifetime value (pLTV)? | AppsFlyer glossary",
+      "url": "https://www.appsflyer.com/glossary/pltv/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

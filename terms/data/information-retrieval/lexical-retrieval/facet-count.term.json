@@ -1,0 +1,31 @@
+{
+  "term": "Facet count",
+  "aka": [],
+  "meaning": "The number next to each filter choice, such as Red (24), that tells me how many results I would get if I picked it.",
+  "definition": "Number of matching documents for one facet value, shown beside it.",
+  "phrases": [
+    "number in brackets next to each brand in the shop filter",
+    "show how many items are left before someone picks a filter",
+    "shop sidebar says Nike 132, Adidas 87 beside the checkboxes",
+    "people choose a filter and get three items, i want to warn them before they click",
+    "on ebay it says used and then the number of offers in brackets",
+    "blue 12, red 5, green 31 at the left side of the shop",
+    "how many items behind each filter",
+    "like the sign at a car park, 14 spaces on level two, but for filters"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Faceting, Apache Solr Reference Guide",
+      "url": "https://solr.apache.org/guide/solr/latest/query-guide/faceting.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Faceting, Algolia Documentation",
+      "url": "https://www.algolia.com/doc/guides/managing-results/refine-results/faceting/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

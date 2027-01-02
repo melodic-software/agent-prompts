@@ -1,0 +1,49 @@
+{
+  "term": "0-RTT",
+  "aka": ["zero round-trip time resumption", "TLS early data", "0-RTT data"],
+  "meaning": "Returning to a site I visited before, my very first message already carries the actual request, with no greeting back and forth beforehand.",
+  "definition": "TLS 1.3 resumption mode in which a client sends early data, keyed by a pre-shared key, in its first flight.",
+  "phrases": [
+    "send the request immediately when reconnecting to a known server",
+    "why does my second visit start loading without any setup delay",
+    "skip the secure greeting for returning phone app users",
+    "our app reconnects all day and each time wastes a moment before asking anything",
+    "cloudflare switch that lets returning visitors' requests go out straight away",
+    "on my second visit the page request already sits in the first packet",
+    "first packet already contains request",
+    "the regular who shouts his order while still in the pub doorway"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 8446: The Transport Layer Security (TLS) Protocol Version 1.3",
+      "url": "https://www.rfc-editor.org/rfc/rfc8446",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "On Cross-Layer Interactions of QUIC, Encrypted DNS and HTTP/3: Design, Evaluation and Dataset",
+      "url": "https://arxiv.org/pdf/2306.11643",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Even faster connection establishment with QUIC 0-RTT resumption",
+      "url": "https://blog.cloudflare.com/even-faster-connection-establishment-with-quic-0-rtt-resumption",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Building Zero protocol for fast, secure mobile connections - Engineering at Meta",
+      "url": "https://engineering.fb.com/networking-traffic/building-zero-protocol-for-fast-secure-mobile-connections/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Lightning-Fast Requests with Early Data",
+      "url": "https://www.akamai.com/blog/edge/lightning-fast-requests-with-early-data",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

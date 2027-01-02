@@ -1,0 +1,38 @@
+{
+  "term": "Photographic exposure",
+  "aka": ["Exposure"],
+  "meaning": "How much light the camera takes in for one picture, which decides whether it comes out too dark, too bright or just right.",
+  "definition": "Light per unit area reaching film or sensor, set by scene luminance, f-number and shutter speed.",
+  "phrases": [
+    "why are my pictures always too dark or too bright",
+    "which camera settings decide how much light gets in",
+    "the sky turned white when I photographed a friend outdoors",
+    "how does a camera know how much light a picture needs",
+    "shoebox camera from school, how much sun until the paper shows a good picture",
+    "too little and everything is black, too much and everything is white",
+    "amount of light reaching the film",
+    "like getting a tan, not too short and not too long, but for film"
+  ],
+  "examples": [
+    {
+      "work": "Moonrise, Hernandez, New Mexico",
+      "kind": "photo",
+      "year": 1941,
+      "how": "Ansel Adams recalled working out the settings from the moon's brightness."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Exposure (photography)",
+      "url": "https://en.wikipedia.org/wiki/Exposure_(photography)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Automatic Exposure Using a Luminance Histogram | Bruno Opsenica's Blog",
+      "url": "https://bruop.github.io/exposure/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Camera bounds",
+  "aka": ["camera limits", "camera boundary", "camera confiner", "camera confinement"],
+  "meaning": "The view stops moving at the end of the level or room, while your character walks on toward the edge of the screen.",
+  "definition": "Limits confining a game camera to an area, so nothing beyond the level or room shows.",
+  "phrases": [
+    "screen shows empty space beyond the end of my level",
+    "stop the picture from scrolling past the edge of the map",
+    "in Super Mario World the screen stops at the end of the level",
+    "i only built one room, the picture shouldn't drift past its walls",
+    "zelda a link to the past, scrolling stops at the border of each area while link walks on",
+    "at the far left my hero isn't in the middle anymore, he goes to the border alone",
+    "limit for how far view scrolls",
+    "like a fence for the picture, it may follow me only that far"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Camera2D, Godot Engine documentation",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_camera2d.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cameras (Phaser documentation)",
+      "url": "https://docs.phaser.io/phaser/concepts/cameras",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Pinball loss",
+  "aka": ["Quantile loss"],
+  "meaning": "A forecast should be too low only one time in ten, so misses on one side must be penalized nine times harder than misses on the other.",
+  "definition": "Asymmetric absolute-error loss whose minimizer is a chosen quantile.",
+  "phrases": [
+    "penalize guessing too low more than guessing too high",
+    "train a model to forecast the ninetieth percentile instead of the average",
+    "score for delivery times that should rarely be exceeded",
+    "running out of bread costs me more than throwing some away, the forecast should know that",
+    "m5 walmart sales contest also graded the high and low guesses, with which formula",
+    "the error graph is a crooked v, one side steeper than the other",
+    "uneven penalty for over and under",
+    "forecast error named after that arcade table with the flippers, or something"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Metrics and scoring",
+      "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Quantile regression",
+      "url": "https://en.wikipedia.org/wiki/Quantile_regression",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

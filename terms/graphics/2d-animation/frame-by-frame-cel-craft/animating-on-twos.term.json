@@ -1,0 +1,50 @@
+{
+  "term": "Animating on twos",
+  "aka": ["On twos", "Shooting on twos"],
+  "meaning": "Cartoon animators keep each drawing on screen for two pictures of the film, so 12 drawings fill a second and the movement still looks smooth.",
+  "definition": "Timing that holds each drawing for two frames: 12 drawings per second at 24 fps.",
+  "phrases": [
+    "do I really need 24 drawings for one second of cartoon",
+    "halve the number of drawings and keep the movement smooth",
+    "Miles moves choppier than Peter in Into the Spider-Verse",
+    "24 pictures a second is too much work, can i use every drawing double",
+    "clicking through a bugs bunny short, each picture shows up double",
+    "i film every sheet two times and it still does not look choppy",
+    "12 drawings a second cartoon",
+    "mom, why does the cartoon man take two photos of the same paper"
+  ],
+  "examples": [
+    {
+      "work": "Spider-Man: Into the Spider-Verse",
+      "kind": "film",
+      "year": 2018,
+      "how": "Many character movements hold each pose for two frames."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Inbetweening",
+      "url": "https://en.wikipedia.org/wiki/Inbetweening",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Animation on twos - Animation and Rigging - Blender Artists Community",
+      "url": "https://blenderartists.org/t/animation-on-twos/686600",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "How to change to twos while keeping the nondestructive editing state of the tween?",
+      "url": "https://community.adobe.com/t5/animate-discussions/how-to-change-to-twos-while-keeping-the-nondestructive-editing-state-of-the-tween/m-p/10531912",
+      "kind": "community",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Creative Communities of the World Forums",
+      "url": "https://creativecow.net/forums/thread/animating-on-2s/",
+      "kind": "community",
+      "checked": "2027-01-02"
+    }
+  ]
+}

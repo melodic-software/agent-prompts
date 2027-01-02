@@ -1,0 +1,37 @@
+{
+  "term": "Implicit feedback",
+  "aka": ["implicit signal"],
+  "meaning": "Learning whether people liked something from what they do, such as keeping, skipping or undoing it, without ever asking them for a rating.",
+  "definition": "Preference signal inferred from user behavior, such as clicks, dwell time or edits, not ratings.",
+  "phrases": [
+    "nobody clicks thumbs up, how do I know if answers help",
+    "tell from deleted suggestions whether users found them useful",
+    "video site knows what I like though I never rate anything",
+    "customers never fill in surveys, can i see from their clicks whether they're happy",
+    "spotify notices when i skip a song after five seconds",
+    "i kept deleting what it proposed without a word and it stopped proposing that",
+    "skips, undos, watch time as signal",
+    "the waiter sees the plate come back half full, nobody has to complain"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Collaborative Filtering, Spark documentation",
+      "url": "https://spark.apache.org/docs/latest/ml-collaborative-filtering.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unbiased Learning-to-Rank with Biased Feedback",
+      "url": "https://arxiv.org/pdf/1608.04468",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Relevance feedback",
+      "url": "https://en.wikipedia.org/wiki/Relevance_feedback",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

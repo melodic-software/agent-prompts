@@ -1,0 +1,43 @@
+{
+  "term": "LUFS",
+  "aka": ["LKFS", "loudness units relative to full scale"],
+  "meaning": "The unit in which studios state how loud digital audio seems to human ears; values are negative, and closer to zero means louder.",
+  "definition": "Unit of absolute, K-weighted loudness relative to digital full scale, in decibel-sized steps.",
+  "phrases": [
+    "what does minus 14 mean when they say how loud a song is",
+    "unit for how loud audio seems, not how high its peaks are",
+    "meter in my editing program shows negative numbers for how loud it feels",
+    "people in the forum say minus 9 is loud, minus 9 what",
+    "youtube turns music down to minus 14 something, which letters belong there",
+    "i watch the reading climb from minus 30 to minus 12 as the chorus comes",
+    "unit for perceived loudness digital",
+    "is it lumens, the thing you count how loud a file feels in"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What are LUFS? The complete guide",
+      "url": "https://izotope.com/community/blog/what-are-lufs",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LUFS",
+      "url": "https://en.wikipedia.org/wiki/LUFS",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is a Limiter in Audio? When & How to use in Mastering",
+      "url": "https://www.masteringbox.com/learn/audio-limiter",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Normalize Audio in Premiere Pro | How to Do It Correctly | FilmDaft",
+      "url": "https://filmdaft.com/normalize-audio-premiere-pro/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

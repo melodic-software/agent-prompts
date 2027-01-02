@@ -1,0 +1,38 @@
+{
+  "term": "CLS",
+  "aka": ["Cumulative layout shift"],
+  "meaning": "A score for how much a web page's contents unexpectedly jump around while you read or try to tap something.",
+  "definition": "Core Web Vital for visual stability: the largest session-window sum of unexpected layout shift scores.",
+  "phrases": [
+    "Google report says my page moves around too much",
+    "Put a number on how jumpy our page is",
+    "Tapped the wrong button because an ad pushed everything down",
+    "pagespeed punishes us because banners push the article around, which value is that",
+    "search console says more than 0.1 on mobile urls, what is it counting",
+    "everything hops while i read, and the test shows 0.35 in red",
+    "google jumpiness score whole page",
+    "is there a richter scale for how much a web page wobbles"
+  ],
+  "examples": [
+    {
+      "work": "Lighthouse",
+      "kind": "software",
+      "year": null,
+      "how": "Counts it toward the performance score of a tested page."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cumulative Layout Shift (CLS) - web.dev",
+      "url": "https://web.dev/articles/cls",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Beaconing in Practice - NicJ.net",
+      "url": "https://nicj.net/beaconing-in-practice/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

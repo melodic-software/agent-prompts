@@ -1,0 +1,31 @@
+{
+  "term": "Static body",
+  "aka": ["static rigid body"],
+  "meaning": "A solid thing in a game world that never moves, whatever hits it, such as the ground or a wall, while other things bump into it and rest on it.",
+  "definition": "Body that never moves in simulation, behaving as infinitely massive; other bodies collide with it.",
+  "phrases": [
+    "make the floor solid but never let anything push it",
+    "what type should walls have in a physics engine",
+    "crates land on the ground but the ground must not fall",
+    "my castle walls eat physics time although they never go anywhere",
+    "pipes and bricks in super mario, you run into them and they stay put",
+    "i throw everything at the mountain and it does not budge one bit",
+    "immovable scenery type in physics",
+    "like a table bolted down in a prison, people knock into it and it stays"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Box2D documentation: Simulation",
+      "url": "https://box2d.org/documentation/md_simulation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Godot Docs: Physics introduction",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/physics/physics_introduction.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Unit test",
+  "aka": ["unit testing"],
+  "meaning": "A small, quick check of one little piece of code on its own, such as a single function, apart from the rest of the program.",
+  "definition": "Fast automated test of a small unit of behavior in isolation.",
+  "phrases": [
+    "check that one function gives the right result for some inputs",
+    "want quick checks for each little piece of my code",
+    "the small checks that run in milliseconds each time I save",
+    "i changed the tax function, does it still add up right, want quick answer",
+    "calculator example in the junit guide, does add give 2 for 1 and 1",
+    "i call the function with 3 and 4 and say it must give 7",
+    "test single function alone fast",
+    "try one spark plug of the program on the bench, not the whole engine"
+  ],
+  "examples": [
+    {
+      "work": "JUnit",
+      "kind": "software",
+      "year": null,
+      "how": "Runs such tests for Java code"
+    },
+    {
+      "work": "pytest",
+      "kind": "software",
+      "year": null,
+      "how": "Runs such tests for Python code"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unit testing",
+      "url": "https://en.wikipedia.org/wiki/Unit_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unit Test - Martin Fowler",
+      "url": "https://martinfowler.com/bliki/UnitTest.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "term": "Dynamic difficulty adjustment",
+  "aka": ["DDA", "adaptive difficulty", "dynamic difficulty"],
+  "meaning": "The game secretly watches how well you are doing and becomes gentler when you struggle or tougher when you breeze through, without asking.",
+  "definition": "Automatic change to a game's difficulty during play, based on player performance.",
+  "phrases": [
+    "does the game go easier on me after I die a lot",
+    "make a game adapt by itself to good and bad players",
+    "Resident Evil 4 seems to send fewer enemies after I fail",
+    "bad players leave and good ones get bored, and nobody wants to choose a setting",
+    "left 4 dead holds back the zombies when our group is in bad shape",
+    "after my fifth defeat there was suddenly more ammo lying around, was that on purpose",
+    "game secretly adjusts to my performance",
+    "my dad secretly plays worse at table tennis when i'm losing, can a computer do that"
+  ],
+  "examples": [
+    {
+      "work": "Resident Evil 4",
+      "kind": "game",
+      "year": 2005,
+      "how": "Enemies become easier or tougher depending on the player's performance."
+    },
+    {
+      "work": "Left 4 Dead",
+      "kind": "game",
+      "year": 2008,
+      "how": "The AI Director sends zombies and supplies according to how the team copes."
+    },
+    {
+      "work": "Crash Bandicoot 2: Cortex Strikes Back",
+      "kind": "game",
+      "year": 1997,
+      "how": "Players who die repeatedly receive help, such as extra protection."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dynamic game difficulty balancing",
+      "url": "https://en.wikipedia.org/wiki/Dynamic_game_difficulty_balancing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Flow in Games - Jenova Chen",
+      "url": "https://www.jenovachen.com/flowingames/Flow_in_games_final.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

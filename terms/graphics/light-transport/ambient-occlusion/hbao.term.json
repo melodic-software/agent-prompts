@@ -1,0 +1,31 @@
+{
+  "term": "HBAO",
+  "aka": ["Horizon-based ambient occlusion"],
+  "meaning": "A game darkens corners and creases by looking outward from each dot of the picture and measuring how high the surroundings rise, like hills hiding the sky.",
+  "definition": "Screen-space ambient occlusion that estimates occlusion from horizon angles found in the depth buffer.",
+  "phrases": [
+    "soft dark shading in corners that checks how high nearby things rise",
+    "better corner shading than the basic option without ray tracing",
+    "four-letter corner shading option in Battlefield 3 graphics settings",
+    "plain corner darkening looks dirty and flat, need a nicer one that still runs fast",
+    "the better of the two corner darkening choices in the witcher 3 options",
+    "when i switch it on, wall edges get deeper smoky shade and i lose some frames",
+    "nvidia crease shading skyline angle",
+    "like standing in a valley where tall hills hide most of the sky, but for pixels"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Physically Based Rendering in Filament",
+      "url": "https://google.github.io/filament/Filament.md.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Horizon-based ambient occlusion",
+      "url": "https://en.wikipedia.org/wiki/Horizon-based_ambient_occlusion",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

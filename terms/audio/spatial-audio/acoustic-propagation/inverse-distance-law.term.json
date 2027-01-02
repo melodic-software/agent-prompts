@@ -1,0 +1,31 @@
+{
+  "term": "Inverse distance law",
+  "aka": ["1/r law"],
+  "meaning": "Each time you double how far you stand from something noisy in the open, its sound pressure halves, a drop of about six decibels.",
+  "definition": "Acoustic law that sound pressure from a point source in free field is inversely proportional to distance.",
+  "phrases": [
+    "speaker gets six decibels quieter when I double how far away I stand",
+    "formula for how loud something should be at twice the distance",
+    "sound in my game should fade with distance like it does outdoors",
+    "how much quieter is the concert if the neighbors live twice as far off",
+    "physics lesson on the sports field, meter at 5 and 10 meters, minus six each time",
+    "i step from one meter to two and the meter shows six less",
+    "double distance minus six decibels",
+    "if i stand two times as far from the barking dog, is it two times less"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Inverse-square law",
+      "url": "https://en.wikipedia.org/wiki/Inverse-square_law",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "I - Sound and Vibration Terms and Definitions",
+      "url": "https://www.acoustic-glossary.co.uk/definitions-i.htm",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

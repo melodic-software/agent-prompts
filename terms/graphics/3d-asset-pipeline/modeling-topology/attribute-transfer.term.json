@@ -1,0 +1,31 @@
+{
+  "term": "Attribute transfer",
+  "aka": ["transfer attributes", "data transfer"],
+  "meaning": "Copying paint, shading or other stored surface information from one 3D model to another by matching nearby spots, even if the two are built from different points.",
+  "definition": "Mesh operation copying attributes, such as colors, normals or UV coordinates, between models by spatial proximity.",
+  "phrases": [
+    "my rebuilt model lost the painted colors of the old one",
+    "copy skin weights from the body to a new jacket",
+    "two 3D models of one shape, only one has the colors",
+    "i painted the heavy model for days and the new clean one is blank",
+    "blender modifier that takes paint from one object and puts it on another",
+    "two heads in the same place, one is painted, i want the other painted too",
+    "copy vertex colors between models",
+    "iron-on print, but from one 3d body to another that stands inside it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Attribute Transfer geometry node",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/attribtransfer.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data Transfer Modifier",
+      "url": "https://docs.blender.org/manual/en/latest/modeling/modifiers/modify/data_transfer.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

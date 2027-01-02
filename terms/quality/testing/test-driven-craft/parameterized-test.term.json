@@ -1,0 +1,50 @@
+{
+  "term": "Parameterized test",
+  "aka": ["parameterized testing"],
+  "meaning": "Write a check once and let it run again and again with different inputs and expected results, each counted as its own pass or fail.",
+  "definition": "Test method run repeatedly with different sets of arguments and expected results.",
+  "phrases": [
+    "ten copies of the same check, only the numbers differ",
+    "run one check with many inputs and see which input failed",
+    "check leap years for twenty dates without writing twenty functions",
+    "same test for five currencies with a separate red or green for each",
+    "junit 5 with valuesource above the method, it runs once for each number",
+    "i wrote one test but the results show it twelve times with different values",
+    "same test multiple inputs separate results",
+    "one recipe, twelve fillings, can each pie get its own mark from the test"
+  ],
+  "examples": [
+    {
+      "work": "JUnit",
+      "kind": "software",
+      "year": null,
+      "how": "Runs a test method once for each supplied set of arguments."
+    },
+    {
+      "work": "pytest",
+      "kind": "software",
+      "year": null,
+      "how": "Repeats a test function for each listed set of values."
+    }
+  ],
+  "sources": [
+    {
+      "title": "JUnit 5 User Guide",
+      "url": "https://docs.junit.org/5.10.0/user-guide/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GoogleTest: Advanced Topics",
+      "url": "https://google.github.io/googletest/advanced.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unit test",
+      "url": "https://en.wikipedia.org/wiki/Unit_test",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

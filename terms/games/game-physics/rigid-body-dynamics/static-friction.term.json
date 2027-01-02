@@ -1,0 +1,31 @@
+{
+  "term": "Static friction",
+  "aka": [],
+  "meaning": "The grip that keeps a resting object in place until the push is strong enough; only then does it suddenly start to slide.",
+  "definition": "Friction that holds touching surfaces at rest, matching the applied force up to a limit.",
+  "phrases": [
+    "heavy box does not budge at first, then suddenly slides",
+    "crate should stay put on a ramp until it gets too steep",
+    "why is it harder to start pushing a sofa than to keep it moving",
+    "my parked car creeps downhill, it should hold until something shoves hard",
+    "jenga, the block will not come and then it gives with a jerk",
+    "i push the wardrobe, nothing, i push harder, jerk, it goes",
+    "grip before sliding begins",
+    "climber: my shoe holds on the rock until one moment it does not"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "PhysX: Rigid Body Dynamics",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.4.1/docs/RigidBodyDynamics.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Static friction",
+      "url": "https://en.wikipedia.org/wiki/Static_friction",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

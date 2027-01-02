@@ -1,0 +1,43 @@
+{
+  "term": "Component tree",
+  "aka": [],
+  "meaning": "The family tree of the building blocks of a screen: which piece sits inside which, and what gets handed down.",
+  "definition": "Hierarchy of a user interface's components, in which each parent renders and passes data to its children.",
+  "phrases": [
+    "which part of my screen is inside which part",
+    "the nested list of elements in React developer tools",
+    "data has to travel down through many layers of pieces",
+    "parent and child blocks in a web app, what is that called",
+    "diagram of how my interface pieces are stacked inside each other",
+    "one part updates and everything under it updates too",
+    "beginner confused about the family structure of app parts",
+    "how to draw the structure of my page's building blocks"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "React: Context",
+      "url": "https://legacy.reactjs.org/docs/context.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cache Components, Next.js",
+      "url": "https://nextjs.org/docs/app/getting-started/cache-components",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Building Design System–Friendly Components",
+      "url": "https://www.telerik.com/blogs/building-design-system-friendly-components",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Documentation for automated readers",
+      "url": "https://grafana.com/docs/grafana-cloud/observe-and-act/monitor-applications/frontend-observability/instrument/faro-react/error-boundary/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

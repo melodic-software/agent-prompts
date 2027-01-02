@@ -1,0 +1,35 @@
+{
+  "term": "Selective prediction",
+  "aka": [
+    "selective classification",
+    "classification with a reject option",
+    "prediction with a reject option"
+  ],
+  "meaning": "A model answers only the cases it is sure enough about and skips the rest, trading fewer answered cases for fewer mistakes.",
+  "definition": "Prediction with a reject option: abstaining on uncertain cases to lower error on those answered.",
+  "phrases": [
+    "let the model skip cases it isn't sure about",
+    "fewer answers but almost no mistakes, how do I set that up",
+    "mail sorting machine puts unreadable addresses aside for a person",
+    "a mistake costs us dearly, no answer is cheap, so let it pass on shaky ones",
+    "ibm's watson on jeopardy only buzzed when it was certain enough",
+    "it labeled 80 of 100 pictures and left the other 20 blank",
+    "answer only safe cases, skip others",
+    "exam with minus points, i only fill in what i really know"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Selective Classification for Deep Neural Networks",
+      "url": "https://arxiv.org/abs/1705.08500",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Extrinsic Hallucinations in LLMs",
+      "url": "https://lilianweng.github.io/posts/2024-07-07-hallucination/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

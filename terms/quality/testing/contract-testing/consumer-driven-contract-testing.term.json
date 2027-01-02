@@ -1,0 +1,31 @@
+{
+  "term": "Consumer-driven contract testing",
+  "aka": ["CDCT", "CDC testing"],
+  "meaning": "The team that uses another team's service writes down exactly which requests it sends and which replies it needs; the other team checks every new version against that.",
+  "definition": "Contract testing in which consumers define the contracts that providers must verify against.",
+  "phrases": [
+    "other team changed their service and our app broke without warning",
+    "know before release whether my API change breaks someone who calls it",
+    "test two services together without starting them both",
+    "the payment team renamed a field and our checkout died that night",
+    "pact tells me which apps still depend on a field before i delete it",
+    "we write down 'i ask this, you answer that' and they must keep it",
+    "api expectations written by callers",
+    "my restaurant tells the farm exactly which tomatoes, and they check every box against that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Pact documentation",
+      "url": "https://docs.pact.io/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Consumer-Driven Contract Testing",
+      "url": "https://microsoft.github.io/code-with-engineering-playbook/automated-testing/cdc-testing/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

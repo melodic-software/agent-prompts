@@ -1,0 +1,37 @@
+{
+  "term": "Mie scattering",
+  "aka": [],
+  "meaning": "The whitish glare around the sun on a hazy day, and the white of mist: droplets and dust about as small as light waves bounce all colors, mostly forward.",
+  "definition": "Scattering by particles comparable to or larger than the wavelength: mostly forward and nearly wavelength-independent.",
+  "phrases": [
+    "white glare around the sun when the air is hazy",
+    "why are mist and haze white although the sky is blue",
+    "sky simulation needs dusty air with a bright ring near the sun",
+    "my sky is too clean, i want a milky shine near the sun on muggy days",
+    "why is the sky milky instead of blue over beijing on smog days",
+    "i hold my thumb over the sun and the air next to it is still blinding",
+    "haze droplets white forward glare",
+    "why is the steam over my soup pot white when the sky is blue"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Mie scattering",
+      "url": "https://en.wikipedia.org/wiki/Mie_scattering",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems 2, Chapter 16: Accurate Atmospheric Scattering",
+      "url": "https://developer.nvidia.com/gpugems/gpugems2/part-ii-shading-lighting-and-shadows/chapter-16-accurate-atmospheric-scattering",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Scalable and Production Ready Sky and Atmosphere Rendering Technique",
+      "url": "https://sebh.github.io/publications/egsr2020.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

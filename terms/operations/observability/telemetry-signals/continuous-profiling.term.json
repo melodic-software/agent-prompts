@@ -1,0 +1,31 @@
+{
+  "term": "Continuous profiling",
+  "aka": ["always-on profiling"],
+  "meaning": "All the time, even on the live system, lightly noting which parts of the program use processor time and memory, so you can look back later.",
+  "definition": "Low-overhead sampling profiler running constantly in production, storing profiles for later comparison.",
+  "phrases": [
+    "which function was eating the processor last night in production",
+    "see over weeks which code uses the most memory on live servers",
+    "slow only with real customers, never on my own computer",
+    "processor use went up after last week's deploy, i want to compare the code before and after",
+    "google-wide something, sampling every data center machine all day to see which functions cost most",
+    "wide colored bars stacked like flames, and i can pick any day from last month",
+    "always-on function cpu memory sampling production",
+    "like a fitness watch worn day and night that shows which muscle burns the energy"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Cloud Profiler overview (Google Cloud)",
+      "url": "https://cloud.google.com/profiler/docs/about-profiler",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is continuous profiling? | Grafana Pyroscope documentation",
+      "url": "https://grafana.com/docs/pyroscope/latest/introduction/continuous-profiling/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

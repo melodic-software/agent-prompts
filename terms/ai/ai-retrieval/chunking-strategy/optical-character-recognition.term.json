@@ -1,0 +1,50 @@
+{
+  "term": "Optical character recognition",
+  "aka": ["OCR"],
+  "meaning": "Turn a photo or scan of a page into real text that you can search, copy and edit.",
+  "definition": "Conversion of text in images into machine-readable characters.",
+  "phrases": [
+    "copy the words out of a photo of a letter",
+    "my scanned PDF cannot be searched, I want to find words",
+    "phone camera reads a street sign so it can be translated",
+    "must type off forty pages of paper contracts, can the computer do that",
+    "google lens takes the words from a restaurant menu, how does that work",
+    "took a snapshot of a recipe and can now paste the ingredients into a message",
+    "picture to editable words",
+    "machine that reads grandpa's typewriter letters and puts them into word"
+  ],
+  "examples": [
+    {
+      "work": "Google Books",
+      "kind": "website",
+      "year": null,
+      "how": "Makes the text of scanned books searchable."
+    },
+    {
+      "work": "Google Translate",
+      "kind": "software",
+      "year": null,
+      "how": "Reads text through the phone camera before translating it."
+    },
+    {
+      "work": "Tesseract",
+      "kind": "software",
+      "year": null,
+      "how": "A widely used open source engine for reading text in images."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Making Content Usable for People with Cognitive and Learning Disabilities",
+      "url": "https://www.w3.org/TR/coga-usable/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Optical character recognition",
+      "url": "https://en.wikipedia.org/wiki/Optical_character_recognition",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

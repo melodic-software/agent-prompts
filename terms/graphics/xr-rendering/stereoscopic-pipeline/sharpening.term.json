@@ -1,0 +1,44 @@
+{
+  "term": "Sharpening",
+  "aka": ["image sharpening"],
+  "meaning": "Make a soft picture look crisper by strengthening the difference between light and dark along its edges; too much gives pale outlines and rough grain.",
+  "definition": "Filter that boosts local contrast at edges, raising acutance without adding real detail.",
+  "phrases": [
+    "photo looks a bit soft, make the edges crisper",
+    "pale outlines around everything after I made the picture crisper",
+    "game looks blurry since I turned on edge smoothing",
+    "scanned family pictures are a little mushy, i want to see single hairs",
+    "old tv with the crispness turned up, every newsreader had a white line around him",
+    "i pushed the slider, now leaves look scratchy and everyone has a thin light rim",
+    "fix slightly soft photo edges",
+    "bird photo where the feathers melt together, i want each one to stand out"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Lightroom",
+      "kind": "software",
+      "year": null,
+      "how": "Its Detail panel has sliders for it."
+    },
+    {
+      "work": "Adobe Photoshop",
+      "kind": "software",
+      "year": null,
+      "how": "Offers several filters for it, including Unsharp Mask."
+    }
+  ],
+  "sources": [
+    {
+      "title": "AMD FidelityFX Contrast Adaptive Sharpening",
+      "url": "https://gpuopen.com/fidelityfx-cas/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Image editing",
+      "url": "https://en.wikipedia.org/wiki/Image_editing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Causal consistency",
+  "aka": [],
+  "meaning": "Everyone sees an answer only after the question it replies to, whichever copy they read, while unrelated changes may show up in different orders for different people.",
+  "definition": "Consistency model in which causally related writes are seen in order; concurrent writes may be seen differently.",
+  "phrases": [
+    "friend sees the reply but not the comment it answers",
+    "nobody should see an effect before its cause in replicated data",
+    "comment threads appear out of order when reading from another region",
+    "she removed her boss from the list, then posted, and the boss still saw the post",
+    "a mongodb session promises that i see a write only after what it was based on",
+    "i see 'yes, me too!' but the question above it is missing",
+    "reply never visible before question",
+    "gossip may reach us in any order, but nobody hears the punchline before the joke"
+  ],
+  "examples": [
+    {
+      "work": "MongoDB",
+      "kind": "software",
+      "year": null,
+      "how": "Offers causally consistent client sessions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Causal consistency",
+      "url": "https://en.wikipedia.org/wiki/Causal_consistency",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CAP and PACELC: Thinking More Clearly About Consistency - Marc's Blog",
+      "url": "https://brooker.co.za/blog/2014/07/16/pacelc.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

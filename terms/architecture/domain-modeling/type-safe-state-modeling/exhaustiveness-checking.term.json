@@ -1,0 +1,31 @@
+{
+  "term": "Exhaustiveness checking",
+  "aka": ["Exhaustive matching", "Exhaustive checking", "Exhaustiveness check"],
+  "meaning": "After I add a new possible case, the compiler points to every place in the code that does not deal with it yet.",
+  "definition": "Static check that pattern matching covers every case of a type, reporting missing ones.",
+  "phrases": [
+    "added a new status and want errors wherever I forgot to cover it",
+    "compiler should complain when my switch misses a case",
+    "Rust says my match has patterns that are not covered",
+    "we added a refund state last week and three screens silently ignored it",
+    "elm refuses to build until my case covers every message",
+    "i deleted one line of my match and the compiler listed exactly what is missing",
+    "warn about forgotten enum cases",
+    "the bus must not leave before every child has a seat, but for code branches"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Narrowing - TypeScript documentation",
+      "url": "https://www.typescriptlang.org/docs/handbook/2/narrowing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Algebraic data type",
+      "url": "https://en.wikipedia.org/wiki/Algebraic_data_type",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "term": "Secondary emission",
+  "aka": [],
+  "meaning": "While big chunks fall and collide, each one continuously gives off new dust, sparks or spray, most where it moves fast or hits something.",
+  "definition": "Emission of new particles, such as dust or spray, driven by an already simulated effect's motion.",
+  "phrases": [
+    "falling chunks should leave trails of dust behind them",
+    "make sparks fly off exactly where the metal hits the ground",
+    "boat cuts through the waves but throws up no spray",
+    "only the fast rocks should smoke, and the ones lying still should stop",
+    "transformers skidding along the road, grit and sparks spurt wherever they scrape",
+    "every piece of my broken wall drags its own little puff behind it",
+    "debris shedding dust while falling",
+    "when i drop floury dough, flour flies off where it lands, can a computer do that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "MPM Solver",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/mpmsolver.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

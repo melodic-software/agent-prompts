@@ -1,0 +1,49 @@
+{
+  "term": "Vertex normal",
+  "aka": [],
+  "meaning": "An arrow stored at each corner of a model saying which way the surface faces, deciding whether it looks smooth or faceted.",
+  "definition": "Surface direction stored at a mesh vertex and interpolated across faces for shading.",
+  "phrases": [
+    "smooth looking shading on a low detail model",
+    "little arrows sticking out of each corner of the mesh",
+    "model looks faceted or has dark smudges when lit",
+    "import lost the smoothing and everything looks flat sided",
+    "direction per corner used for lighting",
+    "edit how light rounds over an edge without adding geometry",
+    "black patches on surfaces after export",
+    "auto smooth setting changes what data"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Mathematical Topics",
+      "url": "https://gamemath.com/book/graphics.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Smoothing group",
+      "url": "https://en.wikipedia.org/wiki/Smoothing_group",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Introduction to Shading, Scratchapixel",
+      "url": "https://www.scratchapixel.com/lessons/3d-basic-rendering/introduction-to-shading/shading-normals.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Marmoset: Toolbag Baking Tutorial",
+      "url": "https://marmoset.co/posts/toolbag-baking-tutorial/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Intro to the Shader Pipeline | Cyanilux Shader Tutorials",
+      "url": "https://www.cyanilux.com/tutorials/intro-to-the-shader-pipeline",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

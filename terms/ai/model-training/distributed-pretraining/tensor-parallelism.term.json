@@ -1,0 +1,49 @@
+{
+  "term": "Tensor parallelism",
+  "aka": ["TP"],
+  "meaning": "One layer of a model is too big or slow for one chip, so several chips each calculate part of that same layer simultaneously and join their results.",
+  "definition": "Model parallelism that splits weight matrices within layers across devices, which compute concurrently.",
+  "phrases": [
+    "a single layer of my model does not fit on one graphics card",
+    "split each matrix multiplication over four cards in one server",
+    "my language model server asks over how many cards to divide layers",
+    "one gpu is too slow per word, let two share every single calculation",
+    "how megatron-lm cuts its matrices into columns and rows for several gpus",
+    "all four cards work on the same layer at once, then they swap results",
+    "split weight matrix columns across gpus",
+    "four people fold one big bedsheet together instead of passing it along"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary - Hugging Face Transformers",
+      "url": "https://huggingface.co/docs/transformers/glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "vLLM: Expert Parallel Deployment",
+      "url": "https://docs.vllm.ai/en/latest/serving/expert_parallel_deployment.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mastering LLM Techniques: Inference Optimization (NVIDIA)",
+      "url": "https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LLM inference performance engineering: best practices, Databricks",
+      "url": "https://www.databricks.com/blog/llm-inference-performance-engineering-best-practices",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SGLang v0.4 with cache-aware load balancer (LMSYS)",
+      "url": "https://lmsys.org/blog/2024-12-04-sglang-v0-4/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

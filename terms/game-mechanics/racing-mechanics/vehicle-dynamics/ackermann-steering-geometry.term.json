@@ -1,0 +1,37 @@
+{
+  "term": "Ackermann steering geometry",
+  "aka": ["Ackermann steering", "Ackermann"],
+  "meaning": "In a turn, the inside front wheel points more sharply than the outside one, because it follows a tighter circle, so neither tire gets dragged sideways.",
+  "definition": "Steering geometry turning the inner front wheel more sharply, so all wheels share a turning center.",
+  "phrases": [
+    "front wheels point at different angles when the steering is turned",
+    "stop the front tires scrubbing in tight slow turns",
+    "how to angle each front wheel when coding a car",
+    "my rc car's front tires rub and squeal in tight bends, are they set up wrong",
+    "lego technic car, how do i build it so the inner wheel turns more",
+    "steering fully left, i got out, and one front tire pointed further in than the other",
+    "inner front wheel turns more",
+    "cart builder wonders why both front wheels need their own angle in the bend"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RBD Car Rig",
+      "url": "https://www.sidefx.com/docs/houdini/destruction/carrig.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Migrating From PhysX SDK 4.0 to 5.1 — physx 5.4.1 documentation",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.4.1/docs/MigrationTo51.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ackermann steering geometry",
+      "url": "https://en.wikipedia.org/wiki/Ackermann_steering_geometry",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

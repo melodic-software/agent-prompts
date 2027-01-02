@@ -1,0 +1,43 @@
+{
+  "term": "Build file",
+  "aka": [],
+  "meaning": "The text file listing what to make from your code, using which files and in what order.",
+  "definition": "File declaring a project’s build targets, their sources, dependencies and build rules.",
+  "phrases": [
+    "file that says how to compile my project",
+    "Makefile or gradle thing, what is the general name",
+    "where are the instructions for turning source into a program",
+    "add a new source file so it gets compiled",
+    "configuration listing what to build and what it needs",
+    "the recipe file at the root of a repo",
+    "CMake lists file, what kind of file is it",
+    "written instructions a compiler tool reads"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Ninja build system",
+      "url": "https://ninja-build.org/manual.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bazel: Dependencies",
+      "url": "https://bazel.build/concepts/dependencies",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Checker Framework Manual",
+      "url": "https://checkerframework.org/manual/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Visibility",
+      "url": "https://bazel.google.cn/concepts/visibility?hl=en",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Matrix coefficients",
+  "aka": ["Color matrix"],
+  "meaning": "A small label in a video file naming the formula that turns stored brightness and color-difference values back into red, green and blue. The wrong one makes hues slightly off.",
+  "definition": "Coefficients, signaled by code point, for converting between RGB and luma–chroma values.",
+  "phrases": [
+    "Reds and greens shift slightly after I convert my video",
+    "Tell the player which formula turns brightness and color difference into RGB",
+    "HD clip upscaled from an old DVD shows slightly wrong skin tones",
+    "greens come out a bit too yellow after ffmpeg, probably a wrong tag in the file",
+    "bt.601 or bt.709, what is that setting that changes my greens",
+    "same clip looks fine in one player and slightly orange in the other",
+    "yuv to rgb formula tag",
+    "the file says which recipe to use for mixing the colors back, and it lies"
+  ],
+  "examples": [
+    {
+      "work": "ITU-T H.273",
+      "kind": "standard",
+      "year": 2016,
+      "how": "Defines numbered codes for these formulas, shared by many video formats."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "W3C: Portable Network Graphics (PNG) Specification",
+      "url": "https://www.w3.org/TR/png-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "YCbCr",
+      "url": "https://en.wikipedia.org/wiki/YCbCr",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

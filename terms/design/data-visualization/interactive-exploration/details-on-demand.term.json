@@ -1,0 +1,37 @@
+{
+  "term": "Details on demand",
+  "aka": [],
+  "meaning": "The screen stays simple, and you get the full information about one item only when you click it or ask for it.",
+  "definition": "Interaction principle of revealing an item's full data only when the user requests it.",
+  "phrases": [
+    "hide the extra information until someone clicks on an item",
+    "too much text on my map, show more only when asked",
+    "tap a pin on an online map to see opening hours",
+    "my page is overloaded, readers should only get the small print if they want it",
+    "hovering over a sword in Diablo pops up all its stats",
+    "i put my mouse on a dot and a little box with more facts appears",
+    "extra facts only after clicking",
+    "a waiter explains the dish only if you want to know, same for a screen"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Eyes Have It (Shneiderman, 1996)",
+      "url": "https://www.cs.umd.edu/~ben/papers/Shneiderman1996eyes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rich Screen Reader Experiences for Accessible Data Visualization - MIT Visualization Group",
+      "url": "https://vis.csail.mit.edu/pubs/rich-screen-reader-vis-experiences/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dashboard Design Patterns",
+      "url": "https://dashboarddesignpatterns.github.io/patterns.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "KDF",
+  "aka": ["Key derivation function"],
+  "meaning": "A function that turns one secret, such as a password or a shared number, into one or more proper keys of the right length.",
+  "definition": "Function deriving one or more cryptographic keys from secret input keying material.",
+  "phrases": [
+    "turn a password into a key that can encrypt my files",
+    "need several keys but only have one secret",
+    "disk encryption program takes seconds to turn my passphrase into a key",
+    "user types a short phrase but my cipher insists on exactly 32 bytes",
+    "veracrypt asks for a pim and then thinks for a while before opening, what is it doing",
+    "i put in a word and some settings and out comes a long key",
+    "password to encryption key function",
+    "a machine that presses any lump of metal into a key of the right shape"
+  ],
+  "examples": [
+    {
+      "work": "VeraCrypt",
+      "kind": "software",
+      "year": null,
+      "how": "Turns the typed password into the key that opens the volume."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 8446: TLS Protocol Version 1.3",
+      "url": "https://www.rfc-editor.org/rfc/rfc8446.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "NIST SP 800-108 Rev. 1: Recommendation for Key Derivation Using Pseudorandom Functions",
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-108r1-upd1.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Key derivation function",
+      "url": "https://en.wikipedia.org/wiki/Key_derivation_function",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

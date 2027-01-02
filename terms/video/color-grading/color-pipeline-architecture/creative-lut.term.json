@@ -1,0 +1,37 @@
+{
+  "term": "Creative LUT",
+  "aka": ["look LUT"],
+  "meaning": "A ready-made file that gives already corrected video a particular style in one click, such as faded film or warm sunset, instead of converting it correctly.",
+  "definition": "LUT applying a stylistic look to footage already in its expected color space.",
+  "phrases": [
+    "downloadable file that makes my video look like a movie",
+    "one click color style to put on footage I already corrected",
+    "video creators sell packs of color styles, what are those files",
+    "no time to learn color work, is there a style i can just drop on my clip",
+    "premiere's list of ready looks with kodak and fuji in the names",
+    "i loaded a .cube file and my video turned warm and faded",
+    "one click film style file",
+    "cake is baked and smooth, i just need a ready-made glaze for my video"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Boris FX Post-Production Blog",
+      "url": "https://borisfx.com/blog/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Camera Color Profile | RAW vs Log vs LUTs and Looks | FilmDaft",
+      "url": "https://filmdaft.com/guide-look-log-lut-white-balance-picture-profile-raw/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Color Grading vs. Color Correction Process for Video",
+      "url": "https://www.studiobinder.com/blog/color-grading-vs-color-correction-process/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

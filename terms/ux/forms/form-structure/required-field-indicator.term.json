@@ -1,0 +1,31 @@
+{
+  "term": "Required field indicator",
+  "aka": ["Required field marker", "Required indicator", "Mandatory field indicator"],
+  "meaning": "The little red star, or a word in brackets, next to a box's name that tells me I must not leave it empty.",
+  "definition": "Field label marker, such as an asterisk or \"required\", denoting mandatory input.",
+  "phrases": [
+    "what does the red star next to a box mean",
+    "show people which boxes they must fill in",
+    "sign-up page has little stars beside some of the names",
+    "half our customers skip the phone number, mark that it's a must",
+    "google forms puts a small red star behind questions i can't skip",
+    "some names have a tiny red snowflake after them",
+    "star next to must-fill boxes",
+    "what does the * mean on the school registration sheet online"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Marking Required Fields in Forms (Nielsen Norman Group)",
+      "url": "https://www.nngroup.com/articles/required-fields/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Quick Declare | PagerDuty Docs",
+      "url": "https://docs.pagerduty.com/incident-management/incidents/quick-declare",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

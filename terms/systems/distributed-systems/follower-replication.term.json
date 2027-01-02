@@ -1,0 +1,43 @@
+{
+  "term": "Follower (replication)",
+  "aka": ["secondary", "standby", "follower"],
+  "meaning": "A backup copy of a database server that only receives changes from the main one, may answer reads, and can take over.",
+  "definition": "Replica that applies the leader’s changes and accepts no client writes itself.",
+  "phrases": [
+    "the extra database servers that only copy the main one",
+    "I want read-only copies to take load off my database",
+    "why can I not write to the second database server",
+    "backup server that takes over when the main one dies",
+    "the copycat node in a Raft cluster",
+    "postgres hot copy that only listens to the main",
+    "server shows old data because it is still catching up",
+    "the slave database, what do people call it now"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "PostgreSQL documentation: Log-Shipping Standby Servers",
+      "url": "https://www.postgresql.org/docs/current/warm-standby.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "In Search of an Understandable Consensus Algorithm (Extended Version)",
+      "url": "https://raft.github.io/raft.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Raft (algorithm)",
+      "url": "https://en.wikipedia.org/wiki/Raft_(algorithm)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

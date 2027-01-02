@@ -1,0 +1,31 @@
+{
+  "term": "CUPED",
+  "aka": ["controlled-experiment using pre-experiment data"],
+  "meaning": "Use what each user was already doing before the test started to cancel out the differences between them, so the test gives a clear answer with fewer people.",
+  "definition": "Variance reduction method that adjusts each user's metric using a pre-experiment covariate.",
+  "phrases": [
+    "Can last month's user behavior make our experiment finish sooner?",
+    "Heavy and light users differ so much that our test shows nothing",
+    "Adjust test results with data from before the test began",
+    "our tests need six weeks because people differ so much, can old data help",
+    "microsoft's bing team trick to get the same answer with half the visitors",
+    "i take away what each person did last month, then look at what's left",
+    "earlier behavior, less noise, faster answer",
+    "running coach: i judge kids against their earlier times, not by the stopwatch alone"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "A/B testing",
+      "url": "https://en.wikipedia.org/wiki/A/B_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Improving the Sensitivity of Online Controlled Experiments by Utilizing Pre-Experiment Data",
+      "url": "https://www.exp-platform.com/Documents/2013-02-CUPED-ImprovingSensitivityOfControlledExperiments.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

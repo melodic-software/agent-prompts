@@ -1,0 +1,37 @@
+{
+  "term": "Ray marching",
+  "aka": [],
+  "meaning": "Clouds, fog or formula-made shapes are drawn by moving forward along each line of sight in small steps and checking at every step what is there.",
+  "definition": "Ray traversal in discrete steps, sampling a function to find surfaces or integrate volumes.",
+  "phrases": [
+    "draw fluffy clouds you can fly through instead of flat pictures",
+    "whole 3D world from one math formula, no triangles, seen on Shadertoy",
+    "fog shows visible stripes because too few points are checked along the view",
+    "i want real thick fog with light shafts, not a flat gray sheet over everything",
+    "horizon zero dawn clouds look thick, made by walking through the sky step by step",
+    "my loop goes a little forward, looks if there is smoke, adds some, goes on",
+    "fixed steps through fog volume",
+    "poking a stick into the snow every few centimeters to find out how dense it is"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Ray marching",
+      "url": "https://en.wikipedia.org/wiki/Ray_marching",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "2D Global Illumination in Godot",
+      "url": "https://samuelbigos.github.io/posts/2dgi1-2d-global-illumination-in-godot.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Free blue noise textures",
+      "url": "https://momentsingraphics.de/BlueNoise.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "term": "Alchemy system",
+  "aka": ["alchemy", "potion brewing", "potion crafting"],
+  "meaning": "You gather herbs, taste or mix them to find out what they do, and brew drinks that heal, strengthen or poison.",
+  "definition": "Crafting system that combines ingredients with distinct properties into potions, poisons and similar mixtures.",
+  "phrases": [
+    "mix herbs to find out what they do and brew drinks",
+    "let players discover recipes by experimenting with plants",
+    "Skyrim eating ingredients to learn their hidden effects",
+    "the plants in my game are just decoration, i want people to cook something with them",
+    "kingdom come deliverance, grinding herbs and boiling them by the recipe book",
+    "i picked blue flowers, put them in a pot and got a healing bottle",
+    "herbs cauldron recipes healing drinks",
+    "pharmacist looking for a game where i make remedies and poisons from weeds"
+  ],
+  "examples": [
+    {
+      "work": "The Witcher 3: Wild Hunt",
+      "kind": "game",
+      "year": 2015,
+      "how": "Geralt makes potions, oils and bombs from gathered ingredients."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Advanced Alchemy Systems",
+      "url": "https://muckraker.itch.io/myriad-myths-and-mysteries/devlog/521542/advanced-alchemy-systems",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Quinn's System Agnostic Alchemy",
+      "url": "https://quinnsilver.itch.io/alchemy",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Skyrim: Alchemy (UESP)",
+      "url": "https://en.uesp.net/wiki/Skyrim:Alchemy",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

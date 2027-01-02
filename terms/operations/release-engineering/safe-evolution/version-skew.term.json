@@ -1,0 +1,37 @@
+{
+  "term": "Version skew",
+  "aka": [],
+  "meaning": "During or after an update, parts that talk to each other are not equally new, such as an old app with a new server, and may misunderstand each other.",
+  "definition": "Condition in which interacting components of a system run different versions.",
+  "phrases": [
+    "old app on a phone fails since the server was updated",
+    "half our servers are new, half old, and they misread each other",
+    "how far apart may Kubernetes parts be when I upgrade",
+    "our app talks to the server in a way the server no longer understands",
+    "kubectl warns me that it is too far away from the server's version",
+    "for ten minutes half the machines were new, and they sent the others nonsense",
+    "old client, new server mismatch",
+    "grandpa speaks the old dialect and the kids the new one, our programs have the same trouble"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Version Skew Policy",
+      "url": "https://kubernetes.io/releases/version-skew-policy/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Skew Protection",
+      "url": "https://vercel.com/docs/skew-protection",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Software Engineering at Google: Continuous Integration",
+      "url": "https://abseil.io/resources/swe-book/html/ch23.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

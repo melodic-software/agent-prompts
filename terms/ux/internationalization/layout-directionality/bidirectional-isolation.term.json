@@ -1,0 +1,31 @@
+{
+  "term": "Bidirectional isolation",
+  "aka": ["bidi isolation"],
+  "meaning": "Fence off an inserted name in Arabic or Hebrew, so that it cannot scramble the order of the numbers and punctuation around it.",
+  "definition": "Bidirectional formatting that orders a text run independently, so that it and its surroundings do not affect each other.",
+  "phrases": [
+    "Arabic username makes the number after it jump to the wrong side",
+    "stop inserted Hebrew names from messing up the rest of the sentence",
+    "comment counts next to Arabic names show up in the wrong place",
+    "players with hebrew names swap places with their score in my ranking",
+    "hotel reviews where an arabic guest name drags the star rating to its other side",
+    "i put an arabic song title in my playlist and the track number jumps over it",
+    "keep inserted name from scrambling surroundings",
+    "give the guest his own room so he can't rearrange the neighbors' furniture"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "UAX #9: Unicode Bidirectional Algorithm",
+      "url": "https://www.unicode.org/reports/tr9/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Strings on the Web: Language and Direction Metadata (W3C)",
+      "url": "https://www.w3.org/TR/string-meta/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

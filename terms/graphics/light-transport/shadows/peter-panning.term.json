@@ -1,0 +1,31 @@
+{
+  "term": "Peter-panning",
+  "aka": [],
+  "meaning": "A game glitch in which an object's shadow starts a little away from its base, so a thing standing on the floor seems to hover.",
+  "definition": "Artifact in which shadows detach from their casters because shadow bias is too large.",
+  "phrases": [
+    "shadow is disconnected from my character's feet, so he seems to float",
+    "close the bright gap between a wall and its shadow",
+    "crates in a game look like they hover above the floor",
+    "i cured the stripes and now there is a lit gap under my walls",
+    "disney boy whose shadow came loose and had to be sewn back on, but as a glitch",
+    "the table legs do not touch their shadows, it looks like the table hangs in the air",
+    "shadow detached from feet glitch",
+    "he is not jumping but his shadow thinks he is"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Common Techniques to Improve Shadow Depth Maps",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/dxtecharts/common-techniques-to-improve-shadow-depth-maps",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LearnOpenGL: Shadow Mapping",
+      "url": "https://learnopengl.com/Advanced-Lighting/Shadows/Shadow-Mapping",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Peak load",
+  "aka": [],
+  "meaning": "The busiest moment that a website or game server has to get through, such as the first minutes of a big sale, when the most people use it at once.",
+  "definition": "Highest demand a system receives or is expected to receive in normal operation.",
+  "phrases": [
+    "how many people will hit our shop at the busiest minute",
+    "make sure the site copes with its most crowded hour",
+    "online game servers fell over on launch evening",
+    "how big must our server be for the five minutes when everybody pays",
+    "all of britain puts the kettle on at half time, what's that moment for a server",
+    "the tallest hump on my visitor chart, every evening at eight",
+    "most users at same time",
+    "friday at seven in a pizza place, do websites have a word for that"
+  ],
+  "examples": [
+    {
+      "work": "Pokémon GO",
+      "kind": "game",
+      "year": 2016,
+      "how": "Far more players than planned overloaded its servers at launch."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Performance testing for SharePoint Server 2013 - SharePoint Server | Microsoft Learn",
+      "url": "https://learn.microsoft.com/sharepoint/administration/performance-testing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Google SRE - SRE best practices for production environment",
+      "url": "https://sre.google/sre-book/production-environment/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

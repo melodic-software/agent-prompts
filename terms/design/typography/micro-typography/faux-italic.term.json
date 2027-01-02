@@ -1,0 +1,37 @@
+{
+  "term": "Faux italic",
+  "aka": ["synthetic italic", "fake italic", "synthesized italic"],
+  "meaning": "The computer just tilts the normal upright letters because the font has no real slanted version with its own shapes.",
+  "definition": "Italic synthesized by software skewing upright glyphs when no italic face is available.",
+  "phrases": [
+    "slanted text looks like the normal letters pushed over",
+    "slanted letters look distorted on my website",
+    "book title in a web article leans but the a keeps its upright shape",
+    "magazine names in my text should lean nicely but look knocked sideways, font only comes upright",
+    "pressed ctrl+i in word on a fancy font and it only shoved the letters over",
+    "round letters look like eggs falling over when i press the i button",
+    "fake leaning letters font lacks cursive",
+    "tower of pisa: built straight and then tipped, that's how my leaning words look"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Fonts Module Level 4 (W3C)",
+      "url": "https://www.w3.org/TR/css-fonts-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Oblique type",
+      "url": "https://en.wikipedia.org/wiki/Oblique_type",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Say No to Faux Bold",
+      "url": "https://alistapart.com/article/say-no-to-faux-bold/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

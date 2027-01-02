@@ -1,0 +1,51 @@
+{
+  "term": "Battle formation",
+  "aka": ["formation"],
+  "meaning": "The ordered shape in which a group stands or moves, such as a line, a wedge or a box, with a fixed place for each member.",
+  "definition": "Set spatial arrangement of units that determines exposure, protection and group movement.",
+  "phrases": [
+    "make my soldiers march in a line with archers behind",
+    "I want my party to walk with the knight in front",
+    "V shape and square buttons for troops in Age of Empires",
+    "my troops walk as a messy blob and the archers end up at the front",
+    "300, with the spartans standing shoulder to shoulder behind their shields",
+    "i press a button and the crowd sorts itself into neat rows",
+    "troops marching arrangement rows wedge",
+    "geese fly in a v, can my knights ride like that too"
+  ],
+  "examples": [
+    {
+      "work": "Age of Empires II",
+      "kind": "game",
+      "year": 1999,
+      "how": "Groups can march as a line, box, staggered or flanked."
+    },
+    {
+      "work": "Baldur's Gate",
+      "kind": "game",
+      "year": 1998,
+      "how": "The party walks and stands in a chosen arrangement."
+    },
+    {
+      "work": "Ogre Battle: March of the Black Queen",
+      "kind": "game",
+      "year": 1993,
+      "how": "Front or rear place changes what a character does."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Military organization",
+      "url": "https://en.wikipedia.org/wiki/Military_organization",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Implementing Coordinated Movement (Game Developer)",
+      "url": "https://www.gamedeveloper.com/programming/implementing-coordinated-movement",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

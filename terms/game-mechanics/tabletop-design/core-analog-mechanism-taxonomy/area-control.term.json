@@ -1,0 +1,57 @@
+{
+  "term": "Area control",
+  "aka": ["Area majority", "territory control", "area influence"],
+  "meaning": "Whoever has the most pieces in a region of the map owns it or gets its points, so one extra piece can change everything.",
+  "definition": "Majority mechanism awarding control or points in map regions to whoever has the most presence there.",
+  "phrases": [
+    "whoever has the most pieces in a region gets the points",
+    "I want players to fight over a map without needing battles",
+    "board game where I send little cubes into provinces to outnumber the others",
+    "people should argue over places on my map by counting pieces, not by killing",
+    "el grande, where my spanish knights must outnumber yours in each province",
+    "i have three cubes there, you have two, so the points are mine",
+    "most pieces in region scores",
+    "party strategist: whoever has the most people there wins the district, as a board game"
+  ],
+  "examples": [
+    {
+      "work": "Root",
+      "kind": "game",
+      "year": 2018,
+      "how": "Woodland factions compete to rule clearings on the map."
+    },
+    {
+      "work": "Blood Rage",
+      "kind": "game",
+      "year": 2015,
+      "how": "Viking clans compete for the provinces of a doomed world."
+    },
+    {
+      "work": "El Grande",
+      "kind": "game",
+      "year": 1995,
+      "how": "Players compete for the majority in the regions of Spain."
+    }
+  ],
+  "sources": [
+    {
+      "title": "El Grande",
+      "url": "https://en.wikipedia.org/wiki/El_Grande",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What would I want in an area control game?",
+      "url": "https://www.skeletoncodemachine.com/p/area-control-needs",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "BG Mechanics - #3 Set Collection | Board Game Designers Forum",
+      "url": "https://www.bgdf.com/blog/bg-mechanics-3-set-collection",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

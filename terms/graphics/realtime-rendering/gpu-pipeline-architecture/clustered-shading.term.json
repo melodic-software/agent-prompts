@@ -1,0 +1,31 @@
+{
+  "term": "Clustered shading",
+  "aka": ["Clustered lighting"],
+  "meaning": "Scenes with hundreds of lamps stay fast because each dot is lit only by the lamps listed for its small 3D box of the view.",
+  "definition": "Light culling that divides the view frustum into 3D clusters, each with its own light list.",
+  "phrases": [
+    "light a night city with hundreds of lamps without slowing down",
+    "many lights also on glass and smoke, without one pass per light",
+    "modern shooter with dozens of moving lights at once, how",
+    "i want a christmas market with hundreds of bulbs, also shining on glass mugs",
+    "how did just cause 3 light whole towns at night with so many lamps",
+    "each pixel adds up only the handful of lamps near it, not all five hundred",
+    "fast shading many lights view cells",
+    "every seat in the theatre only reacts to the spotlights that reach its section"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "A Primer On Efficient Rendering Algorithms & Clustered Shading",
+      "url": "https://www.aortiz.me/2018/12/21/CG.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Forward vs Deferred vs Forward+ Rendering",
+      "url": "https://www.3dgep.com/forward-plus/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

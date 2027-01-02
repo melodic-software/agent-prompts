@@ -1,0 +1,31 @@
+{
+  "term": "Recoil",
+  "aka": ["Weapon recoil", "kickback", "weapon kick"],
+  "meaning": "Every time I fire, the gun jumps upward and my aim is pushed off what I was pointing at.",
+  "definition": "Backward kick of a fired weapon; in games it displaces the view, aim or weapon model.",
+  "phrases": [
+    "gun jumps up every time I shoot",
+    "make firing a weapon push the player's aim off target",
+    "in Counter-Strike my rifle climbs when I hold the trigger",
+    "my guns feel like water pistols, they should shove the player's view a bit with each bullet",
+    "in pubg the akm throws my view up until i see only sky",
+    "i shoot and the camera hops up, hop hop hop",
+    "weapon bucks upward while shooting",
+    "physics teacher here, push something forward, get pushed back, what do shooters call it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Photon Fusion 2 | Weapons & Shooting",
+      "url": "https://doc.photonengine.com/fusion/v2/game-samples/br200/weapons",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Recoil",
+      "url": "https://en.wikipedia.org/wiki/Recoil",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

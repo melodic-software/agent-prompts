@@ -1,0 +1,40 @@
+{
+  "term": "Hardware interrupt",
+  "aka": ["Interrupt request", "IRQ"],
+  "meaning": "A device such as a keyboard or network card taps the processor on the shoulder with an electrical signal, so it pauses its work and serves the device at once.",
+  "definition": "Signal from a device that suspends the processor's current work to run an interrupt handler.",
+  "phrases": [
+    "how does the computer notice a key press while it is busy",
+    "want the processor told when data arrives instead of checking constantly",
+    "processor time shown for devices jumps during heavy network traffic",
+    "my arduino misses quick button presses while it is busy with the display",
+    "number 5 or 7 that old dos games asked for with the sound blaster",
+    "i move the mouse and the pointer follows even during a big calculation",
+    "device signal makes cpu stop and look",
+    "does the keyboard ring a bell inside the computer or does somebody keep checking",
+    "interrupt",
+    "IRQ"
+  ],
+  "examples": [
+    {
+      "work": "Linux",
+      "kind": "software",
+      "year": null,
+      "how": "The file /proc/interrupts counts these signals per processor and device."
+    }
+  ],
+  "sources": [
+    {
+      "title": "io_uring_setup(2), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man2/io_uring_setup.2.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Interrupt request",
+      "url": "https://en.wikipedia.org/wiki/Interrupt_request",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

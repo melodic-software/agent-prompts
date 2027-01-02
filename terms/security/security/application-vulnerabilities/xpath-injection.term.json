@@ -1,0 +1,31 @@
+{
+  "term": "XPath injection",
+  "aka": [],
+  "meaning": "Someone types special characters into a form, changing the search a website runs over an XML file, so that they log in or read hidden entries.",
+  "definition": "Injection attack in which user input alters an XPath query over XML data.",
+  "phrases": [
+    "login checks users in an XML file and a quote mark bypasses it",
+    "secure a lookup that searches XML documents with user text",
+    "form input changed which nodes of the XML document were found",
+    "our old site keeps its users in an xml file and the login could be tricked",
+    "webgoat lesson where mike gets to see everyone's salary from an xml file",
+    "i typed ' or '1'='1 and the page listed every node of the xml",
+    "quote mark changes xml file search",
+    "i asked for one leaf of the xml tree and a trick question gave me everything"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CWE-643",
+      "url": "https://cwe.mitre.org/data/definitions/643.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "XPATH Injection",
+      "url": "https://owasp.org/www-community/attacks/XPATH_Injection",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

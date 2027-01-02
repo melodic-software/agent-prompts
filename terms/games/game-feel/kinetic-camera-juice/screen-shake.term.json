@@ -1,0 +1,38 @@
+{
+  "term": "Screen shake",
+  "aka": ["Camera shake"],
+  "meaning": "When something explodes or hits hard, the whole picture jolts around for a moment, which makes it feel powerful but makes some people dizzy.",
+  "definition": "Brief, rapid camera jitter that emphasizes impacts, explosions and other forceful events.",
+  "phrases": [
+    "the whole picture jolts when something explodes",
+    "make explosions feel more powerful with the camera",
+    "turn off the wobbling picture in Celeste because it makes me dizzy",
+    "my cannon looks weak, everything on the monitor should tremble when it fires",
+    "on star trek the picture wobbles whenever the ship is hit",
+    "boom, and then my tv goes all wobbly for a second",
+    "view trembles during explosions",
+    "is there an earthquake in my tablet, it wiggles whenever the dragon lands"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Designing Game Feel. A Survey",
+      "url": "https://arxiv.org/pdf/2011.09201",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game feel",
+      "url": "https://en.wikipedia.org/wiki/Game_feel",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Screen Shake - Godot Recipes",
+      "url": "https://kidscancode.org/godot_recipes/3.x/2d/screen_shake/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

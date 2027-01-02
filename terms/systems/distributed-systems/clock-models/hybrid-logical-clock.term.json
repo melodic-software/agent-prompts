@@ -1,0 +1,38 @@
+{
+  "term": "Hybrid logical clock",
+  "aka": ["HLC"],
+  "meaning": "Time labels that stay close to the real time of day, yet never put a result before its cause, even when the clocks of the computers disagree slightly.",
+  "definition": "Logical clock combining physical time with a counter, preserving causality while staying close to real time.",
+  "phrases": [
+    "time labels should show real time but still respect cause and effect",
+    "the reply has an earlier time than the message it answers",
+    "distributed database without atomic clocks still puts its changes in order",
+    "sort by normal date and time but never show a reply before its question",
+    "cockroachdb stamps every change with wall time plus a little counter",
+    "the timestamp looks like a normal time, but there is a small counter behind it",
+    "wall time plus counter timestamp",
+    "a watch that never turns back and adds a, b, c when things share a minute"
+  ],
+  "examples": [
+    {
+      "work": "YugabyteDB",
+      "kind": "software",
+      "year": null,
+      "how": "Uses these clocks to order changes across nodes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Transaction Layer",
+      "url": "https://www.cockroachlabs.com/docs/stable/architecture/transaction-layer",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Logical Physical Clocks and Consistent Snapshots in Globally Distributed Databases",
+      "url": "https://cse.buffalo.edu/tech-reports/2014-04.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

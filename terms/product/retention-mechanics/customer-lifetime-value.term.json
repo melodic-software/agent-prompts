@@ -1,0 +1,43 @@
+{
+  "term": "Customer lifetime value",
+  "aka": ["CLV", "LTV", "CLTV"],
+  "meaning": "How much money one customer is likely to bring in from first purchase until they leave.",
+  "definition": "Predicted total profit or revenue from one customer over the whole relationship.",
+  "phrases": [
+    "how much is one customer worth to us over time",
+    "what can I afford to pay to get a new user",
+    "total money a subscriber gives before quitting",
+    "average spend per player across their whole stay",
+    "compare ad cost against what a customer brings",
+    "predict long term revenue per buyer",
+    "investors ask what each signup is worth eventually",
+    "value of keeping someone for years"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What Is ROAS? Formula and Why It Matters",
+      "url": "https://unity.com/glossary/roas-return-on-advertising-spend",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Lifetime Value (LTV): Maximize Revenue & Retention",
+      "url": "https://adapty.io/glossary/lifetime-value-ltv/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Understanding product analytics",
+      "url": "https://amplitude.com/en-us/guides/product-analytics",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Statsig Glossary - SaaS Product Metrics",
+      "url": "https://www.statsig.com/glossary/saas-product-metrics",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Variable font axis",
+  "aka": ["variation axis", "design axis"],
+  "meaning": "One of the sliders built into an adjustable lettering file: each controls a single quality, such as thickness, width, slant or roundness, across a set range.",
+  "definition": "Dimension of design variation in a variable font, with tag, minimum, default and maximum.",
+  "phrases": [
+    "what do you call each slider of an adjustable font",
+    "which qualities of this font can I change, and how far",
+    "the separate thickness, width and slant controls on a font testing page",
+    "i have an adjustable font file but don't know which dials it has",
+    "google's roboto flex has about a dozen dials, even for how tall the small letters are",
+    "one dial makes the letters lean, another makes them rounder, each from low to high",
+    "wght wdth slnt settings explained",
+    "like faders on a mixing desk, each fader changes one thing about the letters"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "OpenType Design-Variation Axis Tag Registry",
+      "url": "https://learn.microsoft.com/en-us/typography/opentype/spec/dvaraxisreg",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "C2PA Technical Specification",
+      "url": "https://spec.c2pa.org/specifications/specifications/2.1/specs/C2PA_Specification.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS Fonts Module Level 4 (W3C)",
+      "url": "https://www.w3.org/TR/css-fonts-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

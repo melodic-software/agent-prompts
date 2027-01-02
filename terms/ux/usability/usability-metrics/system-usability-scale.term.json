@@ -1,0 +1,37 @@
+{
+  "term": "System Usability Scale",
+  "aka": ["SUS"],
+  "meaning": "After trying a product, people agree or disagree with ten fixed statements, half of them negative, and the answers become one score from 0 to 100.",
+  "definition": "Ten-item Likert questionnaire by John Brooke yielding one score for perceived usability.",
+  "phrases": [
+    "ten statement survey that gives a product a score out of 100",
+    "compare how easy two versions feel with one standard number",
+    "questionnaire saying \"I thought the system was unnecessarily complex\"",
+    "boss wants a grade for our program that we can compare with other companies",
+    "john brooke's quick and dirty one from digital equipment, with odd and even items",
+    "ten lines, i tick from strongly disagree to strongly agree, and we got 68",
+    "ten questions hundred points average 68",
+    "survey with a nickname like the among us word for fishy, ten questions about a program"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Exploring Context-aware and LLM-driven Locomotion for Immersive Virtual Reality",
+      "url": "https://arxiv.org/html/2504.17331v2",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "System usability scale",
+      "url": "https://en.wikipedia.org/wiki/System_usability_scale",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Measuring Perceived Usability (Nielsen Norman Group)",
+      "url": "https://www.nngroup.com/articles/measuring-perceived-usability/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

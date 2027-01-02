@@ -1,0 +1,49 @@
+{
+  "term": "Touch target",
+  "aka": ["tap target"],
+  "meaning": "The invisible or visible area around a button where a finger tap still counts.",
+  "definition": "Screen area that responds to touch for a control, possibly larger than its visible shape.",
+  "phrases": [
+    "people keep missing the tiny button on phones",
+    "make the clickable area bigger than the picture",
+    "area that reacts when a finger presses",
+    "how big should buttons be for thumbs",
+    "tapping near the icon does nothing",
+    "two links too close and I hit the wrong one",
+    "the zone that registers my finger",
+    "lighthouse says elements are too small to press"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "XBOX Accessibility Guideline 107 - Microsoft Game Dev | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/107",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Understanding Success Criterion 2.5.5: Target Size (Enhanced)",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-enhanced.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Video game controls: how to plan for phone and computer",
+      "url": "https://unity.com/blog/video-game-controls-phone-or-computer",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Metrics and keylines, Material Design",
+      "url": "https://m1.material.io/layout/metrics-keylines.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How We Hold Our Gadgets",
+      "url": "https://alistapart.com/article/how-we-hold-our-gadgets/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

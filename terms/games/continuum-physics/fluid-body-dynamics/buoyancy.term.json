@@ -1,0 +1,37 @@
+{
+  "term": "Buoyancy",
+  "aka": ["buoyant force", "upthrust"],
+  "meaning": "The upward push a liquid or gas gives to anything in it, which makes wood float, balloons rise and you feel lighter in a pool.",
+  "definition": "Upward force on an immersed body, arising because fluid pressure increases with depth.",
+  "phrases": [
+    "why do I feel lighter in the swimming pool",
+    "make crates float and bob on water in my game",
+    "hot-air balloon rises although it is heavy",
+    "wooden raft in my game sinks like a brick, what do i have to add",
+    "logs and boards swim on the river in zelda tears of the kingdom",
+    "i push a ball under water and it wants up again",
+    "water pushes things upward float force",
+    "why does my fat uncle stay on top of the lake and i go down"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Fluid domain settings, Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/physics/fluid/type/domain/settings.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Buoyancy",
+      "url": "https://en.wikipedia.org/wiki/Buoyancy",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems 3, Chapter 30: Real-Time Simulation and Rendering of 3D Fluids",
+      "url": "https://developer.nvidia.com/gpugems/gpugems3/part-v-physics-simulation/chapter-30-real-time-simulation-and-rendering-3d-fluids",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

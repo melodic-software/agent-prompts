@@ -1,0 +1,25 @@
+{
+  "term": "Non-color data",
+  "aka": ["data texture"],
+  "meaning": "Some image files for a 3D model hold plain measurements, such as roughness, not something to look at, so the program must not brighten or darken them.",
+  "definition": "Texture data holding numbers, such as normals or roughness, read without color space conversion.",
+  "phrases": [
+    "my metal looks wrong because the roughness image is read incorrectly",
+    "which setting stops the program from converting my bump image",
+    "which textures should not be treated as sRGB",
+    "chrome looks like chalk after i plugged in the grey roughness picture",
+    "blender image node dropdown i must switch away from srgb for bump pictures",
+    "i change one dropdown on the grey picture and the shine is suddenly right",
+    "image of measurements, not looks",
+    "like a spreadsheet saved as a picture, nobody should retouch it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Color Management - Blender 4.5 LTS Manual",
+      "url": "https://docs.blender.org/manual/en/4.5/render/color_management.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

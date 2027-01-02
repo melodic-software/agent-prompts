@@ -1,0 +1,31 @@
+{
+  "term": "Render state",
+  "aka": ["graphics state"],
+  "meaning": "The current switches on the graphics card, such as see-through mixing or hiding back sides, that decide how the next object is drawn.",
+  "definition": "Set of configurable GPU pipeline settings that governs how draw calls are processed.",
+  "phrases": [
+    "settings that stay on and affect the next thing I draw",
+    "everything turned see-through after I drew one glass object",
+    "switches for mixing, hiding back sides and depth before drawing",
+    "my second object came out weird because something from the first stayed switched on",
+    "those glenable and gldisable toggles in opengl, what are they called together",
+    "changing blend mode in the engine makes a new batch for the next draws",
+    "current gpu settings for draw calls",
+    "the dials you leave turned on the drawing machine before painting"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Pipelines (Vulkan Specification)",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/pipelines.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

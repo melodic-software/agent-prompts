@@ -1,0 +1,37 @@
+{
+  "term": "Elliptic-curve cryptography",
+  "aka": ["ECC"],
+  "meaning": "Public and private key methods based on curve math that give strong security with short keys.",
+  "definition": "Public-key cryptography built on the group of points of an elliptic curve over a finite field.",
+  "phrases": [
+    "why are new keys so much shorter than old ones",
+    "crypto using curves on a graph",
+    "same safety as huge keys but smaller",
+    "math behind bitcoin ownership",
+    "key types named P-256 or 25519, what family",
+    "lighter public key method for tiny devices",
+    "something oval shaped in cryptography",
+    "faster handshakes than prime number based keys"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "D4.3 Updated concept and evaluation results for SP-DevOps",
+      "url": "https://arxiv.org/pdf/1610.02387",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Elliptic-curve Diffie-Hellman",
+      "url": "https://en.wikipedia.org/wiki/Elliptic-curve_Diffie-Hellman",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PQC: Post-Quantum Cryptography",
+      "url": "https://bloggeek.me/webrtcglossary/pqc/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

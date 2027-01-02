@@ -1,0 +1,37 @@
+{
+  "term": "Keyboard layout",
+  "aka": [],
+  "meaning": "Which letter sits on which key, which differs between countries.",
+  "definition": "Mapping of a keyboard’s physical keys to the characters they produce.",
+  "phrases": [
+    "French players cannot move with the usual four letters",
+    "keys are in different places in other countries",
+    "my Z and Y are swapped",
+    "controls break when someone uses a different alphabet setup",
+    "Dvorak typing setup and game controls",
+    "show the right letter on screen for their board",
+    "switching language moves the symbols around",
+    "arrangement of letters on the keys"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Keyboard Input Overview - Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/inputdev/about-keyboard-input",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Understanding Success Criterion 2.1.4: Character Key Shortcuts",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/character-key-shortcuts.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Keyboard layout",
+      "url": "https://en.wikipedia.org/wiki/Keyboard_layout",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

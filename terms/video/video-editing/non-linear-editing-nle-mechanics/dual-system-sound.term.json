@@ -1,0 +1,31 @@
+{
+  "term": "Dual-system sound",
+  "aka": ["double-system sound", "dual-system audio"],
+  "meaning": "The camera films the picture while a separate device records the voices, and the two are lined up afterward.",
+  "definition": "Recording method in which the camera captures picture and a separate recorder captures sound, synced in post-production.",
+  "phrases": [
+    "why do they record voices on a separate machine instead of the camera",
+    "I want better voices than my camera records, then match them later",
+    "student film crew had a recorder that was not plugged into the camera",
+    "voices from my camera sound like a tin can, so i bought a recorder",
+    "filming with my canon and a zoom recorder, then putting both together",
+    "i clap my hands once so i can match both files at the computer",
+    "picture here, voices recorded there",
+    "filming with two witnesses, one only sees it, the other only hears it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sync sound",
+      "url": "https://en.wikipedia.org/wiki/Sync_sound",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

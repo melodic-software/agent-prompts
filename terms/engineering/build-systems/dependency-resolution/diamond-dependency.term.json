@@ -1,0 +1,31 @@
+{
+  "term": "Diamond dependency",
+  "aka": ["diamond dependency problem", "diamond dependency conflict"],
+  "meaning": "Two libraries that my program uses both rely on the same third library, and trouble starts because each of them wants a different version of it.",
+  "definition": "Two dependency paths to one library, which may require incompatible versions of it.",
+  "phrases": [
+    "two of my libraries need different versions of the same third library",
+    "fix a version clash between libraries I did not write",
+    "updating one library breaks another that shares something underneath",
+    "a needs protobuf 3, b needs protobuf 4, and my program needs a and b",
+    "software engineering at google draws four boxes, the bottom one wanted in two versions",
+    "i drew my libraries with arrows, two arrows end at one box and disagree",
+    "shared sub library two versions wanted",
+    "both my uncles want grandpa on christmas eve, but there is one grandpa, for libraries"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Dependency Management",
+      "url": "https://bazel.build/basics/dependencies",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is a diamond dependency conflict?",
+      "url": "https://jlbp.dev/what-is-a-diamond-dependency-conflict",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

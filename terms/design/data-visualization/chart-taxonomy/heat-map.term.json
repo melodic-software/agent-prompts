@@ -1,0 +1,38 @@
+{
+  "term": "Heat map",
+  "aka": [],
+  "meaning": "A grid or map in which color stands for the number at each spot, so the places with a lot glow strongly and the places with little stay pale.",
+  "definition": "Matrix, surface or map display encoding magnitude as color.",
+  "phrases": [
+    "grid of colored squares where darker means more",
+    "see at a glance which hours and days are busiest",
+    "city building game view that colors the map by pollution",
+    "where on my page do people click most, shown by color",
+    "green squares on a GitHub profile, darker on days with more work",
+    "red blotches where a lot happens and blue where nothing happens",
+    "grid colored by amount",
+    "coach wants glowing spots on the field where my player stood most"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Heat map",
+      "url": "https://en.wikipedia.org/wiki/Heat_map",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Latency Heat Maps - Brendan Gregg",
+      "url": "https://www.brendangregg.com/HeatMaps/latency.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What to consider when creating tables | Datawrapper Blog",
+      "url": "https://www.datawrapper.de/blog/guide-what-to-consider-when-creating-tables",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

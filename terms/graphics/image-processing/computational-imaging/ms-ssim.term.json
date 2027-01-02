@@ -1,0 +1,31 @@
+{
+  "term": "MS-SSIM",
+  "aka": ["Multi-scale SSIM", "Multi-scale structural similarity"],
+  "meaning": "A score for how close a damaged picture looks to the original, comparing structure at full size and again at several smaller sizes, as if seen from different distances.",
+  "definition": "SSIM computed over several scales of an image pair and combined into one score.",
+  "phrases": [
+    "number that says how similar two pictures look near and from far away",
+    "compare compressed photos with the original the way people see them",
+    "picture similarity score that does not depend on one viewing distance",
+    "my likeness score changes when i view the picture half size, want one covering both",
+    "google's neural photo compression papers plot it beside psnr",
+    "the tool halves both pictures several times and compares each size",
+    "structure similarity several sizes",
+    "judging a copied painting from one step, five steps and across the hall, one grade"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Visual Regression Testing | Vitest",
+      "url": "https://vitest.dev/guide/browser/visual-regression-testing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Structural similarity index measure",
+      "url": "https://en.wikipedia.org/wiki/Structural_similarity_index_measure",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

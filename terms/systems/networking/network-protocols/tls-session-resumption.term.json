@@ -1,0 +1,43 @@
+{
+  "term": "TLS session resumption",
+  "aka": ["session resumption"],
+  "meaning": "When you return to a secure site you visited recently, browser and site pick up the secret they shared last time instead of doing the whole introduction again.",
+  "definition": "TLS handshake that reuses a secret from an earlier session to skip certificate authentication.",
+  "phrases": [
+    "make repeat visits to our secure site connect faster",
+    "avoid checking the certificate again each time a client reconnects",
+    "app reconnects often on mobile and repeats the full key exchange each time",
+    "thousands of sensors reconnect every minute and the cpu only does key math",
+    "ssl labs report says ids assigned but not accepted",
+    "first https visit takes 120 ms before data, the second only half",
+    "ssl tickets reconnect quickly cache",
+    "bouncer remembers my face from yesterday and skips the id check"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 5077: TLS Session Resumption without Server-Side State",
+      "url": "https://www.rfc-editor.org/rfc/rfc5077.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "On Cross-Layer Interactions of QUIC, Encrypted DNS and HTTP/3: Design, Evaluation and Dataset",
+      "url": "https://arxiv.org/pdf/2306.11643",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Introducing Zero Round Trip Time Resumption (0-RTT)",
+      "url": "https://blog.cloudflare.com/introducing-0-rtt/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Building Zero protocol for fast, secure mobile connections - Engineering at Meta",
+      "url": "https://engineering.fb.com/networking-traffic/building-zero-protocol-for-fast-secure-mobile-connections/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

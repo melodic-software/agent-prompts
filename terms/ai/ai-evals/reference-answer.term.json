@@ -1,0 +1,37 @@
+{
+  "term": "Reference answer",
+  "aka": ["golden answer", "expected output", "reference output"],
+  "meaning": "The model answer you write in advance so you can compare what the AI says against it.",
+  "definition": "Known good output for a test input, against which a system's output is compared.",
+  "phrases": [
+    "the correct answer I compare the AI against",
+    "write ideal responses for each test question",
+    "answer key for checking my chatbot",
+    "grader needs something to compare with",
+    "sample of what a perfect reply looks like in tests",
+    "the expected column in my test spreadsheet",
+    "does every test need a right answer written down",
+    "teacher’s solution sheet for the robot"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Evaluation concepts (LangSmith documentation)",
+      "url": "https://docs.langchain.com/langsmith/evaluation-concepts",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Apodex Discovery: Reality Benchmarks and Environments for Evaluating and Building Discoverative Artificial Intelligence",
+      "url": "https://arxiv.org/pdf/2608.11341",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Test case (software)",
+      "url": "https://en.wikipedia.org/wiki/Test_case_(software)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

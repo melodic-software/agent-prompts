@@ -1,0 +1,37 @@
+{
+  "term": "Safety property",
+  "aka": ["safety"],
+  "meaning": "A demand that something bad never happens, such as two trains on one track. If it is broken, you can point to the exact moment.",
+  "definition": "Property stating that nothing bad ever happens; every violation occurs in a finite execution prefix.",
+  "phrases": [
+    "requirement that something bad must never happen",
+    "two green lights at one crossing must be impossible",
+    "kind of rule where a short recording is enough to show the violation",
+    "elevator doors may under no circumstances open between floors, how do i state that for a checker",
+    "the therac 25 must not ever fire the strong beam without the filter in place",
+    "the moment it goes wrong i can stop the recording and say there",
+    "forbidden situation must not ever occur",
+    "like do not touch the stove, once you did it the rule is broken for good"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Consensus in the Presence of Partial Synchrony",
+      "url": "https://groups.csail.mit.edu/tds/papers/Lynch/jacm88.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Safety and liveness properties",
+      "url": "https://en.wikipedia.org/wiki/Safety_and_liveness_properties",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Learn TLA+: Temporal Properties",
+      "url": "https://learntla.com/core/temporal-logic.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

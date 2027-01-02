@@ -1,0 +1,31 @@
+{
+  "term": "Area distortion",
+  "aka": ["UV area distortion"],
+  "meaning": "Parts of a 3D model get too much or too little of the picture wrapped around it, so the same checkerboard shows big squares here and tiny ones there.",
+  "definition": "UV distortion in which the relative sizes of surface regions change in the flattened 2D layout.",
+  "phrases": [
+    "checker squares are huge on the head and tiny on the hands",
+    "make the pattern the same size all over my model",
+    "Greenland looks as big as Africa, same problem on my 3D model",
+    "face gets hardly any pixels while the shoe soles get loads",
+    "the peters world map keeps country sizes honest, i need that for my 3d unwrap",
+    "fish scales are tiny on the tail but giant on the body",
+    "uneven checker size across model",
+    "orange peel pressed flat, some bits blown up and others shrunk, on a 3d thing"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Triangulated Surface Mesh Parameterization",
+      "url": "https://doc.cgal.org/latest/Surface_mesh_parameterization/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distortion free displacement preprint",
+      "url": "https://cg.ivd.kit.edu/publications/2019/undistort/distortion-free-displacement-preprint.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    }
+  ]
+}

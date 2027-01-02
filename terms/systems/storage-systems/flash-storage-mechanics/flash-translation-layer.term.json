@@ -1,0 +1,31 @@
+{
+  "term": "Flash translation layer",
+  "aka": ["FTL"],
+  "meaning": "The hidden software inside a solid-state drive that makes it look like an ordinary disk while it constantly moves the data around and remembers where everything went.",
+  "definition": "SSD firmware that maps logical block addresses to changing flash locations, emulating a block device.",
+  "phrases": [
+    "what inside an SSD remembers where my data really is",
+    "SSD dies and the chips are fine but nobody can find the files",
+    "how can flash chips pretend to be a normal hard disk",
+    "i overwrite the same sector a million times, why doesn't that spot on the ssd wear out",
+    "intel 320 ssd lost its inner map and claimed to be 8 megabytes big",
+    "computer asks for place 500 and the drive secretly fetches it from somewhere else",
+    "ssd internal address map firmware",
+    "guest asks for room 5, and only the hotel porter knows he was moved to 212"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Flash translation layer",
+      "url": "https://en.wikipedia.org/wiki/Flash_translation_layer",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A way to do atomic writes",
+      "url": "https://lwn.net/Articles/789600/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

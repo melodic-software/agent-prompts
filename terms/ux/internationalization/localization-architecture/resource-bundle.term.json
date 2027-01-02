@@ -1,0 +1,42 @@
+{
+  "term": "Resource bundle",
+  "aka": ["message catalog"],
+  "meaning": "One file per language holds all the texts of a program under the same labels, and the program loads the one that fits the user.",
+  "definition": "Set of per-locale files or objects holding strings and other resources, loaded to match the user's locale.",
+  "phrases": [
+    "where do apps keep their texts for each language",
+    "keep German and French wording in separate files that the program loads",
+    "which file do I open to translate this program's menus",
+    "our java program should pick the french wording file when the computer is french",
+    "java projects with messages_de.properties next to messages_en.properties",
+    "folder full of files named de, fr and es with the same labels inside each",
+    "one text file per language loaded",
+    "a drawer of phrase cards for each country, and the program opens the right drawer",
+    "resource file",
+    "message catalog",
+    "resource bundle",
+    "string table"
+  ],
+  "examples": [
+    {
+      "work": "GNU gettext",
+      "kind": "software",
+      "year": null,
+      "how": "Compiled translation files per language are loaded when a program runs."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ResourceBundle (Java documentation)",
+      "url": "https://docs.oracle.com/javase/8/docs/api/java/util/ResourceBundle.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Working with Message Catalogs (Babel documentation)",
+      "url": "https://babel.pocoo.org/en/latest/messages.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

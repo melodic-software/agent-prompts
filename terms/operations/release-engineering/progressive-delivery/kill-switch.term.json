@@ -1,0 +1,31 @@
+{
+  "term": "Kill switch",
+  "aka": [],
+  "meaning": "One prepared emergency control turns a troublesome function off for everybody at once, without installing anything, while the rest keeps working.",
+  "definition": "Feature flag or equivalent control that operators use to disable functionality immediately.",
+  "phrases": [
+    "new function causes crashes, how do we turn it off right now",
+    "prepare an emergency off button for one risky function",
+    "Fortnite suddenly removed a broken item for everyone without an update",
+    "one new button makes the app crash for everyone and a store update takes days",
+    "league of legends turns off a single champion when it has a nasty bug",
+    "i press one thing on our admin page and the new chat is gone for all users",
+    "emergency off for one feature",
+    "red mushroom button like on the saw in my workshop, only for one part of an app"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Feature Toggles (aka Feature Flags)",
+      "url": "https://martinfowler.com/articles/feature-toggles.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Statsig Glossary - Kill Switch",
+      "url": "https://www.statsig.com/glossary/kill-switch",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

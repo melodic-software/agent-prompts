@@ -1,0 +1,43 @@
+{
+  "term": "Console variable",
+  "aka": ["CVar"],
+  "meaning": "A named game setting, such as gravity strength, that I can look up or change by typing its name and a new number while the game is running.",
+  "definition": "Named engine variable read and set at runtime through the developer console or config files.",
+  "phrases": [
+    "typing a name and a number changed gravity in the middle of a match",
+    "change a hidden game value by name without restarting",
+    "typing sv_gravity 200 in Counter-Strike",
+    "need a switch i can flip by typing while the game is on, no rebuild",
+    "writing cl_righthand 0 so my counter-strike gun sits on the left",
+    "i type a word with an underscore plus a zero and the fog is gone",
+    "named value typed during play",
+    "i tell the game 'gravity 50' like ordering a dish by its number"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Console Variables in C++ - Unreal Engine documentation",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/console-variables-cplusplus-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Os render scale",
+      "url": "https://developers.meta.com/vr/documentation/unreal/os-render-scale/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Building a Quake PC: GLQuake",
+      "url": "https://fabiensanglard.net/quake_pc/glquake/index.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Console - Official TF2 Wiki | Official Team Fortress Wiki",
+      "url": "https://wiki.teamfortress.com/wiki/Console",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

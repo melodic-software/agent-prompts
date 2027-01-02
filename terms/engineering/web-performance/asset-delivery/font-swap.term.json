@@ -1,0 +1,25 @@
+{
+  "term": "Font swap",
+  "aka": [],
+  "meaning": "The moment when a page exchanges the temporary lettering that it showed first for the real one that has just finished downloading.",
+  "definition": "Replacement of the fallback font by the web font once it has loaded.",
+  "phrases": [
+    "what is it called when lettering changes after the page has loaded",
+    "keep the page steady when the real lettering takes over",
+    "blog text turns from plain to fancy while I am reading",
+    "our headline gets a new line break the moment the brand typeface kicks in",
+    "lighthouse blames a page jump on a web font that loaded, what happens there",
+    "suddenly all letters get a bit narrower and the lines move up",
+    "temporary typeface replaced by real one",
+    "relay race, when do the plain letters hand the baton to the pretty ones"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "font best practices",
+      "url": "https://web.dev/articles/font-best-practices?hl=nl",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

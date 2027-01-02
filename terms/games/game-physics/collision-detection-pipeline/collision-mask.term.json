@@ -1,0 +1,31 @@
+{
+  "term": "Collision mask",
+  "aka": ["collision bitmask"],
+  "meaning": "A list of on/off switches on one object that says which groups of other objects it should notice and bump into, and which it should pass through.",
+  "definition": "Bitmask on a collider or body selecting which collision layers it checks against.",
+  "phrases": [
+    "My ghost should go through enemies but still stop at walls",
+    "How do I choose which groups an object reacts to",
+    "In Godot my pickup ignores the player although both have shapes",
+    "my coin should only notice the hero, not the crates and the bats",
+    "godot has two blocks of little numbered squares, what is the second block for",
+    "i tick squares two and five and now my guy only reacts to those",
+    "bits for what object detects",
+    "like choosing which radio channels to listen to, each thing hears only some groups"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Godot Docs: Physics introduction",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/physics/physics_introduction.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Box2D documentation: Simulation",
+      "url": "https://box2d.org/documentation/md_simulation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

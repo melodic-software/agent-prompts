@@ -1,0 +1,38 @@
+{
+  "term": "Read-your-writes consistency",
+  "aka": ["Read-your-writes", "Read-your-own-writes"],
+  "meaning": "After you save something, you yourself always see your change when you look again, even if other people may still see the old state for a moment.",
+  "definition": "Session guarantee that a client's reads reflect all its own earlier writes.",
+  "phrases": [
+    "I saved my profile, but after reloading the old one shows",
+    "users must see their own changes immediately after saving",
+    "posted a comment and it was missing from the page right afterward",
+    "customers think saving failed and click again because their change is not there yet",
+    "facebook once used a cookie so that people got their own posts straight away",
+    "i change my picture, reload, and it is still my old face",
+    "own changes visible to me immediately",
+    "i did write my name on the list, so why is it not there when i look"
+  ],
+  "examples": [
+    {
+      "work": "Azure Cosmos DB",
+      "kind": "software",
+      "year": null,
+      "how": "Includes it in the guarantees of its session consistency."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Read Your Writes",
+      "url": "https://jepsen.io/consistency/models/read-your-writes",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

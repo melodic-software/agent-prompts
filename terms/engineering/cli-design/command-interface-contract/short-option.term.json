@@ -1,0 +1,38 @@
+{
+  "term": "Short option",
+  "aka": ["short flag", "single-letter option"],
+  "meaning": "A command setting is written as one dash and one letter, such as -v, which is quick to type and can often be grouped with others.",
+  "definition": "Single-character option after one hyphen, often paired with a long option.",
+  "phrases": [
+    "what does one dash with one letter mean",
+    "let people type -v instead of the whole word",
+    "the l and a in ls -la",
+    "typing --recursive every time is tedious, can my tool take just one character",
+    "the -r in cp -r, or -xvf when unpacking with tar",
+    "i add a minus and an f and it stops asking me",
+    "single dash one character switch",
+    "the little minus-and-a-letter thingies hackers put behind words"
+  ],
+  "examples": [
+    {
+      "work": "tar",
+      "kind": "software",
+      "year": null,
+      "how": "Its letters are usually grouped into one short cluster."
+    }
+  ],
+  "sources": [
+    {
+      "title": "getopt(1)",
+      "url": "https://man7.org/linux/man-pages/man1/getopt.1.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hyphen-minus",
+      "url": "https://en.wikipedia.org/wiki/Hyphen-minus",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

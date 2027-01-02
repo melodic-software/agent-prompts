@@ -1,0 +1,50 @@
+{
+  "term": "SAML",
+  "aka": ["Security Assertion Markup Language"],
+  "meaning": "The older, XML-based standard by which a company's login page sends a signed statement about you to outside web services, so one work account opens them all.",
+  "definition": "XML standard for exchanging authentication and authorization assertions between identity providers and service providers.",
+  "phrases": [
+    "Which older XML standard lets employees open outside services with the company login?",
+    "Connect our business software to the customer's own company login page",
+    "Work website sends me to my employer's login page and back again",
+    "big customer sent us an xml metadata file so their staff can log in",
+    "setting up company login for salesforce, it wants an entity id and an acs url",
+    "a long xml with my name gets posted from the login page to the other site",
+    "xml company login for web services",
+    "that sam-something login our it guy mentioned, the old one with the xml"
+  ],
+  "examples": [
+    {
+      "work": "SAML 2.0",
+      "kind": "standard",
+      "year": 2005,
+      "how": "The OASIS version that most business services support"
+    },
+    {
+      "work": "Shibboleth",
+      "kind": "software",
+      "year": null,
+      "how": "Lets universities share sign-in with libraries and publishers"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Workload Identity Federation, Google Cloud",
+      "url": "https://cloud.google.com/iam/docs/workload-identity-federation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Temporary security credentials in IAM, AWS",
+      "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_temp.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Security Assertion Markup Language",
+      "url": "https://en.wikipedia.org/wiki/Security_Assertion_Markup_Language",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

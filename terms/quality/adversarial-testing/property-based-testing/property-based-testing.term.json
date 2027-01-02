@@ -1,0 +1,31 @@
+{
+  "term": "Property-based testing",
+  "aka": ["PBT", "property testing"],
+  "meaning": "Instead of writing single examples, you state a general rule the code must obey, and a tool tries hundreds of random inputs to break it.",
+  "definition": "Testing that checks stated properties against many generated inputs, searching for counterexamples.",
+  "phrases": [
+    "my tests only cover the examples I thought of, bugs hide elsewhere",
+    "I want the computer to invent test inputs and check a general rule",
+    "what kind of testing is the Python library Hypothesis made for",
+    "i know what must hold for sorted lists, but not which lists to try",
+    "fast-check for javascript throws hundreds of made-up values at my claim",
+    "i write one sentence that must be true and the tool tries many cases",
+    "random examples against a general rule",
+    "maths teacher here, claim holds for all numbers, computer should hunt a counterexample"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Hypothesis documentation",
+      "url": "https://hypothesis.readthedocs.io/en/latest/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Software testing",
+      "url": "https://en.wikipedia.org/wiki/Software_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

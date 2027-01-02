@@ -1,0 +1,31 @@
+{
+  "term": "HDR headroom",
+  "aka": ["Headroom"],
+  "meaning": "How much brighter than normal white a screen can still go, the reserve it keeps for sun glints, fire and lamps.",
+  "definition": "Ratio of a display's available peak luminance to its current HDR reference white, often expressed in stops.",
+  "phrases": [
+    "how much brighter than a white page can my screen get",
+    "bright highlights in photos vanish when I turn screen brightness all the way up",
+    "reserve above normal white for sparks and sun in games",
+    "how many times over normal white can i push an explosion before the display cuts it off",
+    "number on a macbook that grows when i dim the display, apple calls it edr",
+    "when i dim my phone the sun in the photo starts popping out of the page",
+    "spare brightness above plain white",
+    "like an amp turned to four so a loud solo still fits, but for screens"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Color HDR Module Level 1",
+      "url": "https://www.w3.org/TR/css-color-hdr-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "darktable 5.8 user manual - output color profile",
+      "url": "https://docs.darktable.org/usermanual/5.8/en/module-reference/processing-modules/output-color-profile/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Visual testing",
+  "aka": ["visual UI testing"],
+  "meaning": "You check whether a program looks right on the screen, not whether its buttons do the right thing.",
+  "definition": "Testing of an interface’s rendered appearance, whether by eye or by automated image comparison.",
+  "phrases": [
+    "all our tests pass but the page looks terrible",
+    "check how an app looks, not only whether it works",
+    "a button works but is invisible because it is white on white",
+    "testers say the app works, but nobody looked whether it is crooked or ugly",
+    "applitools promises to look at my app with ai eyes, what check is that",
+    "i don't press anything, i only look whether the screen is drawn properly",
+    "check appearance of app, not function",
+    "soup tastes right, but somebody must look at the plate too, in software"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Visual tests (Storybook docs)",
+      "url": "https://storybook.js.org/docs/writing-tests/visual-testing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Visual Testing? | BrowserStack",
+      "url": "https://www.browserstack.com/percy/what-is-visual-testing",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is localization QA? Definition, benefits & best practices | SimpleLocalize",
+      "url": "https://simplelocalize.io/blog/posts/what-is-localization-qa/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

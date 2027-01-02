@@ -1,0 +1,38 @@
+{
+  "term": "Infinite scroll",
+  "aka": ["infinite scrolling", "endless scrolling"],
+  "meaning": "I reach the bottom of the page and more posts simply appear, again and again, so there is never an end or a next button.",
+  "definition": "Progressive loading that appends content automatically as the user nears the end of the list.",
+  "phrases": [
+    "page never ends, more posts keep appearing as I go down",
+    "load more results by itself when someone reaches the bottom",
+    "I can never reach the links at the bottom of the page",
+    "i just wanted five minutes and an hour later i'm still swiping through posts",
+    "pinterest, where you go down and never get to the end",
+    "i go down and down, a little circle spins and then there's more",
+    "endless page that loads itself",
+    "magic toilet roll that never ends, but it is a website with photos"
+  ],
+  "examples": [
+    {
+      "work": "TikTok",
+      "kind": "software",
+      "year": null,
+      "how": "One video follows another as long as people swipe."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Infinite scrolling",
+      "url": "https://en.wikipedia.org/wiki/Infinite_scrolling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Infinite Scrolling: When to Use It, When to Avoid It",
+      "url": "https://www.nngroup.com/articles/infinite-scrolling-tips/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

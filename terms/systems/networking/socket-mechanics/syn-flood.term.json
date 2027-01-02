@@ -1,0 +1,38 @@
+{
+  "term": "SYN flood",
+  "aka": ["SYN flood attack", "SYN flooding"],
+  "meaning": "An attacker starts huge numbers of connections to a server but never completes the opening handshake, so its waiting list fills and real visitors cannot connect.",
+  "definition": "Denial-of-service attack that floods a server with TCP SYNs, leaving handshakes half-open until its backlog fills.",
+  "phrases": [
+    "server has thousands of half-open connections and nobody can reach it",
+    "protect a machine from connection attempts that are never finished",
+    "web host went down because fake callers never answered back",
+    "server takes nobody new although it is idle, netstat is full of syn_recv",
+    "linux has a setting with cookies for connections that never finish the greeting",
+    "i see thousands of connections that said hello and never went further",
+    "unfinished connection greetings block server",
+    "prank callers ring, i pick up, they say nothing, and real customers get the busy tone"
+  ],
+  "examples": [
+    {
+      "work": "RFC 4987",
+      "kind": "standard",
+      "year": 2007,
+      "how": "Describes the attack and common countermeasures."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 4987: TCP SYN Flooding Attacks and Common Mitigations",
+      "url": "https://www.rfc-editor.org/rfc/rfc4987",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SYN flood",
+      "url": "https://en.wikipedia.org/wiki/SYN_flood",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

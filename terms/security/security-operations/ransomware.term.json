@@ -1,0 +1,31 @@
+{
+  "term": "Ransomware",
+  "aka": [],
+  "meaning": "A program that locks up your files or threatens to leak them until you pay.",
+  "definition": "Malware that encrypts or steals data and demands payment to restore or not publish it.",
+  "phrases": [
+    "All my files are locked and a note asks for money",
+    "hackers want bitcoin to unlock our computers",
+    "hospital systems frozen until payment",
+    "virus that encrypts everything",
+    "criminals threaten to publish stolen data unless paid",
+    "how do backups protect against extortion attacks",
+    "strange file extensions and a payment demand",
+    "plan for being held hostage digitally"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Computer security",
+      "url": "https://en.wikipedia.org/wiki/Computer_security",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is account takeover? An overview",
+      "url": "https://legal.thomsonreuters.com/blog/what-is-account-takeover-an-overview/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

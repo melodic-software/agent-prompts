@@ -1,0 +1,44 @@
+{
+  "term": "Certificate Transparency",
+  "aka": ["CT"],
+  "meaning": "Every website identity document that an authority issues is entered in public logs that cannot be secretly altered, so owners can spot ones that they never ordered.",
+  "definition": "Public append-only Merkle tree logs of issued certificates, monitored to detect misissuance.",
+  "phrases": [
+    "find out whether someone obtained a certificate for my domain without asking me",
+    "public list of all certificates ever issued for a website",
+    "secret test subdomain was discovered as soon as I got a certificate for it",
+    "i want an email if anybody gets https papers for my company's name",
+    "crt.sh shows every subdomain we ever had",
+    "typed my domain into a site and saw a long list with dates and issuers",
+    "public record of issued website ids",
+    "like the land registry, anyone can look up who got a deed, but for domains"
+  ],
+  "examples": [
+    {
+      "work": "crt.sh",
+      "kind": "website",
+      "year": null,
+      "how": "Searches the public logs by domain name."
+    },
+    {
+      "work": "Google Chrome",
+      "kind": "software",
+      "year": null,
+      "how": "Requires publicly trusted website certificates to be logged."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Certificate Transparency",
+      "url": "https://certificate.transparency.dev/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Certificate Transparency",
+      "url": "https://en.wikipedia.org/wiki/Certificate_Transparency",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

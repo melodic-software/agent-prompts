@@ -1,0 +1,38 @@
+{
+  "term": "Traceability",
+  "aka": [],
+  "meaning": "From any piece of the finished product you can follow recorded links back to the request that caused it, and forward to the proof that it works.",
+  "definition": "Ability to follow requirements, artifacts or changes through recorded links, back to origin and forward to outcomes.",
+  "phrases": [
+    "why does this line of code exist and who asked for it",
+    "need to show which check covers each customer request",
+    "inspector wants to follow one demand from document to finished aircraft software",
+    "auditor asks why we built this feature and nobody can show the paper trail",
+    "the jira number in a commit leads back to the original wish, i need that everywhere",
+    "i click on a piece of code, which customer wish did it come from",
+    "link requirement to code to test",
+    "a butcher knows which farm the steak is from, can programmers do that with features"
+  ],
+  "examples": [
+    {
+      "work": "DO-178C",
+      "kind": "standard",
+      "year": 2011,
+      "how": "Demands links between requirements, code and tests in airborne software."
+    }
+  ],
+  "sources": [
+    {
+      "title": "SWE-052 - Bidirectional Traceability, NASA Software Engineering Handbook",
+      "url": "https://swehb.nasa.gov/display/SWEHBVC/SWE-052+-+Bidirectional+Traceability",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Traceability",
+      "url": "https://en.wikipedia.org/wiki/Traceability",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

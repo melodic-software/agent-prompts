@@ -1,0 +1,31 @@
+{
+  "term": "Partition key",
+  "aka": ["message key", "partitioning key"],
+  "meaning": "The value in each message, such as a user number, that decides which of several parallel lanes it is stored in, so that equal values always share a lane.",
+  "definition": "Message value from which the producer or broker determines the partition.",
+  "phrases": [
+    "one lane of my stream is overloaded while the others sit idle",
+    "make all events of one user land in the same lane",
+    "which field should I pick to spread Kafka messages evenly",
+    "our biggest client floods one kafka shard because we split by company id",
+    "amazon kinesis makes me give a text value with each record, what is it for",
+    "i send with the user id and all his records end up in number three",
+    "hash field chooses stream shard",
+    "which letter of your surname decides at which counter you line up"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Amazon Kinesis Data Streams terminology and concepts",
+      "url": "https://docs.aws.amazon.com/streams/latest/dev/key-concepts.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Features and terminology in Azure Event Hubs",
+      "url": "https://learn.microsoft.com/en-us/azure/event-hubs/event-hubs-features",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

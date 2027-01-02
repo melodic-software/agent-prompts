@@ -1,0 +1,63 @@
+{
+  "term": "Level editor",
+  "aka": ["map editor"],
+  "meaning": "A tool for building your own stages for a game by placing ground, walls, enemies and objects, then trying them out.",
+  "definition": "Software tool, standalone or in-game, for building and editing game levels.",
+  "phrases": [
+    "program to make my own stages for a game",
+    "I want players to build and share their own courses",
+    "the mode in Halo 3 where you place objects yourself",
+    "my son finished the game and wants to make his own stages now",
+    "super mario maker, put down blocks and goombas and try it right away",
+    "i drag walls and monsters onto the map and press play",
+    "build your own game stages",
+    "box of lego, but for making video game courses on the computer"
+  ],
+  "examples": [
+    {
+      "work": "Super Mario Maker",
+      "kind": "game",
+      "year": 2015,
+      "how": "Players build and share side-scrolling courses."
+    },
+    {
+      "work": "LittleBigPlanet",
+      "kind": "game",
+      "year": 2008,
+      "how": "Players create levels from materials and objects and share them."
+    },
+    {
+      "work": "Halo 3",
+      "kind": "game",
+      "year": 2007,
+      "how": "Forge mode lets players rearrange objects on multiplayer maps."
+    },
+    {
+      "work": "Lode Runner",
+      "kind": "game",
+      "year": 1983,
+      "how": "Players can design their own screens."
+    }
+  ],
+  "sources": [
+    {
+      "title": "XR-015: Managing player communication",
+      "url": "https://learn.microsoft.com/en-us/gaming/gdk/_content/gc/policies/xr/xr015",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data-Driven Design",
+      "url": "https://www.cs.cornell.edu/courses/cs3152/2025sp/lectures/lecture11/slides-11.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Level editor",
+      "url": "https://en.wikipedia.org/wiki/Level_editor",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

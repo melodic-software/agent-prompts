@@ -1,0 +1,37 @@
+{
+  "term": "Rate of fire",
+  "aka": ["fire rate"],
+  "meaning": "How quickly a gun can shoot one shot after another.",
+  "definition": "Number of shots a weapon discharges per unit of time, usually per minute.",
+  "phrases": [
+    "how fast a gun shoots",
+    "one weapon goes brrrt, another goes bang, bang",
+    "stat bar for shots per minute",
+    "make my rifle shoot quicker or slower",
+    "upgrade that shortens the pause between bullets",
+    "weapon balance number besides damage",
+    "time between each shot in a shooter",
+    "why does this gun empty so quickly"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Photon Fusion 2 | Handling Projectiles in Fusion 2 Shared Mode",
+      "url": "https://doc.photonengine.com/fusion/v2/video-tutorials/handling-projectiles",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game Balance Concepts | A continued experiment in game design and teaching",
+      "url": "https://gamebalanceconcepts.wordpress.com/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ellie: Buddy AI in The Last of Us (Game AI Pro 2)",
+      "url": "https://www.gameaipro.com/GameAIPro2/GameAIPro2_Chapter35_Ellie_Buddy_AI_in_The_Last_of_Us.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

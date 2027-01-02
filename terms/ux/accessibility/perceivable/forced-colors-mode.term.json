@@ -1,0 +1,31 @@
+{
+  "term": "Forced colors mode",
+  "aka": ["forced colors"],
+  "meaning": "The browser replaces a website's own colors with the few colors that the person chose in their system, whatever the designer had picked.",
+  "definition": "User agent mode that overrides author colors with a limited user-chosen palette, detectable through CSS.",
+  "phrases": [
+    "my website loses its background colors on some Windows computers",
+    "keep icons and borders visible when the browser overrides my colors",
+    "CSS check for when the user's own palette replaces mine",
+    "customer sent a screenshot where edge threw away all our brand shades",
+    "with the windows 11 night sky theme on, even youtube drops its own palette",
+    "the page suddenly ignores my css shades and shows only a handful of plain ones",
+    "chrome discards my whole css palette",
+    "i'm a painter, it's like the owner redoing all my walls with his four pots"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Color Adjustment Module Level 1",
+      "url": "https://www.w3.org/TR/css-color-adjust-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "forced-colors",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/forced-colors",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "16:10 aspect ratio",
+  "aka": ["16:10", "8:5"],
+  "meaning": "A laptop or monitor shape slightly taller than a normal television, 1.6 times as wide as it is high, with room for a few more lines of text.",
+  "definition": "Display aspect ratio of 16 units wide by 10 high, common on laptops and tablets.",
+  "phrases": [
+    "laptop screen a bit taller than a normal TV shape",
+    "thin black bars above and below video on my laptop",
+    "why do games leave thin bars on a Steam Deck",
+    "which monitor shows more rows of code without being a square old one",
+    "macbook air m1 display is a little higher than what netflix fills",
+    "my new notebook says 1920 by 1200 instead of 1920 by 1080",
+    "slightly taller office laptop display",
+    "i do bookkeeping and want extra spreadsheet rows on a fairly wide screen"
+  ],
+  "examples": [
+    {
+      "work": "Lenovo Legion Go",
+      "kind": "device",
+      "year": null,
+      "how": "This handheld game computer has a screen of this shape."
+    },
+    {
+      "work": "Steam Deck",
+      "kind": "device",
+      "year": null,
+      "how": "Its built-in screen is slightly taller than a television shape."
+    }
+  ],
+  "sources": [
+    {
+      "title": "16:10 aspect ratio",
+      "url": "https://en.wikipedia.org/wiki/16:10_aspect_ratio",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "VBench: Comprehensive Benchmark Suite for Video Generative Models",
+      "url": "https://vchitect.github.io/VBench-project/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

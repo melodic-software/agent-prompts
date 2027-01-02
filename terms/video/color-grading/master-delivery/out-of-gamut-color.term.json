@@ -1,0 +1,31 @@
+{
+  "term": "Out-of-gamut color",
+  "aka": ["out-of-gamut"],
+  "meaning": "A shade so vivid that a given screen or printer cannot produce it, so it turns dull or flat, or gets a warning mark in the editor.",
+  "definition": "Color outside the color gamut of a given device or color space, unreproducible without gamut mapping.",
+  "phrases": [
+    "neon green on my screen prints dull",
+    "warning triangle next to a color in the Photoshop color picker",
+    "blue LED stage light turns into a flat blotch on video",
+    "logo color refuses to come out on paper, the printer keeps giving a tired green",
+    "photoshop covers parts of my picture in gray after ctrl shift y",
+    "a worker's vest glows outside, in every photo it is just plain orange",
+    "color too strong for this printer",
+    "my highlighter pen is pinker than the computer can do"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Color Module Level 4",
+      "url": "https://www.w3.org/TR/css-color-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Gamut",
+      "url": "https://en.wikipedia.org/wiki/Gamut",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

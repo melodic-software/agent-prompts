@@ -1,0 +1,31 @@
+{
+  "term": "XSPH",
+  "aka": ["XSPH viscosity"],
+  "meaning": "In water made of many particles, each one is nudged toward the average speed of its neighbors, so they flow together instead of jittering apart.",
+  "definition": "Velocity smoothing that blends each particle's velocity with its neighbors', adding coherence in particle fluids.",
+  "phrases": [
+    "my particle water jitters like a swarm of bees",
+    "blend each particle's speed with its neighbors for smoother flow",
+    "cheap way to make particle liquid move as one",
+    "drops in my liquid zip past each other, they should go with the crowd",
+    "small speed fix with the 0.01 in nvidia's position based fluids paper",
+    "every blob copies a bit of how fast the blobs next to it go",
+    "calm jittery dots share their speed",
+    "like marathon runners taking on the pace around them, but for water dots"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Physics-Based Simulation",
+      "url": "https://phys-sim-book.github.io/print.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Position Based Fluids",
+      "url": "https://mmacklin.com/pbf_sig_preprint.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

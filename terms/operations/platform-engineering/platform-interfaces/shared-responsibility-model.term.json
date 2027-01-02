@@ -1,0 +1,38 @@
+{
+  "term": "Shared responsibility model",
+  "aka": [],
+  "meaning": "The rented data center protects its buildings and machines, while the customer must still protect their own data, accounts and settings; a written split says who guards what.",
+  "definition": "Division of security obligations between cloud provider and customer, varying by service model.",
+  "phrases": [
+    "our cloud storage was left public, is that the provider's fault or ours",
+    "who has to install updates when we rent servers from Amazon",
+    "chart showing what the hosting company protects and what we must protect",
+    "we moved to the cloud and assumed they make backups of our files, do they",
+    "aws says security of the cloud versus security in the cloud",
+    "i look at a table with two colours, one for the provider and one for us",
+    "who protects what cloud provider customer",
+    "the landlord looks after the roof, i must lock my own flat, but for rented servers"
+  ],
+  "examples": [
+    {
+      "work": "Amazon Web Services",
+      "kind": "website",
+      "year": null,
+      "how": "Publishes a chart dividing security tasks between provider and customer."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Shared Responsibility Model",
+      "url": "https://aws.amazon.com/compliance/shared-responsibility-model/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Shared responsibility model",
+      "url": "https://en.wikipedia.org/wiki/Shared_responsibility_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

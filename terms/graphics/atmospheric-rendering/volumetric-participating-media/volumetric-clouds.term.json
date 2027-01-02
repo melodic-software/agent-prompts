@@ -1,0 +1,37 @@
+{
+  "term": "Volumetric clouds",
+  "aka": [],
+  "meaning": "The white puffs in a game's sky have real depth: you can fly through them, see them from every side, and they change shape and light with the sun.",
+  "definition": "Clouds rendered as three-dimensional volumes of varying density that light passes through, viewable from any side.",
+  "phrases": [
+    "game sky with puffy shapes you can fly through",
+    "want overcast skies with real depth instead of flat painted pictures",
+    "flying into the white puffs in Microsoft Flight Simulator looks real",
+    "my plane game's sky is a flat photo and falls apart when i get up there",
+    "riding a sunwing into the towering puffs in horizon forbidden west: burning shores",
+    "i steer into the white wall, everything turns gray, then i pop out above",
+    "real 3d puffy sky",
+    "the sheep in the sky have a back when i fly around them"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Volumetric Clouds, Unity High Definition Render Pipeline",
+      "url": "https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@14.0/manual/Override-Volumetric-Clouds.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sky Atmosphere Component in Unreal Engine | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/sky-atmosphere-component-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "S2020 pbs hillaire slides",
+      "url": "https://blog.selfshadow.com/publications/s2020-shading-course/hillaire/s2020_pbs_hillaire_slides.pdf",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

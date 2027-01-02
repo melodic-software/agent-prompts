@@ -1,0 +1,37 @@
+{
+  "term": "Factless fact table",
+  "aka": [],
+  "meaning": "I only want to record that something happened, like a student attending a class on a day. There is no amount to store, just who, what and when.",
+  "definition": "Fact table without facts, recording only that dimension members met in an event or relationship.",
+  "phrases": [
+    "record class attendance when there is no number to measure",
+    "table that only links student, course and day, without any amounts",
+    "count how often something happened when each event has no value",
+    "who came to which training, there is nothing to add up though",
+    "swarm check-ins are just who, where and when, how do i store that",
+    "the table only has ids in it and i count the lines",
+    "event log without any amounts",
+    "stamp card at the gym, just that i was there, no weights, no money"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Factless Fact Tables – Kimball Group",
+      "url": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/factless-fact-table/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Understand star schema and the importance for Power BI - Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/power-bi/guidance/star-schema",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fact table",
+      "url": "https://en.wikipedia.org/wiki/Fact_table",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

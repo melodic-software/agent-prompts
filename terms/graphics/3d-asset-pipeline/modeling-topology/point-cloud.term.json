@@ -1,0 +1,44 @@
+{
+  "term": "Point cloud",
+  "aka": [],
+  "meaning": "A scanned object or place shown as thousands of loose colored dots in space, which look solid from afar but fall apart into specks when you come close.",
+  "definition": "Set of unconnected points in 3D space, each with a position and often a color.",
+  "phrases": [
+    "3D scan of a street made only of tiny dots",
+    "turn loose scan dots into a solid 3D model",
+    "music video where a face is drawn by thousands of floating specks",
+    "surveyor sent me a file with nothing but dots, how do i open it",
+    "self-driving car view where the street is only colored specks",
+    "i zoom in on the scanned tree and suddenly fly between single dots",
+    "millions of measured dots",
+    "like a seurat painting made of dabs, but you can walk into it"
+  ],
+  "examples": [
+    {
+      "work": "CloudCompare",
+      "kind": "software",
+      "year": null,
+      "how": "Opens, compares and cleans scans made of points."
+    }
+  ],
+  "sources": [
+    {
+      "title": "3D Tiles Specification, Open Geospatial Consortium",
+      "url": "https://docs.ogc.org/cs/22-025r4/22-025r4.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Real-Time Scene Reconstruction using Light Field Probes",
+      "url": "https://arxiv.org/html/2507.14624v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Point cloud",
+      "url": "https://en.wikipedia.org/wiki/Point_cloud",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

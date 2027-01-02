@@ -1,0 +1,31 @@
+{
+  "term": "Hit testing",
+  "aka": ["Hit test"],
+  "meaning": "Working out which thing on the screen lies under the mouse pointer or finger, so that a click goes to the right one.",
+  "definition": "Determining which rendered element lies at a given point, typically under the pointer.",
+  "phrases": [
+    "how does the browser know what I clicked on",
+    "invisible layer on top swallows clicks meant for the button",
+    "find the drawn object under the mouse in my diagram editor",
+    "players tap the little tree in my drawing and the house behind gets selected",
+    "in the sims i point at a chair and exactly that chair lights up",
+    "i press the button but nothing happens because something see-through lies above it",
+    "which object is under cursor",
+    "grandpa asks how the tablet feels which picture his finger is on"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Pointer Events",
+      "url": "https://www.w3.org/TR/pointerevents/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hit-testing",
+      "url": "https://en.wikipedia.org/wiki/Hit-testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Web-safe font",
+  "aka": ["web-safe typeface"],
+  "meaning": "Lettering such as Arial or Georgia that a website can count on, because nearly every computer already has it and visitors need not download anything.",
+  "definition": "Font preinstalled so widely that web pages can rely on it without downloading.",
+  "phrases": [
+    "which fonts can I use that everyone already has on their computer",
+    "my website's lettering looks different on my friend's computer",
+    "why old websites all used Verdana, Arial or Times New Roman",
+    "my fancy lettering turns into something ugly on other people's computers, what always works",
+    "my newsletter keeps showing in times new roman in outlook, which lettering works everywhere",
+    "the site shows the same letters on every computer without loading anything extra",
+    "preinstalled fonts for websites",
+    "i only cook with what every kitchen already has, now the same for website letters"
+  ],
+  "examples": [
+    {
+      "work": "Core fonts for the Web",
+      "kind": "software",
+      "year": null,
+      "how": "Microsoft's free package spread Arial, Georgia and Verdana to many computers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Web-safe font",
+      "url": "https://en.wikipedia.org/wiki/Web-safe_font",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "System Font Stack",
+      "url": "https://css-tricks.com/snippets/css/system-font-stack/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

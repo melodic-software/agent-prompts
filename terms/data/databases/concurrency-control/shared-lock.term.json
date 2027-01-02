@@ -1,0 +1,38 @@
+{
+  "term": "Shared lock",
+  "aka": ["S lock", "read lock"],
+  "meaning": "Many people may look at the same record together, but while anyone is looking, nobody may change it.",
+  "definition": "Lock mode several transactions can hold together for reading, blocking exclusive locks.",
+  "phrases": [
+    "my update waits until everyone else has finished reading the row",
+    "let many readers in but keep writers out meanwhile",
+    "SELECT ... FOR SHARE in MySQL blocks another session's update",
+    "nobody should edit the price while i calculate with it, but others may look",
+    "sql server says my session is waiting on lck_m_s",
+    "two of us can open the row at once but my change just sits there",
+    "many readers allowed, writers wait",
+    "museum rule: any number may look at the painting, no one repaints it meanwhile"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft SQL Server",
+      "kind": "software",
+      "year": null,
+      "how": "Lists it as mode S among its lock modes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PostgreSQL documentation: Explicit Locking",
+      "url": "https://www.postgresql.org/docs/current/explicit-locking.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Microsoft Learn: Transaction locking and row versioning guide",
+      "url": "https://learn.microsoft.com/en-us/sql/relational-databases/sql-server-transaction-locking-and-row-versioning-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

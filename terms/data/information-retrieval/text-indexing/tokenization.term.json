@@ -1,0 +1,31 @@
+{
+  "term": "Tokenization",
+  "aka": [],
+  "meaning": "Before text can be searched, the computer must cut it into single words or pieces, and decide what to do with 'don't', 'e-mail' or 'New York'.",
+  "definition": "Splitting of text into tokens, the units that an index or model processes.",
+  "phrases": [
+    "split a sentence into separate words for a search index",
+    "searching 'wifi' does not find 'wi-fi' because of the hyphen",
+    "how does search work for Chinese, which has no spaces",
+    "our search treats rock'n'roll as three things and finds rubbish",
+    "openai's page that colors my sentence in little chunks",
+    "my program made 'new', 'york' and a lonely comma out of it",
+    "chop text into words",
+    "like slicing sausage, but where do i put the knife in mother-in-law"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Tokenization algorithms, Hugging Face Transformers",
+      "url": "https://huggingface.co/docs/transformers/tokenizer_summary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Search engine indexing",
+      "url": "https://en.wikipedia.org/wiki/Search_engine_indexing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Timing attack",
+  "aka": ["Timing side-channel attack"],
+  "meaning": "An attacker works out a secret only by measuring how long the computer takes to answer, because some guesses take slightly longer than others.",
+  "definition": "Side-channel attack inferring secrets from variations in computation or response time.",
+  "phrases": [
+    "wrong passwords with a correct start get a slightly slower answer",
+    "stop response speed from giving away parts of a secret token",
+    "can someone steal a key just by using a stopwatch",
+    "could strangers learn our api token just from how fast we say no",
+    "lucky thirteen, where tiny delays in the answer gave away web cookies",
+    "login with a real username answers slower than with a made-up one",
+    "response delay leaks secret",
+    "mum takes longer to say no when i'm close to where the presents are hidden"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Why Constant-Time Crypto?",
+      "url": "https://www.bearssl.org/constanttime.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Auditing Prompt Caching in Language Model APIs",
+      "url": "https://arxiv.org/abs/2502.07776",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Timing attack",
+      "url": "https://en.wikipedia.org/wiki/Timing_attack",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

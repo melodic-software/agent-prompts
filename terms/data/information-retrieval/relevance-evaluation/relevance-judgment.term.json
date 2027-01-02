@@ -1,0 +1,37 @@
+{
+  "term": "Relevance judgment",
+  "aka": ["relevance assessment"],
+  "meaning": "A person looks at a search phrase and one result, and records whether, or how well, that result answers it, so that search quality can be measured.",
+  "definition": "Assessor's decision, human or model, on how well a document meets a query's information need.",
+  "phrases": [
+    "people scoring search results as good or bad for each query",
+    "I need an answer key to test whether our search got better",
+    "what are the human ratings in TREC test collections called",
+    "hiring students to mark which hits answer the question, what is this task called",
+    "google pays quality raters to grade pages from fails to meet up to fully meets",
+    "i get a question and a web page and must click useful, partly useful or useless",
+    "human labels for search results",
+    "like a wine taster, but for hits: look, think, give it 0 to 3"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LLMs-as-Judges: A Comprehensive Survey on LLM-based Evaluation Methods",
+      "url": "https://arxiv.org/html/2412.05579",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Relevance (information retrieval)",
+      "url": "https://en.wikipedia.org/wiki/Relevance_(information_retrieval)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

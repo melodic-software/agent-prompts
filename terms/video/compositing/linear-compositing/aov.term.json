@@ -1,0 +1,43 @@
+{
+  "term": "AOV",
+  "aka": ["arbitrary output variable"],
+  "meaning": "While making a computer-generated picture, the software also saves chosen ingredients as separate images, such as only reflections, only shadows or any value the artist defines.",
+  "definition": "Auxiliary renderer output image holding one chosen quantity, such as a light component, depth or custom data.",
+  "phrases": [
+    "get only the reflections of my 3D scene as an extra image",
+    "change shine after rendering without calculating the whole scene again",
+    "3D renderer setting that writes extra images beside the final one",
+    "i need the wetness value from my shader written into its own file",
+    "arnold settings with diffuse, specular and sss i can tick to get more files",
+    "my exr has loads of extra pictures in it, one only shiny bits, one only skin glow",
+    "extra shader outputs saved with render",
+    "ask the kitchen for sauce, meat and spice in separate bowls, with 3d pictures"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "AOV Output Node, Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/output/aov.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What's New in Nuke, Nuke Studio, and Hiero 17.1",
+      "url": "https://learn.foundry.com/nuke/17.1/content/release_notes/nuke_17.1.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Slap comp",
+      "url": "https://www.sidefx.com/docs/houdini/copernicus/slap_comp.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Global Illumination Shadow Layers",
+      "url": "https://diglib.eg.org/bitstreams/a4aafd74-7b07-4dca-8e92-17bd409063f1/download",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    }
+  ]
+}

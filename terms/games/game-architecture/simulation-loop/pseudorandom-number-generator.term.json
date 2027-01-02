@@ -1,0 +1,37 @@
+{
+  "term": "Pseudorandom number generator",
+  "aka": ["PRNG"],
+  "meaning": "A computer makes numbers that look like dice rolls but are calculated, so the same starting number always gives the same series again.",
+  "definition": "Deterministic algorithm producing a random-looking number sequence from an initial seed.",
+  "phrases": [
+    "same starting number should rebuild the exact same random world",
+    "why do my dice rolls repeat in the same order every launch",
+    "friends typed the same world code and got identical mountains",
+    "random levels, but i must replay the exact one a player complained about",
+    "pokemon speedrunners get the same wild monster every time by pressing at the exact moment",
+    "program shows 42, 17, 8 and after a restart again 42, 17, 8",
+    "calculated dice numbers from start value",
+    "is the computer really throwing dice or only doing sums that look like it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 9380: Hashing to Elliptic Curves",
+      "url": "https://www.rfc-editor.org/rfc/rfc9380",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Controlled experiments on the web: survey and practical guide",
+      "url": "https://ai.stanford.edu/~ronnyk/2009controlledExperimentsOnTheWebSurvey.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pseudorandom number generator",
+      "url": "https://en.wikipedia.org/wiki/Pseudorandom_number_generator",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

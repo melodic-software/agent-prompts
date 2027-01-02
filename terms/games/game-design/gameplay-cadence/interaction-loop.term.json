@@ -1,0 +1,31 @@
+{
+  "term": "Interaction loop",
+  "aka": ["loop", "learning loop"],
+  "meaning": "You try something, see what happens, understand a bit more and try again better; the same small cycle repeats all through the game.",
+  "definition": "Repeated cycle of player action, simulation, feedback and updated mental model.",
+  "phrases": [
+    "I try, see the result, learn and try again",
+    "is this feature repeated with growing skill or seen only once",
+    "every Angry Birds shot teaches me how to aim the next",
+    "players repeat the same mistake because nothing shows them what their move caused",
+    "portal test rooms: shoot a wall, look, think, shoot a smarter wall",
+    "i press something, watch, go aha, press something cleverer",
+    "action feedback understanding repeat cycle",
+    "baby drops the spoon again and again to find out how the world works, games too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Loops and Arcs",
+      "url": "https://lostgarden.com/2012/04/30/loops-and-arcs/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Solving the logistics issues in multiplayer games - MCV/DEVELOP",
+      "url": "https://mcvuk.com/?p=79034",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

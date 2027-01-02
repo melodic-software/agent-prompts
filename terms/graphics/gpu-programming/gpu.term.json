@@ -1,0 +1,55 @@
+{
+  "term": "GPU",
+  "aka": ["graphics processing unit"],
+  "meaning": "The chip in a computer or console that draws the picture by doing thousands of small calculations at the same time.",
+  "definition": "Massively parallel processor, originally designed for rendering graphics and now also used for general computation.",
+  "phrases": [
+    "chip that draws the picture in my computer",
+    "which part do I upgrade for smoother games",
+    "processor that does thousands of small calculations at once",
+    "my new game is choppy and a friend says my card is too weak",
+    "the expensive nvidia geforce thing that gamers and ai people keep buying",
+    "a part inside the pc with its own fans that the monitor plugs into",
+    "graphics card main chip parallel",
+    "grandson wants a better picture machine brain for his computer"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What Is a GPU? How It Works, Types & Uses",
+      "url": "https://unity.com/glossary/graphics-processing-unit-gpu",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Applying Effects — OpenToonz 1.7.1 documentation",
+      "url": "https://opentoonz.readthedocs.io/en/latest/applying_special_fx.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memory-Efficient Object-Oriented Programming on GPUs",
+      "url": "https://arxiv.org/pdf/1908.05845",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Video Game Graphics and Players’ Perception of Subjective Realism",
+      "url": "https://eprints.bournemouth.ac.uk/35717/8/NESTOROVA%2C%20Viktoria_M.Res._2020.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Framebuffers",
+      "url": "https://learnopengl.com/Advanced-OpenGL/Framebuffers",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "term": "Interpreter (programming)",
+  "aka": ["interpreter"],
+  "meaning": "A program that reads code and carries it out right away, without first turning it into a separate file to run.",
+  "definition": "Program that executes source code or bytecode directly, without first compiling it into object code.",
+  "phrases": [
+    "run code straight away without building it first",
+    "what actually runs my script file",
+    "type a line of code and see the result at once",
+    "i want to try python lines one by one without any build step",
+    "the >>> prompt that answers as soon as i press enter",
+    "it runs down my script and stops at the first broken line",
+    "executes code directly line by line",
+    "like a live translator at a meeting, but for program code"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary - Python documentation",
+      "url": "https://docs.python.org/3/glossary.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Maglev - V8's Fastest Optimizing JIT (V8 blog)",
+      "url": "https://v8.dev/blog/maglev",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Bytecode Virtual Machine, Crafting Interpreters",
+      "url": "https://craftinginterpreters.com/a-bytecode-virtual-machine.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Afferent coupling",
+  "aka": ["Ca", "incoming coupling"],
+  "meaning": "How many other parts of a program rely on this one, and so could break when you change it.",
+  "definition": "Coupling metric: number of outside classes or packages that depend on classes within a given package.",
+  "phrases": [
+    "count how many packages would break if I change this one",
+    "find out which module everything else leans on",
+    "code report shows a number for incoming arrows per package",
+    "i am scared to touch this file because half the system seems to use it",
+    "which column in the jdepend report tells how many classes use my package",
+    "i see a box in the middle with dozens of arrows pointing at it",
+    "number of users per module",
+    "how many people fall over if this one acrobat steps away"
+  ],
+  "examples": [
+    {
+      "work": "NDepend",
+      "kind": "software",
+      "year": null,
+      "how": "Reports it for assemblies, namespaces, types and methods."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ArchUnit User Guide",
+      "url": "https://www.archunit.org/userguide/html/000_Index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Software package metrics",
+      "url": "https://en.wikipedia.org/wiki/Software_package_metrics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

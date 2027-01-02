@@ -1,0 +1,44 @@
+{
+  "term": "Content descriptor",
+  "aka": [],
+  "meaning": "The few words or little pictures beside a game's age label that give the reason for it, such as blood, strong language or drugs.",
+  "definition": "Rating label naming the content that led to an age rating.",
+  "phrases": [
+    "little spider and fist pictures on the back of game boxes",
+    "where does it say why a game is rated for teens",
+    "Mortal Kombat box lists blood and gore next to the letter",
+    "it says 16 on the box but is it the swearing or the blood",
+    "gta 5 lists nudity, strong language and drugs on the back beside the m",
+    "there is a black square with a syringe on the back of my game",
+    "reason printed next to age label",
+    "food packs list nuts and milk, where does a game list fear or swearing"
+  ],
+  "examples": [
+    {
+      "work": "Pan European Game Information",
+      "kind": "standard",
+      "year": 2003,
+      "how": "Uses icons for violence, fear, drugs and other content."
+    },
+    {
+      "work": "Entertainment Software Rating Board",
+      "kind": "standard",
+      "year": 1994,
+      "how": "Prints short phrases such as Blood and Gore beside the letter."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ESRB Ratings Guide",
+      "url": "https://www.esrb.org/ratings-guide/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What do the labels mean? (PEGI)",
+      "url": "https://pegi.info/what-do-the-labels-mean",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Over-refusal",
+  "aka": ["false refusal", "exaggerated safety"],
+  "meaning": "The AI turns down a harmless request because it sounds dangerous, such as how to kill a computer process.",
+  "definition": "Safety-trained model's refusal of harmless requests that resemble harmful ones.",
+  "phrases": [
+    "chatbot won't help with something completely harmless",
+    "AI too cautious, says it can't assist with a normal question",
+    "asked how to kill weeds and the assistant gave me a lecture",
+    "i write crime novels and it won't let my villain poison anybody",
+    "goody-2, the joke chatbot that finds every question too dangerous",
+    "i only asked how to shoot a photo in the dark and it said i can't help",
+    "chatbot says no to normal questions",
+    "like a nervous lifeguard who even forbids splashing"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "OR-Bench: An Over-Refusal Benchmark for Large Language Models",
+      "url": "https://arxiv.org/abs/2405.20947",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Thinking Twice Makes Large Language Models Safer and More Helpful",
+      "url": "https://aclanthology.org/2026.findings-acl.1812.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    }
+  ]
+}

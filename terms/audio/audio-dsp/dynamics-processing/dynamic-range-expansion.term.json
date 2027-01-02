@@ -1,0 +1,31 @@
+{
+  "term": "Dynamic range expansion",
+  "aka": ["expansion", "expander"],
+  "meaning": "Quiet parts are automatically made even quieter, so that the gap between soft and loud grows and hiss between words sinks away.",
+  "definition": "Dynamics processing that increases dynamic range by changing gain according to signal level and a threshold.",
+  "phrases": [
+    "Push background hiss down between words without cutting it off abruptly",
+    "Squashed recording sounds flat, I want bigger loud and soft differences",
+    "Old cassette music has lost its punch, can levels spread apart again?",
+    "between my sentences you hear the whole room, those quiet bits should sink further",
+    "the old dbx box from the seventies that gave squashed records their punch back",
+    "when i stop talking the fan noise gently sinks away instead of being chopped off",
+    "make quiet parts even quieter",
+    "the opposite of squishing, i want to unsquish my song"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Live Audio Effect Reference (Ableton Reference Manual)",
+      "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dynamic range expansion",
+      "url": "https://en.wikipedia.org/wiki/Dynamic_range_expansion",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

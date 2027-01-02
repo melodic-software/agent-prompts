@@ -1,0 +1,37 @@
+{
+  "term": "String concatenation",
+  "aka": [],
+  "meaning": "A program glues sentence pieces together, such as \"You have \" + 3 + \" files\", so translators cannot change the word order.",
+  "definition": "Joining strings end to end in code; an internationalization defect when it assembles sentences from fragments.",
+  "phrases": [
+    "translated sentences have the words in the wrong order",
+    "translators get fragments like \"of the\" without the rest of the sentence",
+    "Japanese version reads like scrambled pieces around the player's name",
+    "german translator cannot put the verb at the end because the sentence arrives in bits",
+    "monkey island builds its line give this to that out of separate words",
+    "the code has plus signs between half sentences",
+    "sentence glued from pieces in code",
+    "like a ransom note made of cut-out words that somebody then has to put into french"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "UAX #15: Unicode Normalization Forms",
+      "url": "https://www.unicode.org/reports/tr15/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Concatenation",
+      "url": "https://en.wikipedia.org/wiki/Concatenation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Scaling localization from 1 to 100 languages: A practical guide for SaaS teams | SimpleLocalize",
+      "url": "https://simplelocalize.io/blog/posts/scaling-localization-1-to-100-languages/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

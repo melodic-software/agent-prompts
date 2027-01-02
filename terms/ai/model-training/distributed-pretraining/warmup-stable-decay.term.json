@@ -1,0 +1,31 @@
+{
+  "term": "Warmup-stable-decay",
+  "aka": ["WSD", "trapezoidal schedule"],
+  "meaning": "While a model learns, its step size rises quickly, stays at one level for most of the time, and drops sharply only at the end.",
+  "definition": "Learning-rate schedule with linear warmup, long constant plateau and brief final decay.",
+  "phrases": [
+    "keep the learning step constant and lower it only near the end",
+    "I don't know yet how long I will train my model",
+    "loss drops suddenly in the last part of the training run",
+    "cosine needs a fixed end in advance, but i may get more compute later",
+    "the learning rate plan from minicpm, flat for ages and then a quick drop",
+    "the curve looks like a table, up, long flat top, down at the right",
+    "flat learning rate final drop schedule",
+    "learning speed like a plane, climb, cruise for hours, then land"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Understanding Warmup-Stable-Decay Learning Rates: A River Valley Loss Landscape Perspective",
+      "url": "https://arxiv.org/abs/2410.05192",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Learning Rate Scheduling - Dive into Deep Learning",
+      "url": "https://d2l.ai/chapter_optimization/lr-scheduler.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

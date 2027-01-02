@@ -1,0 +1,31 @@
+{
+  "term": "LambdaMART",
+  "aka": [],
+  "meaning": "A well-known method that learns the best order of search results by adding many small decision trees, each correcting the swaps that hurt the top of the list most.",
+  "definition": "Learning-to-rank algorithm that trains gradient-boosted decision trees with gradients weighted by ranking metric changes.",
+  "phrases": [
+    "hand-tuned weights no longer improve the order of our search results",
+    "train many small decision trees to put results in the best order",
+    "which tree-based method wins contests for ordering web search results",
+    "i have 50 signals per search hit and judged examples, which tree model should order them",
+    "xgboost has an objective called rank:ndcg, what is the method behind it",
+    "each new tree fixes the places where two results stand in the wrong order",
+    "boosted trees for ordering search results",
+    "sounds like a greek letter and a supermarket, it sorts search hits"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Learning to Rank",
+      "url": "https://xgboost.readthedocs.io/en/stable/tutorials/learning_to_rank.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "From RankNet to LambdaRank to LambdaMART: An Overview",
+      "url": "https://www.microsoft.com/en-us/research/publication/from-ranknet-to-lambdarank-to-lambdamart-an-overview/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

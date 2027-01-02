@@ -1,0 +1,31 @@
+{
+  "term": "Depth bias",
+  "aka": ["Z-bias", "polygon offset"],
+  "meaning": "Nudging a surface slightly nearer or farther in the computer's distance comparison, so a poster on a wall stops flickering or a surface stops speckling itself with shadow.",
+  "definition": "Offset added to depth values to prevent Z-fighting and shadow acne.",
+  "phrases": [
+    "poster on my wall flickers as if both surfaces fight",
+    "push one surface slightly forward so it always wins over another",
+    "striped dark speckles on lit floors in my 3D scene",
+    "my shadows have zebra stripes, which little offset fixes that",
+    "slider on a unity lamp that removes stripes but makes shadows float away from feet",
+    "road markings lying right on the street flicker when i move",
+    "small offset against coplanar flicker",
+    "like putting a thin sheet under a photo so it sits just above the wall"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Microsoft Learn: Depth Bias",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/direct3d11/d3d10-graphics-programming-guide-output-merger-stage-depth-bias",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Self-shadowing",
+      "url": "https://en.wikipedia.org/wiki/Self-shadowing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

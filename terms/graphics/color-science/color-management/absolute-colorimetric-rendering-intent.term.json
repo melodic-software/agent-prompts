@@ -1,0 +1,37 @@
+{
+  "term": "Absolute colorimetric rendering intent",
+  "aka": ["Absolute colorimetric"],
+  "meaning": "A print preview that also imitates the paper: its yellowish white appears as a tint in the blank areas, and colors that cannot be printed are cut to the nearest.",
+  "definition": "Rendering intent that keeps in-gamut colors colorimetrically exact, including source white point, and clips out-of-gamut colors.",
+  "phrases": [
+    "my print preview makes the white background look yellowish",
+    "I want to imitate newspaper paper color on my proof printer",
+    "which conversion setting keeps a brand color exact, even the paper tint",
+    "need a test print on bright paper that pretends to be cream newsprint",
+    "photoshop print menu has four ways to convert, i mean the one that tints the white",
+    "empty areas of my test page come out light beige, not blank",
+    "proof print showing paper tint",
+    "i sell wallpaper, the test sheet should show our yellowish stock, not the printer's white"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Color Module Level 5",
+      "url": "https://www.w3.org/TR/css-color-5/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Color management",
+      "url": "https://en.wikipedia.org/wiki/Color_management",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

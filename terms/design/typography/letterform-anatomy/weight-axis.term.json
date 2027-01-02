@@ -1,0 +1,31 @@
+{
+  "term": "Weight axis",
+  "aka": ["wght axis", "wght"],
+  "meaning": "The slider in an adjustable lettering file that moves only the stroke thickness, from hairline to very fat, and can stop anywhere in between, such as 450.",
+  "definition": "Registered variable font axis, tagged wght, controlling stroke weight.",
+  "phrases": [
+    "slide the letters smoothly from thin to fat and stop anywhere",
+    "I need something between regular and medium, like 450",
+    "text on a website that gradually thickens when I hover over it",
+    "bold is too much and regular is too weak on my dark background, i want in between",
+    "iphone lock screen has a slider that makes the clock digits thinner or thicker",
+    "only the strokes get heavier when i drag it, nothing leans or gets rounder",
+    "stroke thickness slider thin to black",
+    "i want to feed the letters a little so they put on some fat, but not too much"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Registered design-variation axis tag wght",
+      "url": "https://learn.microsoft.com/en-us/typography/opentype/spec/dvaraxistag_wght",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using Fonts — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/ui/gui_using_fonts.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

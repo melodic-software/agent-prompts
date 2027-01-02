@@ -1,0 +1,50 @@
+{
+  "term": "Game publisher",
+  "aka": ["Video game publisher", "Publisher"],
+  "meaning": "The company that pays for a game made by someone else, advertises it and gets it into shops.",
+  "definition": "Company that funds, markets and distributes games developed by its own studios or external game developers.",
+  "phrases": [
+    "two company logos at the start, which one didn't make the game",
+    "small team needs someone to fund and advertise our game",
+    "what did Devolver do for Hotline Miami",
+    "our little team can program but has no money and no contacts to shops",
+    "ea put the money into it takes two though hazelight built it",
+    "first logo is the company that sold it, not the one that made it",
+    "company funding and marketing others' games",
+    "bands have a record label, who does that job for video games"
+  ],
+  "examples": [
+    {
+      "work": "Cult of the Lamb",
+      "kind": "game",
+      "year": 2022,
+      "how": "Made by Massive Monster, brought to market by Devolver Digital."
+    },
+    {
+      "work": "It Takes Two",
+      "kind": "game",
+      "year": 2021,
+      "how": "Made by Hazelight Studios, brought to market by Electronic Arts."
+    },
+    {
+      "work": "Hotline Miami",
+      "kind": "game",
+      "year": 2012,
+      "how": "Made by a tiny team, brought to market by Devolver Digital."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Copyright Infringement in the Video Game Industry",
+      "url": "https://Wipo.Int/edocs/mdocs/enforcement/en/wipo_ace_15/wipo_ace_15_4.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Video game publisher",
+      "url": "https://en.wikipedia.org/wiki/Video_game_publisher",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

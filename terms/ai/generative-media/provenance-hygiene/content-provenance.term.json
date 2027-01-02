@@ -1,0 +1,31 @@
+{
+  "term": "Content provenance",
+  "aka": ["Media provenance", "Digital content provenance"],
+  "meaning": "A record you can check of where a picture, clip or recording came from: who or what made it, when, and how it was changed since.",
+  "definition": "Verifiable record of a media asset's origin, authorship and edit history.",
+  "phrases": [
+    "how can I check where this picture really came from",
+    "I want to prove my photo was not made by a computer",
+    "news site shows who took a photo and how it was edited",
+    "this war photo goes around everywhere, i want to know its whole story",
+    "google's about this image tells me when a picture first showed up",
+    "a page lists camera, date, cropped by, brightened by",
+    "traceable origin and history of picture",
+    "antique dealer: who had the painting before, but for online pictures"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Coalition for Content Provenance and Authenticity",
+      "url": "https://c2pa.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Content Authenticity Initiative",
+      "url": "https://en.wikipedia.org/wiki/Content_Authenticity_Initiative",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

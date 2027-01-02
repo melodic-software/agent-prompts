@@ -1,0 +1,37 @@
+{
+  "term": "Pixel grid",
+  "aka": [],
+  "meaning": "The raster of tiny screen squares that lines in a small symbol should line up with, so their edges look crisp instead of blurry.",
+  "definition": "Grid of screen pixels, shown in design software, to which artwork aligns for crisp edges.",
+  "phrases": [
+    "thin lines in my small symbol look blurry on screen",
+    "make one pixel lines sharp instead of gray and fuzzy",
+    "squares that appear when I zoom far into a design in Figma",
+    "my tiny symbol has smudgy edges because the line sits between two screen dots",
+    "photoshop shows tiny boxes when i zoom in all the way",
+    "the line should be black but it's two gray ones next to each other",
+    "line up with screen squares",
+    "cross stitch lady: every line must sit on the little squares or it looks fuzzy"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Create pixel-perfect art in Illustrator",
+      "url": "https://helpx.adobe.com/illustrator/using/pixel-perfect.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Font hinting",
+      "url": "https://en.wikipedia.org/wiki/Font_hinting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "8-Point Grid (Spec)",
+      "url": "https://spec.fm/specifics/8-pt-grid",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

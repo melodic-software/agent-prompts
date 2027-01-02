@@ -1,0 +1,49 @@
+{
+  "term": "Configuration file",
+  "aka": ["config file"],
+  "meaning": "A file of settings that a program reads, so you can change how it behaves without reprogramming it.",
+  "definition": "File holding settings that a program reads to control its behavior without code changes.",
+  "phrases": [
+    "text file where the program keeps its settings",
+    "change the game options by editing a file",
+    "found an ini file in the folder, what is it",
+    "where to put values so I need not recompile",
+    "app reads a yaml or json with preferences",
+    "players tweak hidden graphics values in a document",
+    "separate the settings from the code",
+    "my tool forgets choices, where should they be saved"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "TeleAI-Safety: A comprehensive LLM jailbreaking benchmark towards attacks, defenses, and evaluations",
+      "url": "https://arxiv.org/pdf/2512.05485v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Testing Configurations - The Fuzzing Book",
+      "url": "https://www.fuzzingbook.org/html/ConfigurationFuzzer.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Softcoding",
+      "url": "https://en.wikipedia.org/wiki/Softcoding",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Command Line Interface Guidelines",
+      "url": "https://clig.dev/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Google SRE - Deployment Strategies for Product Launches",
+      "url": "https://sre.google/sre-book/reliable-product-launches/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

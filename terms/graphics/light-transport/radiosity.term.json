@@ -1,0 +1,43 @@
+{
+  "term": "Radiosity",
+  "aka": [],
+  "meaning": "Lighting method where matte surfaces pass light to each other, giving soft glow and color spill indoors.",
+  "definition": "Global illumination method that solves the exchange of diffuse light between surface patches.",
+  "phrases": [
+    "soft indirect light bouncing around a matte room",
+    "old method for precomputing realistic indoor lighting",
+    "divide walls into patches that share light",
+    "red wall tints the white floor in a baked scene",
+    "early games with smooth baked soft shadows",
+    "light calculation that ignores shiny reflections",
+    "Cornell box paper lighting technique",
+    "patch by patch bounce lighting"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary - Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/glossary/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Gaussian Light Transport",
+      "url": "https://arxiv.org/pdf/2609.11430",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data-Driven Methods for Interactive Simulation of Complex Phenomena",
+      "url": "https://www.csd.cmu.edu/sites/default/files/phd-thesis/CMU-CS-14-136.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rendering (computer graphics)",
+      "url": "https://en.wikipedia.org/wiki/Rendering_(computer_graphics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

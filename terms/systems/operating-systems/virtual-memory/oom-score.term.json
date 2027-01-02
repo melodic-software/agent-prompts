@@ -1,0 +1,49 @@
+{
+  "term": "OOM score",
+  "aka": ["Badness score"],
+  "meaning": "A number for each running program that tells how likely the system is to end it first when memory runs out.",
+  "definition": "Per-process Linux value, based mainly on memory use, that ranks victims for the OOM killer.",
+  "phrases": [
+    "Why was my database chosen to die and not the browser?",
+    "Protect an important program from being ended when RAM is full",
+    "What does this per-process number under /proc on Linux mean?",
+    "sshd should be the very last thing to go when ram is full",
+    "number from -1000 to 1000 that kubernetes sets so some pods die later than others",
+    "a file in /proc gives 667 for firefox, higher than for the rest",
+    "ranking which program dies first, ram",
+    "points list of who must leave the overloaded boat first, for linux programs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The /proc Filesystem - The Linux Kernel documentation",
+      "url": "https://docs.kernel.org/filesystems/proc.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Proc pid oom score.5.en",
+      "url": "https://man.archlinux.org/man/proc_pid_oom_score.5.en.raw",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Scroll to navigation",
+      "url": "https://manpages.debian.org/testing/manpages/proc_pid_oom_score.5.en.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "5.3.12. /proc/<PID>/",
+      "url": "https://docs.redhat.com/en/documentation/Red_Hat_Enterprise_Linux/5/html/deployment_guide/s2-proc-pid",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Black Friday 2025 – NPI EA (cat = Baeldung on Linux)",
+      "url": "https://www.baeldung.com/linux/memory-overcommitment-oom-killer",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

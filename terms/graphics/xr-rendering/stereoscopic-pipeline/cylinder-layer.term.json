@@ -1,0 +1,31 @@
+{
+  "term": "Cylinder layer",
+  "aka": ["cylindrical layer"],
+  "meaning": "A curved screen that wraps around me inside the headset, laid in by the system itself, so its text stays sharp from edge to edge.",
+  "definition": "Composition layer mapped onto the inside of a cylinder segment, typically for curved panels and text.",
+  "phrases": [
+    "wide bent menu around me with sharp text in the headset",
+    "show a big curved monitor in goggles without blurry letters",
+    "flat panel is hard to read at the sides, bend it toward me",
+    "my wide timeline is fuzzy at both ends, wrap it round the viewer and keep it crisp",
+    "ultrawide mac screen in vision pro that bends around my chair",
+    "i stand in the middle and the words go round me like inside a can",
+    "bent panel, crisp letters, headset system",
+    "reading the label of a jam jar from inside the jar, but in goggles"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "WebXR Layers API Level 1",
+      "url": "https://www.w3.org/TR/webxrlayers-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "XrCompositionLayerCylinderKHR",
+      "url": "https://registry.khronos.org/OpenXR/specs/1.0/man/html/XrCompositionLayerCylinderKHR.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

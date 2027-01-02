@@ -1,0 +1,26 @@
+{
+  "term": "Build permission",
+  "aka": ["Building privilege"],
+  "meaning": "On your piece of land, only people you allow can place or remove walls. Everybody else who tries gets a refusal.",
+  "definition": "Right deciding who may place, change or remove structures in an area.",
+  "phrases": [
+    "why can't I place a wall here, it says I'm not allowed",
+    "stop strangers from changing my house on a shared server",
+    "let my friends add rooms but nobody else",
+    "some kid bricked up my front door, how do i keep others off my plot",
+    "rust, the cupboard that decides who may build around my hut",
+    "i try to put a floor down and it turns red, this is her plot",
+    "who may place blocks here",
+    "do i need the landlord's yes before drilling a hole, in a survival game"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Build Permissions¶",
+      "url": "https://worldguard.readthedocs.io/en/latest/build-perms/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

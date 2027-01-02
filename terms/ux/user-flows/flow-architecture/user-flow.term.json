@@ -1,0 +1,43 @@
+{
+  "term": "User flow",
+  "aka": ["UX flow"],
+  "meaning": "The route someone takes through an app or site, screen by screen, from where they arrive, through their choices, to getting done what they came for.",
+  "definition": "Diagram or path of a user's steps and decisions through a product toward a goal.",
+  "phrases": [
+    "which screens do people pass through before they have bought something",
+    "plan the route through our app from arrival to finished booking",
+    "see where visitors turn off on their way to signing up",
+    "shoppers vanish somewhere between the product and the thank you page, what way do they take",
+    "on airbnb i go from search to house to dates to payment, what is that trip called",
+    "first the start page, then i choose a size, then the cart, then i pay",
+    "route from landing page to goal",
+    "museum guide: i know how visitors wander through our rooms, how about my website"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What is Wireframing? Types, Steps, and Examples | Figma",
+      "url": "https://www.figma.com/resource-library/what-is-wireframing/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "User Journeys vs. User Flows (Nielsen Norman Group)",
+      "url": "https://www.nngroup.com/articles/user-journeys-vs-user-flows/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Hierarchical Task Analysis? | IxDF",
+      "url": "https://ixdf.org/literature/topics/hierarchical-task-analysis",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Simplifying User Journey vs User Flow for Newbies",
+      "url": "https://copyhackers.com/2023/10/user-journey-vs-user-flow/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

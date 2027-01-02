@@ -1,0 +1,31 @@
+{
+  "term": "Service locator",
+  "aka": ["service locator pattern"],
+  "meaning": "Code that needs a helper, such as sound or logging, asks one central directory for it by name, instead of creating it or being handed it.",
+  "definition": "Pattern in which code requests dependencies from a central registry that returns an implementation.",
+  "phrases": [
+    "one central place where any code can ask for the audio system",
+    "code looks up its helpers in a registry, hiding what it needs",
+    "get the logger anywhere without creating it each time",
+    "tired of passing the sound player through every constructor, can code just ask for it",
+    "getsystemservice in android, you ask by name and get the clipboard or the alarm",
+    "i call something like services dot get audio and it gives me the sound thing",
+    "global lookup for logger and audio",
+    "like a hotel reception, you ask for a plumber and they send one, but in code"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Service locator pattern",
+      "url": "https://en.wikipedia.org/wiki/Service_locator_pattern",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Service Locator, Game Programming Patterns",
+      "url": "https://gameprogrammingpatterns.com/service-locator.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

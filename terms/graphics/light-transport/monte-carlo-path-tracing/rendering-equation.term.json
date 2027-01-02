@@ -1,0 +1,31 @@
+{
+  "term": "Rendering equation",
+  "aka": ["Light transport equation", "LTE"],
+  "meaning": "The one formula behind realistic computer pictures: light leaving a point is what it glows by itself plus all arriving light that it throws on toward you.",
+  "definition": "Integral equation giving outgoing radiance as emitted radiance plus reflected incoming radiance.",
+  "phrases": [
+    "which single formula do all realistic renderers try to solve",
+    "the math for glow plus all incoming light bounced toward the eye",
+    "integral over incoming light, surface behavior and angle from my graphics course",
+    "i want to understand what all these render programs are calculating underneath",
+    "the famous formula by kajiya from 1986 my professor writes on the board",
+    "long line with l, an integral sign over a half dome and a cosine at the end",
+    "one formula for all light",
+    "what leaves a spot equals what it makes itself plus its share of what comes in"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Rendering equation",
+      "url": "https://en.wikipedia.org/wiki/Rendering_equation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Probability Theory for Physically Based Rendering: Part 2",
+      "url": "https://jacco.ompf2.com/2019/12/13/probability-theory-for-physically-based-rendering-part-2/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

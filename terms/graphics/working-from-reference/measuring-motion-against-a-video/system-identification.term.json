@@ -1,0 +1,37 @@
+{
+  "term": "System identification",
+  "aka": ["SysID"],
+  "meaning": "I have recordings of how something really moved and want to find the weight, friction and stiffness values that make my simulation move the same way.",
+  "definition": "Building or calibrating a mathematical model of a dynamic system from measured input and output data.",
+  "phrases": [
+    "which friction and weight make my simulated ball bounce like the filmed one",
+    "my robot behaves differently from its simulation, tune the model from recordings",
+    "set cloth stiffness from a video of real cloth",
+    "my drone flies differently than in the simulator, i have its flight logs, what now",
+    "how do flight simulator makers get a plane's behavior from test flight recordings",
+    "i wiggle the motor, record what it does, and get a model that answers the same",
+    "model from recorded input and output",
+    "mechanic here, i bounce the car and know its shock absorber, can software do that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "MuJoCo documentation: Computation",
+      "url": "https://mujoco.readthedocs.io/en/stable/computation/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "[2008.03582v1] A novel residual whitening based training to avoid overfitting",
+      "url": "https://arxiv.org/abs/2008.03582v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "System identification",
+      "url": "https://en.wikipedia.org/wiki/System_identification",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

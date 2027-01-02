@@ -1,0 +1,31 @@
+{
+  "term": "Cyclical encoding",
+  "aka": ["Cyclical feature encoding", "Sine-cosine encoding", "Trigonometric encoding"],
+  "meaning": "My model thinks that 23:00 and midnight, or December and January, are far apart, and I want to place such values on a circle so that the ends meet.",
+  "definition": "Feature encoding that maps a periodic value to sine and cosine coordinates on a circle.",
+  "phrases": [
+    "model treats 23:00 and midnight as far apart",
+    "how do I feed hour of day or month into a regression",
+    "two columns instead of one so that December sits next to January",
+    "my bike rental predictor jumps at midnight as if a new world started",
+    "kaggle bike sharing notebooks where the hour becomes a sine and a cosine column",
+    "wind from 359 degrees and from 1 degree is nearly the same, my table disagrees",
+    "hour as sine and cosine",
+    "put the months on a clock face so new year's eve touches new year's day"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Time-related feature engineering, scikit-learn",
+      "url": "https://scikit-learn.org/stable/auto_examples/applications/plot_cyclical_feature_engineering.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CyclicalFeatures, Feature-engine",
+      "url": "https://feature-engine.trainindata.com/en/latest/user_guide/creation/CyclicalFeatures.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

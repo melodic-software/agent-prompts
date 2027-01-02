@@ -1,0 +1,50 @@
+{
+  "term": "T-pose",
+  "aka": [],
+  "meaning": "A 3D person standing stiffly upright with both arms stretched straight out to the sides, as the neutral starting stance or as a famous glitch in games.",
+  "definition": "Reference pose for modeling and rigging: upright, arms stretched horizontally to the sides.",
+  "phrases": [
+    "game person frozen with arms straight out to the sides",
+    "neutral stance with level arms for attaching a skeleton",
+    "people gliding with outstretched arms in Cyberpunk 2077",
+    "my imported figure ignores the walking animation and just stands like a scarecrow",
+    "meme where a kid asserts dominance with arms held out",
+    "enemy slides toward me like an airplane",
+    "arms sideways character glitch",
+    "game man stands like the christ statue in rio"
+  ],
+  "examples": [
+    {
+      "work": "Cyberpunk 2077",
+      "kind": "game",
+      "year": 2020,
+      "how": "Glitches at release left some characters standing with arms stretched out."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Biped Setup",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/kinefx--biped_setup.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary • Unity 6.7 User Manual • 6000.7 • Unity Editor",
+      "url": "https://docs.unity.com/en-us/engine/6000.7/manual/glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "T-pose",
+      "url": "https://en.wikipedia.org/wiki/T-pose",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "T-Pose Meaning and Real Production Uses | RebusFarm",
+      "url": "https://rebusfarm.net/blog/what-is-a-t-pose-in-3d-animation-and-why-it-s-still-used",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

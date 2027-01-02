@@ -1,0 +1,37 @@
+{
+  "term": "Separable filter",
+  "aka": ["Separable convolution"],
+  "meaning": "A trick for faster blurs: one big square calculation is split into a pass along the rows and a pass down the columns, with the same result.",
+  "definition": "Filter whose 2D kernel factors into row and column passes of one dimension each.",
+  "phrases": [
+    "make a large blur faster by going sideways first and then down",
+    "why does this blur shader run twice, across and then up",
+    "my big blur is too slow because it reads hundreds of pixels",
+    "25 by 25 smoothing takes forever, cut the work but keep the look",
+    "learnopengl's glow lesson that bounces between a horizontal and a vertical step",
+    "after step one it is smeared sideways, after step two it is soft everywhere",
+    "row pass column pass same blur",
+    "butter the toast crosswise first and then lengthwise, it ends up just as even"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Vulkan specification: Image operations",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/textures.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Separable filter",
+      "url": "https://en.wikipedia.org/wiki/Separable_filter",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Video Game Blurs (and how the best one works)",
+      "url": "https://blog.frost.kiwi/dual-kawase/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Motion-to-photon latency",
+  "aka": ["MTP latency"],
+  "meaning": "The short delay between moving my head in the headset and seeing the picture change to match, which makes the world lag or swim when it is too long.",
+  "definition": "Delay from a user's physical movement until the display emits light showing its result.",
+  "phrases": [
+    "virtual world lags behind when I turn my head",
+    "how fast must a headset react so I don't feel sick",
+    "the room seems to swim when I look around in VR",
+    "my homemade goggles react too late, how do i measure how late",
+    "john carmack's twenty millisecond rule for vr",
+    "i shake my head and the picture arrives a tiny bit afterwards",
+    "head turn until picture updates, milliseconds",
+    "satellite interview where the answer comes late, but for looking around"
+  ],
+  "examples": [
+    {
+      "work": "Oculus Rift",
+      "kind": "device",
+      "year": null,
+      "how": "Cutting the delay after head movement was a central aim of its design."
+    }
+  ],
+  "sources": [
+    {
+      "title": "What Is Motion-to-Photon Latency? Why It Matters in XR",
+      "url": "https://unity.com/glossary/motion-to-photon-latency",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Traffic Characteristics of Extended Reality",
+      "url": "https://arxiv.org/pdf/2304.07908",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    }
+  ]
+}

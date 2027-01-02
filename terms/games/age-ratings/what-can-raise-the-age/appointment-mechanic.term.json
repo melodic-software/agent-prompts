@@ -1,0 +1,45 @@
+{
+  "term": "Appointment mechanic",
+  "aka": ["Play-by-appointment", "appointment dynamic", "appointment gaming"],
+  "meaning": "The game sets a time when you should come back, such as when your crops are ripe, and you gain by being there or lose something by staying away.",
+  "definition": "Design that makes players return at a set time to collect a reward or avoid loss.",
+  "phrases": [
+    "game makes me come back at a certain hour or my crops die",
+    "want players to return later today without sending them messages",
+    "farm game where you plant now and must harvest in four hours",
+    "my wife gets up at night because something in her game will be ready",
+    "animal crossing sells turnips only on sunday mornings, so i have to be there",
+    "game says see you at 6 pm and gives me extra if i show up",
+    "return at set hour or lose",
+    "game like a cake in the oven, be back when it is done or it burns"
+  ],
+  "examples": [
+    {
+      "work": "Clash Royale",
+      "kind": "game",
+      "year": 2016,
+      "how": "Won chests take hours to open, so players come back for them."
+    },
+    {
+      "work": "FarmVille",
+      "kind": "game",
+      "year": 2009,
+      "how": "Crops ripen after hours and wither if they are left too long."
+    }
+  ],
+  "sources": [
+    {
+      "title": "What do the labels mean? (PEGI)",
+      "url": "https://pegi.info/what-do-the-labels-mean",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Games that retain: A developer and expert perspective on improving retention in mobile games",
+      "url": "https://services.google.com/fh/files/events/googleplay_games_that_retain_nov_2021.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

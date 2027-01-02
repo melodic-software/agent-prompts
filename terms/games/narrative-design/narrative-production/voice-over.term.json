@@ -1,0 +1,50 @@
+{
+  "term": "Voice-over",
+  "aka": ["VO"],
+  "meaning": "You hear someone speak over the pictures without seeing them talk, as in a documentary; game makers use the word for all recorded spoken lines.",
+  "definition": "Separately recorded speech laid over picture or gameplay; in game production, all recorded character lines.",
+  "phrases": [
+    "someone talks over the pictures but is never shown speaking",
+    "record an actor's lines for my game characters",
+    "the calm speaker in nature documentaries",
+    "need somebody with a nice deep tone to talk across my company film",
+    "morgan freeman telling us about penguins while we only see the penguins",
+    "i hear a man but only see lions",
+    "speaking over pictures, speaker not seen",
+    "the invisible man in the advert who tells you to buy washing powder"
+  ],
+  "examples": [
+    {
+      "work": "Bastion",
+      "kind": "game",
+      "year": 2011,
+      "how": "A narrator comments on the player's actions."
+    },
+    {
+      "work": "Planet Earth",
+      "kind": "series",
+      "year": 2006,
+      "how": "An unseen narrator explains the animal scenes."
+    },
+    {
+      "work": "Sunset Boulevard",
+      "kind": "film",
+      "year": 1950,
+      "how": "A dead man tells the story over the pictures."
+    }
+  ],
+  "sources": [
+    {
+      "title": "English (USA) Timed Text Style Guide - Netflix",
+      "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/217350977-English-USA-Timed-Text-Style-Guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Voice-over",
+      "url": "https://en.wikipedia.org/wiki/Voice-over",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

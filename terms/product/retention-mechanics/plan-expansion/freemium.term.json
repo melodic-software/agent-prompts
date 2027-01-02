@@ -1,0 +1,44 @@
+{
+  "term": "Freemium",
+  "aka": ["freemium model", "freemium pricing"],
+  "meaning": "The basic version costs nothing for as long as you like, and only people who want more pay for the bigger version.",
+  "definition": "Business model offering a permanently free basic tier and paid premium features or capacity.",
+  "phrases": [
+    "basic version costs nothing forever, extras cost money",
+    "attract many people at no cost and earn from a few",
+    "listen to music with ads, or pay to remove them",
+    "do i ever have to pay if the small version is enough for me",
+    "dropbox gives me 2 gigabytes for nothing and wants money for more",
+    "price page says 0 dollars on the left and pro on the right, no end date",
+    "zero cost start, pay for more",
+    "bread and water are on the house, you pay only if you want cheese"
+  ],
+  "examples": [
+    {
+      "work": "Dropbox",
+      "kind": "software",
+      "year": null,
+      "how": "Free accounts have little storage, and paid plans have more."
+    },
+    {
+      "work": "Spotify",
+      "kind": "software",
+      "year": null,
+      "how": "Free listening with ads, and a paid plan without them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Freemium",
+      "url": "https://en.wikipedia.org/wiki/Freemium",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tiered pricing 101 - Stripe",
+      "url": "https://stripe.com/resources/more/tiered-pricing-101-a-guide-for-a-strategic-approach",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

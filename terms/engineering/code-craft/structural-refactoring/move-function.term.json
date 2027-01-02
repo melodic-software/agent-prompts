@@ -1,0 +1,31 @@
+{
+  "term": "Move function",
+  "aka": ["Move method"],
+  "meaning": "A piece of behavior sits in one class or file but works mainly with things from another, so you relocate it there and redirect everyone who uses it.",
+  "definition": "Refactoring that relocates a function to the class or module whose elements it uses most.",
+  "phrases": [
+    "this calculation is in the wrong file, how do I relocate it safely",
+    "code that uses only the other class and nothing from its own",
+    "our account class calculates fees that really depend on the account type",
+    "this method asks another class for everything, it should live over there",
+    "f6 in intellij sends a method to another class",
+    "i cut it from one file, pasted it in another and fixed the calls",
+    "relocate method to fitting class",
+    "the cook is sitting in accounting, give him a desk in the kitchen"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Move Function (Refactoring catalog)",
+      "url": "https://refactoring.com/catalog/moveFunction.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Inappropriate Intimacy - Refactoring.Guru",
+      "url": "https://refactoring.guru/smells/inappropriate-intimacy",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

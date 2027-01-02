@@ -1,0 +1,37 @@
+{
+  "term": "Direct-to-reverberant ratio",
+  "aka": ["DRR", "direct-to-reverberant energy ratio"],
+  "meaning": "How strong the straight-from-source sound is compared with the room's echoes, which tells your ears how far away it is.",
+  "definition": "Energy of direct sound relative to reverberant energy, a main cue for distance.",
+  "phrases": [
+    "far voices sound more roomy than close ones",
+    "how to make something feel distant indoors",
+    "balance between clear source and room wash",
+    "distance cue beyond just turning volume down",
+    "speaker sounds far from the mic in a call",
+    "adjust echo amount as the character walks away",
+    "measure how much is room versus voice",
+    "quiet but still sounds right next to me"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Acoustics Chapter One: Localization",
+      "url": "https://cmtext.com/acoustics/chapter1_localization.php",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "6 Electroacoustics",
+      "url": "https://www.tonmeister.ca/main/textbook/intro_to_sound_recordingch7.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dereverberation",
+      "url": "https://en.wikipedia.org/wiki/Dereverberation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "In-engine cutscene",
+  "aka": ["Real-time cutscene", "in-engine cinematic"],
+  "meaning": "A story scene that the game draws live with the same characters and places you play with, so your chosen outfit shows up in it.",
+  "definition": "Cutscene rendered in real time by the game engine with its own assets, instead of video playback.",
+  "phrases": [
+    "my character wears my own armor in the story scene",
+    "story scenes that look exactly like the game while playing",
+    "how does The Witcher 3 show my chosen clothes in conversations",
+    "don't want to ship gigabytes of video, let the game itself act out the scene",
+    "in mass effect my own shepard's face shows up in all the big story moments",
+    "i wore a silly hat and it was still on my head in the sad story bit",
+    "story scene drawn live game graphics",
+    "the puppets from the game act the play themselves, nobody puts on a film"
+  ],
+  "examples": [
+    {
+      "work": "Metal Gear Solid",
+      "kind": "game",
+      "year": 1998,
+      "how": "Story scenes use the same character models as play."
+    }
+  ],
+  "sources": [
+    {
+      "title": "What Is CGI Animation? How It Works and Examples",
+      "url": "https://unity.com/glossary/cgi-animation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cutscene",
+      "url": "https://en.wikipedia.org/wiki/Cutscene",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

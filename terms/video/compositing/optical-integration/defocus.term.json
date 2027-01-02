@@ -1,0 +1,31 @@
+{
+  "term": "Defocus",
+  "aka": ["lens defocus", "bokeh blur"],
+  "meaning": "An added part is too crisp for its place in the shot, so it is blurred the way a real lens does it, with bright points growing into round discs.",
+  "definition": "Blur simulating out-of-focus optics, spreading each point into the shape of the aperture.",
+  "phrases": [
+    "make the background look out of focus like a real lens",
+    "small lights should become round glowing discs when blurred",
+    "added object is too sharp for a blurry background",
+    "normal blur just smears my night street, the lamps don't swell up like in a photo",
+    "iphone portrait mode look, but i want to add it to one layer in my effects program",
+    "traffic lights turned into big soft coins when i switched the blur type",
+    "blur like real camera lens",
+    "when i take my glasses off street lamps become big balls, do that to my clip"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Defocus Node, Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/compositing/types/filter/blur/defocus.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bokeh",
+      "url": "https://en.wikipedia.org/wiki/Bokeh",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

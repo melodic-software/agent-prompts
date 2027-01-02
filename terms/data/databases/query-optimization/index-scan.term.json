@@ -1,0 +1,37 @@
+{
+  "term": "Index scan",
+  "aka": [],
+  "meaning": "To find a few rows, the system first looks in a sorted lookup list, then goes straight to the places noted there, like using the register of a book.",
+  "definition": "Access path that finds matching index entries, then fetches the corresponding table rows.",
+  "phrases": [
+    "find a few rows through a sorted list instead of reading everything",
+    "look up one customer among millions in an instant",
+    "why does the database jump back and forth between lookup list and table",
+    "want the database to jump right to the five matching rows, not wade through",
+    "cookbook register says potato page 12 and 80, then i flip there, database word for that",
+    "plan now mentions idx_email, then fetches the row, and it's super quick",
+    "uses index, then fetches rows",
+    "taxi driver looks up the street in the map register, gets square d4, drives there"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Using EXPLAIN (PostgreSQL documentation)",
+      "url": "https://www.postgresql.org/docs/current/using-explain.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Active Record Query Interface, Rails Guides",
+      "url": "https://guides.rubyonrails.org/active_record_querying.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Query optimization",
+      "url": "https://en.wikipedia.org/wiki/Query_optimization",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

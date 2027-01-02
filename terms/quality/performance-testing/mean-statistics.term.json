@@ -1,0 +1,37 @@
+{
+  "term": "Mean (statistics)",
+  "aka": ["average", "arithmetic mean"],
+  "meaning": "Add all the numbers up and share the total equally among them.",
+  "definition": "Sum of a set of values divided by their count.",
+  "phrases": [
+    "Add up all response times and divide by how many",
+    "What is the typical value, computed from the total?",
+    "One number to summarize a list of measurements",
+    "Why do a few huge values drag my typical time up?",
+    "The AVG function in a spreadsheet",
+    "Load report column showing the middle-ish time from all samples",
+    "the add and divide number",
+    "Balance point of my measurements"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Azure Monitor metrics aggregation and display explained - Azure Monitor | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/azure-monitor/metrics/metrics-aggregation-explained",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Experiments | Documentation - Roblox Creator Hub",
+      "url": "https://create.roblox.com/docs/production/experiments",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Operational Reviews (in-product) | PagerDuty Docs",
+      "url": "https://docs.pagerduty.com/incident-management/analytics/operational-reviews",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

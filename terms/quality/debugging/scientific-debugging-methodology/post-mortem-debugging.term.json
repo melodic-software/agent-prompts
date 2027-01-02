@@ -1,0 +1,31 @@
+{
+  "term": "Post-mortem debugging",
+  "aka": [],
+  "meaning": "Finding out why a program died by studying the snapshot it left behind, after it has already stopped running.",
+  "definition": "Debugging after a program has crashed or ended, from core dumps, call stacks and logs.",
+  "phrases": [
+    "program already died overnight, can I still find out why",
+    "want to examine a customer's crash from the file it saved",
+    "server went down at 3 am and all we have is its memory file",
+    "it only fails at the customer's site, all we ever get is the leftover file",
+    "csi-style autopsy for a program that is already dead",
+    "i load the file into the debugger and look around in the stopped program",
+    "analyze memory file after program died",
+    "fire investigator reads the ashes the next morning, same for a server that died"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Out-Of-Place debugging: a debugging architecture to reduce debugging interference",
+      "url": "https://arxiv.org/pdf/1811.02034",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Debugging",
+      "url": "https://en.wikipedia.org/wiki/Debugging",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

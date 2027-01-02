@@ -1,0 +1,31 @@
+{
+  "term": "Alphabetic baseline",
+  "aka": ["roman baseline"],
+  "meaning": "The invisible line that English letters stand on, like the rule in a school notebook, with the tails of g and p hanging below it.",
+  "definition": "Baseline on which Latin, Greek and Cyrillic glyphs rest; reference for their vertical alignment.",
+  "phrases": [
+    "what is the invisible line that letters sit on called",
+    "Japanese and English words on one line sit at different heights",
+    "the ruled line children write on in school notebooks",
+    "i place words at height 100 in my code, what part of them sits at 100",
+    "in calligraphy class letters stood on one pencil line and the tails went under it",
+    "the bottoms of a, b and c all touch one line, only the j dips under",
+    "line latin letters stand on",
+    "the chalk string i snap before painting a shop sign so the words stand level"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Inline Layout Module Level 3",
+      "url": "https://www.w3.org/TR/css-inline-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Baseline tags - OpenType specification",
+      "url": "https://learn.microsoft.com/en-us/typography/opentype/spec/baselinetags",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

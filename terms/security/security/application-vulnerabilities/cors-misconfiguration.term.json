@@ -1,0 +1,31 @@
+{
+  "term": "CORS misconfiguration",
+  "aka": ["cross-origin resource sharing misconfiguration"],
+  "meaning": "A server tells browsers that any website may read its replies, even for signed-in users, so a hostile page can quietly collect your private data.",
+  "definition": "Overly permissive CORS policy, such as reflecting any origin while allowing credentials.",
+  "phrases": [
+    "our server approves every website that asks to read its replies",
+    "check whether strange sites can read our signed-in users' data",
+    "visited a shady page and it could read my account details elsewhere",
+    "our server just repeats whatever origin comes in and also allows cookies, is that dangerous",
+    "portswigger lab where the site reflects my origin and i steal the admin's api key",
+    "i set it to a star to make the error go away, now the security tester complains",
+    "access-control-allow-origin header too permissive",
+    "receptionist tells my private stuff to any visitor who gives any company name"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Cross-origin resource sharing (CORS), PortSwigger Web Security Academy",
+      "url": "https://portswigger.net/web-security/cors",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OWASP Abuse Case Cheat Sheet",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Abuse_Case_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

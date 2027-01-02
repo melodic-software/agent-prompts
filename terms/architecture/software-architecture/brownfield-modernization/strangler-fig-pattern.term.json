@@ -1,0 +1,37 @@
+{
+  "term": "Strangler fig pattern",
+  "aka": ["strangler fig application", "strangler pattern", "strangler fig"],
+  "meaning": "Replace an old system bit by bit: new parts grow around it and take over one function after another, until nothing uses the old one and it can go.",
+  "definition": "Incremental legacy migration: a facade routes requests to old or new system until the old retires.",
+  "phrases": [
+    "our old system is too big to rewrite, how to replace it gradually",
+    "send some pages to the new program and the rest to the old one",
+    "complete rewrite failed twice, looking for a safer way",
+    "we can't stop the business for two years while you rebuild the whole thing",
+    "martin fowler saw a plant in australia slowly swallow its host tree and named it after that",
+    "some menu items open the new look and others still open the old gray screens",
+    "replace legacy piece by piece behind proxy",
+    "renovating a house room by room while the family keeps living in it, but for programs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Strangler Fig pattern",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/strangler-fig",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Strangler fig pattern",
+      "url": "https://en.wikipedia.org/wiki/Strangler_fig_pattern",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Strangler Fig",
+      "url": "https://martinfowler.com/bliki/StranglerFigApplication.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

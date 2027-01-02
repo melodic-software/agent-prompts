@@ -1,0 +1,31 @@
+{
+  "term": "Run-to-run variance",
+  "aka": ["Run-to-run variation", "trial-to-trial variance", "run-to-run variability"],
+  "meaning": "You run exactly the same test five times without changing anything, and get a different time each time. How far apart are those results?",
+  "definition": "Variation in results across repeated runs of the same test under identical conditions.",
+  "phrases": [
+    "same code, same computer, but the test takes different times",
+    "can I trust a 2 percent gain if results jump around anyway",
+    "game benchmark gives a different score every time I start it",
+    "before i compare two versions i need to know how far apart identical runs are",
+    "cinebench gave me 1480, then 1512, then 1465 and i touched nothing",
+    "pressed start five times and got five different seconds",
+    "identical runs different results",
+    "same cake every week and it's never done at the same minute, my program too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Random interleaving, Google Benchmark",
+      "url": "https://github.com/google/benchmark/blob/main/docs/random_interleaving.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Apodex Discovery: Reality Benchmarks and Environments for Evaluating and Building Discoverative Artificial Intelligence",
+      "url": "https://arxiv.org/pdf/2608.11341",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

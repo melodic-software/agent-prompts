@@ -1,0 +1,31 @@
+{
+  "term": "Virtual actor",
+  "aka": ["Grain"],
+  "meaning": "Each player or device gets its own small program object that you can always call by its identity; the system starts it somewhere when needed and removes it when idle.",
+  "definition": "Actor that logically always exists and is activated by the runtime when called.",
+  "phrases": [
+    "one small object per player without managing which server it lives on",
+    "objects wake up when called and disappear from memory when idle",
+    "how did the Halo online services handle millions of players",
+    "millions of gadgets, and i do not want to care where the code for each one runs",
+    "microsoft orleans, where i just ask for player 42 and it is there",
+    "i call an object by its id and never have to create or delete it",
+    "addressable object, activated on demand",
+    "a genie who is there when you say his name and gone when nobody calls"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Microsoft Learn: Microsoft Orleans overview",
+      "url": "https://learn.microsoft.com/en-us/dotnet/orleans/overview",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Democratizing Scalable Cloud Applications: Transactional Stateful Functions on Streaming Dataflows",
+      "url": "https://arxiv.org/pdf/2512.17429",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

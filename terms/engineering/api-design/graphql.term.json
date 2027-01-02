@@ -1,0 +1,49 @@
+{
+  "term": "GraphQL",
+  "aka": [],
+  "meaning": "A way for an app to ask a server for precisely the pieces of data it wants, all in one request.",
+  "definition": "Query language and runtime for APIs in which clients request exactly the fields they need from a typed schema.",
+  "phrases": [
+    "ask the server for only the fields I need",
+    "one request instead of five to build a screen",
+    "alternative to REST with a single endpoint",
+    "mobile app downloads too much unused data",
+    "query language for web APIs with a schema",
+    "Facebook created way of fetching data",
+    "client decides the shape of the response",
+    "graph query api thing"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "An Object Sync Engine for Local-first Apps",
+      "url": "https://stack.convex.dev/object-sync-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GraphQL: Security",
+      "url": "https://graphql.org/learn/security/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "REL03-BP03 Provide service contracts per API - AWS Well-Architected Framework",
+      "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/rel03-bp03.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Evolving API Pagination at Slack | Engineering at Slack",
+      "url": "https://slack.engineering/evolving-api-pagination-at-slack/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OWASP GraphQL Cheat Sheet",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/GraphQL_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

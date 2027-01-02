@@ -1,0 +1,31 @@
+{
+  "term": "Audio beacon",
+  "aka": [],
+  "meaning": "A repeating tone comes from the direction of the place you should go, and guides players who cannot see the screen.",
+  "definition": "Spatialized repeating sound at a target that conveys its direction and distance by ear.",
+  "phrases": [
+    "sound that tells blind players where to go",
+    "how do I find the door without seeing it",
+    "phone app that clicks from the direction of my destination",
+    "i'm blind and keep running into walls, something should ping where the exit is",
+    "microsoft soundscape plays a tone in my headphones from where the cafe is",
+    "the beeping gets centered in my headphones when i turn toward the goal",
+    "directional sound leads to goal",
+    "like the ticking at the crosswalk, it tells me which way to walk, but in games"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Microsoft Soundscape",
+      "url": "https://www.microsoft.com/en-us/research/product/soundscape/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "[2208.14573] Uncovering Visually Impaired Gamers’ Preferences for Spatial Awareness Tools Within Video Games",
+      "url": "https://ar5iv.labs.arxiv.org/html/2208.14573",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

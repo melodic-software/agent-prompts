@@ -1,0 +1,50 @@
+{
+  "term": "Scrypt",
+  "aka": [],
+  "meaning": "A specific 2009 recipe for storing logins that fills lots of computer memory on purpose, so special cracking chips gain little; some digital coins later used it for mining.",
+  "definition": "Memory-hard password-based KDF designed by Colin Percival.",
+  "phrases": [
+    "login storage function that eats memory to slow down graphics cards",
+    "derive a key from a passphrase so special cracking chips gain little",
+    "which algorithm does Litecoin mining use instead of SHA-256",
+    "cracking rigs with custom chips worry me, need a login scrambler older than argon2",
+    "dogecoin miners need other machines than bitcoin miners because of this calculation",
+    "settings are called n, r and p, and n must be a power of two",
+    "colin percival tarsnap key function",
+    "the login grinder from a backup service that hogs the whole workbench on purpose"
+  ],
+  "examples": [
+    {
+      "work": "RFC 7914",
+      "kind": "standard",
+      "year": 2016,
+      "how": "Specifies the function and its three cost settings."
+    },
+    {
+      "work": "Litecoin",
+      "kind": "software",
+      "year": null,
+      "how": "Uses it for mining instead of the function that Bitcoin uses."
+    },
+    {
+      "work": "Tarsnap",
+      "kind": "software",
+      "year": null,
+      "how": "The backup service for which the function was created."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 7914: The scrypt Password-Based Key Derivation Function",
+      "url": "https://www.rfc-editor.org/rfc/rfc7914.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Scrypt",
+      "url": "https://en.wikipedia.org/wiki/Scrypt",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Composed message processor",
+  "aka": [],
+  "meaning": "One order contains different kinds of items; each must be handled by a different specialist system, and afterward everything should come back together as one order.",
+  "definition": "Composite pattern that splits a message, routes the parts for processing and aggregates the results.",
+  "phrases": [
+    "order with mixed items must be checked by two different warehouses",
+    "break a message apart, treat each part differently, then reassemble it",
+    "insurance claim with several parts, each handled by another department",
+    "books, downloads and gift cards in one cart need separate checks but one confirmation",
+    "hohpe book example where widgets and gadgets go to separate stock checks and rejoin",
+    "my order gets taken apart, every line goes somewhere else, then it is whole again",
+    "split, route each piece, merge again",
+    "garage sends the tires, paint and engine to different people, then it's one car again"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Composed Message Processor - Apache Camel",
+      "url": "https://camel.apache.org/components/latest/eips/composed-message-processor.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Composed Message Processor - Enterprise Integration Patterns",
+      "url": "https://www.enterpriseintegrationpatterns.com/patterns/messaging/DistributionAggregate.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

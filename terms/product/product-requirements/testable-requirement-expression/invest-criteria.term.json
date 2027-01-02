@@ -1,0 +1,37 @@
+{
+  "term": "INVEST criteria",
+  "aka": ["INVEST"],
+  "meaning": "A six-letter memory aid for checking whether a small piece of planned work is well formed: separate from others, open to discussion, useful, possible to size, small and checkable.",
+  "definition": "User story quality checklist: independent, negotiable, valuable, estimable, small and testable.",
+  "phrases": [
+    "six letter checklist for good backlog items",
+    "how to tell whether a work item is well written and small enough",
+    "independent, negotiable, valuable, estimable, small, testable",
+    "our tickets are huge and hang on each other, how do i check them",
+    "something like smart for goals, but for the cards we put in a sprint",
+    "i go through six letters for each card, is it small, can we check it",
+    "six letter check for work cards",
+    "sounds like putting money into stocks but it's about writing good tickets"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Backlog Management | The GitLab Handbook",
+      "url": "https://handbook.gitlab.com/handbook/customer-success/professional-services-engineering/professional-services-delivery-methodology/backlog-management/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Working in small batches",
+      "url": "https://dora.dev/capabilities/working-in-small-batches/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "INVEST (mnemonic)",
+      "url": "https://en.wikipedia.org/wiki/INVEST_(mnemonic)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

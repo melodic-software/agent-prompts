@@ -1,0 +1,44 @@
+{
+  "term": "Horizontal scaling",
+  "aka": ["scaling out", "scale-out"],
+  "meaning": "To cope with more visitors, you add more machines that share the work, instead of buying one bigger, stronger machine.",
+  "definition": "Increasing capacity by adding instances or nodes that share the load.",
+  "phrases": [
+    "add more servers when the shop gets busy instead of a bigger one",
+    "one server cannot take all our visitors, how do I split them up",
+    "handle a ticket sale rush with many ordinary machines side by side",
+    "biggest machine on offer is already too small, what now",
+    "google ran on thousands of cheap pcs rather than one supercomputer",
+    "i slid it from 2 to 6 machines and the site got quick again",
+    "more machines not stronger ones",
+    "supermarket opens more checkouts rather than hiring one super fast cashier"
+  ],
+  "examples": [
+    {
+      "work": "Kubernetes",
+      "kind": "software",
+      "year": null,
+      "how": "Can change the number of running copies to match demand."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Deployment Stamps pattern, Azure Architecture Center",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/deployment-stamp",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Word list - Google developer documentation style guide",
+      "url": "https://developers.google.com/style/word-list",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Horizontal scaling",
+      "url": "https://en.wikipedia.org/wiki/Horizontal_scaling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

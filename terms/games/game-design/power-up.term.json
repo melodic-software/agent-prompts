@@ -1,0 +1,51 @@
+{
+  "term": "Power-up",
+  "aka": [],
+  "meaning": "You touch an item lying in the game world and at once your character becomes stronger, faster or untouchable, usually only for a while or until you get hit.",
+  "definition": "Collectible object that grants an immediate, often temporary, ability or stat boost.",
+  "phrases": [
+    "item that makes you invincible for a few seconds",
+    "I want players to grab something and feel strong for a moment",
+    "what are the mushroom and the star in Mario called",
+    "my platformer needs little surprises lying around that change the hero for a moment",
+    "pac-man swallows the big dot and can eat ghosts for a while",
+    "i ran over a flower and now i can throw fire until somebody bumps me",
+    "pick up item temporary boost",
+    "popeye eats spinach and gets strong, what is that thing in a video game"
+  ],
+  "examples": [
+    {
+      "work": "Super Mario Bros. Wonder",
+      "kind": "game",
+      "year": 2023,
+      "how": "Items change Mario's form and give him new abilities."
+    },
+    {
+      "work": "Super Mario Bros.",
+      "kind": "game",
+      "year": 1985,
+      "how": "A mushroom makes Mario bigger, and a star makes him invincible."
+    },
+    {
+      "work": "Pac-Man",
+      "kind": "game",
+      "year": 1980,
+      "how": "Large pellets let Pac-Man eat the ghosts for a short time."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Level Design Patterns in 2D Games",
+      "url": "https://par.nsf.gov/servlets/purl/10132604",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Power-up",
+      "url": "https://en.wikipedia.org/wiki/Power-up",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

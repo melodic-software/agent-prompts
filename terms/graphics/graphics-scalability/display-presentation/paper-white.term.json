@@ -1,0 +1,34 @@
+{
+  "term": "Paper white",
+  "aka": ["HDR reference white", "paper white level"],
+  "meaning": "The brightness at which an HDR game or video shows an ordinary white page, menu or subtitle, well below the sparkle of sun and lamps.",
+  "definition": "Luminance in nits assigned to diffuse white in HDR, leaving headroom above for highlights.",
+  "phrases": [
+    "menus and subtitles are blinding in HDR",
+    "HDR game looks too dim overall though the sun is bright",
+    "slider for interface or normal white brightness in HDR game settings",
+    "white subtitles wake up my wife when we watch at night with the bright mode on",
+    "cyberpunk 2077 picture options, not the maximum but the one around 200 nits",
+    "i move the slider and the menu gets lighter, but the sun stays the same",
+    "normal white level extra bright games",
+    "office clerk, a letter on screen should be as light as one on my desk",
+    "paper white",
+    "UI brightness",
+    "reference white"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DirectXTK: ToneMapPostProcess",
+      "url": "https://github.com/microsoft/DirectXTK/wiki/ToneMapPostProcess",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS Color HDR Module Level 1",
+      "url": "https://www.w3.org/TR/css-color-hdr-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

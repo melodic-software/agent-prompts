@@ -1,0 +1,31 @@
+{
+  "term": "Stencil masking",
+  "aka": ["stencil mask"],
+  "meaning": "One shape works like a hole cut in cardboard: another picture or object appears only inside that shape, and everything outside it stays untouched.",
+  "definition": "Restricting drawing to a region previously marked in the stencil buffer.",
+  "phrases": [
+    "the other world shows only inside the doorway shape",
+    "show an object only where another shape covers the screen",
+    "how does Portal keep the far room inside the oval",
+    "minimap should be round, everything that sticks out of the circle must not appear",
+    "antichamber cube shows a different thing inside through each side",
+    "the skeleton only shows where i hold the magnifying glass",
+    "reveal object only inside shape",
+    "cookie cutter for pictures, only what is inside the star stays"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Tiled Shading",
+      "url": "https://www.cse.chalmers.se/~uffe/tiled_shading_preprint.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "5 ways to draw an outline",
+      "url": "https://ameye.dev/notes/rendering-outlines/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

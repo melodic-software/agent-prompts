@@ -1,0 +1,49 @@
+{
+  "term": "Matroska",
+  "aka": ["MKV"],
+  "meaning": "A movie file that can carry several languages and subtitles inside it, but that some TVs and editors refuse to open.",
+  "definition": "Open container format holding video, audio and subtitle tracks in one file.",
+  "phrases": [
+    "movie file with several languages and subtitles in one",
+    "my editing program will not import this recording from OBS",
+    "open file type that can hold picture, sound and chapters together",
+    "i want one film file with english and japanese audio plus subtitles",
+    "the .mkv files obs saves so a crash doesn't ruin them",
+    "my tv says unsupported format for a file ending in mkv",
+    "container multiple audio subtitle tracks",
+    "the russian nesting doll movie file"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "ffmpeg Documentation",
+      "url": "https://ffmpeg.org/ffmpeg.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RFC 9639: Free Lossless Audio Codec (FLAC)",
+      "url": "https://www.rfc-editor.org/rfc/rfc9639.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of digital audio",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_digital_audio",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Media container formats",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Containers",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is WebM | Video Glossary | Mux",
+      "url": "https://www.mux.com/video-glossary/webm",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

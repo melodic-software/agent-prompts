@@ -1,0 +1,38 @@
+{
+  "term": "Event loop",
+  "aka": ["Message loop"],
+  "meaning": "I want a single worker that endlessly takes the next thing that happened, such as a click or an arrived answer, and runs the matching piece of code.",
+  "definition": "Control loop that waits for events and dispatches each to its handler, one at a time.",
+  "phrases": [
+    "how can JavaScript handle many things with only one thread",
+    "program that sits waiting for clicks and reacts to each in turn",
+    "what keeps a window app running between mouse clicks",
+    "how does my little game notice key presses without starting a thread for each",
+    "node.js runs on one thread and still serves everyone, what turns inside it",
+    "settimeout with zero still runs after my other lines, why",
+    "single thread takes callbacks in turn",
+    "like a receptionist who answers one ringing phone after another all day"
+  ],
+  "examples": [
+    {
+      "work": "Node.js",
+      "kind": "software",
+      "year": null,
+      "how": "Serves many connections with one main event loop."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Reading 23: Mutual Exclusion",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/23-mutual-exclusion/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Event loop",
+      "url": "https://en.wikipedia.org/wiki/Event_loop",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "TLA+",
+  "aka": [],
+  "meaning": "A well-known language by Leslie Lamport for writing down designs of concurrent and distributed systems in mathematics, so that a tool can try every possible run.",
+  "definition": "Lamport's formal specification language, based on set theory and temporal logic of actions, for concurrent systems.",
+  "phrases": [
+    "language Amazon engineers used to find design bugs in cloud services",
+    "write my distributed design so a tool can try every order",
+    "check a design for rare timing mistakes before writing code",
+    "our replication bug shows up once a month, no test reproduces it, check the idea itself",
+    "the man who made latex also invented this and teaches it in a video course",
+    "i write modules with slashes and backslashes for and and or, then run tlc",
+    "lamport design language for distributed systems",
+    "three letters and a plus sign, something for checking server designs"
+  ],
+  "examples": [
+    {
+      "work": "Specifying Systems",
+      "kind": "book",
+      "year": 2002,
+      "how": "Leslie Lamport's textbook teaches the language and its tools."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The TLA+ Home Page",
+      "url": "https://lamport.azurewebsites.net/tla/tla.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "TLA+",
+      "url": "https://en.wikipedia.org/wiki/TLA%2B",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Shadow acne",
+  "aka": [],
+  "meaning": "Dark stripes, dots or ripples crawl over surfaces that should be evenly lit, as if the ground were wrongly darkening itself in a fine pattern.",
+  "definition": "Artifact of striped or dotted false self-shadowing, from limited shadow map precision.",
+  "phrases": [
+    "ugly striped pattern all over the sunlit floor in my game",
+    "get rid of zebra lines on lit walls",
+    "dark speckles on the ground after turning on sun shadows",
+    "i switched on sun shadows and now my whole floor looks dirty",
+    "minecraft with shaders, barcode stripes on the sides of blocks at sunset",
+    "thin dark lines everywhere that wiggle when i move, though nothing stands in the light",
+    "striped floor shadow glitch",
+    "my castle has a rash, little dark spots on all the sunny walls"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Common Techniques to Improve Shadow Depth Maps",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/dxtecharts/common-techniques-to-improve-shadow-depth-maps",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LearnOpenGL: Shadow Mapping",
+      "url": "https://learnopengl.com/Advanced-Lighting/Shadows/Shadow-Mapping",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

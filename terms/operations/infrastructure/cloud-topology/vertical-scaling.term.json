@@ -1,0 +1,31 @@
+{
+  "term": "Vertical scaling",
+  "aka": ["scaling up", "scale-up"],
+  "meaning": "Our database server is overloaded, so we give that same machine more processor power and memory instead of putting more machines beside it.",
+  "definition": "Increasing capacity by adding processor, memory or storage to a machine, or moving to a larger one.",
+  "phrases": [
+    "add more memory to the server or buy a second one",
+    "database is too slow, move it to a bigger machine",
+    "make one server stronger instead of spreading the work over many",
+    "our database cannot be spread over several computers, so how do we get more speed",
+    "in the aws console i stop it, change t3.small to t3.xlarge and start it again",
+    "i moved the slider from 8 to 32 gigabytes and the server restarted",
+    "bigger machine instead of more machines",
+    "put a stronger horse in front of the cart, not a second horse"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Kubernetes documentation: Horizontal Pod Autoscaling",
+      "url": "https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Scalability",
+      "url": "https://en.wikipedia.org/wiki/Scalability",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

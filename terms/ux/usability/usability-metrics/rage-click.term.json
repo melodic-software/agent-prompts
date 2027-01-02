@@ -1,0 +1,31 @@
+{
+  "term": "Rage click",
+  "aka": [],
+  "meaning": "Someone presses the same spot on a page many times in quick succession, because nothing happens and they are annoyed.",
+  "definition": "Rapid repeated clicking in one area, flagged by analytics tools as a frustration signal.",
+  "phrases": [
+    "visitors hammer the same button over and over",
+    "find the spots on my site where people get angry",
+    "session recording shows a visitor hitting one picture ten times fast",
+    "picture on our page looks like a button and people pound on it",
+    "fullstory flags when someone hits the same element again and again in a fury",
+    "tap tap tap tap tap, nothing happens, stupid thing",
+    "many fast angry presses same spot",
+    "like people hammering the crosswalk button, only on my shop page"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Semantic metrics (Microsoft Clarity documentation)",
+      "url": "https://learn.microsoft.com/en-us/clarity/insights/semantic-metrics",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Frustration Signals (Datadog documentation)",
+      "url": "https://docs.datadoghq.com/real_user_monitoring/browser/frustration_signals/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

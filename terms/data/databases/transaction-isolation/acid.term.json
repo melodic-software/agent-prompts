@@ -1,0 +1,44 @@
+{
+  "term": "ACID",
+  "aka": ["atomicity, consistency, isolation, durability"],
+  "meaning": "I want four promises for every group of changes: all or nothing, rules stay intact, simultaneous users do not disturb each other, and saved means saved.",
+  "definition": "Transaction guarantees of atomicity, consistency, isolation and durability.",
+  "phrases": [
+    "which guarantees keep bank transfers correct despite crashes and many users",
+    "want stored data I can trust when power fails mid-save",
+    "the four-letter checklist people mention when choosing a database for payments",
+    "boss wants proof that no order gets lost or mixed up when the server dies",
+    "what MongoDB was said to lack until version 4 brought it for several documents",
+    "i read about four letters that say whether my saved stuff is safe",
+    "four promises for safe saving",
+    "i'm a chemist, why do database people talk about something sour"
+  ],
+  "examples": [
+    {
+      "work": "PostgreSQL",
+      "kind": "software",
+      "year": null,
+      "how": "Its transactions provide all four guarantees."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ACID",
+      "url": "https://en.wikipedia.org/wiki/ACID",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dynamo: Amazon's Highly Available Key-value Store",
+      "url": "https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Site Reliability Engineering: Data Integrity",
+      "url": "https://sre.google/sre-book/data-integrity/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

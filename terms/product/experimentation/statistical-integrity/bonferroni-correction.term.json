@@ -1,0 +1,37 @@
+{
+  "term": "Bonferroni correction",
+  "aka": [],
+  "meaning": "We looked at twenty results at once, so one may look real by luck. Simplest strict fix: divide the usual cutoff by the number of things we checked.",
+  "definition": "Multiple testing correction that divides the significance level by the number of tests.",
+  "phrases": [
+    "I compare 20 numbers; should my 0.05 limit become 0.05 divided by 20?",
+    "One of our many checks came out significant, probably just by luck",
+    "Simple way to avoid even one false alarm across many tests",
+    "my supervisor says be stricter because i ran a dozen comparisons, quick way",
+    "xkcd jelly bean comic with twenty colors, what cutoff should they have used",
+    "i did 10 checks, so i use 0.005 where i used 0.05 before",
+    "split the cutoff by test count",
+    "ten kids share one cake of luck, so each gets only a tenth"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Decision Dimensions: The six factors to decision making in video games",
+      "url": "https://vbn.aau.dk/ws/files/334373260/p10_master_thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bonferroni correction",
+      "url": "https://en.wikipedia.org/wiki/Bonferroni_correction",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Statsig Glossary - Bonferroni Correction",
+      "url": "https://www.statsig.com/glossary/bonferroni-correction",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

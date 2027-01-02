@@ -1,0 +1,50 @@
+{
+  "term": "Cloud region",
+  "aka": ["region"],
+  "meaning": "The part of the world you pick when renting online servers, such as Frankfurt or Tokyo, which decides where your data is kept and how far it travels.",
+  "definition": "Geographic area containing multiple availability zones, selected by cloud customers for deploying workloads and data.",
+  "phrases": [
+    "my site is slow in Asia because the servers are in America",
+    "make sure customer data stays on servers in Europe",
+    "which place on the list to choose when renting a server",
+    "law firm asks in which country their files physically lie, where do i set that",
+    "google cloud's europe-west3 is frankfurt, what are those names",
+    "when i set it up there was a drop-down with ohio, ireland and singapore",
+    "geographic server location setting",
+    "like choosing which branch of the bank keeps my safe deposit box"
+  ],
+  "examples": [
+    {
+      "work": "Amazon Web Services",
+      "kind": "software",
+      "year": null,
+      "how": "Customers choose one before they create most kinds of resources."
+    },
+    {
+      "work": "Google Cloud",
+      "kind": "software",
+      "year": null,
+      "how": "Each has a name with its part of the world, such as europe-west."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Regions and Zones, Amazon EC2",
+      "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-regions-availability-zones.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cloudflare: Tiered Cache",
+      "url": "https://developers.cloudflare.com/cache/how-to/tiered-cache/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "# Twilio Regions",
+      "url": "https://www.twilio.com/docs/global-infrastructure/understanding-twilio-regions.md",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

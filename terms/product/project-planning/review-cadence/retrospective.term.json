@@ -1,0 +1,44 @@
+{
+  "term": "Retrospective",
+  "aka": ["retro", "agile retrospective"],
+  "meaning": "Every couple of weeks, while the work goes on, the team stops to talk about how it worked together and picks one or two things to do differently next time.",
+  "definition": "Regular team meeting that inspects recent work and agrees on process improvements.",
+  "phrases": [
+    "regular team meeting about what to keep and what to change",
+    "how can our team get a little better every two weeks",
+    "sticky notes in columns for start, stop and continue",
+    "the same annoyances come back every sprint and we never talk about them",
+    "scrum's last meeting of the sprint, after the demo",
+    "on friday we write glad, sad and mad notes and vote on one to fix",
+    "regular team improvement meeting sprint end",
+    "we watch last week's match together and pick one thing to train"
+  ],
+  "examples": [
+    {
+      "work": "Scrum Guide",
+      "kind": "standard",
+      "year": 2010,
+      "how": "Makes this meeting the last event of every sprint."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Scrum Guide",
+      "url": "https://scrumguides.org/scrum-guide.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Agile Ceremonies - Engineering Fundamentals Playbook",
+      "url": "https://microsoft.github.io/code-with-engineering-playbook/agile-development/ceremonies/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Retrospectives | PagerDuty Docs",
+      "url": "https://docs.pagerduty.com/ops-guides/retrospectives",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

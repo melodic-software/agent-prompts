@@ -1,0 +1,37 @@
+{
+  "term": "Submix",
+  "aka": ["subgroup", "group bus", "submix bus"],
+  "meaning": "Combining several related sounds, such as all the drums, into one channel, so that one fader and one set of effects handle them together.",
+  "definition": "Bus summing selected channels for joint processing and level control before the mix bus.",
+  "phrases": [
+    "control all my drum channels with one fader and one effect",
+    "I want the backing singers treated together as one sound",
+    "game audio settings that combine all effects before the main output",
+    "i turn down twelve drum sliders one after another every time, there must be a quicker way",
+    "mackie mixer has four extra sliders next to the main one, what are they for",
+    "i put all the singers in a folder and it gets its own slider",
+    "many channels on one slider",
+    "choir conductor waves at all sopranos at once, how do i do that on a mixer"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Create submixes in Premiere | Premiere",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-audio-effects/advanced-audio-techniques/create-a-submix.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mixing console",
+      "url": "https://en.wikipedia.org/wiki/Mixing_console",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Beginner's Guide to Signal Flow for Mixing — Pro Audio Files",
+      "url": "https://theproaudiofiles.com/signal-flow/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

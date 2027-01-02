@@ -1,0 +1,31 @@
+{
+  "term": "Auto popover",
+  "aka": [],
+  "meaning": "A small floating panel on a web page that closes by itself when you click elsewhere, press Escape or open another one, without extra code.",
+  "definition": "Default popover state, with light dismiss, that closes unrelated auto popovers when opened.",
+  "phrases": [
+    "little menu closes when I click anywhere outside it",
+    "only one floating panel open at a time without JavaScript",
+    "browser closes my dropdown when I press Escape",
+    "my dropdown stays open when people click away, i don't want to write code for that",
+    "youtube's three dots menu goes away when i click beside it, can html do that",
+    "i opened a second panel and the first one shut by itself, esc works too",
+    "html panel closes on outside click",
+    "little window that leaves politely as soon as you look elsewhere, built into the browser"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The popover attribute (HTML Standard)",
+      "url": "https://html.spec.whatwg.org/multipage/popover.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using the Popover API, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Popover_API/Using",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

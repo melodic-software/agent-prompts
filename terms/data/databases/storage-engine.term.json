@@ -1,0 +1,43 @@
+{
+  "term": "Storage engine",
+  "aka": [],
+  "meaning": "The part of a database underneath the query language that decides how data is actually laid out and saved on disk.",
+  "definition": "Database component that organizes, reads and writes data on durable storage.",
+  "phrases": [
+    "The part of a database that actually saves to disk",
+    "MySQL asks me to choose InnoDB or MyISAM, choose what?",
+    "Swappable internals that handle writes and reads",
+    "Need a library to persist key-value data inside my app",
+    "layer under SQL that manages files",
+    "Why do two databases behave so differently under heavy writes?",
+    "Is it the motor that spins the hard disk?",
+    "Building my own database, which core do I embed?"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Apache Cassandra documentation: Storage Engine",
+      "url": "https://cassandra.apache.org/doc/latest/cassandra/architecture/storage-engine.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Microsoft Learn: Query processing architecture guide",
+      "url": "https://learn.microsoft.com/en-us/sql/relational-databases/query-processing-architecture-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dynamo: Amazon's Highly Available Key-value Store",
+      "url": "https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DSQL Vignette: Reads and Compute - Marc's Blog",
+      "url": "https://brooker.co.za/blog/2024/12/04/inside-dsql.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

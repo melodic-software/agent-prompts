@@ -1,0 +1,31 @@
+{
+  "term": "Red-green-refactor",
+  "aka": ["red-green-refactor cycle"],
+  "meaning": "Build software in tiny rounds: first write a check that fails, then just enough code to make it pass, then tidy up while it keeps passing.",
+  "definition": "Test-driven development cycle: write a failing test, make it pass, then refactor.",
+  "phrases": [
+    "write a failing check first, then code, then clean up",
+    "what is the three-step loop in test-first programming called",
+    "coding exercise where the bar turns from failing to passing, then you tidy",
+    "i keep forgetting to clean up once the test passes, what's that cycle called",
+    "string calculator kata by roy osherove, fail, pass, tidy, next number",
+    "first it fails on purpose, then it works any old way, then it's nice",
+    "three step cycle failing passing tidying",
+    "traffic light coding, stop, go, tidy your room, what was it called"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Test-driven development",
+      "url": "https://en.wikipedia.org/wiki/Test-driven_development",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pre-commit: Don’t git hooked! | Thoughtworks China",
+      "url": "https://www.thoughtworks.com/en-cn/insights/blog/pre-commit-don-t-git-hooked",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

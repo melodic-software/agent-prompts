@@ -1,0 +1,31 @@
+{
+  "term": "Infrastructure state",
+  "aka": ["state file"],
+  "meaning": "The setup tool's own record of which real servers and networks it has created and which lines in your files they belong to.",
+  "definition": "Infrastructure as code tool's record binding declared resources to real remote objects.",
+  "phrases": [
+    "how does the tool remember which servers it already created",
+    "I lost the tool's record and now it wants to create everything again",
+    "two colleagues ran Terraform at once and its records got damaged",
+    "server exists for real but the tool acts as if it had never seen it",
+    "that terraform.tfstate thing, may i delete it",
+    "a json with ids of everything we built, and it says don't edit by hand",
+    "tool's memory of created servers",
+    "like coat check stubs: lose them and nobody knows whose coat is whose"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "HashiCorp: Terraform state",
+      "url": "https://developer.hashicorp.com/terraform/language/state",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Risks Of Exposed Terraform Secrets And 4 Ways To Secure Them | Octopus",
+      "url": "https://octopus.com/devops/devsecops/terraform-secrets-risks/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

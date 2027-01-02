@@ -1,0 +1,38 @@
+{
+  "term": "Marquee",
+  "aka": ["Scrolling marquee", "Infinite marquee"],
+  "meaning": "A row of text or company logos slides sideways across a page without end, coming back in on one side after leaving on the other.",
+  "definition": "Strip of text or images that scrolls continuously and loops without a visible end.",
+  "phrases": [
+    "row of customer logos that keeps sliding sideways on a website",
+    "make a line of text run across my page forever",
+    "old nineties web pages with text running across the screen",
+    "too many partner logos for one line, let them drift by endlessly",
+    "long song titles in spotify that creep along because they don't fit",
+    "pictures leave at the left and come back at the right, round and round",
+    "endless sideways logo band",
+    "sushi conveyor belt with brand signs on my homepage"
+  ],
+  "examples": [
+    {
+      "work": "Internet Explorer",
+      "kind": "software",
+      "year": null,
+      "how": "Introduced the web page element that scrolls text across the page."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Marquee element",
+      "url": "https://en.wikipedia.org/wiki/Marquee_element",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Marquee element, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/marquee",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Complementary landmark",
+  "aka": [],
+  "meaning": "A side area with related extras, such as further links beside an article, marked in the code so blind visitors can jump to it or skip it.",
+  "definition": "Landmark region for content that supports the main content yet is meaningful on its own, such as sidebars.",
+  "phrases": [
+    "mark the box of related articles so screen readers can skip it",
+    "blind readers should know this column is extra, not the story",
+    "sidebar beside the article gets read in the middle of the text",
+    "listeners think our author bio and related links are part of the article",
+    "\"most popular\" column on the right of a news site, how do blind readers find it",
+    "a narrow column with other stuff gets read right into my text",
+    "mark side column extra links",
+    "margin notes of a textbook, but for blind web readers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Complementary Landmark, ARIA Authoring Practices Guide",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/complementary.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WAI-ARIA Roles",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Roles",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

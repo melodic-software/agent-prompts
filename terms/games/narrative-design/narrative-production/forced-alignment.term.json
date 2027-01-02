@@ -1,0 +1,31 @@
+{
+  "term": "Forced alignment",
+  "aka": ["phoneme alignment"],
+  "meaning": "Software takes a voice recording and its written text and marks exactly when each word and speech sound is spoken, for example to move a mouth.",
+  "definition": "Automatic time-alignment of a speech recording to its known transcript, by word and phoneme.",
+  "phrases": [
+    "find the exact time of every word when I have recording and text",
+    "match a voice recording to its script automatically, sound by sound",
+    "timestamps of speech sounds so the character's mouth fits the voice",
+    "i have a three-hour audiobook and its text and won't mark every word by hand",
+    "karaoke, where each word lights up the instant it's sung, how do they time that",
+    "i put in a wav and a txt and get back: hello 0.42 to 0.81",
+    "match text to audio timing",
+    "i have the sentence and the tape and need the exact moment each s begins"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Unsupervised Learning of Style-Aware Facial Animation from Real Acting Performances",
+      "url": "https://arxiv.org/pdf/2306.10006v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Forced alignment",
+      "url": "https://en.wikipedia.org/wiki/Forced_alignment",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

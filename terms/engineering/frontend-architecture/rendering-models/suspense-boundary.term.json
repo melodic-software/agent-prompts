@@ -1,0 +1,31 @@
+{
+  "term": "Suspense boundary",
+  "aka": ["Suspense"],
+  "meaning": "A marked-off area of a screen that shows a placeholder while anything inside it is still loading, then swaps in the real content together.",
+  "definition": "Component tree boundary showing fallback UI until everything inside is ready.",
+  "phrases": [
+    "show a spinner only for the comments, not the whole page",
+    "decide which parts of the screen wait together and which appear alone",
+    "React profile page where posts show gray boxes until they arrive",
+    "one slow widget blanks my entire page with a loader, limit it to that box",
+    "react tag with a fallback that i wrap around slow parts",
+    "gray bars in the comment area, then all comments pop in together",
+    "wrap slow part with loading placeholder",
+    "curtain around one corner of the stage while they are still setting up there"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Suspense, React",
+      "url": "https://react.dev/reference/react/Suspense",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cache Components, Next.js",
+      "url": "https://nextjs.org/docs/app/getting-started/cache-components",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Shared tooltip",
+  "aka": ["unified tooltip"],
+  "meaning": "Point anywhere on a chart with several lines, and one small box lists the values of all the lines at that moment.",
+  "definition": "Single chart tooltip listing all series values at the pointed position.",
+  "phrases": [
+    "one popup that lists every line's value for the same date",
+    "I have to hover each line separately to compare them, want all together",
+    "monitoring dashboard box showing all servers' numbers at the mouse position",
+    "what were all five stocks worth on march 3, without pointing at each curve",
+    "Google Trends, where a little window gives that week's numbers for all my search words",
+    "i move the mouse and a window with five colored rows follows along",
+    "one hover box, all lines",
+    "one look at 9 o'clock on the board shows all trains, i want that for curves"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Tooltip - ApexCharts documentation",
+      "url": "https://apexcharts.com/docs/tooltip/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tooltip - Highcharts documentation",
+      "url": "https://www.highcharts.com/docs/chart-concepts/tooltip",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

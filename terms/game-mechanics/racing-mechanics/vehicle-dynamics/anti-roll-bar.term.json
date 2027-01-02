@@ -1,0 +1,50 @@
+{
+  "term": "Anti-roll bar",
+  "aka": ["ARB", "sway bar", "stabilizer bar"],
+  "meaning": "A metal rod that links the left and right wheels so the car leans less in corners; making it stiffer also changes which end slides first.",
+  "definition": "Torsion spring linking an axle’s left and right suspension to reduce body roll.",
+  "phrases": [
+    "part that stops a car leaning over so much in bends",
+    "car leans too much in corners but I want a soft ride",
+    "garage setting in Assetto Corsa for front and rear lean stiffness",
+    "inner wheel lifts in bends, someone said stiffen the metal piece between left and right",
+    "forza tuning menu, slider from soft to stiff against leaning, front and back",
+    "i looked under the car and there's a bent rod going from one side to the other",
+    "rod linking wheels, car leans less",
+    "furniture maker asks for the crosspiece that keeps a car from tipping to one side"
+  ],
+  "examples": [
+    {
+      "work": "Assetto Corsa",
+      "kind": "game",
+      "year": 2013,
+      "how": "Car setups can include front and rear bar stiffness."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vehicles — physx 5.4.1 documentation",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.4.1/docs/Vehicles.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Anti-roll bar",
+      "url": "https://en.wikipedia.org/wiki/Anti-roll_bar",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Car Setup Science #1 - Race Car Setup Guide",
+      "url": "https://www.paradigmshiftracing.com/racing-basics/car-setup-science-1-race-car-setup-guide",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to Drift: Techniques for Sustained Slides | drivingfast.net",
+      "url": "https://www.drivingfast.net/drifting/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

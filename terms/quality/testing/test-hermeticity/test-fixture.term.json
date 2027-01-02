@@ -1,0 +1,44 @@
+{
+  "term": "Test fixture",
+  "aka": ["fixture"],
+  "meaning": "The known starting state set up before a check and cleared away after it: sample records, files, connections, so that every run begins from the same situation.",
+  "definition": "Fixed baseline state a test needs, with its setup and teardown.",
+  "phrases": [
+    "every check repeats the same twenty lines of preparation",
+    "start each run with the same sample users and orders",
+    "the pytest function that prepares things and passes them in by name",
+    "each test needs a temp folder and two users, then everything should vanish",
+    "rails folder with yml files of sample users that get loaded for the tests",
+    "before each test the table is laid, afterwards it is cleared",
+    "before and after setup sample data",
+    "who puts all the props back before the next test goes on stage"
+  ],
+  "examples": [
+    {
+      "work": "JUnit",
+      "kind": "software",
+      "year": null,
+      "how": "Runs setup and cleanup methods around tests"
+    },
+    {
+      "work": "pytest",
+      "kind": "software",
+      "year": null,
+      "how": "Passes prepared objects to tests that name them as parameters"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About fixtures - pytest documentation",
+      "url": "https://docs.pytest.org/en/stable/explanation/fixtures.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "unittest — Unit testing framework — Python 3.15.3 documentation",
+      "url": "https://docs.python.org/3/library/unittest.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

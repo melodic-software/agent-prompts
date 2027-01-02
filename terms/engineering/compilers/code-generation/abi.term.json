@@ -1,0 +1,44 @@
+{
+  "term": "ABI",
+  "aka": ["Application binary interface"],
+  "meaning": "Program parts built separately must agree on how data is laid out in memory and handed over, or swapping in a newer library crashes programs that were not rebuilt.",
+  "definition": "Binary contract between separately compiled modules, fixing data layout, calling convention and symbol naming.",
+  "phrases": [
+    "my program crashes after a library update until I rebuild it",
+    "let old programs keep working with a new library without rebuilding",
+    "plugin built with another compiler version crashes when it loads",
+    "customer's old plugin dies with the new dll though the source didn't change",
+    "gcc 5 changed std::string and suddenly my libraries didn't fit together",
+    "both files compile without complaint, but together they crash on the first call",
+    "binary compatibility of finished libraries",
+    "plug and socket standard, for programs that are already built"
+  ],
+  "examples": [
+    {
+      "work": "Linux kernel",
+      "kind": "software",
+      "year": null,
+      "how": "Keeps its system call interface stable so that old programs keep running."
+    }
+  ],
+  "sources": [
+    {
+      "title": "GNU C++ Library manual: ABI policy and guidelines",
+      "url": "https://gcc.gnu.org/onlinedocs/libstdc++/manual/abi.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memory-Efficient Object-Oriented Programming on GPUs",
+      "url": "https://arxiv.org/pdf/1908.05845",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Application binary interface",
+      "url": "https://en.wikipedia.org/wiki/Application_binary_interface",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

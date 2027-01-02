@@ -1,0 +1,31 @@
+{
+  "term": "Deadlock freedom",
+  "aka": ["Deadlock-free"],
+  "meaning": "I want a guarantee that the parts of my program can never end up all waiting for each other, so that at least one always gets on.",
+  "definition": "Guarantee that a system never reaches a state in which threads wait on each other forever.",
+  "phrases": [
+    "prove that my locks can never freeze the program",
+    "guarantee that somebody always gets the lock in the end",
+    "checking a railway control design for states where nothing can move",
+    "the customer wants proof that our controller can never get stuck completely",
+    "tla+ checker looked at everything and found no stuck state, what property is that",
+    "i click through every possible state and there is always one next step",
+    "proof system never gets stuck",
+    "a board game where some player can always make a move, never a total standstill"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Common Concurrency Problems - Operating Systems: Three Easy Pieces",
+      "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-bugs.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Safety and liveness properties",
+      "url": "https://en.wikipedia.org/wiki/Safety_and_liveness_properties",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

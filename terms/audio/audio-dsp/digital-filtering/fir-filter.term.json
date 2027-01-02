@@ -1,0 +1,31 @@
+{
+  "term": "FIR filter",
+  "aka": ["finite impulse response filter"],
+  "meaning": "A sound-shaping calculation that averages only the most recent incoming values with fixed weights, never reusing its own results, so it always falls silent soon after the input.",
+  "definition": "Digital filter without feedback, computing a weighted sum of a finite number of input samples.",
+  "phrases": [
+    "Shape sound using only past input values so it can never blow up",
+    "Which tone-shaping method uses a fixed list of weights and no feedback?",
+    "Steep cleanup of highs before lowering the sample rate in my code",
+    "i need a tone shaper that is sure to go quiet when the input stops",
+    "rephase gives me thousands of weights to correct my speakers, which kind of eq is that",
+    "i multiply the last 64 samples by a list of numbers and add them all up",
+    "weighted average of recent samples only",
+    "like a ten day average for temperature where some days count more, but done to sound"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Finite impulse response",
+      "url": "https://en.wikipedia.org/wiki/Finite_impulse_response",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

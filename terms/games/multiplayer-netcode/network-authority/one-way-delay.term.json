@@ -1,0 +1,31 @@
+{
+  "term": "One-way delay",
+  "aka": ["one-way latency", "OWD"],
+  "meaning": "How long data needs to travel from one machine to another in a single direction, without counting the way back; both clocks must agree to measure it.",
+  "definition": "Latency from source to destination in one direction, which requires synchronized clocks to measure.",
+  "phrases": [
+    "how long does my command take just to reach the server",
+    "upload direction is slower than download, measure each alone",
+    "halving the ping gives the wrong travel time",
+    "stock prices reach us late, need the travel time of the feed only, not there and back",
+    "in the martian a message needs many minutes just to get to mars",
+    "i send a timestamp along and subtract it at the other end, sometimes the result is negative",
+    "single direction travel time synchronized clocks",
+    "how long the letter took, not how long until i got a reply"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 7679: A One-Way Delay Metric for IP Performance Metrics (IPPM)",
+      "url": "https://www.rfc-editor.org/rfc/rfc7679",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Latency (engineering)",
+      "url": "https://en.wikipedia.org/wiki/Latency_(engineering)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

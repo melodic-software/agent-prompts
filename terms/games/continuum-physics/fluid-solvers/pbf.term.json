@@ -1,0 +1,31 @@
+{
+  "term": "PBF",
+  "aka": [],
+  "meaning": "Real-time liquid made of particles that are nudged directly into place until they are evenly packed, so the water does not squash.",
+  "definition": "Particle fluid method that iteratively corrects positions to satisfy an incompressibility constraint.",
+  "phrases": [
+    "real time particle water that stays stable with big time steps",
+    "nudge particles apart until the liquid is evenly dense",
+    "splashing water for a game that does not compress or explode",
+    "need pourable water in my vr game at 90 frames that does not burst",
+    "nvidia flex demos where water and goo run over things live",
+    "i stir the dots with the mouse, they shove apart and the level stays",
+    "quick game water, shift dots directly",
+    "shuffle people in a lift until nobody stands on a foot, for live water"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Physics-Based Simulation",
+      "url": "https://phys-sim-book.github.io/print.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Position Based Fluids",
+      "url": "https://mmacklin.com/pbf_sig_preprint.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

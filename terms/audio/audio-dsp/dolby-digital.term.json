@@ -1,0 +1,37 @@
+{
+  "term": "Dolby Digital",
+  "aka": ["AC-3"],
+  "meaning": "A widely used way to shrink movie sound for several speakers around the room so it fits on film, discs and broadcasts.",
+  "definition": "Lossy multichannel audio codec that commonly carries 5.1 surround sound.",
+  "phrases": [
+    "which format is the six speaker sound on most movie discs",
+    "fit cinema sound for five speakers and a subwoofer on a disc",
+    "my TV only passes this older movie sound type to the receiver",
+    "i bought five speakers and wonder which movie format feeds them",
+    "like the logo with two back to back d's before films",
+    "my receiver display lights up 5.1 when the dvd starts",
+    "lossy surround codec on dvds broadcasts",
+    "child: the movie sound that comes from behind the sofa"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "HTTP Live Streaming 2nd Edition (IETF draft)",
+      "url": "https://datatracker.ietf.org/doc/html/draft-pantos-hls-rfc8216bis",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FFmpeg formats documentation",
+      "url": "https://ffmpeg.org/ffmpeg-formats.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "5 Value-Packed 5K and 6K Video Cameras for Quality Productions | FilmDaft",
+      "url": "https://filmdaft.com/5k-and-6k-affordable-video-cameras/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Level completion time",
+  "aka": ["completion time", "time to completion"],
+  "meaning": "How many minutes or seconds people need to get from the start of a stage to its end, measured to see whether they breeze through or get stuck.",
+  "definition": "Time players take to finish a level, aggregated in playtesting to judge length and difficulty.",
+  "phrases": [
+    "players spend twenty minutes in a stage meant to take five",
+    "measure how long people need to finish each stage",
+    "Doom shows my minutes and seconds after each map",
+    "our stages should fit into a bus ride, are they too long",
+    "sonic has a clock in the corner that counts how long i need for the act",
+    "i reached the flag, and it said 1:42",
+    "minutes from start to finish stage",
+    "touch the wall and look at the stopwatch, swimmers do it, how about game stages"
+  ],
+  "examples": [
+    {
+      "work": "Neon White",
+      "kind": "game",
+      "year": 2022,
+      "how": "Shows the finishing time of each level and awards medals for it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Report full edit version",
+      "url": "https://projekter.aau.dk/projekter/files/414942586/Report_FULL_edit_version.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Investigating the Impact of Annotation Interfaces on Player Performance in Distributed Multiplayer Games",
+      "url": "https://par.nsf.gov/servlets/purl/10564902",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

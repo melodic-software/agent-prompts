@@ -1,0 +1,37 @@
+{
+  "term": "UV seam",
+  "aka": ["texture seam"],
+  "meaning": "A visible line runs across my model where the picture on it does not match up, because the surface was cut there to lay it flat.",
+  "definition": "Edge where a surface is cut for UV unwrapping, so its two sides lie apart in UV space.",
+  "phrases": [
+    "visible line down my character's back where the picture does not match",
+    "where should I cut my model so the join is hidden",
+    "pattern breaks along a line on a game character's arm",
+    "there is a thin streak of wrong color behind my character's ear",
+    "like the line on a globe where the edges of the printed paper meet",
+    "i painted a ring around the arm and its two ends do not meet",
+    "ugly line where picture edges meet",
+    "where the stitches go on a teddy bear, but on a computer figure"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Bake Geometry Textures",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/cop/bakegeometrytextures-2.0.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Parameterization-Aware MIP-Mapping",
+      "url": "https://people.engr.tamu.edu/schaefer/research/ParamAwareMIP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Texture Baking",
+      "url": "https://wiki.polycount.com/wiki/Texture_Baking",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

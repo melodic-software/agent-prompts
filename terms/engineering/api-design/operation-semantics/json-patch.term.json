@@ -1,0 +1,31 @@
+{
+  "term": "JSON Patch",
+  "aka": ["RFC 6902"],
+  "meaning": "To change a structured document, you send an ordered list of small steps such as add, remove, replace or move, each pointing to the exact spot.",
+  "definition": "Partial update format: ordered list of operations on a JSON document, addressed by JSON Pointer paths.",
+  "phrases": [
+    "add one item to a list on the server without resending the list",
+    "describe changes to a document as a list of steps",
+    "Kubernetes update with op, path and value, what format is that",
+    "change the third list entry, but only if it still has the old value",
+    "kustomize file says op replace, path /spec/replicas, value 3",
+    "my request reads: first delete this, then move that, then put this at the end",
+    "ordered edit operations with slash paths",
+    "book editor: i send corrections by page and line, not a new manuscript"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 6902: JSON Patch",
+      "url": "https://www.rfc-editor.org/rfc/rfc6902.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "JSON Patch",
+      "url": "https://en.wikipedia.org/wiki/JSON_Patch",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "16:9 aspect ratio",
+  "aka": ["16:9", "1.78:1"],
+  "meaning": "The usual shape of modern televisions, monitors and online videos: almost 1.8 times as wide as it is high.",
+  "definition": "Widescreen aspect ratio of 16 units by 9, standard for HDTV and most online video.",
+  "phrases": [
+    "normal shape of a modern TV picture",
+    "which shape fills a television with no black bars",
+    "standard shape for a video I upload to YouTube",
+    "what size should my slides be so they cover the whole meeting room tv",
+    "nintendo switch screen has the same proportions as my living room set",
+    "i set the clip to 1920 by 1080 and it filled everything",
+    "ordinary full hd picture proportions",
+    "mum wants to know what shape normal tellies are these days"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Technical Note TN2162: Uncompressed Y'CbCr Video in QuickTime Files",
+      "url": "https://developer.apple.com/library/archive/technotes/tn2162/_index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Aspect ratio (image)",
+      "url": "https://en.wikipedia.org/wiki/Aspect_ratio_(image)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

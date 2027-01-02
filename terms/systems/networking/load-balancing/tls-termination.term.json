@@ -1,0 +1,31 @@
+{
+  "term": "TLS termination",
+  "aka": ["SSL termination", "TLS offloading", "SSL offloading"],
+  "meaning": "The machine in front of the servers does the unlocking: it holds the certificate, decrypts visitors' traffic, and passes it on, often unencrypted, to the servers behind it.",
+  "definition": "Decryption of TLS connections at a proxy or load balancer before forwarding to backend servers.",
+  "phrases": [
+    "keep certificates in one place instead of on every server",
+    "take the decryption work off our application servers",
+    "secure outside but plain traffic between the front machine and the servers",
+    "my app only speaks plain http, who can do the padlock part for it",
+    "aws load balancer has the free certificate, my instances only listen on port 80",
+    "app thinks the visitor used http although the browser shows https",
+    "https ends at front machine",
+    "armored car stops at the gate, inside the money goes on a trolley"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 8705: OAuth 2.0 Mutual-TLS Client Authentication",
+      "url": "https://www.rfc-editor.org/rfc/rfc8705.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "TLS termination proxy",
+      "url": "https://en.wikipedia.org/wiki/TLS_termination_proxy",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Subclip",
+  "aka": [],
+  "meaning": "You mark one useful part of a very long recording and save it as its own named item for later, without cutting or copying the original file.",
+  "definition": "Named portion of a master clip stored as a separate project item referencing the same media.",
+  "phrases": [
+    "break a two-hour interview into named pieces without making new files",
+    "I keep scrolling through one huge recording to find the good bits",
+    "sorting long documentary footage into small items in a project folder",
+    "one file holds the whole wedding, i want vows, speech and dance listed separately",
+    "avid, mark in and out, then alt-drag the picture into the bin",
+    "i cut nothing, i just gave minute ten to twelve its own entry",
+    "named portion of long recording",
+    "chapters of a fat book, each with its own card in my clip folder"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Elements Catalog",
+      "url": "https://developer.apple.com/library/archive/documentation/AppleApplications/Reference/FinalCutPro_XML/Elements/Elements.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

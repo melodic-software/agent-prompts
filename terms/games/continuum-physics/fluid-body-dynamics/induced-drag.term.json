@@ -1,0 +1,37 @@
+{
+  "term": "Induced drag",
+  "aka": ["lift-induced drag", "vortex drag"],
+  "meaning": "The backward pull that a wing pays for holding an aircraft up, strongest in slow flight and smaller with long, slender wings.",
+  "definition": "Drag that comes with producing lift, associated with wingtip vortices.",
+  "phrases": [
+    "why do gliders have such long thin wings",
+    "my plane needs more power when it flies very slowly",
+    "what the bent-up ends on airliner wings are for",
+    "flying slow with the nose up eats power like crazy, why",
+    "albatross wings are so long and skinny, what does that save",
+    "i go slower and slower in the simulator and suddenly need more throttle",
+    "price of staying up when slow",
+    "swirls trail off the wing ends, does making them cost petrol"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Airplane Flying Handbook (FAA-H-8083-3A) Glossary",
+      "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/20_afh_glossary.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Lift-induced drag",
+      "url": "https://en.wikipedia.org/wiki/Lift-induced_drag",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is Aerodynamics? Forces, Equations & Examples | SimScale",
+      "url": "https://www.simscale.com/docs/simwiki/cfd-computational-fluid-dynamics/what-is-aerodynamics/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

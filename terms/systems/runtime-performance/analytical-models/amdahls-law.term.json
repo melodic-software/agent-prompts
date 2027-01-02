@@ -1,0 +1,37 @@
+{
+  "term": "Amdahl's law",
+  "aka": [],
+  "meaning": "Adding more workers to a fixed job helps less and less, because the part that must be done one step after another limits the total gain.",
+  "definition": "Limit on fixed-workload speedup from parallelization or other improvement, set by the unimproved fraction.",
+  "phrases": [
+    "sixteen cores but my program only runs four times faster",
+    "how to calculate the maximum speedup from adding more processors",
+    "video export barely gets faster on a computer with twice the cores",
+    "why buy 64 cores if one step still has to wait for the other",
+    "photoshop hardly gets faster on my 32 core machine, what's the rule behind it",
+    "eight threads, four times as fast, sixteen threads, still only about five",
+    "more workers shrinking gains formula",
+    "ten painters, but the plaster dries at its own pace, is there math for that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Amdahl's law",
+      "url": "https://en.wikipedia.org/wiki/Amdahl's_law",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Amdahl's Law from FOLDOC",
+      "url": "https://foldoc.org/amdahls+law",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Make Your Program Slower With Threads - Marc's Blog",
+      "url": "https://brooker.co.za/blog/2014/12/06/random.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

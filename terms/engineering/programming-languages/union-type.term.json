@@ -1,0 +1,43 @@
+{
+  "term": "Union type",
+  "aka": [],
+  "meaning": "A value allowed to be one of several kinds, for example either text or a number.",
+  "definition": "Type whose values may belong to any one of several listed member types.",
+  "phrases": [
+    "variable can be a string or a number",
+    "the vertical bar between types in TypeScript",
+    "function accepts one thing or a list of things",
+    "API field sometimes returns text, sometimes an object",
+    "say either of these kinds is fine",
+    "checker complains property does not exist on one option",
+    "Python Optional and the pipe symbol between int and str",
+    "one slot that holds different sorts of values"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Type system concepts, Python typing specification",
+      "url": "https://typing.python.org/en/latest/spec/concepts.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GraphQL specification: introspection",
+      "url": "https://spec.graphql.org/October2021/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reading 6: Specifications",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/06-specifications/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Existential type",
+      "url": "https://en.wikipedia.org/wiki/Existential_type",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

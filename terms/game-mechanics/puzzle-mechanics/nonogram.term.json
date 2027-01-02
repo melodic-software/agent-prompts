@@ -1,0 +1,57 @@
+{
+  "term": "Nonogram",
+  "aka": ["Picross", "Griddler"],
+  "meaning": "Numbers beside each row and column tell how many squares in a row to fill in, and the filled squares finally show a picture.",
+  "definition": "Picture logic puzzle whose row and column numbers give the lengths of filled cell runs.",
+  "phrases": [
+    "numbers at the edge of a grid, and filling squares makes a picture",
+    "which squares do I color when the row says 3 1 2",
+    "Nintendo puzzle with Mario chiseling pictures out of a grid",
+    "want a quiet pencil puzzle that gives me a little drawing at the end",
+    "sunday telegraph squares you shade by the counts at the side until a picture appears",
+    "beside the row it says 5 2, so five black, a gap, then two black",
+    "shade squares by counts reveal picture",
+    "like cross-stitch where only the numbers at the border tell me where to stitch"
+  ],
+  "examples": [
+    {
+      "work": "Murder by Numbers",
+      "kind": "game",
+      "year": 2020,
+      "how": "Solving grid pictures uncovers evidence in a detective story."
+    },
+    {
+      "work": "Picross DS",
+      "kind": "game",
+      "year": 2007,
+      "how": "Hundreds of grid pictures are solved from number clues."
+    },
+    {
+      "work": "Mario's Picross",
+      "kind": "game",
+      "year": 1995,
+      "how": "Mario chisels pictures out of number grids."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Playing Games with Algorithms: Algorithmic Combinatorial Game Theory",
+      "url": "https://arxiv.org/pdf/cs/0106019",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Nonogram",
+      "url": "https://en.wikipedia.org/wiki/Nonogram",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Super Mario (franchise) - Super Mario Wiki, the Mario encyclopedia",
+      "url": "https://www.mariowiki.com/Super_Mario_(franchise)",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

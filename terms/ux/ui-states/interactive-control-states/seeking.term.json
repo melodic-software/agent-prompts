@@ -1,0 +1,31 @@
+{
+  "term": "Seeking",
+  "aka": [],
+  "meaning": "Jumping to another moment in a video, for example by dragging the dot on the time bar, and the short wait until the picture from there appears.",
+  "definition": "Moving the playback position to another time, including the player state until media there is ready.",
+  "phrases": [
+    "video takes a moment to show after I drag the time bar",
+    "let viewers jump to any minute of the video without waiting",
+    "skip forward ten seconds in a YouTube video",
+    "i only want the last five minutes of the lecture, but it loads forever when i go there",
+    "double tapping the side of the youtube app to hop ahead",
+    "i pull the little dot on the line under the film to another place",
+    "jump to another time in video",
+    "like lifting the record needle and putting it down at the next song"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Media Source Extensions (W3C)",
+      "url": "https://www.w3.org/TR/media-source-2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTMLMediaElement: seeking event - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/seeking_event",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

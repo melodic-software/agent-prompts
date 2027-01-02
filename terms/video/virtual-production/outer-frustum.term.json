@@ -1,0 +1,31 @@
+{
+  "term": "Outer frustum",
+  "aka": [],
+  "meaning": "The part of the giant screen the camera cannot see, which still glows to light the actors and show in reflections.",
+  "definition": "LED wall imagery outside the inner frustum, mainly supplying environment light and reflections.",
+  "phrases": [
+    "What shows on the screen parts the camera is not filming?",
+    "Screen around the moving sharp patch looks lower quality, why?",
+    "I need reflections and glow from areas out of shot",
+    "The rest of the wall outside the camera window",
+    "off camera part of background screen for lighting",
+    "Is it the outside cone of the camera view?",
+    "Actors need believable light from scenery behind the camera",
+    "Agent should render cheaper imagery where the lens never looks"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Virtual production workflows are transforming content creation",
+      "url": "https://www.autodesk.com/design-make/articles/virtual-production",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Inner-Outer Frustum Workflow | Disguise User Guide",
+      "url": "https://help.disguise.one/workflows/xr/frustum-workflows",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

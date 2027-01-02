@@ -1,0 +1,56 @@
+{
+  "term": "Plugin",
+  "aka": ["Plug-in", "add-on", "add-in"],
+  "meaning": "An extra piece you install into a program you already use to give it a new ability; it cannot run by itself and can be switched off again.",
+  "definition": "Component extending a host application through an interface the host provides; cannot run standalone.",
+  "phrases": [
+    "install something into my photo editor that adds new effects",
+    "let other people add features to our app without changing it",
+    "my website tool has a page to install extra features",
+    "the program is good but cannot open my camera's pictures, can i extend it",
+    "minecraft server thing i drop into a folder and players get homes and shops",
+    "i put a file in the folder, restarted, and there is a new menu entry",
+    "small extra that extends a program",
+    "like an attachment for the kitchen mixer that makes pasta, but for my browser"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Photoshop",
+      "kind": "software",
+      "year": null,
+      "how": "Filters by other companies appear inside the program."
+    },
+    {
+      "work": "Obsidian",
+      "kind": "software",
+      "year": null,
+      "how": "Community members publish extensions that users switch on in the settings."
+    },
+    {
+      "work": "WordPress",
+      "kind": "software",
+      "year": null,
+      "how": "Site owners install extensions for shops, forms and search."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Container Storage Interface (CSI) for Kubernetes GA",
+      "url": "https://kubernetes.io/blog/2019/01/15/container-storage-interface-ga/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game Features and Modular Gameplay in Unreal Engine",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/game-features-and-modular-gameplay-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Plug-in (computing)",
+      "url": "https://en.wikipedia.org/wiki/Plug-in_(computing)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

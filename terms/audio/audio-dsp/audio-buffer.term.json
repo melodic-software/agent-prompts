@@ -1,0 +1,49 @@
+{
+  "term": "Audio buffer",
+  "aka": ["audio block"],
+  "meaning": "The small chunk of sound data a program fills and passes to the sound card again and again.",
+  "definition": "Chunk of consecutive samples that audio software processes or hands to the hardware in one go.",
+  "phrases": [
+    "how does my program send sound to the speakers in chunks",
+    "array of numbers my audio code has to fill repeatedly",
+    "sound is made a few milliseconds at a time, what is that",
+    "where do I write the values inside the sound callback",
+    "the little packet of sound the computer works on",
+    "do effects process one number or a whole group at once",
+    "crackles because I did not fill all the sound data",
+    "holding area for audio before it gets played"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "MIDI Fact Sheet — Ableton Reference Manual Version 12 | Ableton",
+      "url": "https://www.ableton.com/en/live-manual/12/midi-fact-sheet/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Web Audio API (W3C)",
+      "url": "https://www.w3.org/TR/webaudio/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Steam Audio C API: Programmer's Guide",
+      "url": "https://valvesoftware.github.io/steam-audio/doc/capi/guide.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sync the gameplay with audio and music — Godot Engine (4.x) documentation in English",
+      "url": "https://docs.godotengine.org/cs/4.x/tutorials/audio/sync_with_audio.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AudioContext: outputLatency property - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/AudioContext/outputLatency",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

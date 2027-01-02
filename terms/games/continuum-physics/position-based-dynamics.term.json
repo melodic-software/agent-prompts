@@ -1,0 +1,49 @@
+{
+  "term": "Position-based dynamics",
+  "aka": ["PBD"],
+  "meaning": "A fast, stable way to fake cloth, ropes and soft things by nudging points until their rules are met.",
+  "definition": "Simulation method that moves points directly to satisfy constraints, then derives velocities from the new positions.",
+  "phrases": [
+    "How do games make cloth that never explodes?",
+    "fast stable rope and soft body trick used in games",
+    "move points until distances are correct instead of using forces",
+    "my cape simulation blows up with springs",
+    "method behind jiggly objects in real-time engines",
+    "cheap physics for flags and hair that looks stable",
+    "pushing particles back into place each frame",
+    "beginner: game cloth physics by moving dots"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "GPU Simulation — physx 5.4.1 documentation",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.4.1/docs/GPURigidBodies.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Physics-Based Simulation",
+      "url": "https://phys-sim-book.github.io/print.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Soft-body dynamics",
+      "url": "https://en.wikipedia.org/wiki/Soft-body_dynamics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Position Based Fluids",
+      "url": "https://mmacklin.com/pbf_sig_preprint.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "XPBD: Position-Based Simulation of Compliant Constrained Dynamics",
+      "url": "https://matthias-research.github.io/pages/publications/XPBD.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

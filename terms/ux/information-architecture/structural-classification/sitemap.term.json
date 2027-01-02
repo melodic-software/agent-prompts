@@ -1,0 +1,38 @@
+{
+  "term": "Sitemap",
+  "aka": [],
+  "meaning": "An overview of all pages of a website and how they are grouped, as a list of links or a tree-shaped drawing.",
+  "definition": "List or diagram of a site's pages and hierarchy, for planning, visitors or crawlers.",
+  "phrases": [
+    "see every page of a website at once, grouped by section",
+    "draw which pages our new website needs and what sits under what",
+    "page linked at the very bottom that lists everything on the site",
+    "my client wants to approve which pages there will be before we design anything",
+    "apple.com has one plain page with nothing but links to all its other pages",
+    "i draw boxes for all our pages, home at the top and lines going down",
+    "tree diagram of all web pages",
+    "like the table of contents of a book, but for our club's website"
+  ],
+  "examples": [
+    {
+      "work": "Sitemaps protocol",
+      "kind": "standard",
+      "year": 2005,
+      "how": "Defines a file that lists the pages of a site for search engines."
+    }
+  ],
+  "sources": [
+    {
+      "title": "G63: Providing a site map",
+      "url": "https://www.w3.org/WAI/WCAG22/Techniques/general/G63",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Site map",
+      "url": "https://en.wikipedia.org/wiki/Site_map",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Mesh warp",
+  "aka": ["grid warp"],
+  "meaning": "In a picture editor, a grid of lines lies over a flat image. Pulling its crossing points or curves bends the image underneath like printed rubber.",
+  "definition": "Image distortion controlled by moving the points and curves of a grid laid over the picture.",
+  "phrases": [
+    "pull a grid over a photo to bend parts of it",
+    "fit a flat logo onto a curved mug in a photo",
+    "image editor tool with rows and columns of draggable points",
+    "flag photo is flat, i want to put waves into it",
+    "photoshop puts a 3 by 3 net over my label so it wraps round the bottle",
+    "lines like graph paper over my photo, i pull a crossing and the face gets wide",
+    "graph paper net bends photo",
+    "i decorate cakes, want to curve a flat photo square by square over a round one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Distort effects in After Effects",
+      "url": "https://helpx.adobe.com/after-effects/using/distort-effects.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Boris FX Post-Production Blog",
+      "url": "https://borisfx.com/blog/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "COOP",
+  "aka": ["Cross-Origin-Opener-Policy"],
+  "meaning": "A web page tells the browser to cut its ties with windows of other sites, so that a page which opened it, or a pop-up, cannot reach it.",
+  "definition": "HTTP response header that isolates a document's browsing context group from cross-origin openers and pop-ups.",
+  "phrases": [
+    "sign-in pop-up cannot report back to our page after a server change",
+    "keep a site that opened ours from holding on to our window",
+    "page must be separated from other tabs before the browser permits precise timers",
+    "link from our site opened a new tab that can still steer our window, want that cut",
+    "google sign-in popup, console says a policy would block the window.closed call",
+    "window.opener is suddenly null and my pop-up cannot send anything back",
+    "header against opener windows from elsewhere",
+    "door between my flat and the neighbour's, i want it walled up, but for browser tabs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "HTML Standard",
+      "url": "https://html.spec.whatwg.org/multipage/browsers.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cross-Origin-Opener-Policy, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cross-Origin-Opener-Policy",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTTP Security Response Headers Cheat Sheet, OWASP",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Headers_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

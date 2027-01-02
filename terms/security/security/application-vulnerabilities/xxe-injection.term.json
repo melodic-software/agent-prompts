@@ -1,0 +1,31 @@
+{
+  "term": "XXE injection",
+  "aka": ["XML external entity injection", "XXE", "XXE attack"],
+  "meaning": "Someone uploads an XML file containing a reference to a private file on the server; while reading the upload, the server fetches that file and reveals its contents.",
+  "definition": "Attack on an XML parser through external entity references, to read local files or trigger SSRF.",
+  "phrases": [
+    "uploaded XML document returned the contents of /etc/passwd",
+    "which setting stops my XML parser from loading outside files",
+    "office document upload made our server read its own private files",
+    "our invoice import takes xml and the tester got our server's files back",
+    "facebook paid a hunter in 2014 for a word file that made its server call out",
+    "i put a line with system and file:///etc/hostname at the top and its text came back",
+    "xml import reads files from server",
+    "my form says 'insert page from your secret folder here' and the clerk really does it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "XML external entity attack",
+      "url": "https://en.wikipedia.org/wiki/XML_external_entity_attack",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "XML external entity (XXE) injection",
+      "url": "https://portswigger.net/web-security/xxe",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

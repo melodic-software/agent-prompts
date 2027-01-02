@@ -1,0 +1,44 @@
+{
+  "term": "Gossip protocol",
+  "aka": ["Epidemic protocol"],
+  "meaning": "News spreads through a large group of computers like a rumor: each regularly tells a few random others, until everybody knows, without any central announcer.",
+  "definition": "Dissemination protocol in which each node periodically exchanges information with a few randomly chosen peers.",
+  "phrases": [
+    "how do a thousand servers learn some news without a central server",
+    "spread information between machines the way a virus spreads between people",
+    "database nodes keep chatting with random neighbors every second",
+    "asking one central server about 5000 machines brings it down, can they tell each other",
+    "hashicorp serf tells a few random machines and soon all of them know",
+    "node a told c, c told f, and two seconds later all sixty knew",
+    "random peer to peer news spreading",
+    "in our village you tell the hairdresser, and by evening everyone has heard"
+  ],
+  "examples": [
+    {
+      "work": "Apache Cassandra",
+      "kind": "software",
+      "year": null,
+      "how": "Nodes exchange state information with a few others every second."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Apache Cassandra documentation: Dynamo",
+      "url": "https://cassandra.apache.org/doc/latest/cassandra/architecture/dynamo.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Gossip protocol",
+      "url": "https://en.wikipedia.org/wiki/Gossip_protocol",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

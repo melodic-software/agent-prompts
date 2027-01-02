@@ -1,0 +1,38 @@
+{
+  "term": "Direct memory access",
+  "aka": ["DMA"],
+  "meaning": "A disk, sound or network card puts data into the computer's memory by itself, while the processor does other work and is only told when it is finished.",
+  "definition": "Hardware transfer in which devices read and write main memory without the processor copying data.",
+  "phrases": [
+    "copy large amounts of data without keeping the processor busy",
+    "how does a sound card get its data while the processor works",
+    "old game console copies graphics to video memory without the main chip",
+    "processor is at 100 percent just moving bytes from the network chip, can something else do it",
+    "on the game boy you copy all sprites in one go while code waits in high ram",
+    "i set source, destination and length in the microcontroller and an interrupt says done",
+    "hardware copies memory without cpu",
+    "movers carry the boxes in themselves and only ring me when they are done, in computers"
+  ],
+  "examples": [
+    {
+      "work": "Sound Blaster",
+      "kind": "device",
+      "year": null,
+      "how": "Sound card that fetched digital audio from the computer's memory."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Direct memory access",
+      "url": "https://en.wikipedia.org/wiki/Direct_memory_access",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sega Saturn Architecture",
+      "url": "https://www.copetti.org/writings/consoles/sega-saturn/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

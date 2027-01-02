@@ -1,0 +1,44 @@
+{
+  "term": "Learning curve",
+  "aka": [],
+  "meaning": "How quickly or slowly a newcomer gets better at a game with practice, for example hopelessly confused for the first ten hours and then suddenly comfortable.",
+  "definition": "Relation between a player's proficiency and time or practice; colloquially, a steep one means hard learning.",
+  "phrases": [
+    "takes twenty hours before you understand what you are doing",
+    "I want newcomers to get good at my game faster",
+    "Dwarf Fortress is so hard to get into at first",
+    "new players leave after an hour because they don't get how anything works",
+    "in eve online i was lost for weeks before it clicked",
+    "first evening i understood nothing, by the weekend it was going pretty well",
+    "how long until beginners get it",
+    "violin squeaks for months, recorder plays a song on day one, how do games compare"
+  ],
+  "examples": [
+    {
+      "work": "Portal",
+      "kind": "game",
+      "year": 2007,
+      "how": "Introduces one idea at a time, so newcomers improve steadily."
+    },
+    {
+      "work": "Dwarf Fortress",
+      "kind": "game",
+      "year": 2006,
+      "how": "Known for demanding many hours before newcomers feel at home."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Learning curve",
+      "url": "https://en.wikipedia.org/wiki/Learning_curve",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Difficulty Levels And Why You Should Never Use Them",
+      "url": "https://www.gamedeveloper.com/design/difficulty-levels-and-why-you-should-never-use-them",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

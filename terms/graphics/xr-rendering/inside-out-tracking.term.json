@@ -1,0 +1,37 @@
+{
+  "term": "Inside-out tracking",
+  "aka": [],
+  "meaning": "The headset figures out where you are by looking at the room with its own cameras, with no boxes on the walls.",
+  "definition": "Positional tracking in which sensors on the tracked device observe the surroundings to locate itself.",
+  "phrases": [
+    "headset that needs no sensors placed around the room",
+    "how does my VR headset know I walked forward",
+    "cameras on the goggles watch the room to find position",
+    "tracking gets lost in a dark or blank room",
+    "no base stations needed for newer headsets",
+    "controllers disappear when I hold them behind my back",
+    "device works out its own location by looking outward",
+    "standalone goggles track movement without external cameras"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What Is Inside-Out and Outside-In Tracking?",
+      "url": "https://unity.com/glossary/Insideout-outsidein-tracking",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Coordinate systems",
+      "url": "https://learn.microsoft.com/en-us/windows/mixed-reality/design/coordinate-systems",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "developers.meta.com",
+      "url": "https://developers.meta.com/horizon/design/head/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

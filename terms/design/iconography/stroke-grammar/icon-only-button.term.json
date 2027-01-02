@@ -1,0 +1,31 @@
+{
+  "term": "Icon-only button",
+  "aka": ["icon button"],
+  "meaning": "Something to press that shows only a small picture, such as a trash can or magnifying glass, with no word next to it.",
+  "definition": "Button showing only an icon, relying on an accessible name and usually a tooltip.",
+  "phrases": [
+    "symbols without words, and I have to guess what they do",
+    "save space by showing just a trash can to press",
+    "row of unlabeled little pictures at the top of my mail app",
+    "our testers don't understand the symbol alone, should i write a word next to it",
+    "the round arrow in my browser that reloads, no word on it anywhere",
+    "just a little trash can, no writing, i press it and the mail is gone",
+    "symbol to click without text",
+    "like road signs, only a picture and you have to know what it means"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Icon button, Android Developers",
+      "url": "https://developer.android.com/develop/ui/compose/components/icon-button",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "<button>: The Button element, MDN Web Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/button",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

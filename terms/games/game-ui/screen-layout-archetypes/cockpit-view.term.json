@@ -1,0 +1,37 @@
+{
+  "term": "Cockpit view",
+  "aka": ["Cockpit camera"],
+  "meaning": "You see what the pilot or driver sees, with the dashboard, steering wheel and window frame around the picture.",
+  "definition": "First-person camera view from a vehicle's seat, showing its instruments and window frame.",
+  "phrases": [
+    "racing game where I see the steering wheel and dashboard",
+    "make players feel they sit inside the plane",
+    "looking out through the window struts of a spaceship while flying",
+    "can i turn on the instruments and window frame in my racing game",
+    "microsoft flight simulator with all the switches and gauges in front of me",
+    "i see my gloves on the wheel, the mirror and rain on the windscreen",
+    "driver seat perspective with dashboard",
+    "i want to sit inside the car, not fly behind it like a bird"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Camera Configuration",
+      "url": "https://learn.microsoft.com/it-it/previous-versions/microsoft-esp/cc526984(v=msdn.10)",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "CAMERA VARIABLES",
+      "url": "https://docs.flightsimulator.com/html/Programming_Tools/SimVars/Camera_Variables.htm",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Locked Horizon in Sim Racing: Pros & Cons",
+      "url": "https://www.paradigmshiftracing.com/racing-basics/locked-horizon-in-sim-racing-pros-cons",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

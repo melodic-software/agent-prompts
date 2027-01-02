@@ -1,0 +1,31 @@
+{
+  "term": "Seqlock",
+  "aka": ["Sequence lock"],
+  "meaning": "Readers check a number before and after reading; if it changed or is odd, they read again, while the one who changes things never waits for readers.",
+  "definition": "Lock using a sequence counter: writers increment it around updates, and readers retry if it changed.",
+  "phrases": [
+    "read two values together and retry if they changed in the meantime",
+    "writer must never wait for readers, readers can just try again",
+    "how the kernel lets programs read the clock without locking",
+    "position and time must belong together, but the sensor cannot wait for anyone reading",
+    "linux reads jiffies_64 in a do while loop that may run twice",
+    "i read a counter, copy the struct, read the counter again and repeat if it moved",
+    "odd number means write in progress",
+    "i look at the departure board, and if it flips while i read, i start again"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Sequence counters and sequential locks (Linux kernel documentation)",
+      "url": "https://docs.kernel.org/locking/seqlock.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Seqlock",
+      "url": "https://en.wikipedia.org/wiki/Seqlock",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

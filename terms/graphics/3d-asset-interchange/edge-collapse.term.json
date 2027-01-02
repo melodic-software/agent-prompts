@@ -1,0 +1,37 @@
+{
+  "term": "Edge collapse",
+  "aka": [],
+  "meaning": "A model is made lighter by repeatedly squeezing two connected points into one, so tiny triangles vanish.",
+  "definition": "Mesh simplification operation merging an edge’s two vertices into one, removing the adjacent triangles.",
+  "phrases": [
+    "how do tools reduce triangles one step at a time",
+    "merge two connected points to simplify a model",
+    "the basic move inside automatic mesh reduction",
+    "lighter model by shrinking short lines to a point",
+    "progressive simplification that removes a couple of faces each step",
+    "write my own code to lower polygon detail",
+    "Blender merge that pinches a line into one dot",
+    "why does auto reduction distort the UV seams step by step"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CGAL: Triangulated Surface Mesh Simplification",
+      "url": "https://doc.cgal.org/latest/Surface_mesh_simplification/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Edge Collapse",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/edgecollapse.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Triangle mesh",
+      "url": "https://en.wikipedia.org/wiki/Triangle_mesh",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Chart legend",
+  "aka": ["legend", "key"],
+  "meaning": "The small box beside a graph or map that tells you which color, line or symbol stands for what.",
+  "definition": "Key that explains the colors, symbols or sizes of a chart or map.",
+  "phrases": [
+    "little box that says what the colors in the graph mean",
+    "blue and orange lines but nothing tells me which is which",
+    "the corner of a map that explains its symbols",
+    "printed the graph and nobody knows what green stands for",
+    "excel puts series 1 and series 2 with little coloured squares next to my graph",
+    "small coloured squares with a word after each one, next to the pie",
+    "explanation box for colours and symbols",
+    "like the cast list of a play, but it tells me which stripe is which company"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Legend guide",
+      "url": "https://matplotlib.org/stable/users/explain/axes/legend_guide.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Proportional symbol map",
+      "url": "https://en.wikipedia.org/wiki/Proportional_symbol_map",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

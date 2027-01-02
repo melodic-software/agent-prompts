@@ -1,0 +1,38 @@
+{
+  "term": "Data provenance",
+  "aka": ["provenance"],
+  "meaning": "A number comes with a record of its origin: who produced it, when, from which original material, and what was done to it, so you can judge its trustworthiness.",
+  "definition": "Documented origin and history of data, including the entities, activities and people that produced it.",
+  "phrases": [
+    "nobody can tell me where this number originally came from",
+    "attach who made it, when and from what source to every figure",
+    "chart in a report shows no source or date, can I trust it",
+    "journal wants proof of where my measurements come from and how i processed them",
+    "like the papers of a painting at an auction that prove who had it before",
+    "next to the figure it says who collected it, on what day, with which instrument",
+    "origin papers for judging a dataset",
+    "an egg has a stamp with farm and date, i want that stamp on every statistic"
+  ],
+  "examples": [
+    {
+      "work": "W3C PROV",
+      "kind": "standard",
+      "year": 2013,
+      "how": "Defines a shared model for describing who and what produced a thing."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PROV-Overview - W3C",
+      "url": "https://www.w3.org/TR/prov-overview/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data provenance",
+      "url": "https://en.wikipedia.org/wiki/Data_provenance",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

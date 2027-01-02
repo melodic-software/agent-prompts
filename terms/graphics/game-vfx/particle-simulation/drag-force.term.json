@@ -1,0 +1,44 @@
+{
+  "term": "Drag force",
+  "aka": ["drag"],
+  "meaning": "Air or water holding back whatever moves through it, more strongly the faster it goes, so a feather floats down and a parachute slows a fall.",
+  "definition": "Resistance force a fluid exerts on a body, opposing its motion relative to the fluid.",
+  "phrases": [
+    "Why does a parachute slow you down",
+    "I want fast objects in my game to slow down in air and water",
+    "What holds a car back more and more as it goes faster",
+    "my skydiver keeps getting faster forever, there should be a top speed",
+    "felix baumgartner jumped from the stratosphere and got slower as the air got thicker",
+    "hand out of the car window, the quicker we go the harder it gets pushed back",
+    "wind pushback grows with speed",
+    "swimmer asking why the pool fights me more when i sprint"
+  ],
+  "examples": [
+    {
+      "work": "Parachute",
+      "kind": "device",
+      "year": null,
+      "how": "Its wide canopy catches air and slows the fall."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Blender Manual: Force fields",
+      "url": "https://docs.blender.org/manual/en/latest/physics/forces/force_fields/introduction.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Combining Active and Passive Simulations for Secondary Motion",
+      "url": "https://arxiv.org/pdf/2303.10551",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Drag force",
+      "url": "https://en.wikipedia.org/wiki/Drag_force",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "term": "Untrusted input",
+  "aka": ["Untrusted content"],
+  "meaning": "Anything coming from outside, such as what users type or what is on a web page, that could be hostile and should not be obeyed.",
+  "definition": "Data from a source the system does not control, to be validated or isolated before use.",
+  "phrases": [
+    "How should I treat whatever users type?",
+    "Which data could an attacker control?",
+    "my agent reads web pages, can they be dangerous?",
+    "never believe what comes from the browser, what is that?",
+    "label for stuff from strangers inside my program",
+    "Check data from outside before using it",
+    "emails and uploads might carry hidden commands",
+    "security word for things I cannot vouch for"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CWE-88: Argument Injection",
+      "url": "https://cwe.mitre.org/data/definitions/88.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Resource Hints - W3C",
+      "url": "https://www.w3.org/TR/resource-hints/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Dual LLM pattern for building AI assistants that can resist prompt injection",
+      "url": "https://simonwillison.net/2023/Apr/25/dual-llm-pattern/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GitHub Security Lab: Untrusted input",
+      "url": "https://securitylab.github.com/resources/github-actions-untrusted-input/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AI Agent Security Cheat Sheet",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

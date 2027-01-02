@@ -1,0 +1,50 @@
+{
+  "term": "Partial index",
+  "aka": ["filtered index"],
+  "meaning": "A lookup list that covers only the rows that matter, such as the few unpaid orders, and leaves out all others to stay small and fast.",
+  "definition": "Index over only the rows that satisfy a predicate, smaller and cheaper to maintain.",
+  "phrases": [
+    "only index the rows that are still open, not the millions of closed ones",
+    "make a lookup smaller by leaving out rows nobody searches for",
+    "unique email only among accounts that are not deleted",
+    "index takes more room than the table, though we only ever look for pending jobs",
+    "the filter page in sql server's new index window",
+    "added a where to my index and it shrank from 4 gb to 20 mb",
+    "index with where condition, subset",
+    "teacher keeps a list of just the pupils with missing homework, not the whole school"
+  ],
+  "examples": [
+    {
+      "work": "PostgreSQL",
+      "kind": "software",
+      "year": null,
+      "how": "An index can be created with a WHERE clause."
+    },
+    {
+      "work": "SQL Server",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it under the name filtered index."
+    },
+    {
+      "work": "SQLite",
+      "kind": "software",
+      "year": null,
+      "how": "Supports a WHERE clause when creating an index."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PostgreSQL documentation: Partial Indexes",
+      "url": "https://www.postgresql.org/docs/current/indexes-partial.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Partial index",
+      "url": "https://en.wikipedia.org/wiki/Partial_index",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

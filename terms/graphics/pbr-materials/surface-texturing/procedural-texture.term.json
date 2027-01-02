@@ -1,0 +1,37 @@
+{
+  "term": "Procedural texture",
+  "aka": [],
+  "meaning": "A surface pattern such as wood, marble or rust that the computer works out from a formula, instead of using a painted or photographed picture.",
+  "definition": "Texture computed by an algorithm, often from noise functions, rather than stored as an image.",
+  "phrases": [
+    "make marble veins with math instead of a photo",
+    "surface pattern that stays sharp however close I zoom",
+    "endless wood grain that never repeats and needs no image file",
+    "want to change the number of planks and knots with sliders instead of repainting",
+    "the 96 kilobyte shooter kkrieger that makes all its walls from formulas",
+    "i connect noise and rings and suddenly it looks like wood, no picture loaded",
+    "coded planks and rust, no photo",
+    "a knitting pattern is instructions, not a photo of the sweater, same for surfaces"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "bydlinski 2015 gapaot Thesis",
+      "url": "https://www.cg.tuwien.ac.at/research/publications/2015/bydlinski-2015-gapaot/bydlinski-2015-gapaot-Thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Procedural texture",
+      "url": "https://en.wikipedia.org/wiki/Procedural_texture",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Inigo Quilez: Filtering procedurals",
+      "url": "https://iquilezles.org/articles/filtering/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

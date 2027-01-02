@@ -1,0 +1,37 @@
+{
+  "term": "Data integration",
+  "aka": ["information integration"],
+  "meaning": "Bringing customer details from the shop, the newsletter and the support system together, so everyone sees one matching picture.",
+  "definition": "Combination of data from different sources into one unified, consistent view.",
+  "phrases": [
+    "combine customer records from three different systems",
+    "sales and support show different details for one customer",
+    "one single view over all our separate company systems",
+    "the same person is in our crm twice with two spellings",
+    "after two companies merge, making their client lists one",
+    "i copy addresses by hand between the billing and shipping screens",
+    "merge multiple sources into one view",
+    "like stitching separate address books into one family book"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "International Classification of Diseases (ICD) (IEKO)",
+      "url": "https://www.isko.org/cyclo/icd.htm",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "The Role of a Data Thread - Jama Software",
+      "url": "https://www.jamasoftware.com/requirements-management-guide/requirements-traceability/what-is-traceability-8/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

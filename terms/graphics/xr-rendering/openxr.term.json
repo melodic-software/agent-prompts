@@ -1,0 +1,49 @@
+{
+  "term": "OpenXR",
+  "aka": [],
+  "meaning": "A shared set of rules so one VR or AR program can run on many different brands of headsets.",
+  "definition": "Open, royalty-free Khronos API standard giving applications cross-vendor access to XR devices.",
+  "phrases": [
+    "write my VR game once for every headset brand",
+    "common interface for virtual reality devices from different makers",
+    "setting in Unity to support many goggles at once",
+    "standard from the graphics group for headsets and controllers",
+    "stop using each manufacturer's own toolkit",
+    "how does one app talk to Meta and Valve hardware alike",
+    "the open alternative to vendor specific VR kits",
+    "runtime error says no active runtime for my headset"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "XR Terminology — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/xr/xr_terminology.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The OpenXR Specification",
+      "url": "https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Photon Extended Reality | Meta Quest Multiplayer",
+      "url": "https://doc.photonengine.com/arvr/current/meta-quest/quest-intro",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Interacting with New York City Data by HoloLens through Remote Rendering",
+      "url": "https://arxiv.org/pdf/2212.10295",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "XRgo: Design and Evaluation of Rendering Offload for Low-Power Extended Reality Devices",
+      "url": "https://pbg.cs.illinois.edu/papers/gao25XRgo.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    }
+  ]
+}

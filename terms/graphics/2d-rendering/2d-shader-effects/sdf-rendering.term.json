@@ -1,0 +1,37 @@
+{
+  "term": "SDF rendering",
+  "aka": ["Distance field rendering", "signed distance field rendering"],
+  "meaning": "A way of drawing that keeps shapes and letters sharp at any size: for each dot on screen, it asks how far the nearest edge is and colors it accordingly.",
+  "definition": "Rendering of shapes from signed distance fields, keeping edges sharp across scales.",
+  "phrases": [
+    "game text gets blurry when the player walks up to a sign",
+    "sharp letters at any size from one small image, with easy outlines",
+    "blurry looking font image that turns crisp on the screen",
+    "i want thick borders, glow and shadow on text without making new font images",
+    "signs in team fortress 2 stay crisp when i put my nose on them",
+    "i zoom into a label made from a tiny foggy picture and never see stair steps",
+    "text from stored edge distance",
+    "a how-far-to-the-shore map, but for putting letters on a monitor"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Distance field fonts",
+      "url": "https://libgdx.com/wiki/graphics/2d/fonts/distance-field-fonts",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Analytical Anti-Aliasing",
+      "url": "https://blog.frost.kiwi/analytical-anti-aliasing/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GitHub - johanhelsing/bevy_smud: Sdf 2d shape renderer for Bevy · GitHub",
+      "url": "https://github.com/johanhelsing/bevy_smud",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

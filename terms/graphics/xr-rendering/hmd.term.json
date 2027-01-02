@@ -1,0 +1,49 @@
+{
+  "term": "HMD",
+  "aka": ["head-mounted display", "headset"],
+  "meaning": "Goggles or glasses you wear that put screens right in front of your eyes.",
+  "definition": "Display device worn on the head that presents images to one or both eyes.",
+  "phrases": [
+    "the goggles you wear for virtual reality",
+    "screen strapped to your face",
+    "formal word for a VR headset in a spec sheet",
+    "what do I call the device on the player's head",
+    "display built into a helmet for pilots",
+    "glasses that show pictures floating in front of me",
+    "abbreviation I keep seeing in VR developer documents",
+    "target hardware worn over the eyes for my game"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What Is Multi-Pass Stereo Rendering? How It Works in VR",
+      "url": "https://unity.com/glossary/multi-pass-stereo-rendering",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The OpenXR Specification",
+      "url": "https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Augmented future: tracing the trajectory of location-based augmented reality gaming for the next ten years - PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293896",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HMD (Head-Mounted Display) Definition",
+      "url": "https://techterms.com/definition/hmd",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "3D user interaction",
+      "url": "https://en.wikipedia.org/wiki/3D_user_interaction",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

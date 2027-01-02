@@ -1,0 +1,31 @@
+{
+  "term": "Axis constraint",
+  "aka": ["axis lock", "axis locking"],
+  "meaning": "I drag an object in a 3D program and want it to slide only straight up, or only sideways, without drifting in the other directions.",
+  "definition": "Transform constraint restricting movement, rotation or scaling to a chosen axis or plane.",
+  "phrases": [
+    "object drifts sideways when I only wanted to lift it",
+    "move something in 3D along just one direction",
+    "pressing X in Blender makes the object slide along one line",
+    "my shelf ends up crooked because it slips forward while i raise it",
+    "holding shift in powerpoint so a shape moves only straight across",
+    "i press z, a blue line appears, and the cube goes only up and down",
+    "move only up down nothing else",
+    "put it on rails like my toy train, so it can't go sideways"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Axis Locking - Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/scene_layout/object/editing/transform/control/axis_locking.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rigid Body Dynamics (NVIDIA PhysX documentation)",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.1.0/docs/RigidBodyDynamics.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

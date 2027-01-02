@@ -1,0 +1,40 @@
+{
+  "term": "Fail state",
+  "aka": ["failure state"],
+  "meaning": "The situation that the rules count as having lost: you died, time ran out or the person you guarded was killed, so you must try again.",
+  "definition": "Rule-defined condition of player failure, leading to game over, a restart or a penalty.",
+  "phrases": [
+    "the guard spotted me and the mission instantly counted as lost",
+    "what do you call the conditions that make a player lose",
+    "in Tetris the blocks reach the top and it is over",
+    "my puzzle never ends badly, when should the player have to start again",
+    "lemmings, too few of them reach the exit and the level does not count",
+    "red letters say mission not completed, and back to the last save i go",
+    "condition that counts as losing",
+    "red card, the exact moment the rules say you are out",
+    "fail",
+    "fail-out"
+  ],
+  "examples": [
+    {
+      "work": "Tetris",
+      "kind": "game",
+      "year": 1989,
+      "how": "The game ends when the stack reaches the top."
+    }
+  ],
+  "sources": [
+    {
+      "title": "'The game doesn’t judge you': game designers’ perspectives on implementing failure in video games",
+      "url": "https://eprints.whiterose.ac.uk/192938/1/Designers_paper_Charline_Foch_AUTHORS_VERSION.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Balance of Fail States in Game Design",
+      "url": "https://gamedeveloper.com/design/the-balance-of-fail-states-in-game-design",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

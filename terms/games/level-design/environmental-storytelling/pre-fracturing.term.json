@@ -1,0 +1,31 @@
+{
+  "term": "Pre-fracturing",
+  "aka": [],
+  "meaning": "A wall is secretly cut into ready pieces before the scene starts, so when something hits it, it only has to fall apart along those hidden cuts.",
+  "definition": "Cutting geometry into pieces before simulation, held together until a break releases them.",
+  "phrases": [
+    "the wall always breaks into the same pieces wherever I hit it",
+    "make a glass window shatter without slowing the game down",
+    "cut a 3D statue into chunks before it gets smashed",
+    "breaking walls live makes my game stutter, can the chunks be made ahead of time",
+    "that blender add-on which chops an object into shards before the crash happens",
+    "my vase looks whole but is really a puzzle that comes apart when the ball touches it",
+    "object split into shards beforehand",
+    "like a chocolate bar with grooves so it snaps where you planned, but for a 3d wall"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Overview",
+      "url": "https://www.sidefx.com/docs/houdini/destruction/overview.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Real Time Dynamic Fracture with Volumetric Approximate Convex Decompositions",
+      "url": "https://matthias-research.github.io/pages/publications/fractureSG2013.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

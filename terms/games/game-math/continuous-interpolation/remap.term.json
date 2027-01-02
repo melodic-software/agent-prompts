@@ -1,0 +1,37 @@
+{
+  "term": "Remap",
+  "aka": ["Value remapping", "Range mapping"],
+  "meaning": "You have a value between two limits and want the matching value between two other limits, such as health from 0 to 100 as a bar 300 pixels wide.",
+  "definition": "Linear mapping of a value from one range to another, preserving its relative position.",
+  "phrases": [
+    "turn a number from 0 to 100 into one from -1 to 1",
+    "convert health points into the width of the health bar",
+    "make fog thicken as distance goes from 10 to 50 meters",
+    "slider goes from 1 to 10 but the loudness runs from -40 to 0",
+    "arduino map command that squeezes a knob reading into other limits",
+    "a third of the way here should become a third of the way there",
+    "convert number between two scales",
+    "teacher wants to turn exam points out of 73 into grades from 1 to 6"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Remap Node - Unity Shader Graph",
+      "url": "https://docs.unity3d.com/Packages/com.unity.shadergraph@17.0/manual/Remap-Node.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RBD Material Fracture (Houdini documentation)",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/rbdmaterialfracture.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ronja's Tutorials: Inverse Lerp and Remap",
+      "url": "https://www.ronja-tutorials.com/post/047-invlerp_remap/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "term": "Young's modulus",
+  "aka": ["modulus of elasticity"],
+  "meaning": "A number for how stiff a material is, meaning how much force it takes to stretch it a little.",
+  "definition": "Material constant: ratio of stress to strain in uniaxial elastic stretching or compression.",
+  "phrases": [
+    "What number makes steel stiffer than rubber in a simulation?",
+    "material setting for how hard something is to stretch",
+    "my soft body is too floppy, which physical value?",
+    "engineering value for stiffness of a material",
+    "force needed per amount of stretching",
+    "big number in the material panel measured in pascals",
+    "how springy versus rigid a solid is",
+    "beginner: the hardness stretch number from physics class"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Physics-Based Simulation",
+      "url": "https://phys-sim-book.github.io/print.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Modular Gaming Table",
+      "url": "https://digital.wpi.edu/downloads/rx913v26h?locale=en",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Buckling",
+      "url": "https://en.wikipedia.org/wiki/Buckling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "M : Sound and Vibration Terms and Definitions",
+      "url": "https://www.acoustic-glossary.co.uk/definitions-m.htm",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is Structural Analysis? | Documentation | SimScale",
+      "url": "https://www.simscale.com/docs/simwiki/fea-finite-element-analysis/what-is-structural-analysis/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

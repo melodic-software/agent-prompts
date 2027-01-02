@@ -1,0 +1,37 @@
+{
+  "term": "Mesh triangulation",
+  "aka": ["Triangulation"],
+  "meaning": "Every four-sided or many-sided face of a 3D model gets split into three-cornered pieces, because that is the form that graphics hardware draws.",
+  "definition": "Division of mesh faces into triangles without changing their outlines, as game engines do before drawing.",
+  "phrases": [
+    "my square faces get a diagonal line after export",
+    "turn all faces of my model into three-sided ones",
+    "shading changed because the game engine split my faces differently",
+    "exporter complains that my model still has faces with four corners",
+    "ctrl t in blender draws a diagonal through every square",
+    "suddenly there is a slash through each box of my grid",
+    "split squares into three-sided pieces",
+    "like cutting all sandwiches corner to corner, but on a 3d model"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Blender Manual: Triangulate Modifier",
+      "url": "https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/triangulate.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Retopology",
+      "url": "https://en.wikipedia.org/wiki/Retopology",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Texture Baking",
+      "url": "https://wiki.polycount.com/wiki/Texture_Baking",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

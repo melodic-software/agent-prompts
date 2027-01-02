@@ -1,0 +1,31 @@
+{
+  "term": "Mains hum",
+  "aka": ["power-line hum", "60-cycle hum", "electric hum"],
+  "meaning": "A constant low drone from speakers, a guitar amplifier or a recording, caused by electricity from the wall socket leaking into the sound.",
+  "definition": "Low tone at the 50 or 60 hertz power-supply frequency and its harmonics, leaking into audio.",
+  "phrases": [
+    "my speakers make a steady low buzz even when nothing plays",
+    "get rid of the constant drone under my interview recording",
+    "electric guitar drones until I touch the strings",
+    "as soon as i connect the laptop charger, my speakers start to drone",
+    "the sound when you touch the end of a plugged-in guitar cable with your finger",
+    "deep mmmm out of the amp, always the same note, never stops",
+    "low drone from wall power",
+    "there's a bee in my stereo and it only dies when i pull the plug"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Spectral Selection, Audacity Manual",
+      "url": "https://manual.audacityteam.org/man/spectral_selection.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mains hum",
+      "url": "https://en.wikipedia.org/wiki/Mains_hum",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

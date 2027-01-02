@@ -1,0 +1,31 @@
+{
+  "term": "Content-defined chunking",
+  "aka": ["CDC"],
+  "meaning": "Cut a file where its own content shows a certain pattern, not every so many bytes, so that inserting one word changes only the piece around it.",
+  "definition": "Variable-size chunking that places boundaries by content, so insertions shift only nearby chunks.",
+  "phrases": [
+    "added one line at the start and the backup saved the whole file again",
+    "cut large files so that small edits change only one piece",
+    "update downloads everything although little was inserted into the file",
+    "i insert one sentence, all cuts shift, and every later part counts as new",
+    "borg backup setting with four numbers that decides where files get split",
+    "the pieces all have different lengths and after my edit just one of them is new",
+    "cut points depend on file contents",
+    "cut the sausage at every peppercorn instead of every two centimeters"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Foundation: Introducing Content Defined Chunking",
+      "url": "https://restic.net/blog/2015-09-12/restic-foundation1-cdc/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data deduplication",
+      "url": "https://en.wikipedia.org/wiki/Data_deduplication",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

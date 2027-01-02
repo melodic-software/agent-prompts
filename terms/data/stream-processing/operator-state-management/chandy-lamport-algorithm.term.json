@@ -1,0 +1,31 @@
+{
+  "term": "Chandy-Lamport algorithm",
+  "aka": ["Chandy-Lamport snapshot algorithm"],
+  "meaning": "Recording one matching picture of many machines and the messages between them while they keep working, by sending special marker messages through every connection.",
+  "definition": "Snapshot algorithm that records a consistent global state of a running system using marker messages.",
+  "phrases": [
+    "capture the state of all servers at once without pausing them",
+    "marker messages that flow through a network to record a consistent state",
+    "how stream processors save everything without stopping the data",
+    "i need the total of all money in all branches while transfers keep running",
+    "apache flink sends barriers through the stream for its saves, which method is that based on",
+    "each machine notes its state when a special message comes by and then passes it on",
+    "global picture markers running system",
+    "photograph a flock of birds with several cameras so no bird is missing or counted twice"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Apache Flink: Stateful Stream Processing",
+      "url": "https://nightlies.apache.org/flink/flink-docs-stable/docs/concepts/stateful-stream-processing/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Chandy-Lamport algorithm",
+      "url": "https://en.wikipedia.org/wiki/Chandy-Lamport_algorithm",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

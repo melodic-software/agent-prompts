@@ -1,0 +1,38 @@
+{
+  "term": "RAII",
+  "aka": ["Resource acquisition is initialization", "Scope-bound resource management"],
+  "meaning": "Tie a file, lock or piece of memory to a variable, so that it is released automatically when that variable goes out of use, even after an error.",
+  "definition": "Idiom binding a resource to object lifetime: acquired at construction, released by the destructor.",
+  "phrases": [
+    "I keep forgetting to close files when an error happens",
+    "release the lock automatically at the end of the block",
+    "C++ cleanup without a finally block",
+    "an early return in my c++ function leaves the mutex locked and everything hangs",
+    "unique_ptr and lock_guard, cleanup written once in the destructor",
+    "i never call close in c++, the file shuts when the curly bracket ends",
+    "constructor acquires, destructor releases",
+    "the fridge light hangs on the door, so you can't forget to switch it off, c++ style"
+  ],
+  "examples": [
+    {
+      "work": "Rust",
+      "kind": "software",
+      "year": null,
+      "how": "Values release their resources when they go out of scope."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RAII, Rust By Example",
+      "url": "https://doc.rust-lang.org/rust-by-example/scope/raii.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Resource Acquisition Is Initialization",
+      "url": "https://en.wikipedia.org/wiki/Resource_Acquisition_Is_Initialization",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

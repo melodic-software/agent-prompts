@@ -1,0 +1,31 @@
+{
+  "term": "Session window",
+  "aka": [],
+  "meaning": "Each user's actions are grouped into one visit that lasts as long as they stay active and closes after a quiet gap, so every group has its own length.",
+  "definition": "Per-key window that grows while events arrive and closes after a set gap of inactivity.",
+  "phrases": [
+    "group clicks into visits that end after 30 minutes of silence",
+    "count what each user did in one sitting",
+    "web statistics that start a new visit after a break",
+    "i want to know how long people stay on our site each time, not how many per hour",
+    "google analytics begins a new visit when somebody did nothing for half an hour",
+    "the group stays open as long as clicks keep coming and shuts when it goes quiet",
+    "group activity until user goes quiet",
+    "a chat with my friend is one talk until nobody writes for an hour"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Windows (Apache Flink)",
+      "url": "https://nightlies.apache.org/flink/flink-docs-release-1.20/docs/dev/datastream/operators/windows/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Introduction to Stream Analytics windowing functions",
+      "url": "https://learn.microsoft.com/en-us/azure/stream-analytics/stream-analytics-window-functions",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

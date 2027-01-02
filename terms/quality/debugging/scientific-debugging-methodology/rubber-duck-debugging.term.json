@@ -1,0 +1,37 @@
+{
+  "term": "Rubber duck debugging",
+  "aka": ["rubber ducking"],
+  "meaning": "Explaining your code out loud, line by line, to a toy or anyone who just listens, until you notice the mistake yourself.",
+  "definition": "Debugging by explaining code step by step, often to an inanimate object, to expose faulty assumptions.",
+  "phrases": [
+    "I find the mistake as soon as I explain it to someone",
+    "stuck on my code and nobody is around to help",
+    "why does a colleague talk to a toy on the desk",
+    "halfway through typing my question to a colleague i already know the answer",
+    "the pragmatic programmer story about telling your code to a bath toy",
+    "i tell my cat what each line does and suddenly see what's wrong",
+    "talk through code aloud, find error",
+    "my teddy listens until i find the mistake in my game"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Reading 13: Debugging",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/13-debugging/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rubber duck debugging",
+      "url": "https://en.wikipedia.org/wiki/Rubber_duck_debugging",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Introduction to Debugging, The Debugging Book",
+      "url": "https://www.debuggingbook.org/html/Intro_Debugging.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

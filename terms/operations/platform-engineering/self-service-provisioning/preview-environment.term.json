@@ -1,0 +1,37 @@
+{
+  "term": "Preview environment",
+  "aka": ["Review app", "Pull request environment"],
+  "meaning": "Every proposed code change automatically gets its own temporary running copy of the website under its own link, so others can click through it before it is accepted.",
+  "definition": "Ephemeral running copy of an application, created per proposed change for review, then destroyed.",
+  "phrases": [
+    "let colleagues try my change in the browser before it goes live",
+    "bot posts a link to a running copy of the site under my change",
+    "everyone shares one test site and we keep overwriting each other",
+    "the designer wants to see my change but can't run the code on her laptop",
+    "vercel puts a link under my pull request with the page already running",
+    "i push my branch and a bot answers with a web address to click",
+    "clickable demo link per branch",
+    "like a fitting room, try the new website on before we buy it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "GitLab Docs: Review apps",
+      "url": "https://docs.gitlab.com/ci/review_apps/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Heroku Dev Center: Review Apps",
+      "url": "https://devcenter.heroku.com/articles/github-integration-review-apps",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ship / Show / Ask",
+      "url": "https://martinfowler.com/articles/ship-show-ask.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Row-level security",
+  "aka": ["RLS"],
+  "meaning": "All customers' entries share one table, yet each person sees only their own, because the database itself hides the others, whatever the program asks for.",
+  "definition": "Database access control whose policies restrict which rows each user can read or modify.",
+  "phrases": [
+    "each customer should only see their own rows in a shared table",
+    "make the database itself hide other people's records",
+    "forgot a filter in the code and users saw foreign data",
+    "dentists share our app's tables, one practice must never see another's patients",
+    "supabase makes me write policies before anyone can read the table",
+    "same select, logged in as anna 12 lines, logged in as ben 3",
+    "create policy, tenant_id, current user",
+    "apartment mailboxes, everyone has a key that opens only their own slot, for a shared table"
+  ],
+  "examples": [
+    {
+      "work": "PostgreSQL",
+      "kind": "software",
+      "year": null,
+      "how": "Policies on a table filter rows for each user."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PostgreSQL documentation: Row Security Policies",
+      "url": "https://www.postgresql.org/docs/current/ddl-rowsecurity.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Microsoft Learn: Row-level security",
+      "url": "https://learn.microsoft.com/en-us/sql/relational-databases/security/row-level-security",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

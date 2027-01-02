@@ -1,0 +1,37 @@
+{
+  "term": "Domain event",
+  "aka": [],
+  "meaning": "A record, named in the past tense, that something the business cares about has just happened, such as \"order placed\", so other parts of the program can respond.",
+  "definition": "Record of something that happened in the domain that domain experts care about.",
+  "phrases": [
+    "how does my code announce that an order was placed",
+    "one action should trigger emails and stock updates without tangling the code",
+    "sticky notes with past-tense facts like \"invoice paid\" in a workshop",
+    "shipping should start by itself when somebody pays, without the payment code knowing about it",
+    "the amazon message your package has shipped, but inside my own program",
+    "i write a small note called customer moved, and other parts of the code read it",
+    "something happened, past tense, notify others",
+    "the town crier shouts the baby is born, and everyone does their own thing with it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Domain events: design and implementation",
+      "url": "https://learn.microsoft.com/en-us/dotnet/architecture/microservices/microservice-ddd-cqrs-patterns/domain-events-design-implementation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Domain-driven design",
+      "url": "https://en.wikipedia.org/wiki/Domain-driven_design",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Domain-Driven Design Reference",
+      "url": "https://www.domainlanguage.com/wp-content/uploads/2016/05/DDD_Reference_2015-03.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "adoptedStyleSheets",
+  "aka": [],
+  "meaning": "The list on a page, or on a sealed-off component, where my script plugs in ready-made style rules, so many components use one copy instead of each carrying its own.",
+  "definition": "Document and shadow root property listing the constructable stylesheets applied there.",
+  "phrases": [
+    "attach the same styles to hundreds of components without copying them",
+    "where do I plug in a style sheet that I built in script",
+    "avoid a style tag inside every single web component",
+    "my buttons live in sealed boxes and all need the company colors without repeating them",
+    "lit puts a shared look into each component without a style tag, but where",
+    "i made the rules in script, now which list do i push them into",
+    "shared css list for sealed components",
+    "decorator asks, can every room of a web page use the same roll of wallpaper"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Constructable Stylesheets - web.dev",
+      "url": "https://web.dev/articles/constructable-stylesheets",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Document: adoptedStyleSheets property - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Document/adoptedStyleSheets",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

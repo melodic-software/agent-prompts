@@ -1,0 +1,31 @@
+{
+  "term": "Gradual engagement",
+  "aka": ["lazy registration", "deferred registration"],
+  "meaning": "People can try and use a product right away, and are asked to sign up only once they have something worth keeping.",
+  "definition": "Onboarding pattern that lets people use a product first, deferring registration until needed.",
+  "phrases": [
+    "let visitors try the app before asking for an email address",
+    "people quit at the sign-up form before seeing what we offer",
+    "Duolingo let me finish a lesson before it wanted my details",
+    "most newcomers bail when we demand an account up front, let them play first",
+    "excalidraw had me drawing within seconds, accounts only came up much later",
+    "i was already building my playlist and then it said register to keep it",
+    "use first, register later",
+    "cheese seller: folks taste a slice before i write down their name, websites should too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Sign Up Forms Must Die",
+      "url": "https://alistapart.com/article/signupforms/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Basics of Mobile Onboarding",
+      "url": "https://uxcel.com/lessons/onboarding-734",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

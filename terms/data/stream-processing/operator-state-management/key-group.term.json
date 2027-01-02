@@ -1,0 +1,31 @@
+{
+  "term": "Key group",
+  "aka": [],
+  "meaning": "What a job remembers per customer is sorted into a fixed number of bundles, and whole bundles move to other workers when workers are added or removed.",
+  "definition": "Flink's atomic unit for redistributing keyed state among parallel operator instances: a fixed bucket of keys.",
+  "phrases": [
+    "how is remembered data split up again when I add more workers",
+    "fixed number of buckets that move between workers as a unit",
+    "cannot use more workers than the maximum chosen at the start",
+    "moving customers to new workers one by one is slow, can they travel in fixed packs",
+    "max parallelism is 128 in my flink job, what are those 128 pieces of memory",
+    "customers get hashed into numbered bins and each worker owns a range of bins",
+    "fixed bins of customers per worker",
+    "when a new teacher starts, whole school classes move over to her, never single pupils"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Apache Flink: Stateful Stream Processing",
+      "url": "https://nightlies.apache.org/flink/flink-docs-stable/docs/concepts/stateful-stream-processing/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "State Management in Apache Flink (VLDB 2017)",
+      "url": "https://www.vldb.org/pvldb/vol10/p1718-carbone.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

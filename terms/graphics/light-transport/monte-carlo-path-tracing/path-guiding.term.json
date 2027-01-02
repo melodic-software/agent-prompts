@@ -1,0 +1,37 @@
+{
+  "term": "Path guiding",
+  "aka": [],
+  "meaning": "A renderer that learns, while working on a picture, from which directions light mostly arrives at each place, and then sends more of its random rays that way.",
+  "definition": "Path tracing enhancement that learns where light arrives from and samples those directions more.",
+  "phrases": [
+    "room lit only through a door crack stays grainy forever",
+    "renderer that remembers where light came from and aims rays there",
+    "option that helps when all light in a scene arrives indirectly",
+    "sun comes in only through a keyhole and almost all my rays miss it",
+    "option added in blender 3.4 that learns during the render where light comes from",
+    "the picture starts grainy and the rays get smarter the longer it works",
+    "rays learn bright directions while rendering",
+    "like ants that find sugar, and then more and more walk the same trail"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Blender Manual: Sampling",
+      "url": "https://docs.blender.org/manual/en/latest/render/cycles/render_settings/sampling.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ReSTIR",
+      "url": "https://en.wikipedia.org/wiki/ReSTIR",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Intel Open Path Guiding Library",
+      "url": "https://github.com/RenderKit/openpgl",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Polygonal silhouette",
+  "aka": ["faceted silhouette"],
+  "meaning": "A 3D ball or head looks smooth and round inside, but its outer edge against the background is made of short straight lines with visible corners.",
+  "definition": "Angular outline of a low-poly model that smooth shading cannot hide.",
+  "phrases": [
+    "the ball looks smooth but its outline has corners",
+    "make the edge of my round 3D wheel look truly round",
+    "old game characters with angular heads against the sky",
+    "bumps look great from the front, but against the sky my planet is a hexagon",
+    "mario's head in super mario 64 has corners round the outside though the shading is soft",
+    "i hold the 3d cup against a white wall and its rim has corners",
+    "angular outline on smooth ball",
+    "shadow puppet of my ball comes out like a stop sign"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Silhouette Clipping",
+      "url": "https://hhoppe.com/proj/silclip/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Introduction to Shading, Scratchapixel",
+      "url": "https://www.scratchapixel.com/lessons/3d-basic-rendering/introduction-to-shading/shading-normals.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

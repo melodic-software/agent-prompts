@@ -1,0 +1,38 @@
+{
+  "term": "Broadcast delay",
+  "aka": ["safety delay", "profanity delay", "seven-second delay"],
+  "meaning": "A live show reaches viewers several seconds after it really happens, so that somebody can cut out a swear word or something shocking first.",
+  "definition": "Intentional hold of seconds between a live event and its transmission, allowing censoring or error removal.",
+  "phrases": [
+    "why is live TV a few seconds behind what really happens",
+    "stop a caller's swearing from going out on my live show",
+    "award show went silent just as somebody cursed on stage",
+    "i take phone calls on air and someone always says something filthy",
+    "after janet jackson at the super bowl, live shows came a few seconds later",
+    "beep sits exactly on the bad word although it's supposedly live",
+    "few seconds late to cut swearing",
+    "mail clerk: hold the letter a moment in case something rude is inside, on tv"
+  ],
+  "examples": [
+    {
+      "work": "76th Academy Awards",
+      "kind": "event",
+      "year": 2004,
+      "how": "The American live broadcast was held back by several seconds."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Understanding Success Criterion 1.2.7: Extended Audio Description (Prerecorded)",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/extended-audio-description-prerecorded.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Broadcast delay",
+      "url": "https://en.wikipedia.org/wiki/Broadcast_delay",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

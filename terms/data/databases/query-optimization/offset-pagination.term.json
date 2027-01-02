@@ -1,0 +1,31 @@
+{
+  "term": "Offset pagination",
+  "aka": ["Offset-based pagination", "Limit-offset pagination"],
+  "meaning": "Showing a long list in numbered pages by saying how many entries to skip. Simple, but far pages get slow, and entries repeat or vanish when the list changes.",
+  "definition": "Pagination that skips a given number of rows and returns the next limited set.",
+  "phrases": [
+    "page 5000 of my results takes forever but page 1 is instant",
+    "let people jump straight to page 12 of the results",
+    "an item I already saw appears again on the next page",
+    "admin wants a jump to last button and little page numbers under the order list",
+    "old phpbb forum addresses that end in start=50, how does that work",
+    "skip 40, take 20, that's how i get page three",
+    "limit 20 offset 400 page number",
+    "count forty books along the shelf every time, then take the next ten"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "REST API, GitLab documentation",
+      "url": "https://docs.gitlab.com/api/rest/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "api pagination",
+      "url": "https://nordicapis.com/everything-you-need-to-know-about-api-pagination/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

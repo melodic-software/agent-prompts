@@ -1,0 +1,37 @@
+{
+  "term": "Zero crossing",
+  "aka": [],
+  "meaning": "The moment when a sound wave passes through its silent middle line, a good place to cut so that the edit does not click.",
+  "definition": "Point where a waveform changes sign, passing through zero amplitude.",
+  "phrases": [
+    "where exactly should I cut audio so there is no pop",
+    "my loop clicks each time it starts again",
+    "snap my selection to where the wave touches the center line",
+    "a tiny tick where two pieces of talk meet, where should i have cut",
+    "pressing z in audacity moves my selection a bit and the ticks are gone",
+    "i zoom in until the line goes from below to above, and there i cut",
+    "wave touches middle, clean cut",
+    "cut the snake exactly where it crawls over the line on the floor"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Fade and Crossfade - Audacity Manual",
+      "url": "https://manual.audacityteam.org/man/fade_and_crossfade.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Zero crossing",
+      "url": "https://en.wikipedia.org/wiki/Zero_crossing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

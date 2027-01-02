@@ -1,0 +1,50 @@
+{
+  "term": "Long press",
+  "aka": ["Touch and hold", "Press and hold"],
+  "meaning": "You keep your finger on something for a moment instead of just tapping it, and extra options appear or the item comes loose.",
+  "definition": "Touch gesture holding one finger still past a time threshold, triggering a secondary action.",
+  "phrases": [
+    "keep my finger on an icon until options appear",
+    "second action for the same button on a touchscreen",
+    "how to move apps around on my phone's home screen",
+    "no room for another button in my phone app, could people rest their finger on this one",
+    "minecraft on my phone, my finger has to stay on the block to break it",
+    "i left my finger on the picture and suddenly a menu came up",
+    "hold finger down touchscreen menu",
+    "grandma pushes too slowly and the little pictures on her phone start to wiggle"
+  ],
+  "examples": [
+    {
+      "work": "Android",
+      "kind": "software",
+      "year": null,
+      "how": "Keeping a finger on an app icon opens options or lets you move it."
+    },
+    {
+      "work": "iOS",
+      "kind": "software",
+      "year": null,
+      "how": "Keeping a finger on an app icon opens a small menu."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tap and press (Android Developers)",
+      "url": "https://developer.android.com/develop/ui/compose/touch-input/pointer-input/tap-and-press",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Taps, drags, and other gestures (Flutter documentation)",
+      "url": "https://docs.flutter.dev/ui/interactivity/gestures",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Keyboard focus",
+      "url": "https://en.wikipedia.org/wiki/Keyboard_focus",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

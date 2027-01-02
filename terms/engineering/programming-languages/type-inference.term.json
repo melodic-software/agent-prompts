@@ -1,0 +1,49 @@
+{
+  "term": "Type inference",
+  "aka": [],
+  "meaning": "The computer works out what kind of value something is by itself, so you need not write it down.",
+  "definition": "Automatic deduction of expression types by a compiler or checker without explicit declarations.",
+  "phrases": [
+    "compiler knows it's a number although I never said so",
+    "hover over variable and editor guesses its kind",
+    "var or auto keyword figures out what it holds",
+    "strict language but I do not have to declare everything",
+    "how does TypeScript know what my function returns",
+    "guessing variable kinds from how they are used",
+    "less typing in Rust or Haskell yet still checked",
+    "error mentions a kind I never wrote anywhere"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Checker Framework Manual",
+      "url": "https://checkerframework.org/manual/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Generics: in, out, where - Kotlin documentation",
+      "url": "https://kotlinlang.org/docs/generics.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dafny Reference Manual",
+      "url": "https://dafny.org/latest/DafnyRef/DafnyRef",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Koka language documentation",
+      "url": "https://koka-lang.github.io/koka/doc/book.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Existential type",
+      "url": "https://en.wikipedia.org/wiki/Existential_type",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

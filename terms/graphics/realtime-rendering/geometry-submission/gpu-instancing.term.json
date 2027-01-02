@@ -1,0 +1,38 @@
+{
+  "term": "GPU instancing",
+  "aka": ["Instanced rendering", "hardware instancing", "instancing", "geometry instancing"],
+  "meaning": "I want thousands of copies of one model, such as trees or asteroids, drawn with a single order, each with its own place, size and color.",
+  "definition": "Rendering many copies of one mesh in a single draw call, each with per-instance data.",
+  "phrases": [
+    "my scene slows down when I place the same rock ten thousand times",
+    "draw many copies of one model in one go, each slightly different",
+    "asteroid field or army made of the same few models",
+    "i need fifty thousand identical bolts in my cad viewer without it dying",
+    "three.js demo with a big cube of monkey heads, all the same model",
+    "i give it one tree and a list of positions and get a whole forest",
+    "same mesh repeated many transforms once",
+    "like one rubber stamp pressed all over the page, each time turned a bit"
+  ],
+  "examples": [
+    {
+      "work": "three.js",
+      "kind": "software",
+      "year": null,
+      "how": "Its instanced mesh class draws many copies with one call."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Interactive Grass Rendering Using Real-Time Tessellation",
+      "url": "https://www.cg.tuwien.ac.at/research/publications/2013/JAHRMANN-2013-IGR/JAHRMANN-2013-IGR-paper.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Geometry instancing",
+      "url": "https://en.wikipedia.org/wiki/Geometry_instancing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

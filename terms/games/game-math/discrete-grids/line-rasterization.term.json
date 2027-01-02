@@ -1,0 +1,37 @@
+{
+  "term": "Line rasterization",
+  "aka": ["Line drawing algorithm"],
+  "meaning": "Deciding which little squares of a screen or tile map to fill so that they look like a straight stroke between two points.",
+  "definition": "Conversion of an ideal line segment into the grid cells that best approximate it.",
+  "phrases": [
+    "which pixels do I fill between two clicked points",
+    "diagonal strokes show stair steps on a pixel canvas",
+    "how does Paint fill squares when I drag a straight stroke",
+    "my pixel art tool leaves holes when i swipe the mouse quickly",
+    "building a slanted bridge from minecraft blocks, which blocks do i put down",
+    "i zoom into the slanted stroke and see it is made of little steps",
+    "squares that form a slanted stroke",
+    "cross stitch, which holes do i fill to get a slanted line"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "WebGPU",
+      "url": "https://www.w3.org/TR/webgpu/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Line drawing algorithm",
+      "url": "https://en.wikipedia.org/wiki/Line_drawing_algorithm",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Red Blob Games: line drawing on a grid",
+      "url": "https://www.redblobgames.com/grids/line-drawing/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

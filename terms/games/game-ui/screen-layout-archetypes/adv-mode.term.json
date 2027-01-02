@@ -1,0 +1,31 @@
+{
+  "term": "ADV mode",
+  "aka": ["ADV", "ADV style"],
+  "meaning": "In a story game, characters stand in full view while their words appear a line or two at a time in a strip at the bottom of the screen.",
+  "definition": "Visual novel text presentation showing one line at a time in a textbox at the screen bottom.",
+  "phrases": [
+    "story game where the words sit at the bottom under the characters",
+    "show my anime story one line at a time below the art",
+    "how Ace Attorney lays out its talking scenes",
+    "my text covers all the art, i want just a strip below the people",
+    "doki doki literature club, girl in the middle, text box below",
+    "a girl stands there, her name in a small box, two lines of text under it",
+    "text strip below standing characters",
+    "like subtitles in a foreign film, but with drawn people standing still"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "NVL Mode - Ren'Py Documentation",
+      "url": "https://www.renpy.org/doc/html/nvl_mode.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Visual novel",
+      "url": "https://en.wikipedia.org/wiki/Visual_novel",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

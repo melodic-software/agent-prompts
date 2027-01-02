@@ -1,0 +1,31 @@
+{
+  "term": "Live query",
+  "aka": ["reactive query"],
+  "meaning": "A list or number on screen stays tied to the question behind it and updates by itself whenever the stored information changes.",
+  "definition": "Database query whose results are automatically updated whenever the underlying data changes.",
+  "phrases": [
+    "list on screen should update itself when the data changes",
+    "stop reloading to see new entries",
+    "to-do app where the open tasks count changes on its own",
+    "i want the screen to refresh by itself when a new row is stored",
+    "firestore lists that show new entries the moment somebody saves them",
+    "the number of unread messages goes up while i just look at it",
+    "database result that keeps itself current",
+    "a scoreboard wired to the game, nobody has to walk over and change it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Live Queries",
+      "url": "https://pglite.dev/docs/live-queries",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dexie liveQuery()",
+      "url": "https://dexie.org/docs/liveQuery()",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "term": "Adaptive trigger",
+  "aka": [],
+  "meaning": "The button under your index finger pushes back: it gets stiff like a bowstring, or blocks halfway until you press harder.",
+  "definition": "Analog trigger with motorized force feedback that varies resistance during play.",
+  "phrases": [
+    "PS5 controller button gets harder to press when I shoot",
+    "make the gamepad's shoulder button feel like a tight bowstring",
+    "half press does one thing, pushing past the stiff point another",
+    "want the bow in my game to pull back at the finger for real",
+    "the spring frog suit in astro's playroom fights back when i squeeze",
+    "the back button suddenly went hard and i had to squeeze properly",
+    "ps5 shoulder button pushes back",
+    "bike mechanic: the shoulder button feels like pulling a brake cable, how does it do that"
+  ],
+  "examples": [
+    {
+      "work": "Astro's Playroom",
+      "kind": "game",
+      "year": 2020,
+      "how": "Shows off the triggers of the PlayStation 5 controller."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Re: [w3ctag/design-reviews] Gamepad API input events (#662)",
+      "url": "https://lists.w3.org/Archives/Public/public-webapps-github/2021Sep/0445.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DualSense",
+      "url": "https://en.wikipedia.org/wiki/DualSense",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

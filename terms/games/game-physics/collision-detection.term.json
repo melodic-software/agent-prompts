@@ -1,0 +1,49 @@
+{
+  "term": "Collision detection",
+  "aka": [],
+  "meaning": "How the computer notices that two things have bumped into each other, such as a ball and a wall.",
+  "definition": "Test of whether and where simulated objects touch or overlap.",
+  "phrases": [
+    "how does a game know the bullet hit the wall",
+    "my character walks straight through walls, what is missing",
+    "ball in Pong noticing that it reached the paddle",
+    "coins do not get picked up when the player runs over them",
+    "hitboxes in street fighter deciding whether the punch landed",
+    "the two sprites pass through each other and nothing happens",
+    "detect objects touching bumping overlap",
+    "kid asks how the game knows the car crashed"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Rigid Body Collision, PhysX SDK guide",
+      "url": "https://docs.nvidia.com/gameworks/content/gameworkslibrary/physx/guide/Manual/RigidBodyCollision.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary • Unity 6.7 User Manual • 6000.7 • Unity Editor",
+      "url": "https://docs.unity.com/en-us/engine/6000.7/manual/glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Terrain Object",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/dop/terrainobject.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of video game terms",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deep Dive: The soft body physics of JellyCar, explained",
+      "url": "https://gamedeveloper.com/programming/deep-dive-the-soft-body-physics-of-jelly-car-explained",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

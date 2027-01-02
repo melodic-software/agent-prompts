@@ -1,0 +1,31 @@
+{
+  "term": "Toolbar",
+  "aka": [],
+  "meaning": "A single row of small picture buttons for the commands used most often, such as save, print and undo, always visible at the edge of a window.",
+  "definition": "Grouped strip of frequently used controls, usually icon buttons, along an edge.",
+  "phrases": [
+    "row of little icons for save, print and undo",
+    "keep the five most used commands one click away",
+    "strip of formatting icons above the text in an editor",
+    "users dig through menus for print every single time, give them shortcuts they can see",
+    "old word with one row holding the floppy disk, the printer and the scissors",
+    "i click the tiny floppy disk up there and my letter gets stored",
+    "row of icons common commands",
+    "a rail over the workbench with the things you grab most, but in a program"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Toolbar Pattern, ARIA Authoring Practices Guide",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/toolbar/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Toolbar",
+      "url": "https://en.wikipedia.org/wiki/Toolbar",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

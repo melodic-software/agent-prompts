@@ -1,0 +1,31 @@
+{
+  "term": "Language subtag",
+  "aka": [],
+  "meaning": "In a code such as “zh-Hant-TW”, the first little piece says only which tongue it is, before the pieces for writing style and country.",
+  "definition": "First subtag of a language tag, usually two or three letters, identifying the language itself.",
+  "phrases": [
+    "what does the zh at the front of zh-Hant-TW mean",
+    "which two letters stand for Japanese in a web page code",
+    "is it jp or ja when I mark a page as Japanese",
+    "the form wants only the tongue, not the country, which bit of the code do i keep",
+    "what does the de in de.wikipedia.org stand for",
+    "two small letters before the dash, like the fr in fr-CA",
+    "first letters of language code",
+    "just the surname of the code, without the home town behind it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Choosing a language tag",
+      "url": "https://www.w3.org/International/questions/qa-choosing-language-tags",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RFC 5646",
+      "url": "https://www.rfc-editor.org/rfc/rfc5646",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Bending stiffness",
+  "aka": ["bend stiffness", "flexural rigidity"],
+  "meaning": "How strongly a fabric, sheet or beam resists being folded or curved; silk makes many fine wrinkles, leather only a few wide ones.",
+  "definition": "Resistance of a beam, sheet or rod to bending, set by material and cross-section.",
+  "phrases": [
+    "my simulated leather jacket wrinkles like silk",
+    "setting that makes fabric fold in fewer, bigger waves",
+    "a ruler curves easily when flat but not when on its edge",
+    "tablecloth should hang in round folds but crumples like tissue, which number goes up",
+    "marvelous designer presets, denim hangs differently from silk, which value does it",
+    "i hold paper at one end and it droops, cardboard stays straight",
+    "how hard to fold fabric value",
+    "seamstress here, we say stiff hand, where is that in the 3d clothes program"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Cloth Object",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/dop/clothobject.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bending stiffness",
+      "url": "https://en.wikipedia.org/wiki/Bending_stiffness",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

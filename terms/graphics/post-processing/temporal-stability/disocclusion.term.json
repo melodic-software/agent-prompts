@@ -1,0 +1,37 @@
+{
+  "term": "Disocclusion",
+  "aka": ["uncovered background"],
+  "meaning": "When something moves aside, a piece of the background appears that was hidden a moment ago, and the computer has no earlier picture of it.",
+  "definition": "Exposure of previously occluded surfaces, for which the history buffer holds no valid samples.",
+  "phrases": [
+    "fuzzy trail behind a character where the background comes back into view",
+    "fill the empty area left when I shift someone in a photo",
+    "edges behind moving objects fizz for a moment in my game",
+    "when a car drives off, the street behind it is grainy for a moment",
+    "facebook 3d photos, tilt the phone and behind the person there's only smear",
+    "he steps aside and where he was, it flickers a bit",
+    "background suddenly visible no earlier data",
+    "like moving the sofa and finding that nobody ever painted the wall behind it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Temporal Super Resolution, Unreal Engine documentation",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/temporal-super-resolution-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Temporal AA and the quest for the Holy Trail",
+      "url": "https://www.elopezr.com/temporal-aa-and-the-quest-for-the-holy-trail/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FidelityFX Super Resolution 2 documentation",
+      "url": "https://github.com/GPUOpen-Effects/FidelityFX-FSR2",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

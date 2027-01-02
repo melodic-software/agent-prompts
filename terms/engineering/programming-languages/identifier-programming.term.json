@@ -1,0 +1,49 @@
+{
+  "term": "Identifier (programming)",
+  "aka": ["identifier"],
+  "meaning": "The word a programmer picks to refer to something in code, such as a stored value or a piece of code.",
+  "definition": "Name by which source code refers to a program entity.",
+  "phrases": [
+    "which characters may a variable name contain",
+    "error says unexpected character in the name I chose",
+    "what are the names programmers make up in code called",
+    "what am i allowed to call my things in code, can it start with a digit",
+    "the box in scratch where you type what to call your variable",
+    "code is full of made up words like userAge and total_price",
+    "naming words chosen by programmer rules",
+    "like name tags you stick on toy boxes in code"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "LDML Part 9: MessageFormat (Unicode)",
+      "url": "https://www.unicode.org/reports/tr35/tr35-messageFormat.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Verse Glossary | Fortnite Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/fortnite/verse-glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Static Program Analysis, Møller and Schwartzbach",
+      "url": "https://cs.au.dk/~amoeller/spa/spa.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Lambda expressions - cppreference",
+      "url": "https://en.cppreference.com/w/cpp/language/lambda",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

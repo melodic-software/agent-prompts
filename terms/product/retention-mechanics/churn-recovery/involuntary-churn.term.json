@@ -1,0 +1,43 @@
+{
+  "term": "Involuntary churn",
+  "aka": ["passive churn", "delinquent churn"],
+  "meaning": "Customers are lost although they never decided to leave, because their card expired or the bank declined the charge.",
+  "definition": "Churn caused by failed payments, such as expired or declined cards, not by cancellation.",
+  "phrases": [
+    "subscription ended by itself because my card had expired",
+    "stop losing customers who never wanted to cancel",
+    "lost my music plan after the bank sent a new card",
+    "many of our lost members never clicked cancel, their bank just said no",
+    "my netflix went dark because the card on it was out of date",
+    "report splits leavers in two, those who quit and those whose payment bounced",
+    "members lost through payment problems",
+    "thrown out of the club though i wanted to stay, my plastic was just too old"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Revenue recovery",
+      "url": "https://docs.stripe.com/billing/revenue-recovery",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Involuntary churn",
+      "url": "https://docs.recurly.com/docs/involuntary-churn",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "JOURNEY TO USERSHIP™",
+      "url": "https://www.zuora.com/journey-to-usership/how-to-minimize-involuntary-churn/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Involuntary Churn: What It Is and How to Reduce It [2026]",
+      "url": "https://solidgate.com/blog/involuntary-churn/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

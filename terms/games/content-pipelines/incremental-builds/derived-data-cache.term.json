@@ -1,0 +1,31 @@
+{
+  "term": "Derived data cache",
+  "aka": ["DDC"],
+  "meaning": "Once one computer has prepared a picture or visual effect for the game, the result is stored and shared, so teammates need not wait again.",
+  "definition": "Cache of engine-ready data generated from source assets, shared to avoid repeating conversion.",
+  "phrases": [
+    "everyone on the team waits for the same shaders to be prepared",
+    "share converted textures so a new computer opens the project quickly",
+    "opening an Unreal project the second time is much faster, why",
+    "every new colleague waits two hours for shaders on the first start, can they get ours",
+    "unreal folder in appdata with many gigabytes that grows back when i delete it",
+    "first start compiled 8000 shaders, second start none, where are they kept",
+    "shared converted files network folder engine",
+    "one of us chops the onions and the whole kitchen takes from the bowl, for textures"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Using Derived Data Cache in Unreal Engine",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/using-derived-data-cache-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary • Unity 6.7 User Manual • 6000.7 • Unity Editor",
+      "url": "https://docs.unity.com/en-us/engine/6000.7/manual/glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

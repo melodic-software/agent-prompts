@@ -1,0 +1,31 @@
+{
+  "term": "Cache-Control",
+  "aka": ["Cache-Control header"],
+  "meaning": "One line that a website sends along with a page or file, telling browsers and servers in between whether they may keep a copy, and for how long.",
+  "definition": "HTTP header field carrying directives that govern how caches store and reuse requests and responses.",
+  "phrases": [
+    "tell browsers how long they may keep my images",
+    "stop browsers from keeping a copy of the bank statement page",
+    "which setting on my web server decides if files are stored by visitors",
+    "pictures load anew on each visit and my hosting bill grows, where do i set that",
+    "google lighthouse scolds me about static files and how long they are kept",
+    "in developer tools under response headers there is a line with max-age and public",
+    "http header with browser storage rules",
+    "sticker on the food box that says who may keep it and until when"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 9111: HTTP Caching",
+      "url": "https://www.rfc-editor.org/rfc/rfc9111.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cache-Control header (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cache-Control",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

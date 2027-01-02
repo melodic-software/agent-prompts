@@ -1,0 +1,31 @@
+{
+  "term": "Point-in-polygon test",
+  "aka": ["Point in polygon", "PIP"],
+  "meaning": "You want to know whether a spot, such as a mouse click, lies inside or outside a flat outline with many corners.",
+  "definition": "Geometric test for whether a point lies inside or outside a polygon.",
+  "phrases": [
+    "check if the click landed inside an oddly shaped map region",
+    "is this GPS position within the borders of a district",
+    "detect whether my character stands in a danger zone with many corners",
+    "does this customer's address fall into the delivery zone we drew by hand",
+    "e-scooter app slows me down when i leave the allowed zone, how does it know",
+    "i drew a star with the mouse, is my dot in it or not",
+    "dot within outline yes or no",
+    "count how often a line crosses the fence, odd means the sheep is in"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Box2D: Ghost Collisions",
+      "url": "https://box2d.org/posts/2020/06/ghost-collisions/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Point in polygon",
+      "url": "https://en.wikipedia.org/wiki/Point_in_polygon",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

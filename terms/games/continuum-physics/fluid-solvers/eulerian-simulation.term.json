@@ -1,0 +1,33 @@
+{
+  "term": "Eulerian simulation",
+  "aka": ["Eulerian fluid simulation", "grid-based fluid simulation"],
+  "meaning": "Smoke or water is calculated by dividing space into fixed boxes and noting what flows through each, instead of following moving bits of it.",
+  "definition": "Fluid simulation storing velocity, pressure and other quantities at fixed grid points that flow passes through.",
+  "phrases": [
+    "calculate smoke with fixed boxes instead of moving dots",
+    "smoke that swirls inside a cube of cells",
+    "thin splashes blur away because my water lives in cells",
+    "i would rather keep the wind in a table of squares than chase a million bits",
+    "webgl toy where i swirl neon ink with a finger, all on a raster",
+    "i stand on a bridge and count what passes below instead of swimming along",
+    "watch fixed cells, not moving bits",
+    "counting cars at each corner versus tailing every car, but for smoke",
+    "Eulerian",
+    "grid-based"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Sparse Fluid Simulation in DirectX",
+      "url": "https://developer.download.nvidia.com/assets/events/GDC15/Dunn_Alex_SparseFluidSimulation.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Improving the Realism of Real-Time Simulation of Fluids in Computer Games",
+      "url": "https://projekter.aau.dk/projekter/files/76946426/Thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

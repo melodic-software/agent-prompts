@@ -1,0 +1,55 @@
+{
+  "term": "Game level",
+  "aka": ["level", "stage", "map"],
+  "meaning": "One separate part of a game with its own place and goal; finish it and you move on to the next.",
+  "definition": "Discrete playable space or segment of a game with its own layout and objectives.",
+  "phrases": [
+    "separate part of a game you finish before the next",
+    "divide my game into parts that get harder",
+    "reach the flag and the next world section loads",
+    "i want to break my adventure into chunks players can finish one by one",
+    "like world 1-1 in mario, what is one of those",
+    "a screen says complete and then a new place with new goals opens",
+    "one playable area with own objective",
+    "my nan asking which part of the game you're up to"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Greybox your environment | Documentation - Roblox Creator Hub",
+      "url": "https://create.roblox.com/docs/education/build-it-play-it-create-and-destroy/designing-a-map",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Procedural Content Generation via Knowledge Transformation (PCG-KT)",
+      "url": "https://arxiv.org/pdf/2305.00644",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Massing | The Level Design Book",
+      "url": "https://book.leveldesignbook.com/process/blockout/massing",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Incorporating level design in Melee combat systems.",
+      "url": "https://gamedeveloper.com/design/incorporating-level-design-in-melee-combat-systems-",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Super Smash Bros. (series) - SmashWiki, the Super Smash Bros. wiki",
+      "url": "https://www.ssbwiki.com/Super_Smash_Bros._(series)",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Super Smash Bros. (series) - Super Mario Wiki, the Mario encyclopedia",
+      "url": "https://www.mariowiki.com/Super_Smash_Bros._(series)",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

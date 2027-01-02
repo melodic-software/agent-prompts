@@ -1,0 +1,49 @@
+{
+  "term": "MTBF",
+  "aka": ["mean time between failures"],
+  "meaning": "On average, how long something runs properly before it breaks again.",
+  "definition": "Reliability metric: average operating time between one failure of a repairable system and the next.",
+  "phrases": [
+    "how long does it usually run before breaking",
+    "average gap from one crash to the next",
+    "number on a hard drive spec sheet about lifetime",
+    "measure whether our system fails less often now",
+    "reliability figure for repairable equipment",
+    "boss asks how often we go down on average",
+    "uptime hours divided by number of breakdowns",
+    "average time until it dies again"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Architecture strategies for defining reliability targets - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/da-dk/azure/architecture/framework/reliability/metrics",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Warum sind Verfügbarkeit und Zuverlässigkeit so wichtig? | PagerDuty",
+      "url": "https://www.pagerduty.com/de/resources/insights/learn/reliability/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Availability",
+      "url": "https://en.wikipedia.org/wiki/Availability",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reliability vs. Availability: Key System Metrics | Atlassian",
+      "url": "https://www.atlassian.com/incident-management/kpis/reliability-vs-availability",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Google SRE - Stress Testing: Build Confidence in System",
+      "url": "https://sre.google/sre-book/testing-reliability/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

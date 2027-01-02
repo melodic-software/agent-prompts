@@ -1,0 +1,34 @@
+{
+  "term": "Frozen column",
+  "aka": ["pinned column", "sticky column"],
+  "meaning": "When I scroll a wide list sideways, the names on the left stay in place, so I still know which line I am reading.",
+  "definition": "Column fixed at the table edge while other columns scroll horizontally beneath it.",
+  "phrases": [
+    "keep the names on the left visible while scrolling sideways",
+    "I lose track of whose numbers these are in a wide sheet",
+    "first column in Excel should stay put when I scroll right",
+    "when i get to december i no longer see which employee the hours belong to",
+    "google sheets can hold the leftmost part so it doesn't slide away",
+    "i swipe left, the numbers move, but the names stay glued to the edge",
+    "left side stays while scrolling sideways",
+    "nurse chart, patient names must stay put while i slide across to thursday's values",
+    "column pinning",
+    "frozen columns",
+    "sticky columns"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Column Pinning, AG Grid",
+      "url": "https://www.ag-grid.com/javascript-data-grid/column-pinning/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Position Sticky and Table Headers",
+      "url": "https://css-tricks.com/position-sticky-and-table-headers/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Strict type checking",
+  "aka": ["Strict mode"],
+  "meaning": "Switching the checker that compares kinds of values to its toughest setting, so missing labels and vague catch-all values are no longer waved through.",
+  "definition": "Type checker configuration that enables its stricter checks, such as rejecting implicit any and unsafe null use.",
+  "phrases": [
+    "TypeScript lets me pass anything without a label, how to forbid it",
+    "want the compiler to reject vague values that could be anything",
+    "turned on one setting in tsconfig and got hundreds of errors",
+    "a teammate types any everywhere and bugs slip through, make the compiler as tough as possible",
+    "mypy with the flag that suddenly demands annotations on every function",
+    "changed one word to true in the config and now every parameter implicitly has any",
+    "toughest compiler setting for types",
+    "teacher who no longer accepts 'thing' as an answer, but for my typescript"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Getting started, mypy documentation",
+      "url": "https://mypy.readthedocs.io/en/stable/getting_started.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "TSConfig Reference, TypeScript",
+      "url": "https://www.typescriptlang.org/tsconfig/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

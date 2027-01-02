@@ -1,0 +1,31 @@
+{
+  "term": "Epoll",
+  "aka": [],
+  "meaning": "On Linux, one program watches thousands of open connections at once and sleeps until the system hands it a list of just those that have something to read.",
+  "definition": "Linux event notification interface that registers many file descriptors and returns those that are ready.",
+  "phrases": [
+    "one server program has to watch thousands of connections on Linux",
+    "stop checking every connection in turn to see which has data",
+    "trace of an idle web server shows it waiting in one call",
+    "my linux chat server burns processor time looping over ten thousand mostly silent sockets",
+    "what nginx uses on linux to look after all its visitors with few workers",
+    "i add sockets to a watch list once, then only get active ones back",
+    "linux ready list for many sockets",
+    "night porter for thousands of doors on linux, wakes only for those that open"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "epoll(7), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man7/epoll.7.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Epoll",
+      "url": "https://en.wikipedia.org/wiki/Epoll",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

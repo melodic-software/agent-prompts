@@ -1,0 +1,31 @@
+{
+  "term": "Fracture pattern",
+  "aka": ["crack pattern"],
+  "meaning": "The typical arrangement of cracks and pieces when something breaks: long splinters in wood, rays and rings in window glass, rough lumps in concrete.",
+  "definition": "Characteristic arrangement of cracks and fragments that a material shows after breaking.",
+  "phrases": [
+    "broken glass in my game looks like broken stone",
+    "make wood splinter along its length instead of into chunks",
+    "bullet hole in a window with lines spreading out like a spider web",
+    "everything in my game breaks into the same shards whatever it is made of",
+    "car side window bursts into little cubes but the windscreen only gets a web",
+    "i snap a stick and get fibers, i drop a plate and get wedges",
+    "how different materials split",
+    "carpenter complaining that the computer plank broke like a biscuit, not like oak"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RBD Car Fracture",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/rbdcarfracture.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "File dfc0dc14 d586 4c25 add6 a2a0fb36fb13",
+      "url": "https://repository.tudelft.nl/file/File_dfc0dc14-d586-4c25-add6-a2a0fb36fb13",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

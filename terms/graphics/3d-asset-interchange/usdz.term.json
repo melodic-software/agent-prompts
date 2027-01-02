@@ -1,0 +1,31 @@
+{
+  "term": "USDZ",
+  "aka": [],
+  "meaning": "A single file with a 3D object and its images, which a phone can open to show the object in your room.",
+  "definition": "OpenUSD package format: uncompressed zip archive holding a scene with its textures and other assets.",
+  "phrases": [
+    "3D file that opens in iPhone camera view",
+    "put a product on my table with the phone, what format",
+    "single file with model and textures for Apple devices",
+    "view in your room button on a shopping site",
+    "convert my glb so Quick Look can show it",
+    "packaged 3D scene you can send in a message",
+    "Vision Pro model file type",
+    "zipped universal scene for augmented reality"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Introduction to USD - OpenUSD documentation",
+      "url": "https://openusd.org/release/intro.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OpenUSD",
+      "url": "https://en.wikipedia.org/wiki/OpenUSD",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

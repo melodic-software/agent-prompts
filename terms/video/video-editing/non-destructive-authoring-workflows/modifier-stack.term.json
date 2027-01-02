@@ -1,0 +1,25 @@
+{
+  "term": "Modifier stack",
+  "aka": [],
+  "meaning": "I want my changes to a 3D object kept as a list of steps, so that I can reorder, adjust or switch off any of them later.",
+  "definition": "Ordered, non-destructive list of editable operations applied in sequence to a 3D object.",
+  "phrases": [
+    "undo an early change to my model without losing later ones",
+    "why does the result change when I swap two steps",
+    "keep rounding and mirroring editable in my 3D program",
+    "i made the hole too early, want to change its size without redoing the rounding",
+    "the wrench tab in blender where i pile up array, mirror and smoothing",
+    "i drag one entry above another and the whole chair changes",
+    "reorderable list of changes to object",
+    "like photoshop adjustment layers for photographers, only for a 3d shape"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Blender Manual: Modifiers Introduction",
+      "url": "https://docs.blender.org/manual/en/latest/modeling/modifiers/introduction.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

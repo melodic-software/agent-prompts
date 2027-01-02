@@ -1,0 +1,31 @@
+{
+  "term": "Network programmer",
+  "aka": ["multiplayer programmer", "netcode engineer"],
+  "meaning": "The person who writes the code that connects players over the internet and keeps everyone seeing the same match, even when some connections are slow.",
+  "definition": "Programmer of multiplayer netcode: connections, state synchronization and latency compensation.",
+  "phrases": [
+    "who fixes characters jumping around when people play together online",
+    "our online matches show different things to each player",
+    "shots that clearly hit did not count in an online shooter",
+    "with more than four friends in a match everything starts to lag and teleport",
+    "how is the ball in rocket league in the same place for everybody, who makes that work",
+    "on my screen i dodged, on his screen he hit me",
+    "codes online matches and lag fixes",
+    "telephone man who makes sure everybody on the line hears the same thing at once, for games"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Video game programmer",
+      "url": "https://en.wikipedia.org/wiki/Video_game_programmer",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Making Fast-Paced Multiplayer Networked Games is Hard",
+      "url": "https://www.gamedeveloper.com/programming/making-fast-paced-multiplayer-networked-games-is-hard",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

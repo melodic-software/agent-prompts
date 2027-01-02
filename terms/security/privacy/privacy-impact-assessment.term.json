@@ -1,0 +1,31 @@
+{
+  "term": "Privacy impact assessment",
+  "aka": ["PIA"],
+  "meaning": "A review before building something that asks how it could harm people's privacy and what to do.",
+  "definition": "Assessment of how a system or project handles personal data, its privacy risks and mitigations.",
+  "phrases": [
+    "check a new feature for privacy risks before launch",
+    "legal wants a form about what data we collect",
+    "government project requires a privacy review document",
+    "assess risk to people before processing their data",
+    "questionnaire before adopting a new tracking tool",
+    "write up data risks and fixes for a design",
+    "what should we fill in before using face recognition",
+    "privacy risk study for a new system"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "NIST SP 800-63B",
+      "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data protection impact assessment",
+      "url": "https://en.wikipedia.org/wiki/Data_protection_impact_assessment",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

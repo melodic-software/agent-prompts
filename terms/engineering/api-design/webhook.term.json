@@ -1,0 +1,43 @@
+{
+  "term": "Webhook",
+  "aka": ["HTTP callback"],
+  "meaning": "Instead of you asking again and again, another service calls your web address the moment something happens.",
+  "definition": "HTTP request a service sends to a registered URL when an event happens.",
+  "phrases": [
+    "get told when a payment succeeds without checking constantly",
+    "other service should ping my server when something changes",
+    "paste a URL so GitHub can notify my bot",
+    "reverse API where they call me",
+    "send a message to another app on each new order",
+    "Stripe asks for an address to send events to",
+    "automation triggers the instant a form is submitted",
+    "stop polling and receive updates instead"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Receive Stripe events in your webhook endpoint",
+      "url": "https://docs.stripe.com/webhooks",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Token Sets - Tokens Studio",
+      "url": "https://docs.tokens.studio/manage-tokens/token-sets",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Webhooks - PlayFab | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/xbox/playfab/data-analytics/acting-data/webhooks-overview",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Get notified about translation changes with SimpleLocalize Webhooks",
+      "url": "https://simplelocalize.io/blog/posts/simplelocalize-webhooks/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

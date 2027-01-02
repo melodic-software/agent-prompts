@@ -1,0 +1,31 @@
+{
+  "term": "Transaction fact table",
+  "aka": ["Transactional fact table"],
+  "meaning": "One row is stored for each single event at the moment it happens, such as each item scanned at a checkout, and is normally never changed.",
+  "definition": "Fact table with one row per transaction or line at the moment it occurs.",
+  "phrases": [
+    "store every single checkout scan for later reports",
+    "I need each separate payment, not just month-end levels",
+    "finest detail of sales so any question can be answered later",
+    "they only kept daily totals, and now i can't see who bought milk and bread together",
+    "want to save supermarket receipts beep by beep, each item on its own line",
+    "a new line appears whenever someone buys something, and no line is ever edited",
+    "one row per sale event",
+    "i drive a bus, every ticket i sell gets its own line that stays forever"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Transaction Fact Tables - Kimball Group",
+      "url": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/transaction-fact-table/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fact table",
+      "url": "https://en.wikipedia.org/wiki/Fact_table",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

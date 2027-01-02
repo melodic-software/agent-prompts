@@ -1,0 +1,44 @@
+{
+  "term": "Null value",
+  "aka": ["null"],
+  "meaning": "A marker that says \"there is no entry here\" or \"not known\". It is neither zero nor empty text, and comparing it with anything gives no clear answer.",
+  "definition": "SQL marker for a missing, unknown or inapplicable value, distinct from zero or empty string.",
+  "phrases": [
+    "is an empty field the same as zero or as blank text",
+    "store that we do not know someone's birthday",
+    "rows with missing phone numbers vanish from my \"not equal\" filter",
+    "how should i store the end date of a contract that has none yet",
+    "license plate guy who got strangers' parking fines because his plate meant no entry",
+    "cell looks blank but is not equal to '' and not even equal to itself",
+    "missing entry, unknown, not zero",
+    "nurse here, never asked the patient versus patient said none, how do i record that"
+  ],
+  "examples": [
+    {
+      "work": "SQL-92",
+      "kind": "standard",
+      "year": 1992,
+      "how": "Defines how it behaves in comparisons and conditions."
+    },
+    {
+      "work": "PostgreSQL",
+      "kind": "software",
+      "year": null,
+      "how": "Any field may hold it unless the column forbids it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Interpret and improve model accuracy and confidence scores",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/concept/accuracy-confidence",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Null (SQL)",
+      "url": "https://en.wikipedia.org/wiki/Null_(SQL)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

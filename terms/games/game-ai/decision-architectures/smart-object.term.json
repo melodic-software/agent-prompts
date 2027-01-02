@@ -1,0 +1,38 @@
+{
+  "term": "Smart object",
+  "aka": [],
+  "meaning": "An item in the game world, like a fridge or a bench, tells characters what they can do with it and how, so they need no knowledge themselves.",
+  "definition": "World object that advertises its interactions, including use positions and animations, to agents.",
+  "phrases": [
+    "characters should know how to use any new furniture I add",
+    "fridge that tells hungry characters they can eat there",
+    "townspeople sit on benches and use tools without special code for each",
+    "every new chair means reprogramming all my villagers, i'm tired of it",
+    "sims get new furniture from an add-on and everyone can use it at once",
+    "the shower itself told her to undress, step in and turn the tap",
+    "furniture that explains itself to characters",
+    "a vending machine has its instructions printed on it, my game people need that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Smart Objects in Unreal Engine (Epic Games)",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/smart-objects-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design-Driven Requirements for Computationally Co-Creative Game AI Design Tools",
+      "url": "https://arxiv.org/pdf/2107.13738v1.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Knowledge is Power, an Overview of AI Knowledge Representation in Games",
+      "url": "https://www.gameaipro.com/GameAIProOnlineEdition2021/GameAIProOnlineEdition2021_Chapter04_Knowledge_is_Power_an_Overview_of_AI_Knowledge_Representation_in_Games.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

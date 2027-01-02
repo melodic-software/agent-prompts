@@ -1,0 +1,38 @@
+{
+  "term": "Transit map",
+  "aka": ["metro map", "subway map", "tube map"],
+  "meaning": "The colored-line plan in a train station or carriage that shows every line, its stops and where to change.",
+  "definition": "Schematic map of a public transport network showing color-coded lines, stops and interchanges.",
+  "phrases": [
+    "colored lines and dots showing where to change trains",
+    "draw my project plan like train lines with stops",
+    "the colorful plan above the doors in an underground train",
+    "first time in paris, need the sheet that tells me which train goes where",
+    "mini metro, the game where you draw the colored routes between stations",
+    "red crosses blue at a white circle, that's where i get off",
+    "subway lines, stations, interchanges, poster",
+    "mom, the spaghetti picture on the train wall with all the stops"
+  ],
+  "examples": [
+    {
+      "work": "London Underground map",
+      "kind": "artwork",
+      "year": 1933,
+      "how": "Its straight colored lines became the model for many cities."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Transit map",
+      "url": "https://en.wikipedia.org/wiki/Transit_map",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Transit Map | Data Viz Project",
+      "url": "https://datavizproject.com/data-type/transit-map/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

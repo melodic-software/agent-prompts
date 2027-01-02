@@ -1,0 +1,31 @@
+{
+  "term": "Unit of work",
+  "aka": ["Unit of work pattern"],
+  "meaning": "The program remembers everything that was added, changed or deleted during one business operation and writes it all to the database together at the end.",
+  "definition": "Object that tracks changes during a business transaction and coordinates writing them out together.",
+  "phrases": [
+    "half of my changes were saved before the error happened",
+    "collect all changes and save them to the database in one go",
+    "who keeps track of which loaded things were modified",
+    "i want nothing written until the whole operation is done, then everything together",
+    "entity framework does nothing until i call savechanges, what is behind that",
+    "i change three objects and at the end one commit call stores them all",
+    "track changes, then write once",
+    "shopping basket for database edits, you only go to the till at the end"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Unit of work",
+      "url": "https://en.wikipedia.org/wiki/Unit_of_work",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unit of Work (Catalog of Patterns of Enterprise Application Architecture)",
+      "url": "https://martinfowler.com/eaaCatalog/unitOfWork.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

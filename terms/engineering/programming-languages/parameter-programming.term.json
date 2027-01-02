@@ -1,0 +1,37 @@
+{
+  "term": "Parameter (programming)",
+  "aka": ["parameter", "formal parameter"],
+  "meaning": "A named blank in a piece of reusable code that gets filled in each time someone uses it.",
+  "definition": "Named variable in a function definition that receives a value when the function is called.",
+  "phrases": [
+    "names in the brackets when I define a function",
+    "let one function work with different values",
+    "what is the input placeholder of a function called",
+    "i want my greet function to work for any name, not just one",
+    "the blank slot you add when making your own block in scratch",
+    "inside def greet(name) the word between the brackets",
+    "function definition input variable name",
+    "like the gap in a mad libs sentence that gets filled"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary - Python documentation",
+      "url": "https://docs.python.org/3/glossary.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Verse Glossary | Fortnite Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/fortnite/verse-glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

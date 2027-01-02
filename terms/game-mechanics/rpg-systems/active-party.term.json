@@ -1,0 +1,39 @@
+{
+  "term": "Active party",
+  "aka": ["Active team"],
+  "meaning": "You own many heroes, but only these few walk with you and fight right now; the others wait behind.",
+  "definition": "Subset of recruited party members currently traveling with the player and fighting.",
+  "phrases": [
+    "only four of my recruits can come along, which to take",
+    "separate the heroes in the fight from those who wait",
+    "the companions with me in Dragon Age, not those at camp",
+    "i have collected twelve friends but can take only three into the next battle",
+    "persona 5, the three people who fight beside joker right now",
+    "four pictures at the bottom are lit, the rest of my people are grey",
+    "heroes currently fighting, not bench",
+    "the eleven on the grass, not the substitutes, but for heroes"
+  ],
+  "examples": [
+    {
+      "work": "Dragon Age: Origins",
+      "kind": "game",
+      "year": 2009,
+      "how": "You pick up to three companions to go with you."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Octopath Traveler",
+      "url": "https://en.wikipedia.org/wiki/Octopath_Traveler",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Scripting | The Level Design Book",
+      "url": "https://book.leveldesignbook.com/process/scripting",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

@@ -1,0 +1,56 @@
+{
+  "term": "Decision table",
+  "aka": [],
+  "meaning": "A grid that lists every combination of yes-or-no conditions and shows, for each combination, what should happen, so that no case is forgotten.",
+  "definition": "Tabular specification mapping each combination of conditions to actions, one rule per combination.",
+  "phrases": [
+    "too many nested if conditions, need a grid of all combinations",
+    "how to check that no combination of conditions was forgotten",
+    "insurance price depends on age, history and car, show every case",
+    "our discount conditions overlap and some combos are missing, how do i see them all",
+    "printer troubleshooting chart with y and n in the columns, what kind is that",
+    "i fill in yes and no for every mix and write underneath what happens",
+    "all yes no combinations with outcomes",
+    "raining or not, school or not, chart that tells the kids what we do"
+  ],
+  "examples": [
+    {
+      "work": "Decision Model and Notation",
+      "kind": "standard",
+      "year": 2015,
+      "how": "Makes the table a standard way to express decision logic."
+    }
+  ],
+  "sources": [
+    {
+      "title": "New book: Visual Models for Software Requirements",
+      "url": "https://learn.microsoft.com/en-us/archive/blogs/microsoft_press/new-book-visual-models-for-software-requirements",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Create Qualification Rules",
+      "url": "https://trailhead.salesforce.com/de/content/learn/modules/product-rules-for-digital-insurance/create-qualification-rules",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Decision table",
+      "url": "https://en.wikipedia.org/wiki/Decision_table",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Guide on Building Decision Tables - Reqtest",
+      "url": "https://reqtest.com/en/knowledgebase/building-decision-tables/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Decision tables",
+      "url": "https://www.ibm.com/docs/SSQP76_8.10.x/com.ibm.odm.dserver.rules.designer.author/shared_dtables_topics/tpc_dtables_overview.html",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

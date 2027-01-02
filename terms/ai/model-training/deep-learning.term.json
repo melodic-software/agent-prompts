@@ -1,0 +1,43 @@
+{
+  "term": "Deep learning",
+  "aka": ["DL"],
+  "meaning": "Teaching a computer with a stack of many brain-like layers, where each one picks up more complex patterns than the one before.",
+  "definition": "Machine learning with many-layered neural networks that learn representations from data.",
+  "phrases": [
+    "brain-like network with lots of layers stacked up",
+    "why did speech and photo recognition suddenly get so good",
+    "teach a computer from raw photos without describing what matters",
+    "i have tons of audio and hand-written rules for recognising words keep failing",
+    "the kind of tech that let alphago beat the go champion",
+    "my model is a tall pile of layers and needs a graphics card for days",
+    "many layered networks learn from data",
+    "is it when the computer studies really hard with lots of brain floors"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary - Hugging Face Transformers",
+      "url": "https://huggingface.co/docs/transformers/glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Machine Learning Testing: Survey, Landscapes and Horizons",
+      "url": "https://arxiv.org/pdf/1906.10742",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Deep Learning Tuning Playbook",
+      "url": "https://github.com/google-research/tuning_playbook",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

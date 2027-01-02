@@ -1,0 +1,43 @@
+{
+  "term": "Joint (physics)",
+  "aka": [],
+  "meaning": "A connection that holds two physics objects together while letting them move only in certain ways.",
+  "definition": "Constraint linking two bodies and restricting their motion relative to each other.",
+  "phrases": [
+    "Connect two objects so they swing like a chain",
+    "Make a ragdoll's arm stay attached to its body",
+    "Wheel should stay on the car but spin",
+    "Link crates with a rope-like connection in physics",
+    "Which component holds a door to its frame?",
+    "Bridge planks tied together that sag",
+    "Objects should move together but still flex",
+    "The connections in my ragdoll stretch apart"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Photon Quantum 3 | Physics Joints",
+      "url": "https://doc.photonengine.com/quantum/v3/manual/physics/joints",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rigid Body Dynamics (NVIDIA PhysX documentation)",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.1.0/docs/RigidBodyDynamics.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mechanics 2: Linear and Rotational Dynamics - 3D Math Primer for Graphics and Game Development",
+      "url": "https://gamemath.com/book/dynamics.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Spring Physics | Gaffer On Games",
+      "url": "https://gafferongames.com/post/spring_physics/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

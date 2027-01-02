@@ -1,0 +1,31 @@
+{
+  "term": "Radio button",
+  "aka": ["Radio", "Option button"],
+  "meaning": "A small round circle beside each answer, where picking one puts a dot in it and clears the one you picked before.",
+  "definition": "Selection control for one mutually exclusive option within a radio group.",
+  "phrases": [
+    "little round circles where I can only pick one answer",
+    "let people choose exactly one of a few visible options",
+    "online survey where choosing one circle clears the other",
+    "customers mark both small and large, they must be able to take just one size",
+    "like old car stereos, push one key in and the others pop out",
+    "i click one circle, it gets a black dot, and the dot in the other disappears",
+    "round option only one answer",
+    "why can't i have both, the dot always jumps to the other circle"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Radio Group Pattern (ARIA Authoring Practices Guide)",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/radio/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Radio button",
+      "url": "https://en.wikipedia.org/wiki/Radio_button",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

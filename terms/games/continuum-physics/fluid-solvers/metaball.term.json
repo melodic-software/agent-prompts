@@ -1,0 +1,38 @@
+{
+  "term": "Metaball",
+  "aka": ["blobby object"],
+  "meaning": "Round blobs that bulge toward each other when they get close and flow together into one smooth shape, like drops of mercury.",
+  "definition": "Implicit surface where the summed falloff fields of several centers blend into one smooth shape.",
+  "phrases": [
+    "blobs that merge smoothly when they touch, like a lava lamp",
+    "make my slime particles look like one gooey surface",
+    "nineties computer animation with gooey spheres flowing together",
+    "two of my drops overlap with a hard seam, they should grow a neck",
+    "blender object that fuses with the next one when you drag it close",
+    "i move one ball near the other and they reach out and kiss",
+    "soft balls fuse together",
+    "fat eyes on my soup, poke two and they become one big one"
+  ],
+  "examples": [
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Metaball objects merge smoothly when they come near one another."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Geometric Primitives - 3D Math Primer for Graphics and Game Development",
+      "url": "https://gamemath.com/book/geomprims.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Metaballs",
+      "url": "https://en.wikipedia.org/wiki/Metaballs",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

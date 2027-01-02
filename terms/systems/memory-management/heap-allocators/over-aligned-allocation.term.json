@@ -1,0 +1,38 @@
+{
+  "term": "Over-aligned allocation",
+  "aka": [],
+  "meaning": "Ask for memory whose starting address is a multiple of a larger number than usual, because special fast instructions or the hardware require that.",
+  "definition": "Allocation requiring stricter alignment than the platform default, such as for SIMD data.",
+  "phrases": [
+    "need memory that starts at a multiple of 64 bytes",
+    "want fast math instructions to stop crashing on badly placed data",
+    "plain new in old C++ put my wide vector type at the wrong address",
+    "avx load crashes because my array does not start at a multiple of 32",
+    "linux o_direct rejects my buffer because its address is not a multiple of 512",
+    "i print the address and it ends in 10, but it has to end in 00",
+    "malloc address multiple of 64",
+    "truck may only park where the spot number divides by eight, but for memory"
+  ],
+  "examples": [
+    {
+      "work": "C++17",
+      "kind": "standard",
+      "year": 2017,
+      "how": "Makes new respect types with stricter alignment than the default."
+    }
+  ],
+  "sources": [
+    {
+      "title": "/Zc:alignedNew (C++17 over-aligned allocation)",
+      "url": "https://learn.microsoft.com/en-us/cpp/build/reference/zc-alignednew",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "P0035R4: Dynamic memory allocation for over-aligned data",
+      "url": "https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0035r4.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Pull system",
+  "aka": [],
+  "meaning": "Nobody hands you more work. You take the next item yourself, only when you have finished one and have room, so that piles do not build up between people.",
+  "definition": "Flow control in which downstream demand or capacity signals authorize new work.",
+  "phrases": [
+    "take the next job only when I have room for it",
+    "how to stop half-finished work piling up between departments",
+    "shop restocks a shelf only after customers empty it",
+    "people should fetch their own work instead of being flooded with it",
+    "toyota's idea from supermarkets, only replace what was taken",
+    "an empty box comes back with a card and only then i fill it again",
+    "take work when capacity is free",
+    "at the buffet i get my next plate when i have eaten up"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Push–pull strategy",
+      "url": "https://en.wikipedia.org/wiki/Push%E2%80%93pull_strategy",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Official Guide to the Kanban Method",
+      "url": "https://kanban.university/kanban-guide/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

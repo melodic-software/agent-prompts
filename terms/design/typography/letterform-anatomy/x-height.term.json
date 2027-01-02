@@ -1,0 +1,44 @@
+{
+  "term": "X-height",
+  "aka": ["corpus size"],
+  "meaning": "How tall the small letters without stems or tails are, such as a, e and o, compared with the capitals; it makes one typeface look bigger than another.",
+  "definition": "Height of lowercase letters without ascenders or descenders, measured from the baseline.",
+  "phrases": [
+    "two fonts at the same size, but one looks much bigger",
+    "I want lettering whose small letters are tall and easy to read",
+    "why Verdana looks larger than Times at the same point size",
+    "capitals are fine, but the little letters in this font are too tiny for captions",
+    "garamond looks tiny next to helvetica although both are set to 12",
+    "the a, o and n only come up to half of the capital's height",
+    "height of small a and o",
+    "in first grade we colored the middle lane between the lines, where the a goes"
+  ],
+  "examples": [
+    {
+      "work": "Verdana",
+      "kind": "software",
+      "year": null,
+      "how": "Its lowercase was drawn tall to stay clear on computer screens."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Inline Layout Module Level 3",
+      "url": "https://www.w3.org/TR/css-inline-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Xbox Accessibility Guideline 101: Text display",
+      "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/101",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "X-height",
+      "url": "https://en.wikipedia.org/wiki/X-height",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Factory pattern",
+  "aka": ["Factory"],
+  "meaning": "A separate piece of code whose only job is to build complicated things correctly and hand them over finished, so the rest of the program need not know how.",
+  "definition": "Creational pattern that encapsulates construction of objects or DDD aggregates and returns them in valid state.",
+  "phrases": [
+    "creating this object takes twenty lines everywhere I need it",
+    "one place that builds a complete valid order with all its parts",
+    "let code ask for an object without knowing the exact class",
+    "people forget half the fields when they put together an insurance policy in code",
+    "in java i write calendar.getinstance and get the right kind of calendar back",
+    "i call create order and get a finished one, without seeing how it was put together",
+    "object creation code in one place",
+    "i say one burger with cheese, and the kitchen puts it together for me"
+  ],
+  "examples": [
+    {
+      "work": "Design Patterns",
+      "kind": "book",
+      "year": 1994,
+      "how": "Describes Abstract Factory and Factory Method"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Validate form input (Angular)",
+      "url": "https://angular.dev/guide/forms/form-validation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "TestNG Documentation",
+      "url": "https://testng.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Factory (object-oriented programming)",
+      "url": "https://en.wikipedia.org/wiki/Factory_(object-oriented_programming)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

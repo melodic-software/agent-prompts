@@ -1,0 +1,32 @@
+{
+  "term": "Deferred script",
+  "aka": [],
+  "meaning": "Page code downloads in the background but waits until the page has been read to the end, then runs in the order it was written.",
+  "definition": "Script with the defer attribute, fetched in parallel and executed in document order after parsing.",
+  "phrases": [
+    "My code runs before the button it needs exists",
+    "Load code files early but run them last, in order",
+    "Checkout page freezes half-built while code files download",
+    "my script says the button is null because the page isn't finished yet",
+    "old jquery tutorials put scripts at the very bottom, what's the modern way",
+    "i moved the script to the top, added one word, and it still finds everything",
+    "run scripts after page parsed",
+    "costumes on now, but on stage only once the set is built, in order",
+    "defer"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "HTML Standard: Scripting",
+      "url": "https://html.spec.whatwg.org/multipage/scripting.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "script element - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/script",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

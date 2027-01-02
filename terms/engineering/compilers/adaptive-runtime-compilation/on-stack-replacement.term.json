@@ -1,0 +1,31 @@
+{
+  "term": "On-stack replacement",
+  "aka": ["OSR"],
+  "meaning": "A function stuck in a very long repeat is switched to a faster translated version in the middle of its run, without waiting for it to be called again.",
+  "definition": "Replacement of a function's executing code and stack frame with another compiled version mid-execution.",
+  "phrases": [
+    "long loop in one function suddenly gets faster halfway through",
+    "switch a running function to its faster version without restarting it",
+    "Java benchmark with everything in main speeds up while still looping",
+    "my main has a single loop that runs for an hour and is never called twice",
+    "java prints a % sign next to my method in the compile log",
+    "the counter climbs slowly, then suddenly races, all within one call",
+    "replace running function mid loop",
+    "changing the tires while the car is still driving, only it's a program"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "HotSpot Glossary of Terms",
+      "url": "https://openjdk.org/groups/hotspot/docs/HotSpotGlossary.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sparkplug, a non-optimizing JavaScript compiler",
+      "url": "https://v8.dev/blog/sparkplug",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

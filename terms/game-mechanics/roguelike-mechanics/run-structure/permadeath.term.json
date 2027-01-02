@@ -1,0 +1,57 @@
+{
+  "term": "Permadeath",
+  "aka": ["permanent death"],
+  "meaning": "When your character dies, they are gone for good: you cannot load an earlier save, and must start again with someone new.",
+  "definition": "Rule making character death final, with no reloading, which in roguelikes usually ends the run.",
+  "phrases": [
+    "no reloading, my hero is gone forever after one mistake",
+    "I want losing a soldier to really hurt",
+    "one mistake wiped my save and I had to begin again",
+    "dying means nothing in my game because everyone just loads the last save",
+    "fire emblem, my archer fell and was missing for the rest of the story",
+    "my guy died and the continue button is gone",
+    "only one life, save deleted",
+    "is he really really dead now, or does he wake up tomorrow"
+  ],
+  "examples": [
+    {
+      "work": "XCOM: Enemy Unknown",
+      "kind": "game",
+      "year": 2012,
+      "how": "Soldiers killed on a mission are lost for the campaign."
+    },
+    {
+      "work": "Diablo II",
+      "kind": "game",
+      "year": 2000,
+      "how": "Hardcore characters cannot be revived after death."
+    },
+    {
+      "work": "Fire Emblem: Shadow Dragon and the Blade of Light",
+      "kind": "game",
+      "year": 1990,
+      "how": "Units that fall in battle normally stay dead."
+    },
+    {
+      "work": "Rogue",
+      "kind": "game",
+      "year": 1980,
+      "how": "Death ends the adventure, and a new dungeon awaits."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Permadeath",
+      "url": "https://en.wikipedia.org/wiki/Permadeath",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Key Design Elements of Roguelikes",
+      "url": "https://code.tutsplus.com/the-key-design-elements-of-roguelikes--cms-23510a",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

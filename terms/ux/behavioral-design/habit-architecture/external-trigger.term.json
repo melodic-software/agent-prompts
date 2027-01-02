@@ -1,0 +1,38 @@
+{
+  "term": "External trigger",
+  "aka": [],
+  "meaning": "A call from outside, such as a phone alert, an email or a button, that tells you what to do next.",
+  "definition": "Hook Model trigger from the environment that tells the user what to do next.",
+  "phrases": [
+    "phone buzzes and I open the app although I hadn't planned to",
+    "ways to bring people back to our app before it becomes routine",
+    "the red badge on an app icon that makes me tap it",
+    "people forget we exist, what can we send to pull them back in",
+    "the duolingo owl messaging me to do my spanish lesson",
+    "my screen lights up, it says someone liked my photo, i tap it",
+    "ping, banner, doorbell, call to click",
+    "the school bell rings and all the children run, what is that bell in an app"
+  ],
+  "examples": [
+    {
+      "work": "Duolingo",
+      "kind": "software",
+      "year": null,
+      "how": "Sends reminders to practice."
+    }
+  ],
+  "sources": [
+    {
+      "title": "How to Manufacture Desire - Nir and Far",
+      "url": "https://www.nirandfar.com/how-to-manufacture-desire/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Hook Model: Retain Users by Creating Habit-Forming Products",
+      "url": "https://amplitude.com/en-us/blog/the-hook-model.md",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

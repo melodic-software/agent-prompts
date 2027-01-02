@@ -1,0 +1,31 @@
+{
+  "term": "Training stability",
+  "aka": [],
+  "meaning": "During weeks of teaching a large model, you want its error to keep falling smoothly, without sudden jumps, endless growth or a complete breakdown.",
+  "definition": "Tendency of a training run to progress without loss spikes, exploding gradients or divergence.",
+  "phrases": [
+    "my model's error suddenly shoots up after days of training",
+    "keep a long training run from blowing up",
+    "loss turned into NaN overnight, how do big labs avoid that",
+    "we babysit the run every night because it may fall apart at any hour",
+    "meta's opt-175b logbook is full of restarts, how can we prevent that",
+    "gradient norm jumps around and i don't know if the run will survive",
+    "avoid divergence large model training",
+    "keep the ship from rolling over on a trip of many weeks, for computer learning"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Small-scale proxies for large-scale Transformer training instabilities",
+      "url": "https://ar5iv.labs.arxiv.org/html/2309.14322",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mixture of Experts Explained - Hugging Face",
+      "url": "https://huggingface.co/blog/moe",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

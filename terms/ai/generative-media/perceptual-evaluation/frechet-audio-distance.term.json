@@ -1,0 +1,31 @@
+{
+  "term": "Fréchet audio distance",
+  "aka": ["FAD"],
+  "meaning": "One number that tells how closely a whole batch of computer-made music or sounds resembles a collection of real recordings; lower is better.",
+  "definition": "Distributional metric comparing embeddings of generated and real audio from a pretrained audio model; lower is better.",
+  "phrases": [
+    "measure whether my music generator sounds like real recordings",
+    "compare two sound generators with a single number",
+    "which score do papers on AI music list, lower is better",
+    "reviewers ask me for a figure proving that my generated drums sound real",
+    "google musiclm tables have a score with vggish behind it, smaller wins",
+    "i put in a folder of real songs and a folder of mine and get 2.3",
+    "realism number for generated sound sets",
+    "like a taster comparing two whole wine cellars, but for noises"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Fréchet Audio Distance: A Metric for Evaluating Music Enhancement Algorithms",
+      "url": "https://arxiv.org/abs/1812.08466",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fréchet inception distance",
+      "url": "https://en.wikipedia.org/wiki/Fr%C3%A9chet_inception_distance",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Arithmetic intensity",
+  "aka": ["Operational intensity"],
+  "meaning": "How much calculating a program does for each byte it fetches from memory; a low number means the processor mostly waits for data.",
+  "definition": "Ratio of arithmetic operations performed to bytes of memory traffic, usually in FLOPs per byte.",
+  "phrases": [
+    "how many calculations does my code do per byte it loads",
+    "tell whether faster memory or a faster chip would help my program",
+    "the supercomputer only reaches a small part of its advertised speed on my simulation",
+    "hardly any math for all the data it drags in, how do i put a number on that",
+    "the bottom axis of that chip speed chart shaped like a roof",
+    "loads two numbers, adds them once, loads two more, adds them once",
+    "math operations per loaded byte",
+    "how much chopping per trip to the fridge, but the cook is a processor"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "All About Rooflines, How to Scale Your Model",
+      "url": "https://jax-ml.github.io/scaling-book/roofline/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Train With Mixed Precision - NVIDIA",
+      "url": "https://docs.nvidia.com/deeplearning/performance/mixed-precision-training/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Roofline model",
+      "url": "https://en.wikipedia.org/wiki/Roofline_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

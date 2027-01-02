@@ -1,0 +1,31 @@
+{
+  "term": "Metric (analytics)",
+  "aka": [],
+  "meaning": "A number that is calculated the same way each time to keep track of something.",
+  "definition": "Quantified measure, defined by a calculation, used to track or compare performance.",
+  "phrases": [
+    "a number we calculate to track how things go",
+    "what do you call revenue or signups on a dashboard",
+    "define exactly how active users is counted",
+    "values you sum or average in reports",
+    "the figure column in a business report",
+    "spreadsheet number versus the thing you group it by",
+    "choose what to count for our product",
+    "the measured stuff on a chart"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Quantifying Point-Prediction Uncertainty in Neural Networks via Residual Estimation with an I/O Kernel",
+      "url": "https://arxiv.org/pdf/1906.00588",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is a confusion matrix? | IBM",
+      "url": "https://www.ibm.com/think/topics/confusion-matrix",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

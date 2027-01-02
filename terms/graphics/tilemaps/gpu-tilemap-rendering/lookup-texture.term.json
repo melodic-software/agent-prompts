@@ -1,0 +1,31 @@
+{
+  "term": "Lookup texture",
+  "aka": ["LUT", "lookup table texture"],
+  "meaning": "A small image that nobody is meant to see: its pixels hold answers worked out beforehand, and the drawing program reads the right one instead of calculating it.",
+  "definition": "Texture storing precomputed results that a shader reads by coordinate instead of calculating them.",
+  "phrases": [
+    "tiny rainbow-like image in the game files that changes the whole color mood",
+    "replace an expensive formula per pixel with values prepared in an image",
+    "one image whose pixels say which tile of the map goes where",
+    "my lighting formula is too slow per pixel, can i work it out once and store it",
+    "that red and green square picture learnopengl bakes for its shiny balls",
+    "weird little gradient image, and when i delete it all the colors in the game go wrong",
+    "precomputed answers stored in image",
+    "like the multiplication table on the classroom wall, but painted as colored dots"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Using Lookup Tables to Accelerate Color Transformations - GPU Gems 2, NVIDIA",
+      "url": "https://developer.nvidia.com/gpugems/gpugems2/part-iii-high-quality-rendering/chapter-24-using-lookup-tables-accelerate-color",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Specular IBL - LearnOpenGL",
+      "url": "https://learnopengl.com/PBR/IBL/Specular-IBL",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

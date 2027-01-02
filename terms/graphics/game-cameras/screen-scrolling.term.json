@@ -1,0 +1,31 @@
+{
+  "term": "Screen scrolling",
+  "aka": ["scrolling", "camera scrolling"],
+  "meaning": "The picture slides along as you walk, revealing more of a level that is bigger than the screen.",
+  "definition": "Movement of the view across a game world larger than the screen.",
+  "phrases": [
+    "background moves as my character walks to the edge",
+    "level is wider than the screen, how does the view move",
+    "old games where the picture slides to follow you",
+    "make the view pan across a big 2D map",
+    "my game stops at the screen border, I want it to continue",
+    "the world shifts sideways while the hero stays centered",
+    "smooth sliding of the stage in a platform game",
+    "beginner: moving the map when the player moves"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Using Tangible Widgets for Travel in a Touch-Based Tablet Game with a Scrolling Camera",
+      "url": "https://projekter.aau.dk/projekter/files/239509259/TangibleWidgets_MTA161036.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Beat 'em up",
+      "url": "https://en.wikipedia.org/wiki/Beat_'em_up",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Sync access handle",
+  "aka": ["FileSystemSyncAccessHandle", "Synchronous access handle"],
+  "meaning": "A background script opens a private file of the website and reads or writes bytes at any position immediately, without waiting for a later answer.",
+  "definition": "Handle giving a dedicated worker synchronous read and write access to an OPFS file.",
+  "phrases": [
+    "fast in-place reads and writes to a browser file without promises",
+    "run a database on files inside the browser",
+    "file already locked error when two tabs open the same private file",
+    "sqlite in my web page is painfully slow with async file calls",
+    "sqlite's official browser build keeps its database in opfs, what does it open there",
+    "i want the bytes on the very next line, no await, from a browser file",
+    "opfs worker read write without await",
+    "clerk hands me the folder straight over the counter, no waiting slip, for browser files"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "File System Standard",
+      "url": "https://fs.spec.whatwg.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FileSystemSyncAccessHandle",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/FileSystemSyncAccessHandle",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

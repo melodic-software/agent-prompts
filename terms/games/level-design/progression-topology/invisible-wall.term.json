@@ -1,0 +1,31 @@
+{
+  "term": "Invisible wall",
+  "aka": [],
+  "meaning": "You walk toward open land that looks reachable, but something you cannot see stops you, as if you ran into glass.",
+  "definition": "Collision barrier without visible geometry that blocks movement into seemingly open space.",
+  "phrases": [
+    "character runs in place against nothing at the edge of the map",
+    "can't walk into that field though nothing is there",
+    "block players from a spot without placing any object",
+    "testers get angry because they are stopped in the middle of an open meadow",
+    "under the dome, cars crash into something nobody can see, same thing in a game",
+    "i press forward and my guy keeps walking but doesn't move, nothing is there",
+    "blocked by nothing at map edge",
+    "like the bird that flies against a clean window, but it is my game hero"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Level design.html",
+      "url": "https://static.hlt.bme.hu/semantics/external/pages/KISS-alapelv/en.wikipedia.org/wiki/Level_design.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Invisible wall",
+      "url": "https://en.wikipedia.org/wiki/Invisible_wall",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

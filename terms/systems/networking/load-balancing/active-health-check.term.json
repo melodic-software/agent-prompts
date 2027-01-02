@@ -1,0 +1,31 @@
+{
+  "term": "Active health check",
+  "aka": ["active health checking"],
+  "meaning": "The traffic distributor regularly asks each machine behind it 'are you all right?' and stops sending visitors to any that fail to answer.",
+  "definition": "Health check in which a load balancer periodically probes each backend and removes failing ones from rotation.",
+  "phrases": [
+    "test every backend every few seconds and skip the dead ones",
+    "visitors still get sent to a crashed machine",
+    "load balancer should notice a broken server before customers do",
+    "one of three web machines died at night and a third of customers got errors",
+    "haproxy page where a row turns red because the machine stopped answering",
+    "my log is full of visits to /health every five seconds and nobody is there",
+    "regular ping removes broken servers",
+    "night nurse looking into every room each hour, but for computers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Health checking (Envoy documentation)",
+      "url": "https://www.envoyproxy.io/docs/envoy/latest/intro/arch_overview/upstream/health_checking",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTTP Health Checks (NGINX documentation)",
+      "url": "https://docs.nginx.com/nginx/admin-guide/load-balancer/http-health-check/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

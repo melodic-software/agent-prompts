@@ -1,0 +1,44 @@
+{
+  "term": "OpenUSD",
+  "aka": ["USD", "Universal Scene Description"],
+  "meaning": "A shared way, begun at an animation film studio, to describe whole 3D worlds in stacked files, so many artists and programs can share one scene without overwriting each other.",
+  "definition": "Open scene description framework and file format family for composing and exchanging 3D scenes.",
+  "phrases": [
+    "many artists editing one 3D scene without overwriting each other",
+    "move a whole film set between different 3D programs",
+    "file system for 3D worlds that Pixar made and released",
+    "our layout, lighting and animation people keep blocking each other's scene",
+    "the toy story studio gave away its scene system, apple and nvidia use it too",
+    "iphone opens a .usdz chair in my room, what is the system behind it",
+    "pixar open scene standard",
+    "one stage plan where every department draws on its own tracing paper, for 3d"
+  ],
+  "examples": [
+    {
+      "work": "Houdini",
+      "kind": "software",
+      "year": null,
+      "how": "Its Solaris tools build and light scenes directly in this format."
+    },
+    {
+      "work": "NVIDIA Omniverse",
+      "kind": "software",
+      "year": null,
+      "how": "Connects 3D programs through shared scenes in this format."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Introduction to USD - OpenUSD documentation",
+      "url": "https://openusd.org/release/intro.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OpenUSD",
+      "url": "https://en.wikipedia.org/wiki/OpenUSD",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

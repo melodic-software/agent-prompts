@@ -1,0 +1,31 @@
+{
+  "term": "Policy engine",
+  "aka": ["PE"],
+  "meaning": "The part of a system that judges each request for access: it weighs who asks, from which device and under which rules, then answers yes or no.",
+  "definition": "Zero trust component that decides whether to grant, deny or revoke a subject's access to resources.",
+  "phrases": [
+    "which part decides whether a request is allowed or refused",
+    "keep access rules in one place instead of in every program",
+    "my login was refused because the laptop was not up to date",
+    "every app has its own if statements for who may do what, i want one judge",
+    "open policy agent, which i ask with json and it answers allow true or false",
+    "i send user, device and place, and back comes allow or deny",
+    "central yes or no access judge",
+    "the referee who knows the whole rule book and only says yes or no"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "NIST SP 800-207: Zero Trust Architecture",
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Concepts, OpenFGA",
+      "url": "https://openfga.dev/docs/concepts",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

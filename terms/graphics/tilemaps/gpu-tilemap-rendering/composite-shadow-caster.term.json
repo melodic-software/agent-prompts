@@ -1,0 +1,31 @@
+{
+  "term": "Composite shadow caster",
+  "aka": [],
+  "meaning": "Many neighboring wall blocks in a flat game are joined into one light-blocking outline, so no seams or overlapping dark areas appear between them.",
+  "definition": "Single shadow caster merged from the outlines of several neighboring objects.",
+  "phrases": [
+    "dark seams between wall blocks when a lamp shines on them",
+    "join all my wall blocks into one outline for blocking light",
+    "flat dungeon with long walls where lamps make the game slow",
+    "hundreds of brick squares each block the lamp separately and my game crawls",
+    "in unity every wall square throws its own dark patch, want the whole wall as one",
+    "light sneaks through the cracks between two wall squares",
+    "many wall squares, single light blocker",
+    "bricklayers fill the joints so no light gets through, how do i do that with tiles"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "2D Shadows - Universal Render Pipeline",
+      "url": "https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@17.0/manual/2DShadows.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Shadow Caster 2D",
+      "url": "https://docs.unity.cn/Packages/com.unity.render-pipelines.universal@11.0/manual/2DShadows.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

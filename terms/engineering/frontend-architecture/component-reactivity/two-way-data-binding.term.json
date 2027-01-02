@@ -1,0 +1,44 @@
+{
+  "term": "Two-way data binding",
+  "aka": ["two-way binding", "bidirectional binding"],
+  "meaning": "A form field and the stored value behind it always match: typing changes the value, and changing the value in code changes the field.",
+  "definition": "Data binding that synchronizes UI element and state automatically in both directions.",
+  "phrases": [
+    "typing in a box should update the greeting below and the reverse",
+    "keep form input and my variable in sync without writing handlers",
+    "Vue form example where text field and message always match",
+    "sick of writing an onchange for each of my 30 inputs",
+    "angularjs hello demo where the name appears below as i type",
+    "i move the slider and the number box changes, i type a number and the slider moves",
+    "field updates variable and variable updates field",
+    "a string tied between the box and the number, pull either end and both move"
+  ],
+  "examples": [
+    {
+      "work": "Angular",
+      "kind": "software",
+      "year": null,
+      "how": "Has a special syntax that links a field and a value."
+    },
+    {
+      "work": "Svelte",
+      "kind": "software",
+      "year": null,
+      "how": "Its bind directive links fields and variables."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Two-way binding, Angular",
+      "url": "https://angular.dev/guide/templates/two-way-binding",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Component v-model, Vue.js",
+      "url": "https://vuejs.org/guide/components/v-model.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

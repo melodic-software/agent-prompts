@@ -1,0 +1,44 @@
+{
+  "term": "Miss shader",
+  "aka": [],
+  "meaning": "The small program that runs when a traced line of light leaves the scene without touching anything, usually to return the color of the sky.",
+  "definition": "Ray tracing shader run when a ray hits nothing in its range, often returning sky color.",
+  "phrases": [
+    "rays that hit nothing come back black instead of showing the sky",
+    "return a background color when a traced ray finds no object",
+    "program for light rays that fly off into the open sky",
+    "instead of pure black i want a blue gradient wherever my rays find nothing",
+    "the blue and white background in ray tracing in one weekend, as its own little program",
+    "my ball is there, but everything around it is empty until i write one more function",
+    "ray hits nothing sky color",
+    "the ball flew out of the park, so who says what happens then"
+  ],
+  "examples": [
+    {
+      "work": "DirectX Raytracing",
+      "kind": "standard",
+      "year": 2018,
+      "how": "Defines this shader type for rays without a hit."
+    }
+  ],
+  "sources": [
+    {
+      "title": "DirectX Raytracing (DXR) Functional Spec",
+      "url": "https://microsoft.github.io/DirectX-Specs/d3d/Raytracing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Vulkan Specification: Ray Tracing",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/raytracing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The RTX Shader Binding Table Three Ways",
+      "url": "https://www.willusher.io/graphics/2019/11/20/the-sbt-three-ways/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

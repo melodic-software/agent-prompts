@@ -1,0 +1,31 @@
+{
+  "term": "Three-address code",
+  "aka": ["3AC", "TAC"],
+  "meaning": "A simplified program form where each line does one small operation with two inputs and one result.",
+  "definition": "Intermediate representation in which each instruction has one operator and at most three operands.",
+  "phrases": [
+    "break a long formula into tiny steps with temporaries",
+    "lines like t1 = a + b in compiler class",
+    "simple in-between language with one operation per line",
+    "What does a compiler turn expressions into before assembly?",
+    "generate easy instructions from my syntax tree",
+    "TAC meaning in compilers",
+    "three adress code",
+    "each statement only one operator and temporary variables"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Program Analysis",
+      "url": "https://cmu-program-analysis.github.io/2024/resources/program-analysis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Intermediate representation",
+      "url": "https://en.wikipedia.org/wiki/Intermediate_representation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

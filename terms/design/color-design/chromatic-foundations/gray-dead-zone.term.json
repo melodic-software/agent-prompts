@@ -1,0 +1,31 @@
+{
+  "term": "Gray dead zone",
+  "aka": [],
+  "meaning": "Where two strong colors such as yellow and blue blend into each other, the middle turns into a dull, muddy gray.",
+  "definition": "Desaturated, muddy gradient midsection where interpolation passes through or near gray.",
+  "phrases": [
+    "my yellow to blue background fade looks dirty in the middle",
+    "keep the center of a two-color fade bright and colorful",
+    "website header fades between two vivid colors but has a murky band",
+    "between the pink and the green of my banner there's a dirty patch",
+    "photoshop's old red to green fade with the ugly olive bit halfway",
+    "both ends are bright but halfway it looks like dishwater",
+    "muddy middle blue yellow fade",
+    "computer sunset went dirty where the two colors meet, as if i never rinsed the brush"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Make Beautiful Gradients - Josh W. Comeau",
+      "url": "https://www.joshwcomeau.com/css/make-beautiful-gradients/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Gray Dead Zone of Gradients - CSS-Tricks",
+      "url": "https://css-tricks.com/the-gray-dead-zone-of-gradients/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

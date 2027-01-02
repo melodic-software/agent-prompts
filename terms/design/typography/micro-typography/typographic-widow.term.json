@@ -1,0 +1,31 @@
+{
+  "term": "Typographic widow",
+  "aka": ["widow", "widow line"],
+  "meaning": "The final line of a paragraph is stranded alone at the top of a new page or column, while everything before it is on the previous one.",
+  "definition": "Paragraph's last line stranded at the head of a page or column.",
+  "phrases": [
+    "the new page starts with just the end of the last paragraph",
+    "stop one leftover line from landing at the top of a page",
+    "turning a page in a novel and finding half a sentence, then a break",
+    "the last words of a paragraph jump to the next page and look lost up there",
+    "paperback where i flip over and the top line is just \"and went home.\"",
+    "i turn the page, there is one short line, then a new paragraph starts",
+    "leftover paragraph end top of column",
+    "the tail of the text got chopped off and landed on the next sheet"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Arabic and Persian Layout Requirements",
+      "url": "https://www.w3.org/TR/alreq/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Widows and orphans",
+      "url": "https://en.wikipedia.org/wiki/Widows_and_orphans",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

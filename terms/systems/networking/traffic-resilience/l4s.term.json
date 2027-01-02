@@ -1,0 +1,38 @@
+{
+  "term": "L4S",
+  "aka": ["Low Latency, Low Loss, and Scalable Throughput"],
+  "meaning": "A newer internet design that keeps waiting lines in routers almost empty, so calls and games stay instant while big downloads on the same line still run at full speed.",
+  "definition": "Internet architecture combining scalable congestion control with early ECN marking to keep queuing delay very low.",
+  "phrases": [
+    "game stays smooth even while someone downloads at full speed",
+    "new internet technology that gives both high speed and almost no lag",
+    "my cable provider advertises a new low-lag internet service",
+    "lag only goes away when i cap my speed, is there a newer way without losing bandwidth",
+    "geforce now option for smoother cloud gaming when others use the line",
+    "switch in iphone developer settings that promises less lag, what is it",
+    "low lag full speed ecn marking",
+    "bathtub drain that never backs up even with the tap fully open, but internet"
+  ],
+  "examples": [
+    {
+      "work": "RFC 9330",
+      "kind": "standard",
+      "year": 2023,
+      "how": "Describes the architecture and its goals."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 9330: L4S Internet Service: Architecture",
+      "url": "https://www.rfc-editor.org/rfc/rfc9330",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "L4S",
+      "url": "https://en.wikipedia.org/wiki/L4S",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Within-subjects design",
+  "aka": ["repeated-measures design"],
+  "meaning": "Every participant tries all the versions, so each person is compared with themselves and not with somebody else.",
+  "definition": "Experimental design in which each participant experiences all conditions and serves as their own control.",
+  "phrases": [
+    "should the same people try both versions of my design",
+    "how to compare two designs when I only have few participants",
+    "at the tasting everyone drank both colas in a different order",
+    "people differ so much that comparing two separate groups tells me nothing",
+    "at the eye doctor i compare lens one and lens two myself, better this way or that way",
+    "first i used the blue version, then the green one, and they compared my two times",
+    "same people try every version",
+    "cream a on my left arm, cream b on my right arm, what's that kind of experiment"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+      "url": "https://arxiv.org/html/2304.03442",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Between-Subjects vs. Within-Subjects Study Design",
+      "url": "https://www.nngroup.com/articles/between-within-subjects/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

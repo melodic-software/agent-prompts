@@ -1,0 +1,31 @@
+{
+  "term": "Automated rollback",
+  "aka": ["automatic rollback", "auto-rollback"],
+  "meaning": "When errors jump right after an update, the system should put the previous version back by itself, without waiting for someone to wake up and decide.",
+  "definition": "Rollback triggered by the deployment system when post-deployment health signals breach thresholds.",
+  "phrases": [
+    "undo a bad update without a person when crashes go up",
+    "bad update went out at night and nobody was awake to reverse it",
+    "live site returned to yesterday's version on its own after errors spiked",
+    "i don't want to get up at 3 am just to reverse a broken update",
+    "aws codedeploy put the old version back when the alarm went off",
+    "i pushed my change, the error graph went red, and a minute later my change was gone",
+    "auto undo release when errors spike",
+    "the computer should notice the new one is bad and take it back alone, like a self-closing door"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Automating safe, hands-off deployments",
+      "url": "https://aws.amazon.com/builders-library/automating-safe-hands-off-deployments/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Kubernetes Deployment Strategies In 2026 | Octopus",
+      "url": "https://octopus.com/devops/kubernetes-deployments/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

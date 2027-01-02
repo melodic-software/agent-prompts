@@ -1,0 +1,31 @@
+{
+  "term": "Elastic net",
+  "aka": ["Elastic net regularization"],
+  "meaning": "Keeping a straight-line formula with many inputs in check by combining two penalties: one removes useless inputs, the other shares weight among inputs that move together.",
+  "definition": "Regularized linear regression mixing L1 and L2 penalties.",
+  "phrases": [
+    "formula keeps one of several similar inputs at random and drops the others",
+    "want few inputs in the formula, but similar ones should stay together",
+    "predicting disease from thousands of genes with only a hundred patients",
+    "twenty sensors measure almost the same, keep or throw them out as a team",
+    "alpha set halfway between 0 and 1 in r's glmnet, what does it mix",
+    "one slider for how strong the penalty is, another for how much of each kind",
+    "mix of zeroing and shrinking penalty",
+    "stretchy fishing mesh for statistics that keeps all the big fish together"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Linear Models",
+      "url": "https://scikit-learn.org/stable/modules/linear_model.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Elastic net regularization",
+      "url": "https://en.wikipedia.org/wiki/Elastic_net_regularization",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Chromatic adaptation transform",
+  "aka": ["CAT"],
+  "meaning": "A calculation that changes color values so that they look the same under another white light, as if the eyes had got used to it.",
+  "definition": "Transform predicting the corresponding color under another white point, usually by scaling cone-like responses.",
+  "phrases": [
+    "formula to recalculate colors for a different white light",
+    "I want colors to look the same after changing from D65 to D50",
+    "picture gets a yellow cast when I convert between color spaces",
+    "swatches were measured under shop lamps, need the values as if under daylight",
+    "srgb and the lab colors in css have different whites, which math step sits between",
+    "i type in the old lamp white and the new one, and all swatches shift",
+    "recalculate colors for other lamp",
+    "tailor, what would this blue cloth be in numbers if the window light were a bulb"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Color Module Level 4",
+      "url": "https://www.w3.org/TR/css-color-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Color appearance model",
+      "url": "https://en.wikipedia.org/wiki/Color_appearance_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

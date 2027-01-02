@@ -1,0 +1,31 @@
+{
+  "term": "Incident eradication",
+  "aka": ["Eradication"],
+  "meaning": "After a break-in has been stopped from spreading, removing everything the intruder left behind, such as hidden programs, secret accounts and the hole they used.",
+  "definition": "Incident response phase that removes malware, attacker accounts and footholds, and fixes exploited vulnerabilities.",
+  "phrases": [
+    "How do we make sure the hacker is completely gone",
+    "I want to remove every hidden way back into our systems",
+    "We cleaned the virus, and a week later the hackers returned",
+    "intruder is locked out, now we have to clear out all his leftovers",
+    "like hunting down the last gremlin in gremlins, but with things a hacker left",
+    "we deleted the strange accounts, removed the bad programs and closed the gap they came through",
+    "remove all hacker leftovers from servers",
+    "pest control: spraying isn't enough, you take out the nest and seal the crack, computers too?"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Computer Security Incident Handling Guide (NIST SP 800-61 Rev. 2)",
+      "url": "https://nvlpubs.nist.gov/nistpubs/specialpublications/nist.sp.800-61r2.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Computer security",
+      "url": "https://en.wikipedia.org/wiki/Computer_security",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

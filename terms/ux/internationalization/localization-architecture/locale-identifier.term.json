@@ -1,0 +1,37 @@
+{
+  "term": "Locale identifier",
+  "aka": ["locale ID", "locale code"],
+  "meaning": "A short code such as “en-GB” or “de_CH” tells software which tongue and country habits to use for words, dates and numbers.",
+  "definition": "Code identifying a locale: language, optionally with script, region and preference extensions.",
+  "phrases": [
+    "what does en_US mean in my computer settings",
+    "which code do I set for German as used in Switzerland",
+    "program wants something like pt_BR to choose words and date style",
+    "the server prints english day names, which value do i set to get italian ones",
+    "the LANG line on my linux machine says en_US.UTF-8",
+    "folders in the app are called fr_CA and es_MX, what are they",
+    "code for language plus country habits",
+    "one little label that tells the machine to talk and count like the swiss"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "UTS #35: Unicode Locale Data Markup Language",
+      "url": "https://www.unicode.org/reports/tr35/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to implement internationalization in Next.js",
+      "url": "https://nextjs.org/docs/pages/guides/internationalization",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Intl",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

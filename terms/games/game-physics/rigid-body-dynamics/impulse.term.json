@@ -1,0 +1,31 @@
+{
+  "term": "Impulse",
+  "aka": [],
+  "meaning": "A sudden kick that changes an object's speed at once, such as a bat hitting a ball or a blast, rather than a push that goes on.",
+  "definition": "Instantaneous change in momentum, equal to force integrated over time, which physics engines apply directly to velocity.",
+  "phrases": [
+    "I want a ball to shoot off the moment it is kicked",
+    "How do I make an explosion throw crates away in one go",
+    "My jump should start with one sudden push, not a slow lift",
+    "my baseball bat only nudges the ball, i need the whole hit within one tick",
+    "the blast that throws you up in a quake rocket jump",
+    "i flick the marble once and it goes off at full speed",
+    "instant kick speed change",
+    "golf teacher: the club touches the ball for a blink, what is that quick thump called"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Box2D documentation: Simulation",
+      "url": "https://box2d.org/documentation/md_simulation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Impulse (physics)",
+      "url": "https://en.wikipedia.org/wiki/Impulse_(physics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

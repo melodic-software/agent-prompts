@@ -1,0 +1,31 @@
+{
+  "term": "Content reflow",
+  "aka": ["WCAG reflow"],
+  "meaning": "When you zoom far into a web page, everything rearranges into one column, so you only scroll down and never sideways to read a line.",
+  "definition": "WCAG criterion requiring content to fit narrow or highly zoomed viewports without two-dimensional scrolling.",
+  "phrases": [
+    "when I zoom in I have to scroll sideways for every line",
+    "make the page fit in one column at high zoom",
+    "enlarged news article runs off the right edge of the screen",
+    "letters four times as big, but then half of each sentence is off screen",
+    "kindle rearranges the lines when i make the letters bigger, web pages should too",
+    "i hold ctrl and plus, and the three columns drop below each other",
+    "zoom 400 percent no sideways scrolling",
+    "water fits itself into a narrow glass, why can't the words on a page"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Understanding Success Criterion 1.4.10: Reflow",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/reflow.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "XBOX Accessibility Guideline 112 - Microsoft Game Dev | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/112",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

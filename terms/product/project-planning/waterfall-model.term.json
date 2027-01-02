@@ -1,0 +1,31 @@
+{
+  "term": "Waterfall model",
+  "aka": ["waterfall"],
+  "meaning": "The whole project is planned up front, then done one stage after another, with no going back once a stage is signed off.",
+  "definition": "Sequential software development life cycle model in which each phase finishes before the next begins.",
+  "phrases": [
+    "project plan where each stage must finish before the next starts",
+    "we only saw the product at the very end, after months of planning",
+    "old-school way to run software projects, opposite of working in short rounds",
+    "management wants every requirement signed off before anyone writes code",
+    "like building a house, no walls until the foundation is done",
+    "a chart where boxes step down like stairs, one after another",
+    "sequential phases no going back project",
+    "the water stairs way of doing a project, what's it called"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Brad Frost: Atomic Design, chapter 4",
+      "url": "https://atomicdesign.bradfrost.com/chapter-4/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

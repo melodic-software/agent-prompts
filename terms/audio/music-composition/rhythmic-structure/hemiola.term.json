@@ -1,0 +1,38 @@
+{
+  "term": "Hemiola",
+  "aka": [],
+  "meaning": "The music counts in two groups of three, then suddenly in three groups of two over the same time, so the beat seems to shift.",
+  "definition": "Rhythmic ratio of three to two, regrouping beats across or against the prevailing meter.",
+  "phrases": [
+    "rhythm that flips between two groups of three and three groups of two",
+    "why does the waltz suddenly feel like it is in two",
+    "the rhythm of I like to be in America",
+    "i want my waltz to trip the dancers for two bars and then go on normally",
+    "mariachi song where the guitars seem to swap from sixes to threes",
+    "i count one two three one two three and then it goes one two one two one two",
+    "switching between 3/4 and 6/8",
+    "six eggs: two rows of three or three rows of two, but as a rhythm"
+  ],
+  "examples": [
+    {
+      "work": "West Side Story",
+      "kind": "play",
+      "year": 1957,
+      "how": "The song America alternates two groups of three with three groups of two."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hemiola",
+      "url": "https://en.wikipedia.org/wiki/Hemiola",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LilyPond Music Glossary",
+      "url": "https://lilypond.org/doc/v2.24/Documentation/music-glossary-big-page.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

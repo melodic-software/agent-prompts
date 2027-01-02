@@ -1,0 +1,31 @@
+{
+  "term": "Style containment",
+  "aka": [],
+  "meaning": "Automatic numbering changed inside one box of a web page should not alter the numbers of anything outside that box.",
+  "definition": "CSS containment scoping counter and quote nesting changes to an element's subtree.",
+  "phrases": [
+    "numbering inside a widget changes the numbers in the rest of the page",
+    "keep CSS counters in one component from affecting others",
+    "section numbers jump after I embed a numbered list component",
+    "counter-increment in an embedded recipe messes up my chapter numbers",
+    "pasted list renumbers everything like in word, but on my website",
+    "my headings jump from 3 to 8 after i put a list box in between",
+    "css counters stay inside one box",
+    "each raffle tent counts its own tickets and never touches the next tent's count, in css"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Containment Module Level 2",
+      "url": "https://www.w3.org/TR/css-contain-2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "contain",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/contain",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

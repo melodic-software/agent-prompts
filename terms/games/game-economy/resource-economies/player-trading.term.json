@@ -1,0 +1,51 @@
+{
+  "term": "Player trading",
+  "aka": ["Player-to-player trading", "P2P trading", "trading"],
+  "meaning": "People in the same game swap their things directly with each other, such as my sword for your shield, if both agree.",
+  "definition": "Direct exchange of items, currency or services between players by mutual consent.",
+  "phrases": [
+    "how can I give my friend an item and get one back",
+    "should people be allowed to swap items with each other in my game",
+    "board game where you offer wood to others to get sheep",
+    "this bow is useless for my class, my buddy could use it and has a staff for me",
+    "pokemon with the link cable, my haunter for your machoke",
+    "i walk up to someone, ask for his shield and offer my sword",
+    "swap things directly with friends",
+    "two football stickers for your goalkeeper, can we do that inside the game?"
+  ],
+  "examples": [
+    {
+      "work": "Diablo II",
+      "kind": "game",
+      "year": 2000,
+      "how": "Players meet in a game and swap found items."
+    },
+    {
+      "work": "Pokémon Red and Blue",
+      "kind": "game",
+      "year": 1996,
+      "how": "Two players exchange creatures, needed to complete the collection."
+    },
+    {
+      "work": "Catan",
+      "kind": "game",
+      "year": 1995,
+      "how": "Players offer each other resource cards on their turn."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Loot box",
+      "url": "https://en.wikipedia.org/wiki/Loot_box",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Book Excerpt: Game Economy Design: Metagame, Monetization and Live Operations",
+      "url": "https://gamedeveloper.com/design/book-excerpt-game-economy-design-metagame-monetization-and-live-operations",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

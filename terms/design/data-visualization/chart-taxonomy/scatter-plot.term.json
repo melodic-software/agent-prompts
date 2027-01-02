@@ -1,0 +1,31 @@
+{
+  "term": "Scatter plot",
+  "aka": ["scatter chart", "scattergram", "scatter diagram"],
+  "meaning": "A chart with one dot for each person or thing, placed by two measured numbers, so that you can see whether the two go together.",
+  "definition": "Chart plotting one point per observation by two numeric variables to show their relationship.",
+  "phrases": [
+    "chart with lots of dots to see if height and weight are related",
+    "how to show whether two measurements rise together",
+    "cloud of points in my science class, one point per student",
+    "do bigger houses really cost more, i want to see each house as a point",
+    "Old Faithful example, eruption length against waiting time, two clouds of points",
+    "points all over the paper, roughly climbing from bottom left to top right",
+    "points by two measurements",
+    "i sell ice cream: one point per day, how hot and how many scoops"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Scatter Plot - NIST/SEMATECH e-Handbook of Statistical Methods",
+      "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/scatterp.htm",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Scatter plot",
+      "url": "https://en.wikipedia.org/wiki/Scatter_plot",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

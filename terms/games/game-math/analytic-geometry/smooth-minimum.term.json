@@ -1,0 +1,31 @@
+{
+  "term": "Smooth minimum",
+  "aka": ["Smin", "Smooth min"],
+  "meaning": "A formula that returns the lower of two numbers but rounds off the corner where the lower one switches, so the result bends gently instead of kinking.",
+  "definition": "Smooth approximation of the minimum function, rounding the transition where its inputs are close.",
+  "phrases": [
+    "formula like taking the lower of two values, but without the sharp kink",
+    "the crease shows where my two distance values swap over",
+    "function used in shaders to melt blobs together",
+    "min gives my curve an ugly corner, i want to set how round it is",
+    "inigo quilez page with the letter k for blending two distances gently",
+    "two lines cross, i follow the lower one and want the corner rounded",
+    "rounded min of two numbers formula",
+    "always charge the cheaper of two prices, but without a sudden bend where they swap"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Smooth maximum",
+      "url": "https://en.wikipedia.org/wiki/Smooth_maximum",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Inigo Quilez: smooth minimum",
+      "url": "https://iquilezles.org/articles/smin/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

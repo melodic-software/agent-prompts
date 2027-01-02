@@ -1,0 +1,38 @@
+{
+  "term": "Nominal typing",
+  "aka": ["Nominal type system", "Nominative typing"],
+  "meaning": "Two kinds of data look exactly alike inside, yet the program treats them as different because they were declared under different names.",
+  "definition": "Typing in which compatibility follows declared names and explicit subtype declarations, not structure.",
+  "phrases": [
+    "same fields in both classes but Java says they are incompatible",
+    "make the compiler tell apart two records with identical contents",
+    "does a class need to say it implements the interface",
+    "typescript takes my point as a vector because both have x and y, i don't want that",
+    "two c structs with the same members can't be assigned to each other",
+    "i copied a class, changed only its name, and now they don't fit each other",
+    "declared name decides, not the contents",
+    "twins with the same face, but the border officer goes by the name in the passport"
+  ],
+  "examples": [
+    {
+      "work": "Java",
+      "kind": "software",
+      "year": null,
+      "how": "A class fits an interface only if it declares that it implements it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Type Compatibility - TypeScript documentation",
+      "url": "https://www.typescriptlang.org/docs/handbook/type-compatibility.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Nominal type system",
+      "url": "https://en.wikipedia.org/wiki/Nominal_type_system",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

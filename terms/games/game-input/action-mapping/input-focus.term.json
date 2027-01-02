@@ -1,0 +1,37 @@
+{
+  "term": "Input focus",
+  "aka": ["keyboard focus"],
+  "meaning": "Of all open windows and text boxes, the one that currently receives what you type, often marked by a blinking cursor or an outline.",
+  "definition": "Status of the one window or element that currently receives keyboard and other input.",
+  "phrases": [
+    "I type but the letters go into the wrong window",
+    "which box on the screen gets my typing right now",
+    "game stops reacting to keys after a message pops up over it",
+    "i was entering my password and it landed in the chat instead",
+    "after alt tab on windows my game ignores the keys until i click it",
+    "a blue frame jumps from box to box when i press tab",
+    "active window receives typing",
+    "grandpa types but nothing shows because he did not click the box first"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Keyboard Input Overview - Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/inputdev/about-keyboard-input",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Page Lifecycle API",
+      "url": "https://developer.chrome.com/docs/web-platform/page-lifecycle-api",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pointer Lock 2.0",
+      "url": "https://www.w3.org/TR/pointerlock-2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

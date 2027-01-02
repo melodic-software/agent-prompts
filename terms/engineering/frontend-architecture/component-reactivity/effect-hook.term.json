@@ -1,0 +1,38 @@
+{
+  "term": "Effect hook",
+  "aka": ["effect"],
+  "meaning": "After a piece of the screen has been drawn, extra code runs to connect it with something outside, such as a timer or chat connection, and cleans up afterwards.",
+  "definition": "React hook that runs after rendering to synchronize a component with an external system.",
+  "phrases": [
+    "run code after my component appears and stop it when it disappears",
+    "timer keeps running after I leave that part of the screen",
+    "chat widget should reconnect whenever the selected room changes",
+    "page title should follow the unread count after each draw in react",
+    "class components had did mount and will unmount, what's the new way for functions",
+    "my react fetch runs twice, and the square brackets at the end matter somehow",
+    "react run code after render",
+    "lights on when the shop opens, off when it shuts, for a piece of screen"
+  ],
+  "examples": [
+    {
+      "work": "React",
+      "kind": "software",
+      "year": null,
+      "how": "Offers useEffect for syncing a component with outside systems."
+    }
+  ],
+  "sources": [
+    {
+      "title": "React: useEffect",
+      "url": "https://react.dev/reference/react/useEffect",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to use the useEffect hook in React: A complete guide - LogRocket Blog",
+      "url": "https://blog.logrocket.com/?p=28214",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

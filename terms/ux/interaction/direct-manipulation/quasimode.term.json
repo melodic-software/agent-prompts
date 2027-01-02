@@ -1,0 +1,38 @@
+{
+  "term": "Quasimode",
+  "aka": ["Spring-loaded mode", "User-maintained mode"],
+  "meaning": "A tool or setting is on only as long as I hold the key down, and goes back to normal when I let go.",
+  "definition": "Mode maintained only while the user holds a key, button or pedal.",
+  "phrases": [
+    "hold the space bar to move the picture, release to draw again",
+    "I keep forgetting to switch the tool back afterwards",
+    "talk only while the button is held in voice chat",
+    "people forget to put the eraser away, it should end the moment they release",
+    "counter strike, shift makes me walk quietly, finger off and i run again",
+    "the other thing happens just while my finger is on the key",
+    "active only while key held",
+    "like the safety pedal of a train driver, foot off and it stops"
+  ],
+  "examples": [
+    {
+      "work": "The Humane Interface",
+      "kind": "book",
+      "year": 2000,
+      "how": "Jef Raskin introduces quasimodes as a cure for mode errors."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mode (user interface)",
+      "url": "https://en.wikipedia.org/wiki/Mode_(user_interface)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Modes in User Interfaces: When They Help and When They Hurt Users (Nielsen Norman Group)",
+      "url": "https://www.nngroup.com/articles/modes/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

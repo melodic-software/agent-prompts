@@ -1,0 +1,50 @@
+{
+  "term": "Camera shot",
+  "aka": ["shot"],
+  "meaning": "One unbroken stretch of moving picture as the viewer sees it, from the moment the view appears until it switches to another view.",
+  "definition": "Continuous run of frames from one camera setup or movement, uninterrupted by a cut; building block of scenes.",
+  "phrases": [
+    "what do you call the piece of film between two cuts",
+    "I want to count how many separate views a scene has",
+    "that war movie that seems to run without a single cut",
+    "my scene feels choppy, how many pieces is it cut into",
+    "the opening of touch of evil goes on for minutes, what is one such piece",
+    "i count one every time the picture jumps to another view",
+    "uninterrupted piece of film",
+    "in a comic it would be one panel, what is it in a movie"
+  ],
+  "examples": [
+    {
+      "work": "1917",
+      "kind": "film",
+      "year": 2019,
+      "how": "Edited so that the story seems to run without visible cuts."
+    },
+    {
+      "work": "Children of Men",
+      "kind": "film",
+      "year": 2006,
+      "how": "Known for action scenes that run for minutes without a visible cut."
+    },
+    {
+      "work": "Rope",
+      "kind": "film",
+      "year": 1948,
+      "how": "Built from very long uncut stretches, some joined by hidden cuts."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Shot (filmmaking)",
+      "url": "https://en.wikipedia.org/wiki/Shot_(filmmaking)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Different types of camera movements in film",
+      "url": "https://www.studiobinder.com/blog/different-types-of-camera-movements-in-film/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

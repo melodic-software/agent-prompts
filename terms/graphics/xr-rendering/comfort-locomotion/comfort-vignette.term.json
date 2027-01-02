@@ -1,0 +1,41 @@
+{
+  "term": "Comfort vignette",
+  "aka": [
+    "Tunneling vignette",
+    "tunneling",
+    "comfort tunneling",
+    "dynamic FOV restriction",
+    "Dynamic FOV reduction",
+    "FOV restrictor",
+    "Comfort blinders"
+  ],
+  "meaning": "When I move with the stick in virtual reality, the edges of my view go dark and leave a smaller window, so I feel less sick.",
+  "definition": "Field-of-view restriction that darkens the periphery during artificial locomotion to reduce cybersickness.",
+  "phrases": [
+    "black ring closes in around my view when I run in the headset",
+    "make walking with the stick less sickening in virtual reality",
+    "flying as an eagle, the sides go dark when I turn quickly",
+    "testers feel ill when they glide forward, can i hide the outer part of the picture",
+    "google earth in goggles narrows to a round hole while i fly",
+    "whenever i push the stick it is like looking through a toilet paper roll",
+    "view shrinks while moving, less nausea",
+    "horse blinkers for people who get queasy in vr"
+  ],
+  "examples": [
+    {
+      "work": "Eagle Flight",
+      "kind": "game",
+      "year": 2016,
+      "how": "The view narrows while the eagle flies fast or turns."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tunneling Vignette Controller",
+      "url": "https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@2.3/manual/tunneling-vignette-controller.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

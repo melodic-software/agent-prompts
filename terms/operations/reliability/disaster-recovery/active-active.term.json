@@ -1,0 +1,37 @@
+{
+  "term": "Active-active",
+  "aka": ["active-active architecture", "active-active redundancy", "active-active deployment"],
+  "meaning": "Two or more full copies of a service all handle real visitors at the same time, so if one goes down, the others simply carry on with its share.",
+  "definition": "Redundancy architecture in which multiple instances or sites serve live traffic and absorb one another's load.",
+  "phrases": [
+    "both our data centers should serve customers, not one sitting idle",
+    "want the site to survive losing a location without switching anything on",
+    "two shops share all customers, and one can close without anyone noticing",
+    "why pay for a second data center that does nothing, it should work too",
+    "netflix ran from two american regions at once so it could lose one",
+    "half the visitors land in frankfurt, half in dublin, and if one dies the other has them all",
+    "two live sites share load",
+    "two bakers at the oven every day, if one is sick the other bakes for both"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Disaster recovery options in the cloud (AWS)",
+      "url": "https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-options-in-the-cloud.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Architecture Strategies for Designing for Redundancy - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/reliability/redundancy",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DSQL Vignette: Wait! Isn't That Impossible? - Marc's Blog",
+      "url": "https://brooker.co.za/blog/2024/12/06/inside-dsql-cap.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

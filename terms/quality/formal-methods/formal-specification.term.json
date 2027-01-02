@@ -1,0 +1,43 @@
+{
+  "term": "Formal specification",
+  "aka": [],
+  "meaning": "Writing down exactly what software must do in mathematical language, so there is no room for interpretation and tools can check it.",
+  "definition": "Description of required system behavior in a language with mathematically defined semantics.",
+  "phrases": [
+    "Describe my protocol so precisely a tool can check it",
+    "Requirements in English are ambiguous; how to write them mathematically?",
+    "Write the rules of the system before coding, checkably",
+    "What did Amazon write in TLA+ before building?",
+    "A math description of correct behavior",
+    "I want proof later, so what document comes first?",
+    "super strict blueprint in logic for a program",
+    "Define allowed behaviors without saying how to implement them"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Design by Contract and Assertions",
+      "url": "https://www.eiffel.org/doc/solutions/Design_by_Contract_and_Assertions",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Writings of Leslie Lamport",
+      "url": "https://lamport.azurewebsites.net/pubs/pubs.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Home — mCRL2 202607.0 documentation",
+      "url": "https://www.mcrl2.org/web/index.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "TLA+",
+      "url": "https://en.wikipedia.org/wiki/TLA%2B",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

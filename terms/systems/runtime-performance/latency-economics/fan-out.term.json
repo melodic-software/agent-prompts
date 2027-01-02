@@ -1,0 +1,31 @@
+{
+  "term": "Fan-out",
+  "aka": [],
+  "meaning": "One incoming request or message is spread to many receivers at once, so a single click can set hundreds of computers to work.",
+  "definition": "Dispatch of one request or message to many receivers; also the number of receivers.",
+  "phrases": [
+    "one page view triggers hundreds of calls to other servers",
+    "send one message to every service that needs to know about it",
+    "a post by a star with millions of followers slows the whole site",
+    "each upload should start the thumbnail, the virus scan and the email at the same time",
+    "amazon sns with many sqs queues behind it, one goes in and lots come out",
+    "one arrow goes into the box and fifty arrows come out",
+    "one message many receivers",
+    "one letter comes in and is photocopied for every department, but with computers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Fan-out (software)",
+      "url": "https://en.wikipedia.org/wiki/Fan-out_(software)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Addressing Cascading Failures (Google SRE Book)",
+      "url": "https://sre.google/sre-book/addressing-cascading-failures/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

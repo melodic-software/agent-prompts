@@ -1,0 +1,43 @@
+{
+  "term": "OpenColorIO",
+  "aka": ["OCIO"],
+  "meaning": "The free software that film and animation programs build in, so that they all convert colors and show pictures on the monitor in the same way.",
+  "definition": "Open-source color management library for visual effects and animation, hosted by the Academy Software Foundation.",
+  "phrases": [
+    "open-source color tool inside Nuke, Maya and Blender",
+    "keep colors identical across all our effects programs",
+    "free library to add film color conversion to my own app",
+    "i write a small video player and need proper film looks without coding them all",
+    "color library that sony pictures imageworks gave away for free",
+    "krita's lut docker lists two engines, internal and another one",
+    "shared color engine nuke blender krita",
+    "one interpreter sitting in every drawing program, so all speak the same colors"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "OpenColorIO",
+      "url": "https://opencolorio.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OpenColorIO (OCIO) Documentation",
+      "url": "https://docsearch.algolia.com/mcp/docs/repo/academysoftwarefoundation/opencolorio",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "OpenColorIO - Blender 5.4 Manual",
+      "url": "https://docs.blender.org/manual/en/dev/render/color_management/opencolorio.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "GitHub - jay3d/OpenColorIO: A color management framework for visual effects and animation.",
+      "url": "https://github.com/jay3d/OpenColorIO",
+      "kind": "community",
+      "checked": "2027-01-02"
+    }
+  ]
+}

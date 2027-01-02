@@ -1,0 +1,31 @@
+{
+  "term": "Bias-variance tradeoff",
+  "aka": ["Bias-variance dilemma"],
+  "meaning": "A very simple model is always wrong in the same way, a very flexible one jumps with every new sample, and improving one seems to worsen the other.",
+  "definition": "Tension in supervised learning between error from overly simple assumptions and error from sensitivity to the training sample.",
+  "phrases": [
+    "why does making my model more flexible help first and then hurt",
+    "simple model misses the pattern, complex model chases noise, where is the middle",
+    "U-shaped error curve in my statistics textbook, what is it called",
+    "either my formula is too stiff or too nervous, i never get both right",
+    "andrew ng's lecture with three curves, one too straight, one just right, one wiggly",
+    "training error keeps falling, but test error drops and then climbs as i add terms",
+    "too stiff versus too jumpy model",
+    "one archer always hits left of the target, another scatters everywhere, pick your evil"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Bias-variance tradeoff",
+      "url": "https://en.wikipedia.org/wiki/Bias-variance_tradeoff",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is Underfitting? | IBM",
+      "url": "https://www.ibm.com/think/topics/underfitting",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

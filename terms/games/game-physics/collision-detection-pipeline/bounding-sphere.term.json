@@ -1,0 +1,37 @@
+{
+  "term": "Bounding sphere",
+  "aka": [],
+  "meaning": "An imaginary ball just large enough to contain a whole object, used for the quickest possible check whether two things could be near each other.",
+  "definition": "Bounding volume in the form of a sphere, stored as a center point and radius.",
+  "phrases": [
+    "quickest check whether two objects could be touching, using only distance",
+    "invisible ball around a model that never changes when it turns",
+    "decide whether a whole object is out of view, using one radius",
+    "need the cheapest near-or-not test for asteroids that tumble all the time",
+    "in unreal, show bounds draws a round cage around each mesh besides the box",
+    "a big round bubble around my spaceship, the wing tips just reach it",
+    "smallest enclosing ball around mesh",
+    "like a hamster in its see-through ball, the thing fits whichever way it rolls"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "3D Tiles Specification, Open Geospatial Consortium",
+      "url": "https://docs.ogc.org/cs/22-025r4/22-025r4.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Physically Based Rendering: Spherical Geometry",
+      "url": "https://www.pbr-book.org/4ed/Geometry_and_Transformations/Spherical_Geometry",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bounding sphere",
+      "url": "https://en.wikipedia.org/wiki/Bounding_sphere",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

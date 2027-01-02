@@ -1,0 +1,44 @@
+{
+  "term": "2.5D",
+  "aka": ["two-and-a-half-dimensional", "2.5D perspective"],
+  "meaning": "The game looks as if it had depth, yet it is partly flat: you move on a flat plane, or flat pictures stand in a space.",
+  "definition": "Presentation between 2D and 3D, with either gameplay confined to a plane or flat art suggesting depth.",
+  "phrases": [
+    "game looks solid but everything really happens on a flat map",
+    "want flat drawn characters walking around in a world with depth",
+    "why does Doom never have one room above another",
+    "is there something between a flat game and a properly deep one",
+    "duke nukem 3d enemies are flat pictures that always turn to face me",
+    "i walk around a tree in the game and it always shows me the same side",
+    "half flat half deep game",
+    "like a pop-up book, paper figures standing in a real space, as a game"
+  ],
+  "examples": [
+    {
+      "work": "Doom",
+      "kind": "game",
+      "year": 1993,
+      "how": "Rooms have different heights, but never lie above one another."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Glossary • Unity 6.7 User Manual • 6000.7 • Unity Editor",
+      "url": "https://docs.unity.com/en-us/engine/6000.7/manual/glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "2.5D",
+      "url": "https://en.wikipedia.org/wiki/2.5D",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How would I stop player from being pushed in a 2.5d environment? - Scripting Support - Developer Forum | Roblox",
+      "url": "https://devforum.roblox.com/t/how-would-i-stop-player-from-being-pushed-in-a-25d-environment/2599452",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

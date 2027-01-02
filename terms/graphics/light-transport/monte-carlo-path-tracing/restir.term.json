@@ -1,0 +1,38 @@
+{
+  "term": "ReSTIR",
+  "aka": ["Reservoir-based spatiotemporal importance resampling"],
+  "meaning": "Each pixel borrows good light finds from its neighbors and from the frame before, so one or two test lines per pixel look like hundreds.",
+  "definition": "Reservoir-based resampling that reuses light samples across neighboring pixels and previous frames.",
+  "phrases": [
+    "neighboring pixels should share which light paths turned out useful",
+    "clean picture with thousands of lights from only a few rays per pixel",
+    "what makes the fully ray-traced mode of Cyberpunk 2077 possible",
+    "i can afford one ray per pixel and it is pure speckle, can neighbors and old frames help",
+    "nvidia trick in portal with rtx where pixels pass good light finds around",
+    "nearly clean picture while i walk, with only one test line for each dot",
+    "share light picks neighbors previous frame",
+    "mushroom hunters telling each other where the good spots were, today and yesterday"
+  ],
+  "examples": [
+    {
+      "work": "Cyberpunk 2077",
+      "kind": "game",
+      "year": 2020,
+      "how": "Its path-traced mode, added later, relies on it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ReSTIR",
+      "url": "https://en.wikipedia.org/wiki/ReSTIR",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Gentle Introduction to ReSTIR",
+      "url": "https://intro-to-restir.cwyman.org/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

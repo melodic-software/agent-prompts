@@ -1,0 +1,44 @@
+{
+  "term": "Motion compensation",
+  "aka": ["Motion-compensated prediction"],
+  "meaning": "To save data, a video builds the next picture by sliding patches of an earlier one to their new places, then storing only what still differs.",
+  "definition": "Inter prediction that shifts reference frame blocks by motion vectors, leaving a residual to code.",
+  "phrases": [
+    "How can a video reuse parts of the last picture that moved",
+    "Store a panning shot without saving every picture in full",
+    "Old shot's pixels get dragged along by the new shot in glitch videos",
+    "car drives across the screen, don't store it again, just shift it",
+    "the mpeg trick from dvds where chunks of the last picture get moved to new places",
+    "picture is pasted together from shifted pieces of the one before, plus small repairs",
+    "shift old patches, store leftover difference",
+    "like moving the paper cutouts a bit instead of drawing a new page"
+  ],
+  "examples": [
+    {
+      "work": "MPEG-1",
+      "kind": "standard",
+      "year": 1993,
+      "how": "Early disc video format that stores movement between pictures."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FFmpeg Codecs Documentation",
+      "url": "https://ffmpeg.org/ffmpeg-codecs.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Motion compensation",
+      "url": "https://en.wikipedia.org/wiki/Motion_compensation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Web video codec guide - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Video_codecs",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

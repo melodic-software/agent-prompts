@@ -1,0 +1,31 @@
+{
+  "term": "Symlink race",
+  "aka": [],
+  "meaning": "In the instant between a program checking a file and using it, someone swaps the file for a pointer to another one, so the program overwrites something protected.",
+  "definition": "Race condition in which an attacker swaps in a symbolic link between a file check and its use.",
+  "phrases": [
+    "program writing to /tmp was tricked into overwriting a system file",
+    "write temporary files safely when other users share the computer",
+    "file was fine when checked but pointed elsewhere a moment later",
+    "a root script writes to a fixed name in /tmp and a user put a link there",
+    "the docker cp hole from 2019 where a swapped link reached files on the host",
+    "i keep exchanging the file for a shortcut until the program falls for it",
+    "file replaced by link after check",
+    "he checks the parcel label, i switch the label, and he delivers it to the palace"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CWE - CWE-362: Concurrent Execution using Shared Resource with Improper Synchronization (5.1)",
+      "url": "https://cwe.mitre.org/data/definitions/362.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Symlink race",
+      "url": "https://en.wikipedia.org/wiki/Symlink_race",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

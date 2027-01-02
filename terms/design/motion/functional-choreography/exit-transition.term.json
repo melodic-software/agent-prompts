@@ -1,0 +1,31 @@
+{
+  "term": "Exit transition",
+  "aka": ["Exit animation"],
+  "meaning": "The way something leaves the screen: it fades, shrinks or slides away instead of vanishing from one moment to the next.",
+  "definition": "Transition that plays when an element or view leaves the screen.",
+  "phrases": [
+    "closed message vanishes too suddenly",
+    "let a deleted list row fade before it is removed",
+    "text on a slide that flies off when I click",
+    "things on my site just blink out when people close them, looks cheap",
+    "little puff of smoke when i dragged an icon off the old mac dock",
+    "i press the x and the box gets see-through and slips off",
+    "soft goodbye for closed popup",
+    "how an actor walks off stage, but for windows in an app"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Android Developers: Animation modifiers and composables",
+      "url": "https://developer.android.com/develop/ui/compose/animation/composables-modifiers",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Motion: AnimatePresence",
+      "url": "https://motion.dev/docs/react-animate-presence",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

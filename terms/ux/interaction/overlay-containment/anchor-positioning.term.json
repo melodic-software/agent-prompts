@@ -1,0 +1,31 @@
+{
+  "term": "Anchor positioning",
+  "aka": ["CSS anchor positioning", "Anchored positioning"],
+  "meaning": "A small menu or hint stays attached to the button that opened it, and jumps to the other side when there is no room at the screen edge.",
+  "definition": "CSS positioning of a box relative to an anchor element, with fallback positions on overflow.",
+  "phrases": [
+    "My dropdown gets cut off at the bottom of the screen",
+    "I want a hint bubble to stay stuck to its button",
+    "The right-click menu opens upward when I am near the bottom",
+    "my tooltip floats in the corner instead of next to its icon",
+    "in slack the emoji picker opens right beside the button i clicked",
+    "i click the three dots and a small list pops up right there, above or below",
+    "popup sticks to its button",
+    "like a balloon tied to a chair, the little menu never leaves its button"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Anchor Positioning Module Level 1 (W3C)",
+      "url": "https://www.w3.org/TR/css-anchor-position-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS anchor positioning (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_anchor_positioning",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

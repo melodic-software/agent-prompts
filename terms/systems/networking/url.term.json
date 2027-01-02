@@ -1,0 +1,37 @@
+{
+  "term": "URL",
+  "aka": ["Uniform Resource Locator", "web address"],
+  "meaning": "The line of text at the top of a browser that says exactly which page or file to open and where it is.",
+  "definition": "URI that identifies a resource by its location and means of access.",
+  "phrases": [
+    "the text that starts with https at the top of the browser",
+    "what do I copy to send someone a link to a page",
+    "what the parts of a website link mean",
+    "i want to send my friend exactly the page i am looking at",
+    "what a qr code usually opens on your phone",
+    "the long line starting www with slashes and question marks up top",
+    "text address of a page",
+    "grandad calls it the dot com line you type in"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Deep Linking in the World Wide Web, W3C Technical Architecture Group",
+      "url": "https://www.w3.org/2001/tag/doc/deeplinking.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AWS Glossary - AWS Glossary",
+      "url": "https://docs.aws.amazon.com/glossary/latest/reference/glos-chap.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

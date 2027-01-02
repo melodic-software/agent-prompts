@@ -1,0 +1,37 @@
+{
+  "term": "Conversational turn-taking",
+  "aka": ["Turn-taking"],
+  "meaning": "Who speaks when: both sides sense when the other has finished and it is their go, without talking over each other or leaving awkward gaps.",
+  "definition": "Conversational organization that allocates who speaks when and signals transitions between speakers.",
+  "phrases": [
+    "the voice assistant talks over me whenever I pause to think",
+    "make a talking robot know when it should speak",
+    "awkward silences and overlaps on a video call with delay",
+    "the voice bot jumps in as soon as i take a breath",
+    "like walkie-talkies, where you say 'over' so the other one can speak",
+    "we both start at once, then both stop, then nobody says anything",
+    "when to speak, when to wait",
+    "ping pong with sentences, how does the robot know the ball is on its side"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Timing in turn-taking and its implications for processing models of language (Frontiers in Psychology)",
+      "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2015.00509/full",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Intelligent Notification Systems: A Survey of the State of the Art and Research Challenges",
+      "url": "https://arxiv.org/pdf/1711.10171",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Turn-taking",
+      "url": "https://en.wikipedia.org/wiki/Turn-taking",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

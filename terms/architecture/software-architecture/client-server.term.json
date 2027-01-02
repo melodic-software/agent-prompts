@@ -1,0 +1,49 @@
+{
+  "term": "Client-server",
+  "aka": ["client-server model", "client-server architecture"],
+  "meaning": "One central computer holds the shared things and answers requests, and everyone else connects to it to ask.",
+  "definition": "Architectural style in which clients send requests to servers that provide shared services or data.",
+  "phrases": [
+    "apps all talk to one central computer",
+    "should players connect to each other or to a middle machine",
+    "my phone asks and a computer somewhere answers",
+    "basic setup of front and back in networked software",
+    "one machine holds the data for many users",
+    "opposite of everyone connecting directly to everyone",
+    "how websites and browsers divide the work",
+    "central host design for my online game"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Guide to Integrating Forensic Techniques into Incident Response (NIST SP 800-86)",
+      "url": "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-86.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Photon Fusion 2 | Dedicated Servers — Client-Server",
+      "url": "https://doc.photonengine.com/fusion/v2/concepts-and-patterns/dedicated-server-overview",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deterministic and Synchronous Computation Between Client and Server in Mobile Games",
+      "url": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/783d7d7c-8168-451b-a7e9-8de5a67db5a4/content",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cheating in Multiplayer Online Games: A Perspective",
+      "url": "https://www.intechopen.com/chapters/1256803",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Peer-to-peer",
+      "url": "https://en.wikipedia.org/wiki/Peer-to-peer",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

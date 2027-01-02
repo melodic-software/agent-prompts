@@ -1,0 +1,61 @@
+{
+  "term": "Server (networking)",
+  "aka": ["server"],
+  "meaning": "A computer or program that waits for requests from other computers and sends back what they ask for.",
+  "definition": "Program or machine that provides services or data to clients on request.",
+  "phrases": [
+    "computer that sends web pages to everyone who asks",
+    "one central machine that many phones and laptops get their data from",
+    "what is down when a website will not load for anybody",
+    "i want a machine at home that hands files to all our devices",
+    "what minecraft friends connect to so they can play together",
+    "it sits in a rack, listens all day and answers whoever asks",
+    "machine that answers client requests",
+    "the kitchen computer that cooks what other computers order"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Voice Extensible Markup Language (VoiceXML) Version 2.0",
+      "url": "https://www.w3.org/TR/voicexml20/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Architecture overview (Model Context Protocol)",
+      "url": "https://modelcontextprotocol.io/docs/learn/architecture",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Networking Overview for Unreal Engine | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/networking-overview-for-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "2nd USENIX Conference on File and Storage Technologies",
+      "url": "https://www.usenix.org/legacy/event/fast03/tech/full_papers/kallahalla/kallahalla_html/index.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reading 25: Networking",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/25-networking/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Google SRE - SRE best practices for production environment",
+      "url": "https://sre.google/sre-book/production-environment/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

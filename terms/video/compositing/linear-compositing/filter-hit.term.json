@@ -1,0 +1,25 @@
+{
+  "term": "Filter hit",
+  "aka": [],
+  "meaning": "Each separate move, turn or resize makes the computer recalculate all pixels once more, and every such recalculation costs a little sharpness.",
+  "definition": "Single resampling of an image by a transform or warp, which slightly softens detail.",
+  "phrases": [
+    "picture gets a bit softer every time I move or resize it",
+    "how to rotate and scale a layer several times without losing detail",
+    "one extra step between two moves made my shot blurry",
+    "moved it, then rotated it, then scaled it, and now the logo is mushy",
+    "photocopy of a photocopy, my layer loses crispness with every step",
+    "shifted the picture by half a pixel and it already got soft",
+    "each transform makes picture softer",
+    "a story whispered from ear to ear loses a detail each time, same with my pixels"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Transforming Using Metadata",
+      "url": "https://learn.foundry.com/nuke/17.1/content/comp_environment/3d_compositing/sphericaltransform/st_metadata.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

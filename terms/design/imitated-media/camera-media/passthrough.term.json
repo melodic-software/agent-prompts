@@ -1,0 +1,44 @@
+{
+  "term": "Passthrough",
+  "aka": ["video passthrough", "camera passthrough"],
+  "meaning": "With the headset on, I can still see my own room live through its outside cameras, and digital things can appear in it.",
+  "definition": "Live headset camera view of the real surroundings, shown on its displays, optionally with virtual content.",
+  "phrases": [
+    "see my room without taking off the VR headset",
+    "game monsters appear in my real living room through the headset",
+    "grainy view of my surroundings when I double-tap the headset",
+    "doorbell rang, can i look outside the goggles without pulling them off",
+    "quest 3 color view of my kitchen while the game is paused",
+    "my own feet appear in the headset, slightly warped and noisy",
+    "outside cameras, room visible inside goggles",
+    "submarine periscope, but for somebody shut inside vr glasses"
+  ],
+  "examples": [
+    {
+      "work": "Apple Vision Pro",
+      "kind": "device",
+      "year": null,
+      "how": "Shows the wearer's room through cameras, with app windows floating in it."
+    },
+    {
+      "work": "Meta Quest 3",
+      "kind": "device",
+      "year": null,
+      "how": "Shows the surroundings in color through its outer cameras."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Passthrough API Overview",
+      "url": "https://developers.meta.com/horizon/documentation/unity/unity-passthrough/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Meta Quest 3",
+      "url": "https://en.wikipedia.org/wiki/Meta_Quest_3",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

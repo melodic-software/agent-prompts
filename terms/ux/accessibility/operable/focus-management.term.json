@@ -1,0 +1,67 @@
+{
+  "term": "Focus management",
+  "aka": ["Managing focus"],
+  "meaning": "The software deliberately decides where the keyboard goes next when something changes, such as when a window opens, an item disappears or a new page loads.",
+  "definition": "Programmatic control of where keyboard focus moves as an interface changes, preserving the user's place.",
+  "phrases": [
+    "after deleting a row the keyboard jumps to the top",
+    "move the cursor to the first mistake after a failed form",
+    "new page loads in the app but the screen reader stays silent",
+    "the dialog opens, but blind users are still typing into the page behind it",
+    "in react apps the page changes but the keyboard stays on a dead link",
+    "i press \"add row\" and the cursor already sits in the new empty box",
+    "move keyboard position after page change",
+    "the spotlight must move on when an actor leaves, same for the keyboard cursor"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Developing a Keyboard Interface (W3C ARIA Authoring Practices Guide)",
+      "url": "https://www.w3.org/WAI/ARIA/apg/practices/keyboard-interface/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Focus management - VA.gov Design System",
+      "url": "https://design.va.gov/accessibility/focus-management",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Focus management",
+      "url": "https://primer.style/accessibility/focus-management/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Managing Focus of Page Elements",
+      "url": "https://www.telerik.com/design-system/docs/foundation/guides/accessibility/manage-focus/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Building Accessible Navigation for Web Applications",
+      "url": "https://trailhead.salesforce.com/content/learn/modules/coding-for-web-accessibility/understand-accessible-navigation",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Focus Management",
+      "url": "https://accessibility.arizona.edu/web-apps/focus-management",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Keyboard Navigation and Focus Management",
+      "url": "https://uit.stanford.edu/accessibility/techniques/websites/website-navigation/website-focus",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Focus Management",
+      "url": "https://accessibilityuniversity.dhs.state.mn.us/FocusManageP2",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

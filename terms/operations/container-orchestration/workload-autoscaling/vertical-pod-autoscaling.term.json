@@ -1,0 +1,31 @@
+{
+  "term": "Vertical pod autoscaling",
+  "aka": ["VPA", "vertical pod autoscaler"],
+  "meaning": "The system watches how much memory and processor time a program really uses and makes its share bigger or smaller, instead of adding more copies.",
+  "definition": "Autoscaling that adjusts pods' CPU and memory requests to observed usage.",
+  "phrases": [
+    "Nobody knows how much memory to reserve, so please measure and adjust it",
+    "Give the same program more power instead of starting more copies",
+    "We reserve four times more memory than our programs ever use",
+    "i guessed 4 gb for this pod, it needs 600 mb, can something set that for me",
+    "kubernetes recommender that prints target, lower bound and upper bound for a pod",
+    "my pod came back by itself with a higher memory number than i had written",
+    "automatic rightsizing of pod requests",
+    "kid grows, so buy larger shoes, not a second kid"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Vertical Pod autoscaling | Google Kubernetes Engine (GKE) | Google Cloud Documentation",
+      "url": "https://cloud.google.com/kubernetes-engine/docs/concepts/verticalpodautoscaler",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DevOps: The Complete Guide To Culture, Technology, And Tools | Octopus",
+      "url": "https://octopus.com/devops/devops-approach/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

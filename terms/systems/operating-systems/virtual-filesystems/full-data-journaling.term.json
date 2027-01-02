@@ -1,0 +1,31 @@
+{
+  "term": "Full data journaling",
+  "aka": ["Data journaling", "data=journal"],
+  "meaning": "Everything, both the contents of files and the notes about them, is first written to a safety log and then again to its final place, in case the power fails.",
+  "definition": "Journaling mode that writes both file data and metadata to the journal before their final location.",
+  "phrases": [
+    "protect file contents too, not only folder structure, after power loss",
+    "safest setting for a Linux disk when the power may fail",
+    "disk writes everything twice after I changed a mount option",
+    "after a power cut my document was all zeros, never again, even if saving gets slower",
+    "the slowest of the three ext4 modes, the one that logs really everything",
+    "i copy 1 gb to the disk and the drive says 2 gb were written",
+    "log file contents too, double writes",
+    "bookkeeper: my disk should write every entry in full twice, daybook first, then ledger"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "ext4 General Information, Linux kernel",
+      "url": "https://docs.kernel.org/admin-guide/ext4.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "L journaling filesystems pdf",
+      "url": "https://download.boulder.ibm.com/ibmdl/pub/software/dw/linux/l-journaling-filesystems/l-journaling-filesystems-pdf.pdf",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

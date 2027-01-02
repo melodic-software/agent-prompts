@@ -1,0 +1,38 @@
+{
+  "term": "TCP keepalive",
+  "aka": [],
+  "meaning": "On a quiet connection, the computer now and then sends a tiny empty message to check whether the other side is still there, and gives up if no answer comes.",
+  "definition": "TCP option that probes an idle connection to detect a dead peer.",
+  "phrases": [
+    "connection looks open but the other machine was unplugged hours ago",
+    "idle remote login gets cut off by the firewall after some minutes",
+    "check whether a silent connection is still alive without sending real data",
+    "database pool hands me connections that died overnight without telling anyone",
+    "putty loses my session after lunch until i tick a box under connection",
+    "nobody types, yet every two hours a tiny empty message goes out",
+    "detect dead peer idle socket",
+    "are you still there, asked into the silent phone now and then"
+  ],
+  "examples": [
+    {
+      "work": "RFC 1122",
+      "kind": "standard",
+      "year": 1989,
+      "how": "Allows the feature and requires it to be off by default."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Keepalive",
+      "url": "https://en.wikipedia.org/wiki/Keepalive",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "TCP Keepalive HOWTO",
+      "url": "https://tldp.org/HOWTO/TCP-Keepalive-HOWTO/overview.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

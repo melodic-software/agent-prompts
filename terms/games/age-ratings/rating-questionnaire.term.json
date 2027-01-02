@@ -1,0 +1,37 @@
+{
+  "term": "Rating questionnaire",
+  "aka": ["content questionnaire"],
+  "meaning": "The form where a developer declares violence, swearing, gambling and the like, so the age label can be decided.",
+  "definition": "Set of content questions a developer answers so that a ratings board can assign an age rating.",
+  "phrases": [
+    "The store makes me answer questions about blood and swearing",
+    "form to fill in to get an age label for my app",
+    "what do I declare about my game to be classified",
+    "I answered wrong and got an adult label, what is that form?",
+    "survey about gambling and violence before publishing",
+    "list of yes no questions that decides the age",
+    "submitting my game content for age review",
+    "beginner: age quiz for my own app"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Content rating requirements for apps, games, and the ads served on both - Play Console Help",
+      "url": "https://support.google.com/googleplay/android-developer/answer/9859655",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Create and publish games and places | Documentation - Roblox Creator Hub",
+      "url": "https://create.roblox.com/docs/production/publishing/publish-games-and-places",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Age ratings values and definitions - App information - Reference - App Store Connect - Help - Apple Developer",
+      "url": "https://developer.apple.com/help/app-store-connect/reference/app-information/age-ratings-values-and-definitions",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

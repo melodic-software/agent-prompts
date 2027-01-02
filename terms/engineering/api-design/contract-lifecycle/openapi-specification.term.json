@@ -1,0 +1,38 @@
+{
+  "term": "OpenAPI Specification",
+  "aka": ["OpenAPI", "OAS"],
+  "meaning": "The common standard for writing down in one file what a web service offers, so that any tool can build documentation pages and client code from it.",
+  "definition": "API description format for HTTP APIs, written in JSON or YAML.",
+  "phrases": [
+    "generate documentation and client code for our web service from one file",
+    "page where you can expand each web address and press try it out",
+    "which file format describes all addresses and answers of a web service",
+    "our docs are always outdated because someone types them by hand after each change",
+    "swagger petstore page with colored rows, which file feeds it",
+    "yaml file that goes paths, get, responses, 200",
+    "yaml description of rest service",
+    "is there a menu card for web services that every waiter robot can understand"
+  ],
+  "examples": [
+    {
+      "work": "FastAPI",
+      "kind": "software",
+      "year": null,
+      "how": "Generates an OpenAPI document and interactive documentation from Python code."
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenAPI Specification",
+      "url": "https://spec.openapis.org/oas/latest.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OpenAPI Specification",
+      "url": "https://en.wikipedia.org/wiki/OpenAPI_Specification",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "term": "API reference",
+  "aka": ["API reference documentation"],
+  "meaning": "The lookup pages that list every command a piece of software offers, what you send and what you get back.",
+  "definition": "Reference documentation listing an API's endpoints, functions, parameters, return values and errors.",
+  "phrases": [
+    "page listing every endpoint and its parameters",
+    "where do I find what arguments this function takes",
+    "write docs for all the calls in my service",
+    "the swagger style page with each request and response",
+    "dictionary of commands for programmers using our system",
+    "generate lookup documentation from code comments",
+    "not a tutorial, just every method and option",
+    "what error codes can this web service return"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Error codes (Stripe documentation)",
+      "url": "https://docs.stripe.com/error-codes",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Concepts, OpenFGA",
+      "url": "https://openfga.dev/docs/concepts",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Writing custom CloudScript - PlayFab | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/xbox/playfab/live-service-management/service-gateway/automation/cloudscript/writing-custom-cloudscript",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Versioned Docs",
+      "url": "https://posit-dev.github.io/great-docs/user-guide/multi-version-docs.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "PagerDuty Documentation",
+      "url": "https://docs.pagerduty.com/llms-full.txt",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

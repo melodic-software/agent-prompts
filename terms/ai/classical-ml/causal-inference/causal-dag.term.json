@@ -1,0 +1,38 @@
+{
+  "term": "Causal DAG",
+  "aka": ["Causal diagram", "Directed acyclic graph"],
+  "meaning": "I want to draw my assumptions about what influences what as boxes and one-way arrows without loops, to see which factors I must account for.",
+  "definition": "Directed acyclic graph whose nodes are variables and whose arrows encode assumed causal effects.",
+  "phrases": [
+    "drawing with one-way arrows showing what influences what",
+    "which variables should I control for, and which should I leave alone",
+    "arrow picture of smoking, tar and cancer from a book on cause and effect",
+    "my colleagues and i argue about what affects what, can we put it on paper",
+    "epidemiology class where age points to exercise and also to heart disease",
+    "i draw circles for diet, weight and illness and connect them, never in a ring",
+    "cause effect arrows, no loops",
+    "like a family tree, but for what makes what happen"
+  ],
+  "examples": [
+    {
+      "work": "The Book of Why",
+      "kind": "book",
+      "year": 2018,
+      "how": "Judea Pearl explains cause and effect with arrow diagrams throughout."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Same Scrutiny, More Time: Eye Tracking Insights into Reviewing LLM-Labelled Code",
+      "url": "https://arxiv.org/pdf/2606.26505",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Causal model",
+      "url": "https://en.wikipedia.org/wiki/Causal_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Rule of least power",
+  "aka": ["principle of least power"],
+  "meaning": "Pick the simplest, most limited language that can do the job, because what is written in it is easier to read, check and reuse.",
+  "definition": "W3C design principle: choose the least powerful language suitable for a given purpose.",
+  "phrases": [
+    "should this be a plain settings file or a real program",
+    "give level designers simple triggers and not a full programming language",
+    "why is web page layout written in something that is not programming",
+    "our settings file turned into a program with loops and nobody can check it anymore",
+    "tim berners-lee's advice to choose the weaker language for the web",
+    "i wanted python for it, the teacher said a simple table of values is enough",
+    "weakest language that still works",
+    "do not take a chainsaw to butter your bread, but for picking a programming language"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Rule of Least Power",
+      "url": "https://www.w3.org/2001/tag/doc/leastPower.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rule of least power",
+      "url": "https://en.wikipedia.org/wiki/Rule_of_least_power",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

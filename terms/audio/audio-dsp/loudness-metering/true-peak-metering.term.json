@@ -1,0 +1,31 @@
+{
+  "term": "true-peak metering",
+  "aka": [],
+  "meaning": "A level display that also catches the highest points hidden between the stored numbers, so you can see whether music will distort on playback.",
+  "definition": "Peak metering that estimates inter-sample peaks of the reconstructed waveform by oversampling.",
+  "phrases": [
+    "my level display shows no overload but the converted file distorts",
+    "tool to check my master against the minus one limit of streaming services",
+    "which display shows peaks that normal ones miss",
+    "i need a display that tells me beforehand whether my master will crunch as an mp3",
+    "nugen's mastercheck warns of overshoots my program never shows, what kind of display is that",
+    "i switch the level display to its other mode and suddenly it turns red",
+    "level display catching hidden overshoots",
+    "a speed camera that also catches you between two posts, but for loud spots"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Do songs that peak above -1 dBTP distort on streaming?",
+      "url": "https://izotope.com/community/blog/do-songs-above-1-dbtp-distort",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Why True Peak Matters in Digital Audio & Mastering",
+      "url": "https://www.masteringbox.com/learn/true-peak",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

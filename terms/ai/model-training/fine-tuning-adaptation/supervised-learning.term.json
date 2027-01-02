@@ -1,0 +1,31 @@
+{
+  "term": "Supervised learning",
+  "aka": [],
+  "meaning": "Teaching a computer with examples that each come with the right answer, so that it can work out the answer for new cases.",
+  "definition": "Machine learning from labeled examples pairing inputs with known outputs.",
+  "phrases": [
+    "teach a computer with photos already marked cat or dog",
+    "I have past cases with known outcomes and want to predict new ones",
+    "training a program from questions paired with correct answers",
+    "i have thousands of old invoices sorted by hand, can a computer learn to sort new ones",
+    "clicking the traffic lights in recaptcha gives a machine solutions to learn from",
+    "i show a picture and say that is a tree, next picture, that is a car",
+    "learning from examples with solutions",
+    "flash cards with the solution on the back, for a computer"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary - Hugging Face Transformers",
+      "url": "https://huggingface.co/docs/transformers/glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Supervised learning",
+      "url": "https://en.wikipedia.org/wiki/Supervised_learning",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

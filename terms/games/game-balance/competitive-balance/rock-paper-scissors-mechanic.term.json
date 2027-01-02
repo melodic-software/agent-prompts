@@ -1,0 +1,44 @@
+{
+  "term": "Rock-paper-scissors mechanic",
+  "aka": ["Intransitive mechanic", "intransitive relationship", "rock-paper-scissors", "RPS"],
+  "meaning": "A rule where A beats B, B beats C, and C beats A, so that there is no strongest choice, only the right answer to another.",
+  "definition": "Cyclic counter relationship among options, so no dominant strategy exists.",
+  "phrases": [
+    "three weapons that each beat one and lose to another",
+    "I want choices that go in a circle with no best one",
+    "water beats fire, fire beats grass, grass beats water in Pokémon",
+    "need a simple duel where you win only by guessing what the other one picks",
+    "fire emblem, swords beat axes, axes beat lances, lances beat swords",
+    "i block his punch, he throws me when i block, i punch him when he grabs",
+    "three choices beating each other",
+    "the hand game with fist and flat palm, but as a rule for fights"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Critical-Gaming Network - Critical-Glossary",
+      "url": "https://critical-gaming.squarespace.com/critical-glossary/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Level 9: Intransitive Mechanics (Game Balance Concepts)",
+      "url": "https://gamebalanceconcepts.wordpress.com/2010/09/01/level-9-intransitive-mechanics/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rock, Paper, Scissors Design in Strategy Games",
+      "url": "https://www.gamedeveloper.com/design/rock-paper-scissors-design-in-strategy-games",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "how strategy games apply the rock paper scissors mechanic",
+      "url": "https://80.lv/articles/how-strategy-games-apply-the-rock-paper-scissors-mechanic/?amp=1",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

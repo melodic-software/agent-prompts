@@ -1,0 +1,31 @@
+{
+  "term": "Conway's law",
+  "aka": [],
+  "meaning": "A product ends up divided just like the company that made it: where two teams barely talk, their parts fit together badly.",
+  "definition": "Observation that system designs mirror the communication structures of the organizations that produce them.",
+  "phrases": [
+    "our website is laid out like our company's departments",
+    "why does our software look like our org chart",
+    "four teams built a compiler and it got four stages",
+    "billing and support do not talk, and you notice it right in the product",
+    "cartoon of microsoft departments pointing guns at each other, and the software looks just like it",
+    "i can tell from the menus which department made which page",
+    "team structure shows in the software",
+    "a choir that never rehearses together sounds like four choirs, same with programmers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Conway's law",
+      "url": "https://en.wikipedia.org/wiki/Conway's_law",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Conway's Law - Martin Fowler",
+      "url": "https://martinfowler.com/bliki/ConwaysLaw.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

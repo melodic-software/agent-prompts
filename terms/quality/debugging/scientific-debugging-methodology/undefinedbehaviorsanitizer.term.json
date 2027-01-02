@@ -1,0 +1,31 @@
+{
+  "term": "UndefinedBehaviorSanitizer",
+  "aka": ["UBSan"],
+  "meaning": "A checker that reports, during a test run, C or C++ operations whose result the language does not define, such as a number growing too large.",
+  "definition": "Compile-time instrumentation detector of undefined behavior in C and C++ programs at runtime.",
+  "phrases": [
+    "C program works in debug mode but breaks when optimized",
+    "get a warning when a signed number overflows in my C++ code",
+    "compiler removed my safety check, which illegal operation allowed that",
+    "my c++ runs with one compiler and goes mad with another, what rule did i break",
+    "test run prints runtime error: signed integer overflow",
+    "i shifted a number by 40 bits and the run printed a warning with the line",
+    "detect illegal c operations at runtime",
+    "referee who whistles when my c code does something the rulebook says nothing about"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "UndefinedBehaviorSanitizer, Clang documentation",
+      "url": "https://clang.llvm.org/docs/UndefinedBehaviorSanitizer.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fuzzing",
+      "url": "https://en.wikipedia.org/wiki/Fuzzing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

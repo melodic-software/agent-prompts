@@ -1,0 +1,31 @@
+{
+  "term": "Polar coordinates",
+  "aka": [],
+  "meaning": "Positions on a picture are given by angle and distance from the center instead of left-right and up-down, so a straight pattern becomes rings, rays or swirls.",
+  "definition": "Coordinates giving position as radius and angle from a center, used to wrap textures radially.",
+  "phrases": [
+    "bend a straight texture into a circle",
+    "make a pattern flow outward from the middle like a portal",
+    "spinning magic circle on the floor in a fantasy game",
+    "i have a straight stripe pattern and need it as a round ring",
+    "photoshop filter that turns a panorama into a tiny planet",
+    "i scroll the image sideways and the circle spins, i scroll it down and it grows",
+    "wrap straight picture into ring",
+    "a radar man says 30 degrees, 5 miles, not two left and three up"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Polar Coordinates node - Unity Shader Graph",
+      "url": "https://docs.unity3d.com/Packages/com.unity.shadergraph@17.0/manual/Polar-Coordinates-Node.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Polar coordinate system",
+      "url": "https://en.wikipedia.org/wiki/Polar_coordinate_system",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

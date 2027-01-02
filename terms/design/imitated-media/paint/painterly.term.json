@@ -1,0 +1,44 @@
+{
+  "term": "Painterly",
+  "aka": ["painterly style"],
+  "meaning": "It looks made with a brush: visible strokes and patches of tone, soft edges that melt together, instead of crisp drawn contours.",
+  "definition": "Quality of forming images from visible brushwork and tonal masses rather than precise contour.",
+  "phrases": [
+    "game that looks like a moving oil painting",
+    "make my 3D scene look as if made with brush strokes",
+    "animated film where every frame looks painted in oils",
+    "my digital pictures look too clean and hard, i want them to look brushed",
+    "arcane, the league of legends series, where faces look daubed on by hand",
+    "up close it's only smears, from far away it's a face",
+    "visible brush strokes soft edges look",
+    "i ice cakes, and this picture looks like it was spread with a knife"
+  ],
+  "examples": [
+    {
+      "work": "Arcane",
+      "kind": "series",
+      "year": 2021,
+      "how": "Animated 3D characters carry painted-looking surfaces and brushwork."
+    },
+    {
+      "work": "Disco Elysium",
+      "kind": "game",
+      "year": 2019,
+      "how": "Portraits and city scenes resemble loose oil paintings."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mitchell team fortress",
+      "url": "https://www.cs.princeton.edu/courses/archive/fall07/cos597B/papers/mitchell-team-fortress.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Painterly",
+      "url": "https://en.wikipedia.org/wiki/Painterly",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

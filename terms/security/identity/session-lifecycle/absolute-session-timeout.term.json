@@ -1,0 +1,31 @@
+{
+  "term": "Absolute session timeout",
+  "aka": ["Absolute timeout"],
+  "meaning": "However busy I am on the site, it signs me out after a fixed number of hours since I logged in.",
+  "definition": "Session timeout capping total session lifetime since authentication, regardless of activity.",
+  "phrases": [
+    "website logs me out after eight hours even while I am working",
+    "force everyone to log in again once a day, active or not",
+    "work portal threw me out in the middle of typing a form",
+    "bank wants everybody kicked out after twelve hours, no matter what they are doing",
+    "amazon's cloud console, which ends my login after twelve hours in the middle of work",
+    "i was clicking the whole time and it still asked for my password at five o'clock",
+    "logged out though still active",
+    "like a day pass at the pool, it ends at closing even if you're still swimming"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Session Management Cheat Sheet, OWASP",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PagerDuty Documentation",
+      "url": "https://docs.pagerduty.com/llms-full.txt",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

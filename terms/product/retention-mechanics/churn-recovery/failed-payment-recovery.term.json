@@ -1,0 +1,31 @@
+{
+  "term": "Failed payment recovery",
+  "aka": ["payment recovery", "revenue recovery"],
+  "meaning": "When a customer's card is declined, the company tries again and asks for new card details, so that the money still arrives and the service continues.",
+  "definition": "Measures that rescue declined recurring payments, including payment retries, card updates and dunning.",
+  "phrases": [
+    "customer card was declined, how do we still get the money",
+    "save subscriptions that end only because a card expired",
+    "streaming app asks me to update my expired card",
+    "every month good customers drop out because their bank said no, win them back",
+    "stripe shows how much money it won back from declined cards",
+    "banner says update your card to stay a member, i type it in, all fine",
+    "rescue subscription after declined card",
+    "canteen lady lets me bring the lunch money tomorrow instead of sending me away hungry"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Revenue recovery",
+      "url": "https://docs.stripe.com/billing/revenue-recovery",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Retain subscribers with retention offers | Play Billing | Android Developers",
+      "url": "https://developer.android.com/google/play/billing/retention-offers",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Digital twin",
+  "aka": [],
+  "meaning": "A computer copy of a real machine, building or city that is constantly updated with measurements from it, so you can safely test changes first.",
+  "definition": "Virtual replica of a physical entity, kept synchronized by data for monitoring, simulation and prediction.",
+  "phrases": [
+    "live virtual copy of our factory that follows the real one",
+    "try a risky change on a copy before touching the real machine",
+    "city planners testing wind and traffic on a live 3D copy",
+    "see our wind turbine on a screen exactly as it is running right now",
+    "formula 1 teams run the same car on a computer during the race, fed by sensors",
+    "the 3d building on the screen shows every lamp that is on in our office",
+    "sensor fed virtual model real building",
+    "a voodoo doll for machines, whatever happens to the real one shows on the doll"
+  ],
+  "examples": [
+    {
+      "work": "NVIDIA Omniverse",
+      "kind": "software",
+      "year": null,
+      "how": "Companies use it to build virtual copies of factories."
+    }
+  ],
+  "sources": [
+    {
+      "title": "What Is the Fourth Industrial Revolution (4IR)?",
+      "url": "https://unity.com/glossary/fourth-industrial-revolution",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Digital twin",
+      "url": "https://en.wikipedia.org/wiki/Digital_twin",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

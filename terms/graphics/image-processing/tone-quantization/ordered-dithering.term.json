@@ -1,0 +1,31 @@
+{
+  "term": "Ordered dithering",
+  "aka": ["Ordered dither"],
+  "meaning": "Fake missing shades with a regular, crosshatch-like grid of dots that repeats across the picture, as on old computers and retro-looking games.",
+  "definition": "Dithering that compares each pixel with a tiled threshold matrix.",
+  "phrases": [
+    "regular checkered dot pattern in the shading of old computer pictures",
+    "fake more colors with a repeating grid that does not flicker",
+    "retro black and white game where gray is made of neat dot patterns",
+    "my e-paper display only knows black and white, i need gray without crawling specks",
+    "first playstation games had a fine checked mesh in the shadows",
+    "shading made of tiny plus signs and squares that line up like graph paper",
+    "repeating threshold matrix shading",
+    "two thread colors in even rows look like a third one, also in pictures"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ordered dithering",
+      "url": "https://en.wikipedia.org/wiki/Ordered_dithering",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "External memory",
+  "aka": [],
+  "meaning": "The assistant can only hold so much in its head at once, so it keeps notes in files or a database outside the conversation and rereads them when needed.",
+  "definition": "Persistent store outside the context window, such as files or databases, accessed through tool calls.",
+  "phrases": [
+    "AI forgets details in big jobs because everything has to fit in the chat",
+    "let the assistant store facts in files and look them up later",
+    "coding assistant keeps a progress file on disk and rereads it",
+    "the job is bigger than the ai can hold, where can its notes go",
+    "like the man in memento with tattoos and polaroids, my ai needs written reminders",
+    "it opens its own notebook file first and knows again where we were",
+    "ai notebook outside the chat",
+    "grandpa writes slips because his head is full, the computer should do that too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "How we built our multi-agent research system (Anthropic)",
+      "url": "https://www.anthropic.com/engineering/multi-agent-research-system",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LLM Powered Autonomous Agents (Lilian Weng)",
+      "url": "https://lilianweng.github.io/posts/2023-06-23-agent/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

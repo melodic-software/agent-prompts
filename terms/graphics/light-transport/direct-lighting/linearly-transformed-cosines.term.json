@@ -1,0 +1,31 @@
+{
+  "term": "Linearly transformed cosines",
+  "aka": ["LTC"],
+  "meaning": "A quick formula that lets a glowing rectangle, such as a screen or neon panel, light a shiny or rough surface correctly in real time, with a stretched, grain-free highlight.",
+  "definition": "Analytic real-time area light shading that transforms a clamped cosine to approximate the BRDF.",
+  "phrases": [
+    "highlight of a glowing panel stretches properly on a rough floor without grain",
+    "light my game scene with a rectangular screen without random samples",
+    "how web 3D scenes get believable light from a rectangular lamp",
+    "my glowing tv screen only makes a round dot on the floor instead of a long smear",
+    "panel and tube lamps in unity's high-end mode that gleam on floors without speckles",
+    "i tilt the bright rectangle and its shine on the table stretches along, smooth at once",
+    "fast rectangle lamp shine math",
+    "squash the rough shine into a simple dome, squash the panel the same way, then measure"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Neural Visibility Cache forReal-Time Light Sampling",
+      "url": "https://arxiv.org/html/2506.05930v2",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Real-Time Polygonal-Light Shading with Linearly Transformed Cosines",
+      "url": "https://eheitzresearch.wordpress.com/415-2/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

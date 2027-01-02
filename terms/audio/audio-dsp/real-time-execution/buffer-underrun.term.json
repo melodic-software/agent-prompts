@@ -1,0 +1,33 @@
+{
+  "term": "Buffer underrun",
+  "aka": ["buffer underflow"],
+  "meaning": "Sound suddenly clicks, crackles or drops out for a moment because the computer did not deliver the next piece in time, usually when it is overloaded.",
+  "definition": "Dropout caused when playback consumes audio data faster than the program refills the buffer.",
+  "phrases": [
+    "music crackles whenever my computer is busy",
+    "short gaps and pops in playback with too many plugins open",
+    "game sound stutters while a new level loads",
+    "during my live set the laptop popped each time i opened another effect",
+    "pops from the speakers when the cpu meter in fl studio hits the top",
+    "tick, tick, hole, then the song goes on as if nothing happened",
+    "sound dropouts overloaded computer",
+    "the music hiccups because the kitchen can't serve fast enough",
+    "underrun",
+    "buffer underflow"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Digital Audio Chapter Five: DACs",
+      "url": "https://cmtext.com/digital_audio/chapter5_dac.php",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Buffer underrun",
+      "url": "https://en.wikipedia.org/wiki/Buffer_underrun",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

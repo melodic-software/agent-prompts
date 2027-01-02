@@ -1,0 +1,44 @@
+{
+  "term": "Form drag",
+  "aka": [],
+  "meaning": "A blunt object such as a flat plate is held back by air or water because pressure is high in front and low in the churning wake behind.",
+  "definition": "Drag caused by flow separation, from the pressure difference between a body's front and wake.",
+  "phrases": [
+    "why does a flat plate get slowed more than a teardrop",
+    "make a boxy truck slow down more than a sleek car at speed",
+    "holding my hand flat out of the car window pushes it back",
+    "my flat nosed van reaches the same top speed as the sports car",
+    "cyclists tuck in behind a truck because of the hole it leaves in the air",
+    "i pull a plate through the bathtub, flat side hard, edgewise easy",
+    "blunt shape, suction behind it",
+    "swim coach says be a pencil, not a door"
+  ],
+  "examples": [
+    {
+      "work": "Golf ball",
+      "kind": "device",
+      "year": null,
+      "how": "Its dimples shrink the wake, so the ball flies farther."
+    }
+  ],
+  "sources": [
+    {
+      "title": "What is Drag? | Glenn Research Center | NASA",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/what-is-drag/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Form drag",
+      "url": "https://en.wikipedia.org/wiki/Form_drag",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Lift, Drag and Pitch in Aerodynamics?",
+      "url": "https://www.simscale.com/docs/simwiki/lift-drag-pitch/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

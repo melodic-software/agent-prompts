@@ -1,0 +1,38 @@
+{
+  "term": "Tech demo",
+  "aka": ["Technology demonstration", "Technical demo"],
+  "meaning": "A short showpiece made to impress people with what new graphics, hardware, or software can do, rather than to be a full game.",
+  "definition": "Short program or scene showcasing a technology's capabilities without being a complete game.",
+  "phrases": [
+    "stunning real-time scene shown at a console launch that never became a game",
+    "show what our new graphics engine can do in a few minutes",
+    "free Matrix city experience that showed off new console graphics",
+    "graphics card maker wants something breathtaking for its trade fair stand, no story needed",
+    "unreal engine 5 clip from 2020 with the woman climbing through a cave",
+    "raindrops, shiny floors, i can only look around and there's nothing to win",
+    "short showcase of new graphics hardware",
+    "motor shows have dream cars nobody can buy, graphics companies do that too"
+  ],
+  "examples": [
+    {
+      "work": "The Matrix Awakens",
+      "kind": "game",
+      "year": 2021,
+      "how": "A free city experience that presented Unreal Engine 5."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Final Design Report for Prince of Pride: A Social AI Game",
+      "url": "https://digital.wpi.edu/downloads/b5644t04m?locale=it",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Technology demonstration",
+      "url": "https://en.wikipedia.org/wiki/Technology_demonstration",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

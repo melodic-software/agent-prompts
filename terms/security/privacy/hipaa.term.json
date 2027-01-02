@@ -1,0 +1,49 @@
+{
+  "term": "HIPAA",
+  "aka": ["Health Insurance Portability and Accountability Act"],
+  "meaning": "The American law on keeping patients' medical information private and secure.",
+  "definition": "US federal law protecting health information held by covered entities and their business associates.",
+  "phrases": [
+    "my app stores patient records in the US",
+    "medical privacy rules for software",
+    "do I need a BAA with the cloud provider",
+    "doctor says they cannot share that, which law",
+    "make our health app legally safe for clinics",
+    "American law protecting medical information",
+    "compliance for handling hospital data",
+    "the health privacy one people misspell with two P's"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "De-Identification of Personal Information",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ir/2015/NIST.IR.8053.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Protecting Human Subject Identifiers",
+      "url": "https://guides.library.jhu.edu/protecting_identifiers/definitions",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Seny thesis",
+      "url": "https://www.cs.umd.edu/~jkatz/THESES/seny-thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Audit trail",
+      "url": "https://en.wikipedia.org/wiki/Audit_trail",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AI robots moving parts in a factory",
+      "url": "https://www.ibm.com/cloud/architecture/architectures/edge-computing/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Discounted cumulative gain",
+  "aka": ["DCG"],
+  "meaning": "Measuring a results list by adding up how useful each hit is, where a hit counts less the further down it stands, without adjusting for the best possible order.",
+  "definition": "Ranking metric summing the graded relevance of results, discounted logarithmically by position.",
+  "phrases": [
+    "useful results far down the list should earn fewer points",
+    "score for a results list with very good, good and bad hits",
+    "add up usefulness points with a penalty for lower positions",
+    "raters gave every hit points, now the lower ones should count less in the total",
+    "like a newspaper, a great story on page 30 is worth less than on page 1",
+    "i divide each rating by the log of its place and add everything up",
+    "sum of gains with position penalty",
+    "that score with letters for search lists, the version without the n in front"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Metrics and scoring",
+      "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Discounted cumulative gain",
+      "url": "https://en.wikipedia.org/wiki/Discounted_cumulative_gain",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Parallel redundancy",
+  "aka": ["parallel system"],
+  "meaning": "Several identical parts do the same job side by side, so the whole keeps working as long as at least one of them still works.",
+  "definition": "Redundant arrangement of components in which the system fails only if all of them fail.",
+  "phrases": [
+    "if one of the two breaks the other just carries on",
+    "how much safer is it to run two copies instead of one",
+    "plane can still fly when one engine quits",
+    "pump must keep going when a motor dies, so we put in a second one",
+    "space shuttle had several computers doing the same calculations at once",
+    "server has two power supplies, i pull one cable and nothing happens",
+    "duplicate parts running, one is enough",
+    "belt and suspenders, pants only fall if both give up"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Parallel or redundant model (NIST/SEMATECH e-Handbook)",
+      "url": "https://www.itl.nist.gov/div898/handbook/apr/section1/apr183.htm",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RBDs and Analytical System Reliability (ReliaSoft)",
+      "url": "https://help.reliasoft.com/reference/system_analysis/sa/rbds_and_analytical_system_reliability.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

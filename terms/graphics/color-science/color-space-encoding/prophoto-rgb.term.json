@@ -1,0 +1,37 @@
+{
+  "term": "ProPhoto RGB",
+  "aka": ["ROMM RGB"],
+  "meaning": "A huge color range for editing photos, made by Kodak, so large that some of its corner colors cannot exist; it needs finer number steps to avoid stripes.",
+  "definition": "Very wide RGB color space by Kodak for photo editing, with partly imaginary primaries.",
+  "phrases": [
+    "photo looks dull and washed out online after editing in a huge color range",
+    "keep every color my camera caught while editing for print",
+    "the very large color option when exporting from a raw photo editor",
+    "sent my edited photos to friends and the skin is gray-green on their phones",
+    "lightroom hands pictures to photoshop in some giant kodak range unless i change it",
+    "a warning tells me to use 16 bits with this export choice because it is so large",
+    "giant kodak range 16 bit editing",
+    "a crayon box so big that some crayons are invisible"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Color Module Level 4",
+      "url": "https://www.w3.org/TR/css-color-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ProPhoto RGB",
+      "url": "https://en.wikipedia.org/wiki/ProPhoto_RGB",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

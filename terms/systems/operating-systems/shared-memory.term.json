@@ -1,0 +1,31 @@
+{
+  "term": "Shared memory",
+  "aka": ["shm"],
+  "meaning": "Two separate programs reading and writing the same piece of memory to pass data very fast.",
+  "definition": "Memory region mapped into several processes so they exchange data without copying through the kernel.",
+  "phrases": [
+    "two programs need to exchange large data without copying",
+    "fastest way for processes on one machine to talk",
+    "python processes should see the same big array",
+    "Docker container crashes saying its common memory space is too small",
+    "one program writes, another reads the same RAM directly",
+    "send video frames between apps with no overhead",
+    "task manager shows memory counted by several programs",
+    "beginner: common memory spot both apps can use"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "shm_open(3) - Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man3/shm_open.3.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Anonymous shared objects",
+      "url": "https://qnx.com/developers/docs/8.0/com.qnx.doc.neutrino.prog/topic/shared_memory_anon.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

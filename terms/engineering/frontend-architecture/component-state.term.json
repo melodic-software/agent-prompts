@@ -1,0 +1,31 @@
+{
+  "term": "Component state",
+  "aka": ["Local state"],
+  "meaning": "What a single piece of the screen remembers for itself, such as whether its menu is open or what was typed.",
+  "definition": "Data owned by one user interface component that persists between renders and changes what it displays.",
+  "phrases": [
+    "a button needs to remember if it was clicked",
+    "each card should open and close on its own",
+    "my counter resets or does not update on screen",
+    "where to keep what the user typed in one box",
+    "useState in React, what kind of memory is that",
+    "information only this widget cares about",
+    "variable changes but the display stays the same",
+    "private memory for one part of the page"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "React: Component",
+      "url": "https://react.dev/reference/react/Component",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is React Native? Beginner's Guide for 2026",
+      "url": "https://adapty.io/glossary/react-native/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Temporal logic of actions",
+  "aka": ["TLA"],
+  "meaning": "A mathematical language that describes a system as one formula: how it starts, and how values before and after each step are related over time.",
+  "definition": "Lamport's linear temporal logic over actions, predicates relating the states before and after a step.",
+  "phrases": [
+    "describe a program as one formula about each step and time",
+    "logic where a marked variable means its value after the step",
+    "Lamport's math for how a concurrent system changes over time",
+    "i want start, steps and goals of my system in one single mathematical statement",
+    "formula from lamport's 1994 paper, init and box next with a small subscript",
+    "x with a little dash means x after the tick, without it means before",
+    "primed variables, step formula, lamport",
+    "diary rule that compares every page with the next page, forever"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Writings of Leslie Lamport",
+      "url": "https://lamport.azurewebsites.net/pubs/pubs.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Temporal logic of actions",
+      "url": "https://en.wikipedia.org/wiki/Temporal_logic_of_actions",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

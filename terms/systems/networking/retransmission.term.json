@@ -1,0 +1,37 @@
+{
+  "term": "Retransmission",
+  "aka": ["retransmit"],
+  "meaning": "When data does not arrive or is not confirmed, the sender sends it again.",
+  "definition": "Resending of data that was lost, damaged or not acknowledged in time.",
+  "phrases": [
+    "what happens when a packet gets lost on the way",
+    "my download stalls then catches up",
+    "Wireshark marks lines as sent again in black",
+    "how does reliable delivery recover missing data",
+    "sender waits for a reply then sends once more",
+    "high resend count on my network card",
+    "game over UDP needs important messages to arrive",
+    "packet resending thing"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 9002: QUIC Loss Detection and Congestion Control",
+      "url": "https://www.rfc-editor.org/rfc/rfc9002",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Transmission Control Protocol",
+      "url": "https://en.wikipedia.org/wiki/Transmission_Control_Protocol",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "NACK: negative acknowledgement meaning in WebRTC",
+      "url": "https://bloggeek.me/webrtcglossary/nack/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Unix philosophy",
+  "aka": [],
+  "meaning": "Build small programs that each have a single job, and let them pass plain text to one another, so people can combine them for tasks nobody planned.",
+  "definition": "Design tradition of small single-purpose programs composed through text streams.",
+  "phrases": [
+    "why do command line tools each do so little",
+    "should I add a feature or write another small tool",
+    "chain grep, sort and uniq to count words in a file",
+    "our tool can do everything now and nobody can combine it with anything else",
+    "doug mcilroy's advice from bell labs about little tools and pipes",
+    "i type ls, then that upright line, then another command, and they work together",
+    "small tools, text streams, pipes",
+    "lego bricks instead of a finished toy castle, but for commands on the computer"
+  ],
+  "examples": [
+    {
+      "work": "The Art of Unix Programming",
+      "kind": "book",
+      "year": 2003,
+      "how": "Eric Raymond turns the tradition into a set of rules."
+    },
+    {
+      "work": "The Unix Programming Environment",
+      "kind": "book",
+      "year": 1984,
+      "how": "Teaches how to combine small tools into bigger ones."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unix philosophy",
+      "url": "https://en.wikipedia.org/wiki/Unix_philosophy",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Command Line Interface Guidelines",
+      "url": "https://clig.dev/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

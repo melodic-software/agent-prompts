@@ -1,0 +1,37 @@
+{
+  "term": "Accessible name",
+  "aka": ["accessible label"],
+  "meaning": "The short text by which reading-aloud software calls a button, link or field, even when the screen shows only a picture.",
+  "definition": "Short label that identifies an interface element's purpose to assistive technology, derived from content or attributes.",
+  "phrases": [
+    "screen reader only says \"button\" and not what it does",
+    "I want my trash can icon to be announced as \"Delete\"",
+    "blind user hears \"link, link, link\" on a shopping site",
+    "blind people do not know that my magnifying glass picture means search",
+    "iphone voice control shows a word on every button, where is that from",
+    "on the shopping cart the voice just says \"graphic four five seven\"",
+    "spoken label for icon button",
+    "what is the button called if you can't see it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Accessible Name and Description Computation 1.2",
+      "url": "https://www.w3.org/TR/accname-1.2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "<button>: The Button element, MDN Web Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/button",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tooltips & Toggletips, Inclusive Components",
+      "url": "https://inclusive-components.design/tooltips-toggletips/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "term": "Reorder point",
+  "aka": ["reorder level"],
+  "meaning": "The amount left on the shelf at which you must buy or make more, so that it does not run out before the delivery.",
+  "definition": "Inventory level that triggers replenishment so stock lasts through the lead time.",
+  "phrases": [
+    "at what amount left should I order more",
+    "how do I make my factory craft more when supplies fall below a number",
+    "deliveries take three days and I always run out before they come",
+    "we always notice the flour is gone when it's already gone",
+    "that slip near the back of the checkbook telling you to get new checks",
+    "when i see the red line in the bin i have to call the supplier",
+    "minimum stock level buy again",
+    "when there are two diapers left, daddy has to go to the store"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Inventory System Problem Statement",
+      "url": "https://docs.oracle.com/cd/E36352_01/epm.1112/cb_oq_user/ch05s09s01.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Return to Index",
+      "url": "https://utw11041.utweb.utexas.edu/ORMM/computation/unit/sim_add/inventory.html",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Evaluating Production Planning and Control Systems in Different Environments: A Comparative Simulation Study",
+      "url": "https://arxiv.org/pdf/2405.02015",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Reorder point",
+      "url": "https://en.wikipedia.org/wiki/Reorder_point",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

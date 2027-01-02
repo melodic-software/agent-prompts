@@ -1,0 +1,37 @@
+{
+  "term": "CODEOWNERS file",
+  "aka": ["CODEOWNERS", "Code owners file", "OWNERS file"],
+  "meaning": "A text document in the project that lists which people or teams look after which folders, so the right ones are asked automatically to approve changes there.",
+  "definition": "Repository file mapping path patterns to code owners, whom the hosting service asks to review.",
+  "phrases": [
+    "automatically ask the right team when someone edits their folder",
+    "where do I write down who must approve changes to which folder",
+    "GitHub adds the same reviewer every time I edit this folder, why",
+    "database people never hear about it when somebody edits their tables, can that be automatic",
+    "text file in the .github folder that makes certain people approve certain paths",
+    "i write a folder path, then an @ and a team name, one per line",
+    "folder to approver list in repository",
+    "list by the doorbells saying who lives on which floor, but for project folders"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "About code owners, GitHub Docs",
+      "url": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Towards verifiable web-based code review systems",
+      "url": "https://par.nsf.gov/servlets/purl/10539256",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Software Engineering at Google: Large-Scale Changes",
+      "url": "https://abseil.io/resources/swe-book/html/ch22.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

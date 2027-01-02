@@ -1,0 +1,31 @@
+{
+  "term": "Core asset",
+  "aka": [],
+  "meaning": "A part that is deliberately designed, looked after and improved for use in a whole family of products, not for just one of them.",
+  "definition": "Reusable artifact, such as architecture, component or test, forming the base of a software product line.",
+  "phrases": [
+    "we keep rebuilding the same part for each of our products",
+    "who maintains the shared parts that all our editions are built from",
+    "carmaker builds many models' software from one common stock of parts",
+    "who pays for looking after the engine that all nine of our machines use",
+    "ubisoft looks after one engine and makes assassin's creed after assassin's creed with it",
+    "folder with the login and payment parts that every edition of our product takes from",
+    "maintained shared part, whole product family",
+    "like the bakery's sourdough starter, tended daily, every loaf comes from it, but for products"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Software product line",
+      "url": "https://en.wikipedia.org/wiki/Software_product_line",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Variability in Software Product Lines",
+      "url": "https://insights.sei.cmu.edu/library/variability-in-software-product-lines/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

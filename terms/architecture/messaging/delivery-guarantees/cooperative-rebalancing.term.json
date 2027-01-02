@@ -1,0 +1,31 @@
+{
+  "term": "Cooperative rebalancing",
+  "aka": ["Incremental cooperative rebalancing", "Cooperative rebalance"],
+  "meaning": "When readers of a shared stream come or go, only the few shares that must change hands are paused, while everyone else keeps working.",
+  "definition": "Incremental consumer group rebalancing in which consumers revoke only the partitions that move.",
+  "phrases": [
+    "adding one reader should not make all the others stop",
+    "hand over only the shares that really have to move",
+    "rolling update of stream readers without a full pause each time",
+    "all kafka readers stand still on every change, is there a gentler way",
+    "kafka 2.4 brought a way to hand over shares without stopping everyone",
+    "i add a reader and only one share pauses, the rest just runs on",
+    "partition handover without full stop",
+    "new colleague takes over two of my customers, the others do not even notice"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "KIP-429: Kafka Consumer Incremental Rebalance Protocol",
+      "url": "https://cwiki.apache.org/confluence/display/KAFKA/KIP-429%3A+Kafka+Consumer+Incremental+Rebalance+Protocol",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cooperative rebalancing in Kafka Streams, consumer and ksqlDB (Confluent)",
+      "url": "https://www.confluent.io/blog/cooperative-rebalancing-in-kafka-streams-consumer-ksqldb/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

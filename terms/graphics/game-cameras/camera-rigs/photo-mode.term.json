@@ -1,0 +1,45 @@
+{
+  "term": "Photo mode",
+  "aka": [],
+  "meaning": "You freeze the game, fly the view around your hero, add filters or a pose, and save a beautiful picture.",
+  "definition": "Game feature offering camera, lens, filter and pose controls for screenshots, usually with play paused.",
+  "phrases": [
+    "stop the action and take a pretty picture of my character",
+    "let players make nice screenshots with filters and poses",
+    "take pictures of Spider-Man in mid-swing above the city",
+    "the sunset in this game is gorgeous and the health bars ruin my shot",
+    "ghost of tsushima, halting a duel and adding falling leaves for a picture",
+    "i press pause, circle round him, make him smile and click",
+    "pause, pose, filters, save picture",
+    "i need a wallpaper of my hero without all the numbers around him"
+  ],
+  "examples": [
+    {
+      "work": "Marvel's Spider-Man",
+      "kind": "game",
+      "year": 2018,
+      "how": "Players freeze the action and add filters, frames and stickers."
+    },
+    {
+      "work": "Gran Turismo 4",
+      "kind": "game",
+      "year": 2004,
+      "how": "Players photograph their cars at chosen places."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Photo mode",
+      "url": "https://en.wikipedia.org/wiki/Photo_mode",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What basic photography tips can teach us about making better photo modes",
+      "url": "https://gamedeveloper.com/art/how-to-help-players-shoot-better-in-game-photos-for-no-cost",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

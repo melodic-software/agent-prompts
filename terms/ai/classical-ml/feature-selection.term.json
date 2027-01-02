@@ -1,0 +1,43 @@
+{
+  "term": "Feature selection",
+  "aka": ["variable selection"],
+  "meaning": "Deciding which columns of information to keep for a prediction and throwing out those that add nothing.",
+  "definition": "Selection of a subset of relevant features to use as inputs to a model.",
+  "phrases": [
+    "too many columns, which ones should my model keep",
+    "remove useless inputs before training",
+    "does eye color help to predict the price, or drop it",
+    "my model trains slowly with 500 columns and most seem pointless",
+    "lasso pushing some coefficients to zero so those inputs vanish",
+    "i untick columns one at a time and watch the score",
+    "pick which inputs to keep",
+    "like a chef dropping ingredients that change nothing, but for data"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Common pitfalls and recommended practices",
+      "url": "https://scikit-learn.org/stable/common_pitfalls.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Train Regression Models in Regression Learner App - MATLAB & Simulink",
+      "url": "https://ch.mathworks.com/help/stats/train-regression-models-in-regression-learner-app.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

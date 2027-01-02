@@ -1,0 +1,37 @@
+{
+  "term": "Unicode Bidirectional Algorithm",
+  "aka": ["UBA", "bidi algorithm", "UAX #9"],
+  "meaning": "The standard rules by which a computer decides the display order when Arabic or Hebrew, English words and numbers share one line.",
+  "definition": "Unicode algorithm (UAX #9) that determines the display order of bidirectional text.",
+  "phrases": [
+    "Hebrew sentence with an English brand name shows its parts in wrong order",
+    "how does the computer order Arabic and English words on one line",
+    "chat message in Arabic puts the question mark on the wrong side",
+    "i am building a text editor and need the exact rulebook for lines with both hebrew and english",
+    "arabic wikipedia has english names in the middle of sentences and still reads properly, by which rules",
+    "i mark a line with both writings and the highlight splits into two pieces",
+    "mixed arabic english line order rules",
+    "who has right of way when arabic and english words meet on the same road"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Unicode Bidirectional Algorithm basics (W3C)",
+      "url": "https://www.w3.org/International/articles/inline-bidi-markup/uba-basics",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "UAX #9: Unicode Bidirectional Algorithm",
+      "url": "https://www.unicode.org/reports/tr9/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bidirectional text",
+      "url": "https://en.wikipedia.org/wiki/Bidirectional_text",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

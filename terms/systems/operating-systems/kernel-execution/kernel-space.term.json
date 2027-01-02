@@ -1,0 +1,37 @@
+{
+  "term": "Kernel space",
+  "aka": [],
+  "meaning": "The protected area of memory where the core of the operating system and most device drivers run with full rights, and which ordinary programs cannot touch.",
+  "definition": "Privileged memory region where the kernel and its drivers run, inaccessible to user programs.",
+  "phrases": [
+    "why can a faulty driver crash everything but a faulty app cannot",
+    "want to know where the system's core runs, separate from my programs",
+    "game cheat protection runs deep in the system with full rights",
+    "i am writing a driver and printf does not work, what place am i in",
+    "crowdstrike crash of 2024: where did that file run to take down all of windows",
+    "i tried to read an address starting with ffff8 and my program was shut down",
+    "memory area for system core, drivers",
+    "what is behind the staff only door in the computer's memory"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "io_uring(7) Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man7/io_uring.7.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PEP 418",
+      "url": "https://peps.python.org/pep-0418/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "User space and kernel space",
+      "url": "https://en.wikipedia.org/wiki/User_space_and_kernel_space",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Post-training quantization",
+  "aka": ["PTQ"],
+  "meaning": "Shrinking a finished AI by rounding its learned numbers to fewer digits, without teaching it again.",
+  "definition": "Quantization of an already trained model without retraining, optionally using calibration data.",
+  "phrases": [
+    "make a finished AI smaller without training it again",
+    "round an AI's numbers so that it runs on my laptop",
+    "smaller downloads of the same AI, labeled with 4 or 8 bits",
+    "i have no training data and no cluster, only the final model and a small card",
+    "llama.cpp makes a q4 file from my downloaded model in a few minutes",
+    "i run one command, no learning happens, and the file is four times smaller",
+    "compress trained model afterwards, no retraining",
+    "like saving a photo as a smaller jpeg, nobody takes the picture again, but for a chatbot"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Hugging Face: Quantization concepts",
+      "url": "https://huggingface.co/docs/transformers/quantization/concept_guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers",
+      "url": "https://arxiv.org/abs/2210.17323",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

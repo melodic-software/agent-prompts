@@ -1,0 +1,31 @@
+{
+  "term": "Request changes",
+  "aka": ["changes requested"],
+  "meaning": "A reviewer's official answer saying not yet, fix these things first, before this can be accepted.",
+  "definition": "Review verdict asking the author to resolve concerns before the change may merge.",
+  "phrases": [
+    "The reviewer marked my submission red, what does that mean?",
+    "How do I reject code but let them fix it?",
+    "GitHub option besides approve and comment",
+    "My update cannot merge because someone wants fixes",
+    "Agent reviewer should hold back approval until problems are fixed",
+    "official not yet verdict on a code review",
+    "send it back to the author for corrections",
+    "status showing a reviewer wants edits first"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "About protected branches - GitHub Docs",
+      "url": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Towards verifiable web-based code review systems",
+      "url": "https://par.nsf.gov/servlets/purl/10539256",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

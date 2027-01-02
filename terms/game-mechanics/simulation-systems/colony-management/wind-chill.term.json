@@ -1,0 +1,32 @@
+{
+  "term": "Wind chill",
+  "aka": ["wind chill factor"],
+  "meaning": "Moving air makes a cold day feel much colder on bare skin than the thermometer says.",
+  "definition": "Perceived lowering of air temperature on exposed skin caused by wind.",
+  "phrases": [
+    "why does it feel like minus twenty when the thermometer says minus ten",
+    "my character freezes faster on an open ridge than behind a rock",
+    "weather report gives a second, lower feels-like number on gusty days",
+    "what do i wear for skiing when it is minus five but blowing hard",
+    "the long dark takes extra degrees off as soon as it blows",
+    "i step around the corner and the breeze bites my cheeks",
+    "feels colder because of breeze",
+    "blowing on soup cools it, does a storm do that to my nose too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Wind Chill Chart, National Weather Service",
+      "url": "https://www.weather.gov/safety/cold-wind-chill-chart",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wind chill",
+      "url": "https://en.wikipedia.org/wiki/Wind_chill",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

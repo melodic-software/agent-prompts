@@ -1,0 +1,43 @@
+{
+  "term": "Padding (CSS)",
+  "aka": ["padding"],
+  "meaning": "Breathing room inside a box or button, between its edge and the text or picture within it.",
+  "definition": "CSS box model area between an element’s content and its border.",
+  "phrases": [
+    "text is touching the edge of my box",
+    "add space inside a button around its label",
+    "difference between space inside and outside a box on a webpage",
+    "card content looks cramped against the border",
+    "make the clickable area bigger without bigger text",
+    "inner gap around content in a web page element",
+    "the background should extend a bit past the words",
+    "style rule for room between words and frame"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Overflow Module Level 3",
+      "url": "https://www.w3.org/TR/css-overflow-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS logical properties and values (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_logical_properties_and_values",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Why text expansion breaks your UI and how to fix it | SimpleLocalize",
+      "url": "https://simplelocalize.io/blog/posts/text-expansion-ui-localization/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "8-Point Grid (Spec)",
+      "url": "https://spec.fm/specifics/8-pt-grid",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

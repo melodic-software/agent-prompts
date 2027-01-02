@@ -1,0 +1,31 @@
+{
+  "term": "Sound occlusion",
+  "aka": ["occlusion", "audio occlusion", "acoustic occlusion"],
+  "meaning": "Music from the neighboring room comes through the closed wall dull and quiet: both the sound itself and its echo lose their bright part.",
+  "definition": "Muffling by an obstacle that blocks both direct and reflected paths, simulated with attenuation and low-pass filtering.",
+  "phrases": [
+    "enemies behind a wall sound as loud as if they stood next to me",
+    "make the music dull when it plays behind a closed wall",
+    "party next door, only the bass gets through",
+    "players hear everything in the closed room next door crystal clear and it gives away positions",
+    "hotel at night, the tv in the next room is just a dull mumble",
+    "i shut the door on the radio and get only a quiet boom boom",
+    "closed wall makes everything dull",
+    "somebody put a pillow over the whole room next to mine"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Steam Audio: Steam Audio Source",
+      "url": "https://valvesoftware.github.io/steam-audio/doc/unity/source.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Resonance Audio: Fundamental Concepts",
+      "url": "https://resonance-audio.github.io/resonance-audio/discover/concepts.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

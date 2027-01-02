@@ -1,0 +1,56 @@
+{
+  "term": "Informed consent",
+  "aka": [],
+  "meaning": "Before a study starts, people are told clearly what will happen, what is recorded and how it is used, and then freely agree to take part.",
+  "definition": "Voluntary agreement to take part, given with understanding of purpose, procedures, risks, data use and withdrawal.",
+  "phrases": [
+    "we recorded someone testing our app and they never knew it",
+    "form that explains the study and lets people say yes before we begin",
+    "what must I tell volunteers before filming an interview with them",
+    "can i simply start the video while someone tries our app, or must i ask first",
+    "the henrietta lacks story, nobody told her or asked, what should have been done",
+    "before we started i read a page, it said i can stop any time, and i signed",
+    "explain study, get voluntary agreement",
+    "tattoo artist: i tell them what will happen and they sign, do researchers do that too"
+  ],
+  "examples": [
+    {
+      "work": "The Immortal Life of Henrietta Lacks",
+      "kind": "book",
+      "year": 2010,
+      "how": "Tells of cells taken from a patient and used without her knowledge."
+    },
+    {
+      "work": "Belmont Report",
+      "kind": "standard",
+      "year": 1979,
+      "how": "Names it as an application of respect for persons."
+    },
+    {
+      "work": "Nuremberg Code",
+      "kind": "standard",
+      "year": 1947,
+      "how": "Its first point requires the voluntary consent of the human subject."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Making Content Usable for People with Cognitive and Learning Disabilities",
+      "url": "https://www.w3.org/TR/coga-usable/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Understanding How We Make Accessible Games: Perspectives from The Games Industry and Players with Disabilities",
+      "url": "https://etheses.whiterose.ac.uk/id/eprint/36768/1/Kulik_206052439_Thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Onboarding in Cooperative Multiplayer Games, Examined Through the Design of Vacunauts",
+      "url": "https://reposit.haw-hamburg.de/bitstream/20.500.12738/19699/3/MA_Onboarding_in_cooperative_multiplayer_games.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

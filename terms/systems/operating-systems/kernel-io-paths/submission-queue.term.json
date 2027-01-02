@@ -1,0 +1,44 @@
+{
+  "term": "Submission queue",
+  "aka": ["SQ", "Submission ring"],
+  "meaning": "A circular list in common memory where a program puts its read and write orders, and from which the system or the drive collects them, often many at once.",
+  "definition": "Ring in shared memory where a program posts I/O requests for the kernel or a device.",
+  "phrases": [
+    "hand the system many disk requests in one go instead of one by one",
+    "where does a program put its requests in io_uring",
+    "one list for orders, a second one for finished results",
+    "ssd can do hundreds of things at once, where do i line up its commands",
+    "nvme drives come with pairs of lists, what is the one for outgoing commands",
+    "i fill an entry, move the tail forward, and the drive picks it up",
+    "outgoing command ring for drive",
+    "order slips on a rail for the cook, but for reads and writes"
+  ],
+  "examples": [
+    {
+      "work": "NVM Express",
+      "kind": "standard",
+      "year": 2011,
+      "how": "Computers give solid-state drives their commands through such queues."
+    },
+    {
+      "work": "io_uring",
+      "kind": "software",
+      "year": null,
+      "how": "Linux interface in which programs place their requests in this ring."
+    }
+  ],
+  "sources": [
+    {
+      "title": "io_uring(7) Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man7/io_uring.7.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Io uring",
+      "url": "https://en.wikipedia.org/wiki/Io_uring",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

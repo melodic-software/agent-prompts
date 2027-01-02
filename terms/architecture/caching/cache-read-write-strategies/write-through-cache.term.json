@@ -1,0 +1,37 @@
+{
+  "term": "Write-through cache",
+  "aka": ["write-through", "write-through caching"],
+  "meaning": "Each change is saved in the quick copy and in the permanent storage in the same step, and only then reported as done, so both always agree.",
+  "definition": "Cache that writes to itself and the backing store synchronously before acknowledging.",
+  "phrases": [
+    "saved data and database disagree after every edit",
+    "update the fast copy and the database together in one step",
+    "settings must survive a crash right after I press save",
+    "i can't afford to lose a single order, but reading must still be quick",
+    "raid controller with a dead battery switches to a slower, safer way of saving",
+    "save button takes a bit longer, but after a power cut the new value is always there",
+    "write both places before saying done",
+    "shopkeeper notes each sale in the pocket notebook and the big ledger before giving the receipt"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Cache-Aside pattern - Azure Architecture Center",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Write-through cache",
+      "url": "https://en.wikipedia.org/wiki/Write-through_cache",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "cache from FOLDOC",
+      "url": "https://foldoc.org/cache",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

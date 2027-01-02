@@ -1,0 +1,31 @@
+{
+  "term": "Superellipse",
+  "aka": ["Lamé curve"],
+  "meaning": "A family of smooth closed curves between oval and rectangle: one number in the formula decides how far the sides swell toward the corners.",
+  "definition": "Closed curve generalizing the ellipse, whose exponent controls how pinched or rectangular it is.",
+  "phrases": [
+    "oval that bulges toward a rectangle, as if it was inflated",
+    "I want one formula that goes smoothly from oval to rectangle",
+    "restaurant table that is neither oval nor rectangular",
+    "i need the math for something between an ellipse and a box",
+    "piet hein's traffic circle at sergels torg in stockholm",
+    "i raise the exponent and the oval gets boxier and boxier",
+    "rounded curve equation with exponent n",
+    "homework with powers above two that draws the outline of an old tv set"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Borders and Box Decorations Module Level 4",
+      "url": "https://drafts.csswg.org/css-borders-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Superellipse",
+      "url": "https://en.wikipedia.org/wiki/Superellipse",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

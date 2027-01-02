@@ -1,0 +1,38 @@
+{
+  "term": "Optimizer statistics",
+  "aka": ["statistics"],
+  "meaning": "The stored summary of what the data looks like, such as how many rows and which values are common, that the system consults to guess the fastest way to answer.",
+  "definition": "Table, column and index metadata the cost-based optimizer uses for cardinality and cost estimates.",
+  "phrases": [
+    "database picks a slow route because its idea of the data is outdated",
+    "refresh what the database knows about how many rows and values there are",
+    "queries became slow right after we loaded millions of new rows",
+    "after the big import the planner still believes the table is empty",
+    "running analyze in postgres made everything quick again, what did it refresh",
+    "found something called pg_stats with most common values and fractions in it",
+    "planner row counts, common values, outdated",
+    "old city map in the taxi, driver picks bad roads until somebody brings a new one"
+  ],
+  "examples": [
+    {
+      "work": "PostgreSQL",
+      "kind": "software",
+      "year": null,
+      "how": "The ANALYZE command collects them for the query planner."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Oracle Database SQL Tuning Guide: Optimizer Statistics Concepts",
+      "url": "https://docs.oracle.com/en/database/oracle/oracle-database/19/tgsql/optimizer-statistics-concepts.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PostgreSQL documentation: Statistics Used by the Planner",
+      "url": "https://www.postgresql.org/docs/current/planner-stats.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "term": "Imputation",
+  "aka": [],
+  "meaning": "Filling the blank cells in a table with sensible guesses so that the analysis can still run.",
+  "definition": "Replacement of missing values in a dataset with estimated ones.",
+  "phrases": [
+    "My spreadsheet has holes, how do I fill them?",
+    "model crashes on empty values",
+    "replace blanks with the average or a guess",
+    "some survey answers are missing, can I estimate them?",
+    "sensor dropped readings, fill the gaps",
+    "should I delete rows with NaN or patch them",
+    "guess the unknown ages in my data",
+    "fill in the missing stuff before training"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Imputation of missing values - scikit-learn",
+      "url": "https://scikit-learn.org/stable/modules/impute.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "IMPUTATION | English meaning - Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/imputation",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Missing data",
+      "url": "https://en.wikipedia.org/wiki/Missing_data",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "imputation | meaning of imputation in Longman Dictionary of Contemporary English | LDOCE",
+      "url": "https://www.ldoceonline.com/dictionary/imputation",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "What is data leakage in machine learning?, IBM",
+      "url": "https://www.ibm.com/think/topics/data-leakage-machine-learning",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "term": "Delaunay triangulation",
+  "aka": [],
+  "meaning": "Joining scattered dots into a net of three-sided pieces that avoids long thin ones: no other dot lies inside the circle through the corners of any piece.",
+  "definition": "Triangulation of a point set in which no point lies inside any triangle's circumcircle.",
+  "phrases": [
+    "connect random dots into a neat net without long thin slivers",
+    "link nearby rooms on a generated map to plan the corridors",
+    "turn scattered height points into a land surface of well-shaped pieces",
+    "my automatic mesh from loose points is full of needle-like pieces",
+    "those low poly wallpapers that turn a photo into many little triangles",
+    "i tap dots on the screen and they get joined to a net of neat triangles",
+    "join scattered points into nice triangles",
+    "i measure land, how do i link my survey pegs into plump three-cornered patches"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Delaunay triangulation",
+      "url": "https://en.wikipedia.org/wiki/Delaunay_triangulation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Delaunay Triangulation -- from Wolfram MathWorld",
+      "url": "https://mathworld.wolfram.com/DelaunayTriangulation.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Delaunay Triangulation Definition | GIS Dictionary",
+      "url": "https://support.esri.com/en-us/gis-dictionary/delaunay-triangulation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Triangle lines",
+      "url": "https://www.redblobgames.com/x/1948-triangle-lines/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

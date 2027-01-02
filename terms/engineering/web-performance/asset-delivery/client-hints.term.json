@@ -1,0 +1,31 @@
+{
+  "term": "Client hints",
+  "aka": ["HTTP Client Hints"],
+  "meaning": "The site asks the browser for particular details, such as screen sharpness or connection speed, and the browser then includes them with its next requests.",
+  "definition": "HTTP request headers conveying device, network and preference data, mostly only after the server opts in.",
+  "phrases": [
+    "Server should know the visitor's screen sharpness before sending a picture",
+    "Get device details without digging through the long browser name text",
+    "Why does my browser send \"Sec-CH\" lines to sites",
+    "chrome froze its user agent text, how do i now learn the phone model",
+    "cloudinary picks the picture width because the browser mentions its screen size",
+    "the site's first reply asks for something and my next request has extra lines",
+    "browser reports screen details on request",
+    "the tailor asks your size before sending the suit, the website asks the browser"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 8942: HTTP Client Hints",
+      "url": "https://www.rfc-editor.org/rfc/rfc8942",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTTP Client hints - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Client_hints",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

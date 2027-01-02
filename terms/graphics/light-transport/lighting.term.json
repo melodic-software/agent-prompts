@@ -1,0 +1,43 @@
+{
+  "term": "Lighting",
+  "aka": ["illumination"],
+  "meaning": "How lamps, sun and sky make things in a digital world look bright, dark or colored.",
+  "definition": "Computation of how light from sources and surroundings illuminates surfaces in a scene.",
+  "phrases": [
+    "my scene looks flat and everything is equally bright",
+    "add sun and lamps to my digital room",
+    "make objects brighter on the side facing the lamp",
+    "my night level is pitch black and i want torches to glow on walls",
+    "the lumen feature in unreal that makes rooms brighten from sunlight",
+    "one side of my cube is bright and the other side is dim",
+    "sun lamps shading in 3d scene",
+    "as a theatre hand i want the pretend stage to be lit properly"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Baked Light Mode, Unity Manual",
+      "url": "https://docs.unity3d.com/Manual/LightMode-Baked.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ScanlineRender",
+      "url": "https://learn.foundry.com/nuke/17.1/content/reference_guide/3dnew_nodes/scanlinerender.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Forward vs Deferred vs Forward+ Rendering",
+      "url": "https://www.3dgep.com/forward-plus/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Light casters - LearnOpenGL",
+      "url": "https://learnopengl.com/Lighting/Light-casters",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

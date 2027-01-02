@@ -1,0 +1,37 @@
+{
+  "term": "Shader invocation",
+  "aka": ["invocation", "thread"],
+  "meaning": "One of the many copies of a small graphics program that runs, each handling its own pixel or data item.",
+  "definition": "Single execution instance of a shader, processing one vertex, fragment or work item.",
+  "phrases": [
+    "one single run of my GPU program for one pixel",
+    "compute shader gives each worker an ID number, what is a worker",
+    "how many times does the shader run per frame",
+    "each copy of the program handles one array element",
+    "the id built-in that tells which copy I am",
+    "profiler counts millions of shader runs",
+    "smallest unit of work inside a workgroup",
+    "beginner: the little GPU helper for each dot"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The OpenGL Shading Language 4.60 Specification",
+      "url": "https://registry.khronos.org/OpenGL/specs/gl/GLSLangSpec.4.60.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HLSL Shader Model 6.0 Features",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/direct3dhlsl/hlsl-shader-model-6-0-features-for-direct3d-12",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Forward vs Deferred vs Forward+ Rendering",
+      "url": "https://www.3dgep.com/forward-plus/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

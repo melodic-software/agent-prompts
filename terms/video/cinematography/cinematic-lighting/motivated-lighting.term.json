@@ -1,0 +1,38 @@
+{
+  "term": "Motivated lighting",
+  "aka": ["motivated light"],
+  "meaning": "The light in a scene seems to come from something that belongs there, such as a window, the moon or a fire, even when hidden lamps really make it.",
+  "definition": "Lighting that imitates or extends a visible or implied source, justifying direction, color and intensity.",
+  "phrases": [
+    "the light should look like it comes from the window",
+    "the room looks fake because light comes from nowhere",
+    "hide my film lamps so the campfire seems to light everyone",
+    "viewers ask where that blue glow in the cellar comes from, there is no lamp there",
+    "skyfall, the shanghai fight is lit by the jellyfish adverts outside",
+    "i hide a lamp behind the blinds and it looks like real moonlight",
+    "hidden lamp pretends to be moon",
+    "painter, every glow in a picture needs a reason, a candle, a door, something"
+  ],
+  "examples": [
+    {
+      "work": "Barry Lyndon",
+      "kind": "film",
+      "year": 1975,
+      "how": "Lamps outside the windows imitate daylight in the rooms."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Color correction gel",
+      "url": "https://en.wikipedia.org/wiki/Color_correction_gel",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Lighting - The Level Design Book",
+      "url": "https://book.leveldesignbook.com/process/lighting",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

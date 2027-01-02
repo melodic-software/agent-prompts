@@ -1,0 +1,39 @@
+{
+  "term": "Signposting",
+  "aka": ["environmental guidance", "visual signposting", "Visual guidance"],
+  "meaning": "Light, color, shapes and signs in the place itself show you where to go and what you can use, so you need no arrow on the screen.",
+  "definition": "Environmental cues, such as light, color, signs or composition, that show routes and interactions.",
+  "phrases": [
+    "testers don't know where to go next",
+    "show the way without arrows or a minimap",
+    "red pipes and ramps in Mirror's Edge that tell you the route",
+    "players stand in my cave for ten minutes, nothing hints at the way out",
+    "left 4 dead uses lit lamps and car headlights to pull you along",
+    "there was a lamp over the right door, so i went there without thinking",
+    "lights colors hinting next direction",
+    "glowing strips on the airplane floor take you out, i need that in my dungeon"
+  ],
+  "examples": [
+    {
+      "work": "Mirror's Edge",
+      "kind": "game",
+      "year": 2008,
+      "how": "Objects useful for the route turn red in a mostly white city."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Level design basics: Guiding players without telling them",
+      "url": "https://unity.com/blog/level-design-basics",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Incorporating level design in Melee combat systems.",
+      "url": "https://gamedeveloper.com/design/incorporating-level-design-in-melee-combat-systems-",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Data slice",
+  "aka": ["slice"],
+  "meaning": "One part of all test cases that share a trait, such as night photos or elderly patients, looked at separately because the overall average hides failures there.",
+  "definition": "Subset of a dataset sharing chosen attributes, used for disaggregated model evaluation.",
+  "phrases": [
+    "overall accuracy is fine but it fails for one kind of user",
+    "show me the results separately for night pictures and for day pictures",
+    "face recognition works worse for some groups of people than for others",
+    "complaints only come from people with an accent, but our total score hides it",
+    "the gender shades study that listed the results for darker-skinned women on their own",
+    "i filter the test table to blurry pictures and score just those rows",
+    "score for one subgroup only",
+    "a baker tastes each corner of the tray, same idea for my test cases"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Slice Finder: Automated Data Slicing for Model Validation",
+      "url": "https://arxiv.org/abs/1807.06068",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Personalizing Players' Experiences with Recommendation Systems",
+      "url": "https://www.databricks.com/it/blog/personalizing-players-experiences-recommendation-systems",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

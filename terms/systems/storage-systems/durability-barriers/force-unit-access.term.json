@@ -1,0 +1,38 @@
+{
+  "term": "Force Unit Access",
+  "aka": ["FUA"],
+  "meaning": "A mark on a single write request that tells the drive: do not say done until this one piece is permanently stored, not just held in your fast memory.",
+  "definition": "Command flag requiring one read or write to access nonvolatile media before completion.",
+  "phrases": [
+    "make one write skip the drive's own memory and land permanently",
+    "confirm only this important write, without emptying everything the drive holds",
+    "drive says finished but the data was gone after the power cut",
+    "this last record must be safe right now, the rest may wait inside the drive",
+    "that one bit in the nvme write command that says don't just cache it",
+    "with this flag one write takes much longer, but it survives pulling the plug",
+    "one write straight to permanent memory",
+    "don't just nod, carry this one order to the kitchen now and then tell me it's done"
+  ],
+  "examples": [
+    {
+      "work": "Linux",
+      "kind": "software",
+      "year": null,
+      "how": "The block layer can attach the flag to individual writes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Explicit volatile write back cache control, Linux kernel documentation",
+      "url": "https://docs.kernel.org/block/writeback_cache_control.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Force Unit Access",
+      "url": "https://en.wikipedia.org/wiki/Force_Unit_Access",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

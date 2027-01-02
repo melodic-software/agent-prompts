@@ -1,0 +1,43 @@
+{
+  "term": "Garbage collection",
+  "aka": ["GC"],
+  "meaning": "The language cleans up after you: it finds things your program can no longer use and frees their memory automatically.",
+  "definition": "Automatic reclamation of heap memory held by objects the program can no longer reach.",
+  "phrases": [
+    "why do I never free objects in Java or C#",
+    "game hitches every few seconds when memory is cleaned",
+    "something automatically deletes unused objects",
+    "memory keeps rising then suddenly drops",
+    "do I have to release memory myself in this language",
+    "Unity spikes from throwaway objects being cleaned up",
+    "the automatic trash man for RAM",
+    "garbage man in programming that removes old variables"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "3 Garbage Collector Implementation",
+      "url": "https://docs.oracle.com/en/java/javase/11/gctuning/garbage-collector-implementation.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "ASP.NET Core best practices (Microsoft Learn)",
+      "url": "https://learn.microsoft.com/en-us/aspnet/core/fundamentals/best-practices",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Garbage Collection Definition",
+      "url": "https://techterms.com/definition/garbage_collection",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "garbage collection from FOLDOC",
+      "url": "https://foldoc.org/garbage+collection",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "term": "Model checking",
+  "aka": [],
+  "meaning": "A tool walks through every situation a design can get into and shows you the exact path to any bad one.",
+  "definition": "Exhaustive automated check that a model of a system satisfies a formal specification.",
+  "phrases": [
+    "tool that tries every possible order of events in my design",
+    "find the rare timing where two processes block each other forever",
+    "automatic search through all states that shows how it goes wrong",
+    "our devices freeze once a month and we can't reproduce the sequence",
+    "how amazon engineers used tla+ to find deep design bugs",
+    "it prints a step by step trace ending in the broken rule",
+    "explore every state find counterexample",
+    "a robot that plays every possible move to see if anyone gets stuck"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Specifying Systems: The TLA+ Language and Tools for Hardware and Software Engineers",
+      "url": "https://lamport.azurewebsites.net/tla/book-21-07-04.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Vending Machine — mCRL2 202607.0 documentation",
+      "url": "https://www.mcrl2.org/web/user_manual/tutorial/machine/index.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "A highly-available move operation for replicated trees",
+      "url": "https://martin.kleppmann.com/papers/move-op.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Formal Methods Only Solve Half My Problems - Marc's Blog",
+      "url": "https://brooker.co.za/blog/2022/06/02/formal.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "term": "Checkout (e-commerce)",
+  "aka": ["checkout flow"],
+  "meaning": "The steps after the shopping cart where you give address and payment and confirm the order.",
+  "definition": "User flow in which a buyer enters delivery and payment details and confirms a purchase.",
+  "phrases": [
+    "the pages where you pay in an online shop",
+    "people abandon their cart at the payment steps",
+    "design the buy process after the basket",
+    "address then card then confirm screens",
+    "make paying for my store quicker",
+    "what comes after clicking proceed with my cart",
+    "the online version of going to the till",
+    "one page for shipping and payment"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Website Accessibility Conformance Evaluation Methodology (WCAG-EM) 1.0",
+      "url": "https://www.w3.org/TR/WCAG-EM/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Online shopping",
+      "url": "https://en.wikipedia.org/wiki/Online_shopping",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Progress Indicator UI Design: Best practices, Design variants & Examples",
+      "url": "https://mobbin.com/glossary/progress-indicator",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Hierarchical Task Analysis? | IxDF",
+      "url": "https://ixdf.org/literature/topics/hierarchical-task-analysis",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

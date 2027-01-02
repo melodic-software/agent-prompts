@@ -1,0 +1,44 @@
+{
+  "term": "Error state",
+  "aka": ["failure state"],
+  "meaning": "Something went wrong, and the screen or field shows it, often in red, with what happened and how to put it right.",
+  "definition": "Appearance of a screen, region or field after a failure or failed validation.",
+  "phrases": [
+    "field turns red because I typed something wrong",
+    "what to show when the page could not load its data",
+    "payment form says my card number is not valid",
+    "when something fails my app just stays silent, what should people see then",
+    "wrong password, and the login box gets a red frame with a sentence under it",
+    "everything is red and it says please check the date",
+    "red field message something wrong",
+    "like the teacher's red pen in my notebook, right where the mistake is"
+  ],
+  "examples": [
+    {
+      "work": "Google Chrome",
+      "kind": "software",
+      "year": null,
+      "how": "A full-page message with a dinosaur appears when there is no connection."
+    }
+  ],
+  "sources": [
+    {
+      "title": "UI Element States",
+      "url": "https://www.sap.com/design-system/fiori-design-web/v1-136/foundations/best-practices/ui-elements/ui-element-states",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Why your user interface is awkward: you're ignoring the UI Stack, Scott Hurff",
+      "url": "https://www.scotthurff.com/posts/why-your-user-interface-is-awkward-youre-ignoring-the-ui-stack/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Write Clear, Constructive, Blame-Free Error Messages",
+      "url": "https://ixdf.org/literature/article/write-clear-constructive-blame-free-error-messages",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

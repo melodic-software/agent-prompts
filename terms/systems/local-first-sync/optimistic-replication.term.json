@@ -1,0 +1,49 @@
+{
+  "term": "Optimistic replication",
+  "aka": ["lazy replication"],
+  "meaning": "Every copy of the data accepts changes right away without asking the others first, and differences get sorted out later.",
+  "definition": "Data replication in which replicas accept updates without prior coordination and reconcile conflicts later.",
+  "phrases": [
+    "let each device save immediately and fix clashes later",
+    "edits work with no connection and merge afterwards",
+    "do not wait for other servers before accepting a write",
+    "why do conflicts appear after my laptop reconnects",
+    "copies drift for a while then agree",
+    "write locally first, tell everyone else when you can",
+    "like git where everyone commits and merges later",
+    "hopeful copying of data"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dotted Version Vectors: Logical Clocks for Optimistic Replication",
+      "url": "https://arxiv.org/abs/1011.5808",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Conflict-free replicated data type",
+      "url": "https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A highly-available move operation for replicated trees",
+      "url": "https://martin.kleppmann.com/papers/move-op.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dynamo: Amazon's Highly Available Key-value Store",
+      "url": "https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

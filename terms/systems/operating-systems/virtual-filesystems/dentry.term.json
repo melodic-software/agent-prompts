@@ -1,0 +1,38 @@
+{
+  "term": "Dentry",
+  "aka": [],
+  "meaning": "The small in-memory record that the system's core keeps for one name in a folder, linking that name to the actual file behind it.",
+  "definition": "Linux kernel object for one path component, linking its name to an inode and parent dentry.",
+  "phrases": [
+    "what links a file name in a folder to the actual file",
+    "one file shows up under two names, what holds each name",
+    "memory tool lists many small objects for names in folders",
+    "reading kernel code, what structure holds one piece of a path and points to the inode",
+    "bpftrace scripts print d_name to get a file's name, which linux object is that",
+    "for /pictures/cat.jpg the kernel makes a little record per part, what are those",
+    "kernel object path component to inode",
+    "index card in the drawer with only the title and where the book stands, in linux"
+  ],
+  "examples": [
+    {
+      "work": "Linux",
+      "kind": "software",
+      "year": null,
+      "how": "Its kernel represents every looked-up path component this way."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Overview of the Linux Virtual File System (Linux kernel documentation)",
+      "url": "https://docs.kernel.org/filesystems/vfs.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Inode",
+      "url": "https://en.wikipedia.org/wiki/Inode",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

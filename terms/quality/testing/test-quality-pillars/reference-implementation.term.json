@@ -1,0 +1,37 @@
+{
+  "term": "Reference implementation",
+  "aka": [],
+  "meaning": "A trusted, working version of a published set of rules, made to show what correct behavior looks like, so that everyone else can compare their own version with it.",
+  "definition": "Implementation of a standard or algorithm that serves as the authoritative example for comparison.",
+  "phrases": [
+    "two programs read the same file format differently, which one is right",
+    "want an official example program that shows how a standard should behave",
+    "sample decoder published together with an audio format",
+    "spec is vague, is there a model program from its authors to compare with",
+    "libpng is the official png library that everybody measures theirs against",
+    "the committee put working code next to the rule book and we copy it",
+    "model version of a spec",
+    "the one master program everybody sets their own by, like a master clock"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "PEP 443 - Single-dispatch generic functions",
+      "url": "https://peps.python.org/pep-0443/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Realtime Procedural Terrain Generation",
+      "url": "https://web.mit.edu/cesium/Public/terrain.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reference implementation",
+      "url": "https://en.wikipedia.org/wiki/Reference_implementation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

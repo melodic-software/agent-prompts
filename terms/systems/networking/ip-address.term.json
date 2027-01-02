@@ -1,0 +1,49 @@
+{
+  "term": "IP address",
+  "aka": [],
+  "meaning": "The number that identifies a device on a network so that data knows where to go.",
+  "definition": "Numeric label identifying a network interface, used to route packets to it.",
+  "phrases": [
+    "what is the number of my computer on the network",
+    "how does data find the right machine",
+    "192.168 something shows in my router settings",
+    "website can tell roughly where I am from a number",
+    "give my game server a fixed address",
+    "four numbers separated by dots",
+    "block a visitor by their network number",
+    "internet address code of my phone"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 4271: A Border Gateway Protocol 4 (BGP-4)",
+      "url": "https://www.rfc-editor.org/rfc/rfc4271",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reading 25: Networking",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/25-networking/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "IP ADDRESS Definition & Meaning | Dictionary.com",
+      "url": "https://www.dictionary.com/browse/ip-address",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "IP Address Definition - What is an IP address?",
+      "url": "https://techterms.com/definition/ip_address",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "IPv4",
+      "url": "https://en.wikipedia.org/wiki/IPv4",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "SMT solving",
+  "aka": ["satisfiability modulo theories", "SMT"],
+  "meaning": "Letting a program decide whether a set of rules about numbers, lists and text, joined by and/or/not, can all be met at once, and with which values.",
+  "definition": "Satisfiability checking of first-order formulas over theories such as integers and arrays, combining SAT and theory solvers.",
+  "phrases": [
+    "find numbers that satisfy all these conditions or show none exist",
+    "tool that automatically proves my code never reads past an array",
+    "solver that understands arithmetic and not only true and false",
+    "can x be bigger than y while both fit in 32 bits, let a machine answer",
+    "z3 from microsoft prints sat and a model with numbers",
+    "i write declare const and assert, then check sat, and get x equals 7",
+    "logic solver with integers, arrays, strings",
+    "sudoku helper for grown ups that can also do sums and comparisons"
+  ],
+  "examples": [
+    {
+      "work": "cvc5",
+      "kind": "software",
+      "year": null,
+      "how": "An open-source solver for numbers, strings, arrays and more."
+    },
+    {
+      "work": "Dafny",
+      "kind": "software",
+      "year": null,
+      "how": "The language sends its proof questions to a solver in the background."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Program Analysis",
+      "url": "https://cmu-program-analysis.github.io/2024/resources/program-analysis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Concolic Fuzzing - The Fuzzing Book",
+      "url": "https://www.fuzzingbook.org/html/ConcolicFuzzer.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Satisfiability modulo theories",
+      "url": "https://en.wikipedia.org/wiki/Satisfiability_modulo_theories",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "iXML",
+  "aka": ["iXML metadata", "iXML chunk"],
+  "meaning": "Scene number, take number, track names and the recordist's remarks are stored inside the sound file itself, so that editing programs can read and sort them.",
+  "definition": "Open standard for location sound metadata stored as XML inside Broadcast Wave Format and other media files.",
+  "phrases": [
+    "scene and take numbers should travel inside the audio file",
+    "editing program does not show track names from the field recorder",
+    "where does the film recordist's comment about a take get saved",
+    "i don't want to type scene and shot for every clip again when editing",
+    "my sound devices recorder saves scene 12 try 3 somewhere in the wav, where",
+    "i click on the file and there it says plane overhead, use the next one",
+    "scene and shot info inside wav",
+    "like an index card glued into the recording, with shot and names on it"
+  ],
+  "examples": [
+    {
+      "work": "Wave Agent",
+      "kind": "software",
+      "year": null,
+      "how": "Reads and edits production details stored in recorder files."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Assign audio roles during import in Final Cut Pro for Mac - Apple Support",
+      "url": "https://support.apple.com/guide/final-cut-pro/assign-audio-roles-during-import-verb21791812/mac",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "IXML",
+      "url": "https://en.wikipedia.org/wiki/IXML",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

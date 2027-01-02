@@ -1,0 +1,37 @@
+{
+  "term": "Configuration precedence",
+  "aka": [
+    "config precedence",
+    "order of precedence",
+    "configuration hierarchy",
+    "settings precedence"
+  ],
+  "meaning": "The same setting is given in several places, and a fixed ranking decides which one wins.",
+  "definition": "Fixed ranking of configuration sources that decides which value of a setting wins.",
+  "phrases": [
+    "changed the settings file but the program still uses the old value",
+    "which one wins, the settings file or what I type",
+    "my Git name differs in one project from everywhere else",
+    "port is set in three places and it picks the one i did not expect",
+    "vs code has user settings and workspace settings, which of the two is stronger",
+    "i typed 8080 behind the command, the file says 3000, it took 8080",
+    "which setting beats which",
+    "mom says no, dad says yes, house rule says maybe, whom does the program obey",
+    "precedence"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Claude Code settings",
+      "url": "https://code.claude.com/docs/en/settings",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Command Line Interface Guidelines",
+      "url": "https://clig.dev/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

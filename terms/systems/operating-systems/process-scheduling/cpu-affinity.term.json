@@ -1,0 +1,38 @@
+{
+  "term": "CPU affinity",
+  "aka": ["Processor affinity", "CPU pinning", "core pinning"],
+  "meaning": "Tying a program to particular processor cores, so the system does not move it around and it finds its recently used data still nearby.",
+  "definition": "Binding of a thread or process to particular processor cores, which the scheduler then observes.",
+  "phrases": [
+    "program keeps jumping from core to core and loses speed",
+    "make a game or server stay on the cores that I choose",
+    "Task Manager option to choose which cores a program uses",
+    "my emulator stutters whenever windows moves it over to another core",
+    "process lasso lets me glue a game to certain cores",
+    "i type taskset -c 3 and the program never leaves that core",
+    "keep program on same core",
+    "every cashier always gets the same till, so her things lie ready, for programs"
+  ],
+  "examples": [
+    {
+      "work": "Windows Task Manager",
+      "kind": "software",
+      "year": null,
+      "how": "Lets users choose the processors on which a process may run"
+    }
+  ],
+  "sources": [
+    {
+      "title": "sched_setaffinity(2)",
+      "url": "https://man7.org/linux/man-pages/man2/sched_setaffinity.2.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Processor affinity",
+      "url": "https://en.wikipedia.org/wiki/Processor_affinity",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

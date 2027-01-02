@@ -1,0 +1,31 @@
+{
+  "term": "Color over lifetime",
+  "aka": ["color over life"],
+  "meaning": "Each spark starts white-hot, turns orange, then dark red as it gets older, and every spark goes through the same change from its own birth.",
+  "definition": "Particle property varying color and alpha along a gradient over each particle's lifetime.",
+  "phrases": [
+    "sparks should go from white to orange to dark red as they age",
+    "each bit of smoke should start dark and become pale before vanishing",
+    "campfire embers change their tint while they rise",
+    "my embers stay bright yellow until the end, real ones cool down",
+    "like sparks from an angle grinder that start white and end dull red",
+    "every little dot is yellow first, then red, then nearly black",
+    "sparks change hue while getting older",
+    "like leaves, green when young and brown when old, but for sparks"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Unity Manual: Color over Lifetime module",
+      "url": "https://docs.unity3d.com/Manual/PartSysColorOverLifeModule.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sun Beams / God Rays Shader Breakdown | Cyanilux Shader Tutorials",
+      "url": "https://www.cyanilux.com/tutorials/god-rays-shader-breakdown/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

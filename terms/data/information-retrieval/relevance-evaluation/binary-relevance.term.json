@@ -1,0 +1,37 @@
+{
+  "term": "Binary relevance",
+  "aka": [],
+  "meaning": "When people judge search results for a test, each result counts only as fitting or not fitting, with nothing in between such as partly useful.",
+  "definition": "Relevance judgment scale with only two grades: relevant or not relevant.",
+  "phrases": [
+    "judges may only mark each search result as useful or not useful",
+    "simple yes or no labels for testing my search engine",
+    "test set has only 0 and 1 for whether a document fits",
+    "our testers argue over half points, i want them to just say hit or miss",
+    "like swiping on tinder, left or right, but for judging search results",
+    "i get a document and a question and may only press thumbs up or thumbs down",
+    "relevant or not, no grades",
+    "i give pupils marks, these people only use pass or fail for search hits"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Large-Scale Validation and Analysis of Interleaved Search Evaluation",
+      "url": "https://www.cs.cornell.edu/people/tj/publications/chapelle_etal_12a.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Relevance feedback",
+      "url": "https://en.wikipedia.org/wiki/Relevance_feedback",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

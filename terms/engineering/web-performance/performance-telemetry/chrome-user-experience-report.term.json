@@ -1,0 +1,32 @@
+{
+  "term": "Chrome User Experience Report",
+  "aka": ["CrUX"],
+  "meaning": "Google's public collection of how fast popular sites really were for people using its browser, which anyone can look up.",
+  "definition": "Google's public dataset of field performance data from real Chrome users on sufficiently popular sites.",
+  "phrases": [
+    "Where can I see real visitors' speed for a competitor's site",
+    "Google says my site is slow for actual users, based on what",
+    "Look up how fast big news sites are for real people",
+    "i don't measure anything, where does google keep the speed of my real visitors",
+    "the top box in pagespeed insights with real people's numbers, where from",
+    "i type in a web address and see how fast it was for people last month",
+    "google public speed database real visitors",
+    "a restaurant guide for how quickly websites serve, filled in by the diners' browsers"
+  ],
+  "examples": [
+    {
+      "work": "Google Search Console",
+      "kind": "website",
+      "year": null,
+      "how": "Its Core Web Vitals report uses this data."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Overview of CrUX - Chrome for Developers",
+      "url": "https://developer.chrome.com/docs/crux",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

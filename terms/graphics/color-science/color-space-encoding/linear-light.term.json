@@ -1,0 +1,31 @@
+{
+  "term": "Linear light",
+  "aka": ["Linear-light encoding"],
+  "meaning": "Numbers for brightness that count the actual amount of light: twice the light, twice the number, instead of being spaced for the eye.",
+  "definition": "Color values proportional to physical light intensity, without any transfer function applied.",
+  "phrases": [
+    "averaging black and white pixels comes out too dark",
+    "pixel values that double when the real brightness doubles",
+    "blurred red and green meet in a dirty dark band in my editor",
+    "shrinking fine black and white stripes makes the picture darker than it was",
+    "photoshop color settings checkbox, blend rgb colors using 1.00",
+    "one candle gives 10, two candles give 20, i want pixels like that",
+    "pixels counting real light amounts",
+    "physics teacher, picture numbers in proportion to energy, not to what eyes feel"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Color Module Level 4",
+      "url": "https://www.w3.org/TR/css-color-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Gamma correction",
+      "url": "https://en.wikipedia.org/wiki/Gamma_correction",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

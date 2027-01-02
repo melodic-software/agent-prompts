@@ -1,0 +1,41 @@
+{
+  "term": "SSIM",
+  "aka": [
+    "structural similarity index measure",
+    "structural similarity index",
+    "structural similarity"
+  ],
+  "meaning": "A score, usually from 0 to 1, for how alike two pictures look, comparing brightness, contrast and patterns patch by patch instead of pixel errors.",
+  "definition": "Image quality metric comparing local luminance, contrast and structure; 1 means identical.",
+  "phrases": [
+    "score from 0 to 1 for how alike two pictures look",
+    "compare two screenshots without failing on tiny pixel differences",
+    "check whether compression damaged the texture, not just the pixel values",
+    "squeezing thousands of shop photos and want to stop before the fabric pattern suffers",
+    "einstein pictures with equal error, one blurry, one brighter, what tells them apart",
+    "the tool says 0.97 for my two photos, and 1 would be identical",
+    "picture likeness value brightness contrast pattern",
+    "how well does a forged painting resemble the real one, judged square by square"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What is Image-to-Image?",
+      "url": "https://huggingface.co/tasks/image-to-image",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Shift-Window Meets Dual Attention: A Multi-Model Architecture for Specular Highlight Removal",
+      "url": "https://arxiv.org/html/2512.04496v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Structural similarity",
+      "url": "https://en.wikipedia.org/wiki/Structural_similarity",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Stress concentration",
+  "aka": [],
+  "meaning": "Force crowds together at a sharp inner corner, notch or hole, so cracks start there rather than in the smooth parts.",
+  "definition": "Local rise in stress around a hole, notch or abrupt change of geometry.",
+  "phrases": [
+    "cracks always start at the corner of the window opening",
+    "where should damage begin on a wall with holes and notches",
+    "why do airplane windows have rounded corners",
+    "my 3d printed bracket always snaps at the inside corner, should i round it",
+    "war time liberty ships cracked in half starting from the square hatches",
+    "colorful picture of a pulled plate, all the red is right around the hole",
+    "strain piles up near hole edge",
+    "river speeds up around a pillar, does pull inside metal do that near holes"
+  ],
+  "examples": [
+    {
+      "work": "De Havilland Comet",
+      "kind": "device",
+      "year": null,
+      "how": "Early jets broke apart after fatigue cracks grew from fuselage openings."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Stress concentration",
+      "url": "https://en.wikipedia.org/wiki/Stress_concentration",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Fatigue Analysis? | SimScale",
+      "url": "https://www.simscale.com/docs/simwiki/fea-finite-element-analysis/what-is-fatigue-analysis/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

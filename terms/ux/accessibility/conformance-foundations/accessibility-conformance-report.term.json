@@ -1,0 +1,31 @@
+{
+  "term": "Accessibility Conformance Report",
+  "aka": ["ACR"],
+  "meaning": "A finished document in which a vendor states, rule by rule, how well its product works for disabled people, often requested by government buyers.",
+  "definition": "Completed VPAT reporting a product's conformance to accessibility standards, criterion by criterion.",
+  "phrases": [
+    "buyer asks for a document showing our software works for disabled people",
+    "I want to compare how well vendors support disabled users",
+    "university purchasing wants a filled-in form about blind users and our product",
+    "lost a government deal because we had no paper on how disabled users manage",
+    "long tables microsoft publishes about how well office works for blind people",
+    "table that says supports, partially supports or does not support for each rule",
+    "vendor paper disability rules supports table",
+    "like the nutrition label on food, but for how well software serves disabled folks"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Accessibility Conformance Report (ACR)",
+      "url": "https://www.section508.gov/sell/acr/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "VPAT",
+      "url": "https://www.itic.org/policy/accessibility/vpat",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Cache replacement policy",
+  "aka": ["eviction policy", "replacement policy"],
+  "meaning": "The rule that decides which saved item gets thrown out first when the quick storage has no room left.",
+  "definition": "Rule by which a full cache chooses which entry to remove.",
+  "phrases": [
+    "how does it decide what to throw out first",
+    "keep popular items, drop rarely used ones when full",
+    "setting for which saved things get deleted when full",
+    "oldest first or least used, what is that choice called",
+    "Redis maxmemory setting that picks what to remove",
+    "the rule for kicking things out of fast memory",
+    "my important data gets removed before useless data",
+    "which item leaves the quick storage to make space"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Hazelcast: Near Cache",
+      "url": "https://docs.hazelcast.com/hazelcast/latest/cluster-performance/near-cache",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CPU cache",
+      "url": "https://en.wikipedia.org/wiki/CPU_cache",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memory Management Reference: Glossary C",
+      "url": "https://www.memorymanagement.org/glossary/c.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

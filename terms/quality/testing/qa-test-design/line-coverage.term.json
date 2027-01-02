@@ -1,0 +1,38 @@
+{
+  "term": "Line coverage",
+  "aka": [],
+  "meaning": "The share of a program's written rows that ran at least once while the checks were running, shown as a percentage or as green and red rows.",
+  "definition": "Code coverage metric: percentage of executable lines run by tests.",
+  "phrases": [
+    "which rows of my code never run during the checks",
+    "I want a percentage that shows how much code our checks touch",
+    "the report paints some rows red in my pull request",
+    "boss wants to know how much of the program our tests actually run through",
+    "codecov bot wrote on github that only 60 percent of my change got run",
+    "green stripes beside the code my tests went through, red beside the rest",
+    "percent of code executed by tests",
+    "a painter sees which spots the roller missed, can coders see that for tests"
+  ],
+  "examples": [
+    {
+      "work": "JaCoCo",
+      "kind": "software",
+      "year": null,
+      "how": "Colors Java source lines by whether the tests executed them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Source-based Code Coverage (Clang documentation)",
+      "url": "https://clang.llvm.org/docs/SourceBasedCodeCoverage.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Teaching Software Testing and Debugging with the Serious Game Sojourner under Sabotage",
+      "url": "https://arxiv.org/html/2504.19291v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

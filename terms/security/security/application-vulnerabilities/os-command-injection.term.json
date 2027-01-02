@@ -1,0 +1,31 @@
+{
+  "term": "OS command injection",
+  "aka": ["command injection", "shell injection"],
+  "meaning": "A form field on a website passes typed text to the computer behind it, and adding a semicolon and an instruction makes that computer's own system carry it out.",
+  "definition": "Injection attack that makes an application execute attacker-supplied commands in the operating system shell.",
+  "phrases": [
+    "typed a semicolon and a command into a web form and it ran",
+    "safely start another program with a file name from a visitor",
+    "router settings page ran my extra text after the address to ping",
+    "our site calls a converter and someone named his upload ; rm -rf",
+    "the dvwa practice page with the ping box where adding && ls lists the folder",
+    "i added | whoami to the box and the page answered with the server's user name",
+    "web form text reaches server shell",
+    "i wrote 'and then unlock the door' after my pizza order and the house computer obeyed"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CWE-78: OS Command Injection",
+      "url": "https://cwe.mitre.org/data/definitions/78.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OS command injection (PortSwigger)",
+      "url": "https://portswigger.net/web-security/os-command-injection",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

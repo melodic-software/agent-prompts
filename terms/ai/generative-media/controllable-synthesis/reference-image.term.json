@@ -1,0 +1,38 @@
+{
+  "term": "Reference image",
+  "aka": ["Image reference"],
+  "meaning": "A picture you hand over along with your words to show what a person, product, style or mood should look like in the new picture.",
+  "definition": "Input image showing an artist or model the desired subject, style, composition or lighting.",
+  "phrases": [
+    "show the AI a photo of my dog so it draws that dog",
+    "words can't describe this look, can I upload an example",
+    "put the jacket from this photo on the person in that one",
+    "describing my grandmother's kitchen takes forever, can i just attach a photo",
+    "plus button in chatgpt where i add a photo before asking for a new one",
+    "i upload something and write: it should look like this",
+    "attach example photo to my text",
+    "clients show me a photo of the haircut they want, can i do that with ai too"
+  ],
+  "examples": [
+    {
+      "work": "Midjourney",
+      "kind": "software",
+      "year": null,
+      "how": "Accepts images as prompts and as examples of a style."
+    }
+  ],
+  "sources": [
+    {
+      "title": "How To Create AI Brand Guidelines | Figma Weave",
+      "url": "https://www.figma.com/resource-library/ai-brand-guidelines/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "InstantStyle: Free Lunch towards Style-Preserving in Text-to-Image Generation",
+      "url": "https://arxiv.org/html/2404.02733",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

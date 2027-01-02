@@ -1,0 +1,31 @@
+{
+  "term": "End-to-end system latency",
+  "aka": ["system latency"],
+  "meaning": "The whole delay from clicking the mouse until the result appears on the monitor, with mouse, computer and screen counted together.",
+  "definition": "Total delay from a player's physical input to the resulting change on screen.",
+  "phrases": [
+    "total time from mouse click to muzzle flash on the monitor",
+    "measure the whole delay from hand to screen, not just framerate",
+    "shots appear late although my framerate is high",
+    "bought a faster monitor and my clicks still feel behind, what do i measure",
+    "nvidia's reflex overlay gives one number in milliseconds from click to picture",
+    "i film my mouse and the tv and count how long until it bangs",
+    "click until picture, everything counted",
+    "bartender: not how fast i pour, but from ordering until the glass is in your hand"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Virtual reality game",
+      "url": "https://en.wikipedia.org/wiki/Virtual_reality_game",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "System Latency Optimization Guide, NVIDIA",
+      "url": "https://www.nvidia.com/en-us/geforce/guides/gfecnt/202010/system-latency-optimization-guide/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

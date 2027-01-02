@@ -1,0 +1,31 @@
+{
+  "term": "Automatic contrast color",
+  "aka": ["contrast-color()", "automatic text contrast"],
+  "meaning": "Text switches by itself to black or white, whichever is easier to read, when the background behind it changes to any color.",
+  "definition": "Software selection of a readable text color, typically black or white, for a given background color.",
+  "phrases": [
+    "make text turn black or white depending on the background",
+    "users pick any label color and the text becomes unreadable",
+    "tags with custom colors where the lettering flips between dark and light",
+    "customers choose their own banner color and half the time the title vanishes",
+    "github issue labels, pale ones get dark words and dark ones get white words",
+    "i drag the color picker and the words jump from black to white by themselves",
+    "flip text black white by background",
+    "on yellow vans i paint black letters, on navy vans white, can software decide that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Color Module Level 5",
+      "url": "https://www.w3.org/TR/css-color-5/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "contrast-color()",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/color_value/contrast-color",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

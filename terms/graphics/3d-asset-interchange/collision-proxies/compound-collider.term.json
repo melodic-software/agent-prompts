@@ -1,0 +1,31 @@
+{
+  "term": "Compound collider",
+  "aka": ["compound shape"],
+  "meaning": "Several simple invisible shapes, such as boxes and balls, fixed together on one object, so that things can hit a table's legs and also roll underneath it.",
+  "definition": "Collider built from several simpler shapes that move together as one rigid body.",
+  "phrases": [
+    "Things cannot go under my table because its hit shape is one solid block",
+    "I want to build a chair's hit area out of several boxes",
+    "How do I make a moving hollow object collide properly in Unity",
+    "my donut has a filled hole, the ball cannot pass through it",
+    "i can hide under tables in garry's mod, so their solid part must be many pieces",
+    "i stuck three cubes and a ball on one lamp and it moves as a whole",
+    "many simple hit shapes one object",
+    "cabinet maker asking how to give a shelf real gaps that marbles can roll through"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Introduction to colliders, Unity Manual",
+      "url": "https://docs.unity3d.com/Manual/CollidersOverview.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Box2D documentation: Simulation",
+      "url": "https://box2d.org/documentation/md_simulation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Print style sheet",
+  "aka": ["print CSS"],
+  "meaning": "Separate design rules that a web page uses only on paper: menus and ads disappear, text becomes black on white, and link addresses are written out.",
+  "definition": "Style sheet for print media, adapting layout and colors to paper.",
+  "phrases": [
+    "printing my web page wastes ink on menus and dark backgrounds",
+    "hide the navigation and buttons when someone prints the page",
+    "recipe from a website comes out of the printer as a mess",
+    "customers put our invoice page on paper and get the sidebar and cookie banner too",
+    "wikipedia articles come out clean on paper, without the side menu",
+    "i press ctrl+p and the preview shows huge buttons and cut-off text",
+    "css only for paper output",
+    "teacher here, i want my worksheet page on paper without the colorful frame"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Printing, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_media_queries/Printing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Guide To The State Of Print Stylesheets In 2018, Smashing Magazine",
+      "url": "https://www.smashingmagazine.com/2018/05/print-stylesheets-in-2018/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

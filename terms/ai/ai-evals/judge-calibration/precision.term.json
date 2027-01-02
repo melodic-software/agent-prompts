@@ -1,0 +1,31 @@
+{
+  "term": "Precision",
+  "aka": ["positive predictive value", "PPV"],
+  "meaning": "Of everything the system flagged, which share was really right? Low means that most alarms are false.",
+  "definition": "Share of positive predictions that are true positives.",
+  "phrases": [
+    "what share of the flagged emails was really spam",
+    "most of our alerts turn out to be nothing, how is that measured",
+    "positive test result, how likely am I really ill",
+    "nine out of ten people our shop alarm stops have stolen nothing",
+    "in minority report police arrest future killers, what share would truly have killed",
+    "it marked 50 pictures as cats, i counted and only 30 are cats",
+    "share of alarms that are true",
+    "mushroom picker, of all those i called edible how many truly were"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Classification: Accuracy, recall, precision, and related metrics",
+      "url": "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Precision and recall",
+      "url": "https://en.wikipedia.org/wiki/Precision_and_recall",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

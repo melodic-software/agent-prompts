@@ -1,0 +1,44 @@
+{
+  "term": "DAST",
+  "aka": ["dynamic application security testing"],
+  "meaning": "A tool attacks my running website from the outside, without seeing its code, and reports the weak spots it finds.",
+  "definition": "Black-box security testing that probes a running application with attack requests and analyzes the responses.",
+  "phrases": [
+    "scanner that tries attacks against my live test website",
+    "find weaknesses in a web app without access to its source code",
+    "automatic attack check of the staging site before each release",
+    "we bought a web shop without the source, can a program hunt its holes",
+    "owasp zap clicking through my site and trying nasty inputs by itself",
+    "a robot fills every form on our test site with weird text and writes a report",
+    "automatic hacking test running website outside",
+    "crash test for a website, nobody opens the bonnet first"
+  ],
+  "examples": [
+    {
+      "work": "Burp Suite",
+      "kind": "software",
+      "year": null,
+      "how": "Its scanner probes running websites for weaknesses"
+    },
+    {
+      "work": "ZAP",
+      "kind": "software",
+      "year": null,
+      "how": "Open source scanner that attacks a running web application"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dynamic application security testing",
+      "url": "https://en.wikipedia.org/wiki/Dynamic_application_security_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Vulnerability Scanning Tools, OWASP",
+      "url": "https://owasp.org/www-community/Vulnerability_Scanning_Tools",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Account recovery",
+  "aka": [],
+  "meaning": "I lost my phone or forgot my password and must prove in some other way that the profile is mine, to get back in.",
+  "definition": "Process of reverifying a locked-out account holder and issuing or restoring authenticators.",
+  "phrases": [
+    "forgot my password and lost my phone, how do I get back in",
+    "let locked-out users back in without letting thieves in",
+    "hacked profile on a social network, want it back",
+    "new phone, old number gone, and the site wants a code i can't receive",
+    "gmail asks me for an old password and a backup address before it lets me in",
+    "i clicked on can't sign in and now it wants the name of my first pet",
+    "locked out, forgot password, help",
+    "locksmith, but for my email, i can prove it's mine"
+  ],
+  "examples": [
+    {
+      "work": "Google Account",
+      "kind": "website",
+      "year": null,
+      "how": "Asks questions and uses saved contact details to confirm the owner."
+    }
+  ],
+  "sources": [
+    {
+      "title": "NIST SP 800-63B",
+      "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Passkeys",
+      "url": "https://fidoalliance.org/passkeys/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Multi-factor authentication",
+      "url": "https://en.wikipedia.org/wiki/Multi-factor_authentication",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

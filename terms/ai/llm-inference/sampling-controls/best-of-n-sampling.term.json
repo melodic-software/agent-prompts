@@ -1,0 +1,37 @@
+{
+  "term": "Best-of-N sampling",
+  "aka": ["Best-of-N", "BoN"],
+  "meaning": "Let the AI answer the same question many times independently, have a judge score every finished answer, and show only the highest-scoring one.",
+  "definition": "Sampling N completions and returning the one a reward model or other verifier scores highest.",
+  "phrases": [
+    "ask the AI ten times and keep only the top answer",
+    "generate many full solutions and let a judge pick the winner",
+    "one try often fails, but some of twenty tries are right",
+    "the math answers are hit and miss, i'd pay for more tries if something chose the right one",
+    "doctor strange checks millions of futures and goes with the one that wins, but for ai answers",
+    "it writes sixteen complete replies, each gets a grade, i only see the top grade",
+    "many answers, score, keep winner",
+    "as a photographer i shoot thirty frames and deliver one, can a chatbot work like that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "BOND: Aligning LLMs with Best-of-N Distillation",
+      "url": "https://arxiv.org/abs/2407.14622",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reward Models - RLHF Book",
+      "url": "https://rlhfbook.com/c/05-reward-models",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Extrinsic Hallucinations in LLMs",
+      "url": "https://lilianweng.github.io/posts/2024-07-07-hallucination/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

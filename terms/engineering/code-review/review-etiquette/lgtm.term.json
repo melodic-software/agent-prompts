@@ -1,0 +1,35 @@
+{
+  "term": "LGTM",
+  "aka": ["Looks good to me"],
+  "meaning": "The four letters a colleague types under your code change to say it seems fine to them and may go in.",
+  "definition": "Reviewer's sign-off, short for \"looks good to me\", signaling that a change is acceptable to merge.",
+  "phrases": [
+    "what do the four letters mean that my colleague wrote under my code",
+    "short way to tell someone their code change is fine",
+    "reviewer on GitHub answered with only four capital letters",
+    "want to approve my workmate's change without writing a whole paragraph",
+    "thumbs up meme with four letters that programmers post on github when code is okay",
+    "he wrote l, g and two more letters under my change and it went in",
+    "abbreviation for approving someone's code",
+    "like the chef shouting plate is fine, send it out, only shortened by programmers",
+    "approval",
+    "+1",
+    "LGTM",
+    "ship it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Speed of Code Reviews, Google Engineering Practices",
+      "url": "https://google.github.io/eng-practices/review/reviewer/speed.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ship / Show / Ask",
+      "url": "https://martinfowler.com/articles/ship-show-ask.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

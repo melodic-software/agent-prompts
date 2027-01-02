@@ -1,0 +1,50 @@
+{
+  "term": "Demuxing",
+  "aka": ["Demultiplexing"],
+  "meaning": "Taking a film file apart into its separate picture, sound and subtitle streams, without unpacking or changing them, so that each can be handled on its own.",
+  "definition": "Separation of a container into its elementary streams without decoding them.",
+  "phrases": [
+    "pull the sound out of a video file without losing quality",
+    "separate the subtitles and picture stored in an MKV file",
+    "first thing a player does when it opens a film file",
+    "i only want the commentary from this disc file, untouched, nothing converted",
+    "mkvextract takes the tracks out of a film, what is that step called",
+    "one film goes in, out come three files, picture, voices, subtitles",
+    "split mkv into tracks, no reencoding",
+    "take the engine apart without filing any of the parts, only it's a movie file"
+  ],
+  "examples": [
+    {
+      "work": "FFmpeg",
+      "kind": "software",
+      "year": null,
+      "how": "Splits input files into streams before decoding or copying them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FFmpeg formats documentation",
+      "url": "https://ffmpeg.org/ffmpeg-formats.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Demuxing - VideoLAN Wiki",
+      "url": "https://wiki.videolan.org/Demux",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "MPEGDEMUX(1) | mpegdemux | MPEGDEMUX(1) |",
+      "url": "https://manpages.debian.org/testing/mpegdemux/mpegdemux.1",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "What is Demultiplexing / Demuxing",
+      "url": "https://www.mux.com/video-glossary/demultiplexing-demuxing",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

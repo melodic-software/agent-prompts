@@ -1,0 +1,44 @@
+{
+  "term": "CICP",
+  "aka": ["Coding-independent code points", "ITU-T H.273"],
+  "meaning": "A few small code numbers in a video or picture file that say which base colors, brightness curve and conversion matrix it uses, so that players show it correctly.",
+  "definition": "ITU-T H.273 code values signaling color primaries, transfer characteristics, matrix coefficients and range in video and images.",
+  "phrases": [
+    "HDR video looks gray and washed out because the file lacks color info",
+    "I want players to recognize which color space my video uses",
+    "what do the numbers 9, 16 and 9 mean in video color settings",
+    "encoder wants color codes, i leave them out and the hdr clip looks washed out",
+    "avif converter asks me for something like 1/13/6, what do the three parts mean",
+    "png shows the extra bright picture right only if four tiny numbers are inside",
+    "color code numbers in video file",
+    "a code on the tin that tells the player which kind of color is inside"
+  ],
+  "examples": [
+    {
+      "work": "AVIF",
+      "kind": "standard",
+      "year": 2019,
+      "how": "Picture files can carry these codes instead of a full profile."
+    },
+    {
+      "work": "ITU-T H.273",
+      "kind": "standard",
+      "year": 2016,
+      "how": "Defines the code numbers and their meanings."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Recommendation ITU-T H.273",
+      "url": "https://www.itu.int/rec/T-REC-H.273",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Coding-independent code points",
+      "url": "https://en.wikipedia.org/wiki/Coding-independent_code_points",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

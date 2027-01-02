@@ -1,0 +1,31 @@
+{
+  "term": "Horizontal privilege escalation",
+  "aka": [],
+  "meaning": "A normal user gets at the data of another normal user of the same rank, for example by changing a number in the address.",
+  "definition": "Privilege escalation giving access to another user's data or functions at the same privilege level.",
+  "phrases": [
+    "changed the number in the address and saw another customer's order",
+    "stop customers from opening each other's invoices",
+    "logged in to my bank and could view a stranger's statements",
+    "one of our patients could read another patient's chart with his own ordinary login",
+    "peeking at a classmate's grades in the school portal using my own student account",
+    "swapped my user id for my friend's in the link and his profile opened",
+    "same level user reads other accounts",
+    "mailman here, it's like my mailbox key opening every other box on the wall"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Privilege escalation",
+      "url": "https://en.wikipedia.org/wiki/Privilege_escalation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Access control vulnerabilities and privilege escalation, PortSwigger",
+      "url": "https://portswigger.net/web-security/access-control",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

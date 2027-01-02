@@ -1,0 +1,31 @@
+{
+  "term": "Optical motion capture",
+  "aka": ["Optical mocap"],
+  "meaning": "Several cameras around a studio follow small shiny or glowing dots on an actor's suit, and from their views the exact position of each dot is calculated.",
+  "definition": "Motion capture that triangulates markers on a performer from multiple camera views.",
+  "phrases": [
+    "actor in a black suit with shiny balls surrounded by cameras",
+    "most exact way to record body movement in a studio",
+    "making-of shows red-glowing cameras all round an empty hall",
+    "we own a hall, how many cameras and shiny dots for the most exact recording",
+    "last of us making-of, actors with grey balls on and cameras along the ceiling",
+    "little balls light up in the camera picture, everything else is black",
+    "cameras track reflective balls on suit",
+    "my bike reflectors light up in headlights, is that how they film actors for games"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Motion capture",
+      "url": "https://en.wikipedia.org/wiki/Motion_capture",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mocap Technology: Optical, Markerless & AI Motion Capture | RebusFarm",
+      "url": "https://rebusfarm.net/blog/how-motion-capture-works-from-optical-markers-to-ai-powered-mocap",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

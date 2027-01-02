@@ -1,0 +1,31 @@
+{
+  "term": "Render tree",
+  "aka": ["Layout tree", "Frame tree"],
+  "meaning": "Before drawing a page, the browser combines content and styling into an internal list of only what will be visible, leaving out hidden parts.",
+  "definition": "Internal tree of boxes to be displayed, each with its computed style.",
+  "phrases": [
+    "which elements does the browser really draw, and which does it skip",
+    "what does the browser build from HTML and CSS before drawing",
+    "hidden menu is in the page code but takes up no space",
+    "does the browser still spend work on things i set to display none",
+    "google's web fundamentals drawing where html tree and css tree join into a third",
+    "head part and hidden boxes are in my code but not in what gets drawn",
+    "html plus css visible boxes only",
+    "does a browser make a second list of who is really on stage in costume"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Inside look at modern web browser, part 3",
+      "url": "https://developer.chrome.com/blog/inside-browser-part3",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Critical rendering path - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/Critical_rendering_path",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

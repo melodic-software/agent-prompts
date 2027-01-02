@@ -1,0 +1,31 @@
+{
+  "term": "Binary module interface",
+  "aka": ["BMI", "compiled module interface"],
+  "meaning": "A file the C++ compiler saves after reading the public part of a code unit, so other files importing that unit need not have its text read again.",
+  "definition": "Compiler-specific precompiled form of a C++ module interface, read by importing translation units.",
+  "phrases": [
+    "what are the .pcm, .ifc and .gcm files my C++ compiler writes",
+    "C++ import fails because the compiled description of the unit is missing",
+    "why must one C++ file compile before others can import it",
+    "import std fails because clang cannot open some .pcm file",
+    "visual studio drops .ifc files next to my objects since i use import",
+    "i wrote export module in c++ and two files came out instead of one",
+    "precompiled c++20 import description file",
+    "summary card of a book so others need not read it all, for c++ imports"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Standard C++ Modules - Clang documentation",
+      "url": "https://clang.llvm.org/docs/StandardCPlusPlusModules.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "C++ Modules - Using the GNU Compiler Collection",
+      "url": "https://gcc.gnu.org/onlinedocs/gcc/C_002b_002b-Modules.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

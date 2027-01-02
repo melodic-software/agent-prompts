@@ -1,0 +1,38 @@
+{
+  "term": "SLA",
+  "aka": ["Service level agreement"],
+  "meaning": "A promise in the contract with customers about how reliable a service will be, and what they get back if the provider breaks it.",
+  "definition": "Contract between provider and customer stating service levels and consequences of missing them.",
+  "phrases": [
+    "provider was down all day, do I get money back",
+    "contract that guarantees our hosting works 99.9 percent of the time",
+    "where does the cloud company promise how reliable it is",
+    "hosting company was offline for six hours, what am i entitled to",
+    "amazon puts credits on the bill when its cloud misses the promised uptime",
+    "page of legal text with uptime percentages and the refund for each",
+    "uptime guarantee with refund, signed",
+    "pizza is free if it takes longer than thirty minutes, but for internet services"
+  ],
+  "examples": [
+    {
+      "work": "Amazon EC2",
+      "kind": "software",
+      "year": null,
+      "how": "Its published agreement promises uptime and credits if it is missed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Service-level agreement",
+      "url": "https://en.wikipedia.org/wiki/Service-level_agreement",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Service Level Objectives - Google SRE Book",
+      "url": "https://sre.google/sre-book/service-level-objectives/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

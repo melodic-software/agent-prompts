@@ -1,0 +1,49 @@
+{
+  "term": "Mutual exclusion",
+  "aka": [],
+  "meaning": "Making sure only one worker touches a shared thing at a time, while the others wait their turn.",
+  "definition": "Synchronization property allowing at most one thread or process at a time into a critical section.",
+  "phrases": [
+    "two parts of my program change the same number and corrupt it",
+    "only one at a time may use this file",
+    "like a single bathroom key, for program workers",
+    "stop double booking when requests arrive together",
+    "counter ends up wrong when many threads add to it",
+    "textbook property that locks are meant to provide",
+    "take turns on shared data",
+    "Peterson's algorithm teaches how to achieve what"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Verse Glossary | Fortnite Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/fortnite/verse-glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Writings of Leslie Lamport",
+      "url": "https://lamport.azurewebsites.net/pubs/pubs.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reading 23: Mutual Exclusion",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/23-mutual-exclusion/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Programming in Game Space: How to Represent Parallel Programming Concepts in an Educational Game",
+      "url": "https://chomsky.uni-trier.de/Lehre/Sommer-2021/Seminar-Sommer2021/Diehl/Programming%20in%20Game%20Space.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mutual exclusion",
+      "url": "https://en.wikipedia.org/wiki/Mutual_exclusion",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

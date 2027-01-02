@@ -1,0 +1,38 @@
+{
+  "term": "Variational autoencoder",
+  "aka": ["VAE"],
+  "meaning": "A network that learns to squeeze pictures into a few numbers and rebuild them, keeping those numbers so orderly that random new ones also yield believable pictures.",
+  "definition": "Autoencoder that encodes data as latent probability distributions, regularized toward a prior, and decodes samples.",
+  "phrases": [
+    "squeeze pictures into a few numbers that I can also pick at random",
+    "slide smoothly from one face to another by changing a few numbers",
+    "what is the separate file that fixes washed-out colors in image AI",
+    "i want new faces from random digits, but my compressor only gives garbage for them",
+    "the 2013 amsterdam paper with the smoothly changing handwritten digits",
+    "i turn two dials, and the written seven slowly becomes a nine",
+    "compress photos, then invent new ones",
+    "police sketch from ten digits: describe a face that short, then draw it again"
+  ],
+  "examples": [
+    {
+      "work": "Stable Diffusion",
+      "kind": "software",
+      "year": null,
+      "how": "Uses one to convert between pictures and compact latents."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Procedural Content Generation via Knowledge Transformation (PCG-KT)",
+      "url": "https://arxiv.org/pdf/2305.00644",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Variational autoencoder",
+      "url": "https://en.wikipedia.org/wiki/Variational_autoencoder",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

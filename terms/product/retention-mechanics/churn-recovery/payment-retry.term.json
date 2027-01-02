@@ -1,0 +1,31 @@
+{
+  "term": "Payment retry",
+  "aka": ["failed payment retry"],
+  "meaning": "When a monthly card charge is declined, the company automatically tries the same charge again a few days later, hoping it goes through this time.",
+  "definition": "Scheduled or intelligently timed new attempt to collect a declined recurring charge.",
+  "phrases": [
+    "card declined but they charged it again three days later",
+    "automatically try the charge again when a customer's card fails",
+    "subscription went through on the second attempt after payday",
+    "account was empty on the first, on the fifth there is money, can we charge then",
+    "stripe picks a better day and runs the declined card once more",
+    "bank statement says refused on monday, and on thursday the same amount is gone",
+    "charge declined card again later",
+    "nobody opened when i came for the rent, so i ring again on friday"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Automate payment retries",
+      "url": "https://docs.stripe.com/billing/revenue-recovery/smart-retries",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Retain Payment Recovery: How It Works & Retry Cadence - Help Center - Paddle",
+      "url": "https://www.paddle.com/help/profitwell-metrics/retain/how-it-works/retain-payment-recovery-how-it-works-retry-cadence",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

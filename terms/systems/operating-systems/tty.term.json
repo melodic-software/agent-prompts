@@ -1,0 +1,31 @@
+{
+  "term": "TTY",
+  "aka": [],
+  "meaning": "The text connection a program has when a person is typing to it directly, not feeding it a file.",
+  "definition": "Terminal device through which a process reads from and writes to an interactive user.",
+  "phrases": [
+    "error says the input device is not interactive",
+    "colors disappear when I pipe the output",
+    "docker needs -it to type, what is missing",
+    "program asks for password only when a person is there",
+    "what do those three letters in ps output mean",
+    "command behaves differently in CI than in my shell",
+    "old teletype name for a terminal device",
+    "is a human typing or is it a script"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Process group",
+      "url": "https://en.wikipedia.org/wiki/Process_group",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Command Line Interface Guidelines",
+      "url": "https://clig.dev/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

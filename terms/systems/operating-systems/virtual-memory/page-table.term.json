@@ -1,0 +1,31 @@
+{
+  "term": "Page table",
+  "aka": [],
+  "meaning": "The list the system keeps for each program to tell where each block of the program's own addresses really lies in the computer's memory.",
+  "definition": "Per-process data structure mapping virtual pages to physical frames, with access permissions.",
+  "phrases": [
+    "How can two programs use the same address without mixing their data?",
+    "Find the real RAM location behind an address in my program",
+    "My computer science lecture maps virtual addresses to frames",
+    "my toy kernel must say which program address belongs to which piece of ram",
+    "the structure that the cr3 register points to on intel processors",
+    "in class we look up number 5 and it says frame 12, present bit 1",
+    "program address to ram location list",
+    "seating chart from the program's numbers to the real chairs in ram"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Page Tables - The Linux Kernel documentation",
+      "url": "https://docs.kernel.org/mm/page_tables.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Page table",
+      "url": "https://en.wikipedia.org/wiki/Page_table",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

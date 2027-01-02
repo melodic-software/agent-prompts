@@ -1,0 +1,32 @@
+{
+  "term": "Clip audition",
+  "aka": ["audition"],
+  "meaning": "I want to keep several alternative takes in the same place of my edit and flip between them to see which one works best.",
+  "definition": "Group of alternative clips at one timeline position, one active and the others swappable.",
+  "phrases": [
+    "try several takes in the same place without rebuilding the edit",
+    "keep spare versions of a shot together and swap them quickly",
+    "show the director three alternatives of one shot inside the scene",
+    "i keep deleting and re-adding two versions of the joke just to compare them",
+    "final cut pro has a little spotlight icon to flip through other takes",
+    "i press an arrow and the other take drops into the same gap",
+    "swap alternate takes in place",
+    "actors try out for one part, here pieces of video try out for one spot"
+  ],
+  "examples": [
+    {
+      "work": "Final Cut Pro",
+      "kind": "software",
+      "year": null,
+      "how": "Groups alternative clips in the timeline and lets editors switch between them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Final Cut Pro User Guide for Mac",
+      "url": "https://support.apple.com/en-bh/guide/final-cut-pro/verbbd353d6/mac",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "term": "Parity (storage)",
+  "aka": ["parity block"],
+  "meaning": "Extra calculated information kept so that a missing or damaged piece can be worked out again.",
+  "definition": "Redundant data computed from other data, used to detect errors or rebuild lost parts.",
+  "phrases": [
+    "how can a disk die without losing files",
+    "extra bits that check data for errors",
+    "rebuild a missing drive from the others",
+    "cheaper than keeping a full copy",
+    "XOR blocks across my drives",
+    "what is the spare math data in the array",
+    "detect a flipped bit",
+    "one drive's worth of space used for protection"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "md(4) Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man4/md.4.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "zpoolconcepts(7), OpenZFS",
+      "url": "https://openzfs.github.io/openzfs-docs/man/master/7/zpoolconcepts.7.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Error detection and correction",
+      "url": "https://en.wikipedia.org/wiki/Error_detection_and_correction",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is Network Attached Storage (NAS)? | IBM",
+      "url": "https://www.ibm.com/think/topics/network-attached-storage",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

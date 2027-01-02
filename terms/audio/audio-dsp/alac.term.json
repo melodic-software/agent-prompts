@@ -1,0 +1,43 @@
+{
+  "term": "ALAC",
+  "aka": ["Apple Lossless", "Apple Lossless Audio Codec"],
+  "meaning": "A way to make songs take about half the space on phones and computers from one big brand without losing any sound detail.",
+  "definition": "Lossless audio codec developed by Apple.",
+  "phrases": [
+    "shrink my CD collection for iPhone without losing quality",
+    "iPhone will store full quality songs but in smaller files",
+    "m4a file that is much bigger than the usual ones",
+    "i want my ripped discs perfect on my iphone but not huge",
+    "like the lossless setting in apple music",
+    "my itunes library shows m4a files around thirty megabytes per song",
+    "apple codec shrinks without quality loss",
+    "uncle: the apple kind of zip for songs that keeps everything"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "FFmpeg Codecs Documentation",
+      "url": "https://ffmpeg.org/ffmpeg-codecs.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of digital audio",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_digital_audio",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Media container formats",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Containers",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "High-Quality Music Formats with Lossless Audio",
+      "url": "https://www.masteringbox.com/learn/lossless-audio-high-quality-music-formats",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

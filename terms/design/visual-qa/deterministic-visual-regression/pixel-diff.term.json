@@ -1,0 +1,37 @@
+{
+  "term": "Pixel diff",
+  "aka": ["pixel-by-pixel comparison", "pixel comparison"],
+  "meaning": "A computer compares two pictures dot by dot and marks every dot whose color is not the same.",
+  "definition": "Image comparison checking each pixel's color against the same position in another image.",
+  "phrases": [
+    "mark every single dot that changed between two screenshots",
+    "find out whether two pictures are exactly identical",
+    "a browser test fails because a few dots at letter edges changed color",
+    "the export is off by one shade somewhere, i want every spot listed",
+    "spot the difference puzzle from the newspaper, solved by a program dot for dot",
+    "i get a third image where all unequal points are red",
+    "compare images point by point",
+    "two cross-stitch charts, which stitches have another color, and please count every one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Semantics for 2D Rasterization",
+      "url": "https://arxiv.org/pdf/2603.23696",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "What is Visual Regression Testing? | BrowserStack",
+      "url": "https://www.browserstack.com/percy/visual-regression-testing",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "jest-image-snapshot",
+      "url": "https://github.com/americanexpress/jest-image-snapshot",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

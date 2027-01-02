@@ -1,0 +1,31 @@
+{
+  "term": "Software attestation",
+  "aka": ["Artifact attestation", "Signed attestation"],
+  "meaning": "We want a signed statement attached to one exact program file, saying something checkable about it, such as how it was made, tested or inspected.",
+  "definition": "Authenticated statement of metadata about a software artifact, identified by its digest.",
+  "phrases": [
+    "attach signed proof to our release that it passed the tests",
+    "a statement about a file that nobody can alter or move to another file",
+    "GitHub project page offers a signed record for each download",
+    "an auditor wants evidence that this exact file went through our malware scan",
+    "car inspection sticker belongs to one license plate, i want that for a program file",
+    "a little sealed note says who tested it and names the file by its hash",
+    "signed claim about one file",
+    "notary asking: can someone vouch under his name that this very program was examined"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "SLSA: Software attestations",
+      "url": "https://slsa.dev/attestation-model",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Artifact attestations - GitHub Docs",
+      "url": "https://docs.github.com/en/actions/concepts/security/artifact-attestations",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

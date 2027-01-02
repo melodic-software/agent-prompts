@@ -1,0 +1,31 @@
+{
+  "term": "Long polling",
+  "aka": ["HTTP long polling", "Hanging GET"],
+  "meaning": "The browser asks for news, the server holds back its answer until something happens or time runs out, and the browser then immediately asks again.",
+  "definition": "Server push emulation: server holds an HTTP request open until data or timeout, then client re-requests.",
+  "phrases": [
+    "get new messages quickly without asking the server every second",
+    "request stays pending for half a minute and then answers, is that normal",
+    "chat bot waits on an open request until somebody writes to it",
+    "websockets are blocked by our old proxy but the chat must still feel instant",
+    "telegram getupdates with timeout 30 just sits there until somebody writes",
+    "in the network tab one request hangs, ends, and right away the next one hangs",
+    "server holds request until new data",
+    "operator stays silent until there is news, then i hang up and call back"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 6202: Known Issues and Best Practices for Long Polling and Streaming in Bidirectional HTTP",
+      "url": "https://www.rfc-editor.org/rfc/rfc6202.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Long polling",
+      "url": "https://en.wikipedia.org/wiki/Long_polling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

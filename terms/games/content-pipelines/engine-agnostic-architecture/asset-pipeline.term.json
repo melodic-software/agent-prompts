@@ -1,0 +1,38 @@
+{
+  "term": "Asset pipeline",
+  "aka": ["Asset conditioning pipeline", "resource pipeline", "content pipeline"],
+  "meaning": "The whole route a model, picture or sound travels, from the artist's program through conversion and checks until it appears in the running game.",
+  "definition": "Toolchain that carries source assets from DCC tools through conversion into the running game.",
+  "phrases": [
+    "how does a 3D model get from the artist into the game",
+    "artists wait for programmers each time they want new art in-game",
+    "set up automatic steps from drawing program to finished game file",
+    "five hand conversions and three days before a new character shows up in our build",
+    "godot converts my png by itself when i drop it in the folder, what happens there",
+    "i painted a sword, what has to happen until i can swing it in the game",
+    "art source to engine conversion steps",
+    "i run a factory line, what is the conveyor belt for drawings in a game company"
+  ],
+  "examples": [
+    {
+      "work": "MonoGame",
+      "kind": "software",
+      "year": null,
+      "how": "Its content pipeline converts images, sounds and models for games to load."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Content Pipeline - MonoGame",
+      "url": "https://docs.monogame.net/articles/getting_started/content_pipeline/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data-Driven Design",
+      "url": "https://www.cs.cornell.edu/courses/cs3152/2025sp/lectures/lecture11/slides-11.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

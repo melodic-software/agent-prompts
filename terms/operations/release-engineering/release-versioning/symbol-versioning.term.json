@@ -1,0 +1,31 @@
+{
+  "term": "Symbol versioning",
+  "aka": [],
+  "meaning": "A shared system library keeps old and new forms of the same function under labels, so programs built years ago still find the one they expect.",
+  "definition": "Shared-library mechanism that tags symbols with versions, letting several versions of one function coexist.",
+  "phrases": [
+    "error says version GLIBC_2.34 not found when I start a program",
+    "change a library function without breaking programs that are already built",
+    "program built on new Linux will not start on an older one",
+    "i have to change how a function in my library works, but old compiled programs must still run",
+    "glibc keeps an old memcpy for old programs and a new one for new programs",
+    "when i list the functions of the library, there is an @ and a number behind each",
+    "linux library functions with @ labels",
+    "the hardware store sells the old and the new screw under one name with different tags"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Symbol Versioning",
+      "url": "https://refspecs.linuxfoundation.org/LSB_5.0.0/LSB-Core-generic/LSB-Core-generic/symversion.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "All about symbol versioning",
+      "url": "https://maskray.me/blog/2020-11-26-all-about-symbol-versioning",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

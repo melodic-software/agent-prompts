@@ -1,0 +1,44 @@
+{
+  "term": "Multi-touch",
+  "aka": [],
+  "meaning": "The screen feels several fingers at the same time, each in its own place, so I can use two hands or play chords on it.",
+  "definition": "Touch-surface capability to detect and track two or more simultaneous contact points.",
+  "phrases": [
+    "screen that notices all my fingers at once",
+    "my tablet only reacts to one finger, I want several",
+    "playing piano chords on a tablet screen",
+    "two kids want to play air hockey on one tablet together",
+    "fruit ninja lets me slice with both hands at once",
+    "i put down three fingers and saw three dots on the glass",
+    "touchscreen with more than one finger",
+    "typist wants glass that feels all ten fingers, not only the pointing one"
+  ],
+  "examples": [
+    {
+      "work": "iPhone",
+      "kind": "device",
+      "year": null,
+      "how": "Its touchscreen follows several fingers, for example to zoom photos."
+    },
+    {
+      "work": "Reactable",
+      "kind": "device",
+      "year": null,
+      "how": "Musicians touch and move objects on a glowing table together."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pointer Events",
+      "url": "https://www.w3.org/TR/pointerevents/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Multi-touch",
+      "url": "https://en.wikipedia.org/wiki/Multi-touch",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

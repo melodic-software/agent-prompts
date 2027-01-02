@@ -1,0 +1,49 @@
+{
+  "term": "Linear regression",
+  "aka": [],
+  "meaning": "Drawing the best straight line through the data to predict a number from one or more other numbers.",
+  "definition": "Regression model predicting a numeric target as a weighted sum of inputs plus an intercept.",
+  "phrases": [
+    "predict price from size with a straight line",
+    "add a trendline to my scatter plot",
+    "simplest way to forecast a number",
+    "how much does each extra bedroom add?",
+    "fit a line that is closest to all dots",
+    "y equals mx plus b from real data",
+    "baseline model before trying anything fancy",
+    "line of best fit, what is the proper name"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Time-related feature engineering, scikit-learn",
+      "url": "https://scikit-learn.org/stable/auto_examples/applications/plot_cyclical_feature_engineering.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WindowFeatures",
+      "url": "https://feature-engine.trainindata.com/en/latest/user_guide/timeseries/forecasting/WindowFeatures.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Optimizing Challenge in an Educational Game Using Large-Scale Design Experiments",
+      "url": "https://www.stat.cmu.edu/~brian/463-663/project-part-one/Optimizing%20Challenge.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Overfitting",
+      "url": "https://en.wikipedia.org/wiki/Overfitting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is Logistic Regression? | IBM",
+      "url": "https://www.ibm.com/think/topics/logistic-regression",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

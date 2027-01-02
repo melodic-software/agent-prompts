@@ -1,0 +1,40 @@
+{
+  "term": "Plural rules",
+  "aka": ["CLDR plural rules", "pluralization rules"],
+  "meaning": "For each language, a small test looks at the amount and decides which word form follows: 1 file, 2 files, but in Russian 21 works like 1.",
+  "definition": "Per-language conditions that map a number to its plural category.",
+  "phrases": [
+    "app says \"1 files\" and \"1 new messages\"",
+    "choose the correct word form after any amount in Russian or Arabic",
+    "where is the list of which amounts use which word form per language",
+    "my polish app says 5 pliki but it should be 5 plików",
+    "that line in gettext files with nplurals and n != 1",
+    "it says 1 messages and 2 message, always the wrong ending",
+    "when singular when several each language",
+    "mum says in russian it is twenty-one apple, not twenty-one apples, why",
+    "pluralization",
+    "plural rules"
+  ],
+  "examples": [
+    {
+      "work": "GNU gettext",
+      "kind": "software",
+      "year": null,
+      "how": "Each translation file states a formula that picks the right form."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Plural Rules (Unicode CLDR)",
+      "url": "https://cldr.unicode.org/index/cldr-spec/plural-rules",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Intl.PluralRules (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/PluralRules",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Kernel inception distance",
+  "aka": ["KID"],
+  "meaning": "A number for how closely a whole batch of AI pictures resembles real ones, which stays fair even when only a few hundred pictures are compared.",
+  "definition": "Unbiased distributional metric: squared maximum mean discrepancy between Inception features of generated and real images.",
+  "phrases": [
+    "compare my AI pictures with real photos when I only have few",
+    "score for image generators that doesn't depend on how many samples I use",
+    "paper lists a second realism number next to FID, lower is better",
+    "my test set has only 500 images and the usual realism score swings wildly",
+    "score the stylegan2-ada paper used for tiny sets such as old portrait paintings",
+    "i run the comparison twice with a handful of samples and the result barely changes",
+    "realism score for small test sets",
+    "can you judge a bakery fairly from ten rolls, only here it's fake photos"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Demystifying MMD GANs",
+      "url": "https://arxiv.org/abs/1801.01401",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "User-Centred Artificial Intelligence for Game Design and Development with GAGeTx",
+      "url": "https://bura.brunel.ac.uk/bitstream/2438/30775/1/FulltextThesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

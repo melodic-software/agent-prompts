@@ -1,0 +1,38 @@
+{
+  "term": "Sprite sheet",
+  "aka": [],
+  "meaning": "One image file with all the poses of a game character side by side in rows, which the game shows one after another.",
+  "definition": "Single image holding many sprites or animation frames, often in a regular grid.",
+  "phrases": [
+    "picture with every walking pose of a character in a grid",
+    "put all my animation drawings into one file for the game",
+    "ripped images of old game characters with all poses on one page",
+    "tutorial wants a single picture with eight running frames, where do i get one",
+    "site the spriters resource has mario with every jump and run on one page",
+    "i opened the png and there are twenty little knights, each a bit different",
+    "character poses grid png file",
+    "flip book pages all laid out on one large paper for a game"
+  ],
+  "examples": [
+    {
+      "work": "RPG Maker",
+      "kind": "software",
+      "year": null,
+      "how": "Uses character images with walking poses arranged in a grid."
+    }
+  ],
+  "sources": [
+    {
+      "title": "2D sprite animation - Godot Engine documentation",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/2d/2d_sprite_animation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sprite sheet",
+      "url": "https://en.wikipedia.org/wiki/Sprite_sheet",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

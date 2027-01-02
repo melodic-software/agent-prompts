@@ -1,0 +1,44 @@
+{
+  "term": "Prepared statement",
+  "aka": ["parameterized statement"],
+  "meaning": "Send the question once with blanks in it, then only fill in the values each time; it runs faster, and typed-in text can never act as a command.",
+  "definition": "Statement parsed once with placeholders, then executed repeatedly with parameter values sent separately.",
+  "phrases": [
+    "stop text typed into a form from being run as a command",
+    "run the same query thousands of times with different values only",
+    "query with question marks where the values go",
+    "how do i put the visitor's search word into sql safely",
+    "the cure for little bobby tables in the xkcd comic",
+    "php code with prepare, then bind_param, then execute, what is that",
+    "placeholders, bind values, no injection",
+    "form letter with dear blank, only the names get filled in, for database questions"
+  ],
+  "examples": [
+    {
+      "work": "JDBC",
+      "kind": "software",
+      "year": null,
+      "how": "Java programs use its PreparedStatement interface."
+    },
+    {
+      "work": "PostgreSQL",
+      "kind": "software",
+      "year": null,
+      "how": "Offers PREPARE and EXECUTE commands."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PostgreSQL documentation: PREPARE",
+      "url": "https://www.postgresql.org/docs/current/sql-prepare.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Prepared statement",
+      "url": "https://en.wikipedia.org/wiki/Prepared_statement",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

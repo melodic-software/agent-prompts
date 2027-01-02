@@ -1,0 +1,50 @@
+{
+  "term": "Color primaries",
+  "aka": ["Primaries"],
+  "meaning": "The exact red, green and blue from which a screen or a video format mixes all its other colors. They form the corners of its color triangle.",
+  "definition": "Chromaticities of the base lights, usually red, green and blue, that span an additive color gamut.",
+  "phrases": [
+    "which exact red, green and blue does this video format mix from",
+    "video colors look dull because the file names the wrong red, green and blue",
+    "three corner points of the color triangle in a monitor specification",
+    "encoder asks bt709 or bt2020 for the basic three, what am i choosing",
+    "laser tv adverts brag about a purer red, green and blue to mix from",
+    "magnifier on the screen shows three kinds of dots, how red is that red exactly",
+    "base red green blue of screen",
+    "i mix everything from three tubes of paint, which three tubes does a tv have"
+  ],
+  "examples": [
+    {
+      "work": "Rec. 2020",
+      "kind": "standard",
+      "year": 2012,
+      "how": "Defines very pure red, green and blue for ultra-high-definition television."
+    },
+    {
+      "work": "Rec. 709",
+      "kind": "standard",
+      "year": 1990,
+      "how": "Defines the red, green and blue of high-definition television."
+    }
+  ],
+  "sources": [
+    {
+      "title": "W3C: Portable Network Graphics (PNG) Specification",
+      "url": "https://www.w3.org/TR/png-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Color depth",
+      "url": "https://en.wikipedia.org/wiki/Color_depth",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CG Cinematography, Chapter 1: Color Management",
+      "url": "https://chrisbrejon.com/cg-cinematography/chapter-1-color-management/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

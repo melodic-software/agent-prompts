@@ -1,0 +1,44 @@
+{
+  "term": "High-poly model",
+  "aka": ["high-poly", "high-poly mesh"],
+  "meaning": "The very detailed version of a 3D model, with perhaps millions of tiny surfaces, often too heavy for a game and used to make a lighter copy.",
+  "definition": "Mesh with very many polygons carrying fine detail as real geometry, often the source for baking.",
+  "phrases": [
+    "sculpt with millions of tiny faces, too heavy for my game",
+    "keep every wrinkle and screw as real shape before making a light version",
+    "why do game artists make a detailed and a simple version",
+    "which version of my armor has the real dents, the one i copy the bumps from",
+    "the figure as it comes out of zbrush, with every pore really there",
+    "when i show the wires the whole model goes black because there are so many",
+    "heavy version with all details",
+    "the fine master a toy factory sculpts before casting the simple cheap figure"
+  ],
+  "examples": [
+    {
+      "work": "ZBrush",
+      "kind": "software",
+      "year": null,
+      "how": "Artists sculpt models with millions of polygons."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Retopology",
+      "url": "https://en.wikipedia.org/wiki/Retopology",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Marmoset: Toolbag Baking Tutorial",
+      "url": "https://marmoset.co/posts/toolbag-baking-tutorial/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Texture Baking",
+      "url": "https://wiki.polycount.com/wiki/Texture_Baking",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

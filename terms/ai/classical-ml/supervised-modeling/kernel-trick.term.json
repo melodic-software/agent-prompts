@@ -1,0 +1,31 @@
+{
+  "term": "Kernel trick",
+  "aka": ["Kernel substitution"],
+  "meaning": "No straight line separates my two groups, so I want to work as if the data had many more dimensions, without ever computing those extra coordinates.",
+  "definition": "Replacing inner products with a kernel function to work implicitly in a higher-dimensional feature space.",
+  "phrases": [
+    "separate a ring of points from the dots inside it with a flat cut",
+    "get the benefit of extra dimensions without calculating them",
+    "how can a straight-line separator produce a curved border",
+    "all squares and products of 1,000 columns fill my memory, is there a shortcut",
+    "youtube video where red and blue dots are lifted up and cut by a sheet",
+    "i swap the multiplication for another formula and the straight border comes out curved",
+    "extra dimensions without computing them",
+    "a magician makes flat dots stand up in 3d without touching them, maths version"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Support Vector Machines, scikit-learn",
+      "url": "https://scikit-learn.org/stable/modules/svm.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Kernel method",
+      "url": "https://en.wikipedia.org/wiki/Kernel_method",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

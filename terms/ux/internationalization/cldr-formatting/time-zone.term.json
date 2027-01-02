@@ -1,0 +1,38 @@
+{
+  "term": "Time zone",
+  "aka": ["timezone"],
+  "meaning": "It is morning here but evening for my friend abroad: regions of the world whose clocks all show the same hour.",
+  "definition": "Region observing a uniform standard time, expressed as an offset from UTC.",
+  "phrases": [
+    "my online meeting shows up three hours too early",
+    "show the event start in each visitor's own clock time",
+    "phone changed its clock by itself after my flight landed",
+    "my calls to sydney keep landing in the middle of their night",
+    "new year's eve on tv, australia has fireworks while we eat lunch",
+    "five clocks in the hotel lobby with city names and every one differs",
+    "different clock hours around the world",
+    "why is grandma in america still asleep when i come home from school"
+  ],
+  "examples": [
+    {
+      "work": "Google Calendar",
+      "kind": "software",
+      "year": null,
+      "how": "Shows the same meeting at each guest's own local hour."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Working with Time and Timezones (W3C)",
+      "url": "https://www.w3.org/TR/timezone/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Time zone",
+      "url": "https://en.wikipedia.org/wiki/Time_zone",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

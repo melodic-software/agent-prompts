@@ -1,0 +1,31 @@
+{
+  "term": "Extrinsic sizing",
+  "aka": [],
+  "meaning": "A box gets its width or height from outside, such as a set number or a share of the space around it, no matter what is in it.",
+  "definition": "CSS sizing determined by context or specified values, without regard to content.",
+  "phrases": [
+    "My button stays the same width even when its text is too long",
+    "I want boxes sized by the space around them, not their text",
+    "Words spill out because the box was given a set width",
+    "all buttons should be equally wide, whether they say ok or cancel order",
+    "solitaire cards all have the same size, whatever is printed on them",
+    "i type more and more words in and the box does not grow one bit",
+    "box size regardless of content",
+    "at the post office the standard parcel is the same for a ring or a book"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Box Sizing Module Level 3, W3C",
+      "url": "https://www.w3.org/TR/css-sizing-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Sidebar: Every Layout",
+      "url": "https://every-layout.dev/layouts/sidebar/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

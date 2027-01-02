@@ -1,0 +1,31 @@
+{
+  "term": "Bayer filter",
+  "aka": ["Bayer pattern", "Bayer CFA"],
+  "meaning": "A mosaic of tiny red, green and blue windows over a camera's chip, half of them green, so that each spot records only one color.",
+  "definition": "Color filter array repeating a 2×2 tile of two green, one red and one blue filter.",
+  "phrases": [
+    "why does a raw camera picture look like a green checkerboard up close",
+    "tiny colored squares on top of a camera chip, twice as many green",
+    "how does one camera chip see color at all",
+    "writing my own raw photo reader, every pixel has only one color value, why",
+    "put my old canon's sensor under a microscope and saw a red green blue patchwork",
+    "every second pixel is green, the others take turns being red and blue",
+    "rggb color mosaic over sensor",
+    "stained glass windows over a camera chip, mostly green panes"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bayer filter",
+      "url": "https://en.wikipedia.org/wiki/Bayer_filter",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Gerstner wave",
+  "aka": ["trochoidal wave"],
+  "meaning": "A formula for rough sea where surface points travel in circles, so they bunch up at the top and give sharp peaks and broad, flat valleys.",
+  "definition": "Periodic wave whose surface particles move in circles, giving sharp crests and flat troughs.",
+  "phrases": [
+    "my ocean looks like soft rolling hills, I want pointy peaks",
+    "cheap formula for choppy sea without computing real water",
+    "points on the water should move in circles, not only up and down",
+    "moving my water mesh only up and down looks like a blanket in the wind",
+    "unity water shader tutorial where the vertices also slide sideways",
+    "i watch a cork and it goes around in a loop while the crest passes",
+    "sharp crest wide trough formula",
+    "my painted sea looks like an egg box, i want tents with floor between them"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Trochoidal wave",
+      "url": "https://en.wikipedia.org/wiki/Trochoidal_wave",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems, Chapter 1: Effective Water Simulation from Physical Models",
+      "url": "https://developer.nvidia.com/gpugems/gpugems/part-i-natural-effects/chapter-1-effective-water-simulation-physical-models",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

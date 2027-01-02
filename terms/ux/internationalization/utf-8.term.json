@@ -1,0 +1,49 @@
+{
+  "term": "UTF-8",
+  "aka": [],
+  "meaning": "The usual way of storing text as bytes so that any language and emoji survive, while plain English takes one byte per letter.",
+  "definition": "Variable-width Unicode character encoding using one to four bytes per code point, compatible with ASCII.",
+  "phrases": [
+    "accented letters show up as weird symbols, which setting fixes it",
+    "what should I save my text files as for all languages",
+    "emoji turn into question marks in my database",
+    "é appears as Ã© on my page",
+    "the standard way to store any alphabet in bytes",
+    "meta charset value for a website",
+    "English is one byte but Chinese takes three, why",
+    "encode text so nothing gets garbled"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Verse Glossary | Fortnite Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/fortnite/verse-glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "W3C: Portable Network Graphics (PNG) Specification",
+      "url": "https://www.w3.org/TR/png-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RFC 6455: The WebSocket Protocol",
+      "url": "https://www.rfc-editor.org/rfc/rfc6455.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Go Programming Language Specification",
+      "url": "https://go.dev/ref/spec",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

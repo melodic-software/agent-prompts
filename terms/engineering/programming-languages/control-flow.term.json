@@ -1,0 +1,55 @@
+{
+  "term": "Control flow",
+  "aka": ["flow of control"],
+  "meaning": "The path a computer takes through the code: which line comes next, when it skips, repeats or jumps elsewhere.",
+  "definition": "Order in which a program executes its statements, including branches, loops and calls.",
+  "phrases": [
+    "in what order does my code run",
+    "why does the program skip this line",
+    "follow the path through ifs and loops in a script",
+    "i cannot work out why my script jumps past half of it",
+    "stepping through lines in a debugger and watching the arrow hop around",
+    "the computer goes down the lines then suddenly goes back up",
+    "execution order branches loops jumps",
+    "like a flowchart showing which instruction happens next"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "WebGPU Shading Language",
+      "url": "https://www.w3.org/TR/WGSL/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Static Program Analysis, Møller and Schwartzbach",
+      "url": "https://cs.au.dk/~amoeller/spa/spa.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memory-Efficient Object-Oriented Programming on GPUs",
+      "url": "https://arxiv.org/pdf/1908.05845",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tutorial on Static Inference of Numeric Invariants by Abstract Interpretation",
+      "url": "https://hal.science/hal-01657536/document",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Final Design Report for Prince of Pride: A Social AI Game",
+      "url": "https://digital.wpi.edu/downloads/b5644t04m?locale=it",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

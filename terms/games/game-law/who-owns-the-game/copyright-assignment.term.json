@@ -1,0 +1,38 @@
+{
+  "term": "Copyright assignment",
+  "aka": ["assignment", "assignment of copyright"],
+  "meaning": "The creator signs a paper that makes somebody else the owner of the picture, music or code, so the creator no longer decides over it.",
+  "definition": "Transfer of copyright ownership from one party to another, usually by signed written instrument.",
+  "phrases": [
+    "how do I make sure our studio really owns the freelance art",
+    "composer signed a paper and now the song belongs to the publisher",
+    "paying an artist did not make the picture mine, what is missing",
+    "i need a paper from the freelancer that makes the drawings ours for good",
+    "the free software foundation asked gcc helpers to hand over their code on paper",
+    "i put my name under it, and from then on my song belonged to them",
+    "transfer ownership of artwork contract",
+    "like handing over the car papers, but for a melody"
+  ],
+  "examples": [
+    {
+      "work": "GNU Emacs",
+      "kind": "software",
+      "year": null,
+      "how": "Larger contributions require assigning copyright to the Free Software Foundation."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Authorship and Moral Rights in Video Games",
+      "url": "https://press-start.gla.ac.uk/press-start/article/download/26/22/227",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Employment",
+      "url": "https://en.wikipedia.org/wiki/Employment",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

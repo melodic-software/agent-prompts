@@ -1,0 +1,43 @@
+{
+  "term": "Stat",
+  "aka": ["statistic"],
+  "meaning": "The numbers that describe a character, like strength, speed or health.",
+  "definition": "Numeric value describing a character, item or creature that game rules calculate with.",
+  "phrases": [
+    "numbers on my character sheet like strength and speed",
+    "give each monster values for health and attack",
+    "where do I put points when my hero levels up",
+    "what does this number next to the sword mean",
+    "bars showing how fast and strong each fighter is",
+    "values that decide how hard someone hits",
+    "list of numbers that make one unit different from another",
+    "the little plus five on my armor"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Narrative Design in Board Games: Mapping Praxis",
+      "url": "https://wiredspace.wits.ac.za/server/api/core/bitstreams/0a33937e-0cb0-4291-98ef-ff542034913b/content",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Narrative",
+      "url": "https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/12040/chapter.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GURPS",
+      "url": "https://en.wikipedia.org/wiki/GURPS",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Monsters – Dungeon World SRD",
+      "url": "https://www.dungeonworldsrd.com/monsters/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

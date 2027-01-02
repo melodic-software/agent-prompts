@@ -1,0 +1,31 @@
+{
+  "term": "Smooth turning",
+  "aka": ["smooth turn", "continuous turning"],
+  "meaning": "In a headset, holding the stick sideways makes the view swing around gradually, like a camera on a swivel, while your real body stays still.",
+  "definition": "Artificial locomotion that rotates the view continuously while the thumbstick is held.",
+  "phrases": [
+    "I get dizzy when I rotate with the thumbstick in VR",
+    "let the view rotate gradually with the stick instead of jumping",
+    "the rotation option in Skyrim VR that feels like a normal game",
+    "jumpy rotation pulls me out of the story, i want it to glide",
+    "pavlov vr option: push the stick and the battlefield glides round me",
+    "i stand still, push right, and the room goes round like a merry-go-round",
+    "gliding rotation with thumbstick",
+    "someone slowly spins my office chair without any clicks, but it is the game"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "XR Interaction Toolkit: Locomotion",
+      "url": "https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@2.5/manual/locomotion.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Exploring Context-aware and LLM-driven Locomotion for Immersive Virtual Reality",
+      "url": "https://arxiv.org/html/2504.17331v2",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

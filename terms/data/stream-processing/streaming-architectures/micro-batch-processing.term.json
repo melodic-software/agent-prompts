@@ -1,0 +1,33 @@
+{
+  "term": "Micro-batch processing",
+  "aka": ["Micro-batching"],
+  "meaning": "New data keeps arriving, but the system collects it for a second or so and handles each small pile in one go, over and over, instead of item by item.",
+  "definition": "Stream processing that runs a short batch job on each small increment of arriving data.",
+  "phrases": [
+    "results refresh in little jumps every second instead of item by item",
+    "handle incoming data in tiny groups every few seconds",
+    "Spark job that keeps running small jobs on newly arrived data",
+    "handling every message on its own costs too much, a second of delay is fine for us",
+    "spark streaming cuts the live feed into small chunks, what is that style",
+    "nothing happens for two seconds, then a bunch of records gets handled all together",
+    "small chunks every second, nearly live",
+    "an elevator that waits a moment to fill up instead of taking each person alone",
+    "micro-batch",
+    "micro-batching"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Structured Streaming Programming Guide (Apache Spark)",
+      "url": "https://spark.apache.org/docs/3.5.0/structured-streaming-programming-guide.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "State Management in Apache Flink (VLDB 2017)",
+      "url": "https://www.vldb.org/pvldb/vol10/p1718-carbone.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

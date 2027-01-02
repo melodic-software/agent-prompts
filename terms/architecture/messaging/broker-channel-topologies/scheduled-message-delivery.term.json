@@ -1,0 +1,31 @@
+{
+  "term": "Scheduled message delivery",
+  "aka": ["scheduled messages", "delayed message delivery"],
+  "meaning": "Hand over a message now, but have it reach the receiver only at a chosen later time, such as a reminder that should go out tomorrow at nine.",
+  "definition": "Broker feature that accepts a message now but makes it available at a later time.",
+  "phrases": [
+    "send a reminder to my program in exactly one hour",
+    "hand over a job now that should only start tomorrow",
+    "cancel the unpaid order after thirty minutes without a timer program",
+    "trial ends in fourteen days, i want the message to show up exactly then",
+    "like schedule send in gmail but for messages between my programs",
+    "i send it at noon and the other side sees nothing until five o'clock",
+    "send now arrive at set time",
+    "give the postman a birthday card today and he brings it on the right day"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Message sequencing and timestamps - Azure Service Bus",
+      "url": "https://learn.microsoft.com/en-us/azure/service-bus-messaging/message-sequencing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Messaging - Apache Pulsar",
+      "url": "https://pulsar.apache.org/docs/concepts-messaging/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

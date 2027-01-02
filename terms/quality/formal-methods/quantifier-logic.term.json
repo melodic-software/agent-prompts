@@ -1,0 +1,43 @@
+{
+  "term": "Quantifier (logic)",
+  "aka": [],
+  "meaning": "The words or symbols meaning for every one or at least one in a logical statement.",
+  "definition": "Logical operator that binds a variable and states how many of its values satisfy a formula.",
+  "phrases": [
+    "What are the upside-down A and backwards E?",
+    "Express that every user has at least one role, formally",
+    "The for all and there exists symbols",
+    "My solver times out on statements about every element",
+    "Write a rule that applies to all items in a list",
+    "What binds the variable in a logic formula?",
+    "logic words like all and some",
+    "Say that some server is always the leader, in symbols"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Dafny Reference Manual",
+      "url": "https://dafny.org/latest/DafnyRef/DafnyRef",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Specifying Systems: The TLA+ Language and Tools for Hardware and Software Engineers",
+      "url": "https://lamport.azurewebsites.net/tla/book-21-07-04.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Temporal Logic (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/logic-temporal/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Learn TLA+: Writing an Invariant",
+      "url": "https://learntla.com/core/invariants.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

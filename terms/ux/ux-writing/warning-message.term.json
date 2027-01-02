@@ -1,0 +1,31 @@
+{
+  "term": "Warning message",
+  "aka": ["warning"],
+  "meaning": "Text that tells you to be careful because something bad or permanent could happen if you continue.",
+  "definition": "UI copy alerting users to a risk or consequence before it occurs.",
+  "phrases": [
+    "popup that says this cannot be undone",
+    "tell users they might lose data before they continue",
+    "how to word a caution before deleting an account",
+    "yellow triangle notice about low storage",
+    "alert before something risky happens, not after",
+    "are you sure text in software",
+    "heads up that an action costs money",
+    "notice that something could go wrong soon"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "XR-015: Managing player communication",
+      "url": "https://learn.microsoft.com/en-us/gaming/gdk/_content/gc/policies/xr/xr015",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Human Error? | IxDF",
+      "url": "https://ixdf.org/literature/topics/human-error",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

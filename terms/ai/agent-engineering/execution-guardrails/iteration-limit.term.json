@@ -1,0 +1,31 @@
+{
+  "term": "Iteration limit",
+  "aka": ["Max iterations", "Max turns", "Step limit"],
+  "meaning": "A fixed maximum number of rounds that the assistant may take on a job, after which it is stopped, whether or not it has finished.",
+  "definition": "Cap on agent loop turns, after which the run stops.",
+  "phrases": [
+    "my AI ran all night, trying again hundreds of times",
+    "stop the assistant automatically after a set number of rounds",
+    "my scripted AI run ended early because it used up its allowed steps",
+    "huge bill since the ai never stopped trying, how do i cap that",
+    "cursor stopped after 25 steps and asked whether to go on",
+    "it was halfway through and then said maximum number of turns reached",
+    "ai only gets twenty tries",
+    "three strikes and you're out, but for how often a bot may try"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "How the agent loop works (Claude Agent SDK documentation)",
+      "url": "https://platform.claude.com/docs/en/agent-sdk/agent-loop",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Running agents (OpenAI Agents SDK)",
+      "url": "https://openai.github.io/openai-agents-python/running_agents/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

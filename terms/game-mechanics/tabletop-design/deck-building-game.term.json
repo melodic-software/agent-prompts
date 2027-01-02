@@ -1,0 +1,51 @@
+{
+  "term": "Deck-building game",
+  "aka": ["deckbuilder", "DBG"],
+  "meaning": "Everyone begins with the same few weak cards, buys better ones while playing, and shuffles them in, so the pile they draw from keeps getting stronger.",
+  "definition": "Card or board game in which building your own deck during play is a central mechanism.",
+  "phrases": [
+    "game where you start with bad cards and buy better ones as you go",
+    "card game where bought cards get shuffled into your own pile",
+    "what kind of game is Dominion",
+    "like collecting trading cards, but all in one evening and everyone starts equal",
+    "in slay the spire i add to my starting ten cards and throw bad ones out",
+    "i bought a good card, put it with my used ones and drew it later",
+    "buy cards, improve own draw pile",
+    "start with a poor squad, sign better players, they turn up in the lineup, as cards"
+  ],
+  "examples": [
+    {
+      "work": "Star Realms",
+      "kind": "game",
+      "year": 2014,
+      "how": "Two players buy ships and bases into their decks."
+    },
+    {
+      "work": "Dominion",
+      "kind": "game",
+      "year": 2008,
+      "how": "Players buy from shared piles of cards to improve their decks."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Slides 15",
+      "url": "https://www.cs.cornell.edu/courses/cs5152/2026sp/lectures/lecture15/slides-15.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deck-building game",
+      "url": "https://en.wikipedia.org/wiki/Deck-building_game",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Gollop Chamber: Rise of the roguelike deck builder",
+      "url": "https://www.pcgamer.com/the-gollop-chamber-rise-of-the-roguelike-deck-builder",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

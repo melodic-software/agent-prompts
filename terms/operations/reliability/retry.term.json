@@ -1,0 +1,37 @@
+{
+  "term": "Retry",
+  "aka": ["retry pattern"],
+  "meaning": "Trying the same thing again automatically after it fails, in case the problem was only momentary.",
+  "definition": "Repeating a failed operation, usually with limits and delays, on the assumption that the fault is temporary.",
+  "phrases": [
+    "try again automatically when a request fails",
+    "my app gives up after one network hiccup",
+    "how many times should it attempt before giving up",
+    "the AI call sometimes errors, run it once more",
+    "button and logic for a second attempt",
+    "handle flaky connections without bothering the user",
+    "duplicate charges after the system repeated an action",
+    "do it again if broken thing"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Recommendations for handling transient faults - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/design-guides/handle-transient-faults",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cluster Formation and Peer Discovery",
+      "url": "https://www.rabbitmq.com/docs/cluster-formation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CMU PDL 17 105",
+      "url": "https://www.pdl.cmu.edu/ftp/CloudComputing/CMU-PDL-17-105.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

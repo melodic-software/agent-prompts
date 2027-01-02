@@ -1,0 +1,37 @@
+{
+  "term": "Component anatomy",
+  "aka": ["anatomy"],
+  "meaning": "A picture of a single button or menu with numbered pointers that name each piece it is made of, such as frame, icon, label and arrow.",
+  "definition": "Named parts composing a UI component and their arrangement, usually documented as a labeled diagram.",
+  "phrases": [
+    "drawing of a button with numbers pointing at its icon, label and frame",
+    "we all use different names for the pieces of our dropdown",
+    "the labeled parts picture in Material Design's page about buttons",
+    "in reviews nobody knows which bit i mean, i want every part of the dialog labeled",
+    "radix pages begin by listing every piece a menu is made of",
+    "there are little circles with 1, 2, 3 on the button and a legend underneath",
+    "labeled diagram parts of button",
+    "like the skeleton poster at the doctor's, but for a dropdown menu"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Dialog – Radix Primitives",
+      "url": "https://www.radix-ui.com/primitives/docs/components/dialog",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How To Use Design Tokens in Figma: A Workflow Guide | Figma",
+      "url": "https://www.figma.com/resource-library/how-to-use-design-tokens-in-figma/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "developers.meta.com",
+      "url": "https://developers.meta.com/vr/design/buttons",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

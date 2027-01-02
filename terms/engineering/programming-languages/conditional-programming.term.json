@@ -1,0 +1,37 @@
+{
+  "term": "Conditional (programming)",
+  "aka": ["conditional", "conditional statement"],
+  "meaning": "The part of code that says: if this is so, do one thing, otherwise do something else.",
+  "definition": "Control-flow construct that selects which code runs, depending on whether a condition is true.",
+  "phrases": [
+    "make code run only when something is true",
+    "how to write if this then that in code",
+    "show a message only when the score is above ten",
+    "i want the program to react differently depending on what the user typed",
+    "the if block you snap together in scratch",
+    "the code has the word else and only one branch runs",
+    "choose between code paths on condition",
+    "like a fork in the road where the computer decides which way"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "PIT mutation operators",
+      "url": "https://pitest.org/quickstart/mutators/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tutorial on Static Inference of Numeric Invariants by Abstract Interpretation",
+      "url": "https://hal.science/hal-01657536/document",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

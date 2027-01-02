@@ -1,0 +1,25 @@
+{
+  "term": "Shrinkwrap modifier",
+  "aka": ["shrinkwrap"],
+  "meaning": "Making one 3D object cling to the surface of another, so that a strap, sticker or road lies snugly on it instead of floating above or cutting through.",
+  "definition": "Deformer snapping an object's vertices onto another object's surface, optionally with an offset.",
+  "phrases": [
+    "make a belt lie snugly on my 3D character's body",
+    "a flat badge should follow the round helmet",
+    "road on 3D hills floats in some places and sinks in others",
+    "eyepatch keeps floating in front of my pirate's face",
+    "blender wrench menu entry that sucks a logo onto a curved bottle",
+    "i switch it on and the flat cloth jumps onto the ball and hugs it",
+    "stick object onto curved surface",
+    "like foil on vacuum-packed cheese, but a strap on a 3d leg"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Shrinkwrap Modifier - Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/modeling/modifiers/deform/shrinkwrap.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Kqueue",
+  "aka": [],
+  "meaning": "On Macs and FreeBSD, a program registers everything it cares about, such as connections, files and timers, and one call tells it which of them have news.",
+  "definition": "BSD and macOS event notification interface covering sockets, files, processes, signals and timers.",
+  "phrases": [
+    "what does a Mac server use in place of epoll",
+    "want to be told on a Mac when a file changes",
+    "network program for FreeBSD must watch thousands of connections",
+    "server code compiles on linux but on my macbook epoll.h is missing",
+    "what nginx uses on a mac to hear about new data",
+    "i hand kevent a list of things on freebsd and it returns those that happened",
+    "mac freebsd wait for many events",
+    "apple word for the thing that tells a server which line is ringing"
+  ],
+  "examples": [
+    {
+      "work": "FreeBSD",
+      "kind": "software",
+      "year": null,
+      "how": "The system in which it first appeared."
+    },
+    {
+      "work": "macOS",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it to programs for watching sockets and files."
+    }
+  ],
+  "sources": [
+    {
+      "title": "kqueue(2), FreeBSD manual page",
+      "url": "https://man.freebsd.org/cgi/man.cgi?query=kqueue&sektion=2",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Kqueue",
+      "url": "https://en.wikipedia.org/wiki/Kqueue",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

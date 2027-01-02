@@ -1,0 +1,37 @@
+{
+  "term": "Polygon",
+  "aka": ["face", "poly"],
+  "meaning": "One of the little flat panels that together make up the surface of a 3D model.",
+  "definition": "Flat or near-flat mesh face bounded by straight edges between vertices.",
+  "phrases": [
+    "the flat pieces a 3D model is made of",
+    "what are the little facets on a low detail object",
+    "select one panel of my mesh and push it",
+    "how many flat shapes should a character have",
+    "single surface patch between the edges in Blender",
+    "3D thing looks faceted, each flat bit is called what",
+    "basic building block surface in modeling",
+    "shape with corners and straight sides on a model"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What Is 3D Modeling? Techniques and Workflow",
+      "url": "https://unity.com/glossary/3d-modeling",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Virtual Reality",
+      "url": "https://lavalle.pl/vr/vrbooka4.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Surface Simplification Using Quadric Error Metrics",
+      "url": "https://www.cs.cmu.edu/~garland/Papers/quadrics.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

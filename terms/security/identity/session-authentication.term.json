@@ -1,0 +1,37 @@
+{
+  "term": "Session (authentication)",
+  "aka": ["login session", "authenticated session"],
+  "meaning": "The stretch during which a site remembers you are signed in.",
+  "definition": "Period of authenticated interaction between a user and a system, from login to logout or expiry.",
+  "phrases": [
+    "why do I stay logged in after refreshing",
+    "keep users signed in between pages",
+    "the site logged me out after a while",
+    "remember who the user is across requests",
+    "how long should a login last",
+    "see devices where my account is still signed in",
+    "web is stateless, how does it know me",
+    "server side record of a signed-in user"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "HTTP",
+      "url": "https://en.wikipedia.org/wiki/HTTP",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Cross-Site Request Forgery Prevention Cheat Sheet, OWASP",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is Single Sign-On (SSO)? | IBM",
+      "url": "https://www.ibm.com/think/topics/single-sign-on",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

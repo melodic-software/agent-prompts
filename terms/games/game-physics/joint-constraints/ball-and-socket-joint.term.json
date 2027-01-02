@@ -1,0 +1,43 @@
+{
+  "term": "Ball-and-socket joint",
+  "aka": ["spherical joint", "ball joint", "point-to-point constraint"],
+  "meaning": "A link that holds two parts together at one point but lets them swing and twist every way, like a shoulder, a hip or a trailer hitch.",
+  "definition": "Joint that pins one shared point of two bodies, leaving all three rotational degrees of freedom free.",
+  "phrases": [
+    "connect an arm so that it can swing in every direction",
+    "link two objects at one point but let them rotate freely",
+    "how are the shoulders of a limp falling body connected",
+    "hip of my floppy figure only bends one way like a knee, it has to move all around",
+    "the round knobs that let bionicle figures point their arms anywhere",
+    "a round knob sits in a cup and can turn any way it likes",
+    "shoulder hip connection free rotation",
+    "bone surgeon asking how to attach a thigh to a pelvis in a simulation"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "MuJoCo documentation: Computation",
+      "url": "https://mujoco.readthedocs.io/en/stable/computation/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Photon Quantum 3 | Physics Joints",
+      "url": "https://doc.photonengine.com/quantum/v3/manual/physics/joints",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Joints — physx 5.4.1 documentation",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.4.1/docs/Joints.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mechanics 2: Linear and Rotational Dynamics - 3D Math Primer for Graphics and Game Development",
+      "url": "https://gamemath.com/book/dynamics.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

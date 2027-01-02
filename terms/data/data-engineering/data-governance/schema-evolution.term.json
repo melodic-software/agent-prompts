@@ -1,0 +1,31 @@
+{
+  "term": "Schema evolution",
+  "aka": [],
+  "meaning": "The columns or fields of stored data need to change over the years, such as adding or renaming one, while old data and old programs keep working.",
+  "definition": "Management of schema changes over time while preserving compatibility between existing data, producers and consumers.",
+  "phrases": [
+    "add a new column without breaking old data and old programs",
+    "a renamed field broke every program that reads our data",
+    "how do long-lived data feeds change their fields safely",
+    "we need an extra field in our events and ten years of history must stay readable",
+    "delta lake let my table grow an extra column when the new file had one",
+    "i add a column and the older rows just show empty there",
+    "change table columns over time safely",
+    "our questionnaire gets a new question every year, how do the earlier answers still fit in"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Schema Evolution and Compatibility for Schema Registry",
+      "url": "https://docs.confluent.io/platform/current/schema-registry/fundamentals/schema-evolution.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Schema evolution",
+      "url": "https://en.wikipedia.org/wiki/Schema_evolution",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Forward kinematics",
+  "aka": ["FK"],
+  "meaning": "Posing an arm by turning the shoulder, then the elbow, then the wrist; the hand ends up wherever those turns put it.",
+  "definition": "Posing of a joint chain from root outward, where joint rotations determine the end position.",
+  "phrases": [
+    "pose an arm joint by joint, starting at the shoulder",
+    "I want nice round swings of the arm, not a hand stuck in place",
+    "working out where a robot's hand is from its motor angles",
+    "to wave, i start at the top and everything below just hangs on",
+    "like the old king kong puppet, bent joint after joint from the shoulder outwards",
+    "i turn the upper arm, the rest goes along, but i cannot place the fingers",
+    "turn joints one after another outwards",
+    "on my digger i move boom, stick, bucket, and see where the bucket lands"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary • Unity 6.7 User Manual • 6000.7 • Unity Editor",
+      "url": "https://docs.unity.com/en-us/engine/6000.7/manual/glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Modern Augmented Reality: Applications, Trends, and Future Directions",
+      "url": "https://arxiv.org/pdf/2202.09450",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Forward kinematics",
+      "url": "https://en.wikipedia.org/wiki/Forward_kinematics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

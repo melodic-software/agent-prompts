@@ -1,0 +1,31 @@
+{
+  "term": "Workload identity federation",
+  "aka": ["WIF"],
+  "meaning": "An automated job on one platform gets into a cloud account elsewhere by showing its own platform's signed ID, so no permanent key has to be stored.",
+  "definition": "Trust configuration exchanging an external workload's identity token for short-lived credentials, without stored secrets.",
+  "phrases": [
+    "Release to the cloud from our build service without storing a cloud key",
+    "Let a program on one cloud use another cloud without a saved password",
+    "Publish packages from an automated build without a stored registry key",
+    "our github deploys to google cloud use a json key file, security wants it gone",
+    "github actions gets into my aws account though i never saved an aws key anywhere",
+    "added id-token: write to my pipeline and it logged in without any secret",
+    "pipeline cloud login without stored key",
+    "exchange student gets into our library with her home school's card, but for build robots"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Workload Identity Federation, Google Cloud",
+      "url": "https://cloud.google.com/iam/docs/workload-identity-federation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Workload identity federation, Microsoft Entra",
+      "url": "https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

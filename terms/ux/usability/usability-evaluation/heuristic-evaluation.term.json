@@ -1,0 +1,31 @@
+{
+  "term": "Heuristic evaluation",
+  "aka": [],
+  "meaning": "A few specialists go through a screen design on their own, compare it with a short list of proven rules of thumb and note every violation, without any users present.",
+  "definition": "Usability inspection method in which evaluators independently judge an interface against heuristics, then consolidate findings.",
+  "phrases": [
+    "have specialists check my app against a list of design rules",
+    "find design problems without inviting any test users",
+    "consultant scored our website against ten general rules",
+    "no time to recruit people, can three designers find the flaws by themselves",
+    "jakob nielsen's ten points as a checklist, each reviewer goes through the site alone",
+    "i go screen by screen with a sheet of ten principles and tick what is broken",
+    "experts check interface against principles",
+    "like a health inspector walking through a restaurant kitchen with his list, but for apps"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Heuristic evaluation",
+      "url": "https://en.wikipedia.org/wiki/Heuristic_evaluation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to Conduct a Heuristic Evaluation (NN/g)",
+      "url": "https://www.nngroup.com/articles/how-to-conduct-a-heuristic-evaluation/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

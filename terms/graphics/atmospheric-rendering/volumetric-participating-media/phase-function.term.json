@@ -1,0 +1,37 @@
+{
+  "term": "Phase function",
+  "aka": ["scattering phase function"],
+  "meaning": "A rule that says in which directions tiny drops or dust throw the light that hits them: mostly onward, back to where it came from, or evenly all around.",
+  "definition": "Function giving the angular distribution of light scattered at a point in participating media.",
+  "phrases": [
+    "setting for which way dust particles throw the light that hits them",
+    "want mist to light up more when I look toward the lamp",
+    "why do cloud edges shine when the sun is behind them",
+    "need to tell my renderer that ice crystals throw light differently than soot",
+    "which way ring dust throws sunlight, as in cassini's backlit saturn photo",
+    "facing the lamp the haze is bright, with the lamp behind me it is dull",
+    "light direction odds after particle hit",
+    "when a light ball hits a dust ball, what are the odds it goes left or straight on"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Phase Functions, Physically Based Rendering",
+      "url": "https://pbr-book.org/4ed/Volume_Scattering/Phase_Functions",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Time-Varying BRDFs",
+      "url": "https://cseweb.ucsd.edu/%7Eravir/tvcg.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Scalable and Production Ready Sky and Atmosphere Rendering Technique",
+      "url": "https://sebh.github.io/publications/egsr2020.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

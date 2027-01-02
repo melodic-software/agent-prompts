@@ -1,0 +1,38 @@
+{
+  "term": "Statechart",
+  "aka": ["Harel statechart"],
+  "meaning": "A drawing of boxes and arrows for how something behaves, where boxes can contain smaller boxes and several can be active at once, so complicated behavior stays readable.",
+  "definition": "State machine diagram extended with hierarchical states, orthogonal regions and history.",
+  "phrases": [
+    "my box-and-arrow behavior diagram has far too many arrows",
+    "draw a screen's behavior with boxes nested inside other boxes",
+    "how to diagram a digital watch with alarm, light and stopwatch modes",
+    "my character runs and shoots at once and my drawing of modes explodes",
+    "xstate shows my code as boxes inside boxes with arrows, what are those drawings",
+    "i draw a big box 'switched on' with smaller boxes 'heating' and 'waiting' inside",
+    "nested modes diagram with parallel parts",
+    "map of what a microwave can be doing, little maps inside the big one"
+  ],
+  "examples": [
+    {
+      "work": "Stateflow",
+      "kind": "software",
+      "year": null,
+      "how": "Engineers draw and simulate control logic with nested and parallel states."
+    }
+  ],
+  "sources": [
+    {
+      "title": "State diagram",
+      "url": "https://en.wikipedia.org/wiki/State_diagram",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Welcome to the world of Statecharts",
+      "url": "https://statecharts.dev/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

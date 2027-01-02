@@ -1,0 +1,31 @@
+{
+  "term": "Ease-out",
+  "aka": ["Decelerate easing", "Deceleration curve"],
+  "meaning": "A movement starts at full speed and gets slower and slower until it comes to a gentle stop, like a ball rolling to rest.",
+  "definition": "Easing function that starts fast and decelerates to a gentle stop.",
+  "phrases": [
+    "menu shoots in and then settles softly into place",
+    "make a popup react immediately but stop gently",
+    "card flies in fast and slows down just before it stops",
+    "my dropdown feels lazy, it should go at once and then brake",
+    "like a hot wheels car after one push, quick, then rolling to a halt",
+    "notification rushes in from the side and brakes before the edge",
+    "fast start slow end movement",
+    "skater pushes off once and glides until she stands, for windows"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "web.dev: The basics of easing",
+      "url": "https://web.dev/articles/the-basics-of-easing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MDN: easing-function",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/easing-function",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

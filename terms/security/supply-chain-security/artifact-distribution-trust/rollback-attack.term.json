@@ -1,0 +1,31 @@
+{
+  "term": "Rollback attack",
+  "aka": [],
+  "meaning": "An attacker makes our updater accept an old, genuine, correctly signed version as if it were new, so that holes that were already fixed come back.",
+  "definition": "Software update attack installing an older, validly signed version to reintroduce known vulnerabilities.",
+  "phrases": [
+    "updater installed an older version with a known hole although the signature was valid",
+    "make devices refuse any version older than the one installed",
+    "can somebody feed my package manager outdated but genuine files",
+    "a device was pushed back to old firmware and last year's hole is open again",
+    "the nintendo switch burns fuses so nobody can go back to old hackable system software",
+    "the version number went down after the update, but the signature check said fine",
+    "old signed version passed as new",
+    "crook swaps my new door lock for last year's model, real brand, easy to pick"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Update Framework Specification",
+      "url": "https://theupdateframework.github.io/specification/latest/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Trishank Karthik Kuppusamy, Vladimir Diaz and Justin Cappos",
+      "url": "https://cyber.nyu.edu/?p=1836",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Irradiance volume",
+  "aka": [],
+  "meaning": "Fill a room's open space with a 3D grid of points that remember soft light from every side, so moving things match wherever they go.",
+  "definition": "Three-dimensional grid of light probes storing irradiance, used to light dynamic objects.",
+  "phrases": [
+    "character stays bright when walking from sunlight into a dark hall",
+    "store soft room light in a 3D grid for moving objects",
+    "the box of dots placed around a room in Blender Eevee",
+    "my spaceship flies through a colorful hall and its soft light never changes",
+    "how fighters in quake iii arena get darker in dark corridors",
+    "i see a cage of evenly spaced dots filling the hallway, and the robot takes their tint",
+    "3d lattice of stored room light",
+    "thermometers hung on strings all through a hall, only they remember brightness and color"
+  ],
+  "examples": [
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Its Eevee renderer uses such grids for bounced light."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Irradiance Volumes, Blender Manual",
+      "url": "https://docs.blender.org/manual/en/2.93/render/eevee/light_probes/irradiance_volumes.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Global illumination",
+      "url": "https://en.wikipedia.org/wiki/Global_illumination",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Least privilege",
+  "aka": ["Principle of least privilege", "PoLP", "principle of least authority"],
+  "meaning": "Everyone, and every program, gets only the access needed for their own job and nothing more, so a mistake or a stolen account can do little harm.",
+  "definition": "Security design principle: grant each user, process or token only the rights and duration its task needs.",
+  "phrases": [
+    "why does a flashlight app want access to my contacts",
+    "give each employee only the access their job needs",
+    "the intern's account could delete all our customer files",
+    "an employee clicked a bad mail and everything was lost because she could change all folders",
+    "iphone asks whether an app may see only a few chosen photos instead of all",
+    "i can only open the folders i work with, why is that",
+    "only give access really needed",
+    "the cleaner gets a key for the hallway, not for the safe"
+  ],
+  "examples": [
+    {
+      "work": "The Protection of Information in Computer Systems",
+      "kind": "paper",
+      "year": 1975,
+      "how": "Saltzer and Schroeder name it among their design principles."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Least privilege (NIST glossary)",
+      "url": "https://csrc.nist.gov/glossary/term/least_privilege",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Principle of least privilege",
+      "url": "https://en.wikipedia.org/wiki/Principle_of_least_privilege",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

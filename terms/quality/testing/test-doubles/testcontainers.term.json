@@ -1,0 +1,49 @@
+{
+  "term": "Testcontainers",
+  "aka": [],
+  "meaning": "A library that starts a real database or message queue in a throwaway box just for your checks and removes it when they finish.",
+  "definition": "Open source libraries that provision throwaway Docker containers of real dependencies from test code.",
+  "phrases": [
+    "start a real Postgres for my checks and delete it afterward",
+    "my in-memory database behaves differently from the real one",
+    "Java library that launches Docker images from inside a JUnit class",
+    "colleagues shouldn't install redis and kafka by hand just for our tests",
+    "spring boot docs, serviceconnection, a postgres pops up and is gone after",
+    "i start the tests, docker downloads something, a database shows up, then it disappears",
+    "throwaway docker database for tests",
+    "pop-up tent database for my java tests, up for one night, then packed away"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Testcontainers",
+      "url": "https://testcontainers.com/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Testcontainers",
+      "url": "https://docs.docker.com/testcontainers/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Testcontainers :: Spring Boot",
+      "url": "https://docs.spring.io/spring-boot/reference/testing/testcontainers.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Building true-to-production integration tests with Testcontainers",
+      "url": "https://openliberty.io/guides/testcontainers.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "IntelliJ IDEA Java Testing Tutorials",
+      "url": "https://blog.jetbrains.com/idea/2024/12/testing-spring-boot-applications-using-testcontainers/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

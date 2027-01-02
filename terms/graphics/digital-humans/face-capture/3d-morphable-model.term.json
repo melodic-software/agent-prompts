@@ -1,0 +1,43 @@
+{
+  "term": "3D morphable model",
+  "aka": ["3DMM", "morphable face model", "morphable model"],
+  "meaning": "One adjustable computer face, learned from scans of many people, that can become almost anyone's face by mixing learned differences in shape and color.",
+  "definition": "Statistical face model spanning shape and color variation around an average head, learned from 3D scans.",
+  "phrases": [
+    "turn one photo of a face into a 3D head automatically",
+    "face with sliders learned from hundreds of scanned people",
+    "how do apps guess the 3D shape of my face from a selfie",
+    "want random believable heads without sculpting, just by blending averages of real people",
+    "that 1999 demo that made a movable head from one tom hanks picture",
+    "i drag one slider and the head gets fatter, older and more manly at once",
+    "average face plus learned variations",
+    "police sketch artist looking for a digital clay head that can turn into any suspect"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Unsupervised Learning of Style-Aware Facial Animation from Real Acting Performances",
+      "url": "https://arxiv.org/pdf/2306.10006v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Semantic 3D Motion Retargeting for Facial Animation",
+      "url": "https://www.staff.ncl.ac.uk/q.c.vuong/pdfs/Curioetal2006.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Towards Fully Mobile 3D Face, Body, and Environment Capture Using Only Head-worn Cameras",
+      "url": "https://par.nsf.gov/servlets/purl/10113609",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "De-biasing Facial Albedo Estimation via Visual-Textual Cues",
+      "url": "https://jair.org/index.php/jair/article/download/17875/27327/57245",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

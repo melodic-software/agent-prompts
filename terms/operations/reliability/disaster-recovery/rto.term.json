@@ -1,0 +1,31 @@
+{
+  "term": "RTO",
+  "aka": ["recovery time objective"],
+  "meaning": "The longest time that a service may stay down after a disaster before it must be running again, agreed in advance.",
+  "definition": "Maximum acceptable time to restore a service after a disruption.",
+  "phrases": [
+    "how fast must we be back online after a disaster",
+    "our boss says the shop must be running again within four hours",
+    "data center burned down, how long may repairs take",
+    "how long can we be closed after a fire before it ruins us",
+    "after the crowdstrike crash, how many hours may an airline need until computers work again",
+    "emergency plan has a box for hours until everything works again",
+    "maximum hours offline after disaster",
+    "no electricity in the bakery, by when must the ovens be hot again"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Disaster recovery options in the cloud (AWS)",
+      "url": "https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-options-in-the-cloud.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Recovery Time Objective",
+      "url": "https://en.wikipedia.org/wiki/Recovery_Time_Objective",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

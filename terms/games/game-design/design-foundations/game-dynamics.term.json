@@ -1,0 +1,31 @@
+{
+  "term": "Game dynamics",
+  "aka": ["dynamics"],
+  "meaning": "What actually happens when people play by the rules: bluffing, rushing, teaming up or hoarding, though no rule tells anyone to do it.",
+  "definition": "Run-time behavior arising from game mechanics acting on player input and each other; one MDA layer.",
+  "phrases": [
+    "players started ganging up on the leader and no rule says so",
+    "how do I predict what people will do with my rules",
+    "in poker everybody bluffs although the rules never mention it",
+    "i changed one rule and suddenly everybody just hides in a corner",
+    "monopoly, people refuse trades out of spite and it drags on for hours",
+    "at our table two always team up against me, it is not in the booklet",
+    "player behavior arising from rules",
+    "traffic planner knows it, paint one line and people drive differently"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "MDA: A Formal Approach to Game Design and Game Research",
+      "url": "https://users.cs.northwestern.edu/~hunicke/MDA.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MDA framework",
+      "url": "https://en.wikipedia.org/wiki/MDA_framework",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

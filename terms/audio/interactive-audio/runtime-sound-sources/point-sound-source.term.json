@@ -1,0 +1,31 @@
+{
+  "term": "Point sound source",
+  "aka": ["point source", "point emitter"],
+  "meaning": "A noise in a virtual world comes from one exact spot, spreads equally in every direction and gets quieter as you walk away from it.",
+  "definition": "Sound source modeled as a dimensionless position, which alone determines attenuation and direction.",
+  "phrases": [
+    "the radio in the game gets louder exactly where it stands",
+    "make a noise come from one tiny spot in my level",
+    "in virtual reality I can tell exactly which corner the ticking comes from",
+    "i put a campfire in my level and hear it equally loud everywhere",
+    "minecraft jukebox gets softer in all directions as i walk off",
+    "i walk around the clock and it always ticks from the same place",
+    "sound from one spot fades outward",
+    "like a light bulb that shines to all sides, except it hums"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Locale en gb",
+      "url": "https://developers.meta.com/vr/design/immersive_sound/?locale=en_GB",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "S : Sound and Vibration Terms and Definitions",
+      "url": "https://www.acoustic-glossary.co.uk/definitions-s.htm",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

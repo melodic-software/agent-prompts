@@ -1,0 +1,31 @@
+{
+  "term": "Emission rate",
+  "aka": ["Spawn rate", "rate over time"],
+  "meaning": "You set how many new sparks or smoke puffs appear each second, so a fire looks sparse or dense.",
+  "definition": "Number of particles an emitter spawns per unit of time.",
+  "phrases": [
+    "how many new smoke puffs should appear per second",
+    "my campfire looks too thin, I need a steady flow of more sparks",
+    "chimney smoke in my village should be denser without bigger puffs",
+    "steam from my kettle comes in lonely puffs, it should be a thick stream",
+    "the number in unity that says 10 and gives me ten dots a second",
+    "i turn the number up and the fountain spits out more drops",
+    "sparks per second setting",
+    "how often does the volcano burp out a new spark"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Particle System Emission module - Unity Manual",
+      "url": "https://docs.unity3d.com/Manual/PartSysEmissionModule.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Godot documentation: GPUParticles3D",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_gpuparticles3d.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

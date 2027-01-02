@@ -1,0 +1,56 @@
+{
+  "term": "K-weighting",
+  "aka": ["K-weighted filter"],
+  "meaning": "A measuring rule that ignores deep bass and counts higher sounds a bit more, so the loudness number fits what people hear.",
+  "definition": "Frequency weighting in ITU-R BS.1770 loudness measurement: high-frequency shelf boost plus high-pass filter.",
+  "phrases": [
+    "Loudness number barely changes when I add deep bass, why?",
+    "Make a volume meter count pitches roughly the way ears do",
+    "Broadcast loudness rules adjust bass and treble before measuring, what's that?",
+    "my track full of sub bass reads quieter than it feels, what gets left out",
+    "youlean's loudness meter hardly reacts to my sub bass",
+    "i play a deep hum and a whistle equally high and the loudness number differs",
+    "ear-like correction before loudness reading",
+    "a weighing scale for songs that half ignores the heavy deep stuff"
+  ],
+  "examples": [
+    {
+      "work": "EBU R 128",
+      "kind": "standard",
+      "year": 2010,
+      "how": "European broadcast rule that builds on this measurement."
+    },
+    {
+      "work": "ITU-R BS.1770",
+      "kind": "standard",
+      "year": 2006,
+      "how": "The standard that defines the curve and the loudness measurement."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Why do some songs still sound louder after normalization? A mastering deep dive",
+      "url": "https://izotope.com/community/blog/why-songs-sound-louder-after-normalization",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Guidelines for Production of Programmes in accordance with EBU R 128",
+      "url": "https://tech.ebu.ch/docs/tech/tech3343.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mic Dictionary – need an audio definition? Find it here",
+      "url": "https://www.dpamicrophones.com/dictionary/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "K-weighting",
+      "url": "https://en.wikipedia.org/wiki/K-weighting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

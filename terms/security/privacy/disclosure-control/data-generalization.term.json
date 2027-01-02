@@ -1,0 +1,31 @@
+{
+  "term": "Data generalization",
+  "aka": ["Generalization"],
+  "meaning": "Replacing exact details about people with broader ones, such as an age range instead of a birthday or a region instead of a street.",
+  "definition": "Disclosure control technique replacing precise values with broader categories.",
+  "phrases": [
+    "replace exact ages with age ranges before sharing a table",
+    "make postcodes less precise so nobody stands out",
+    "survey file shows only birth decade and region",
+    "three people in our club are over 90, exact birthdays give them away",
+    "questionnaires where you tick 30 to 39 and never write your real age",
+    "it says 40 to 50 instead of 47, and county instead of my village",
+    "broader categories instead of exact values",
+    "witness only said a tall man from the north, can a table be that vague"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "De-Identification of Personal Information",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ir/2015/NIST.IR.8053.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "K-anonymity",
+      "url": "https://en.wikipedia.org/wiki/K-anonymity",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

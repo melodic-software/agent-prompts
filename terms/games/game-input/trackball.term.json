@@ -1,0 +1,43 @@
+{
+  "term": "Trackball",
+  "aka": [],
+  "meaning": "You roll a ball that sits in a fixed holder with your hand or thumb to move things on the screen.",
+  "definition": "Pointing device with a ball in a socket, rotated by hand to move a cursor or object.",
+  "phrases": [
+    "ball you roll with your hand to move the cursor",
+    "like an upside-down mouse that stays in place",
+    "arcade machine with a big ball instead of a stick",
+    "no room on my desk to slide a mouse around",
+    "like missile command in the arcade, spinning a big sphere",
+    "a mouse with a marble on the side that my thumb turns",
+    "stationary rolling ball pointing device",
+    "office worker calls it the upside down mouse with a marble"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Android NDK reference: Input",
+      "url": "https://developer.android.com/ndk/reference/group/input",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Understanding Success Criterion 2.5.7: Dragging Movements",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of video game terms",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

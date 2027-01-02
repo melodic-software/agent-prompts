@@ -1,0 +1,49 @@
+{
+  "term": "Button label",
+  "aka": ["button text", "button copy"],
+  "meaning": "The one or few words written on a clickable control that say what happens when you press it.",
+  "definition": "UI copy on a button, naming the action that it performs.",
+  "phrases": [
+    "what should the words on my submit button say",
+    "should it say OK or Save changes",
+    "people are unsure what happens when they click",
+    "naming the clickable thing in a dialog",
+    "short verb written on a press area",
+    "Yes and No choices confuse users in popups",
+    "how long can the text on a button be",
+    "the caption on that clicky box"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Command Buttons, Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/uxguide/ctrl-command-buttons",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Button usage, Carbon Design System",
+      "url": "https://carbondesignsystem.com/components/button/usage/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "developers.meta.com",
+      "url": "https://developers.meta.com/vr/design/buttons",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WAI-ARIA Authoring Practices 1.2",
+      "url": "https://www.w3.org/TR/2021/NOTE-wai-aria-practices-1.2-20211129",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Button, GOV.UK Design System",
+      "url": "https://design-system.service.gov.uk/components/button/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

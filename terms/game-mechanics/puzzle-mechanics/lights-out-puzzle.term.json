@@ -1,0 +1,45 @@
+{
+  "term": "Lights Out puzzle",
+  "aka": ["Lights Out"],
+  "meaning": "Pressing one square switches it and the squares directly beside it between bright and dark, and you have to get the whole board dark.",
+  "definition": "Toggle puzzle on a grid: each press flips a cell and its orthogonal neighbors; darken all.",
+  "phrases": [
+    "pressing one button also flips the buttons next to it",
+    "how do I get every square dark when neighbors keep turning on",
+    "door panel where stepping on a tile flips the tiles around it",
+    "i get one lamp off and three others go on, is there a trick",
+    "handheld toy from the nineties with five by five glowing red buttons",
+    "i press the middle one and a plus sign of squares changes",
+    "toggle neighbors until all dark",
+    "like the switches in our crazy old house, kitchen off means hall and cellar on"
+  ],
+  "examples": [
+    {
+      "work": "Lights Out",
+      "kind": "game",
+      "year": 1995,
+      "how": "A handheld toy with a five-by-five grid of lit buttons."
+    },
+    {
+      "work": "Merlin",
+      "kind": "game",
+      "year": 1978,
+      "how": "Its Magic Square game flips groups of lights with each press."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lights Out Puzzle - Wolfram MathWorld",
+      "url": "https://mathworld.wolfram.com/LightsOutPuzzle.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Lights Out (game)",
+      "url": "https://en.wikipedia.org/wiki/Lights_Out_(game)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

@@ -1,0 +1,31 @@
+{
+  "term": "max-age",
+  "aka": ["Cache-Control: max-age"],
+  "meaning": "A number of seconds that the server sends with a page, stating how long the browser may go on using its saved copy.",
+  "definition": "Cache-Control directive setting a response's freshness lifetime in seconds from its generation.",
+  "phrases": [
+    "what does the number of seconds in the response header mean",
+    "tell browsers to keep my images for one week",
+    "visitors see my old stylesheet for hours after I changed it",
+    "published a correction and now must wait a day because i told browsers 86400",
+    "github pages always sends 600, so my edit shows after ten minutes",
+    "31536000 is written in the header, is that a year",
+    "seconds browser may reuse file",
+    "parking ticket for a picture, good for so many seconds from the moment you got it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 9111: HTTP Caching",
+      "url": "https://www.rfc-editor.org/rfc/rfc9111.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cache-Control header (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cache-Control",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

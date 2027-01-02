@@ -1,0 +1,38 @@
+{
+  "term": "Unified command",
+  "aka": ["UC"],
+  "meaning": "Several agencies, each with its own legal authority, lead one emergency together: their leaders sit side by side and agree on one shared plan.",
+  "definition": "Joint incident command by agencies sharing objectives while each retains its authority.",
+  "phrases": [
+    "police, fire and coast guard must lead one emergency together",
+    "two organizations both have authority over the same disaster",
+    "oil spill run jointly by government agencies and the company",
+    "the flood hits two counties and both chiefs want to lead, how do they share it",
+    "boston marathon bombing, fbi and city police leading side by side",
+    "three chiefs in different uniforms at one table sign the same plan",
+    "several agencies, joint leadership, one plan",
+    "divorced parents planning the wedding, nobody outranks the other, but for a disaster"
+  ],
+  "examples": [
+    {
+      "work": "National Incident Management System",
+      "kind": "standard",
+      "year": 2004,
+      "how": "Defines joint leadership for emergencies that span several jurisdictions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "National Incident Management System",
+      "url": "https://www.fema.gov/sites/default/files/2020-07/fema_nims_doctrine-2017.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unified command (ICS)",
+      "url": "https://en.wikipedia.org/wiki/Unified_command_(ICS)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

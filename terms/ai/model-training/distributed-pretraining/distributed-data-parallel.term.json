@@ -1,0 +1,31 @@
+{
+  "term": "Distributed data parallel",
+  "aka": ["DDP", "replicated data parallelism"],
+  "meaning": "Every graphics card runs its own program with a complete copy of the AI, learns from its own share of examples, and swaps corrections so all copies stay identical.",
+  "definition": "Data parallelism with one process per GPU, each holding a full replica and all-reducing gradients.",
+  "phrases": [
+    "PyTorch wrapper that keeps a full copy of the network on each card",
+    "one process per graphics card, all copies must stay the same",
+    "my network fits on one card, want four cards to speed it up",
+    "nn.dataparallel is slow and one gpu does more work, what should i switch to",
+    "pytorch tutorial says wrap the model and add a sampler so gpus see different samples",
+    "i launch with torchrun and nvidia-smi shows four python programs, one for each gpu",
+    "pytorch multi-process gradient sync identical models",
+    "four chefs in four kitchens, after each dish they phone and correct the recipe alike"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Getting Started with Distributed Data Parallel (PyTorch Tutorials)",
+      "url": "https://docs.pytorch.org/tutorials/intermediate/ddp_tutorial.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Parallelism methods (Hugging Face Transformers)",
+      "url": "https://huggingface.co/docs/transformers/perf_train_gpu_many",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

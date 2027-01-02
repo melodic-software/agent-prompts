@@ -1,0 +1,31 @@
+{
+  "term": "HttpOnly cookie",
+  "aka": ["HttpOnly", "HttpOnly flag"],
+  "meaning": "The browser keeps the small note that proves I am logged in hidden from scripts on the page, so injected code cannot read it.",
+  "definition": "Cookie with the HttpOnly attribute, inaccessible to client-side scripts.",
+  "phrases": [
+    "hide the browser's login note from scripts running on the page",
+    "injected script must not be able to read who is logged in",
+    "page script cannot find the login note that developer tools clearly show",
+    "someone snuck code into our comments and stole login cookies, keep javascript away from them",
+    "that column with a tick in chrome's cookie table meaning javascript can't read it",
+    "typed document.cookie in the console and the session one isn't in there",
+    "cookie javascript cannot read",
+    "cookie in a locked tin, the browser carries it but scripts get no nibble"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "HTTP cookie",
+      "url": "https://en.wikipedia.org/wiki/HTTP_cookie",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HttpOnly",
+      "url": "https://owasp.org/www-community/HttpOnly",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

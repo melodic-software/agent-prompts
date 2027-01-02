@@ -1,0 +1,31 @@
+{
+  "term": "Service worker activation",
+  "aka": [],
+  "meaning": "The moment a website's new background helper takes over from the old one in my browser, often clearing out files the old one had saved.",
+  "definition": "Service worker lifecycle stage after installation, when a new version takes over.",
+  "phrases": [
+    "new version of my offline site only takes over after closing all tabs",
+    "when should I delete old saved files after updating my offline website",
+    "installed web app keeps the old background script until I reopen it",
+    "where do i throw out last version's stored files without breaking tabs still open",
+    "chrome devtools shows waiting and a skipwaiting link next to my new worker file",
+    "i uploaded a new version, and the old helper answers until i close every window",
+    "old offline script replaced, cleanup moment",
+    "night shift takes over and first clears out what the day shift left in the fridge"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The service worker lifecycle",
+      "url": "https://web.dev/articles/service-worker-lifecycle",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ServiceWorkerGlobalScope: activate event",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/ServiceWorkerGlobalScope/activate_event",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

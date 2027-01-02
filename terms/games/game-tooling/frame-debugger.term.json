@@ -1,0 +1,31 @@
+{
+  "term": "Frame debugger",
+  "aka": ["graphics debugger"],
+  "meaning": "A tool that freezes one picture of a game and shows, step by step, how the graphics chip drew it.",
+  "definition": "Tool that captures one rendered frame and steps through its draw calls and GPU state.",
+  "phrases": [
+    "see how one picture in my game gets drawn step by step",
+    "why is this object invisible, inspect the drawing order",
+    "tool like RenderDoc for looking at a single image",
+    "too many draw operations, want to list them",
+    "pause and check which texture the shader actually got",
+    "freeze the screen and replay the rendering",
+    "graphics glitch, how to find the responsible draw",
+    "look inside one frame of rendering"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Best practices for profiling game performance, Unity",
+      "url": "https://unity.com/how-to/best-practices-for-profiling-game-performance",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Optimization | The Level Design Book",
+      "url": "https://book.leveldesignbook.com/process/env-art/optimization",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

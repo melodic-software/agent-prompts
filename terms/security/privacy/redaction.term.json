@@ -1,0 +1,31 @@
+{
+  "term": "Redaction",
+  "aka": [],
+  "meaning": "Blacking out or cutting the private parts of a document, picture or recording before others get to see it.",
+  "definition": "Removal or obscuring of sensitive content in a document or recording before disclosure.",
+  "phrases": [
+    "Black bars over words in a released government file",
+    "How do I hide names in a PDF before sending it?",
+    "The text under my black box can still be copied",
+    "I want an agent to blank account numbers in contracts",
+    "court documents with parts blotted out",
+    "bleep out private details in a recording before release",
+    "blur license plates and addresses before publishing",
+    "cover secret lines but keep the rest of the page"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Amazon Transcribe: Redacting or identifying PII",
+      "url": "https://docs.aws.amazon.com/transcribe/latest/dg/pii-redaction.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "De-Identification of Personal Information",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ir/2015/NIST.IR.8053.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

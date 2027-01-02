@@ -1,0 +1,55 @@
+{
+  "term": "Online game",
+  "aka": ["online video game"],
+  "meaning": "You need an internet connection to play it, because you meet other people or the game runs on a computer elsewhere.",
+  "definition": "Game played over the internet or another computer network, usually with other people.",
+  "phrases": [
+    "game that needs an internet connection",
+    "play with people in other cities over the internet",
+    "why can't I play this when my internet is down",
+    "my friend moved away and we still want to play together",
+    "like fortnite, where you get kicked out if the wifi drops",
+    "it says connecting to server and then other people's names show up",
+    "internet multiplayer needs wifi connection",
+    "mum asking which of my games eat up the broadband"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "XR-015: Managing player communication",
+      "url": "https://learn.microsoft.com/en-us/gaming/gdk/_content/gc/policies/xr/xr015",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Networking Overview for Unreal Engine | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/networking-overview-for-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deriving and Evaluating a Detailed Taxonomy of Game Bugs",
+      "url": "https://arxiv.org/pdf/2311.16645.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CyberCraft, a security serious game",
+      "url": "https://webthesis.biblio.polito.it/9474/1/tesi.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deterministic and Synchronous Computation Between Client and Server in Mobile Games",
+      "url": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/783d7d7c-8168-451b-a7e9-8de5a67db5a4/content",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How netcode works, and what makes 'good' netcode | PC Gamer",
+      "url": "https://www.pcgamer.com/netcode-explained/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

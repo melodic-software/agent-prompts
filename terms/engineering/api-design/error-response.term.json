@@ -1,0 +1,37 @@
+{
+  "term": "Error response",
+  "aka": [],
+  "meaning": "What a service sends back when something goes wrong, saying what failed so the calling program can react.",
+  "definition": "API response that reports a failed request, carrying a status and failure details.",
+  "phrases": [
+    "what should my server send back when something fails",
+    "consistent format for failure messages across all our calls",
+    "app only shows something went wrong, server gives no details",
+    "JSON with a message and a code after a bad call",
+    "how to tell the client which field was wrong",
+    "every route reports failures differently, standardize it",
+    "reply that explains why the call did not work",
+    "design the body returned when a request is rejected"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 7644: System for Cross-domain Identity Management: Protocol",
+      "url": "https://www.rfc-editor.org/rfc/rfc7644",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "JSON:API specification",
+      "url": "https://jsonapi.org/format/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fairness in multi-tenant systems | AWS Builder Center",
+      "url": "https://builder.aws.com/content/3Eupj3d2bo4fEvlzYbICMZNhQ3B/fairness-in-multi-tenant-systems",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

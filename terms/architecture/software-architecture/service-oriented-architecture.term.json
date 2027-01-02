@@ -1,0 +1,49 @@
+{
+  "term": "Service-oriented architecture",
+  "aka": ["SOA"],
+  "meaning": "Company software split into shared services that different applications call over the network to get their work done.",
+  "definition": "Architectural style composing applications from reusable, network-accessible services with published contracts.",
+  "phrases": [
+    "company apps share common services over the network",
+    "the enterprise approach before microservices",
+    "web services with WSDL and SOAP everywhere",
+    "business functions exposed for many applications to call",
+    "big organization integrates systems as services",
+    "is it the same as microservices, older one",
+    "reusable network functions with formal contracts",
+    "services oriented design style"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Monitoring Informed Testing for IoT",
+      "url": "https://arxiv.org/pdf/1812.05776",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Workflow",
+      "url": "https://en.wikipedia.org/wiki/Workflow",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dynamo: Amazon's Highly Available Key-value Store",
+      "url": "https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Microservices",
+      "url": "https://martinfowler.com/articles/microservices.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Getting Started with DDD When Surrounded by Legacy Systems (Eric Evans)",
+      "url": "https://www.domainlanguage.com/wp-content/uploads/2016/04/GettingStartedWithDDDWhenSurroundedByLegacySystemsV1.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

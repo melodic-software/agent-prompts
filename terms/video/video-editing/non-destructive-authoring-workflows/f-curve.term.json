@@ -1,0 +1,31 @@
+{
+  "term": "F-curve",
+  "aka": ["function curve", "animation curve"],
+  "meaning": "A line on a chart that shows how one value, such as the height of a hand, changes over time; its slope shows the speed.",
+  "definition": "Curve of one animated property over time, interpolated between keyframes and shaped by tangent handles.",
+  "phrases": [
+    "the wavy line between two keys that controls how a movement speeds up",
+    "make a ball slow down at the top by bending a line",
+    "in Blender, each moving property has its own colored line",
+    "the box should start slowly and rush at the end, which line do i bend",
+    "the red x line in cinema 4d that tells me where my cube is",
+    "a steep bit means it goes fast, a flat bit means it hardly moves",
+    "single line, value over time",
+    "like the temperature chart on a hospital bed, but for how high a hand is"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "F-Curves, Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/editors/graph_editor/fcurves/introduction.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Animation Curves, the ultimate design lever",
+      "url": "https://unity.com/vn/blog/games/animation-curves-the-ultimate-design-lever",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

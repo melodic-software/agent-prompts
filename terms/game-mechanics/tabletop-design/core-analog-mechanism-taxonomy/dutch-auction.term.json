@@ -1,0 +1,44 @@
+{
+  "term": "Dutch auction",
+  "aka": ["descending-price auction", "descending auction"],
+  "meaning": "The price starts high and keeps falling until somebody says stop and buys, so waiting saves money but someone else may grab it first.",
+  "definition": "Open auction whose price falls from a high start until a bidder accepts.",
+  "phrases": [
+    "sale where the price drops until someone takes it",
+    "flower market clock that counts the price down",
+    "want buyers to fear waiting too long for a lower price",
+    "i have leftover stock and want to go cheaper step by step until it's gone",
+    "slam the spinning clock before the others do in merchants of amsterdam",
+    "he calls ninety, eighty, seventy, and i shout mine",
+    "price falls, first buyer gets it",
+    "waiting for the bread to get cheaper before closing and hoping some is left"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Dutch auction",
+      "url": "https://en.wikipedia.org/wiki/Dutch_auction",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of Art Terms: D-I",
+      "url": "https://www.essentialvermeer.com/glossary/glossary_a_c.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dynamic markets and Dutch auctions - Skeleton Code Machine",
+      "url": "https://www.skeletoncodemachine.com/p/dutch-auctions",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game Balance Concepts | A continued experiment in game design and teaching",
+      "url": "https://gamebalanceconcepts.wordpress.com/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

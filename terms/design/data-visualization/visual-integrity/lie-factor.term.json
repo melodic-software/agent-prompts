@@ -1,0 +1,37 @@
+{
+  "term": "Lie factor",
+  "aka": [],
+  "meaning": "A number that tells how much a graph exaggerates: how large the change looks in the drawing, divided by how large it is in the data.",
+  "definition": "Tufte's integrity ratio: size of effect shown in a graphic divided by size in the data.",
+  "phrases": [
+    "measure how much a graph exaggerates a change",
+    "the drawing makes prices look five times higher, but they only doubled",
+    "is there a score for misleading graphs",
+    "how do i prove with a number that our ad's chart overstates the growth",
+    "Tufte's gas mileage road, where 53 percent was drawn like 783 percent",
+    "i measure the bars with a ruler and compare that with the real numbers",
+    "drawn change versus real change",
+    "picture grew eight times, sales only twice, what does a fact checker divide by what"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Misleading graph",
+      "url": "https://en.wikipedia.org/wiki/Misleading_graph",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Principle of Proportional Ink, Calling Bullshit",
+      "url": "https://callingbullshit.org/tools/tools_proportional_ink.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "InfoVis:Wiki: Lie Factor",
+      "url": "https://infovis-wiki.net/wiki/Lie_Factor",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Chroma",
+  "aka": [],
+  "meaning": "How strong or washed-out a color looks compared with a gray of the same brightness, from dull and grayish to intense and vivid.",
+  "definition": "Colorfulness relative to gray of the same lightness; one dimension of color with hue and lightness.",
+  "phrases": [
+    "word for how vivid or grayish a color is",
+    "make this blue duller without making it lighter or darker",
+    "paint charts where colors get stronger the further right you go",
+    "two greens are equally bright but one looks dusty and the other screams",
+    "the middle number in an oklch color code, what does it control",
+    "i move this slider and it goes from gray to super strong, brightness stays",
+    "color strength compared to gray",
+    "is the color mild or spicy, i don't mean how light it is"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Color Module Level 5",
+      "url": "https://www.w3.org/TR/css-color-5/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Chroma (color)",
+      "url": "https://en.wikipedia.org/wiki/Chroma_(color)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A perceptual color space for image processing",
+      "url": "https://bottosson.github.io/posts/oklab/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

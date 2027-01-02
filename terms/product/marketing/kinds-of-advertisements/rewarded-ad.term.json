@@ -1,0 +1,45 @@
+{
+  "term": "Rewarded ad",
+  "aka": ["Rewarded video", "Rewarded video ad"],
+  "meaning": "In a free phone game, you choose to watch a short commercial and get something in return, such as extra coins or another life.",
+  "definition": "Opt-in advertisement that grants an in-game reward for watching or engaging.",
+  "phrases": [
+    "watch a 30 second video to get a free extra life",
+    "earn money from players who never pay, without annoying them",
+    "Crossy Road offers coins if I watch a commercial",
+    "i hate forced commercials, could people decide for themselves and get something for it",
+    "subway surfers lets me run on if i watch a clip first",
+    "i tap the little film icon, wait 30 seconds, press the x and get 50 coins",
+    "watch commercial, get coins",
+    "granny, i have to look at the washing powder movie first, then i get another heart"
+  ],
+  "examples": [
+    {
+      "work": "Crossy Road",
+      "kind": "game",
+      "year": 2014,
+      "how": "Players can watch a video to earn coins."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rewarded ads, Google AdMob for Android",
+      "url": "https://developers.google.com/admob/android/rewarded",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to design a game economy that supports IAP, hybrid, and D2C transactions",
+      "url": "https://unity.com/en/resources/game-economy-design-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hypercasual game",
+      "url": "https://en.wikipedia.org/wiki/Hypercasual_game",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

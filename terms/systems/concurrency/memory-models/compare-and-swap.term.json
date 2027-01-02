@@ -1,0 +1,37 @@
+{
+  "term": "Compare-and-swap",
+  "aka": ["CAS", "compare-and-set", "Compare-and-exchange"],
+  "meaning": "I want to replace a shared value only if it is still what I last saw, in one indivisible step, and be told if somebody else was faster.",
+  "definition": "Atomic operation that writes a new value only if the current one equals an expected value.",
+  "phrases": [
+    "update the value only if nobody changed it since I looked",
+    "processor instruction that checks the old value and writes the new one",
+    "retry loop for a shared counter without a lock",
+    "several threads want the same free slot, mine should know at once if it lost",
+    "atomicinteger method in java that wants an expected and a new number",
+    "i loop: read, compute, try to write, start over if it returned false",
+    "expected value new value swap instruction",
+    "like a wiki edit that is refused because the page changed while i was typing"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memory-Efficient Object-Oriented Programming on GPUs",
+      "url": "https://arxiv.org/pdf/1908.05845",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Compare-and-swap",
+      "url": "https://en.wikipedia.org/wiki/Compare-and-swap",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

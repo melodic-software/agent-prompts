@@ -1,0 +1,31 @@
+{
+  "term": "Decorator node",
+  "aka": ["decorator"],
+  "meaning": "In the branching chart that decides what an enemy does, a small box wraps one single branch to repeat it, flip its result or block it.",
+  "definition": "Behavior tree node with one child, modifying when it runs or what status it returns.",
+  "phrases": [
+    "repeat one branch of an enemy's decision chart until it fails",
+    "flip success into failure for one branch of a character's logic",
+    "which box with a single child adds a condition or time limit",
+    "one part of the enemy's logic should run only every ten seconds",
+    "the little blue boxes stuck on top of a step in unreal engine",
+    "i put a condition on one branch and it got locked",
+    "wrapper that inverts or repeats branch",
+    "somebody scribbled 'twice' above one line of my recipe, can enemy charts do that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Decorators - BehaviorTree.CPP",
+      "url": "https://www.behaviortree.dev/docs/nodes-library/DecoratorNode",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Behavior Tree Starter Kit - Game AI Pro",
+      "url": "https://www.gameaipro.com/GameAIPro/GameAIPro_Chapter06_The_Behavior_Tree_Starter_Kit.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

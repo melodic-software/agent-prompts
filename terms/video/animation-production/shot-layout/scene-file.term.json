@@ -1,0 +1,25 @@
+{
+  "term": "Scene file",
+  "aka": ["3D scene file"],
+  "meaning": "The saved document of a 3D program that holds everything together: objects, lights, cameras and movement, ready to open again and continue working.",
+  "definition": "Native file of a 3D application storing objects, materials, lights, cameras, animation and external references.",
+  "phrases": [
+    "save my whole 3D setup with lights and cameras, not just one object",
+    "colleague opened my 3D project and the textures were missing",
+    "which document do animators open to work on a shot",
+    "i closed the program, which file brings back my lights and cameras tomorrow",
+    "what are .blend and .ma files, the ones with everything in them",
+    "i double-click it and my room, lamp and camera are all there again",
+    "saved project with everything inside",
+    "the whole stage packed in one box, set, lamps and actors, for 3d"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "YAML scene file example • Text-based scene files • 6000.7 • Unity Editor",
+      "url": "https://docs.unity.com/en-us/engine/6000.7/manual/working-with-scenes/text-scene-format/yamlscene-example",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Chromatic dispersion",
+  "aka": ["Dispersion", "spectral dispersion"],
+  "meaning": "White light splits into rainbow colors as it passes through a prism or cut gem, because the glass bends each color by a slightly different amount.",
+  "definition": "Wavelength-dependent refractive index that splits light into its spectral colors during refraction.",
+  "phrases": [
+    "prism turns white light into a rainbow",
+    "my 3D diamond has no colorful sparkle",
+    "rainbow fringes at the edges of thick glass or crystal",
+    "my crystal looks like plain plastic, where are the little colored flashes",
+    "the pink floyd cover with the glass triangle and the colored stripes",
+    "sun hits the glass pendant and red, green and blue stripes appear on my wall",
+    "glass splits light into colors",
+    "we jewelers call it fire in a stone, how do i get that in 3d"
+  ],
+  "examples": [
+    {
+      "work": "The Dark Side of the Moon",
+      "kind": "music",
+      "year": 1973,
+      "how": "The album cover shows a prism that splits a white beam."
+    },
+    {
+      "work": "Opticks",
+      "kind": "book",
+      "year": 1704,
+      "how": "Isaac Newton describes his experiments with prisms and colors."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nested dielectrics - Houdini documentation",
+      "url": "https://www.sidefx.com/docs/houdini/render/nested.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Improving the Realism of Real-Time Simulation of Fluids in Computer Games",
+      "url": "https://projekter.aau.dk/projekter/files/76946426/Thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dispersion (optics)",
+      "url": "https://en.wikipedia.org/wiki/Dispersion_(optics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

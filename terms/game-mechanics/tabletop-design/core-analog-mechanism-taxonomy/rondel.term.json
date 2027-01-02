@@ -1,0 +1,45 @@
+{
+  "term": "Rondel",
+  "aka": ["rondel mechanism", "action wheel"],
+  "meaning": "The things you can do are arranged in a circle. Your marker goes around it in one direction, a few steps are free, and going further costs extra.",
+  "definition": "Circular action selection track a marker advances around in one direction.",
+  "phrases": [
+    "choices arranged like pie slices, and my marker goes around them",
+    "how do I stop players from repeating the same best action every turn",
+    "in Imperial, a wheel decides which action a country takes next",
+    "players should wait until an action comes round again or pay to reach it faster",
+    "navegador: my marker goes round the circle and skipping further costs a ship",
+    "my token went two slices further around and now i may build",
+    "circle of actions, pay to skip",
+    "a sushi belt where i walk instead of the plates, and walking far costs money"
+  ],
+  "examples": [
+    {
+      "work": "Imperial",
+      "kind": "game",
+      "year": 2006,
+      "how": "Each country's marker circles a wheel of actions such as taxation"
+    },
+    {
+      "work": "Antike",
+      "kind": "game",
+      "year": 2005,
+      "how": "A wheel of actions limits how soon one can be repeated"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rondel (gaming)",
+      "url": "https://en.wikipedia.org/wiki/Rondel_(gaming)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Grasping Nettles and rondels - Skeleton Code Machine",
+      "url": "https://www.skeletoncodemachine.com/p/grasping-nettles",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

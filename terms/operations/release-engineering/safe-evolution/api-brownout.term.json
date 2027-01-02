@@ -1,0 +1,31 @@
+{
+  "term": "API brownout",
+  "aka": ["brownout", "scheduled brownout"],
+  "meaning": "Before an old service interface is removed for good, it is deliberately turned off for a few announced hours, so that programs still calling it fail briefly and owners notice.",
+  "definition": "Scheduled temporary outage of a deprecated interface, warning remaining consumers before permanent removal.",
+  "phrases": [
+    "our integration failed for two hours, then worked again, and removal is announced",
+    "how to warn developers who ignore emails that an old endpoint is going away",
+    "provider says it will temporarily reject old login requests on certain dates",
+    "clients ignore our shutdown mails, give them a short planned outage as a wake-up",
+    "github refused git passwords for some hours in july 2021, then took them again",
+    "old address gives errors from 2 to 4, then works as if nothing happened",
+    "short planned outages before removal",
+    "water company shuts the old pipe for an hour, to see who still hangs on it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "GitHub Blog: Token authentication requirements for Git operations",
+      "url": "https://github.blog/2020-12-15-token-authentication-requirements-for-git-operations/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Brownout (software engineering)",
+      "url": "https://en.wikipedia.org/wiki/Brownout_(software_engineering)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

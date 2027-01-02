@@ -1,0 +1,37 @@
+{
+  "term": "Temporal logic",
+  "aka": [],
+  "meaning": "A way of writing rules about order and timing, such as something never happens or one thing follows another.",
+  "definition": "Logic with operators for reasoning about how truth changes over time.",
+  "phrases": [
+    "Write rules about what happens before and after in my system",
+    "Logic that can say never, until and later",
+    "How to specify that a grant follows every request?",
+    "The math behind model checker properties",
+    "Express ordering requirements precisely without timestamps",
+    "Logic with squares and diamonds about the future",
+    "time logic for programs",
+    "What language states behavior over whole executions?"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Writings of Leslie Lamport",
+      "url": "https://lamport.azurewebsites.net/pubs/pubs.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "TLA+",
+      "url": "https://en.wikipedia.org/wiki/TLA%2B",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Temporal Logic (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/logic-temporal/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

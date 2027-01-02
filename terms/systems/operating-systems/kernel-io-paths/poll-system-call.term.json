@@ -1,0 +1,31 @@
+{
+  "term": "Poll system call",
+  "aka": ["poll"],
+  "meaning": "A program hands the system a whole list of connections each time and sleeps until at least one has data, then checks the list to see which.",
+  "definition": "Unix system call that waits until a listed file descriptor is ready or a timeout expires.",
+  "phrases": [
+    "My chat server should wait on many connections with a single thread",
+    "Wait for several inputs at once without select's limit of 1024",
+    "Programming sockets on Linux: wait for data or a timeout",
+    "select breaks when my socket number goes above 1024, what else works on any unix",
+    "array of structs with events and revents from beej's network guide",
+    "i give it my whole list every time, then walk through it to see who spoke",
+    "pass socket list, sleep, check list",
+    "teacher reads the whole register every time until somebody says here, with sockets in c"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "poll(2) - Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man2/poll.2.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Poll (Unix)",
+      "url": "https://en.wikipedia.org/wiki/Poll_(Unix)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

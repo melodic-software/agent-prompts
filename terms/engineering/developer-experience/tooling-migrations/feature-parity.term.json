@@ -1,0 +1,31 @@
+{
+  "term": "Feature parity",
+  "aka": [],
+  "meaning": "The new version or replacement can do everything the old one could, so nobody has to go back because something is missing.",
+  "definition": "State in which a replacement or alternative product offers the same features as its counterpart.",
+  "phrases": [
+    "the replacement tool still lacks things people used in the old one",
+    "when can we switch off the old system without anyone missing anything",
+    "the phone app cannot do everything that the desktop program can",
+    "customers refuse to move to our rewrite because printing is missing",
+    "the new outlook for windows still can't do some things the old one could",
+    "i list what the old program does and tick off what the new one does too",
+    "new version has all old functions",
+    "must our new till do everything the old till did before we throw it away"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Using Jolt Physics — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/physics/using_jolt_physics.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Feature Parity (martinfowler.com)",
+      "url": "https://martinfowler.com/articles/patterns-legacy-displacement/feature-parity.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

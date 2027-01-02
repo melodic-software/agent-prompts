@@ -1,0 +1,41 @@
+{
+  "term": "Search state",
+  "aka": ["search phase", "evasion phase"],
+  "meaning": "Guards have lost sight of you but know that you are near, so they comb through corners and hiding places until they give up.",
+  "definition": "Alert state in which enemies know of an intruder, not the position, and sweep for them.",
+  "phrases": [
+    "guards keep looking in corners after they lost me",
+    "I want enemies to hunt around before they calm down again",
+    "hiding in a locker while something checks the rooms",
+    "my guards forget the player the second he turns a corner, that feels dumb",
+    "metal gear solid, countdown in the corner of the screen while soldiers poke around for me",
+    "they walk around with flashlights and say i know you're here somewhere",
+    "enemies lost player still looking",
+    "hide and seek when the seeker knows which room you are in",
+    "search",
+    "hunt",
+    "search phase"
+  ],
+  "examples": [
+    {
+      "work": "Metal Gear Solid 2: Sons of Liberty",
+      "kind": "game",
+      "year": 2001,
+      "how": "Teams sweep rooms before the guards return to normal."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Looking for Trouble: Making NPCs Search Realistically",
+      "url": "https://www.gameaipro.com/GameAIPro2/GameAIPro2_Chapter27_Looking_for_Trouble_Making_NPCs_Search_Realistically.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Combat Design, Mechanics and Systems for Satisfying Game Combat",
+      "url": "https://gamedesignskills.com/game-design/combat-design/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

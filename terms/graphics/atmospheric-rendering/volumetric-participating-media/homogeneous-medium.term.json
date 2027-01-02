@@ -1,0 +1,31 @@
+{
+  "term": "Homogeneous medium",
+  "aka": ["homogeneous volume"],
+  "meaning": "Haze, murky water or colored liquid that is equally thick everywhere, with no wisps or clumps, so things fade steadily the deeper you look.",
+  "definition": "Participating medium with the same density and optical properties at every point.",
+  "phrases": [
+    "haze without any wisps, exactly the same thickness everywhere",
+    "simple way to render clear juice or murky water in a glass",
+    "what is mist called in a renderer when it has one even thickness",
+    "i just need plain smooth murk in a tank, no noise texture",
+    "the two boxes of plain smoke in the ray tracing: the next week book",
+    "i look deeper and it only gets steadily darker, no clumps",
+    "constant density haze rendering",
+    "well stirred soup without a single lump, but for light"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "OpenPBR Surface specification",
+      "url": "https://academysoftwarefoundation.github.io/OpenPBR/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Physically Based Rendering: Sampling Volume Scattering",
+      "url": "https://www.pbr-book.org/3ed-2018/Light_Transport_II_Volume_Rendering/Sampling_Volume_Scattering",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

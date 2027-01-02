@@ -1,0 +1,50 @@
+{
+  "term": "Stick dead zone",
+  "aka": ["Dead zone"],
+  "meaning": "Small movements of the thumb lever around its middle do nothing, so a resting thumb or a slightly worn lever does not move you.",
+  "definition": "Region around a stick's center where movement is ignored, absorbing accidental or resting deflection.",
+  "phrases": [
+    "nothing happens until I push the thumb lever a bit",
+    "stop my view from moving when I am not touching the controller",
+    "controller option for how far I must push before it reacts",
+    "my thumb trembles a bit and the aim shakes along, tiny moves shouldn't count",
+    "fortnite has a percent slider for each stick, higher stops my view from moving alone",
+    "i wiggle the stick a tiny bit and he just stands there",
+    "ignore tiny stick movements slider",
+    "like play in an old steering wheel: the first bit does nothing"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Gamepad and vibration - UWP applications | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/windows/uwp/gaming/gamepad-and-vibration",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Gamepad Support | Input System | 1.11.2",
+      "url": "https://docs.unity3d.com/Packages/com.unity.inputsystem@1.11/manual/Gamepad.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A) Sensitivity Setting",
+      "url": "https://playstation.com/en-ae/support/hardware/access-profiles",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Upcoming Gamepad Changes",
+      "url": "https://www.warframe.com/en/gamepad",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Doing Thumbstick Dead Zones Right",
+      "url": "https://www.gamedeveloper.com/disciplines/doing-thumbstick-dead-zones-right",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

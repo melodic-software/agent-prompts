@@ -1,0 +1,31 @@
+{
+  "term": "Edge crease",
+  "aka": ["edge creasing", "crease"],
+  "meaning": "A setting on a line of a 3D model that keeps that line crisp while the rest of the shape is rounded off by automatic smoothing.",
+  "definition": "Edge weight on a subdivision surface that holds the edge sharper as the value rises.",
+  "phrases": [
+    "my cube turns into a ball when I smooth it, keep some corners",
+    "how to keep one line crisp without adding more lines beside it",
+    "rounded cartoon character but the coat hem should stay sharp",
+    "smoothing ruins my table top, only its rim should stay tight",
+    "shift e in blender turns a line pinkish and it stays pointy after smoothing",
+    "i drag a value from 0 to 1 and the rounded corner gets sharp again",
+    "keep one line sharp while smoothing",
+    "like ironing a fold into trousers so it does not go soft, for 3d"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Subdivision Surface Modifier - Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/subdivision_surface.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RBD Material Fracture (Houdini documentation)",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/rbdmaterialfracture.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

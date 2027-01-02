@@ -1,0 +1,50 @@
+{
+  "term": "Domain-specific language",
+  "aka": ["DSL"],
+  "meaning": "A small notation made for one kind of job, such as querying tables or describing page styles, instead of one for writing any program.",
+  "definition": "Computer language specialized to one application domain.",
+  "phrases": [
+    "make a mini language so designers can write quests themselves",
+    "special syntax just for describing our rules, readable by non-programmers",
+    "what are SQL and CSS, compared with Python",
+    "our accountants should write the tax rules themselves, python is too much for them",
+    "inkle's ink, where writers type story choices with little stars",
+    "i type select name from users, it is not real programming but it works",
+    "tiny special-purpose language for one job",
+    "knitters write k2 p2, short code that only makes sense for knitting, can i invent one"
+  ],
+  "examples": [
+    {
+      "work": "CSS",
+      "kind": "software",
+      "year": null,
+      "how": "A language only for the presentation of documents."
+    },
+    {
+      "work": "SQL",
+      "kind": "software",
+      "year": null,
+      "how": "A language only for querying and changing databases."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Democratizing Scalable Cloud Applications: Transactional Stateful Functions on Streaming Dataflows",
+      "url": "https://arxiv.org/pdf/2512.17429",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Domain-specific language",
+      "url": "https://en.wikipedia.org/wiki/Domain-specific_language",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tactical Position Selection: An Architecture and Query Language (Game AI Pro)",
+      "url": "https://www.gameaipro.com/GameAIPro/GameAIPro_Chapter26_Tactical_Position_Selection.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

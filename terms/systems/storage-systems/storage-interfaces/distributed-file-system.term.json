@@ -1,0 +1,44 @@
+{
+  "term": "Distributed file system",
+  "aka": ["DFS"],
+  "meaning": "One shared folder tree that looks like a single big disk, while its files are really spread and copied across many computers.",
+  "definition": "File system spanning multiple networked servers, presenting clients with a single namespace.",
+  "phrases": [
+    "one big folder spread over many servers that every machine can open",
+    "files too large for one computer, stored across a whole cluster",
+    "keep shared folders available when one file server dies",
+    "our research data outgrew every single machine, but the scripts expect normal folders",
+    "hadoop, one directory tree and two hundred computers behind it",
+    "same folder on each computer in the lab, even when one box is switched off",
+    "shared directory spread over cluster",
+    "one huge filing cabinet whose drawers stand in different buildings"
+  ],
+  "examples": [
+    {
+      "work": "Apache Hadoop",
+      "kind": "software",
+      "year": null,
+      "how": "Its file system HDFS spreads large files over a cluster."
+    },
+    {
+      "work": "Ceph",
+      "kind": "software",
+      "year": null,
+      "how": "CephFS offers a shared file system on top of a storage cluster."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HDFS Architecture",
+      "url": "https://hadoop.apache.org/docs/stable/hadoop-project-dist/hadoop-hdfs/HdfsDesign.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A highly-available move operation for replicated trees",
+      "url": "https://martin.kleppmann.com/papers/move-op.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

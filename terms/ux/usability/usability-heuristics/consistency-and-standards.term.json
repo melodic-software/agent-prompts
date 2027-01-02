@@ -1,0 +1,31 @@
+{
+  "term": "Consistency and standards",
+  "aka": [],
+  "meaning": "The same word, icon or button means the same thing on every screen and matches what people know from elsewhere, so nobody wonders whether two labels differ.",
+  "definition": "Nielsen's usability heuristic requiring internal consistency and external consistency with platform and industry conventions.",
+  "phrases": [
+    "one page says cart, another says basket, are they the same thing",
+    "heuristic about using the same words and buttons everywhere",
+    "save button sits in a different corner in every window of this program",
+    "three teams built our app and every part uses other names for the same thing",
+    "windows settings and the old control panel look like two different programs",
+    "here the bin means delete, on the next page it means put away",
+    "same icons same words everywhere",
+    "like road signs, stop has to be red with eight corners in every town"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Usability",
+      "url": "https://en.wikipedia.org/wiki/Usability",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "10 Usability Heuristics for User Interface Design - Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/ten-usability-heuristics/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

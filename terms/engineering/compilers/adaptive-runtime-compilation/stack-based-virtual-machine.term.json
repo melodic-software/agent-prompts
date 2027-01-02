@@ -1,0 +1,37 @@
+{
+  "term": "Stack-based virtual machine",
+  "aka": ["Stack VM", "Stack-based VM"],
+  "meaning": "An interpreter design where values are put on a pile, and each instruction takes its inputs from the top and puts its result back there.",
+  "definition": "Virtual machine whose instructions take operands from an operand stack and push results onto it.",
+  "phrases": [
+    "interpreter that pushes two numbers, then add takes both off the pile",
+    "easiest design for running my own small language's instructions",
+    "why does Python's disassembly show so many load instructions before an add",
+    "run my own bytecode without deciding which numbered slot holds which value",
+    "works like those old hp calculators where you type 3 enter 4 plus",
+    "javap shows iload_1, iload_2, iadd, and the add doesn't name any inputs",
+    "bytecode interpreter push pop operands",
+    "plates in a pile, take the two top ones, put one back, that's how this pretend computer works"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "WebAssembly",
+      "url": "https://webassembly.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Virtual Machine",
+      "url": "https://craftinginterpreters.com/a-virtual-machine.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bytecode - Game Programming Patterns",
+      "url": "https://gameprogrammingpatterns.com/bytecode.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Alpha testing",
+  "aka": ["alpha test", "alpha cutout", "alpha clipping"],
+  "meaning": "Leaves, fences and grass are flat pictures with holes: every dot is either fully drawn or not drawn at all, so the edges look hard and jagged.",
+  "definition": "Per-fragment test that discards fragments with alpha below the alpha cutoff, leaving the rest opaque.",
+  "phrases": [
+    "tree leaves in the game have hard, crunchy edges up close",
+    "draw a chain-link fence from one flat picture with real holes",
+    "block game leaves have square see-through holes",
+    "cheap way to show thousands of ferns without worrying about drawing order",
+    "chain fences in half-life 2 look cut out with scissors when i walk up",
+    "each pixel of my plant is either there or gone, nothing in between",
+    "cutout foliage hard edge no blending",
+    "like a paper stencil: hole or paper, never half"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Alpha Testing State (Direct3D 9)",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/direct3d9/alpha-testing-state",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unity URP documentation: Particles Lit Shader",
+      "url": "https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@12.1/manual/particles-lit-shader.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

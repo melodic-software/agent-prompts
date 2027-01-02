@@ -1,0 +1,40 @@
+{
+  "term": "Branch coverage",
+  "aka": [],
+  "meaning": "A figure showing what share of the program's yes-or-no turning points the automatic checks have taken both ways.",
+  "definition": "Code coverage metric: percentage of decision outcomes, or branches, executed by tests.",
+  "phrases": [
+    "every line was run, but the case where the condition is false wasn't",
+    "measure whether tests take both the if and the else path",
+    "report marks a line yellow because only one side of it ran",
+    "all lines green in the report, but the 'else' was never tried",
+    "column between statements and functions in the istanbul report",
+    "tiny letter e next to my if, it says else path not taken",
+    "percent of if-else sides tested",
+    "i work for the railway, have we driven over every switch in both directions",
+    "edge coverage",
+    "branch coverage"
+  ],
+  "examples": [
+    {
+      "work": "JaCoCo",
+      "kind": "software",
+      "year": null,
+      "how": "Reports covered and missed branches of Java code."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Branch coverage measurement",
+      "url": "https://coverage.readthedocs.io/en/latest/branch.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Branch coverage",
+      "url": "https://en.wikipedia.org/wiki/Branch_coverage",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

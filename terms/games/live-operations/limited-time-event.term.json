@@ -1,0 +1,51 @@
+{
+  "term": "Limited-time event",
+  "aka": ["LTE", "timed event"],
+  "meaning": "For a few days or weeks, the game offers special activities and prizes with a countdown. When the countdown ends, they are gone.",
+  "definition": "Temporary in-game event with its own goals, rewards and fixed start and end.",
+  "phrases": [
+    "special quests with a countdown that vanish when the clock hits zero",
+    "want players to come back this week for something that soon disappears",
+    "Genshin Impact festival with its own minigames that closes after a few weeks",
+    "i'm on holiday for three weeks, which quests will i miss forever",
+    "clash of clans had haaland and football challenges, then all of it went away",
+    "a clock next to the quest says 5 days 3 hours left",
+    "special quests few weeks then gone",
+    "the circus is in town in my game, what if i'm sick until it leaves"
+  ],
+  "examples": [
+    {
+      "work": "Genshin Impact",
+      "kind": "game",
+      "year": 2020,
+      "how": "Temporary activities offer their own challenges and rewards, then close."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Discovery",
+      "url": "https://create.roblox.com/docs/production/promotion/discovery",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Crowd control (video games)",
+      "url": "https://en.wikipedia.org/wiki/Crowd_control_(video_games)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The F2P Feedback Loop's Impact on P2W Design",
+      "url": "https://www.gamedeveloper.com/design/the-f2p-feedback-loop-s-impact-on-p2w-design",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Evergreen Daily Login Rewards - EVE University Wiki",
+      "url": "https://wiki.eveuniversity.org/Evergreen_Daily_Login_Rewards",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

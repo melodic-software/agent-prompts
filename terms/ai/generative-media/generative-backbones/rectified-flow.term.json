@@ -1,0 +1,50 @@
+{
+  "term": "Rectified flow",
+  "aka": [],
+  "meaning": "Teaching a picture maker to go from random static to a finished image along lines as straight as possible, so that it needs only a few steps.",
+  "definition": "Flow-based method that learns a velocity field along near-straight paths from noise to data, enabling few-step sampling.",
+  "phrases": [
+    "generate good images in very few steps by making the path straight",
+    "why FLUX and Stable Diffusion 3 are trained differently from older models",
+    "curved path from static to picture needs too many steps",
+    "my model takes winding detours from speckle to photo, i want the direct way",
+    "instaflow, one-step images after the routes were pulled straight",
+    "in the animation the dots no longer curl, they run directly to their place",
+    "noise to image, shortest straight route",
+    "why does the ai drive all the bends, asks the bus driver, when there's a direct road"
+  ],
+  "examples": [
+    {
+      "work": "Flow Straight and Fast",
+      "kind": "paper",
+      "year": 2022,
+      "how": "Introduced the method and its name."
+    },
+    {
+      "work": "FLUX.1",
+      "kind": "software",
+      "year": null,
+      "how": "Image model described by its makers as this type of transformer."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Stable Diffusion 3: Research Paper",
+      "url": "https://stability.ai/news/stable-diffusion-3-research-paper",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow",
+      "url": "https://arxiv.org/abs/2209.03003",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Stable Diffusion",
+      "url": "https://en.wikipedia.org/wiki/Stable_Diffusion",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

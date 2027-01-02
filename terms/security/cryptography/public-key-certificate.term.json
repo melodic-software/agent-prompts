@@ -1,0 +1,49 @@
+{
+  "term": "Public key certificate",
+  "aka": ["certificate", "digital certificate"],
+  "meaning": "A signed digital ID card showing that a website or person really owns their public key.",
+  "definition": "Data structure, signed by an issuer, that binds a public key to a subject's identity.",
+  "phrases": [
+    "the padlock details in the browser show a file, what",
+    "my site says its ID expired",
+    "what is a .crt file",
+    "prove this server is really who it says",
+    "digital ID that a trusted company signs",
+    "browser warns the connection is not private",
+    "get HTTPS working, what do I need to install",
+    "signed statement that this key belongs to this name"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Architecture strategies for encryption - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/security/encryption",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cosign signing overview - Sigstore documentation",
+      "url": "https://docs.sigstore.dev/cosign/signing/overview/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "NIST SP 800-63B",
+      "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "X.509",
+      "url": "https://en.wikipedia.org/wiki/X.509",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Credential Management? | IBM",
+      "url": "https://www.ibm.com/topics/credential-management",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

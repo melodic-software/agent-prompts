@@ -1,0 +1,46 @@
+{
+  "term": "Dashboard widget",
+  "aka": ["dashboard tile", "dashboard card", "dashboard panel"],
+  "meaning": "One of the boxes that make up an overview page, each holding a single chart, number or list, which can often be moved or resized.",
+  "definition": "Self-contained dashboard module showing one chart, metric or list, often with its own title and settings.",
+  "phrases": [
+    "the boxes with charts that I can drag around on my overview page",
+    "I want to add another chart box to my start page",
+    "one block with a single number on a monitoring page",
+    "i only need the open tickets on my start page, how do i remove the other boxes",
+    "grafana boxes that i can stretch at the corner",
+    "i press plus, choose a pie chart, and a new square lands on the page",
+    "resizable chart box on overview page",
+    "like fridge magnets on my start page, each with one number on it",
+    "widget",
+    "dashboard widget"
+  ],
+  "examples": [
+    {
+      "work": "Grafana",
+      "kind": "software",
+      "year": null,
+      "how": "Each chart sits in its own block, which users move and resize."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Intro to dashboard tiles for Power BI designers",
+      "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/service-dashboard-tiles",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dashboard widgets",
+      "url": "https://docs.opnsense.org/development/frontend/dashboard.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Dashboard",
+      "url": "https://origin.vaadin.com/docs/latest/components/dashboard",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

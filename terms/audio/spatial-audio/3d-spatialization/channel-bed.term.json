@@ -1,0 +1,31 @@
+{
+  "term": "Channel bed",
+  "aka": ["bed", "audio bed"],
+  "meaning": "In a modern cinema mix, the steady base of music and ambience tied to fixed speaker positions, while single effects fly freely above it.",
+  "definition": "Channel-based portion of an object-based mix, mapped to fixed speaker positions, usually carrying ambience and music.",
+  "phrases": [
+    "fixed speaker part of an Atmos mix, as opposed to the flying sounds",
+    "where do music and room tone go in a mix with moving sounds",
+    "put rain and score on set speakers and let the helicopter move",
+    "too many moving objects in my cinema mix, which ones can just stay put and where",
+    "dolby atmos renderer, the first ten inputs are a 7.1.2 block, what goes in there",
+    "rain and violins stay around me while only the bird zips past",
+    "static layer under moving objects",
+    "painted backdrop of a stage that never moves while the actors run around, in film sound"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Spatial Sound for app developers for Windows, Xbox, and Hololens 2 - Win32 apps | Microsoft Learn",
+      "url": "https://learn.microsoft.com/nb-no/windows/win32/coreaudio/spatial-sound",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Dolby Atmos",
+      "url": "https://en.wikipedia.org/wiki/Dolby_Atmos",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

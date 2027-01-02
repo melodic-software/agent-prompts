@@ -1,0 +1,44 @@
+{
+  "term": "Custom allocator",
+  "aka": [],
+  "meaning": "Instead of the standard way of handing out memory, a program brings its own, made to suit how it uses memory.",
+  "definition": "Allocator tailored to a program, data structure or workload, replacing the language's default.",
+  "phrases": [
+    "replace standard malloc with my own version for one part",
+    "let my C++ vector take its memory from a place I choose",
+    "game engine writes its own memory handling instead of using the default",
+    "default malloc is too slow for my tiny particles, i want to plug in something else",
+    "zig makes you pass the thing that gives memory into every function",
+    "i wrote my own new and delete and now my class uses them",
+    "own memory handler instead of malloc",
+    "baker here, i run my own flour store instead of going to the shop each time"
+  ],
+  "examples": [
+    {
+      "work": "C++ standard library",
+      "kind": "software",
+      "year": null,
+      "how": "Its containers accept an allocator as a template parameter."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Odin overview",
+      "url": "https://odin-lang.org/docs/overview/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memory-Efficient Object-Oriented Programming on GPUs",
+      "url": "https://arxiv.org/pdf/1908.05845",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Allocator (C++)",
+      "url": "https://en.wikipedia.org/wiki/Allocator_(C%2B%2B)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

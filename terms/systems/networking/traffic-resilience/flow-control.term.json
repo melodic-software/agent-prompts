@@ -1,0 +1,37 @@
+{
+  "term": "Flow control",
+  "aka": [],
+  "meaning": "The receiving computer keeps telling the sender how much more it can take, so that a fast sender does not swamp a slow receiver.",
+  "definition": "Receiver-driven mechanism that keeps a sender from overrunning the receiver's buffer capacity.",
+  "phrases": [
+    "fast server overwhelms a slow client that cannot keep up",
+    "make the sender pause until the receiver has room again",
+    "download stalls because the receiving program stopped reading",
+    "phone can't write to disk as fast as the server sends and memory fills up",
+    "old terminal where ctrl s makes the other side hold on",
+    "wireshark says zero window and everything stops",
+    "receiver tells sender how much fits",
+    "say when, while someone is pouring your juice, only for computers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 793: Transmission Control Protocol",
+      "url": "https://www.rfc-editor.org/rfc/rfc793.txt",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Flow control (data)",
+      "url": "https://en.wikipedia.org/wiki/Flow_control_(data)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "High Performance Browser Networking: HTTP/2",
+      "url": "https://hpbn.co/http2/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

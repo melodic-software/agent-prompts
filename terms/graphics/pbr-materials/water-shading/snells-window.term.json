@@ -1,0 +1,31 @@
+{
+  "term": "Snell's window",
+  "aka": ["Snell's circle", "optical manhole"],
+  "meaning": "Seen by a diver looking up, the whole sky and shore squeeze into one bright circle overhead, while the water around it is dark or mirrors the depths.",
+  "definition": "Circle of about 97 degrees through which an underwater viewer sees everything above the surface.",
+  "phrases": [
+    "bright round hole above me when I look up while diving",
+    "the sky shrinks to a circle seen from under water",
+    "make the surface look right from below in my diving game",
+    "my upward shot from the sea floor squashes the entire beach into a disc",
+    "lying on the bottom of the pool, all the trees around it fit in one patch",
+    "everything above the water sits in a glowing disc and outside it is black",
+    "underwater looking up disc of light",
+    "what does a fish see when it looks up at us from the pond"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Dielectric BSDF, Physically Based Rendering, 4th edition",
+      "url": "https://pbr-book.org/4ed/Reflection_Models/Dielectric_BSDF",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Snell's window",
+      "url": "https://en.wikipedia.org/wiki/Snell's_window",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Terrain rendering",
+  "aka": [],
+  "meaning": "Drawing huge hills and valleys so that nearby ground is detailed and far ground is simple, without slowing the game.",
+  "definition": "Rendering of large landscape surfaces, usually with distance-dependent level of detail.",
+  "phrases": [
+    "draw a huge landscape without the game slowing down",
+    "ground far away is simpler than the ground near me",
+    "how open-world games show mountains all the way to the horizon",
+    "my game freezes when i try to show a whole mountain range",
+    "how flight simulator draws the entire earth below you",
+    "distant hills look smooth and blocky then sharpen as i walk closer",
+    "draw large landscapes with detail levels",
+    "a map maker wants hills on screen that stay fast"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Advanced Real-Time Rendering in 3D Graphics and Games, SIGGRAPH 2007",
+      "url": "https://advances.realtimerendering.com/s2007/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

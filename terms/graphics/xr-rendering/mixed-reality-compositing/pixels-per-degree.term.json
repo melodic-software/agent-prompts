@@ -1,0 +1,43 @@
+{
+  "term": "Pixels per degree",
+  "aka": ["PPD"],
+  "meaning": "How sharp a screen really looks from where my eye is: the number of tiny dots packed into each small slice of my view, not per inch.",
+  "definition": "Angular pixel density: number of display pixels per degree of field of view.",
+  "phrases": [
+    "why does a high resolution headset still look blurry",
+    "compare sharpness of a headset and a monitor",
+    "how small can text be in VR and stay readable",
+    "four k at arm's length looks fine, strapped to my face it looks coarse, what measures that",
+    "apple said retina for phones, what number would that be for goggles",
+    "i sit farther from the tv and suddenly the dots are gone",
+    "angular sharpness headset comparison number",
+    "eye chart at the optician, could i read the bottom row in this headset"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Resolution in VR/XR",
+      "url": "https://support.varjo.com/hc/en-us/resolution",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Retina display",
+      "url": "https://en.wikipedia.org/wiki/Retina_display",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cambridge & Meta Study Raises the Bar for ‘Retinal Resolution’ in XR",
+      "url": "https://roadtovr.com/cambridge-meta-retinal-resolution-new-bar",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "20230103 EI system MTF JerryJia v4 noSupportMat",
+      "url": "https://research.facebook.com/file/797036571843537/20230103-EI-system-MTF-JerryJia-v4_noSupportMat.pdf",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

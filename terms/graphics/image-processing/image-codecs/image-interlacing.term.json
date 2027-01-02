@@ -1,0 +1,44 @@
+{
+  "term": "Image interlacing",
+  "aka": ["interlacing"],
+  "meaning": "On a slow connection, the whole picture appears at once as coarse blocks or spaced-out rows and then fills in, because its dots are stored in several skipping rounds.",
+  "definition": "Multi-pass pixel ordering that lets a partially received bitmap show a coarse version of the whole.",
+  "phrases": [
+    "old web pictures appeared blocky first and then got sharper",
+    "show a rough whole picture before the download is finished",
+    "GIF loads in strips that fill in between each other",
+    "visitors with bad mobile internet should see something before the picture is done",
+    "in netscape the gifs came in like venetian blinds",
+    "first every eighth row appears, then the gaps close",
+    "png save option loads in passes",
+    "painting a fence, every fourth board first, then the ones between, but a web picture"
+  ],
+  "examples": [
+    {
+      "work": "PNG",
+      "kind": "standard",
+      "year": 1996,
+      "how": "Its optional Adam7 method uses seven passes."
+    },
+    {
+      "work": "GIF",
+      "kind": "standard",
+      "year": 1987,
+      "how": "Can store image rows in four skipping passes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lossy compression",
+      "url": "https://en.wikipedia.org/wiki/Lossy_compression",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Beej's Bit Bucket",
+      "url": "https://beej.us/blog/data/image-interlacing/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

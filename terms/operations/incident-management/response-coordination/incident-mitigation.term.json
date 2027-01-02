@@ -1,0 +1,31 @@
+{
+  "term": "Incident mitigation",
+  "aka": ["mitigation"],
+  "meaning": "First stop the harm to users, even with a makeshift measure, and find and repair the real fault later.",
+  "definition": "Action reducing or ending incident impact, possibly without fixing the underlying fault.",
+  "phrases": [
+    "customers are suffering while we still search for the bug",
+    "make it bearable for users now, repair it properly tomorrow",
+    "burst pipe: shut the main valve first, fix the pipe later",
+    "checkout is broken, how do we keep people buying while we look for the fault",
+    "apollo 13 air filter made of duct tape, no repair, just keeps them alive",
+    "we switched the broken feature off, site works again, the bug is still there",
+    "stopgap first, real repair later",
+    "i'm a paramedic, we stop the bleeding now and operate later, what's that in it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Develop an Incident Management Practice to Recover from Disruptions - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/design-guides/incident-management",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Incident Response, The Site Reliability Workbook",
+      "url": "https://sre.google/workbook/incident-response/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

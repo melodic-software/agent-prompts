@@ -1,0 +1,31 @@
+{
+  "term": "Analysis soundness",
+  "aka": ["Soundness"],
+  "meaning": "The promise of a code checker that it misses nothing: if it says a certain kind of error cannot happen, it really cannot, even if it sometimes warns needlessly.",
+  "definition": "Property of a static analysis whose guarantees hold for every possible execution, so it has no false negatives.",
+  "phrases": [
+    "if the checker says no errors, can I really trust that",
+    "I need a tool guaranteed to catch every possible crash of one kind",
+    "checker for aircraft software that may warn too much but never overlooks",
+    "insurer wants it in writing that no overflow is left in the brake software",
+    "typescript docs admit the type checks don't have this, some errors slip through on purpose",
+    "ten harmless lines are marked, but on an unmarked line nothing can go wrong",
+    "never misses an error, overwarns",
+    "smoke detector that howls at toast but never sleeps through a real fire"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Checker Framework Manual",
+      "url": "https://checkerframework.org/manual/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Static Program Analysis, Møller and Schwartzbach",
+      "url": "https://cs.au.dk/~amoeller/spa/spa.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

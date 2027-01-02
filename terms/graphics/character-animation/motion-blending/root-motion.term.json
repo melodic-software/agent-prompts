@@ -1,0 +1,31 @@
+{
+  "term": "Root motion",
+  "aka": [],
+  "meaning": "The recorded movement itself carries the character forward, so that each step or lunge covers exactly the ground that its feet show.",
+  "definition": "Character translation and rotation driven by the clip's root bone instead of movement code.",
+  "phrases": [
+    "let the lunge clip itself carry the character forward",
+    "feet slide because code and clip disagree on how far he moves",
+    "heavy sword swings that drag the fighter forward a fixed distance",
+    "the recording of the roll should decide how far he gets, not my speed number",
+    "the checkbox on unity's animator that lets the clip push the character",
+    "i play the crawl clip and the whole guy with his box really gets ahead",
+    "clip itself moves the character",
+    "like an inchworm: it gets only as far as its body takes it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Unity Manual: How Root Motion works",
+      "url": "https://docs.unity3d.com/Manual/RootMotion.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using AnimationTree, Godot documentation",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/animation/animation_tree.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

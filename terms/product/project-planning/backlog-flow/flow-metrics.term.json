@@ -1,0 +1,25 @@
+{
+  "term": "Flow metrics",
+  "aka": ["Kanban metrics"],
+  "meaning": "A few numbers show how smoothly work moves through a team: how many things are open, how long each takes, how many get finished per week.",
+  "definition": "Core Kanban measures of flow: work in progress, throughput, work item age and cycle time.",
+  "phrases": [
+    "Everyone is busy, but I cannot see whether things get finished faster",
+    "Which numbers show that tasks get stuck on our board?",
+    "Measure a support team without guessing how big each request is",
+    "management wants proof that we got faster, but we stopped using story points",
+    "the numbers in daniel vacanti's actionable agile book",
+    "dashboard shows open cards, their age, days needed and how many we closed",
+    "open work, speed and output numbers",
+    "i count cars on the road, travel time and exits, can an office do that with tasks"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Kanban Guide",
+      "url": "https://kanbanguides.org/english/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

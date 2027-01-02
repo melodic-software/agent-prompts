@@ -1,0 +1,31 @@
+{
+  "term": "Guaranteed QoS",
+  "aka": ["Guaranteed pod", "Guaranteed QoS class"],
+  "meaning": "An app reserves exactly as much memory and processor time as it may ever use, so it is among the last to be shut down when the machine runs short.",
+  "definition": "Pod QoS class where every container's CPU and memory limits equal its requests.",
+  "phrases": [
+    "protect our database from being shut down when the server gets full",
+    "reserve a fixed amount of memory and processor just for one app",
+    "highest protection level for an app when memory on the machine runs out",
+    "postgres pod gets evicted, how do i make it the last one to go",
+    "kubernetes treats a pod best if requests and limits are equal",
+    "i typed the same memory number twice in the yaml, once as request, once as limit",
+    "request equals limit, evicted last",
+    "paid for the whole train compartment, so nobody squeezes in and nobody sends me out"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Pod Quality of Service Classes",
+      "url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-qos/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Resource requests in Autopilot | Google Kubernetes Engine (GKE) | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/kubernetes-engine/docs/concepts/autopilot-resource-requests",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

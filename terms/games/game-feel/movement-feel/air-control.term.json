@@ -1,0 +1,37 @@
+{
+  "term": "Air control",
+  "aka": ["air steering", "midair control"],
+  "meaning": "How much you can change direction after leaving the ground in a leap: some characters turn around halfway, others stay locked to the path they started on.",
+  "definition": "Degree of control over a character's horizontal movement while airborne.",
+  "phrases": [
+    "I can turn around halfway through a leap, which real people cannot do",
+    "make my character easier to steer after leaving the ground",
+    "old Castlevania leaps cannot be corrected once they start",
+    "players say my hero feels like a thrown brick once he is up there",
+    "ghosts 'n goblins knight can't change his mind after takeoff, but mario can",
+    "i hop right, hold left and he curves back to where he started",
+    "steer left right while airborne",
+    "once a long jumper takes off that's it, why can game people turn up there"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Photon Quantum 2 | Kinematic Character Controller (KCC)",
+      "url": "https://doc.photonengine.com/quantum/v2/manual/physics/kcc",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Art of the Platformer",
+      "url": "https://www.gamedeveloper.com/design/the-art-of-the-platformer",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "B.A.S.E. Jumper - Official TF2 Wiki | Official Team Fortress Wiki",
+      "url": "https://wiki.teamfortress.com/wiki/B.A.S.E._Jumper",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

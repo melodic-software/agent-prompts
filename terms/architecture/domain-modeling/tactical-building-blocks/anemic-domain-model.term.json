@@ -1,0 +1,31 @@
+{
+  "term": "Anemic domain model",
+  "aka": [],
+  "meaning": "The objects that stand for the business only hold data. All the rules sit in separate classes that reach in and change them, though it looks object-oriented.",
+  "definition": "Domain model anti-pattern whose objects hold data but little behavior, leaving business logic to services.",
+  "phrases": [
+    "Our business classes have nothing but getters and setters",
+    "I want the rules inside my objects instead of in huge service classes",
+    "Code review says my Order class is just a bag of data",
+    "any class can set the order to paid because the order itself checks nothing",
+    "martin fowler's complaint about objects that are just fields with a service on top",
+    "my classes only have variables, and a manager class does all the work",
+    "data-only classes, logic in services",
+    "like dolls, these objects look like people but cannot do anything"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Anemic domain model",
+      "url": "https://en.wikipedia.org/wiki/Anemic_domain_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Anemic Domain Model (Martin Fowler)",
+      "url": "https://martinfowler.com/bliki/AnemicDomainModel.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

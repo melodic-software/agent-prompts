@@ -1,0 +1,37 @@
+{
+  "term": "Subdomain",
+  "aka": ["Business subdomain"],
+  "meaning": "One distinct area of what a company does, such as billing, shipping or catalog, looked at as a separate problem when planning its software.",
+  "definition": "Distinct area of a business domain, classified as core domain, supporting or generic.",
+  "phrases": [
+    "split what our company does into areas before designing the software",
+    "which parts of the business deserve our best developers",
+    "online shop: are catalog, payment and delivery separate problems",
+    "our software project is huge, how do i carve up the business first",
+    "a hospital has admissions, lab and billing, each its own world to model",
+    "i write down what a company does and circle the things that belong together",
+    "parts of a business, separate problems",
+    "bakery, tills and stockroom of one supermarket, do i plan software for each separately"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Use domain analysis to model microservices",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/microservices/model/domain-analysis",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Revisiting the Basics of Domain-Driven Design",
+      "url": "https://vladikk.com/2018/01/26/revisiting-the-basics-of-ddd/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Domain-Driven Design Reference",
+      "url": "https://www.domainlanguage.com/wp-content/uploads/2016/05/DDD_Reference_2015-03.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

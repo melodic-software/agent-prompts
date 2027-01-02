@@ -1,0 +1,31 @@
+{
+  "term": "Proxy geometry",
+  "aka": ["proxy mesh", "stand-in geometry"],
+  "meaning": "A rough, light version of a heavy 3D object that takes its place while you arrange the scene or run calculations, so that everything stays fast.",
+  "definition": "Simplified stand-in for a detailed model during layout, preview or physics, excluded from the final image.",
+  "phrases": [
+    "my 3D scene is too slow to move around while arranging trees",
+    "show simple boxes while I work but the detailed models in the final picture",
+    "plan a film shot with rough shapes before the real models exist",
+    "forest scene lags so badly i cannot move the camera, can boxes replace the trees",
+    "v-ray trick where only a few triangles show but the render has the full tree",
+    "in the window i see a lump, in the final image a detailed lion",
+    "light placeholder for heavy object",
+    "body double for the star while we set up the lights, but in 3d"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Light field probes final",
+      "url": "https://research.nvidia.com/sites/default/files/pubs/2017-02_Real-Time-Global-Illumination/light-field-probes-final.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Photoscanned Texture Creation Process – Poly Haven Blog",
+      "url": "https://blog.polyhaven.com/?p=977",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

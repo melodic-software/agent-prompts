@@ -1,0 +1,31 @@
+{
+  "term": "Discretionary access control",
+  "aka": ["DAC"],
+  "meaning": "Whoever owns a file decides for themselves who else may read or change it, without asking a central authority.",
+  "definition": "Access control model in which resource owners decide who gets access and may pass rights on.",
+  "phrases": [
+    "let the person who made a file choose who may read it",
+    "owner sets read and write rights for others on a Linux file",
+    "share my own folder with colleagues without asking the administrator",
+    "i made the spreadsheet so i pick who gets in, not the it department",
+    "google docs style, i hit share and pick people myself because it's my document",
+    "right click my folder on windows, security tab, and give my sister read rights",
+    "file owner chooses who gets access",
+    "it's my toy so i say who plays with it, but for computer files"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "SoK: A Defense-Oriented Evaluation of Software Supply Chain Security",
+      "url": "https://arxiv.org/html/2405.14993v2",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Discretionary access control",
+      "url": "https://en.wikipedia.org/wiki/Discretionary_access_control",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

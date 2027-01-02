@@ -1,0 +1,44 @@
+{
+  "term": "Process isolation",
+  "aka": [],
+  "meaning": "Each running program is kept in its own walled-off memory, so it can neither read nor damage what another holds, and one crash leaves the rest alone.",
+  "definition": "Memory protection that stops processes from directly reading or changing one another's data.",
+  "phrases": [
+    "one browser tab crashes and the others stay open",
+    "keep one running program from reading another one's data in memory",
+    "why can a crashing app not bring down my other apps",
+    "a bug in my plugin overwrites data of the main app, how do i split them",
+    "aw, snap in chrome hits one page only, what wall is between the pages",
+    "i wrote to a wild address and only my own program died",
+    "programs cannot touch each other's memory",
+    "do apps live in separate houses so a fire next door does not reach them"
+  ],
+  "examples": [
+    {
+      "work": "Google Chrome",
+      "kind": "software",
+      "year": null,
+      "how": "Runs websites in separate processes, so one failure rarely ends the browser."
+    },
+    {
+      "work": "Windows",
+      "kind": "software",
+      "year": null,
+      "how": "Gives every program its own protected memory."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Process isolation",
+      "url": "https://en.wikipedia.org/wiki/Process_isolation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Secrets Management Cheat Sheet (OWASP)",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

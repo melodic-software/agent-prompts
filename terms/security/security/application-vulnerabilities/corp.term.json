@@ -1,0 +1,31 @@
+{
+  "term": "CORP",
+  "aka": ["Cross-Origin-Resource-Policy"],
+  "meaning": "My server tells browsers, with each picture or file it sends out, whether pages from other websites are allowed to load that file at all.",
+  "definition": "HTTP response header limiting which origins or sites may load a resource.",
+  "phrases": [
+    "image refuses to show on another website though the address is right",
+    "tell browsers that other websites may not embed my files",
+    "picture from my file server blocked after I isolated my web page",
+    "stop strangers' pages from loading our pictures directly, with one line in the server's reply",
+    "after adding helmet to express my images do not show on the other domain",
+    "err_blocked_by_response.notsameorigin appears next to my logo",
+    "same-site header for images and files",
+    "photo with a note on the back, only for our house, but for web files"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Fetch Standard, WHATWG",
+      "url": "https://fetch.spec.whatwg.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cross-Origin-Resource-Policy header, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cross-Origin-Resource-Policy",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

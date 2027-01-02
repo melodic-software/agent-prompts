@@ -1,0 +1,31 @@
+{
+  "term": "PreStop hook",
+  "aka": ["pre-stop hook", "preStop lifecycle hook"],
+  "meaning": "A small action that runs inside a program's box right before it is told to quit, such as waiting a few seconds until no new visitors are sent there.",
+  "definition": "Lifecycle hook that Kubernetes runs in a container just before sending the stop signal.",
+  "phrases": [
+    "Some visitors get errors every time we replace a running copy",
+    "Run a short command before my program is told to shut down",
+    "Wait ten seconds before stopping so the last requests still arrive",
+    "nginx drops open connections on shutdown, i want to call nginx -s quit beforehand",
+    "people put sleep 5 into their kubernetes yaml under lifecycle, what is that spot for",
+    "i added an exec command that fires when the pod gets deleted, ahead of sigterm",
+    "command ahead of sigterm, pod lifecycle",
+    "before she goes home the shop assistant turns the sign on the door to closed"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Pod Lifecycle (Kubernetes documentation)",
+      "url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Istio / Installing the Sidecar",
+      "url": "https://istio.io/latest/docs/setup/additional-setup/sidecar-injection/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

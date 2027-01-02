@@ -1,0 +1,31 @@
+{
+  "term": "Typosquatting",
+  "aka": ["Package typosquatting"],
+  "meaning": "I mistyped the name of a code library by one letter, and the install worked, because somebody had put a harmful package under exactly that misspelling.",
+  "definition": "Publishing malicious packages under look-alike names to catch users who mistype or misread popular ones.",
+  "phrases": [
+    "misspelled a package name and installed something harmful",
+    "fake libraries with names almost like the popular ones",
+    "typed a web address wrong and landed on a fake site",
+    "i swapped two letters in the install command and now something strange runs here",
+    "goggle.com with one wrong letter used to fill computers with junk",
+    "the name looks right at first glance, but there is one letter too many",
+    "wrong letter library name malware",
+    "street seller with adibas shoes, except it is code you download"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "SLSA: Threats and mitigations",
+      "url": "https://slsa.dev/spec/v1.0/threats",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Typosquatting",
+      "url": "https://en.wikipedia.org/wiki/Typosquatting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "term": "WCAG success criterion",
+  "aka": ["success criterion", "SC"],
+  "meaning": "One numbered, checkable rule in the web accessibility standard, which a page either meets or fails.",
+  "definition": "Testable requirement of the Web Content Accessibility Guidelines, assigned to conformance level A, AA or AAA.",
+  "phrases": [
+    "what are the numbered rules like 1.4.3 in the accessibility standard called",
+    "the audit report lists items such as 2.4.7, what are those",
+    "I need the individual pass or fail rules for web accessibility",
+    "which single requirement of the guidelines does my page break",
+    "lawyer says we failed some checkpoints for disabled users",
+    "each rule with a number and a letter grade for accessible sites",
+    "the testable statements inside the web content guidelines",
+    "is it a guideline or a goal when the report says 3.3.1"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Understanding Conformance",
+      "url": "https://w3.org/WAI/WCAG21/Understanding/conformance",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Information and communication technology: Revised 508 Standards",
+      "url": "https://www.access-board.gov/ict/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data visualisation: charts (Government Analysis Function)",
+      "url": "https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-charts/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "2. Introduction to WCAG",
+      "url": "https://pressbooks.library.torontomu.ca/pwaa/chapter/wcag-accessibility-conformance/",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "WebAIM - Web Accessibility In Mind",
+      "url": "https://webaim.org/articles/contrast/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

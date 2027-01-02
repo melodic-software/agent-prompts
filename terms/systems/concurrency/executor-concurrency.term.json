@@ -1,0 +1,37 @@
+{
+  "term": "Executor (concurrency)",
+  "aka": ["executor"],
+  "meaning": "The part of a program that takes jobs you hand in and actually runs them on its workers.",
+  "definition": "Component that accepts submitted tasks and runs them, deciding on which threads and when.",
+  "phrases": [
+    "who actually runs my async functions in Rust",
+    "my task is created but never runs",
+    "hand jobs to a pool and let something run them",
+    "Java interface for submitting work without making threads myself",
+    "engine that keeps checking pending work until it finishes",
+    "Python runs blocking work somewhere else, what is that object",
+    "separate what to do from which worker does it",
+    "runtime piece that drives pending operations forward"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "ThreadPoolExecutor (Java Platform SE 8)",
+      "url": "https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/ThreadPoolExecutor.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "concurrent - PyIceberg",
+      "url": "https://py.iceberg.apache.org/reference/pyiceberg/utils/concurrent",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Executors — oslo.messaging 14.9.3.dev1 documentation",
+      "url": "https://docs.openstack.org/oslo.messaging/2024.2/reference/executors.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

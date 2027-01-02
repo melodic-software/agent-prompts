@@ -1,0 +1,37 @@
+{
+  "term": "Plot area",
+  "aka": ["plot region", "data region"],
+  "meaning": "The inner rectangle of a chart where the lines, bars or dots are drawn, without the title, the labels and the color key around it.",
+  "definition": "Region of a chart, bounded by its axes, where data are drawn.",
+  "phrases": [
+    "the box inside a graph where the lines actually are",
+    "make the inside of my chart bigger but keep the labels",
+    "background behind the bars only, not behind the title",
+    "the labels eat up half the space, i want the drawing part itself wider",
+    "in Excel i click between the bars and only the inner frame gets handles",
+    "everything between the bottom numbers and the side numbers, where the curve lives",
+    "inner frame of a chart",
+    "picture framers have a word for what's inside the mat, what is it on a graph"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "PlotArea object (Excel), Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/office/vba/api/excel.plotarea(object)",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Annotations",
+      "url": "https://ggplot2-book.org/annotations",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Handling overlapping points, Fundamentals of Data Visualization",
+      "url": "https://clauswilke.com/dataviz/overlapping-points.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

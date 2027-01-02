@@ -1,0 +1,49 @@
+{
+  "term": "Black-box testing",
+  "aka": [],
+  "meaning": "Testing something only from the outside, by trying inputs and watching results, without looking at how it is built inside.",
+  "definition": "Testing based on inputs, outputs and requirements, without knowledge of internal structure.",
+  "phrases": [
+    "test a program without seeing its source code",
+    "tester only knows what it should do, not how",
+    "check features like a normal user would",
+    "outsourced QA gets the build but no code",
+    "feed inputs and compare outputs only",
+    "testing based on the requirements document alone",
+    "opposite of testing while reading the code",
+    "do testers need to understand programming to find bugs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Architecture strategies for security testing - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/security/test",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Testing-Based Component Assessment for Substitutability",
+      "url": "https://www.scitepress.org/Papers/2008/17141/17141.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Code Coverage - The Fuzzing Book",
+      "url": "https://www.fuzzingbook.org/html/Coverage.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Black-box testing",
+      "url": "https://en.wikipedia.org/wiki/Black-box_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "functional testing from FOLDOC",
+      "url": "https://foldoc.org/black+box+testing",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

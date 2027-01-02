@@ -1,0 +1,31 @@
+{
+  "term": "Lambda calculus",
+  "aka": ["λ-calculus"],
+  "meaning": "A tiny mathematical language made only of functions and applying them, yet able to express any computation.",
+  "definition": "Formal system of computation built from variables, function abstraction and application.",
+  "phrases": [
+    "math with the Greek letter that describes functions",
+    "theory behind functional programming languages",
+    "smallest possible programming language made of only functions",
+    "Church's alternative to the Turing machine",
+    "numbers and true or false built out of nothing but functions",
+    "symbols like λx.x in a computer science course",
+    "foundation for reasoning about what programs mean",
+    "weird calculus that is not derivatives, about computing"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Alpha equivalence",
+      "url": "https://en.wikipedia.org/wiki/Alpha_equivalence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Lambda Calculus - Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/lambda-calculus/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

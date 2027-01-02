@@ -1,0 +1,50 @@
+{
+  "term": "Behavioral data",
+  "aka": [],
+  "meaning": "Records of what people really did in a product, such as clicks, pages opened and time spent, as opposed to what they say they did.",
+  "definition": "User research data recording what people actually do, as observed or logged, rather than what they say.",
+  "phrases": [
+    "clicks and visits we logged, what is that information called",
+    "need proof of what customers actually do, not their answers",
+    "survey says everyone uses search, but the logs show otherwise",
+    "my boss trusts only hard facts about what visitors did on the site last month",
+    "netflix knows where i paused, rewound and gave up, what are such records called",
+    "a long list, opened page, scrolled, tapped, left after 12 seconds",
+    "recorded user actions, not opinions",
+    "footprints in the snow tell more than asking the fox, what is that on websites"
+  ],
+  "examples": [
+    {
+      "work": "Google Analytics",
+      "kind": "software",
+      "year": null,
+      "how": "Collects visits, events and purchases on websites and in apps."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vibe-Coded Disposable MVP: Ship Fast, Learn, Throw Away | The Real Startup Book",
+      "url": "https://kromatic.com/real-startup-book/4-evaluative-product-experiments/product-prototyping/vibe-coded-disposable-mvp/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Behavioral Data & Why is it Important?",
+      "url": "https://fullstory.com/behavioral-data",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Using behavioral and attitudinal data in UX design - LogRocket Blog",
+      "url": "https://blog.logrocket.com/ux-design/using-behavioral-attitudinal-data/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "What are behavioral analytics, and how can you use them to improve CX?",
+      "url": "https://www.usertesting.com/blog/behavioral-analytics",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Untrusted server",
+  "aka": ["untrusted server model"],
+  "meaning": "Your app syncs through someone else's computer that is assumed to be nosy or hacked, so it only ever receives scrambled data.",
+  "definition": "Threat model assumption that the server may be curious or malicious, so security cannot depend on it.",
+  "phrases": [
+    "sync my notes through a cloud that must not be able to read them",
+    "design the app so a hacked host learns nothing useful",
+    "what if the company storing my data is itself the attacker",
+    "building a diary app, and i want to be unable to read the entries even if hacked",
+    "standard notes and obsidian sync, where the host only keeps gibberish",
+    "i looked in the database of my sync host and nothing in it is readable",
+    "assume host is hostile app design",
+    "the nosy neighbour keeps my parcel, so i lock it and expect him to shake it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Encrypted Spaces - Applied Social Media Lab at Harvard University",
+      "url": "https://asml.cyber.harvard.edu/?p=966",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Archer Rohloff Security Privacy",
+      "url": "https://web.njit.edu/~rohloff/papers/2015/Archer_Rohloff_Security_Privacy.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "2nd USENIX Conference on File and Storage Technologies",
+      "url": "https://www.usenix.org/legacy/event/fast03/tech/full_papers/kallahalla/kallahalla_html/index.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

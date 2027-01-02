@@ -1,0 +1,55 @@
+{
+  "term": "HEVC",
+  "aka": ["H.265", "High Efficiency Video Coding"],
+  "meaning": "A newer way to shrink movie files to about half the size with the same picture, which some older devices cannot play.",
+  "definition": "Video compression standard succeeding H.264 that needs less bitrate for similar quality.",
+  "phrases": [
+    "phone recordings are small but will not open on my old computer",
+    "make 4K movie files smaller without losing quality",
+    "format my iPhone records in that Windows wants an extra for",
+    "my phone storage is full from 4k clips, can they be smaller",
+    "the high efficiency camera setting on an iphone",
+    "video plays sound but black picture on my older laptop",
+    "newer video codec half file size",
+    "the one after h264, the next number up"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Export settings reference in Premiere | Premiere",
+      "url": "https://helpx.adobe.com/premiere/desktop/render-and-export/export-files/overview-of-export-settings.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HEVC Video with Alpha",
+      "url": "https://developer.apple.com/videos/play/wwdc2019/506/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bitrate Ladder Prediction Methods for Adaptive Video Streaming: A Review and Benchmark",
+      "url": "https://ar5iv.labs.arxiv.org/html/2310.15163",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "AV1",
+      "url": "https://en.wikipedia.org/wiki/AV1",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "H.265 (HEVC): High Efficiency Video Coding and WebRTC",
+      "url": "https://bloggeek.me/webrtcglossary/h-265/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Premiere Export | High-Quality Video With a Small File Size | FilmDaft",
+      "url": "https://filmdaft.com/how-to-export-high-quality-video-with-low-file-size-in-premiere/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

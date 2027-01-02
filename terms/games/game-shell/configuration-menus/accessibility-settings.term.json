@@ -1,0 +1,44 @@
+{
+  "term": "Accessibility settings",
+  "aka": ["accessibility options", "accessibility menu"],
+  "meaning": "One place in a game's menu gathers the choices that help people who see, hear, move or think differently, such as bigger text or easier buttons.",
+  "definition": "Options, usually grouped in a menu, that adapt a game's visuals, audio, controls and difficulty to players.",
+  "phrases": [
+    "where do I turn on help for bad eyesight in a game",
+    "menu page for players with disabilities",
+    "make text bigger and controls easier before starting",
+    "bought a game and my mother can't read or hear it well, where do i look first",
+    "the last of us part 2 menu with over sixty choices for blind and deaf players",
+    "there is an icon of a little person in a circle in the options, what's behind it",
+    "game menu vision hearing motor help",
+    "where's the page with the glasses and hearing aid stuff for the game"
+  ],
+  "examples": [
+    {
+      "work": "God of War Ragnarök",
+      "kind": "game",
+      "year": 2022,
+      "how": "Offers many options for vision, hearing and motor needs."
+    },
+    {
+      "work": "The Last of Us Part II",
+      "kind": "game",
+      "year": 2020,
+      "how": "Groups dozens of options and offers presets for vision, hearing and motor needs."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Developer accessibility resources - Microsoft Game Dev | Microsoft Learn",
+      "url": "https://learn.microsoft.com/gaming/accessibility/developer-resources",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Last of Us Part II accessibility options",
+      "url": "https://www.playstation.com/en-us/games/the-last-of-us-part-ii/accessibility/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

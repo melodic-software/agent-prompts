@@ -1,0 +1,44 @@
+{
+  "term": "Auto exposure",
+  "aka": ["eye adaptation", "automatic exposure"],
+  "meaning": "Coming out of a dark tunnel, the view is blinding white for a moment, then settles by itself until you can see normally, like eyes getting used to daylight.",
+  "definition": "Exposure control driven by measured scene luminance, adjusting gradually over time to simulate the eye's adaptation.",
+  "phrases": [
+    "screen goes too bright leaving a cave, then slowly returns to normal",
+    "make the game picture brighten by itself in dark rooms",
+    "picture keeps pumping brighter and darker when I look around",
+    "my cave is pitch black and outside is white, i can't set one brightness for both",
+    "stepping outside in half-life 2 lost coast, everything glares and then calms down",
+    "i come outside and it's all white, and after a second i see the trees",
+    "brightness adapts by itself dark bright",
+    "my phone camera gets darker by itself when i point it at the window"
+  ],
+  "examples": [
+    {
+      "work": "Half-Life 2: Lost Coast",
+      "kind": "game",
+      "year": 2005,
+      "how": "Shows the view adapting when players move between dark and bright places."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Auto Exposure, Unity Post Processing",
+      "url": "https://docs.unity3d.com/Packages/com.unity.postprocessing@3.4/manual/Auto-Exposure.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Auto Exposure in Unreal Engine | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/auto-exposure-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Physical light and camera units - Godot documentation",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/physical_light_and_camera_units.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

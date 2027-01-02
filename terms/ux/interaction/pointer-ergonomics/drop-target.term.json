@@ -1,0 +1,31 @@
+{
+  "term": "Drop target",
+  "aka": ["Drop zone"],
+  "meaning": "While you carry an item across the screen with the mouse or finger, a certain area lights up to show you can let go there.",
+  "definition": "Screen area that accepts a dragged item and acts on it when dropped.",
+  "phrases": [
+    "box lights up when I hold a file over it",
+    "show people where they can let go of the item",
+    "area in Trello where a moved card can land",
+    "customers let go of the file beside the box and the browser opens it instead",
+    "gmail turns the window into a big field when i bring a file from outside",
+    "dashed frame with a cloud that turns blue when my file is above it",
+    "highlighted area for letting go",
+    "the landing circle for the helicopter, but for my picture"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "HTML Drag and Drop API (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Drag-and-Drop: How to Design for Ease of Use, Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/drag-drop/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

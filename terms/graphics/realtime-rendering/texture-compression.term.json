@@ -1,0 +1,37 @@
+{
+  "term": "Texture compression",
+  "aka": ["GPU texture compression"],
+  "meaning": "Shrinking game images so they take less graphics memory while the graphics chip can still read them directly.",
+  "definition": "Encoding textures in a format the GPU samples directly, saving memory and bandwidth.",
+  "phrases": [
+    "My game images use too much video memory",
+    "textures look blocky after import, what setting is that?",
+    "make surface images smaller without slowing the game",
+    "why do gradients get banding on my phone game",
+    "PNG is small on disk but huge in memory",
+    "reduce download and memory size of 3D surface pictures",
+    "which format should my mobile game images use",
+    "beginner: zipping pictures for the graphics card"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary • Unity 6.7 User Manual • 6000.7 • Unity Editor",
+      "url": "https://docs.unity.com/en-us/engine/6000.7/manual/glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WebGPU",
+      "url": "https://www.w3.org/TR/webgpu/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Irregular Packing for Mobile Game Texture Atlases",
+      "url": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/60bf6cb6-bb84-4923-a2a4-b4352983d691/content",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    }
+  ]
+}

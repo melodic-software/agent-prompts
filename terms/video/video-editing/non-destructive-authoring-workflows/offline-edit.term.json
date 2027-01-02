@@ -1,0 +1,38 @@
+{
+  "term": "Offline edit",
+  "aka": ["offline editing", "offline"],
+  "meaning": "The whole film is first put together with small, low-quality copies, and the large originals come back only when the story is settled.",
+  "definition": "Creative editing stage using proxy media, before the online conform.",
+  "phrases": [
+    "edit a movie on a laptop with small copies of the footage",
+    "why does the early version of the film look blurry with text on it",
+    "decide the story first and care about picture quality later",
+    "my computer chokes on the big files, can i find the story with light ones",
+    "avid in the nineties, grainy pictures first and the negative at the very end",
+    "my film looks pixelated while i work and they say that's fine for now",
+    "rough quality story stage before finishing",
+    "pencil sketch first and the expensive paint at the end, do films do that"
+  ],
+  "examples": [
+    {
+      "work": "Avid Media Composer",
+      "kind": "software",
+      "year": null,
+      "how": "Films are often cut in it with light copies of the footage."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Offline editing",
+      "url": "https://en.wikipedia.org/wiki/Offline_editing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to Choose the Right Codec for Every Project",
+      "url": "https://blog.frame.io/2017/02/15/choose-the-right-codec/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

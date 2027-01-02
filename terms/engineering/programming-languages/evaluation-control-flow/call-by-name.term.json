@@ -1,0 +1,31 @@
+{
+  "term": "Call-by-name",
+  "aka": ["CBN"],
+  "meaning": "What you hand over is not worked out first; it is passed on as an unfinished expression and worked out again every time the receiver mentions it.",
+  "definition": "Evaluation strategy that substitutes arguments unevaluated, re-evaluating them at every use.",
+  "phrases": [
+    "argument is recalculated each time the function uses it",
+    "pass an expression that runs only if it is needed",
+    "old ALGOL programs evaluated arguments again and again inside procedures",
+    "i hand a dice roll to my function and want a fresh roll at every mention inside",
+    "scala's => before a parameter type, my hello prints twice when the body uses it twice",
+    "i pass a line that prints hi, and hi shows up three times",
+    "argument re-run at every mention",
+    "don't give me the cake, give me the recipe, and i bake again for each guest"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "LDML Part 9: MessageFormat (Unicode)",
+      "url": "https://www.unicode.org/reports/tr35/tr35-messageFormat.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Call by name",
+      "url": "https://en.wikipedia.org/wiki/Call_by_name",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Polyhedral optimization",
+  "aka": ["Polyhedral compilation", "Polyhedral model"],
+  "meaning": "Nested loops over big grids get reordered automatically, by treating every repetition as a point in a geometric shape and finding a faster, still correct order.",
+  "definition": "Loop optimization modeling iterations as integer points in polyhedra and transforming their execution order.",
+  "phrases": [
+    "my matrix loops are slow, can something reorder them automatically using geometry",
+    "automatically rearrange nested loops for cache use and several cores",
+    "math that treats loop repetitions as points inside a shape",
+    "i have five loops inside each other over a 3d field and won't try every order by hand",
+    "llvm's polly or the pluto tool do that",
+    "each round of my double loop is a dot on graph paper, and the tool redraws the order",
+    "geometry based loop nest reordering",
+    "i teach geometry, can a slanted cut through a cube really speed up a program"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Polly",
+      "url": "https://polly.llvm.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Polyhedral model",
+      "url": "https://en.wikipedia.org/wiki/Polyhedral_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

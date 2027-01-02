@@ -1,0 +1,32 @@
+{
+  "term": "Snap turning",
+  "aka": ["snap turn", "snap rotation"],
+  "meaning": "In a headset, a flick of the stick makes you face a new direction at once, in fixed jumps, without seeing the world swing past.",
+  "definition": "Artificial locomotion that rotates the view instantly by a fixed angle per thumbstick flick.",
+  "phrases": [
+    "VR view jumps by a fixed angle when I flick the stick",
+    "let seated players face backward in VR without making them sick",
+    "in Half-Life: Alyx the view jumps sideways in steps",
+    "sofa player cannot spin round, rotate him in chunks so he stays well",
+    "rec room turns me in notches instead of spinning me",
+    "one push and i face the window, another push and i face the door",
+    "rotate in steps, no swing",
+    "clock hand that hops instead of gliding, but for looking around in vr"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "XR Interaction Toolkit: Locomotion",
+      "url": "https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@2.5/manual/locomotion.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distribute and grow",
+      "url": "https://developers.meta.com/vr/resources/locomotion-comfort-usability",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

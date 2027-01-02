@@ -1,0 +1,37 @@
+{
+  "term": "Queueing delay",
+  "aka": ["Queuing delay", "queuing time", "wait time", "queue wait time"],
+  "meaning": "The part of a slow answer in which nothing happens yet: your request stands in line behind others until somebody is free to start on it.",
+  "definition": "Time a request, job or packet waits in a queue before service begins.",
+  "phrases": [
+    "request sits in line before the server even starts on it",
+    "separate standing in line from the actual work in my response times",
+    "chatbot takes ages to begin when many people use it",
+    "30 ms of work, but the customer waited 3 seconds before it was picked up",
+    "launch day of an online game, you are number 4512, please wait",
+    "my print job says pending for five minutes and then prints in ten seconds",
+    "time waiting before processing starts",
+    "two hours in the waiting room, five minutes with the doctor, i mean the first part"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Request collapsing (Fastly Documentation)",
+      "url": "https://www.fastly.com/documentation/guides/concepts/edge-state/cache/request-collapsing/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RFC 3168: The Addition of Explicit Congestion Notification (ECN) to IP",
+      "url": "https://www.rfc-editor.org/rfc/rfc3168.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Queuing delay",
+      "url": "https://en.wikipedia.org/wiki/Queuing_delay",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

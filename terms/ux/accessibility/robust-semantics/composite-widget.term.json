@@ -1,0 +1,31 @@
+{
+  "term": "Composite widget",
+  "aka": [],
+  "meaning": "A group of controls that acts as one, such as a row of tabs or a menu: Tab enters it once, then arrow keys move between its parts.",
+  "definition": "ARIA widget containing multiple focusable elements, which manages focus among them as one component.",
+  "phrases": [
+    "Tab stops once at the menu, then arrows move inside it",
+    "build a grid that keyboard users enter with one key press",
+    "spreadsheet cells are reached with arrows instead of Tab",
+    "our emoji picker has two hundred buttons and should be one stop for tab",
+    "tab reaches the radio buttons once, then arrows pick the answer",
+    "i tab into the row, walk with the arrows, and tab brings me out",
+    "many controls one keyboard stop",
+    "a house with one front door and many rooms inside, but made of buttons"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Developing a Keyboard Interface (W3C ARIA Authoring Practices Guide)",
+      "url": "https://www.w3.org/WAI/ARIA/apg/practices/keyboard-interface/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "aria-activedescendant",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes/aria-activedescendant",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

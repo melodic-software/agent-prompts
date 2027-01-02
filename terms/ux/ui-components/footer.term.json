@@ -1,0 +1,43 @@
+{
+  "term": "Footer",
+  "aka": ["page footer"],
+  "meaning": "The strip at the very bottom of a web page with things like copyright, privacy, contact and extra links.",
+  "definition": "Region at the bottom of a page holding secondary links, legal notices and contact details.",
+  "phrases": [
+    "what do you call the bottom part of a website",
+    "where to put the copyright line and privacy links",
+    "the dark band with lots of small links under the page",
+    "I want the same contact info at the end of every page",
+    "bottom bar of my site keeps floating in the middle",
+    "section you reach after scrolling all the way down",
+    "opposite of the header",
+    "place for social media icons below everything"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Contentinfo Landmark: ARIA Landmarks Example",
+      "url": "https://www.w3.org/TR/2018/WD-wai-aria-practices-1.2-20181218/examples/landmarks/contentinfo.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "CONTENTINFO Landmark",
+      "url": "https://aitg.disability.illinois.edu/presentations/2017-11-ahg-workshop/slide37.html",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "ARIA: contentinfo role",
+      "url": "https://developer.mozilla.org/docs/Web/Accessibility/ARIA/Roles/contentinfo_role",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Automatic message extraction with AI | SimpleLocalize",
+      "url": "https://simplelocalize.io/blog/posts/automatic-message-extraction-with-ai/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "term": "Constructed format",
+  "aka": ["Constructed"],
+  "meaning": "A way to play in which you bring a deck that you prepared at home from cards you own, within agreed rules about which cards are legal.",
+  "definition": "Format in which players bring decks built in advance from a legal card pool.",
+  "phrases": [
+    "tournament where you bring your own prepared deck",
+    "I want to compete with a deck built from my collection",
+    "Hearthstone ranked mode where I use my own deck",
+    "i spent months tuning my deck at home, which events let me play it",
+    "pokemon tournaments where everybody shows up with their own sixty cards",
+    "we both made our decks beforehand and just sit down to play",
+    "bring your own deck tournament",
+    "like a cake contest where you bring the finished cake instead of baking there, with cards"
+  ],
+  "examples": [
+    {
+      "work": "Hearthstone",
+      "kind": "game",
+      "year": 2014,
+      "how": "Ranked play uses decks that players built beforehand."
+    },
+    {
+      "work": "Magic: The Gathering",
+      "kind": "game",
+      "year": 1993,
+      "how": "Formats such as Standard and Modern use decks prepared in advance."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Magic: The Gathering Comprehensive Rules",
+      "url": "https://media.wizards.com/2024/downloads/MagicCompRules%2020240206.txt",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Magic: The Gathering formats",
+      "url": "https://en.wikipedia.org/wiki/Magic:_The_Gathering_formats",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Ultimate Guide to Finding Magic: the Gathering Cards and Players Near You - Draftsim",
+      "url": "https://draftsim.com/mtg-near-me/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Analyzing the Epic Card Game",
+      "url": "https://gamedeveloper.com/design/analyzing-the-epic-card-game",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Singleton",
+      "url": "https://mtg.wiki/page/Singleton",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

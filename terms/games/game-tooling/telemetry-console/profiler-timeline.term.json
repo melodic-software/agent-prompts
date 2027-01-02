@@ -1,0 +1,25 @@
+{
+  "term": "Profiler timeline",
+  "aka": ["timeline view", "profiler timeline view"],
+  "meaning": "I want to see one frame of my game as colored bars from left to right, showing which task ran when, for how long, and alongside what.",
+  "definition": "Profiler view plotting each thread's timed samples as bars along a time axis.",
+  "phrases": [
+    "see which task takes the longest inside one frame",
+    "colored bars showing what each processor thread did and when",
+    "game hitches now and then, which function is waiting for what",
+    "eight cores and the game is still slow, are seven of them just waiting",
+    "the colored stripes per thread in chrome's performance tab, but for my game",
+    "rows of colored blocks, one row per core, with big empty gaps",
+    "tasks as bars per core",
+    "a building site plan with bars for each crew, but for a sixtieth of a second"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CPU Usage Profiler module, Unity Manual",
+      "url": "https://docs.unity3d.com/Manual/ProfilerCPU.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Focus order",
+  "aka": ["tab order"],
+  "meaning": "The sequence in which pressing the Tab key takes you from one button, link or box to the next.",
+  "definition": "Sequence in which interactive elements receive focus, which should preserve meaning and operability.",
+  "phrases": [
+    "pressing Tab jumps around the form in a strange way",
+    "make the Tab key go through the fields from top to bottom",
+    "checkout page sends me from name to footer and back to address",
+    "blind tester lands in the newsletter box before the name field",
+    "bank transfer form where tab goes from the amount to the logo",
+    "i press tab and note where it goes: 1, 4, 2, 3",
+    "tab key sequence through form",
+    "connect-the-dots picture with the numbers mixed up, but with buttons and the tab key"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Understanding Success Criterion 2.4.3: Focus Order",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/focus-order.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tab order",
+      "url": "https://en.wikipedia.org/wiki/Tab_order",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

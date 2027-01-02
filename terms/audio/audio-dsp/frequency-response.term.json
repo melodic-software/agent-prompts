@@ -1,0 +1,37 @@
+{
+  "term": "Frequency response",
+  "aka": [],
+  "meaning": "How strongly a device or processor passes low, middle and high pitches, usually drawn as a line across them.",
+  "definition": "Gain and phase that a system applies to a signal, as a function of frequency.",
+  "phrases": [
+    "graph on headphone box showing bass to treble levels",
+    "why do these speakers sound thin with no low end",
+    "does this microphone boost some pitches more than others",
+    "chart of how loud each pitch comes out",
+    "what does flat mean when people review studio monitors",
+    "compare how two devices color the sound",
+    "measure which tones my room or speaker exaggerates",
+    "the 20 to 20000 numbers on the spec sheet"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "How to read microphone specifications",
+      "url": "https://www.dpamicrophones.com/mic-university/technology/how-to-read-microphone-specifications/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deep Learning, Machine Learning - Digital Signal and Image Processing: From Theory to Application",
+      "url": "https://arxiv.org/pdf/2410.20304",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "FREQUENCY RESPONSE Definition & Meaning | Dictionary.com",
+      "url": "https://www.dictionary.com/browse/frequency-response",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

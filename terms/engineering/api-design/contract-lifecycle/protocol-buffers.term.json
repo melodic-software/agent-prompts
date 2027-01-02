@@ -1,0 +1,44 @@
+{
+  "term": "Protocol Buffers",
+  "aka": ["Protobuf"],
+  "meaning": "Programs exchange small binary messages whose layout is written down once with numbered entries; generated code packs and unpacks them, and old programs skip entries they do not know.",
+  "definition": "Google's language-neutral interface definition language and compact binary serialization format for structured data.",
+  "phrases": [
+    "smaller and faster than text for messages between our services",
+    "file with message blocks and a number after every entry, what is it",
+    "how to add an entry to messages without breaking older programs",
+    "our app burns mobile data because each message is long text with the same names",
+    "gtfs realtime bus feed is unreadable bytes and comes with a .proto file",
+    "file says string name = 1; int32 age = 2; what are the numbers",
+    "compact binary message format google",
+    "google proto puffers or something, for sending squeezed data"
+  ],
+  "examples": [
+    {
+      "work": "gRPC",
+      "kind": "software",
+      "year": null,
+      "how": "Uses it by default for service definitions and messages."
+    },
+    {
+      "work": "TensorFlow",
+      "kind": "software",
+      "year": null,
+      "how": "Stores models and training examples in this format."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Protocol Buffers: Overview",
+      "url": "https://protobuf.dev/overview/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Protocol Buffers",
+      "url": "https://en.wikipedia.org/wiki/Protocol_Buffers",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

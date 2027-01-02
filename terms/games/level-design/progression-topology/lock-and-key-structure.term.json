@@ -1,0 +1,39 @@
+{
+  "term": "Lock-and-key structure",
+  "aka": ["Lock and key", "lock-and-key design"],
+  "meaning": "The whole place is arranged so that blocked ways and the things that open them lie apart, which decides the order in which you can explore.",
+  "definition": "Progression gating that places obstacles apart from the keys or abilities that open them.",
+  "phrases": [
+    "find the red card first, then the red door opens",
+    "plan which door opens after which object is found",
+    "Zelda dungeons where you look for small keys to get further",
+    "players reach the end too early, closed doors should send them around first",
+    "resident evil mansion where crests and the armor key open up new wings",
+    "closed door, so i search elsewhere for what opens it and come back",
+    "blocked doors items order dungeon plan",
+    "which padlock comes first in my escape room and where do i hide its code"
+  ],
+  "examples": [
+    {
+      "work": "Resident Evil",
+      "kind": "game",
+      "year": 1996,
+      "how": "Mansion doors need particular keys found elsewhere."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Integrating Emergence and Progression",
+      "url": "https://dl.digra.org/index.php/dl/article/download/593/593",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Lock and Key Dungeons",
+      "url": "https://www.boristhebrave.com/2021/02/27/lock-and-key-dungeons/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

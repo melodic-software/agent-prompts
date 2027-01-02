@@ -1,0 +1,31 @@
+{
+  "term": "Audio buffer size",
+  "aka": ["buffer size"],
+  "meaning": "The setting in music software that decides how much sound the computer prepares at once: low makes playing feel immediate but may crackle, high is safe but sluggish.",
+  "definition": "Number of samples per processing block, trading latency against risk of buffer underruns.",
+  "phrases": [
+    "which setting stops crackling when I play many plugins at once",
+    "my midi keyboard responds late, what do I lower in the settings",
+    "choose 64, 128 or 512 samples in the sound card settings",
+    "either my guitar lags or the song crackles, where do i find the middle",
+    "that slider at the bottom of asio4all that i drag to the left",
+    "set to 1024 everything runs smoothly but my keys feel like rubber",
+    "samples setting lag versus crackle",
+    "buckets for sound, small ones run dry and big ones take ages to fill"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Low Latency Audio - Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/windows-hardware/drivers/audio/low-latency-audio",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Audio, Unity Manual",
+      "url": "https://docs.unity3d.com/Manual/class-AudioManager.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

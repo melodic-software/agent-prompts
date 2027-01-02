@@ -1,0 +1,47 @@
+{
+  "term": "Enemy archetype",
+  "aka": ["Enemy role"],
+  "meaning": "Enemies come in clear types with a job each, such as the one who charges, the one who shoots from afar and the one with a shield.",
+  "definition": "Enemy type defined by its combat role and the counterplay it demands.",
+  "phrases": [
+    "every enemy in my game feels the same, how do I make them different",
+    "what types of enemies does a good action game need",
+    "in Halo the small ones panic and the shielded ones block",
+    "i only have one kind of bad guy, which other jobs are there",
+    "plants vs zombies, one sprints, one wears a bucket, one jumps with a pole",
+    "one throws things, one is fat and slow, one runs up to me",
+    "list of basic bad guy types",
+    "football coach asking, do monsters have positions too, striker, defender, keeper",
+    "enemy type",
+    "enemy archetype",
+    "enemy role"
+  ],
+  "examples": [
+    {
+      "work": "Left 4 Dead",
+      "kind": "game",
+      "year": 2008,
+      "how": "Each special infected has one job, such as pulling or pinning survivors."
+    },
+    {
+      "work": "Halo: Combat Evolved",
+      "kind": "game",
+      "year": 2001,
+      "how": "Grunts, Jackals and Elites each call for different tactics."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Level Design Book: Enemy design",
+      "url": "https://book.leveldesignbook.com/process/combat/enemy",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Fundamental Pillars of a Combat System",
+      "url": "https://gamedeveloper.com/design/the-fundamental-pillars-of-a-combat-system",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

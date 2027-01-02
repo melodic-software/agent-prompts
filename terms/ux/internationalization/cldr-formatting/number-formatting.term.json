@@ -1,0 +1,34 @@
+{
+  "term": "Number formatting",
+  "aka": ["locale-aware number formatting"],
+  "meaning": "The same amount is written as 1,234.5 for one reader and 1.234,5 for another, because countries use different marks for thousands and decimals.",
+  "definition": "Locale-dependent formatting of numeric values: digits, decimal and grouping separators, sign and rounding.",
+  "phrases": [
+    "commas and dots are swapped in the figures for German users",
+    "show large amounts with the separators each country expects",
+    "my spreadsheet reads 1.500 as one and a half",
+    "swiss client wants apostrophes in his large sums, like 1'000'000",
+    "indian cricket news writes a figure as 12,34,567",
+    "there is a point where i would put a comma in the price",
+    "comma or point in big amounts",
+    "i do the books for five branches and each writes a million with other marks",
+    "number format",
+    "decimal separator",
+    "grouping separator"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "UTS #35 Part 3: Numbers",
+      "url": "https://www.unicode.org/reports/tr35/tr35-numbers.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Intl.NumberFormat (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

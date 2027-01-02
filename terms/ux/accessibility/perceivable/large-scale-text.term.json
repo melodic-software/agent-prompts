@@ -1,0 +1,37 @@
+{
+  "term": "Large-scale text",
+  "aka": ["large text"],
+  "meaning": "Lettering big or bold enough, such as a headline, that the rules let its color stand out less from the background than small print must.",
+  "definition": "WCAG text size of at least 18 point, or 14 point bold, permitting lower contrast.",
+  "phrases": [
+    "may a big headline be paler than the small print below it",
+    "how big must letters be before the color rules get looser",
+    "our light gray heading passed the color check but the paragraph failed",
+    "brand wants a light blue title, is that okay because the letters are huge",
+    "the webaim color checker has separate results for normal and large letters, when is mine large",
+    "thick fat title in pale gray is fine for me, but the tiny line isn't",
+    "18 point or 14 point bold",
+    "i paint shop signs, from what height do letters count as big for the color rule"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Understanding Success Criterion 1.4.3: Contrast (Minimum) - W3C",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "USWDS: Using color",
+      "url": "https://designsystem.digital.gov/design-tokens/color/overview/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Xbox Accessibility Guideline 102: Contrast",
+      "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/102",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

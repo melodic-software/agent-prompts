@@ -1,0 +1,38 @@
+{
+  "term": "Clustering",
+  "aka": ["Cluster analysis"],
+  "meaning": "I have a pile of records without any labels and want the computer to sort them into groups of similar ones by itself.",
+  "definition": "Unsupervised learning that partitions unlabeled data into groups of similar members.",
+  "phrases": [
+    "sort customers into natural groups when I have no categories yet",
+    "put similar records together automatically without labeled examples",
+    "thousands of survey answers, which kinds of people are in there",
+    "i have 3,000 recipes and no categories, the computer should make the piles",
+    "google photos puts snapshots of the same face together before i type any name",
+    "colored blobs on a dot chart, and nobody told the program which color is which",
+    "automatic grouping without given categories",
+    "my toddler sorts buttons into heaps without being told the rules, can software do that"
+  ],
+  "examples": [
+    {
+      "work": "scikit-learn",
+      "kind": "software",
+      "year": null,
+      "how": "Offers many clustering algorithms, such as k-means and DBSCAN."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Clustering performance evaluation, scikit-learn",
+      "url": "https://scikit-learn.org/stable/modules/clustering.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cluster analysis",
+      "url": "https://en.wikipedia.org/wiki/Cluster_analysis",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

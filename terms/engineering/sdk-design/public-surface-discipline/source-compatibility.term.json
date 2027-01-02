@@ -1,0 +1,31 @@
+{
+  "term": "Source compatibility",
+  "aka": ["Source-level compatibility"],
+  "meaning": "After a library update I can build my unchanged code again without errors, although programs that were already built may need that fresh build to run.",
+  "definition": "Compatibility letting existing source code compile unchanged against a new library version.",
+  "phrases": [
+    "updated a library and now my unchanged code no longer compiles",
+    "change a library so that users only need to rebuild",
+    "does my old Java code still build with the new release",
+    "we renamed a parameter and now people's projects do not build anymore, how do we avoid that",
+    "go 1 promise that old programs keep compiling with newer versions",
+    "i updated, pressed build, and it went through without touching my files",
+    "code still compiles after upgrade",
+    "old recipe still works in the new oven, i only have to bake again"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "AIP-180: Backwards compatibility",
+      "url": "https://google.aip.dev/180",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Source compatibility",
+      "url": "https://en.wikipedia.org/wiki/Source_compatibility",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

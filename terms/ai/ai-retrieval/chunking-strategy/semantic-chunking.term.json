@@ -1,0 +1,31 @@
+{
+  "term": "Semantic chunking",
+  "aka": ["embedding-based chunking"],
+  "meaning": "Cutting a text wherever the subject changes, which the computer detects by comparing the meaning of neighboring sentences, not by length or headings.",
+  "definition": "Chunking at shifts in meaning, usually detected from adjacent sentence embeddings.",
+  "phrases": [
+    "pieces of my text mix two different subjects",
+    "split a transcript without headings wherever the topic changes",
+    "cutting a long podcast transcript into parts about one thing each",
+    "one blob of text without titles, it should notice by itself where something new begins",
+    "youtube splits the video into chapters on its own when they move to another theme",
+    "it puts lines about the same thing together and cuts when something else comes",
+    "cut text where theme switches",
+    "grandpa tells ten stories in one breath, i want to cut where the next one starts"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "How content chunking works for knowledge bases (Amazon Bedrock)",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/kb-chunking.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Chunking Strategies for LLM Applications (Pinecone)",
+      "url": "https://www.pinecone.io/learn/chunking-strategies/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

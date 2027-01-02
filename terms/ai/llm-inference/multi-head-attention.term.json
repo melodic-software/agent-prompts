@@ -1,0 +1,37 @@
+{
+  "term": "Multi-head attention",
+  "aka": ["MHA"],
+  "meaning": "The part of a language AI that looks back at the text in several different ways at once.",
+  "definition": "Attention run as parallel heads with separate learned projections, whose outputs are combined.",
+  "phrases": [
+    "why does a transformer have many heads",
+    "model looks at several relations between words at once",
+    "parallel focus mechanisms in the network",
+    "the block in the architecture diagram with Q, K, V",
+    "what are the 32 heads in the config",
+    "split the looking-back into multiple views",
+    "one head tracks grammar, another tracks names",
+    "core layer of GPT-style models"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Playing Dialogue-Based Games with Large Language Models",
+      "url": "https://ai4lt.iar.kit.edu/334.php",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints",
+      "url": "https://arxiv.org/abs/2305.13245",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mastering LLM Techniques: Inference Optimization (NVIDIA)",
+      "url": "https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

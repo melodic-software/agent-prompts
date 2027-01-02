@@ -1,0 +1,37 @@
+{
+  "term": "Experience sampling method",
+  "aka": ["ESM", "experience sampling", "ecological momentary assessment", "EMA"],
+  "meaning": "Several times a day, often at random moments, a phone buzzes and asks people to answer briefly what they are doing and how they feel right now.",
+  "definition": "In-context self-report method that repeatedly prompts participants during daily life for brief momentary reports.",
+  "phrases": [
+    "ask people how they feel at random times during the day",
+    "answers about last week's mood are unreliable, we need them immediately",
+    "phone beeps and asks how stressed I am right now",
+    "by friday nobody remembers how they felt on monday, i need it in the moment",
+    "the man who wrote flow gave people pagers that beeped, what are you doing now",
+    "my watch buzzes, what are you doing, how happy are you, one to five, done",
+    "random phone prompts about current mood",
+    "teacher rings a bell now and then and every pupil jots down what they are thinking"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Intelligent Notification Systems: A Survey of the State of the Art and Research Challenges",
+      "url": "https://arxiv.org/pdf/1711.10171",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Experience sampling method",
+      "url": "https://en.wikipedia.org/wiki/Experience_sampling_method",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Diary Studies: Understanding Long-Term User Behavior and Experiences",
+      "url": "https://www.nngroup.com/articles/diary-studies/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Paxos",
+  "aka": ["Paxos algorithm"],
+  "meaning": "A famous, notoriously hard to understand method by which computers vote in two rounds with numbered proposals, so that they settle on one value although some fail.",
+  "definition": "Family of crash-tolerant distributed consensus protocols using proposal numbers and majority quorums.",
+  "phrases": [
+    "which classic voting method for servers is named after a Greek island",
+    "get several unreliable computers to settle on exactly one value",
+    "what does Google's Chubby lock service use to keep servers in agreement",
+    "my servers keep disagreeing about one setting and i need a proven vote for it",
+    "leslie lamport's tale of lawmakers who keep wandering out of the chamber",
+    "i read about proposers, acceptors and learners and understood nothing",
+    "prepare, promise, accept, numbered ballots",
+    "is it called paxus or praxis, that hard server voting thing"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Paxos Made Simple",
+      "url": "https://lamport.azurewebsites.net/pubs/paxos-simple.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Paxos (computer science)",
+      "url": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

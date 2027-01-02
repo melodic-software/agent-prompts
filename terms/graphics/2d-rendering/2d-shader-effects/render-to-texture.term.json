@@ -1,0 +1,31 @@
+{
+  "term": "Render-to-texture",
+  "aka": ["RTT"],
+  "meaning": "A security monitor, rear-view mirror or minimap inside the game shows a live picture of another view, drawn first and then placed on that surface.",
+  "definition": "Rendering a view into a texture that later draws or effects sample.",
+  "phrases": [
+    "make a TV inside the game show a live camera",
+    "working rear-view mirror in a racing game",
+    "security monitors that show other rooms live, like in Duke Nukem 3D",
+    "security desk in my level should show what the hallway camera sees right now",
+    "breen talking on the big screens in half-life 2 is filmed live in another room",
+    "put a second camera in the scene and its view appeared on my cube",
+    "live camera view on object surface",
+    "magic picture on the wall where you see the other room moving"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Render to texture",
+      "url": "https://en.wikipedia.org/wiki/Render_to_texture",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems 3, Chapter 39: Parallel Prefix Sum (Scan) with CUDA",
+      "url": "https://developer.nvidia.com/gpugems/gpugems3/part-vi-gpu-computing/chapter-39-parallel-prefix-sum-scan-cuda",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

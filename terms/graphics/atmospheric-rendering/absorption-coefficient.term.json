@@ -1,0 +1,49 @@
+{
+  "term": "Absorption coefficient",
+  "aka": [],
+  "meaning": "A number saying how quickly something like smoke, water or air soaks up light per meter, possibly differing by color.",
+  "definition": "Rate per unit distance at which a participating medium absorbs light.",
+  "phrases": [
+    "number for how fast fog swallows light per meter",
+    "dark smoke versus white steam, which value differs",
+    "why does deep water lose red first, what parameter",
+    "volume shader setting for soaking up light",
+    "make my smoke darker without making it thicker",
+    "tinted glass gets darker with thickness, what constant",
+    "physics value per distance for light eaten by a material",
+    "volumetric material input next to the bounce amount"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Scattering from Hair - Physically Based Rendering, 4th edition",
+      "url": "https://pbr-book.org/4ed/Reflection_Models/Scattering_from_Hair",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Real-time rendering of underwater scenes based on data and an approximation to multiple scattering",
+      "url": "https://zaguan.unizar.es/record/128657/files/TAZ-TFM-2022-1369.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ABSORPTION COEFFICIENT Definition & Meaning | Dictionary.com",
+      "url": "https://www.dictionary.com/browse/absorption-coefficient",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Refractive index",
+      "url": "https://en.wikipedia.org/wiki/Refractive_index",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Water drop 3a - Physically based wet surfaces",
+      "url": "https://seblagarde.wordpress.com/2013/03/19/water-drop-3a-physically-based-wet-surfaces/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

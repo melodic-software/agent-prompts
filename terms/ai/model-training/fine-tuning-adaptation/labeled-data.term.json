@@ -1,0 +1,44 @@
+{
+  "term": "Labeled data",
+  "aka": ["labeled examples", "labeled dataset", "annotated data"],
+  "meaning": "Examples for teaching a computer where a person has already attached the right answer to each one, such as photos marked \"cat\" or \"dog\".",
+  "definition": "Data whose examples carry target labels for supervised learning.",
+  "phrases": [
+    "photos that already say what is in them, for teaching a computer",
+    "I need examples with the correct answers attached to train my AI",
+    "clicking traffic lights in picture puzzles to teach computers",
+    "want to detect broken bottles but nobody has marked which pictures show them",
+    "imagenet has millions of pictures each sorted under a word, what's such a collection",
+    "folder of emails, and next to every one it says spam or not spam",
+    "training pictures with known classes",
+    "flashcards for the computer, picture on the front and the word on the back"
+  ],
+  "examples": [
+    {
+      "work": "ImageNet",
+      "kind": "website",
+      "year": null,
+      "how": "Millions of photos are sorted by the object that they show."
+    },
+    {
+      "work": "MNIST",
+      "kind": "website",
+      "year": null,
+      "how": "Each handwritten digit image comes with the digit that it shows."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Glossary - Hugging Face Transformers",
+      "url": "https://huggingface.co/docs/transformers/glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Labeled data",
+      "url": "https://en.wikipedia.org/wiki/Labeled_data",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Application modernization",
+  "aka": ["modernization", "legacy modernization"],
+  "meaning": "Bringing an old but still needed program up to date instead of leaving it or starting over.",
+  "definition": "Updating of a legacy system’s code, platform or architecture so it meets current needs.",
+  "phrases": [
+    "update our old system without losing features",
+    "move an aging app to the cloud",
+    "bring ancient code up to current standards",
+    "agent should upgrade an outdated application",
+    "replace old technology step by step",
+    "program to refresh legacy software",
+    "old framework no longer supported, now what",
+    "make the dinosaur app current again"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Software migration",
+      "url": "https://en.wikipedia.org/wiki/Software_migration",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Strangler Fig",
+      "url": "https://martinfowler.com/bliki/StranglerFigApplication.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

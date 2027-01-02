@@ -1,0 +1,31 @@
+{
+  "term": "Look development",
+  "aka": ["lookdev"],
+  "meaning": "Before the real scenes are made, someone tries out surfaces and lights on a finished 3D character until its skin, cloth and metal are convincing in every kind of light.",
+  "definition": "Production stage setting materials, textures and test lighting of an asset until it matches the intended appearance.",
+  "phrases": [
+    "who decides how the skin and cloth of an animated character look",
+    "test a 3D model under different lights before using it in scenes",
+    "my model looks good in one light but fake in another",
+    "our troll is modeled, but his skin and fur still look like rubber in test pictures",
+    "people at disney who only tuned the fur and fabric of the zootopia animals",
+    "the figure turns slowly on a plate while the lamps around it change",
+    "tuning materials before film scenes",
+    "make-up trial before the shoot, but for a computer creature"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Lighting | Blender Studio",
+      "url": "https://studio.blender.org/tools/artist-guide/shot-production/lighting",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CG Cinematography, Chapter 1: Color Management",
+      "url": "https://chrisbrejon.com/cg-cinematography/chapter-1-color-management/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

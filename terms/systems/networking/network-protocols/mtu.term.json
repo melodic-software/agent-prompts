@@ -1,0 +1,37 @@
+{
+  "term": "MTU",
+  "aka": ["maximum transmission unit"],
+  "meaning": "The biggest single package, labels included, that a network connection can carry in one go; anything bigger must be split or is thrown away.",
+  "definition": "Largest packet, in bytes, that a link can carry without fragmentation.",
+  "phrases": [
+    "small messages get through but large ones vanish over the VPN",
+    "largest package size my network link allows",
+    "setting of 1500 in my router's connection page",
+    "websites half load since i use wireguard, someone said lower a number to 1280",
+    "playstation network setup asks automatic or manual, forum says type 1473",
+    "command ip link shows three letters and 1500 behind every network card",
+    "jumbo frames 9000 bytes setting",
+    "truck driver: how tall may my load be for this one bridge, but for data"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Photon Fusion 2 | Performance Optimization & Pooling",
+      "url": "https://doc.photonengine.com/fusion/v2/concepts-and-patterns/optimizations",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Maximum transmission unit",
+      "url": "https://en.wikipedia.org/wiki/Maximum_transmission_unit",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Google SRE- DNS Load Balancing For Traffic Distribution",
+      "url": "https://sre.google/sre-book/load-balancing-frontend/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

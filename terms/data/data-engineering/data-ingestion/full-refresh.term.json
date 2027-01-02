@@ -1,0 +1,31 @@
+{
+  "term": "Full refresh",
+  "aka": ["Full load", "Full reload"],
+  "meaning": "Each time, the whole table is emptied and copied again from scratch, rather than only bringing over what is new or changed.",
+  "definition": "Load strategy that replaces the entire target table with current source data on each run.",
+  "phrases": [
+    "throw away the copy and bring everything over again from scratch",
+    "our copy has drifted, rebuild it completely from the original",
+    "nightly copy takes hours because it copies everything every time",
+    "our reporting table has piled up mistakes for months, can we wipe it every night",
+    "power bi pulls in the entire dataset each time although only yesterday is new",
+    "the table is empty for a moment, then all two million rows come in again",
+    "wipe table, reload everything each run",
+    "cleaning the blackboard and writing out the whole lesson again rather than fixing one line"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "full_refresh - dbt Developer Hub",
+      "url": "https://docs.getdbt.com/reference/resource-configs/full_refresh",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Incremental Sync - Append",
+      "url": "https://docs.airbyte.com/platform/using-airbyte/core-concepts/sync-modes/incremental-append",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

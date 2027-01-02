@@ -1,0 +1,37 @@
+{
+  "term": "Vector database",
+  "aka": ["vector store", "vector DB"],
+  "meaning": "A storage system that finds things by meaning, by keeping number versions of them and fetching the closest ones.",
+  "definition": "Database that stores embeddings and returns the nearest neighbors of a query vector.",
+  "phrases": [
+    "where do I store the number lists from my documents",
+    "database that searches by meaning not words",
+    "memory store for my chatbot knowledge",
+    "find similar items among millions quickly",
+    "which product should hold my text embeddings",
+    "Pinecone or Chroma type of thing",
+    "backend for asking questions over my files",
+    "the special database for AI"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Approximate nearest neighbor search",
+      "url": "https://en.wikipedia.org/wiki/Approximate_nearest_neighbor_search",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is a Vector Database? | IBM",
+      "url": "https://www.ibm.com/think/topics/vector-database",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Context Engineering - DeepLearning.AI",
+      "url": "https://www.deeplearning.ai/courses/context-engineering/lesson/2fd5lp/implementing-search-strategies",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

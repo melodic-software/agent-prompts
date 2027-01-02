@@ -1,0 +1,44 @@
+{
+  "term": "Offline generation",
+  "aka": ["Design-time generation", "Offline PCG"],
+  "meaning": "Let the computer build the world while the game is still being made, then check, fix and ship that one result, so every player gets the same.",
+  "definition": "Procedural generation during development, with the results shipped as part of the game.",
+  "phrases": [
+    "create the forest with an algorithm but ship it as a fixed map",
+    "check and fix computer-made levels by hand before players see them",
+    "huge world in Daggerfall is the same for everyone, yet computer-made",
+    "random worlds are risky, we want to choose the best one and put that on the disc",
+    "oblivion's forests were grown by a tool, yet they stand in the same place for everyone",
+    "my friend and i have exactly the same map, though a machine made it",
+    "generate during development, ship fixed result",
+    "cook at home and bring the finished dish, don't cook at the table"
+  ],
+  "examples": [
+    {
+      "work": "Tom Clancy's Ghost Recon Wildlands",
+      "kind": "game",
+      "year": 2017,
+      "how": "The team used procedural tools to build roads and villages."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Generative Tools for Graphical Assets: Empirical Guidelines based on Game Designers’ and Developers’ Preferences",
+      "url": "https://arxiv.org/html/2503.02703v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Procedural Content Generation in Games, Chapter 1: Introduction",
+      "url": "https://pcgbook.com/wp-content/uploads/chapter01.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Emergent Mechanic Design for Video Games with Procedural Content",
+      "url": "https://www.gamedeveloper.com/design/emergent-mechanic-design-for-video-games-with-procedural-content",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

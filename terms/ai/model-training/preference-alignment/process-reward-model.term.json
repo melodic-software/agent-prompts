@@ -1,0 +1,31 @@
+{
+  "term": "Process reward model",
+  "aka": ["PRM", "process-supervised reward model"],
+  "meaning": "An automatic grader that marks every single step of an AI's working, like a math teacher checking each line, and not only the final answer.",
+  "definition": "Reward model that scores each intermediate reasoning step of a solution.",
+  "phrases": [
+    "AI gets the right answer with wrong working and nobody notices",
+    "grade each line of a solution instead of just the result",
+    "find the exact step where the AI's math proof goes wrong",
+    "my math model guesses right by luck, i want to reward clean working",
+    "openai collected 800,000 labels for single solution steps, what did they train with them",
+    "each line of the solution gets its own green or red mark",
+    "step-level scorer for ai math",
+    "driving examiner who notes every mistake on the way, not just whether we arrived"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Lessons of Developing Process Reward Models in Mathematical Reasoning",
+      "url": "https://arxiv.org/abs/2501.07301",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reward Models - RLHF Book",
+      "url": "https://rlhfbook.com/c/05-reward-models",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

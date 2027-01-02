@@ -1,0 +1,44 @@
+{
+  "term": "End of life",
+  "aka": ["EOL"],
+  "meaning": "The maker announces a date after which an old product gets no more updates, security repairs or help, although it may still work.",
+  "definition": "Point after which a vendor no longer sells, updates or supports a product or version.",
+  "phrases": [
+    "my old phone works but the maker says no more security updates",
+    "check which of our programs the maker no longer repairs",
+    "Windows 10 message that support is over, what does that mean",
+    "is it still safe to use a program that nobody repairs anymore",
+    "adobe flash stopped at the end of 2020 and then disappeared from browsers",
+    "my router's page says no new firmware will come for this model",
+    "date when product support stops",
+    "the maker has buried my tablet, what now, can i still use it"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Flash Player",
+      "kind": "software",
+      "year": null,
+      "how": "Adobe ended it in 2020, and browsers removed it."
+    },
+    {
+      "work": "Windows 10",
+      "kind": "software",
+      "year": null,
+      "how": "Microsoft ended its regular free support in October 2025."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Configure Scenario Start Delays for load testing - Visual Studio 2017 | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/previous-versions/visualstudio/visual-studio-2017/test/configure-scenario-start-delays?view=vs-2017",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Long-term support",
+      "url": "https://en.wikipedia.org/wiki/Long-term_support",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Custom shrinker",
+  "aka": ["custom shrinking", "shrink function"],
+  "meaning": "When a random test fails, I want to write my own rule for simplifying the failing value, so that it gets smaller but stays valid for my data.",
+  "definition": "User-written function that reduces failing values of a custom type to simpler, still valid ones.",
+  "phrases": [
+    "failing random test shows a huge object, I want it simplified my way",
+    "simplified test values break the rules of my data",
+    "tool reduces my failing date to one that does not exist",
+    "the failure shows a 300-line order, and the automatic trimming makes orders without a customer",
+    "quickcheck lets me write my own function to cut failing values down, how",
+    "it failed with a list of 500, i taught it to try shorter ones, now two",
+    "own trimming function for failing input",
+    "like pruning a bonsai, i want to decide where the failing example gets cut"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Property Test Shrinking | Kotest",
+      "url": "https://kotest.io/docs/proptest/property-test-shrinking.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Integrated vs type based shrinking - Hypothesis",
+      "url": "https://hypothesis.works/articles/integrated-shrinking/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

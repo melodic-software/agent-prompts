@@ -1,0 +1,31 @@
+{
+  "term": "low-pass filter",
+  "aka": ["LPF", "high-cut filter"],
+  "meaning": "The sound turns dull and muffled, as if heard through a wall or under water: the deep parts stay and the bright, sharp parts disappear.",
+  "definition": "Filter that passes frequencies below its cutoff frequency and attenuates those above.",
+  "phrases": [
+    "music sounds muffled like it comes from the club next door",
+    "take away the hiss and sharpness but keep the bass",
+    "everything goes dull when my character dives under water",
+    "my keyboard beat is too shrill, i want it darker and softer",
+    "daft punk's around the world starts muffled and slowly opens up",
+    "i turn the knob down, the cymbals vanish and the bass drum stays",
+    "cut highs, keep bass, muffled",
+    "make it sound like i am holding a pillow over my ears"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Live Audio Effect Reference (Ableton Reference Manual)",
+      "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Low-pass filter",
+      "url": "https://en.wikipedia.org/wiki/Low-pass_filter",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

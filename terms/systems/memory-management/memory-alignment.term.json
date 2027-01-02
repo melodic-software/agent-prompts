@@ -1,0 +1,49 @@
+{
+  "term": "Memory alignment",
+  "aka": ["alignment"],
+  "meaning": "Data has to start at addresses divisible by certain numbers, which leaves small gaps and affects speed or even causes crashes.",
+  "definition": "Placement of data at addresses that are multiples of a required boundary.",
+  "phrases": [
+    "why is my struct bigger than the sum of its fields",
+    "crash reading an int from an odd address on ARM",
+    "SIMD load requires data on a 16 byte boundary",
+    "compiler adds empty padding bytes between members",
+    "alignas and alignof in C++, what are they about",
+    "reorder fields to make the structure smaller",
+    "shader buffer values land at the wrong offsets",
+    "memory lining up rules"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Options (LD)",
+      "url": "https://sourceware.org/binutils/docs/ld/Options.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The OpenGL Shading Language 4.60 Specification",
+      "url": "https://registry.khronos.org/OpenGL/specs/gl/GLSLangSpec.4.60.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "package mem (Odin core library)",
+      "url": "https://pkg.odin-lang.org/core/mem/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tagged pointer",
+      "url": "https://en.wikipedia.org/wiki/Tagged_pointer",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The RTX Shader Binding Table Three Ways",
+      "url": "https://www.willusher.io/graphics/2019/11/20/the-sbt-three-ways/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

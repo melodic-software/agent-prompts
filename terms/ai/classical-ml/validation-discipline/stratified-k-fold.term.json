@@ -1,0 +1,31 @@
+{
+  "term": "Stratified k-fold",
+  "aka": ["Stratified cross-validation", "Stratified k-fold cross-validation"],
+  "meaning": "Data is divided into several equal parts that take turns as the exam, and each part keeps the same share of rare and common cases.",
+  "definition": "Cross-validation whose folds each preserve the overall class proportions.",
+  "phrases": [
+    "some of my test rounds contain no fraud cases at all",
+    "rotate the test portion but keep the same percentage of each class",
+    "model scores jump between rounds because the rare class is uneven",
+    "only 20 sick people in my data, how do i spread them over five rounds of testing",
+    "scikit-learn quietly balances yes and no cases when i ask for five test rounds",
+    "i deal the rare cases out like cards so each of the five piles gets some",
+    "equal class mix, rotating test parts",
+    "pe teacher forms five teams with equally many girls, and each team referees once"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Cross-validation, scikit-learn",
+      "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cross-validation (statistics)",
+      "url": "https://en.wikipedia.org/wiki/Cross-validation_(statistics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Regularization",
+  "aka": [],
+  "meaning": "My model memorizes the training examples. I want to hold it back on purpose, for instance with a penalty for complexity, so it copes with new data.",
+  "definition": "Constraint or penalty on training that favors simpler solutions to improve generalization.",
+  "phrases": [
+    "stop a model from learning the noise by heart",
+    "perfect on training data, poor on new data, how do I restrain it",
+    "add a penalty for large weights while training",
+    "my formula uses crazy huge numbers to hit every single dot, how do i rein it in",
+    "dreambooth wants extra photos of other people so it does not fixate on my face",
+    "i turn up one knob and the wild curve becomes calm",
+    "keep model simple on purpose",
+    "a leash for a dog that runs after every smell, but for a computer program"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Secret Sharer: Evaluating and Testing Unintended Memorization in Neural Networks",
+      "url": "https://arxiv.org/pdf/1802.08232",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Regularization (mathematics)",
+      "url": "https://en.wikipedia.org/wiki/Regularization_(mathematics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Scanpath",
+  "aka": ["Gaze path"],
+  "meaning": "The route that one person's eyes take over a picture or page: the stops and the jumps between them, in order, often drawn as numbered dots joined by lines.",
+  "definition": "Time-ordered sequence of fixations and saccades as a viewer looks over a stimulus.",
+  "phrases": [
+    "numbered circles and lines on a screenshot that show where someone looked",
+    "see in which order people look at the parts of our page",
+    "how do eyes wander over a painting, one point after another",
+    "i know which spots got looked at, but i want to know in what order",
+    "looks as if someone did a connect the dots puzzle on our web page with their eyes",
+    "i see a line zigzagging from the logo to the photo to the price, with numbers on it",
+    "eye movement route over page",
+    "footprints in the snow, only left by somebody's eyes on a poster"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Eye tracking",
+      "url": "https://en.wikipedia.org/wiki/Eye_tracking",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Text Scanning Patterns: Eyetracking Evidence",
+      "url": "https://www.nngroup.com/articles/text-scanning-patterns-eyetracking/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

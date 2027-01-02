@@ -1,0 +1,37 @@
+{
+  "term": "Kano model",
+  "aka": ["Kano analysis"],
+  "meaning": "A way to sort product features by how they affect customers: some are noticed only when missing, some please more the better they are, some are happy surprises.",
+  "definition": "Customer satisfaction model classifying qualities as must-be, one-dimensional, attractive, indifferent or reverse.",
+  "phrases": [
+    "survey that asks how you feel with and without a feature",
+    "why does nobody thank us for features that they would miss badly",
+    "chart with curves for features that bore, satisfy or thrill customers",
+    "which features do we have to have, and which ones would make people happy",
+    "free wifi used to be a hotel's nice extra, now guests get angry without it",
+    "a cross with three lines: one shoots up, one flattens out, one is straight",
+    "sort features: basics, more, delight",
+    "that japanese professor's drawing about happy and angry customers, sounds like volcano"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Kano model",
+      "url": "https://en.wikipedia.org/wiki/Kano_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Requirements Prioritization Techniques: 7 Methods",
+      "url": "https://www.jamasoftware.com/requirements-management-guide/requirements-gathering-and-management-processes/requirements-prioritization-techniques/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is Discoverability? | IxDF",
+      "url": "https://ixdf.org/literature/topics/discoverability",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

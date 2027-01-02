@@ -1,0 +1,38 @@
+{
+  "term": "Depth cue",
+  "aka": [],
+  "meaning": "Any hint that tells the eye how far away something is, such as a shadow under a jumping figure or things shrinking toward the distance.",
+  "definition": "Visual information, monocular or binocular, from which the brain infers distance.",
+  "phrases": [
+    "I can't tell how far away the platform is when I jump",
+    "what makes a flat picture look like it goes back into space",
+    "the shadow under Mario shows me where I will land",
+    "players keep falling into the pit because they can't judge how wide it is",
+    "with 3d glasses in avatar i sense which leaf is nearer, what signal is that",
+    "what helps me guess how far off the ball is before i catch it",
+    "hint for near or far",
+    "i drive a crane, what tells my eyes how far off the hook is"
+  ],
+  "examples": [
+    {
+      "work": "Super Mario 64",
+      "kind": "game",
+      "year": 1996,
+      "how": "A shadow below Mario shows where he is above the ground."
+    }
+  ],
+  "sources": [
+    {
+      "title": "A Century of Gestalt Psychology in Visual Perception: I. Perceptual Grouping and Figure–Ground Organization",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3482144/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Depth perception",
+      "url": "https://en.wikipedia.org/wiki/Depth_perception",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

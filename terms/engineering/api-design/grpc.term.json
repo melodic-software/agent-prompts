@@ -1,0 +1,37 @@
+{
+  "term": "gRPC",
+  "aka": [],
+  "meaning": "A way for programs on different machines to call each other like local functions, using compact binary messages and generated code.",
+  "definition": "Open-source remote procedure call framework using HTTP/2 and, by default, Protocol Buffers.",
+  "phrases": [
+    "faster alternative to JSON web APIs between my own services",
+    "call a function on another server as if local",
+    "proto file that generates client and server code",
+    "service to service communication with binary messages",
+    "Google style remote calls with two way streaming",
+    "microservices talk too slowly over plain text",
+    "backend framework with .proto definitions, what is it",
+    "typed calls between programs written in different languages"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Core concepts, architecture and lifecycle (gRPC)",
+      "url": "https://grpc.io/docs/what-is-grpc/core-concepts/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Remote procedure call",
+      "url": "https://en.wikipedia.org/wiki/Remote_procedure_call",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Google SRE - SRE best practices for production environment",
+      "url": "https://sre.google/sre-book/production-environment/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

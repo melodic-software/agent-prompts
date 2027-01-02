@@ -1,0 +1,37 @@
+{
+  "term": "Motion estimation",
+  "aka": [],
+  "meaning": "Before shrinking a video, the software compares neighboring pictures and searches, patch by patch, for where each bit has moved. This search takes much of the computing time.",
+  "definition": "Encoder search, usually block matching, for displacement between frames.",
+  "phrases": [
+    "Why does my export spend so long comparing neighboring pictures",
+    "Find out where each patch of a picture went in the next",
+    "Slow preset searches harder for movement and gives smaller files",
+    "most of my encoding time goes into hunting for matching blocks, can i limit that",
+    "the hex, umh and esa choices in x264, what are they searching for",
+    "computer compares two pictures and works out where every little square went",
+    "search matching blocks between pictures",
+    "spot the difference, but the computer must say where each thing wandered"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "x265 command line options",
+      "url": "https://x265.readthedocs.io/en/master/cli.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Motion estimation",
+      "url": "https://en.wikipedia.org/wiki/Motion_estimation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

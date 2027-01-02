@@ -1,0 +1,37 @@
+{
+  "term": "Naive Bayes classifier",
+  "aka": ["naive Bayes"],
+  "meaning": "A simple sorter that adds up how typical each word or trait is for a group, as if the traits had nothing to do with each other.",
+  "definition": "Probabilistic classifier that applies Bayes' theorem and assumes features are independent given the class.",
+  "phrases": [
+    "simple spam filter that counts how typical each word is",
+    "sort texts by word probabilities with very little training data",
+    "classifier that pretends all traits are unrelated",
+    "i need to flag junk mail and only have a few examples",
+    "how early email programs learned what junk looks like from words you marked",
+    "it multiplies a little score for each word and picks the bigger pile",
+    "word counts probability quick text sorting",
+    "the sorting trick where every clue is judged all by itself, ignoring the others"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Probability calibration",
+      "url": "https://scikit-learn.org/stable/modules/calibration.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

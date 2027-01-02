@@ -1,0 +1,31 @@
+{
+  "term": "Tone curve shoulder",
+  "aka": ["Shoulder"],
+  "meaning": "The upper part of a contrast graph where the line flattens, so very bright areas get closer to white slowly instead of stopping abruptly.",
+  "definition": "Upper region of a tone curve, where slope decreases and highlights compress toward white.",
+  "phrases": [
+    "bright sky ends in a hard-edged white patch",
+    "make the brightest parts ease gently toward white like film",
+    "which part of the curve gives movie-like soft highlights",
+    "flatten the top end so my bride's dress keeps its lace",
+    "uncharted 2 game formula by john hable, the name for its upper bend",
+    "the s-line goes up steeply, then lies down near the top right corner",
+    "upper bend contrast graph, soft whites",
+    "opposite end from the toe, some other body part, on the film graph"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "darktable 5.8 user manual - AgX",
+      "url": "https://docs.darktable.org/usermanual/5.8/en/module-reference/processing-modules/agx/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Shoulder (photography)",
+      "url": "https://en.wikipedia.org/wiki/Shoulder_(photography)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

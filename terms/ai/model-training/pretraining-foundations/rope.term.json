@@ -1,0 +1,31 @@
+{
+  "term": "RoPE",
+  "aka": ["rotary position embedding", "rotary positional embedding"],
+  "meaning": "A way to tell a language AI the order of words: number pairs inside each word are turned by an angle that grows with its place in the text.",
+  "definition": "Positional encoding that rotates query and key vector pairs by position-dependent angles.",
+  "phrases": [
+    "how does a chatbot know which word came first",
+    "word order stored by turning numbers like clock hands",
+    "give an AI the distance between two words, not fixed seat numbers",
+    "adding position numbers to my transformer's input fails on longer texts, what is better",
+    "gpt-2 had a learned position table, what do gpt-j and llama use instead",
+    "code multiplies queries and keys with sine and cosine before comparing them",
+    "rotate query key vectors by position",
+    "every word does a bigger spin the later it stands in line"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Utilities for Rotary Embedding, Transformers documentation",
+      "url": "https://huggingface.co/docs/transformers/internal/rope_utils",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RoFormer: Enhanced Transformer with Rotary Position Embedding",
+      "url": "https://arxiv.org/abs/2104.09864",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

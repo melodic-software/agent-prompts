@@ -1,0 +1,32 @@
+{
+  "term": "Polarity switching",
+  "aka": ["polarity system", "polarity mechanic", "Polarity"],
+  "meaning": "You flip your ship or hero between two colors; shots of your own color do no harm, and the other color kills.",
+  "definition": "Mechanic of flipping between two opposite states that decide which bullets harm and which are absorbed.",
+  "phrases": [
+    "change color so that bullets of the same color cannot hurt me",
+    "black and white ship game where you soak up shots",
+    "dodging puzzle where I flip between red and blue",
+    "a shooter where some bullets are food and others poison, and you can swap which",
+    "ikaruga, eat the white ones while white, then turn black",
+    "when i am blue the blue ones do nothing and the red ones kill me, so i flip",
+    "swap ship color, absorb same color",
+    "chameleon plane that turns black or white and swallows what looks like itself"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Ikaruga",
+      "url": "https://en.wikipedia.org/wiki/Ikaruga",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Difficulty is Difficult: Designing for Hard Modes in Games",
+      "url": "https://www.gamedeveloper.com/design/difficulty-is-difficult-designing-for-hard-modes-in-games",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

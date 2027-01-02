@@ -1,0 +1,57 @@
+{
+  "term": "Split screen",
+  "aka": [],
+  "meaning": "The TV picture is cut into halves or quarters, and each person on the sofa plays in their own part.",
+  "definition": "Screen layout dividing one display into separate views, one per local player.",
+  "phrases": [
+    "two friends race on one TV, each with their own half",
+    "give each of four players a quarter of the television",
+    "play GoldenEye with friends, everyone in their own corner",
+    "only one tv at home but my sister and i want our own view",
+    "mario kart on the sofa with four little pictures on the television",
+    "there is a line through the middle, top is me, bottom is dad",
+    "couch multiplayer, divided tv",
+    "cut the telly like a pizza so everybody gets a slice"
+  ],
+  "examples": [
+    {
+      "work": "It Takes Two",
+      "kind": "game",
+      "year": 2021,
+      "how": "Two players cooperate, each mostly in their own half."
+    },
+    {
+      "work": "Halo: Combat Evolved",
+      "kind": "game",
+      "year": 2001,
+      "how": "Friends play together on one television, each with their own view."
+    },
+    {
+      "work": "GoldenEye 007",
+      "kind": "game",
+      "year": 1997,
+      "how": "Up to four players fight in separate parts of the picture."
+    }
+  ],
+  "sources": [
+    {
+      "title": "bydlinski 2015 gapaot Thesis",
+      "url": "https://www.cg.tuwien.ac.at/research/publications/2015/bydlinski-2015-gapaot/bydlinski-2015-gapaot-Thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Split screen (video games)",
+      "url": "https://en.wikipedia.org/wiki/Split_screen_(video_games)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Shared-Multi-Split Screen Design",
+      "url": "https://gamedeveloper.com/design/shared-multi-split-screen-design",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

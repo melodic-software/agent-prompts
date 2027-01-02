@@ -1,0 +1,31 @@
+{
+  "term": "Contact manifold",
+  "aka": [],
+  "meaning": "The small set of points where two objects touch, plus the direction to push them apart, for example the corners where a box rests on the floor.",
+  "definition": "Set of contact points between two shapes, with a shared contact normal and penetration depths.",
+  "phrases": [
+    "My box balances on one corner instead of lying flat on the floor",
+    "I want all the points where two objects touch, not just one",
+    "What are the dots and arrows between touching objects in a physics debug view",
+    "my engine returns a single touching spot, so crates rock on the table",
+    "box2d gives up to two spots per pair with a normal, what is that bundle called",
+    "red dots appear under the crate's four feet where it stands",
+    "touch points plus push direction",
+    "dentist's colored paper shows all the spots where teeth meet, same thing for game objects"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Box2D documentation: Collision",
+      "url": "https://box2d.org/documentation/md_collision.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Allen Chou: Game Physics: Stability - Warm Starting",
+      "url": "https://allenchou.net/2014/01/game-physics-stability-warm-starting/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "term": "Target score",
+  "aka": ["winning score"],
+  "meaning": "You play many short rounds and add up what you earn in each; the match is over when someone reaches an agreed number, such as 500.",
+  "definition": "Agreed point total that ends and decides a game played over several hands or rounds.",
+  "phrases": [
+    "we add up points over several hands until somebody gets to 500",
+    "make one unlucky round matter less by playing until a fixed total",
+    "UNO, how many points do you need to win the whole match",
+    "nobody agreed how many points are enough, so when do we stop dealing",
+    "gin rummy, we keep dealing until one of us has 100",
+    "we wrote down the points and dealt again because no one had 500 yet",
+    "first to 500 over several deals",
+    "like ping pong up to eleven, but with cards and many short hands"
+  ],
+  "examples": [
+    {
+      "work": "UNO",
+      "kind": "game",
+      "year": 1971,
+      "how": "Points from each round are added up to 500."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sergeant Major - card game rules",
+      "url": "https://www.pagat.com/quotawhist/sergeant.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Card game",
+      "url": "https://en.wikipedia.org/wiki/Card_game",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

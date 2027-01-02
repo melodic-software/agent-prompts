@@ -1,0 +1,37 @@
+{
+  "term": "Euler angles",
+  "aka": [],
+  "meaning": "Describing how an object is turned with three separate turns, one after another around three axes, such as heading, tilt and roll.",
+  "definition": "Three angles giving an orientation as successive rotations about axes in a set order.",
+  "phrases": [
+    "the three numbers for turning an object in the editor",
+    "describe how a plane is turned with heading, tilt and roll",
+    "same three turn values give another result in a different order",
+    "i need simple knobs for tilting and turning a robot head, one per direction",
+    "like kerbal space program, where i set nose up, nose sideways and lean separately",
+    "i nod, shake and tilt my head, three ways of turning",
+    "three turning numbers x y z",
+    "sailor, our ship has heading, heel and trim, what do game makers call that trio"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "FLIGHT MODEL PHYSICS",
+      "url": "https://docs.flightsimulator.com/html/Samples_And_Tutorials/Primers/Flight_Model_Physics.htm",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rotation in Three Dimensions - 3D Math Primer for Graphics and Game Development",
+      "url": "https://gamemath.com/book/orient.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Euler angles",
+      "url": "https://en.wikipedia.org/wiki/Euler_angles",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

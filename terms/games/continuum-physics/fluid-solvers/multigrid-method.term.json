@@ -1,0 +1,31 @@
+{
+  "term": "Multigrid method",
+  "aka": ["multigrid", "multigrid solver"],
+  "meaning": "Solve a huge calculation faster by also working on rough, low-detail copies of it, which fix the broad errors that fine detail fixes slowly.",
+  "definition": "Iterative solver using coarser grids to remove broad errors that fine grids reduce slowly.",
+  "phrases": [
+    "pressure solve takes forever on my large smoke grid",
+    "faster than repeating small local corrections thousands of times",
+    "use coarser copies of the problem to speed up the solver",
+    "the last bit of error is spread over the whole room and takes thousands of rounds",
+    "weather service trick, shrink the globe map, solve small, blow it up again",
+    "i solve a tiny version first, scale it up and smooth it",
+    "small copies speed up big solve",
+    "painter blocks in large shapes with a wide brush first, same for number crunching"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Multigrid method",
+      "url": "https://en.wikipedia.org/wiki/Multigrid_method",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems, Chapter 38: Fast Fluid Dynamics Simulation on the GPU",
+      "url": "https://developer.nvidia.com/gpugems/gpugems/part-vi-beyond-triangles/chapter-38-fast-fluid-dynamics-simulation-gpu",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

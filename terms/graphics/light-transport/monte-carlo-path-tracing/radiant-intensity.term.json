@@ -1,0 +1,37 @@
+{
+  "term": "Radiant intensity",
+  "aka": [],
+  "meaning": "How much light energy per second a small lamp sends toward one particular direction, in watts for a narrow cone, and the same however far away you stand.",
+  "definition": "Radiant flux per unit solid angle in a given direction, in watts per steradian.",
+  "phrases": [
+    "measure how strongly a small lamp shines toward one side",
+    "compare infrared LEDs by how much power they aim straight ahead",
+    "the same watts look far stronger when squeezed into a narrow beam",
+    "remote must reach the tv across the room, which led pushes most power straight forward",
+    "the mw/sr line in the data sheet of a tv remote's led",
+    "same led, one with a lens cap, and the sensor in front reads ten times more",
+    "watts per cone one direction",
+    "not how much water the hose gives but how hard it shoots that way, for invisible light"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Light Sampling - Physically Based Rendering, 4th edition",
+      "url": "https://www.pbr-book.org/4ed/Light_Sources/Light_Sampling",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Radiant intensity",
+      "url": "https://en.wikipedia.org/wiki/Radiant_intensity",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LearnOpenGL: PBR Theory",
+      "url": "https://learnopengl.com/PBR/Theory",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

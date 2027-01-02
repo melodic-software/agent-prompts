@@ -1,0 +1,37 @@
+{
+  "term": "Centroid",
+  "aka": ["geometric center"],
+  "meaning": "The middle of a shape: the average position of all its area, where a flat cardboard cutout of it would balance on a pin.",
+  "definition": "Mean position of all points in a shape; its geometric center.",
+  "phrases": [
+    "where would this cardboard shape balance on my fingertip",
+    "find the true middle of an uneven shape",
+    "play triangle looks off center inside its round button",
+    "my country label should sit in the middle but the odd borders push it off",
+    "in geometry class the spot where a triangle's three middle lines meet",
+    "i hang the cut-out from two spots and mark where the plumb lines cross",
+    "balance spot of flat shape",
+    "waiter, where under this odd tray must my hand go so it stays level"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary - Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/glossary/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Centroid",
+      "url": "https://en.wikipedia.org/wiki/Centroid",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deep Dive: The soft body physics of JellyCar, explained",
+      "url": "https://gamedeveloper.com/programming/deep-dive-the-soft-body-physics-of-jelly-car-explained",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

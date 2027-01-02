@@ -1,0 +1,49 @@
+{
+  "term": "Accessibility API",
+  "aka": ["AAPI", "Platform accessibility API"],
+  "meaning": "The channel a computer system provides so screen readers and similar helpers can learn what is on screen and operate it.",
+  "definition": "Operating system interface through which applications expose their controls to assistive technologies.",
+  "phrases": [
+    "how does a screen reader know what my button is",
+    "my custom drawn app is invisible to blind users' software",
+    "what connects apps to voice control and reading tools",
+    "UIA or NSAccessibility, what is that kind of thing",
+    "make a game menu readable by the system narrator",
+    "behind the scenes link between the browser and screen readers",
+    "tell the operating system the name and state of controls",
+    "automation tools read window contents through what"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Accessible Rich Internet Applications (WAI-ARIA) 1.2",
+      "url": "https://www.w3.org/TR/wai-aria-1.2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTML Standard: The canvas element",
+      "url": "https://html.spec.whatwg.org/multipage/canvas.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Screen reader",
+      "url": "https://en.wikipedia.org/wiki/Screen_reader",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "aria-hidden",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes/aria-hidden",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ensure screen reader support, including menus & installers – Game Accessibility Guidelines",
+      "url": "https://gameaccessibilityguidelines.com/ensure-screenreader-support-including-menus-installers/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

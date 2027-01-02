@@ -1,0 +1,31 @@
+{
+  "term": "Batch filtering",
+  "aka": [],
+  "meaning": "You tick several boxes to narrow a list, and nothing changes until you press a button such as Apply or Show results.",
+  "definition": "Filtering in which multiple selections are applied together on explicit confirmation.",
+  "phrases": [
+    "results only change after I press Apply, not with each checkbox",
+    "let people choose several options before the list reloads",
+    "hotel app makes me tap Show results after picking my options",
+    "it reloads after every checkbox, drives me crazy, let me pick everything first",
+    "airbnb waits until i tap 'show 120 homes' at the bottom",
+    "i tick red, blue and size m and nothing happens until the big button",
+    "select several options, confirm once",
+    "i give the waiter my whole order at once, not dish by dish, same with checkboxes"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Filtering, Carbon Design System",
+      "url": "https://carbondesignsystem.com/patterns/filtering/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "User Intent Affects Filter Design - Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/applying-filters/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

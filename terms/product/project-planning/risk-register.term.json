@@ -1,0 +1,31 @@
+{
+  "term": "Risk register",
+  "aka": ["risk log"],
+  "meaning": "A table of everything that could go wrong, how serious each is, who watches it and what will be done.",
+  "definition": "Living list of identified risks with their ratings, owners, responses and status.",
+  "phrases": [
+    "spreadsheet of things that might go wrong and who owns them",
+    "track project dangers in one table",
+    "document with likelihood and impact columns",
+    "where do we write down possible problems",
+    "manager wants a list of threats to the schedule",
+    "table with owner and mitigation for each worry",
+    "running record of what could derail us",
+    "sheet with red amber green for potential issues"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Project management Glossary | Terms used by project professional",
+      "url": "https://www.apm.org.uk/resources/glossary/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Risk register",
+      "url": "https://en.wikipedia.org/wiki/Risk_register",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

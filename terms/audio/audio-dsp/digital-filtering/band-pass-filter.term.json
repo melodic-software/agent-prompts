@@ -1,0 +1,37 @@
+{
+  "term": "band-pass filter",
+  "aka": ["BPF"],
+  "meaning": "An effect that keeps only the middle part of a sound and removes both the deep and the high parts, so a voice seems to come from a telephone.",
+  "definition": "Filter that passes a band of frequencies and attenuates those below and above it.",
+  "phrases": [
+    "make a voice sound like an old telephone or radio",
+    "keep only the mids and cut both lows and highs",
+    "guitar at the start of Wish You Were Here sounds like a radio",
+    "the announcer in my game should sound as if he's on a walkie-talkie",
+    "pilots on the cockpit radio in top gun, how do i get that thin voice",
+    "no boom, no sparkle, only something nasal is left",
+    "cut bass and treble together",
+    "a sandwich without the bread, only the filling of the sound"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Web Audio API (W3C)",
+      "url": "https://www.w3.org/TR/webaudio/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Live Audio Effect Reference (Ableton Reference Manual)",
+      "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Band-pass filter",
+      "url": "https://en.wikipedia.org/wiki/Band-pass_filter",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

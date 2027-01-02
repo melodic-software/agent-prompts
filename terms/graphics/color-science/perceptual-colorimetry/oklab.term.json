@@ -1,0 +1,31 @@
+{
+  "term": "Oklab",
+  "aka": ["Oklab color space"],
+  "meaning": "A way to describe a color by how light it looks, how green or red, and how blue or yellow, so that fades between two colors stay even and clean.",
+  "definition": "Perceptually uniform color space by Björn Ottosson, with lightness and green–red and blue–yellow opponent axes.",
+  "phrases": [
+    "gradient from blue to white turns purple in the middle",
+    "blend two colors without a gray, muddy middle",
+    "new color mixing option for gradients in CSS and Photoshop",
+    "red to green fade on my page has a brownish dip, how do i get it clean",
+    "blog post by björn ottosson from 2020 about a better way to mix colors",
+    "i added two words to my css gradient and the dirty part was gone",
+    "smooth color fade, three numbers, css",
+    "the thing with okay in its name for nicer color fades"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Oklab color space",
+      "url": "https://en.wikipedia.org/wiki/Oklab_color_space",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A perceptual color space for image processing",
+      "url": "https://bottosson.github.io/posts/oklab/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

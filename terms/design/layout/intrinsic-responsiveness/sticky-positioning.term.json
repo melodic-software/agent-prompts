@@ -1,0 +1,31 @@
+{
+  "term": "Sticky positioning",
+  "aka": ["position: sticky"],
+  "meaning": "A heading scrolls along with the page until it reaches the top, stays there while its section passes, and then leaves with that section.",
+  "definition": "CSS positioning that scrolls normally until a threshold, then sticks within its containing block.",
+  "phrases": [
+    "table heading stays at the top while I scroll through the rows",
+    "make a title scroll normally, then hold at the top",
+    "contacts app where the letter stays on top until the next one comes",
+    "people forget which column is which in my long price table when they go down",
+    "like excel's frozen top row, but on a web page for its own table",
+    "title moves with the page, glues itself to the top, then gets pushed away",
+    "heading holds on while scrolling",
+    "magnet title that clings to the ceiling until the next one bumps it off"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Positioned Layout Module Level 3",
+      "url": "https://www.w3.org/TR/css-position-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "position",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/position",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

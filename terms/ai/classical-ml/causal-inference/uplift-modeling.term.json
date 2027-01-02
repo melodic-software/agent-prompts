@@ -1,0 +1,38 @@
+{
+  "term": "Uplift modeling",
+  "aka": ["Incremental modeling", "True lift modeling"],
+  "meaning": "Predicting whose behavior will change because of an ad or offer, so that it is not wasted on people who would buy anyway.",
+  "definition": "Predictive modeling of a treatment's incremental effect on each individual's outcome.",
+  "phrases": [
+    "which customers buy only if I send them a coupon",
+    "stop giving discounts to people who would have bought anyway",
+    "find the voters whose mind a visit would actually change",
+    "half our vouchers go to regulars who pay full price without them, how do i spot them",
+    "obama campaign in 2012 knocked on the doors of people who could still be swayed",
+    "i sort people into sure buyers, never buyers and those a letter would tip over",
+    "who reacts only because of advertising",
+    "doctor wonders which patients the pill truly helps and who would recover by themselves"
+  ],
+  "examples": [
+    {
+      "work": "CausalML",
+      "kind": "software",
+      "year": null,
+      "how": "Python library with many methods for this task."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Introduction, pylift",
+      "url": "https://pylift.readthedocs.io/en/latest/introduction.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Uplift modelling",
+      "url": "https://en.wikipedia.org/wiki/Uplift_modelling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

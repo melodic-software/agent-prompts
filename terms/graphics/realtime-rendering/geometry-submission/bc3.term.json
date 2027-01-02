@@ -1,0 +1,31 @@
+{
+  "term": "BC3",
+  "aka": ["DXT5"],
+  "meaning": "An older PC way to shrink pictures with soft see-through edges: simple two-color blocks for the color, plus an equally large, separate part for smooth transparency.",
+  "definition": "Block compression format of 16 bytes per 4x4 block: BC1-style color plus interpolated alpha.",
+  "phrases": [
+    "older compressed format for textures with a smooth fade to clear",
+    "compressed smoke picture needs soft edges, not just on-off holes",
+    "old PC game stores gloss in the texture's transparency channel",
+    "my sticker needs feathered edges but must still run on very old graphics cards",
+    "dds type that old skyrim hair mods use so the strands fade out softly",
+    "the bigger dds option fades my smoke nicely, but the color is still blocky",
+    "directx 9 texture with soft transparency",
+    "like two stacked slides, one cheap color slide and one for how see-through it is"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Block Compression (Direct3D 10)",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/direct3d10/d3d10-graphics-programming-guide-resources-block-compression",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "S3 Texture Compression",
+      "url": "https://en.wikipedia.org/wiki/S3_Texture_Compression",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

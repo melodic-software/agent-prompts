@@ -1,0 +1,44 @@
+{
+  "term": "P-frame",
+  "aka": ["Predicted frame"],
+  "meaning": "In a compressed video, a picture stored only as its changes from one that came before, so it is useless without that earlier one.",
+  "definition": "Inter-predicted frame referencing previously decoded frames, conventionally earlier ones in display order.",
+  "phrases": [
+    "Picture type that stores only what changed since an earlier one",
+    "Make the file smaller by not saving every picture in full",
+    "Video stays smeared after a glitch until the next full picture",
+    "i deleted one picture and the ones after it broke, because they build on it",
+    "the kind you copy over and over for the melting bloom in datamoshing",
+    "this picture only holds what is different from the last, alone it is gray mush",
+    "picture storing only changes from earlier",
+    "a diary page that only says same as yesterday, but with rain"
+  ],
+  "examples": [
+    {
+      "work": "MPEG-1",
+      "kind": "standard",
+      "year": 1993,
+      "how": "Early disc video format built on complete and predicted pictures."
+    }
+  ],
+  "sources": [
+    {
+      "title": "x265 command line options",
+      "url": "https://x265.readthedocs.io/en/master/cli.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FFmpeg Codecs Documentation",
+      "url": "https://ffmpeg.org/ffmpeg-codecs.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Video compression picture types",
+      "url": "https://en.wikipedia.org/wiki/Video_compression_picture_types",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

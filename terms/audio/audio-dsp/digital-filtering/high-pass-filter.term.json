@@ -1,0 +1,37 @@
+{
+  "term": "High-pass filter",
+  "aka": ["HPF", "low-cut filter"],
+  "meaning": "Deep sounds such as rumble, wind thumps and footsteps through the floor are taken out, while everything above a chosen pitch stays.",
+  "definition": "Filter that passes frequencies above its cutoff frequency and attenuates those below.",
+  "phrases": [
+    "Get rid of deep rumble from traffic in my voice recording",
+    "Thumps when I touch the microphone stand, how do I remove them?",
+    "A switch on my mixer makes voices less boomy, what is it?",
+    "the wind keeps booming in my outdoor interviews",
+    "the switch with a little slope symbol on the back of the shure sm7b",
+    "i turn the knob up, the boom goes away and the voice stays",
+    "remove low rumble keep voice",
+    "a sieve that catches the fat low sounds and lets the thin ones through"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Live Audio Effect Reference (Ableton Reference Manual)",
+      "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Spectral Selection, Audacity Manual",
+      "url": "https://manual.audacityteam.org/man/spectral_selection.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "High-pass filter",
+      "url": "https://en.wikipedia.org/wiki/High-pass_filter",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

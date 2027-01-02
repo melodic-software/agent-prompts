@@ -1,0 +1,31 @@
+{
+  "term": "Message (messaging)",
+  "aka": ["message"],
+  "meaning": "One packet of information that a program hands over for another program to pick up.",
+  "definition": "Unit of data, with headers and a body, sent between programs through a message channel.",
+  "phrases": [
+    "one item sitting in a queue",
+    "the piece of data one service sends another",
+    "what goes into Kafka or RabbitMQ each time",
+    "package with headers and contents between programs",
+    "single notice passed through the middleman",
+    "how big can one queued item be",
+    "data record sent between systems asynchronously",
+    "the thing that gets published and read"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "AsyncAPI Specification",
+      "url": "https://www.asyncapi.com/docs/reference/specification/latest",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Event-driven architecture style - Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/event-driven",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

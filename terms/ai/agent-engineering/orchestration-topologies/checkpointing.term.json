@@ -1,0 +1,50 @@
+{
+  "term": "Checkpointing",
+  "aka": ["Checkpoint and restart"],
+  "meaning": "A long-running job saves its complete progress from time to time, so that after a crash it continues from the last save instead of starting over.",
+  "definition": "Fault-tolerance method that periodically saves state to durable storage for recovery after failure.",
+  "phrases": [
+    "my three-day computation crashed and had to start from zero",
+    "save progress regularly so a crash costs only a few minutes",
+    "training run resumes from the last saved file",
+    "the rented cloud machine can vanish any minute and my calculation must not begin again",
+    "like the bonfires in dark souls, but for a long calculation on a server",
+    "every hour a big file appears, and after the blackout it went on from there",
+    "save long job progress resume",
+    "when knitting i put in a safety thread every twenty rows, programs need that too"
+  ],
+  "examples": [
+    {
+      "work": "Apache Flink",
+      "kind": "software",
+      "year": null,
+      "how": "Periodically saves the state of streaming jobs to recover from failures."
+    },
+    {
+      "work": "CRIU",
+      "kind": "software",
+      "year": null,
+      "how": "Freezes running Linux programs to files and restores them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Spark Structured Streaming Programming Guide",
+      "url": "https://spark.apache.org/docs/3.5.1/structured-streaming-programming-guide.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Asynchronous Checkpointing - Orbax documentation",
+      "url": "https://orbax.readthedocs.io/en/latest/guides/checkpoint/async_checkpointing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Application checkpointing",
+      "url": "https://en.wikipedia.org/wiki/Application_checkpointing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

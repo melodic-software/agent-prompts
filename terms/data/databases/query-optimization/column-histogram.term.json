@@ -1,0 +1,31 @@
+{
+  "term": "Column histogram",
+  "aka": ["histogram"],
+  "meaning": "The system keeps a small summary of how a field's values are spread, in ranges with counts, to guess how many rows match a condition.",
+  "definition": "Optimizer statistic dividing a column's values into buckets to estimate how many rows match a predicate.",
+  "phrases": [
+    "planner thinks every country has equally many customers, but most are in one",
+    "help the system know that few orders are above 10,000",
+    "what the stored bucket boundaries in PostgreSQL's statistics are for",
+    "99 percent of orders are done, yet searching the open ones is planned the same way",
+    "oracle's frequency and height balanced buckets on a skewed field",
+    "little bar chart the database makes about how often each value occurs",
+    "value distribution buckets, skewed data, planner",
+    "census style age groups with head counts, kept by the database for its own guessing"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "SQL Server: Statistics",
+      "url": "https://learn.microsoft.com/en-us/sql/relational-databases/statistics/statistics",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PostgreSQL documentation: Row Estimation Examples",
+      "url": "https://www.postgresql.org/docs/current/row-estimation-examples.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

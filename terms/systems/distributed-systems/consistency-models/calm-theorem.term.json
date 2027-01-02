@@ -1,0 +1,31 @@
+{
+  "term": "CALM theorem",
+  "aka": ["Consistency as logical monotonicity"],
+  "meaning": "A proof of which programs can run on many machines without waiting for each other: exactly those whose conclusions only ever grow and are never taken back by later information.",
+  "definition": "Theorem that programs have consistent, coordination-free distributed implementations if and only if they are monotonic.",
+  "phrases": [
+    "which programs can safely skip coordination between servers",
+    "result that says only-growing answers need no waiting between machines",
+    "how to know if my servers must wait for each other",
+    "i want to remove the waiting between my servers, but only where it is provably safe",
+    "hellerstein from berkeley and the bloom language, something about only ever adding",
+    "professor drew two kinds of programs, those that take answers back and those that never do",
+    "proof no coordination needed growing results",
+    "peaceful sounding rule: nobody has to wait if nobody ever takes anything back"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Keeping CALM: When Distributed Consistency is Easy",
+      "url": "https://arxiv.org/abs/1901.01930",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Fundamental Mechanism of Scaling - Marc's Blog",
+      "url": "https://brooker.co.za/blog/2021/01/22/cloud-scale.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

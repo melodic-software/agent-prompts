@@ -1,0 +1,31 @@
+{
+  "term": "Machine learning",
+  "aka": ["ML"],
+  "meaning": "Showing a computer many examples so that it works out the pattern itself, instead of someone writing every rule.",
+  "definition": "AI field whose methods learn patterns from data instead of following hand-written rules.",
+  "phrases": [
+    "computer figures out the rules from examples by itself",
+    "sort spam mail without writing a rule for each trick",
+    "how can software improve just by seeing more data",
+    "i have thousands of labeled examples and cannot write the rules myself",
+    "how netflix guesses what you will watch from past viewing",
+    "the program gets better at recognizing handwriting the more samples it sees",
+    "computers learning patterns from data",
+    "teaching a computer like a puppy by showing lots of cases"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Procedural Content Generation via Knowledge Transformation (PCG-KT)",
+      "url": "https://arxiv.org/pdf/2305.00644",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

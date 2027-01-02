@@ -1,0 +1,37 @@
+{
+  "term": "Expanding polytope algorithm",
+  "aka": ["EPA"],
+  "meaning": "After finding that two rounded or angular shapes overlap, blowing up a small inner shape face by face until it shows how deep they overlap and which way is out.",
+  "definition": "Algorithm that grows a polytope inside the Minkowski difference to find penetration depth and direction of convex shapes.",
+  "phrases": [
+    "I know two shapes overlap, how do I get the depth and direction",
+    "I want the shortest way to push two overlapping convex shapes apart",
+    "What comes after GJK to work out how deep the overlap is",
+    "my yes or no overlap check works, now i need how far in and which way",
+    "bullet runs this after two hulls already overlap, it inflates a little tetrahedron",
+    "a small pyramid inside gets more and more corners until it touches the nearest edge",
+    "grow inner shape find shortest exit",
+    "like blowing up a paper balloon in a crooked room until it meets the closest wall"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "dyn4j: EPA (Expanding Polytope Algorithm)",
+      "url": "https://dyn4j.org/2010/05/epa-expanding-polytope-algorithm/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MuJoCo documentation: Computation",
+      "url": "https://mujoco.readthedocs.io/en/stable/computation/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Allen Chou: Game Physics: Stability - Warm Starting",
+      "url": "https://allenchou.net/2014/01/game-physics-stability-warm-starting/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

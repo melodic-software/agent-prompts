@@ -1,0 +1,51 @@
+{
+  "term": "Gamebook",
+  "aka": ["Game book"],
+  "meaning": "A printed story where I am the hero, and at the end of each passage I decide what to do and turn to the number it gives.",
+  "definition": "Printed branching narrative navigated through numbered sections, sometimes with dice, combat and inventory.",
+  "phrases": [
+    "books that say turn to page 42 if you open the door",
+    "fantasy paperback with dice fights and several endings",
+    "like Choose Your Own Adventure, I read them as a kid",
+    "my son hates reading unless he can decide what happens to the hero",
+    "the warlock of firetop mountain, with my finger stuck in the last page to cheat",
+    "i'm at paragraph 217, roll for the orc, and now have to leaf back to 34",
+    "paper book, numbered sections, reader decides",
+    "librarian here, a boy wants the novel you don't read from front to back"
+  ],
+  "examples": [
+    {
+      "work": "The Warlock of Firetop Mountain",
+      "kind": "book",
+      "year": 1982,
+      "how": "Readers enter a dungeon and settle fights with dice."
+    },
+    {
+      "work": "The Cave of Time",
+      "kind": "book",
+      "year": 1979,
+      "how": "The first Choose Your Own Adventure book has many endings."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hypertext (IEKO)",
+      "url": "https://www.isko.org/cyclo/hypertext.htm",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Studying Gamebooks: A Framework for Analysis",
+      "url": "https://journalpub.escholarship.org/analoggamestudies/article/65738/galley/50384/download/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Gamebook",
+      "url": "https://en.wikipedia.org/wiki/Gamebook",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

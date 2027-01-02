@@ -1,0 +1,31 @@
+{
+  "term": "Radio group",
+  "aka": ["radio button group"],
+  "meaning": "The whole set of answers that belong to one question, where choosing any of them automatically clears the rest and arrow keys move between them.",
+  "definition": "Container of radio buttons for one question, allowing at most one checked.",
+  "phrases": [
+    "choosing one answer should clear the others of the same question",
+    "two questions on one page share their selection by mistake",
+    "screen reader should say option two of four for these choices",
+    "my survey lets people mark yes and no together for the same question",
+    "google forms question with five answers that only ever keeps one",
+    "i press the down arrow and the dot wanders to the next answer",
+    "one question, several answers, single choice",
+    "a family of circles that has agreed only one of them may wear the dot"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Radio Group Pattern (ARIA Authoring Practices Guide)",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/radio/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Writing guidelines - Pega UX Design System",
+      "url": "https://design.pega.com/design/ux-writing-guidelines",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

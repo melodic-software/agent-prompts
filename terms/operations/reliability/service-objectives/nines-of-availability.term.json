@@ -1,0 +1,31 @@
+{
+  "term": "Nines of availability",
+  "aka": ["nines"],
+  "meaning": "A shorthand for how rarely a service is down: 99.9 percent of the time is 'three', 99.99 percent is 'four', and each extra digit means ten times less downtime.",
+  "definition": "Shorthand for availability as the count of leading nines in the percentage.",
+  "phrases": [
+    "how many hours a year may a 99.9 percent service be down",
+    "difference between 99.9 and 99.99 percent uptime",
+    "hosting contract promises 99.95 percent, is that good",
+    "client wants to know how often we are offline, written as a percentage with many digits",
+    "old telephone network was said to be dead only about five minutes a year",
+    "one host says 99.9 and another 99.999, are those extra digits worth the money",
+    "how many digits after 99 uptime",
+    "boss wants five nineties of uptime, what does he mean"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Nines (engineering)",
+      "url": "https://en.wikipedia.org/wiki/Nines_(engineering)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Being On-Call (Site Reliability Engineering)",
+      "url": "https://sre.google/sre-book/being-on-call/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Camera height",
+  "aka": ["height of framing", "lens height"],
+  "meaning": "How far above the floor the filming device stands, for example at a child's eyes or near the ground, even if it points straight ahead.",
+  "definition": "Vertical position of the camera relative to ground or subject, independent of tilt.",
+  "phrases": [
+    "film from a child's eyes without looking up",
+    "should I shoot at eye level, waist level or near the floor",
+    "Japanese film where everything is seen from near the floor",
+    "my dog video shows only his back, how low do i have to put the tripod",
+    "toy story seems to be filmed from where the toys stand, not from where people stand",
+    "i slid the tripod down to my knees, still pointing straight, and the room looked different",
+    "how high above floor to film",
+    "wheelchair user here, films always show the world from standing people's eyes"
+  ],
+  "examples": [
+    {
+      "work": "Tokyo Story",
+      "kind": "film",
+      "year": 1953,
+      "how": "Family scenes are filmed from low, near people seated on the floor."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Flow Render Turntable",
+      "url": "https://help.autodesk.com/cloudhelp/ENU/AR-Maya/files/am-Arnold_for_Maya_User_Guide/rendering/am-Flow_Render/arnold_for_maya_rendering_am_flow_render_turntable_html.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cinematography – Introduction to Film & TV",
+      "url": "https://open.library.okstate.edu/introfilmtv/?p=160",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "50+ Types of Camera Shots, Angles, and Techniques",
+      "url": "https://www.studiobinder.com/blog/ultimate-guide-to-camera-shots/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

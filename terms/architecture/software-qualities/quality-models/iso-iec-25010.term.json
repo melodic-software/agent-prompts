@@ -1,0 +1,38 @@
+{
+  "term": "ISO/IEC 25010",
+  "aka": ["ISO 25010", "ISO 25010 product quality model"],
+  "meaning": "I need the official checklist of what makes software good: an international list of main properties, such as security and maintainability, each split into parts.",
+  "definition": "International standard defining a software product quality model of quality characteristics and subcharacteristics.",
+  "phrases": [
+    "official list of properties that make a software product good",
+    "standard with nine software characteristics, including safety and flexibility",
+    "which document should we cite when we define software requirements",
+    "customer demands that we rate our program against the recognized quality model",
+    "the successor of iso 9126, which number was that",
+    "our teacher showed a table with reliability, security, maintainability and smaller words below each",
+    "international product quality model, square series",
+    "the health inspector's checklist for restaurants, but worldwide and for software"
+  ],
+  "examples": [
+    {
+      "work": "ISO/IEC 25010:2011",
+      "kind": "standard",
+      "year": 2011,
+      "how": "First edition, with eight product quality characteristics"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ISO/IEC 25010",
+      "url": "https://en.wikipedia.org/wiki/ISO%2FIEC_25010",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ISO/IEC 25010 (ISO 25000 portal)",
+      "url": "https://iso25000.com/index.php/en/iso-25000-standards/iso-25010",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

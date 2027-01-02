@@ -1,0 +1,31 @@
+{
+  "term": "Non-uniform scaling",
+  "aka": ["Stretching", "Anisotropic scaling"],
+  "meaning": "The picture was made wider without becoming taller to match, so circles look like eggs and faces look fat.",
+  "definition": "Scaling by different factors along different axes, which changes proportions.",
+  "phrases": [
+    "people look too wide after I made the photo fit the frame",
+    "old TV show looks squashed and fat on my wide screen",
+    "logo got distorted when I dragged only its side handle",
+    "badge turned oval when i typed a new width but not a new height",
+    "set x to 2 and y to 1 in unity, now my ball is a rugby ball",
+    "photo got pulled sideways and everybody gained ten kilos",
+    "width changed height not picture distorted",
+    "why is grandpa so long and thin here, he does not look like that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Scaling (geometry)",
+      "url": "https://en.wikipedia.org/wiki/Scaling_(geometry)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Scratchapixel: Transforming Normals",
+      "url": "https://www.scratchapixel.com/lessons/mathematics-physics-for-computer-graphics/geometry/transforming-normals.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

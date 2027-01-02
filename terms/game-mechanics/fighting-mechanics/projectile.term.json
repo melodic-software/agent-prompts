@@ -1,0 +1,37 @@
+{
+  "term": "Projectile",
+  "aka": ["fireball"],
+  "meaning": "Something thrown or shot that flies across the screen and hurts what it touches.",
+  "definition": "Attack object that travels on its own from attacker to target and can be avoided or blocked.",
+  "phrases": [
+    "a ball of energy flying across the screen",
+    "things my character throws that travel",
+    "shots you can see coming and dodge",
+    "he keeps tossing stuff from far away",
+    "bullets that actually fly instead of hitting instantly",
+    "ranged attack object in a 2D fighter",
+    "how do I spawn a thing that moves and hits",
+    "missile orb thing beginner word"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "glossary.infil.net",
+      "url": "https://glossary.infil.net/json/glossary.json",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Predictive Aim Mathematics for AI Targeting (Game Developer)",
+      "url": "https://www.gamedeveloper.com/programming/predictive-aim-mathematics-for-ai-targeting",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Best Character Archetypes In Fighting Games",
+      "url": "https://gamerant.com/iconic-character-archetypes-fighting-games/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

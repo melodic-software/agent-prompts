@@ -1,0 +1,37 @@
+{
+  "term": "Fixed timestep",
+  "aka": ["Fixed time step", "fixed tick", "Fixed-step execution"],
+  "meaning": "The game's world always moves forward in equally long slices of time, for example sixty per second, no matter how fast pictures are drawn.",
+  "definition": "Simulation stepping in which every update advances equal time, independent of frame rate.",
+  "phrases": [
+    "jump height changes when the frame rate drops",
+    "want physics to behave the same on every computer",
+    "Minecraft always counts 20 ticks a second, what is that called",
+    "my stacked boxes explode on slow computers, calculate them sixty times a second no matter what",
+    "unity's second update function that runs 50 times a second for physics",
+    "i count the calculations and it is always the same number per second, even with lag",
+    "constant simulation steps per second",
+    "a metronome that keeps its beat however slowly the pages are turned, for a game world"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Character Controllers (NVIDIA PhysX documentation)",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.1.0/docs/CharacterControllers.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game Loop - Game Programming Patterns",
+      "url": "https://gameprogrammingpatterns.com/game-loop.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Peeking into VALORANT's Netcode, Riot Games Technology",
+      "url": "https://technology.riotgames.com/news/peeking-valorants-netcode",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

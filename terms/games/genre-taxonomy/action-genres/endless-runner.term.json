@@ -1,0 +1,51 @@
+{
+  "term": "Endless runner",
+  "aka": ["infinite runner"],
+  "meaning": "The hero rushes forward alone along a path that never stops, and I only jump, duck or dodge until I crash, then try to get farther.",
+  "definition": "Auto-runner with an endless, usually procedurally generated course, played for distance or high score.",
+  "phrases": [
+    "phone game where you flee down a track and swipe to dodge",
+    "game with no finish line, you just see how far you get",
+    "like Temple Run or Subway Surfers",
+    "just trying to beat my own distance while sitting on the toilet",
+    "the little dinosaur in chrome when the internet is down",
+    "swipe up over the barrier, swipe down under the beam, faster and faster until i crash",
+    "run forever, dodge obstacles, distance record",
+    "hamster wheel with hurdles, it is only over when i trip"
+  ],
+  "examples": [
+    {
+      "work": "Subway Surfers",
+      "kind": "game",
+      "year": 2012,
+      "how": "A youth flees along train tracks and switches between lanes."
+    },
+    {
+      "work": "Temple Run",
+      "kind": "game",
+      "year": 2011,
+      "how": "An explorer flees from a temple along paths that never end."
+    },
+    {
+      "work": "Canabalt",
+      "kind": "game",
+      "year": 2009,
+      "how": "A man runs across rooftops, and the player only jumps."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Endless runner",
+      "url": "https://en.wikipedia.org/wiki/Endless_runner",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Path to Monochroma: Platformer Design Elements",
+      "url": "https://www.gamedeveloper.com/design/the-path-to-monochroma-platformer-design-elements",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

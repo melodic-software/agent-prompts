@@ -1,0 +1,31 @@
+{
+  "term": "Peeking",
+  "aka": ["optional stopping", "peeking problem"],
+  "meaning": "Someone checks a running comparison of two versions every day and declares a winner the first moment the numbers look convincing, so many of the wins are just luck.",
+  "definition": "Checking a running experiment repeatedly and stopping at significance under fixed-horizon statistics, inflating false positives.",
+  "phrases": [
+    "our test looked like a winner on day three, then the gain vanished",
+    "can I check test results every day and end it when they look good",
+    "dashboard said 95% sure on Tuesday and not sure on Friday",
+    "my manager refreshes the test page hourly and calls it once it's green",
+    "like calling an election winner after the first few villages are counted",
+    "i open the results every morning, today it says winner, so i end it",
+    "looking too early, ending too soon",
+    "kid shouts i won the moment he's ahead, although the game isn't over"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "How Not To Run an A/B Test",
+      "url": "https://www.evanmiller.org/how-not-to-run-an-ab-test.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A/B Testing for Startups: A Practical How-To Guide | The Real Startup Book",
+      "url": "https://kromatic.com/real-startup-book/5-out-of-the-box/ab-testing/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

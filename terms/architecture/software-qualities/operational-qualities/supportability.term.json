@@ -1,0 +1,31 @@
+{
+  "term": "Supportability",
+  "aka": [],
+  "meaning": "After release, how easily the help desk and technicians can answer users, work out what went wrong at a customer's site, and keep the product going.",
+  "definition": "Ease with which support staff can install, configure, monitor, diagnose and fix a released product.",
+  "phrases": [
+    "help desk cannot tell what went wrong on the customer's computer",
+    "what should we build in so that helping customers later is cheap",
+    "every customer call ends up with the developers",
+    "we spend days on each ticket because the product gives us nothing to go on",
+    "the apple store plugs in my iphone and sees what is broken, we need that",
+    "customer is on the phone and i have no file that shows me their error",
+    "easy troubleshooting after launch for service staff",
+    "i plug into a car and read the faults, does your program have such a plug"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Serviceability (computer)",
+      "url": "https://en.wikipedia.org/wiki/Serviceability_(computer)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to Write a PRD: 9 Steps to Effective Requirements",
+      "url": "https://www.jamasoftware.com/requirements-management-guide/writing-requirements/how-to-write-an-effective-product-requirements-document/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

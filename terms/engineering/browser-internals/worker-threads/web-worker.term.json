@@ -1,0 +1,31 @@
+{
+  "term": "Web worker",
+  "aka": ["Worker"],
+  "meaning": "Run heavy calculations of a web page off to the side in a background script, so buttons, typing and scrolling stay smooth.",
+  "definition": "Script running in a background thread, without DOM access, communicating by message passing.",
+  "phrases": [
+    "page freezes while my script crunches a large file",
+    "run JavaScript in the background without blocking the page",
+    "image editor in the browser should stay responsive while filtering",
+    "calculating prime numbers locks up all the buttons on my page",
+    "squoosh shrinks pictures in the browser and its slider still moves, how",
+    "i press start and the spinner stands still until the sum is finished",
+    "second javascript thread heavy calculation",
+    "cashier sends somebody to the cellar instead of leaving the till, for my web page"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Web worker",
+      "url": "https://en.wikipedia.org/wiki/Web_worker",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Web Workers API",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

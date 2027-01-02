@@ -1,0 +1,25 @@
+{
+  "term": "Wall layer",
+  "aka": [],
+  "meaning": "The sheet of a stacked level map that holds only the upright barriers of rooms, kept apart from floor, furniture and roofs so they can be edited alone.",
+  "definition": "Tile layer holding a map's walls, drawn above the ground and often supplying collision.",
+  "phrases": [
+    "keep room partitions separate from the floor in my level editor",
+    "paint the sides of a dungeon without touching the floor",
+    "hide only the upright partitions of a house to look inside",
+    "when i fix the floor of my dungeon i accidentally erase the sides of the rooms",
+    "the sims has a switch that lowers every wall but leaves floor and sofa",
+    "one sheet holds just the gray sides of the rooms, nothing else",
+    "only walls sheet dungeon map",
+    "my plan shows nothing but masonry, flooring and furniture are on other plans"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Tilemaps (2D)",
+      "url": "https://docs.allout.game/using-the-editor/tilemap",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

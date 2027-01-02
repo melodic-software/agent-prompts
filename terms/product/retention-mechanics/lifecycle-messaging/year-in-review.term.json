@@ -1,0 +1,38 @@
+{
+  "term": "Year in review",
+  "aka": ["annual recap", "year-end recap"],
+  "meaning": "In December an app shows you a colorful personal summary of your past twelve months, such as your most played songs, ready to share with friends.",
+  "definition": "Annual personalized recap of a user's activity, usually presented as shareable cards.",
+  "phrases": [
+    "everyone posts their most played songs in December",
+    "show users their past twelve months in fun, shareable cards",
+    "my running app shows all my kilometers from January to December",
+    "want our users to show off their numbers to friends around new year",
+    "spotify thing where i see my top artist and how many minutes i listened",
+    "swipe through bright slides: you read 31 books, your best month was july",
+    "december personal stats slideshow",
+    "the family christmas letter, but my apps write it about me"
+  ],
+  "examples": [
+    {
+      "work": "Spotify Wrapped",
+      "kind": "event",
+      "year": 2016,
+      "how": "Shows listeners their most played songs and artists in December."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Spotify Wrapped",
+      "url": "https://en.wikipedia.org/wiki/Spotify_Wrapped",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to Get User Listening Data for a Wrapped Feature: Spotify, Apple Music, Last.fm, and ListenBrainz Compared",
+      "url": "https://trophy.so/blog/wrapped-feature-listening-data-apis",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

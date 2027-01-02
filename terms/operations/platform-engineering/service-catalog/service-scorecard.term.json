@@ -1,0 +1,31 @@
+{
+  "term": "Service scorecard",
+  "aka": ["Scorecard"],
+  "meaning": "Each team sees a graded list for its own program, filled in automatically: has backups, has an on-call contact, lacks documentation, so currently silver instead of gold.",
+  "definition": "Automated rating of a service against engineering standards, showing its level and gaps.",
+  "phrases": [
+    "see at a glance which of our programs miss backups or documentation",
+    "page at work gives my program bronze, what do I need for gold",
+    "compare how well all teams follow our quality rules",
+    "groups should fix missing docs without nagging, some kind of grade might help",
+    "like the energy label from a to g on fridges, but for our own apps",
+    "my app has seven green ticks, two red crosses and a shiny badge",
+    "automatic app quality grades per group",
+    "i'm a teacher, can an app get a school report with marks for safety and paperwork"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Datadog: Scorecards",
+      "url": "https://docs.datadoghq.com/service_catalog/scorecards/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Developer Platforms: Core Components And 7 Solutions To Know In 2026 | Octopus",
+      "url": "https://octopus.com/devops/developer-experience/developer-platforms/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

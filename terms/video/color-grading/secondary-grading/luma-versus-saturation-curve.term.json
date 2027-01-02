@@ -1,0 +1,37 @@
+{
+  "term": "Luma versus saturation curve",
+  "aka": ["lum vs sat"],
+  "meaning": "A graph for making colors paler or stronger depending on brightness, for example removing tint only from the darkest or brightest parts.",
+  "definition": "Grading curve that adjusts saturation according to input luminance.",
+  "phrases": [
+    "remove the blue tint from only the darkest parts",
+    "bright areas look too colorful, fade color there only",
+    "night street video has colored speckles in its dark corners",
+    "black suit has an ugly purple shimmer, drain color wherever it is nearly black",
+    "on real film the brightest lamps lose their color, can a bendy line do that",
+    "i pull the left end of the line down and the dark corners turn gray",
+    "less color in darkest areas line",
+    "my aquarium film has rainbow crumbs in the deep dark water, make only the dark colorless"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Color Grading | Post Processing | 2.2.2",
+      "url": "https://docs.unity3d.com/Packages/com.unity.postprocessing@2.2/manual/Color-Grading.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using Color Correction effects in After Effects | After Effects",
+      "url": "https://helpx.adobe.com/after-effects/desktop/adjust-colors/work-with-color-correction-effects/color-correction-effects.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Boris FX Post-Production Blog",
+      "url": "https://borisfx.com/blog/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

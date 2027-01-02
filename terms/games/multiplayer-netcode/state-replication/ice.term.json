@@ -1,0 +1,44 @@
+{
+  "term": "ICE",
+  "aka": ["Interactive Connectivity Establishment"],
+  "meaning": "Before a video call starts, both devices collect every address they might be reached at, test the combinations, and use the best one that works.",
+  "definition": "NAT traversal protocol that gathers candidate addresses, checks connectivity between peers and selects a working pair.",
+  "phrases": [
+    "two people behind home routers cannot connect to each other directly",
+    "automatically try every possible path between two callers and pick one",
+    "browser video call stays stuck on checking connection candidates",
+    "my video chat app must figure out by itself whether wifi, public or forwarded address works",
+    "discord voice sits there checking routes before it turns green",
+    "log prints lines with host, srflx and relay before my call starts",
+    "webrtc candidate pairs connectivity checks",
+    "try front door, back door and window until one opens, for video calls"
+  ],
+  "examples": [
+    {
+      "work": "RFC 8445",
+      "kind": "standard",
+      "year": 2018,
+      "how": "Defines the gathering, testing and choice of candidate addresses."
+    },
+    {
+      "work": "WebRTC",
+      "kind": "software",
+      "year": null,
+      "how": "Browsers use it to connect calls between two peers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 8445: Interactive Connectivity Establishment (ICE)",
+      "url": "https://www.rfc-editor.org/rfc/rfc8445.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Interactive Connectivity Establishment",
+      "url": "https://en.wikipedia.org/wiki/Interactive_Connectivity_Establishment",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

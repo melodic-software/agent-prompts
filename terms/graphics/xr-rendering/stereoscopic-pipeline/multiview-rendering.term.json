@@ -1,0 +1,31 @@
+{
+  "term": "Multiview rendering",
+  "aka": ["multi-view rendering", "single-pass multiview"],
+  "meaning": "The program sends the scene to the graphics chip once, and the chip itself draws it into several pictures, such as left and right eye, from slightly different positions.",
+  "definition": "GPU feature that broadcasts one set of draw calls to multiple views in texture array layers.",
+  "phrases": [
+    "draw both eyes without sending every object twice",
+    "processor too slow because each eye repeats all draw commands",
+    "mobile headset app needs one set of commands for two views",
+    "draw calls double as soon as i switch my android game to goggles",
+    "quest option in unity next to multi pass that cuts the processor load",
+    "i send the list once and the chip fills two picture pages by itself",
+    "one submission, several camera angles, gpu",
+    "one order to the kitchen and the cook makes two plates, slightly turned"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "OVR_multiview extension specification",
+      "url": "https://registry.khronos.org/OpenGL/extensions/OVR/OVR_multiview.txt",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Multiview Rendering",
+      "url": "https://doc.qt.io/QT-6/qt3dxr-multiview.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

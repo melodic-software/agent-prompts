@@ -1,0 +1,44 @@
+{
+  "term": "TTPs",
+  "aka": ["Tactics, techniques, and procedures"],
+  "meaning": "The typical way a certain hacker group works: what it is after at each step, how it does that, and the exact routine it follows, almost like a signature style.",
+  "definition": "Adversary behavior described at three levels of detail: goals, methods and specific implementations.",
+  "phrases": [
+    "describe how a hacker group usually works, not just its addresses",
+    "recognize the same attackers by their habits even with new tools",
+    "report says both break-ins show the same working style from goal to routine",
+    "hackers change servers daily, how do i describe what stays the same about them",
+    "like the wet bandits in home alone, who always leave the water running, but for hackers",
+    "report explains how the gang works: fake invoice, then this tool, then stealing at night",
+    "hacker group's habits and methods",
+    "three letters, cops would say modus operandi, what do computer cops say"
+  ],
+  "examples": [
+    {
+      "work": "MITRE ATT&CK",
+      "kind": "website",
+      "year": null,
+      "how": "Catalogs tactics, techniques and examples of procedures from real attacks."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tactics, techniques, and procedures (NIST glossary)",
+      "url": "https://csrc.nist.gov/glossary/term/tactics_techniques_and_procedures",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Indicator of compromise",
+      "url": "https://en.wikipedia.org/wiki/Indicator_of_compromise",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Awesome Detection Engineering",
+      "url": "https://github.com/infosecB/awesome-detection-engineering",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

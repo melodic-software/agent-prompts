@@ -1,0 +1,31 @@
+{
+  "term": "Block layer",
+  "aka": ["Block I/O layer"],
+  "meaning": "The part of the system's core between file handling and the drives: it collects read and write requests, joins neighboring ones and passes them on in a good order.",
+  "definition": "Kernel layer that queues, merges and schedules block device I/O requests and dispatches them to device drivers.",
+  "phrases": [
+    "what sits between the file system and the disk driver",
+    "have small neighboring disk requests joined before they reach the drive",
+    "where in the system are disk requests sorted and queued",
+    "want to know how linux merges and orders disk work before my ssd sees it",
+    "iostat shows rrqm, merged requests per second, who does that merging",
+    "i can change something in /sys/block/sda/queue/scheduler, what part of linux is that",
+    "kernel disk request queue merging",
+    "mail room between offices and trucks that bundles parcels for the same street, for drives"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Multi-queue block IO queueing mechanism",
+      "url": "https://www.kernel.org/doc/html/latest/block/blk-mq.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Block layer introduction part 1: the bio layer",
+      "url": "https://lwn.net/Articles/736534/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

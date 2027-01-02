@@ -1,0 +1,31 @@
+{
+  "term": "Image preload",
+  "aka": ["Image preloading"],
+  "meaning": "A line at the top of the page tells the browser to fetch the big picture right away, before it would find it by itself.",
+  "definition": "Preload of an important image so its fetch starts before styles, scripts or markup reveal it.",
+  "phrases": [
+    "big top picture appears late because it is hidden in the styles",
+    "make the browser fetch my header photo before everything else",
+    "next slideshow photo should already be there when I click",
+    "a script builds my gallery, so the browser learns of the first photo too late",
+    "old rollover buttons flickered unless you had fetched the second picture beforehand",
+    "i put a line with the photo's address in the head and it shows up sooner",
+    "announce top picture early, head link",
+    "call the taxi before you put on your shoes, for my big photo"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Optimize resource loading with the Fetch Priority API - web.dev",
+      "url": "https://web.dev/articles/fetch-priority",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "rel=\"preload\" - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/rel/preload",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

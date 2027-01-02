@@ -1,0 +1,31 @@
+{
+  "term": "Time to first token",
+  "aka": ["TTFT"],
+  "meaning": "How long you stare at an empty reply after sending a message, until the AI shows its very first bit of text.",
+  "definition": "Latency from sending a request until the first output token arrives, including queuing and prefill.",
+  "phrases": [
+    "chatbot shows nothing for several seconds before it starts typing",
+    "reduce the pause between sending a prompt and seeing any text",
+    "long documents make the assistant hesitate before it begins answering",
+    "customers think our chat is broken because the bubble stays blank for four seconds",
+    "like siri's silence between my question and the beginning of her reply",
+    "three dots blink, blink, blink, and finally one word",
+    "delay until response begins",
+    "how long the comedian waits before he opens his mouth, how fast he talks after is another matter"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Metrics, NVIDIA NIM LLM benchmarking",
+      "url": "https://docs.nvidia.com/nim/benchmarking/llm/latest/metrics.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LLM inference performance engineering: best practices, Databricks",
+      "url": "https://www.databricks.com/blog/llm-inference-performance-engineering-best-practices",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

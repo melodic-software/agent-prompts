@@ -1,0 +1,31 @@
+{
+  "term": "Soft shadow",
+  "aka": [],
+  "meaning": "The dark shape that an object casts has a blurry rim instead of a sharp cut, and it gets blurrier the farther it falls from the object.",
+  "definition": "Shadow with a penumbra, as cast by a light source of finite size.",
+  "phrases": [
+    "shade under the tree has blurry edges, like in real life",
+    "shadows in my game look cut out with scissors",
+    "edge gets blurrier the farther it is from the object",
+    "my lamp scene looks harsh, the dark outline on the table should melt away",
+    "gta v menu with sharp, softer, softest for the dark shapes under cars",
+    "where the pole touches the ground its shade is crisp, further out it gets fuzzy",
+    "blurry shadow edge large light",
+    "photographer puts a big umbrella on the flash to get this gentle edge, same in 3d"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Virtual Shadow Maps in Unreal Engine",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/virtual-shadow-maps-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Percentage-Closer Soft Shadows - NVIDIA",
+      "url": "https://developer.download.nvidia.com/shaderlibrary/docs/shadow_PCSS.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

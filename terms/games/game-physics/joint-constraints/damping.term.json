@@ -1,0 +1,37 @@
+{
+  "term": "Damping",
+  "aka": [],
+  "meaning": "The gradual loss of motion that makes a swinging or bouncing thing calm down, so that each swing is smaller than the last until it rests.",
+  "definition": "Dissipation of energy from a motion, so that oscillations shrink and movement dies away.",
+  "phrases": [
+    "My spring keeps bouncing forever and never settles",
+    "I want a swinging lamp to calm down after a few swings",
+    "Why does a car wobble on after a bump when its suspension is worn",
+    "my rope bridge sways for minutes after one step, it should quiet down",
+    "the clicking steel balls on my desk get weaker and stop, what do you call that",
+    "it goes to and fro, a bit less every time, until it hangs still",
+    "wobble dies out over time",
+    "piano tuner here, felt makes strings go quiet, is there the same for wobbling objects"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Vue transitions | Configure Motion animations | Motion for Vue",
+      "url": "https://motion.dev/docs/vue-transitions",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "XR Grab Interactable - Unity XR Interaction Toolkit",
+      "url": "https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@3.0/manual/xr-grab-interactable.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Damping",
+      "url": "https://en.wikipedia.org/wiki/Damping",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Z-index",
+  "aka": [],
+  "meaning": "A number given to each overlapping item on a page or screen that decides which one lies on top; the higher number covers the lower.",
+  "definition": "Numeric property setting stacking order; elements with higher values are drawn over lower ones.",
+  "phrases": [
+    "menu opens behind the picture on my web page",
+    "set a number so that this box lies on top",
+    "popup is hidden under another element however I arrange them",
+    "cookie banner sits under my header and nobody can click it",
+    "css setting that people put to 9999 when a box will not come forward",
+    "tooltip gets covered by the card next to it, i want it in front",
+    "stacking number for web elements",
+    "papers on my desk, each has a number that says how high it lies in the pile"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Elevation",
+      "url": "https://atlassian.design/foundations/elevation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "z-index - MDN Web Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/z-index",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Z-order",
+      "url": "https://en.wikipedia.org/wiki/Z-order",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

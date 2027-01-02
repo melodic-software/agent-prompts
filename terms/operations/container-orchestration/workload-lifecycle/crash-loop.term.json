@@ -1,0 +1,31 @@
+{
+  "term": "Crash loop",
+  "aka": ["container crash loop", "crash looping"],
+  "meaning": "An app starts, fails within moments, gets started again automatically and fails again, over and over, without ever staying up.",
+  "definition": "Failure pattern in which a container repeatedly starts, exits and is restarted.",
+  "phrases": [
+    "my app keeps dying right after every automatic restart",
+    "program restarts endlessly after I changed a setting, never stays up",
+    "restart counter of our app keeps climbing and the site is down",
+    "site down since the deploy, container exits with code 1 and comes back every few seconds",
+    "docker with restart always brings back my broken container and it dies again each time",
+    "i see the welcome line of my program in the log fifty times in a row",
+    "exits on startup, restarts, exits",
+    "toddler stands up, falls over, stands up, falls over, all afternoon"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Pod Lifecycle (Kubernetes documentation)",
+      "url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Addressing Cascading Failures (Google SRE Book)",
+      "url": "https://sre.google/sre-book/addressing-cascading-failures/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

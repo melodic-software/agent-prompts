@@ -1,0 +1,38 @@
+{
+  "term": "Anonymization",
+  "aka": ["Data anonymization"],
+  "meaning": "Changing records about people so thoroughly that nobody, not even the company holding them, can ever work out again whom each one describes.",
+  "definition": "Irreversible processing of personal data so individuals are no longer identifiable by reasonably likely means.",
+  "phrases": [
+    "published patient records but someone still recognized a person in them",
+    "make customer records permanently untraceable to anyone before sharing them",
+    "researchers want our survey answers without anyone being recognizable",
+    "keep visitor figures forever without any link to the people behind them",
+    "netflix once gave out film ratings without names, yet viewers were recognized",
+    "i took out the names, is that enough so no one ever finds me",
+    "records untraceable to any person forever",
+    "nurse telling a case so not even her own ward knows who it was"
+  ],
+  "examples": [
+    {
+      "work": "General Data Protection Regulation",
+      "kind": "standard",
+      "year": 2016,
+      "how": "Leaves truly anonymous information outside its rules."
+    }
+  ],
+  "sources": [
+    {
+      "title": "De-Identification of Personal Information",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ir/2015/NIST.IR.8053.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data anonymization",
+      "url": "https://en.wikipedia.org/wiki/Data_anonymization",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

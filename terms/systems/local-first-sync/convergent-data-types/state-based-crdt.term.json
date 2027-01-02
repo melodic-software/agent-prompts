@@ -1,0 +1,37 @@
+{
+  "term": "State-based CRDT",
+  "aka": ["CvRDT", "Convergent replicated data type"],
+  "meaning": "Devices swap their entire current copies, and a combining rule gives the same result even if copies arrive late, twice or in any order.",
+  "definition": "CRDT whose replicas exchange full state, combined by a merge function.",
+  "phrases": [
+    "send the whole copy and combine it, even if it arrives twice",
+    "combine full copies over an unreliable network in any order",
+    "shared counter where each device keeps its own tally and compares",
+    "messages get lost or repeated, so each machine should just pass its complete version along",
+    "riak database servers swap whole values and always settle on the same one",
+    "both tablets hand over everything they have and afterwards show the same list",
+    "exchange whole copies, combine, same result",
+    "two birdwatchers swap full notebooks, keep the higher number per bird, and always agree"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Delta State Replicated Data Types",
+      "url": "https://arxiv.org/pdf/1603.01529",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Conflict-free replicated data type",
+      "url": "https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

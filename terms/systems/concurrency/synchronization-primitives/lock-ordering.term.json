@@ -1,0 +1,37 @@
+{
+  "term": "Lock ordering",
+  "aka": ["Consistent lock ordering"],
+  "meaning": "Everyone who needs several keys at once always picks them up in the same agreed sequence, so nobody ends up holding one while waiting in a circle for another.",
+  "definition": "Deadlock prevention rule that all threads acquire multiple locks in one global order, precluding circular wait.",
+  "phrases": [
+    "always take two locks in the same sequence to avoid freezing",
+    "money transfer between two accounts hangs when both directions run at once",
+    "program freezes because threads grabbed two mutexes the opposite way round",
+    "function a takes x then y, function b takes y then x, and sometimes it hangs",
+    "linux kernel log says possible circular locking dependency detected",
+    "i sort the two accounts by number before i grab their mutexes",
+    "number your mutexes, lowest first",
+    "all guests must pick up the lower numbered chopstick first, then nobody starves"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Process Addresses (Linux kernel documentation)",
+      "url": "https://docs.kernel.org/mm/process_addrs.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Checker Framework Manual",
+      "url": "https://checkerframework.org/manual/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PEP 703 - Making the Global Interpreter Lock Optional in CPython",
+      "url": "https://peps.python.org/pep-0703/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

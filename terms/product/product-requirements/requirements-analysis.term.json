@@ -1,0 +1,37 @@
+{
+  "term": "Requirements analysis",
+  "aka": [],
+  "meaning": "Finding out and agreeing what a new system really has to do before people start to build it.",
+  "definition": "Process of examining and reconciling stakeholder needs into clear, consistent, agreed system requirements.",
+  "phrases": [
+    "find out what the customer really needs before we build",
+    "everyone wants something different from the new system",
+    "turn vague wishes into a clear list for developers",
+    "the clients contradict each other and we must sort out what to build",
+    "the tree swing cartoon where the customer wanted something else entirely",
+    "people hold workshops, ask users questions and write down agreed needs",
+    "gather and reconcile stakeholder needs",
+    "like an architect asking the family about the house before drawing"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Analysis, Design and Development of a Serious Game to Enhance Motivation for Strength and Endurance Workouts",
+      "url": "https://repositum.tuwien.at/bitstream/20.500.12708/202228/1/Senn%20Nicholas%20-%202024%20-%20Analysis%20Design%20and%20Development%20of%20a%20Serious%20Game%20to...pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Machine Learning Testing: Survey, Landscapes and Horizons",
+      "url": "https://arxiv.org/pdf/1906.10742",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Bimanual manipulation",
+  "aka": ["two-handed manipulation", "two-handed interaction"],
+  "meaning": "Using both hands on one virtual thing: pulling to stretch it, turning it between my palms, or steadying a long tool with the second hand.",
+  "definition": "Interaction using both hands on one virtual object, symmetrically or with one hand stabilizing.",
+  "phrases": [
+    "stretch and turn a virtual model by grabbing both sides",
+    "let players hold a rifle properly with left and right",
+    "pull a floating picture bigger using two controllers",
+    "resizing a virtual box with one controller is fiddly, i want to pull both corners",
+    "in tilt brush i squeeze left and right and shrink the whole painting",
+    "i hold the bow with my left and draw the string with my right",
+    "two hands, one virtual object",
+    "carpenter wants to guide a virtual plank as at the saw, left and right together"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Object manipulator",
+      "url": "https://learn.microsoft.com/en-us/windows/mixed-reality/mrtk-unity/mrtk2/features/ux-building-blocks/object-manipulator",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "XR Grab Interactable - Unity XR Interaction Toolkit",
+      "url": "https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@3.0/manual/xr-grab-interactable.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

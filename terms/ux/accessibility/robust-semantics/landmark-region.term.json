@@ -1,0 +1,31 @@
+{
+  "term": "Landmark region",
+  "aka": ["Landmark", "ARIA landmark"],
+  "meaning": "Marking the big areas of a page, such as top bar, menu, core content and bottom, so that blind visitors can list them and jump straight to one.",
+  "definition": "Perceivable page section with an identified purpose, which assistive technology users can list and jump to.",
+  "phrases": [
+    "let blind visitors jump straight to the big areas of a page",
+    "mark header, menu and footer so reading software knows them",
+    "page has no signposts when I listen to it",
+    "blind customers say our pages are one long soup with no parts to hop to",
+    "the voiceover rotor lists the big parts of some sites, but not of ours",
+    "the voice says banner, then main, then something about the end of the page",
+    "header nav main footer tags",
+    "like supermarket signs for dairy and bread, but for people who listen to a site"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Landmark regions",
+      "url": "https://www.w3.org/WAI/ARIA/apg/practices/landmark-regions/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ARIA: region role",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Roles/region_role",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

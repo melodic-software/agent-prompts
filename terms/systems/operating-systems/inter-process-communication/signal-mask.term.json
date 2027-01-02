@@ -1,0 +1,31 @@
+{
+  "term": "Signal mask",
+  "aka": ["Blocked signal mask"],
+  "meaning": "A program's list of notices from the system that it does not want to receive right now; they are held back and arrive once the list is changed.",
+  "definition": "Set of signals a thread currently blocks, which stay pending until unblocked.",
+  "phrases": [
+    "hold back stop requests while my program updates an important file",
+    "program must not be interrupted in the middle of a delicate step",
+    "one thread should receive all notices, the others none",
+    "ctrl+c must not hit exactly while i swap the two files, afterwards it may",
+    "example in stevens' unix book: quit key pressed during the sleep acts only afterwards",
+    "sigblk in my program's status file shows a long hex number",
+    "postpone certain notices for now",
+    "do not disturb sign on a program, the desk keeps its messages until later"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "signal(7), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man7/signal.7.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "posix_spawn - The Open Group Base Specifications",
+      "url": "https://pubs.opengroup.org/onlinepubs/9799919799/functions/posix_spawn.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

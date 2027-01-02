@@ -1,0 +1,31 @@
+{
+  "term": "Error prevention",
+  "aka": [],
+  "meaning": "The design stops people from going wrong in the first place, for example by graying out impossible choices or warning them before something cannot be reversed.",
+  "definition": "Nielsen's usability heuristic: eliminate error-prone conditions or request confirmation before users commit.",
+  "phrases": [
+    "make it impossible to pick a return date before the departure date",
+    "stop users from going wrong instead of showing them a warning afterward",
+    "mail program noticed I forgot the attachment before sending, what principle is that",
+    "customers keep ordering 100 instead of 10, catch it before it goes through",
+    "windows warns me before it really formats a drive",
+    "the send button stays grey until i have filled in everything",
+    "avoid slips before they happen",
+    "like a railing on the stairs, but for people filling in forms"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Usability",
+      "url": "https://en.wikipedia.org/wiki/Usability",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "10 Usability Heuristics for User Interface Design - Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/ten-usability-heuristics/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

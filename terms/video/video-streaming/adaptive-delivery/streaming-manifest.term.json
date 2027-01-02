@@ -1,0 +1,37 @@
+{
+  "term": "Streaming manifest",
+  "aka": ["Manifest", "Playlist"],
+  "meaning": "A small text file that a player loads first. It lists where all the short pieces of the video are and which quality versions exist.",
+  "definition": "Text index listing a stream’s renditions, languages and media segment addresses.",
+  "phrases": [
+    "found an m3u8 file instead of the actual video",
+    "tell the player which quality versions and pieces of a video exist",
+    "small text file that loads first when a web video starts",
+    "my downloader asks for the address of the index file behind a web video",
+    "the .mpd or .m3u8 link you hunt for in chrome's network tab",
+    "i opened the link in notepad and it was only a list of other links",
+    "index file listing video chunks, qualities",
+    "the table of contents the player reads before it fetches any pages"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 8216: HTTP Live Streaming",
+      "url": "https://www.rfc-editor.org/rfc/rfc8216",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is AWS Elemental MediaTailor?",
+      "url": "https://docs.aws.amazon.com/mediatailor/latest/ug/what-is.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTTP Live Streaming",
+      "url": "https://en.wikipedia.org/wiki/HTTP_Live_Streaming",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

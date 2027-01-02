@@ -1,0 +1,38 @@
+{
+  "term": "E-graph",
+  "aka": ["Equality graph"],
+  "meaning": "A compact structure that stores very many versions of a formula at once by grouping all pieces known to mean the same and sharing them.",
+  "definition": "Data structure compactly representing equivalent expressions as equivalence classes of shared nodes.",
+  "phrases": [
+    "store thousands of equal versions of a formula without copying them",
+    "data structure that groups expressions known to have the same value",
+    "remember that x*2 and x+x are the same inside bigger formulas",
+    "i want to keep all rewritten forms of an expression without running out of memory",
+    "the egg library in rust is built around it",
+    "dotted boxes, and in each box are formulas that all come out the same",
+    "memory-saving store of equivalent expressions",
+    "a thesaurus for formulas, all the words for one thing in one drawer"
+  ],
+  "examples": [
+    {
+      "work": "Cranelift",
+      "kind": "software",
+      "year": null,
+      "how": "This code generator uses an acyclic form in its optimizer."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Equality saturation: egg",
+      "url": "https://egraphs-good.github.io/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "E-graph",
+      "url": "https://en.wikipedia.org/wiki/E-graph",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

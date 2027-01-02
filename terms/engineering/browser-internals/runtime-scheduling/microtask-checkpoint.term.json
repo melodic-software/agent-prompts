@@ -1,0 +1,31 @@
+{
+  "term": "Microtask checkpoint",
+  "aka": [],
+  "meaning": "The moment when the browser, having just finished a piece of script, stops to work through every waiting small follow-up job until none is left.",
+  "definition": "Point at which the event loop runs queued microtasks until the microtask queue is empty.",
+  "phrases": [
+    "when exactly do waiting promise callbacks get their turn",
+    "find out at what moment the browser empties pending promise jobs",
+    "promise callbacks run between two listeners of the same real click",
+    "i await in the first of two handlers, when exactly does the rest run",
+    "jake archibald's quiz with inner and outer box, why is a real click different",
+    "my function ends, nothing else runs, and right then all the then-parts go off",
+    "when are promise callbacks flushed",
+    "teacher collects all little notes when the lesson ends, when does the browser"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "HTML Standard: Import maps",
+      "url": "https://html.spec.whatwg.org/multipage/webappapis.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Web Audio API (W3C)",
+      "url": "https://www.w3.org/TR/webaudio/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "BC4",
+  "aka": ["ATI1", "RGTC1"],
+  "meaning": "A compact way for games to store a picture that is only shades of gray, such as a height or roughness map, in small four-by-four squares.",
+  "definition": "Block compression format for one channel: 8 bytes per 4x4 block, two endpoints plus indices.",
+  "phrases": [
+    "compressed format for a single grayscale mask",
+    "my height map wastes memory as a full color picture",
+    "which setting for a roughness-only texture in my engine",
+    "i only need black to white values, why pay for red, green and blue",
+    "substance painter gave me a separate ambient occlusion picture, how do i pack just that",
+    "my picture has no color at all, only light and dark, and should take less room",
+    "one channel texture compression dds",
+    "like an x-ray image, no colors in it, how do i store it small for a game"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Block Compression (Direct3D 10)",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/direct3d10/d3d10-graphics-programming-guide-resources-block-compression",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "KTX File Format Specification 2.0",
+      "url": "https://registry.khronos.org/KTX/specs/2.0/ktxspec.v2.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "term": "LLM judge",
+  "aka": ["LLM-as-a-judge", "model-based grader"],
+  "meaning": "Letting one chatbot mark the answers of another, because people are too slow and simple rules cannot tell whether free text is good.",
+  "definition": "Language model prompted to grade outputs against criteria or compare them.",
+  "phrases": [
+    "use one AI to score the answers of another AI",
+    "too many chatbot replies to check by hand, need automatic marking of quality",
+    "i have ten thousand free-text replies and nobody to read them, can gpt mark them",
+    "i paste an answer into a second chatbot and ask it how good it is",
+    "chatbot marks other chatbot's homework",
+    "can one computer be the jury for the other computers"
+  ],
+  "examples": [
+    {
+      "work": "AlpacaEval",
+      "kind": "software",
+      "year": null,
+      "how": "Ranks chat models by the preferences of a model judge."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+      "url": "https://ar5iv.labs.arxiv.org/html/2306.05685",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LLM-as-a-Judge",
+      "url": "https://en.wikipedia.org/wiki/LLM-as-a-Judge",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

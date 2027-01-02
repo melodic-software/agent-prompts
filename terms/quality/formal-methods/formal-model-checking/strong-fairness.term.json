@@ -1,0 +1,37 @@
+{
+  "term": "Strong fairness",
+  "aka": ["compassion"],
+  "meaning": "The assumption that whoever gets a chance again and again, even with breaks in between, will at some time really be served.",
+  "definition": "Fairness assumption that an action enabled infinitely often, even intermittently, is eventually taken infinitely often.",
+  "phrases": [
+    "thread can take the lock only now and then and never gets it",
+    "assume that a repeated chance, with interruptions, is finally used",
+    "lossy network: a message resent forever must arrive at some time",
+    "door opens again and again for a moment, and the model still never lets my process through",
+    "in tla+ i had to change the w in wf to an s to make it pass",
+    "step is possible, then not, then possible again, and it is skipped every time",
+    "repeatedly enabled means eventually taken",
+    "if the ice cream van keeps coming back, i will surely get one some day"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Specifying Systems: The TLA+ Language and Tools for Hardware and Software Engineers",
+      "url": "https://lamport.azurewebsites.net/tla/book-21-07-04.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "TLA+",
+      "url": "https://en.wikipedia.org/wiki/TLA%2B",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Learn TLA+: Temporal Properties",
+      "url": "https://learntla.com/core/temporal-logic.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "term": "Life gauge",
+  "aka": ["life bar", "health bar"],
+  "meaning": "During a song, a bar on screen fills when you hit notes and drains when you miss; if it runs out or ends too low, you fail.",
+  "definition": "Meter rising on hits and falling on misses that decides whether the player passes.",
+  "phrases": [
+    "bar that drops when I miss notes and ends the song",
+    "music game meter that goes from green to red when playing badly",
+    "why did my song stop halfway after too many misses",
+    "bad players get thrown out without warning, i want to show them it's getting tight",
+    "dance dance revolution colored strip on top, empties, then the shutters close",
+    "green strip gets shorter with each slip, then the music stops",
+    "health strip in music game",
+    "phone battery that my mistakes empty and good hits charge, in a song",
+    "groove gauge",
+    "gauge",
+    "health bar",
+    "life bar",
+    "rock meter"
+  ],
+  "examples": [
+    {
+      "work": "Taiko no Tatsujin",
+      "kind": "game",
+      "year": 2001,
+      "how": "A gauge must pass a mark by the end of the song."
+    },
+    {
+      "work": "Beatmania IIDX",
+      "kind": "game",
+      "year": 1999,
+      "how": "A groove gauge must end above a line to clear."
+    },
+    {
+      "work": "Dance Dance Revolution",
+      "kind": "game",
+      "year": 1998,
+      "how": "A gauge drains with missed steps and can end the song."
+    }
+  ],
+  "sources": [
+    {
+      "title": "No Fail (osu! wiki)",
+      "url": "https://osu.ppy.sh/wiki/en/Gameplay/Game_modifier/No_Fail",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Beatmania IIDX",
+      "url": "https://en.wikipedia.org/wiki/Beatmania_IIDX",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

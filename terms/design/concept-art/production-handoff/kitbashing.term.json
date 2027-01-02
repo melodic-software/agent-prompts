@@ -1,0 +1,38 @@
+{
+  "term": "Kitbashing",
+  "aka": ["kitbash", "model bashing"],
+  "meaning": "Building a new model quickly by taking pieces from several ready-made ones and combining them, such as gluing tank and airplane parts onto a spaceship.",
+  "definition": "Model-making method that combines parts from existing kits or assets into a new model.",
+  "phrases": [
+    "make a spaceship model from leftover plastic tank parts",
+    "build a detailed 3D robot fast from existing pieces",
+    "how old space movies covered their ships with tiny parts",
+    "i have no time to model every bolt, can i reuse bits from other models",
+    "the star wars crew glued bits from shop-bought kits onto the falcon, what is that",
+    "i drag finished pipes and panels together until it looks like a machine",
+    "mix parts from different model kits",
+    "my son mixes pieces from several gundam boxes into one robot"
+  ],
+  "examples": [
+    {
+      "work": "Star Wars",
+      "kind": "film",
+      "year": 1977,
+      "how": "Spaceship miniatures carry details taken from commercial plastic model kits."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our first-ever e-book for level designers is here",
+      "url": "https://unity.com/en/blog/games/e-book-for-level-designers",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Kitbashing",
+      "url": "https://en.wikipedia.org/wiki/Kitbashing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

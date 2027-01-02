@@ -1,0 +1,37 @@
+{
+  "term": "Transferable object",
+  "aka": ["Transferable"],
+  "meaning": "Hand a large block of data to a background script instantly by giving it away: nothing is copied, and the sender can no longer use it.",
+  "definition": "Object whose underlying resource can move to another thread or window without copying.",
+  "phrases": [
+    "send a huge image buffer to a background thread without copying it",
+    "my buffer has length zero after I posted it to another thread",
+    "page stutters when sending large audio data to a background script",
+    "handing 200 megabytes of pixels to my worker takes half a second",
+    "offscreencanvas has to go into the list at the end of postmessage, why",
+    "i sent my array to the worker and now it is detached and unusable",
+    "postmessage move buffer instead of copy",
+    "i give you my car with the key, now i cannot drive it, for browser threads"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Media Source Extensions (W3C)",
+      "url": "https://www.w3.org/TR/media-source-2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTML Standard: Web messaging",
+      "url": "https://html.spec.whatwg.org/multipage/web-messaging.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Transferable objects",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API/Transferable_objects",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

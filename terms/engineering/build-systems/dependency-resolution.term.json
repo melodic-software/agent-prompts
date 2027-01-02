@@ -1,0 +1,31 @@
+{
+  "term": "Dependency resolution",
+  "aka": ["version resolution"],
+  "meaning": "The installer working out which version of each library to fetch so that they all get along.",
+  "definition": "Selection of mutually compatible versions for all of a project’s direct and transitive dependencies.",
+  "phrases": [
+    "how does the installer pick library versions",
+    "npm install takes ages thinking before downloading",
+    "two libraries want different versions of a third",
+    "error unable to find a compatible set of packages",
+    "work out every indirect library needed",
+    "why did I get this version and not the newest",
+    "solving version constraints before install",
+    "pip keeps backtracking through old releases"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Dependency Resolution - pip documentation",
+      "url": "https://pip.pypa.io/en/stable/topics/dependency-resolution/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cargo: Dependency Resolution",
+      "url": "https://doc.rust-lang.org/cargo/reference/resolver.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

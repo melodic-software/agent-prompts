@@ -1,0 +1,37 @@
+{
+  "term": "FIFO eviction",
+  "aka": ["FIFO", "first in, first out", "FIFO replacement"],
+  "meaning": "When the store of quick copies is full, whatever was put in earliest gets thrown out, no matter how often or how recently people have used it.",
+  "definition": "Cache replacement policy that evicts entries in insertion order, ignoring use.",
+  "phrases": [
+    "popular item gets thrown out just because it was added long ago",
+    "simplest rule for what to remove when memory is full",
+    "throw out the oldest entry first, like a queue at a counter",
+    "want to drop old entries purely by arrival, without tracking who used what",
+    "dashcam overwrites the first clips when the card is full, i want that for stored data",
+    "number one goes, then number two, even though i had just read it",
+    "remove by insertion order",
+    "who entered the room earliest must leave, even if he is everybody's favorite"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Caching with Rails (Rails Guides)",
+      "url": "https://guides.rubyonrails.org/caching_with_rails.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Microsoft Learn: Caching guidance",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/caching",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Page replacement algorithm",
+      "url": "https://en.wikipedia.org/wiki/Page_replacement_algorithm",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

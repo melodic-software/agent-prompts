@@ -1,0 +1,38 @@
+{
+  "term": "Privacy by design",
+  "aka": ["Data protection by design"],
+  "meaning": "You want protection of people's information planned into a product from the first sketch, not patched on after it is finished or after a scandal.",
+  "definition": "Approach embedding data protection into system design and practices from the outset and throughout.",
+  "phrases": [
+    "think about protecting user data from the first sketch of the product",
+    "we always bolt data protection on at the end, how to avoid that",
+    "approach where engineers build in protection of personal details from the start",
+    "after our data scandal we want to do it properly from day one next time",
+    "german corona warning app was planned so that it could never know who i met",
+    "the team discusses what not to collect before anybody writes code",
+    "data protection built in early development",
+    "an architect draws the curtains into the blueprint, how do software people do that"
+  ],
+  "examples": [
+    {
+      "work": "General Data Protection Regulation",
+      "kind": "standard",
+      "year": 2016,
+      "how": "Article 25 makes the approach a legal duty."
+    }
+  ],
+  "sources": [
+    {
+      "title": "GDPR: Privacy by Design",
+      "url": "https://gdpr-info.eu/issues/privacy-by-design/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Privacy by design",
+      "url": "https://en.wikipedia.org/wiki/Privacy_by_design",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

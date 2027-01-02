@@ -1,0 +1,38 @@
+{
+  "term": "WAI-ARIA",
+  "aka": ["ARIA", "Accessible Rich Internet Applications"],
+  "meaning": "Extra labels in a web page's code tell software for blind people what a home-made button, menu or slider is and whether it is open or selected.",
+  "definition": "W3C specification of roles, states and properties that expose web content semantics to assistive technology.",
+  "phrases": [
+    "blind users are not told that my home-made menu is open",
+    "code labels that say this box is really a slider",
+    "reading-aloud software calls our website's tabs just plain text",
+    "my own dropdown is made of divs and blind testers hear only loose words",
+    "bootstrap's menu examples carry words like role and expanded, what are they for",
+    "i look in the source and there is role equals button on something that isn't one",
+    "role and state for custom widgets",
+    "like sticking braille notes on home-built furniture so blind guests know it's a drawer"
+  ],
+  "examples": [
+    {
+      "work": "WAI-ARIA 1.0",
+      "kind": "standard",
+      "year": 2014,
+      "how": "The first finished edition of the standard."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Accessible Rich Internet Applications (WAI-ARIA) 1.2",
+      "url": "https://www.w3.org/TR/wai-aria-1.2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WAI-ARIA",
+      "url": "https://en.wikipedia.org/wiki/WAI-ARIA",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

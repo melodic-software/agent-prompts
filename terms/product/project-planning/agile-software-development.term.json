@@ -1,0 +1,43 @@
+{
+  "term": "Agile software development",
+  "aka": ["agile", "agile development"],
+  "meaning": "Building a program in small steps, showing it often and changing the plan as you learn, instead of planning everything up front.",
+  "definition": "Iterative, incremental software development in short cycles, adapting to continual feedback and changing requirements.",
+  "phrases": [
+    "build an app in two-week steps and adjust the plan",
+    "our big plan was out of date before we finished",
+    "team works with sprints, daily meetings and a backlog",
+    "our customer keeps changing their mind while we're still coding",
+    "how spotify style squads ship a little every couple of weeks",
+    "they stand up every morning, then move sticky notes across a board",
+    "small releases frequent feedback flexible plan",
+    "my dad says his office does sprinting but nobody runs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Practical Test Pyramid",
+      "url": "https://martinfowler.com/articles/practical-test-pyramid.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Requirements Gathering Techniques for Agile Product Teams",
+      "url": "https://www.jamasoftware.com/requirements-management-guide/requirements-gathering-and-management-processes/requirements-gathering-techniques-for-agile-product-teams/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Design Thinking? | IxDF",
+      "url": "https://ixdf.org/literature/topics/design-thinking",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Reasoning model",
+  "aka": [],
+  "meaning": "A chatbot that first works through a problem step by step, often for a while, and only then gives its answer.",
+  "definition": "LLM trained to generate intermediate reasoning steps before its final answer.",
+  "phrases": [
+    "chatbot that thinks for a minute before it answers",
+    "which kind of AI is better at hard math problems",
+    "AI shows a thinking phase before the actual reply",
+    "my chatbot keeps rushing and getting multi step puzzles wrong",
+    "like openai o1 or deepseek r1 that pause before replying",
+    "a grey box says thinking and scrolls its working before the answer shows",
+    "step by step before answering chatbot",
+    "the clever robot that does its sums on scrap paper first"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Function calling (OpenAI documentation)",
+      "url": "https://platform.openai.com/docs/guides/function-calling",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

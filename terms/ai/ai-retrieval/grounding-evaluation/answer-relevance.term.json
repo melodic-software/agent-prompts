@@ -1,0 +1,31 @@
+{
+  "term": "Answer relevance",
+  "aka": ["answer relevancy", "response relevancy"],
+  "meaning": "A score for whether a chatbot's reply actually addresses the question asked, without dodging, rambling or leaving parts out, even if every statement is true.",
+  "definition": "RAG metric for how directly and completely a response addresses the question, regardless of truth.",
+  "phrases": [
+    "bot says true things but does not address what I asked",
+    "score how well replies stay on the question",
+    "support chatbot replies with general company information instead of my refund question",
+    "customers complain that the bot talks past them, can i measure that",
+    "politician in a tv interview who replies to a different question than the one asked",
+    "i asked what time it is and it explained how clocks work",
+    "does reply fit the question, score",
+    "teacher wrote off topic under my essay, i need that mark for a chatbot"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Ragas: Response Relevancy",
+      "url": "https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/answer_relevance/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "TruLens: The RAG Triad",
+      "url": "https://www.trulens.org/getting_started/core_concepts/rag_triad/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

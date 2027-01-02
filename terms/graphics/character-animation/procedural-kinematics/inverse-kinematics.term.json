@@ -1,0 +1,46 @@
+{
+  "term": "Inverse kinematics",
+  "aka": ["IK"],
+  "meaning": "You place a character's hand or foot where it must be, and the elbow, knee and other parts behind it bend by themselves to reach that spot.",
+  "definition": "Computation of the joint rotations that place the end of a joint chain at a target.",
+  "phrases": [
+    "drag a hand and the whole arm follows by itself",
+    "make the character's hand stay on the door handle while the body moves",
+    "VR game guesses my elbows from where my hands are",
+    "put the hand on the steering wheel and not bother with the elbow",
+    "lone echo, my virtual arms fold the right way when i grab a rail",
+    "i pull the foot up and the knee folds on its own",
+    "hand placed first, elbow follows",
+    "i would rather tell the robot arm where the gripper goes than turn every motor",
+    "IK solver"
+  ],
+  "examples": [
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Animators pull a hand or foot, and the limb's bones follow."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Glossary • Unity 6.7 User Manual • 6000.7 • Unity Editor",
+      "url": "https://docs.unity.com/en-us/engine/6000.7/manual/glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Full Body IK",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/kinefx--fullbodyik.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Inverse kinematics",
+      "url": "https://en.wikipedia.org/wiki/Inverse_kinematics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

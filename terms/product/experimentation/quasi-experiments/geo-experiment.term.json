@@ -1,0 +1,37 @@
+{
+  "term": "Geo experiment",
+  "aka": ["geo-lift test", "geo test", "geo-based experiment"],
+  "meaning": "Run the ads in some cities or regions but not in others, then compare sales to see what the ads really brought in.",
+  "definition": "Controlled experiment that randomizes geographic regions to treatment or control.",
+  "phrases": [
+    "Switch off our ads in some cities and see whether sales drop",
+    "How do we measure TV ads when we cannot track single people?",
+    "Launch in a few regions first and compare them with the rest",
+    "can't tell who heard our radio spot, so maybe play it only up north",
+    "mcdonald's tries a new burger in a few towns before the whole country",
+    "the map has two colors, red places get the ads and blue ones don't",
+    "regions with and without advertising compared",
+    "farmer: fertilizer on the north field, none on the south, but with billboards"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "GeoLift",
+      "url": "https://facebookincubator.github.io/GeoLift/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Measuring Ad Effectiveness Using Geo Experiments - Google Research",
+      "url": "https://research.google/pubs/measuring-ad-effectiveness-using-geo-experiments/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Branded content",
+      "url": "https://en.wikipedia.org/wiki/Branded_content",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

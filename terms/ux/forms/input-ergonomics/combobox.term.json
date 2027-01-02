@@ -1,0 +1,31 @@
+{
+  "term": "Combobox",
+  "aka": [],
+  "meaning": "One field where I can either type my own text or open the list attached to it and pick an entry, which shrinks as I type.",
+  "definition": "Input with a popup from which users set its value, optionally by typing.",
+  "phrases": [
+    "box where I can type or choose from a list that drops down",
+    "long country list that people can search by typing in the same field",
+    "font size field in Word lets me type or pick a number",
+    "forty departments in a dropdown is torture, let people type to find theirs",
+    "jira lets me type a colleague's name in the same field that lists everybody",
+    "there's an arrow at the end of the text field, and it opens suggestions too",
+    "text field plus dropdown together",
+    "half writing field, half menu, what do you call that mongrel"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Combobox Pattern, ARIA Authoring Practices Guide",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/combobox/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Combo box",
+      "url": "https://en.wikipedia.org/wiki/Combo_box",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

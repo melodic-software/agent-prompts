@@ -1,0 +1,31 @@
+{
+  "term": "CMAF",
+  "aka": ["Common Media Application Format"],
+  "meaning": "A shared way of packing streamed video into pieces, so one set of files plays on every make of device instead of being stored twice.",
+  "definition": "MPEG segmented media format based on fragmented MP4, shared by HLS and DASH delivery.",
+  "phrases": [
+    "store my stream once for iPhones and Android instead of twice",
+    "one file format that both HLS and DASH players accept",
+    "send live video in tiny chunks before the piece is finished",
+    "storage bill doubled because we keep ts files and mp4 pieces of the same films",
+    "apple said in 2016 that hls takes mp4 pieces too, what came out of it",
+    "one folder of pieces and two different playlists pointing to it",
+    "one segment format, hls plus dash",
+    "a plug that fits both kinds of socket, but for video on phones"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "MPEG-A Part 19: Common media application format",
+      "url": "https://www.mpeg.org/standards/MPEG-A/19/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RFC 9317: Operational Considerations for Streaming Media",
+      "url": "https://www.rfc-editor.org/rfc/rfc9317.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

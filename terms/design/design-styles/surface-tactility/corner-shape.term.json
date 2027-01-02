@@ -1,0 +1,31 @@
+{
+  "term": "Corner shape",
+  "aka": [],
+  "meaning": "Which form the four tips of a box take: round, cut off diagonally, curved inward, or with a small square bitten out.",
+  "definition": "Geometry of the curve or cut forming a box corner, distinct from its corner radius.",
+  "phrases": [
+    "choose whether box tips are round, cut or curved inward",
+    "I want cards like old tickets with inward-curved tips",
+    "CSS setting for box tips other than plain rounding",
+    "rounding is not enough, i want to pick what kind of cut my box gets",
+    "illustrator lets me switch a box from round to inverted round to straight cut",
+    "the menu offers round, scoop, notch and bevel for the same box",
+    "css box tip style besides round",
+    "at the frame shop they asked whether i want the ends rounded, clipped or hollowed"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Element shape md",
+      "url": "https://developer.chrome.com/docs/modern-web-guidance/guides/visual-design/element-shape.md.txt",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MDN: corner-shape",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/corner-shape",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

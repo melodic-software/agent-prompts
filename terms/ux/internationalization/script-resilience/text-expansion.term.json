@@ -1,0 +1,31 @@
+{
+  "term": "Text expansion",
+  "aka": ["translation expansion", "string expansion"],
+  "meaning": "After translation, the wording becomes much longer than the original, so it spills out of buttons, wraps or gets cut off.",
+  "definition": "Increase in length or space when text is translated, proportionally greatest for short strings.",
+  "phrases": [
+    "German words do not fit in our buttons",
+    "leave enough room in the design for longer translated wording",
+    "game menu in French runs over the edge of its box",
+    "finnish translation pushes our tab bar into two lines",
+    "flickr said views, in italian that became visualizzazioni",
+    "the word on the button ends in three dots once i choose german",
+    "translated words too long for button",
+    "german words are long as a snake and bite through the box"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Text size in translation (W3C)",
+      "url": "https://www.w3.org/International/articles/article-text-size.en",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Why text expansion breaks your UI and how to fix it | SimpleLocalize",
+      "url": "https://simplelocalize.io/blog/posts/text-expansion-ui-localization/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

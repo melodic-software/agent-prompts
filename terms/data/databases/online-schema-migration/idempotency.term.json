@@ -1,0 +1,44 @@
+{
+  "term": "Idempotency",
+  "aka": ["Idempotence"],
+  "meaning": "Doing the same thing twice leaves everything exactly as after doing it once, like pressing the button for a floor in an elevator again.",
+  "definition": "Property of an operation whose repeated execution has the same effect as a single execution.",
+  "phrases": [
+    "pressing the button a second time should change nothing",
+    "setup script must be safe to run again on a finished machine",
+    "elevator button that I press five times still only calls it once",
+    "a message sometimes arrives twice and then my stock goes down twice",
+    "ansible says ok instead of changed when i run it a second time",
+    "i ran the script three times and the folder looks the same as after one",
+    "repeat operation same end result",
+    "stirring twice is fine, salting twice is not, which word do programmers use"
+  ],
+  "examples": [
+    {
+      "work": "Ansible",
+      "kind": "software",
+      "year": null,
+      "how": "Most modules change a machine only if it is not yet as described."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Idempotence",
+      "url": "https://en.wikipedia.org/wiki/Idempotence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Outbox, Inbox patterns and delivery guarantees explained (Event-Driven.io)",
+      "url": "https://event-driven.io/en/outbox_inbox_patterns_and_delivery_guarantees_explained/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

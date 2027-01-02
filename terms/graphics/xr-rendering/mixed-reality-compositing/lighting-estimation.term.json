@@ -1,0 +1,38 @@
+{
+  "term": "Lighting estimation",
+  "aka": ["light estimation", "illumination estimation"],
+  "meaning": "The phone works out how bright the real room is and where its lamps are, so that virtual objects get matching brightness, color and shadows.",
+  "definition": "Estimation of real-world light intensity, color and direction from camera images to light virtual objects.",
+  "phrases": [
+    "Virtual chair looks far too bright in my dim bedroom",
+    "Make shadows of fake objects fall the same way as real ones",
+    "Furniture preview app where the sofa darkens when I switch off the lamp",
+    "my digital cup looks cut out because the shade is on the wrong side",
+    "google's arcore demo where the figure darkens when someone turns the room light off",
+    "when i pull the curtains the dragon on my desk gets dim too",
+    "match virtual shade to real lamps",
+    "photographer with a light meter asks how a phone does that for fake objects"
+  ],
+  "examples": [
+    {
+      "work": "ARCore",
+      "kind": "software",
+      "year": null,
+      "how": "Gives apps estimates of real light to apply to virtual objects."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lighting Estimation, ARCore",
+      "url": "https://developers.google.com/ar/develop/lighting-estimation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Latent Intrinsics Emerge from Training to Relight",
+      "url": "https://www.arxiv.org/pdf/2405.21074v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

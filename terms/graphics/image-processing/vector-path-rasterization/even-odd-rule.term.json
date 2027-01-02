@@ -1,0 +1,44 @@
+{
+  "term": "Even-odd rule",
+  "aka": ["evenodd", "even-odd fill rule", "Parity rule"],
+  "meaning": "Deciding what is inside a self-crossing outline by counting lines crossed on the way out: an odd count is filled, otherwise it stays empty.",
+  "definition": "Fill rule: point is inside if a ray from it crosses the path an odd number of times.",
+  "phrases": [
+    "the middle of my five pointed star stays empty",
+    "overlapping shapes in one path leave a hole where they cross",
+    "make a ring from two circles without caring which way they were drawn",
+    "want holes in my svg wherever loops overlap, whatever direction i drew them",
+    "illustrator attributes panel has two fill buttons and one makes overlaps empty",
+    "where two loops overlap it goes blank, where three overlap it is painted again",
+    "count crossings inside or outside",
+    "one fence and i am in the garden, two fences and i am out again"
+  ],
+  "examples": [
+    {
+      "work": "PostScript",
+      "kind": "software",
+      "year": null,
+      "how": "Has a separate eofill operator for this rule."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Shape attributes, paint operations and path operations, After Effects, Adobe",
+      "url": "https://helpx.adobe.com/after-effects/using/shape-attributes-paint-operations-path.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "W3C: SVG 2, Painting",
+      "url": "https://www.w3.org/TR/SVG2/painting.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Even-odd rule",
+      "url": "https://en.wikipedia.org/wiki/Even-odd_rule",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

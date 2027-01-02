@@ -1,0 +1,31 @@
+{
+  "term": "Focusable disabled control",
+  "aka": [],
+  "meaning": "A grayed-out button that does not work yet, but that you can still reach with the keyboard, so you can learn it exists and why it is unavailable.",
+  "definition": "Control marked unavailable, typically with aria-disabled, that stays focusable and discoverable but does not activate.",
+  "phrases": [
+    "Tab skips the gray button so blind users never find it",
+    "let people reach an unavailable button and hear why it is off",
+    "grayed-out menu item that arrow keys still stop on",
+    "people who only type never find out that there is a send button",
+    "in old windows menus the arrows also land on the faded paste entry",
+    "the button is pale and does nothing, but my tab key still goes there",
+    "keep dead button reachable with explanation",
+    "like a closed shop door you can still walk up to and read the sign"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Button, GitLab Pajamas Design System",
+      "url": "https://design.gitlab.com/components/button/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Frustrating Design Patterns: Disabled Buttons",
+      "url": "https://www.smashingmagazine.com/2021/08/frustrating-design-patterns-disabled-buttons/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

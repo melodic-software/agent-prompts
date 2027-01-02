@@ -1,0 +1,49 @@
+{
+  "term": "Glyph",
+  "aka": [],
+  "meaning": "One particular drawn shape inside a font, such as a certain way of drawing the letter a.",
+  "definition": "Specific drawn shape in a font that represents a character, ligature or symbol.",
+  "phrases": [
+    "the actual drawing of one letter inside a font",
+    "two different shapes of the same letter g",
+    "missing character shows as an empty box, what is missing",
+    "two letters joined into one shape counts as what",
+    "symbols inside a font file",
+    "difference between the letter and how it is drawn",
+    "how many shapes does this font contain",
+    "individual letter shape in typography"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Text Module Level 3",
+      "url": "https://www.w3.org/TR/css-text-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unicode Core Specification, chapter 9: Middle East-I",
+      "url": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-9/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reduce web font size - web.dev",
+      "url": "https://web.dev/articles/reduce-webfont-size",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unicode equivalence",
+      "url": "https://en.wikipedia.org/wiki/Unicode_equivalence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Adventures in Text Rendering: Kerning and Glyph Atlases",
+      "url": "https://www.warp.dev/blog/adventures-text-rendering-kerning-glyph-atlases",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

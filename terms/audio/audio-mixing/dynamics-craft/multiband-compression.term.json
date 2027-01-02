@@ -1,0 +1,38 @@
+{
+  "term": "Multiband compression",
+  "aka": ["multiband compressor", "MBC"],
+  "meaning": "I want to even out loud and quiet moments separately for the lows, middles and highs, so that a booming bass does not pull down the whole song.",
+  "definition": "Compression that splits the signal into frequency bands and controls each band's dynamics separately.",
+  "phrases": [
+    "tame only the booming bass whenever it gets too loud",
+    "loud kick makes the whole song dip, fix only the lows",
+    "even out lows, middles and highs each on their own",
+    "when the bass drops my singer gets quieter too, i need them treated apart",
+    "ott preset in ableton that makes every synth huge",
+    "three colored zones, low, middle and high, each with its own squeezing needle",
+    "separate squeezing for lows and highs",
+    "hairdresser trims bottom, middle and top separately, can i do that with loud sounds"
+  ],
+  "examples": [
+    {
+      "work": "Ableton Live",
+      "kind": "software",
+      "year": null,
+      "how": "Its Multiband Dynamics device controls three frequency bands."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Live Audio Effect Reference (Ableton Reference Manual)",
+      "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Multiband compression",
+      "url": "https://en.wikipedia.org/wiki/Multiband_compression",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

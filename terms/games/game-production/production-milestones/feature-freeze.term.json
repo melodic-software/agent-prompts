@@ -1,0 +1,33 @@
+{
+  "term": "Feature freeze",
+  "aka": [],
+  "meaning": "From this date nobody may add anything new to the coming version. Only repairs and polish are allowed until it ships.",
+  "definition": "Release-cycle milestone after which no new features are accepted, only bug fixes and polish.",
+  "phrases": [
+    "my idea was refused because it is too late for this version",
+    "stop people from adding new things shortly before we ship",
+    "Ubuntu schedule has a date after which nothing new gets in",
+    "marketing keeps bringing new wishes and we never get finished",
+    "python gets nothing new after its first beta, only repairs",
+    "my pull request was moved to the next version because only bug fixes are accepted now",
+    "only bug fixes until release",
+    "the house is planned, no more extra rooms, just paint and repair until moving in",
+    "feature lock",
+    "feature freeze"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Django's release process",
+      "url": "https://docs.djangoproject.com/en/dev/internals/release-process/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Feature freeze",
+      "url": "https://en.wikipedia.org/wiki/Feature_freeze",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

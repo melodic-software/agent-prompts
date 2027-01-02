@@ -1,0 +1,31 @@
+{
+  "term": "Threshold signature",
+  "aka": ["Threshold signature scheme", "TSS"],
+  "meaning": "Three of five people must take part to approve something, yet the result is one ordinary digital approval mark, as if a single person had made it.",
+  "definition": "Digital signature jointly produced by a threshold of key-share holders, verifiable with one public key.",
+  "phrases": [
+    "several people approve together but only one signature comes out",
+    "protect a crypto wallet so one stolen device cannot spend the money",
+    "sign releases jointly without any person holding the full key",
+    "three board members must approve a payout, but outside it should look like one normal approval",
+    "zengo wallet has no seed phrase, phone and server sign together",
+    "i pressed approve, two colleagues too, and on the blockchain there is only one signature",
+    "several approvers combined into single signature",
+    "three people hold the pen together and one name comes out on the paper"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 9591: The Flexible Round-Optimized Schnorr Threshold (FROST) Protocol for Two-Round Schnorr Signatures",
+      "url": "https://www.rfc-editor.org/rfc/rfc9591.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Threshold cryptosystem",
+      "url": "https://en.wikipedia.org/wiki/Threshold_cryptosystem",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

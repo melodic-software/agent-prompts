@@ -1,0 +1,31 @@
+{
+  "term": "Underwater scattering",
+  "aka": ["water scattering"],
+  "meaning": "Floating particles in the sea or a lake throw light in all directions, so the view turns milky, distant things lose contrast, and sunbeams become visible.",
+  "definition": "Scattering of light by water and suspended particles, causing haze and visible light shafts.",
+  "phrases": [
+    "sea looks too clear, I want murky water with visible sunbeams",
+    "distant things fade into a milky haze when diving",
+    "flash photo under the sea full of haze and bright specks",
+    "my game's lake is clear as a swimming pool, you see the far shore from below",
+    "light shafts coming down through the water in abzu",
+    "sun pours down in stripes under the boat and everything far off is pale",
+    "cloudy sea light shafts floating bits",
+    "my fish tank is foggy, now i want exactly that fog in my animation"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DualPhys-GS: Dual Physically-Guided 3D Gaussian Splatting for Underwater Scene Reconstruction",
+      "url": "https://arxiv.org/pdf/2508.09610",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Physically Plausible, Simplified Water Shading",
+      "url": "https://arycama.github.io/2021/02/13/physically-plausible-simplified-water-shading.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

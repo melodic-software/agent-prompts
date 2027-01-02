@@ -1,0 +1,31 @@
+{
+  "term": "Object pinning",
+  "aka": ["pinning"],
+  "meaning": "Tell the automatic memory cleanup that one particular object must stay exactly where it is, because outside code or a device is using its address.",
+  "definition": "Fixing an object at its address so a moving garbage collector cannot relocate it.",
+  "phrases": [
+    "stop automatic cleanup from moving my array while outside code reads it",
+    "want to hand a buffer's address to a C library safely",
+    "data gets garbled when a device writes to an address whose object moved",
+    "c library writes into my byte array later, but cleanup might have shifted it by then",
+    "the fixed keyword in c# that holds an array in place",
+    "i pass an array to a dll and sometimes get nonsense back after a cleanup",
+    "forbid collector moving one object",
+    "put a nail through the note so nobody moves it while i am copying it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Copying and Pinning (.NET)",
+      "url": "https://learn.microsoft.com/en-us/dotnet/framework/interop/copying-and-pinning",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "JEP 423: Region Pinning for G1",
+      "url": "https://openjdk.org/jeps/423",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

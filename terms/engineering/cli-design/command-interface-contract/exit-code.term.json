@@ -1,0 +1,38 @@
+{
+  "term": "Exit code",
+  "aka": ["exit status", "return code"],
+  "meaning": "The small number a finished command hands back, where zero means it worked and anything else means it failed.",
+  "definition": "Number a process returns on ending: zero for success, nonzero for failure.",
+  "phrases": [
+    "how can my script tell whether the last command worked",
+    "build says failed though the output shows no error",
+    "what does 127 mean after a command in Linux",
+    "my backup fails at night and the next step still runs, how can it notice",
+    "pycharm says process finished with a 0 at the end, good or bad",
+    "i typed echo $? and got a 1",
+    "number returned after program ends",
+    "thumbs up or down from a program when it leaves the room, as a number"
+  ],
+  "examples": [
+    {
+      "work": "Bash",
+      "kind": "software",
+      "year": null,
+      "how": "Keeps the number of the last command for scripts to check."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Exit status",
+      "url": "https://en.wikipedia.org/wiki/Exit_status",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Command Line Interface Guidelines",
+      "url": "https://clig.dev/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

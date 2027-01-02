@@ -1,0 +1,37 @@
+{
+  "term": "Provisioning",
+  "aka": ["resource provisioning"],
+  "meaning": "Setting up the servers, storage or accounts something needs before it can be used.",
+  "definition": "Allocation and configuration of infrastructure resources so that they are ready for use.",
+  "phrases": [
+    "spin up the machines the app needs",
+    "get a new server ready automatically",
+    "allocate database and storage for a new customer",
+    "script that creates our cloud resources",
+    "how long until a new environment is ready",
+    "Terraform does what kind of job",
+    "set everything up for a new team",
+    "preparing equipment and access before use"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Hardware patterns - SaaS Lens",
+      "url": "https://docs.aws.amazon.com/wellarchitected/latest/saas-lens/hardware-patterns.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DevOps: The Complete Guide To Culture, Technology, And Tools | Octopus",
+      "url": "https://octopus.com/devops/devops-approach/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data Mesh Principles and Logical Architecture - Martin Fowler",
+      "url": "https://martinfowler.com/articles/data-mesh-principles.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

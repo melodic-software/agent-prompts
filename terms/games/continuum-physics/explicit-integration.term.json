@@ -1,0 +1,43 @@
+{
+  "term": "Explicit integration",
+  "aka": ["explicit time integration"],
+  "meaning": "Moving a simulation forward using only what is known right now, which is cheap but can blow up.",
+  "definition": "Time stepping that computes the next state only from quantities already known at the current one.",
+  "phrases": [
+    "My spring simulation explodes when the spring is stiff",
+    "simplest way to step physics forward from current forces",
+    "objects gain energy and fly off in my physics code",
+    "why do I need tiny time steps for stability?",
+    "new position equals old position plus velocity times time",
+    "cheap physics update without solving equations",
+    "game jitters then shoots away at low frame rate",
+    "beginner: just add speed each frame method"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Physics-Based Simulation",
+      "url": "https://phys-sim-book.github.io/print.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mechanics 2: Linear and Rotational Dynamics - 3D Math Primer for Graphics and Game Development",
+      "url": "https://gamemath.com/book/dynamics.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Particle-in-cell",
+      "url": "https://en.wikipedia.org/wiki/Particle-in-cell",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Position Based Dynamics",
+      "url": "https://matthias-research.github.io/pages/publications/posBasedDyn.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

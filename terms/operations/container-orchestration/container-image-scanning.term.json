@@ -1,0 +1,37 @@
+{
+  "term": "Container image scanning",
+  "aka": ["image scanning"],
+  "meaning": "Checking a packaged program for parts with known security holes before you run it.",
+  "definition": "Automated inspection of a container image for known vulnerabilities and other risks.",
+  "phrases": [
+    "check my container for known security holes",
+    "pipeline fails because a library inside is vulnerable",
+    "inspect what we ship before it goes live",
+    "tool lists CVEs in our docker build",
+    "is the ready-made package I downloaded safe",
+    "automatic safety check of packaged apps",
+    "block deploys that contain old unsafe software",
+    "virus scan but for docker pictures"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Dependency and Container Scanning - Engineering Fundamentals Playbook",
+      "url": "https://microsoft.github.io/code-with-engineering-playbook/CI-CD/dev-sec-ops/dependency-and-container-scanning/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "14 Notable DevSecOps Tools | Octopus",
+      "url": "https://octopus.com/devops/devsecops/devsecops-tools/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fitness function-driven development | Thoughtworks",
+      "url": "https://www.thoughtworks.com/insights/articles/fitness-function-driven-development",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

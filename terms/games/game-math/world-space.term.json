@@ -1,0 +1,61 @@
+{
+  "term": "World space",
+  "aka": ["world coordinates"],
+  "meaning": "Positions measured from one fixed point of the whole scene, the same for every object, not from the object or the camera.",
+  "definition": "Coordinate space shared by all objects in a scene, with one common origin.",
+  "phrases": [
+    "position in the whole level, not relative to the parent object",
+    "one shared zero point for everything in a 3D scene",
+    "object moves along its own direction instead of the level direction",
+    "two objects report different positions and i need one common measure",
+    "like minecraft's f3 coordinates counted from one spot for everybody",
+    "the numbers change when i drag the parent, i want the absolute ones",
+    "global coordinates shared scene origin",
+    "mapmaker wanting one grid reference for everything in the game"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Unity HDRP: StackLit master stack",
+      "url": "https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@14.0/manual/master-stack-stacklit.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mathematical Topics",
+      "url": "https://gamemath.com/book/graphics.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Coordinate Systems",
+      "url": "https://learnopengl.com/Getting-started/Coordinate-Systems",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems 3: Motion Blur as a Post-Processing Effect",
+      "url": "https://developer.nvidia.com/gpugems/gpugems3/part-iv-image-effects/chapter-27-motion-blur-post-processing-effect",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Physics in 3D | Gaffer On Games",
+      "url": "https://gafferongames.com/post/physics_in_3d/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Intro to Shader Graph | Cyanilux Shader Tutorials",
+      "url": "https://www.cyanilux.com/tutorials/intro-to-shader-graph",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

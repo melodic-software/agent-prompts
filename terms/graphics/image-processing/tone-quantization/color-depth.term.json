@@ -1,0 +1,37 @@
+{
+  "term": "Color depth",
+  "aka": ["Bit depth", "Color bit depth"],
+  "meaning": "How many different shades each pixel of a picture or screen can have, from only black and white up to billions of colors.",
+  "definition": "Number of bits representing a pixel's color, counted per pixel or per channel.",
+  "phrases": [
+    "old computer setting for 256 colors or millions of colors",
+    "does my screen show a billion colors or only sixteen million",
+    "save a photo with more shades so heavy editing does not ruin it",
+    "skies fall apart when i edit, do i need 16 bit files",
+    "game boy had only four shades of green, what is that limit called",
+    "one file says 8 and the other 16, and the second has finer shades",
+    "8 bit or 10 bit monitor",
+    "how many crayons may each little dot on my screen choose from"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 9639: Free Lossless Audio Codec (FLAC)",
+      "url": "https://www.rfc-editor.org/rfc/rfc9639.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "W3C: Portable Network Graphics (PNG) Specification",
+      "url": "https://www.w3.org/TR/png-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Color depth",
+      "url": "https://en.wikipedia.org/wiki/Color_depth",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

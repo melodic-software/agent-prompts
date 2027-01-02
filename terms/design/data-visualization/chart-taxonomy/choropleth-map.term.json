@@ -1,0 +1,31 @@
+{
+  "term": "Choropleth map",
+  "aka": ["choropleth"],
+  "meaning": "A map where each country, state or district is filled with a lighter or darker color according to its number.",
+  "definition": "Thematic map shading predefined areas by an aggregated value for each area.",
+  "phrases": [
+    "map with states shaded darker where the number is higher",
+    "color every country by its unemployment rate",
+    "the shaded county maps in the news about infection rates",
+    "i have the average rent of every district and want to see where it's worst",
+    "election night map where states are pale or strong red and blue by lead",
+    "i colour in the states with pencil, pressing harder where the number is bigger",
+    "regions shaded by value",
+    "looks like a paint card, deep blue counties get lots of rain, pale ones little"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Choropleth map",
+      "url": "https://en.wikipedia.org/wiki/Choropleth_map",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Choropleth Map | Data Viz Project",
+      "url": "https://datavizproject.com/data-type/choropleth-map-2/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

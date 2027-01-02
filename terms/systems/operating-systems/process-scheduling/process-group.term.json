@@ -1,0 +1,31 @@
+{
+  "term": "Process group",
+  "aka": [],
+  "meaning": "Programs started together by one command line are bundled under one shared number, so a single key press or message can stop or pause all of them at once.",
+  "definition": "Set of related processes sharing an ID, usually one shell pipeline, signaled as a unit.",
+  "phrases": [
+    "pressing Ctrl+C stops every program in my command chain, how",
+    "I want to stop a script together with everything it started",
+    "helper programs keep running after I stopped only the main one",
+    "build script was stopped but its four compilers carry on, hit them all together",
+    "kill with a minus before the number on linux, why does it hit several programs",
+    "ctrl+z paused cat, grep and less all at the same time",
+    "one number for whole pipeline",
+    "call the whole school class off the playground, not each child, but with programs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "credentials(7), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man7/credentials.7.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Process group",
+      "url": "https://en.wikipedia.org/wiki/Process_group",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

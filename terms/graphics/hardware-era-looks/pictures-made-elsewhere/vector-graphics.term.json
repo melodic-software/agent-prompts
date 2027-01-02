@@ -1,0 +1,56 @@
+{
+  "term": "Vector graphics",
+  "aka": ["Vector image"],
+  "meaning": "Pictures stored as lines, curves and filled shapes instead of a grid of dots, so that they stay sharp at any size.",
+  "definition": "Images defined by points, curves and fills, rendered at whatever size is needed.",
+  "phrases": [
+    "logo that stays sharp on a business card and on a billboard",
+    "picture gets blurry when I enlarge it, which kind does not",
+    "how old adventure games stored scenery as lines and filled areas",
+    "embroidery shop wants my logo in a file that can be made any size",
+    "files from illustrator or inkscape that never get blocky",
+    "i zoom and zoom into the drawing and the edges never turn into squares",
+    "endlessly scalable drawing file type",
+    "connect the dots picture, the computer remembers the dots and draws the lines"
+  ],
+  "examples": [
+    {
+      "work": "Scalable Vector Graphics",
+      "kind": "standard",
+      "year": 2001,
+      "how": "The common format for such pictures on the web."
+    },
+    {
+      "work": "Another World",
+      "kind": "game",
+      "year": 1991,
+      "how": "Characters and scenes are drawn from flat filled polygons."
+    },
+    {
+      "work": "Inkscape",
+      "kind": "software",
+      "year": null,
+      "how": "Draws and edits pictures made of paths and shapes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "One missing piece in Vision and Language: A Survey on Comics Understanding",
+      "url": "https://arxiv.org/html/2409.09502v2",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Vector graphics",
+      "url": "https://en.wikipedia.org/wiki/Vector_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Including vector graphics in HTML, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Including_vector_graphics_in_HTML",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

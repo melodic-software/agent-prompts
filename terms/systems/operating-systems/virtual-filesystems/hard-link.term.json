@@ -1,0 +1,38 @@
+{
+  "term": "Hard link",
+  "aka": [],
+  "meaning": "The same file appears under two names in different folders without taking extra space; change one and the other changes, delete one name and the content stays under the other.",
+  "definition": "Additional directory entry for an existing inode; all such names are equal.",
+  "phrases": [
+    "two files with different names always change together, neither is a shortcut",
+    "want one file in two folders without using disk space twice",
+    "backup folders each look complete but together take hardly any space",
+    "same song in two album folders, but it should count only once on the disk",
+    "time machine on older macs did this so unchanged files were not copied again",
+    "i deleted the file but it is still there in the other folder, fully intact",
+    "second equal name for same contents",
+    "can a file have two names like my aunt and still be one file"
+  ],
+  "examples": [
+    {
+      "work": "pnpm",
+      "kind": "software",
+      "year": null,
+      "how": "Links package files from one shared store into each project."
+    }
+  ],
+  "sources": [
+    {
+      "title": "link(2), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man2/link.2.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hard link",
+      "url": "https://en.wikipedia.org/wiki/Hard_link",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

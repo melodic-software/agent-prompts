@@ -1,0 +1,31 @@
+{
+  "term": "Escalation policy",
+  "aka": ["on-call escalation policy"],
+  "meaning": "If the person on duty does not answer the emergency call within a few minutes, it should automatically ring the next person, then the boss.",
+  "definition": "Ordered rules for whom to page, how long to wait and whom to page next.",
+  "phrases": [
+    "nobody answered the night call and the outage went unnoticed for hours",
+    "automatically call someone else when the first person does not pick up",
+    "setting up who gets called second and third in our duty app",
+    "my colleague slept through the alarm, it should have tried someone else by itself",
+    "that pagerduty setting, wait five minutes, then ring the next name",
+    "step 1 call ben, wait, step 2 call mia, wait, step 3 call the manager",
+    "unanswered alarm, automatic next call, order",
+    "kindergarten tries mom, then dad, then grandma, i need that for server alarms"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "PagerDuty Support: Escalation Policies",
+      "url": "https://support.pagerduty.com/main/docs/escalation-policies",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Atlassian: Escalation policies for effective incident management",
+      "url": "https://www.atlassian.com/incident-management/on-call/escalation-policies",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

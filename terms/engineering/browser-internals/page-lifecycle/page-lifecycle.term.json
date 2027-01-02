@@ -1,0 +1,31 @@
+{
+  "term": "Page lifecycle",
+  "aka": ["Page lifecycle states", "Page Lifecycle API"],
+  "meaning": "The stages a browser tab goes through, from in use to in the background, put to sleep, or removed to save memory.",
+  "definition": "States a page moves through: active, passive, hidden, frozen, discarded and terminated.",
+  "phrases": [
+    "background tab stopped working and reloaded when I returned to it",
+    "know all the stages a tab passes before the browser kills it",
+    "phone browser loses my half-written form after I switch apps",
+    "when do i save the draft, whatever the phone does with the tab",
+    "chrome://discards shows words like active, hidden, frozen and discarded next to my tabs",
+    "i switch away, the tab sleeps, then it is gone, what are these steps",
+    "tab active hidden asleep thrown away",
+    "egg, caterpillar, cocoon, butterfly, what are the stages of a browser tab"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Page Lifecycle API",
+      "url": "https://developer.chrome.com/docs/web-platform/page-lifecycle-api",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Page Lifecycle",
+      "url": "https://wicg.github.io/page-lifecycle/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

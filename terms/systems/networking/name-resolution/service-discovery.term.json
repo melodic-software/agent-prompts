@@ -1,0 +1,50 @@
+{
+  "term": "Service discovery",
+  "aka": [],
+  "meaning": "Programs find out by themselves where the others they need are running right now, although those keep starting, stopping and moving to new addresses.",
+  "definition": "Automatic detection of the network locations of services or devices, through registries, DNS or multicast.",
+  "phrases": [
+    "my app should find the payment service without a fixed address",
+    "addresses of our containers change at every restart, calls go nowhere",
+    "printers and speakers show up on the home network by themselves",
+    "moved the database to a new machine and had to edit twelve config files",
+    "docker compose lets me write db instead of an address, how does it know",
+    "chromecast button lists my tv without me typing anything",
+    "registry of running instances and addresses",
+    "new colleague hangs his name on the door so others find his office, for programs"
+  ],
+  "examples": [
+    {
+      "work": "Bonjour",
+      "kind": "software",
+      "year": null,
+      "how": "Lets Apple devices find printers and other services on the local network."
+    },
+    {
+      "work": "Consul",
+      "kind": "software",
+      "year": null,
+      "how": "Keeps a catalog of services and answers where they run."
+    },
+    {
+      "work": "Kubernetes",
+      "kind": "software",
+      "year": null,
+      "how": "Gives services stable names that lead to changing containers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 6763: DNS-Based Service Discovery",
+      "url": "https://www.rfc-editor.org/rfc/rfc6763.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Service discovery",
+      "url": "https://en.wikipedia.org/wiki/Service_discovery",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

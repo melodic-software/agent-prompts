@@ -1,0 +1,31 @@
+{
+  "term": "Triangle",
+  "aka": ["tri"],
+  "meaning": "The simplest flat piece with three corners that graphics chips draw. Every game model, however round it looks, is finally split into thousands of these.",
+  "definition": "Three-vertex polygon, the basic primitive into which graphics hardware draws meshes.",
+  "phrases": [
+    "what small flat shapes are game characters made of",
+    "why does my four-sided face get split in two on export",
+    "pointy shapes visible on characters in old 3D games",
+    "graphics card test says two million somethings on screen, what is it counting",
+    "what was pointy lara croft built from in the first tomb raider",
+    "i zoomed in and every square of my model has a diagonal line",
+    "flat three corner piece game graphics",
+    "pizza slice shapes that all computer figures are made of"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Interaktives Gras Rendering in Echtzeit unter Verwendung moderner OpenGL Methoden",
+      "url": "https://www.cg.tuwien.ac.at/research/publications/2016/JAHRMANN-2016-IGR/JAHRMANN-2016-IGR-thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Triangle mesh",
+      "url": "https://en.wikipedia.org/wiki/Triangle_mesh",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

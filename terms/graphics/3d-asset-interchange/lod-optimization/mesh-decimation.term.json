@@ -1,0 +1,43 @@
+{
+  "term": "Mesh decimation",
+  "aka": ["Mesh simplification", "polygon reduction", "geometry simplification"],
+  "meaning": "My 3D model is far too heavy. I want the computer to remove most of its faces automatically while its shape stays almost the same.",
+  "definition": "Automatic reduction of a mesh's face count that preserves its shape as far as possible.",
+  "phrases": [
+    "my scanned statue has millions of triangles and runs slowly",
+    "automatically reduce the number of faces but keep the shape",
+    "how do games make simpler versions of distant objects",
+    "downloaded car has 5 million triangles and my phone game stutters, shrink it",
+    "blender modifier with a ratio slider that eats triangles",
+    "i drag a slider to ten percent and the statue still looks nearly the same",
+    "fewer triangles same shape automatically",
+    "like saving a photo smaller, but for a 3d figure",
+    "decimation",
+    "culling",
+    "mesh simplification",
+    "polygon reduction",
+    "strand decimation"
+  ],
+  "examples": [
+    {
+      "work": "MeshLab",
+      "kind": "software",
+      "year": null,
+      "how": "Widely used to lighten scanned models."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Open3D: Mesh",
+      "url": "https://www.open3d.org/docs/release/tutorial/geometry/mesh.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CGAL: Triangulated Surface Mesh Simplification",
+      "url": "https://doc.cgal.org/latest/Surface_mesh_simplification/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

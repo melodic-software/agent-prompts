@@ -1,0 +1,38 @@
+{
+  "term": "Coinduction",
+  "aka": ["coinductive reasoning"],
+  "meaning": "Prove something about a thing that never ends, such as an endless stream, by showing that each next step keeps the claim true, with no starting case.",
+  "definition": "Dual of induction for defining and proving properties of possibly infinite structures and behaviors.",
+  "phrases": [
+    "prove two infinite lists are equal when there is no last element",
+    "proof that seems to assume itself but is allowed",
+    "reasoning about servers that run forever, without a base case",
+    "the usual proof trick fails for my endless stream because there is nothing to start from",
+    "coq lets me write cofix and then says the call is not guarded",
+    "i may use the claim inside its own proof as long as one element came out",
+    "infinite data proof, no starting point",
+    "dominoes that never had a first one, but each still falls properly"
+  ],
+  "examples": [
+    {
+      "work": "Introduction to Bisimulation and Coinduction",
+      "kind": "book",
+      "year": 2011,
+      "how": "Davide Sangiorgi's textbook explains the principle and its uses."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dafny Reference Manual",
+      "url": "https://dafny.org/latest/DafnyRef/DafnyRef",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Coinduction",
+      "url": "https://en.wikipedia.org/wiki/Coinduction",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

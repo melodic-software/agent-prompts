@@ -1,0 +1,31 @@
+{
+  "term": "Sobol sequence",
+  "aka": [],
+  "meaning": "A list of points, built from binary digits, that fills a square evenly: each new point lands in a gap, and runs of 4, 8 or 16 stay balanced.",
+  "definition": "Base-2 low-discrepancy sequence built from direction numbers, well stratified in low dimensions.",
+  "phrases": [
+    "random points clump together, I want each new one to fill a gap",
+    "get a cleaner ray traced image with the same number of samples",
+    "evenly spread sample points in many dimensions, based on powers of two",
+    "soft shadows are grainy, somebody said use 64 or 128 samples from a balanced list",
+    "the sampling pattern in blender's cycles renderer that is built from binary digits",
+    "dots appear one by one, and after sixteen every small box has exactly one",
+    "even sample points base two bits",
+    "bank simulation needs too many random tries, colleague uses evenly spread numbers made from bits"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Physically Based Rendering: Sobol samplers",
+      "url": "https://pbr-book.org/4ed/Sampling_and_Reconstruction/Sobol_Samplers",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sobol sequence",
+      "url": "https://en.wikipedia.org/wiki/Sobol_sequence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

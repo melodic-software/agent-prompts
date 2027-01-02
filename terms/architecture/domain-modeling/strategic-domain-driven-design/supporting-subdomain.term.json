@@ -1,0 +1,31 @@
+{
+  "term": "Supporting subdomain",
+  "aka": [],
+  "meaning": "An area of a company's activity that is needed and specific to it, but simple and no competitive advantage, so it gets a modest in-house solution.",
+  "definition": "Subdomain necessary to the business but giving no competitive advantage, usually with simple business logic.",
+  "phrases": [
+    "we need this tool, but it does not set us apart",
+    "no product fits, yet it is not worth our best people",
+    "keeping the ad company's list of banner images, how much effort",
+    "can junior developers do this boring but necessary part of our system",
+    "theater costume store, needed for the show, but nobody buys a ticket for it",
+    "we wrote a little tool ourselves because nothing on sale fits how we work",
+    "necessary, custom-made, not our strength",
+    "my bakery's flour order sheet is homemade and simple, the bread is what counts"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Use domain analysis to model microservices",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/microservices/model/domain-analysis",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Revisiting the Basics of Domain-Driven Design",
+      "url": "https://vladikk.com/2018/01/26/revisiting-the-basics-of-ddd/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

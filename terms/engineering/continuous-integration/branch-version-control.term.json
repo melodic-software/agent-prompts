@@ -1,0 +1,43 @@
+{
+  "term": "Branch (version control)",
+  "aka": [],
+  "meaning": "A separate copy of the project's history where you can work without affecting the main version.",
+  "definition": "Independent line of commits that diverges from another and can later be merged.",
+  "phrases": [
+    "How do I try something without breaking the main code?",
+    "make a separate line of work in Git",
+    "parallel version of my project for an experiment",
+    "the dropdown on GitHub that says main",
+    "each agent should work in its own isolated line",
+    "my commits disappeared when I switched to another line",
+    "split off from the main code and join later",
+    "tree limb thing in version control"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "SLSA 0.1: Requirements",
+      "url": "https://slsa.dev/spec/v0.1/requirements",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Branches (GitLab Docs)",
+      "url": "https://docs.gitlab.com/user/project/repository/branches/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reading 5: Version Control",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/05-version-control/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Continuous integration",
+      "url": "https://en.wikipedia.org/wiki/Continuous_integration",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

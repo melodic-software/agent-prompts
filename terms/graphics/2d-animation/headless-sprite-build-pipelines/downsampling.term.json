@@ -1,0 +1,37 @@
+{
+  "term": "Downsampling",
+  "aka": ["image downsampling", "downscaling"],
+  "meaning": "Making a picture smaller by combining many of its points into fewer ones, which loses fine detail and can cause jagged or shimmering patterns.",
+  "definition": "Image resampling to fewer pixels, ideally after prefiltering to prevent spatial aliasing.",
+  "phrases": [
+    "make a big photo smaller without ugly jagged lines",
+    "shrink my image to thumbnail size and keep it clean",
+    "why does a striped shirt show strange waves in the small preview",
+    "24 megapixel photo has to be 300 wide for my site and it looks crunchy",
+    "nvidia dsr draws the game in 4k and squeezes it onto my 1080p screen",
+    "brick wall flickers with weird lines in the small version of my picture",
+    "reduce image resolution cleanly",
+    "turning a big mosaic into a small one by melting four tiles into one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Image scaling",
+      "url": "https://en.wikipedia.org/wiki/Image_scaling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Post Processing",
+      "url": "https://catlikecoding.com/unity/tutorials/custom-srp/post-processing/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Video Game Blurs (and how the best one works)",
+      "url": "https://blog.frost.kiwi/dual-kawase/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

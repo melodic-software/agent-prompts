@@ -1,0 +1,38 @@
+{
+  "term": "Clip gain",
+  "aka": ["region gain", "item gain"],
+  "meaning": "Turning one loud or quiet word up or down directly on its piece of recording in the timeline, before any effects or the channel slider.",
+  "definition": "Gain stored on an individual audio clip, applied before plug-ins and the channel fader.",
+  "phrases": [
+    "one word in my recording is much too loud",
+    "even out the words before they reach the effects",
+    "little volume handle on a piece of audio in the timeline",
+    "guest coughed loudly once, how do i lower just that bit of the waveform",
+    "tiny fader in the bottom corner of a pro tools waveform",
+    "i drag the line on the audio block up and the wave gets taller",
+    "raise single word in waveform",
+    "video editor here, this one snippet is too quiet but the track slider must stay"
+  ],
+  "examples": [
+    {
+      "work": "Pro Tools",
+      "kind": "software",
+      "year": null,
+      "how": "Editors adjust the level of each clip directly in the timeline."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Export OMF files from Premiere to Pro Tools | Premiere",
+      "url": "https://helpx.adobe.com/premiere/desktop/render-and-export/export-files/supported-features-for-exporting-omf-files-for-pro-tools.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Audio Gain Explained: Gain Staging & Input Gain Tips",
+      "url": "https://www.masteringbox.com/learn/audio-gain",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

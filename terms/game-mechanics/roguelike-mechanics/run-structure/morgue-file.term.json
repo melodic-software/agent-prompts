@@ -1,0 +1,31 @@
+{
+  "term": "Morgue file",
+  "aka": [],
+  "meaning": "After your hero dies, the game saves a text document with the full record: gear, skills, kills, last messages and how it ended.",
+  "definition": "Text record a roguelike writes when a run ends, listing the character's equipment, skills, events and death.",
+  "phrases": [
+    "text document listing everything my dead hero had",
+    "I want players to share a full record of a run",
+    "where can I read how my last dungeon character died",
+    "i want to show a forum exactly how my fifteen-hour character got killed",
+    "what people paste from dungeon crawl stone soup to ask what they did wrong",
+    "there is a .txt in the game folder with my warrior's inventory and last fight",
+    "dead character report saved as txt",
+    "do dead wizards get a coroner's paper saying what killed them"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Dungeon Crawl Stone Soup options guide",
+      "url": "https://raw.githubusercontent.com/crawl/crawl/master/crawl-ref/docs/options_guide.txt",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Morgue Files - Cogmind / Grid Sage Games",
+      "url": "https://www.gridsagegames.com/blog/2015/10/morgue-files/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

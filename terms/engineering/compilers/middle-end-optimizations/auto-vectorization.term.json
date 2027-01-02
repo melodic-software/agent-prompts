@@ -1,0 +1,44 @@
+{
+  "term": "Auto-vectorization",
+  "aka": ["Automatic vectorization"],
+  "meaning": "The compiler by itself turns a loop that handles one number at a time into one that handles several numbers with each instruction.",
+  "definition": "Loop and straight-line code optimization converting scalar operations into SIMD instructions without manual annotation.",
+  "phrases": [
+    "my simple loop got four times faster just by changing compiler settings",
+    "make the compiler process several array elements at once for me",
+    "why did the compiler refuse to use wide instructions for this loop",
+    "i don't want to write sse by hand, can't gcc do that for my loop",
+    "with gcc -o3 my array sum suddenly uses those wide xmm registers",
+    "i only add two lists, and the assembly does four additions at once",
+    "compiler makes simd from plain loop",
+    "the baker's machine slices eight loaves in one go and nobody told it to"
+  ],
+  "examples": [
+    {
+      "work": "GCC",
+      "kind": "software",
+      "year": null,
+      "how": "Can turn suitable loops into SIMD code when optimizing."
+    },
+    {
+      "work": "LLVM",
+      "kind": "software",
+      "year": null,
+      "how": "Has one vectorizer for loops and one for straight-line code."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Auto-Vectorization in LLVM",
+      "url": "https://llvm.org/docs/Vectorizers.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Automatic vectorization",
+      "url": "https://en.wikipedia.org/wiki/Automatic_vectorization",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

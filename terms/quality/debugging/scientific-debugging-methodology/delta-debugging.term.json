@@ -1,0 +1,31 @@
+{
+  "term": "Delta debugging",
+  "aka": [],
+  "meaning": "A tool keeps cutting pieces out of a huge file that makes a program fail, and tests again each time, until only the harmful bit is left.",
+  "definition": "Automated hypothesis-trial-result method that systematically narrows failure-inducing inputs or changes to a minimal set.",
+  "phrases": [
+    "shrink a giant input file to the few lines that cause the failure",
+    "automatically remove everything that does not matter for the error",
+    "ten megabyte web page breaks the browser, which part is it",
+    "some part of this giant settings file kills the program, let a script find which",
+    "andreas zeller's method that shrank a mozilla page to a single select tag",
+    "the tool throws away chunks, tests again, and the file gets smaller and smaller",
+    "algorithm that shrinks failing input automatically",
+    "take ingredients out of the recipe by machine until only the one causing the rash remains"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Delta debugging",
+      "url": "https://en.wikipedia.org/wiki/Delta_debugging",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reducing Failure-Inducing Inputs, The Debugging Book",
+      "url": "https://www.debuggingbook.org/html/DeltaDebugger.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

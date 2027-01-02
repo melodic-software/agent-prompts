@@ -1,0 +1,34 @@
+{
+  "term": "View transform",
+  "aka": ["Display rendering transform", "DRT"],
+  "meaning": "The last step that turns the huge brightness range of a 3D or film scene into a picture that looks right on a given screen.",
+  "definition": "Transform rendering scene-referred values for a particular display, including tone mapping and gamut mapping.",
+  "phrases": [
+    "bright colored lights in my render look harsh and turn odd colors",
+    "make the 3D render look natural on a normal monitor",
+    "the menu in 3D software with Standard, Filmic and AgX",
+    "my saved png does not match the viewport, something at the very end changes it",
+    "nuke's little dropdown above the viewer, changes only what i see, not the pixels",
+    "render looks harsh, i pick another entry and it softens, lamps untouched",
+    "final conversion, render to monitor",
+    "like developing a negative into a print, the last stage for computer scenes",
+    "display transform",
+    "ODT",
+    "output transform"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Color Management - Blender 4.5 LTS Manual",
+      "url": "https://docs.blender.org/manual/en/4.5/render/color_management.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OCIO, Display Transforms and Misconceptions",
+      "url": "https://chrisbrejon.com/articles/ocio-display-transforms-and-misconceptions/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

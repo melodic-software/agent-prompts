@@ -1,0 +1,31 @@
+{
+  "term": "Fixed-size chunking",
+  "aka": ["fixed-length chunking"],
+  "meaning": "Cutting documents into equally long pieces for an assistant to search, by counting words or characters, even if a cut lands in mid-sentence.",
+  "definition": "Chunking into segments of a set token, word or character count, regardless of content.",
+  "phrases": [
+    "my document pieces break off in the middle of a sentence",
+    "simplest way to split files into equal pieces for AI search",
+    "knowledge base tool splits my manual every 500 words, even through tables",
+    "need the quickest way to chop up a thousand files, it needn't be clever",
+    "like old text messages that got split after 160 characters",
+    "each part has exactly 300 words and the last one stops in the middle of a",
+    "cut text every 500 characters",
+    "bread slicing machine, every slice the same, never mind the raisins"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "How content chunking works for knowledge bases (Amazon Bedrock)",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/kb-chunking.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Chunking Strategies for LLM Applications (Pinecone)",
+      "url": "https://www.pinecone.io/learn/chunking-strategies/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

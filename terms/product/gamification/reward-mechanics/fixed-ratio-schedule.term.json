@@ -1,0 +1,31 @@
+{
+  "term": "Fixed-ratio schedule",
+  "aka": ["FR schedule", "fixed-ratio reinforcement"],
+  "meaning": "You get the reward after doing something a set number of times, such as a free coffee after every ten, and you know exactly how many are left.",
+  "definition": "Reinforcement schedule delivering a reinforcer after a set number of responses.",
+  "phrases": [
+    "coffee card where every tenth drink is free",
+    "give a reward after every five completed tasks",
+    "workers paid for each batch of pieces they finish",
+    "want customers to come back, a stamp per visit and a gift at a known count",
+    "100 coins in super mario give you an extra life",
+    "i shoot down ten ships and get a bomb, always exactly after ten",
+    "prize after every nth time",
+    "for every five dishes i wash grandma gives me one cookie, i count along"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "6.3 Operant Conditioning - OpenStax Psychology 2e",
+      "url": "https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Positive reinforcement",
+      "url": "https://en.wikipedia.org/wiki/Positive_reinforcement",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

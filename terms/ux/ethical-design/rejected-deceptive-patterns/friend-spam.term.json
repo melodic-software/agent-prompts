@@ -1,0 +1,44 @@
+{
+  "term": "Friend spam",
+  "aka": [],
+  "meaning": "A service asks for your contacts for a harmless reason, then sends them messages that look as if you wrote them.",
+  "definition": "Deceptive pattern that obtains contacts under a pretext, then messages them in the user's name.",
+  "phrases": [
+    "an app emailed everyone I know in my name",
+    "invite feature that never messages contacts without clear permission",
+    "joined a professional network and my old boss got invitations from me",
+    "my colleagues ask why i keep inviting them to something, and i never did",
+    "the path app that texted people's whole phone book early in the morning",
+    "it asked to find people i know, and now my aunt got a text from me",
+    "address book, messages sent without asking",
+    "i lent someone my christmas card list and they wrote to everybody as me"
+  ],
+  "examples": [
+    {
+      "work": "LinkedIn",
+      "kind": "website",
+      "year": null,
+      "how": "Settled a lawsuit over repeated invitation emails sent in members' names."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Friend Spam",
+      "url": "https://old.deceptive.design/friend_spam/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "An Ontology of Dark Patterns Knowledge (Gray et al.)",
+      "url": "https://arxiv.org/pdf/2309.09640",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Responsible Design Part 2 of 14: Friend Spam or Contact Harvesting",
+      "url": "https://think.design/?p=3485",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

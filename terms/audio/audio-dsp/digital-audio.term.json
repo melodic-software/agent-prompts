@@ -1,0 +1,37 @@
+{
+  "term": "Digital audio",
+  "aka": [],
+  "meaning": "Sound kept as a long list of numbers, so a computer can store, copy and change it.",
+  "definition": "Sound represented as a sequence of numbers sampled from its signal.",
+  "phrases": [
+    "how does a computer store sound as numbers",
+    "copy a recording many times without it getting worse",
+    "what happens to my voice when a phone records it",
+    "i want to save my old tapes on the computer so they never fade",
+    "like audacity showing dots along the wave when you zoom far in",
+    "my voice turns into a file that can be copied forever",
+    "sound stored as sampled numbers",
+    "grandma: music that lives inside the computer instead of on records"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "9 Digital Signal Processing",
+      "url": "https://www.tonmeister.ca/main/textbook/intro_to_sound_recordingch10.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of motion picture terms",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_motion_picture_terms",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Bit Depth in Audio? Explaining Digital Audio",
+      "url": "https://www.masteringbox.com/learn/bit-depth",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Lemmatization",
+  "aka": [],
+  "meaning": "Turning each form of a word into its dictionary entry, so that \"better\" counts as \"good\" and \"ran\" counts as \"run\".",
+  "definition": "Reduction of inflected word forms to their dictionary form, the lemma, using vocabulary and morphology.",
+  "phrases": [
+    "searching for \"mouse\" does not find texts that say \"mice\"",
+    "turn every word in a text into its proper dictionary form",
+    "counting words in a novel treats \"went\" and \"go\" as different",
+    "my word count lists go, goes, went and gone as four separate words",
+    "spacy gives me be for was and were",
+    "i look up children in the dictionary and have to go to child",
+    "word forms back to base form",
+    "latin teacher here, software that turns every ending back into the form in the word list"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Keyword (IEKO)",
+      "url": "https://www.isko.org/cyclo/keyword.htm",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Lemmatization",
+      "url": "https://en.wikipedia.org/wiki/Lemmatization",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

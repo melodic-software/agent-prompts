@@ -1,0 +1,43 @@
+{
+  "term": "Camber angle",
+  "aka": ["camber", "wheel camber"],
+  "meaning": "How far the wheels lean in or out at the top when you look at the car from the front.",
+  "definition": "Wheel’s inward or outward tilt from vertical, negative when the top leans inward.",
+  "phrases": [
+    "wheels look tilted inward at the top on race cars",
+    "get more grip in corners by leaning the wheels",
+    "inner edge of my tires wears out first, what setting is it",
+    "my tires only touch the road with their outer shoulder in turns, how should the wheels stand",
+    "basketball wheelchairs have slanted wheels, what is that slant called on cars",
+    "from the front the two wheels look like a slash and a backslash",
+    "wheels tilted top inward degrees setup",
+    "carpenter here, that wheel is not plumb, is it meant to be crooked"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RBD Car Rig",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/rbdcarrig.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Camber angle",
+      "url": "https://en.wikipedia.org/wiki/Camber_angle",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Racing and Motorsports Terms Glossary",
+      "url": "https://www.paradigmshiftracing.com/racing-basics/racing-and-motorsports-terms-glossary",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to Drift: Techniques for Sustained Slides | drivingfast.net",
+      "url": "https://www.drivingfast.net/drifting/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

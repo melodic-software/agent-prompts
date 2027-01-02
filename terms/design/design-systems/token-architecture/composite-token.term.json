@@ -1,0 +1,31 @@
+{
+  "term": "Composite token",
+  "aka": ["composite design token"],
+  "meaning": "One stored name that holds several style values together, such as a heading's font, size, weight and line spacing, so they are always applied as a set.",
+  "definition": "Design token whose value combines several named child values that are applied together.",
+  "phrases": [
+    "save a shadow's offset, blur and color under a single name",
+    "people copy our heading size but forget its weight and line spacing",
+    "Tokens Studio entry that holds font, size and weight together",
+    "i need five separate names to describe one heading, can it be a single one",
+    "figma text styles keep font and line height together, i want that in our json",
+    "under body-large in the json there's a little group with four entries",
+    "typography shadow grouped variable json",
+    "like a menu deal: burger, fries and drink under one number, but for text looks"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Design Tokens Format Module",
+      "url": "https://www.designtokens.org/tr/drafts/format/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to name design tokens",
+      "url": "https://thedesignsystem.guide/design-tokens-naming-playbook",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

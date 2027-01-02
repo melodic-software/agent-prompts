@@ -1,0 +1,31 @@
+{
+  "term": "Prompt template",
+  "aka": [],
+  "meaning": "Instead of facing an empty box, you reuse a ready-made request to an AI with blanks, such as topic and tone, and fill in only those.",
+  "definition": "Reusable prompt with fixed text and placeholders for variables.",
+  "phrases": [
+    "I keep retyping the same long request to the AI with small changes",
+    "ready-made AI request with blanks to fill in",
+    "fixed wording sent to the AI, only the customer name changes",
+    "my colleagues all write their own request, i want one with gaps for everybody",
+    "mad libs for chatgpt, put in the product and the mood, the rest stays",
+    "i only type the city and the date, the remaining question is already there",
+    "reusable ai request with gaps",
+    "form letter with 'dear so-and-so', only the reader is a computer"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Prompt template syntax (Microsoft Semantic Kernel)",
+      "url": "https://learn.microsoft.com/en-us/semantic-kernel/concepts/prompts/prompt-template-syntax",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training",
+      "url": "https://arxiv.org/html/2401.05566",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

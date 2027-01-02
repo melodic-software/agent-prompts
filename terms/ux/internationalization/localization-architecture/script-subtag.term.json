@@ -1,0 +1,31 @@
+{
+  "term": "Script subtag",
+  "aka": [],
+  "meaning": "The four-letter part in the middle of a language code that tells which alphabet or characters are used, such as Cyrl or Latn for Serbian.",
+  "definition": "Optional four-letter language tag subtag naming the writing system, such as Hans or Latn.",
+  "phrases": [
+    "what does Hant mean in zh-Hant",
+    "mark text as traditional instead of simplified Chinese characters",
+    "difference between sr-Latn and sr-Cyrl on a website",
+    "our serbian site exists in two alphabets, how do i label each version",
+    "iphone app has a folder called zh-Hans, what are those four letters",
+    "there is a longer bit in the middle of uz-Cyrl-UZ",
+    "four letters for the alphabet latn cyrl",
+    "i catalog books, same language but some in cyrillic and some in latin letters, how to mark that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Language tags in HTML and XML (W3C)",
+      "url": "https://www.w3.org/International/articles/language-tags/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RFC 5646",
+      "url": "https://www.rfc-editor.org/rfc/rfc5646",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

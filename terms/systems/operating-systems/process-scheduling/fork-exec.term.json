@@ -1,0 +1,37 @@
+{
+  "term": "Fork-exec",
+  "aka": ["fork and exec", "Fork and execute"],
+  "meaning": "The Unix way to start another program: the running one makes a copy of itself, and the copy then turns into the new program.",
+  "definition": "Unix process creation pattern: a process forks, then the child execs the new program.",
+  "phrases": [
+    "how does a shell start another command",
+    "why does a program copy itself before starting a different one",
+    "system call trace shows a copy being made before each command",
+    "homework: write a mini shell in c that launches ls and waits for it",
+    "how bash launches what i type: first a twin, then the twin becomes ls",
+    "ps shows my script twice for a blink, then the second one is called grep",
+    "duplicate yourself, then become other program",
+    "biologist: a program splits like a cell and one half becomes a different animal"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "posix_spawn - The Open Group Base Specifications",
+      "url": "https://pubs.opengroup.org/onlinepubs/9799919799/functions/posix_spawn.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "libFuzzer documentation",
+      "url": "https://llvm.org/docs/LibFuzzer.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fork-exec",
+      "url": "https://en.wikipedia.org/wiki/Fork-exec",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

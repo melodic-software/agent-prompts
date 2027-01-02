@@ -1,0 +1,37 @@
+{
+  "term": "Feature engineering",
+  "aka": [],
+  "meaning": "Turning raw records into more telling columns by hand and know-how, such as making \"days since last purchase\" from a list of dates, so that predictions improve.",
+  "definition": "Creating, transforming and selecting input features with domain knowledge to ease learning.",
+  "phrases": [
+    "which new columns can I make from dates and prices to predict better",
+    "turn a birth date and order history into something a program can use",
+    "contest winners say clever extra columns beat a fancier program",
+    "raw timestamps don't help my predictor, what could i calculate from them myself",
+    "titanic on kaggle, people pull mr, mrs and master out of the passenger names",
+    "i divide debt by income in a new column and suddenly it predicts better",
+    "make clever new columns by hand",
+    "like a cook who chops and marinates before cooking, but with spreadsheet data"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Time-related feature engineering, scikit-learn",
+      "url": "https://scikit-learn.org/stable/auto_examples/applications/plot_cyclical_feature_engineering.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "One missing piece in Vision and Language: A Survey on Comics Understanding",
+      "url": "https://arxiv.org/html/2409.09502v2",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Feature engineering",
+      "url": "https://en.wikipedia.org/wiki/Feature_engineering",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

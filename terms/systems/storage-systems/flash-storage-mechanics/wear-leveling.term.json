@@ -1,0 +1,38 @@
+{
+  "term": "Wear leveling",
+  "aka": [],
+  "meaning": "A memory-chip drive spreads its erasing and saving over all its cells, so that no single spot is used up long before the others.",
+  "definition": "Distribution of program/erase cycles evenly across flash blocks to extend device life.",
+  "phrases": [
+    "does saving the same file repeatedly burn out one spot",
+    "how do memory cards avoid one area dying first",
+    "make flash in my small device last longer with frequent saving",
+    "my microcontroller saves a counter each minute to the same address, will the chip die there",
+    "ESP32 flash library that keeps rotating which sector gets used",
+    "I save in one place, but the chip picks a different spot every time",
+    "spread flash saves evenly",
+    "like rotating the tyres on a car so they all get old together, for USB sticks"
+  ],
+  "examples": [
+    {
+      "work": "UBIFS",
+      "kind": "software",
+      "year": null,
+      "how": "A Linux flash file system that leaves wear leveling to UBI."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wear leveling",
+      "url": "https://en.wikipedia.org/wiki/Wear_leveling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A way to do atomic writes",
+      "url": "https://lwn.net/Articles/789600/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

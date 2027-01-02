@@ -1,0 +1,38 @@
+{
+  "term": "Data dictionary",
+  "aka": [],
+  "meaning": "A reference list of every piece of information a system stores, telling what each field is called, what it means, its format and which values are allowed.",
+  "definition": "Metadata repository defining each data element's name, meaning, type, allowed values and origin.",
+  "phrases": [
+    "what does this column mean and which values are allowed",
+    "one place that explains every field in our database",
+    "dataset download came with a table explaining each column",
+    "i inherited a database and have no idea what half the fields are for",
+    "kaggle titanic page has a table saying sibsp means siblings and spouses aboard",
+    "the column says stat_cd and i have to look up that 3 means cancelled",
+    "list explaining all database fields",
+    "maps have a legend, where is the legend for this giant spreadsheet"
+  ],
+  "examples": [
+    {
+      "work": "Oracle Database",
+      "kind": "software",
+      "year": null,
+      "how": "Keeps built-in read-only tables and views that describe the database itself."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HL7 Version 2.5.1, Chapter 2: Control",
+      "url": "https://www.hl7.eu/HL7v2x/v251/std251/ch02.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data dictionary",
+      "url": "https://en.wikipedia.org/wiki/Data_dictionary",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

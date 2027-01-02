@@ -1,0 +1,38 @@
+{
+  "term": "Vacuous truth",
+  "aka": ["vacuously true"],
+  "meaning": "A claim about all things of some kind counts as correct because there are none of them, such as \"all phones in this empty room are off\".",
+  "definition": "Truth of a conditional or universal statement solely because its antecedent cannot be satisfied.",
+  "phrases": [
+    "why is a statement about every item in an empty list correct",
+    "if the first part never happens, the whole if sentence counts as right",
+    "my all() check returns true for an empty list",
+    "my shop accepts an empty cart because it says every item is in stock",
+    "logic class table where false implies anything comes out true",
+    "i have no pets and say all my pets can fly, and nobody can prove me wrong",
+    "claim about nothing is always right",
+    "i did all my homework, there was none, so am i lying"
+  ],
+  "examples": [
+    {
+      "work": "Python",
+      "kind": "software",
+      "year": null,
+      "how": "The function all() returns True for an empty list."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Java Language Specification, chapter 16: Definite Assignment",
+      "url": "https://docs.oracle.com/javase/specs/jls/se21/html/jls-16.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Vacuous truth",
+      "url": "https://en.wikipedia.org/wiki/Vacuous_truth",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

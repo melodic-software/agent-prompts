@@ -1,0 +1,38 @@
+{
+  "term": "Justified text",
+  "aka": ["justification", "justified alignment", "full justification"],
+  "meaning": "Text with both the left and right edges perfectly straight, as in many books and newspapers, because the gaps between words are stretched.",
+  "definition": "Text aligned flush on both margins by adjusting spacing in each full line.",
+  "phrases": [
+    "make both sides of my column straight",
+    "strange wide gaps between words in my essay",
+    "novel pages where every line ends at exactly the same place",
+    "my report frays on one side, boss wants it as a clean block",
+    "ctrl+j in word makes my paragraph a neat rectangle",
+    "every line reaches from margin to margin but the spaces are all different",
+    "text block even both sides",
+    "bricklayer here: i want the paragraph like a wall, level at both ends"
+  ],
+  "examples": [
+    {
+      "work": "Gutenberg Bible",
+      "kind": "book",
+      "year": 1455,
+      "how": "Its two columns have even left and right edges."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Typographic alignment",
+      "url": "https://en.wikipedia.org/wiki/Typographic_alignment",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "text-align - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/text-align",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

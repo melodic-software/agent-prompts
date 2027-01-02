@@ -1,0 +1,31 @@
+{
+  "term": "Layout shift",
+  "aka": ["content jumping", "Layout instability"],
+  "meaning": "Things on a page suddenly move while I am reading or about to tap, because something above them appeared late and pushed them away.",
+  "definition": "Unexpected movement of visible content between two frames, not caused by user input.",
+  "phrases": [
+    "I tapped the wrong button because the page moved",
+    "stop text from being pushed down when an ad loads",
+    "news site on my phone keeps losing my reading place",
+    "i wanted to press cancel, a banner slid in and i bought the thing",
+    "google's people also search for box drops in exactly where i wanted to tap",
+    "the line i'm reading hops three fingers down, again and again",
+    "page content jumps while loading",
+    "somebody keeps pulling the tablecloth while i reach for my glass, on this website"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Cumulative Layout Shift (CLS) - web.dev",
+      "url": "https://web.dev/articles/cls",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LayoutShift - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/LayoutShift",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Bounding capsule",
+  "aka": ["capsule"],
+  "meaning": "An invisible pill shape, a tube with round ends, fitted tightly around a limb or person so that a game can quickly tell whether anything comes near.",
+  "definition": "Bounding volume formed by sweeping a sphere along a line segment, stored as segment and radius.",
+  "phrases": [
+    "pill shape around a character for quick overlap checks",
+    "which simple shape fits an arm better than a ball or box",
+    "invisible pill around a person in a game engine",
+    "a box around my runner has too much empty space at the corners, need something rounder and tall",
+    "those sausage shapes around the fighters' arms in smash bros hitbox pictures",
+    "a see-through sausage is drawn around my model's leg",
+    "sausage shape wrapped around limb",
+    "like packing a person into a giant vitamin tablet to tell who is close"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RBD Packed Object",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/dop/rbdpackedobject.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Geometry — physx 5.4.1 documentation",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.4.1/docs/Geometry.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bounding volume",
+      "url": "https://en.wikipedia.org/wiki/Bounding_volume",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

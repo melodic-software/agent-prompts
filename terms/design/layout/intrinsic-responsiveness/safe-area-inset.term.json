@@ -1,0 +1,31 @@
+{
+  "term": "Safe area inset",
+  "aka": [],
+  "meaning": "The distance, measured separately for each side of the screen, that content must move inward so the camera notch, rounded corners or home bar do not cover it.",
+  "definition": "CSS environment variable giving each edge's distance from the viewport to the safe area.",
+  "phrases": [
+    "how many pixels does the phone notch take away at the top",
+    "push my bottom menu up so the home bar does not cover it",
+    "web page on a notched phone has its button under the swipe bar",
+    "my header sits under the iphone notch, how far must i push it down",
+    "iphone x turned sideways, my website needs extra room left and right for the notch",
+    "each side of the phone needs another amount of extra space so nothing is covered",
+    "notch distance top bottom left right",
+    "how far must my words back away from each edge of a phone with a hole"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Environment Variables Module Level 1",
+      "url": "https://www.w3.org/TR/css-env-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "env() CSS function",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/env",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

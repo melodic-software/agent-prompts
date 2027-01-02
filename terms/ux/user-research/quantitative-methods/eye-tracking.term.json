@@ -1,0 +1,51 @@
+{
+  "term": "Eye tracking",
+  "aka": ["gaze tracking"],
+  "meaning": "A camera or special glasses measure exactly where someone is looking, moment by moment, for example on a web page or a shelf.",
+  "definition": "Measurement of point of gaze and eye movements with an eye tracker.",
+  "phrases": [
+    "did people even look at our button",
+    "device that knows which spot on the screen I am looking at",
+    "headset that lets me select things just by looking at them",
+    "want to know what shoppers glance at on the shelf before they grab something",
+    "tobii bar under my monitor knows where i look in the game",
+    "little red dot jumps over the page wherever the person was looking",
+    "measure where people look",
+    "magician: i want proof of where the audience stares while i hide the coin"
+  ],
+  "examples": [
+    {
+      "work": "Apple Vision Pro",
+      "kind": "device",
+      "year": null,
+      "how": "The wearer selects things by looking at them and pinching the fingers."
+    },
+    {
+      "work": "PlayStation VR2",
+      "kind": "device",
+      "year": null,
+      "how": "Sensors inside the headset follow the player's eyes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gaze and commit - Mixed Reality, Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/windows/mixed-reality/design/gaze-and-commit",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Eye tracking",
+      "url": "https://en.wikipedia.org/wiki/Eye_tracking",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Label Placement in Forms (UXmatters)",
+      "url": "https://www.uxmatters.com/mt/archives/2006/07/label-placement-in-forms.php",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

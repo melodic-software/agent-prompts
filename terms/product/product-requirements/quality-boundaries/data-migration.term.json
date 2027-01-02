@@ -1,0 +1,37 @@
+{
+  "term": "Data migration",
+  "aka": [],
+  "meaning": "Moving everything you have stored from an old system into a new one, reshaping it so that it fits there, without losing or mangling anything.",
+  "definition": "Transfer of existing data between storage systems, formats or schemas, with any needed transformation and validation.",
+  "phrases": [
+    "move all our customer records from the old program to the new one",
+    "old records don't fit the layout of the new system",
+    "switching shop software and keeping ten years of orders",
+    "we are leaving our twenty year old inventory program, how do the articles get across",
+    "tsb bank in 2018, customers locked out after all accounts were transferred to another platform",
+    "exported everything as csv and half the columns don't match the other program's import",
+    "transfer records between software systems",
+    "moving house, but with customer files, and the new cupboards have different drawers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What is a database migration?",
+      "url": "https://cloud.google.com/discover/what-is-database-migration",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Data migration",
+      "url": "https://en.wikipedia.org/wiki/Data_migration",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is data migration?",
+      "url": "https://www.ibm.com/content/adobe-cms/us/en/think/topics/data-migration",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Test shard",
+  "aka": ["shard"],
+  "meaning": "One of the numbered portions into which a long list of automatic checks is cut, so that each computer runs only its own portion.",
+  "definition": "One portion of a partitioned test suite, executed independently on its own worker.",
+  "phrases": [
+    "the log says 3 of 8 and shows only some of the checks",
+    "rerun only the one portion of the checks that failed",
+    "one of our eight check machines always finishes long after the others",
+    "part 5 keeps timing out while the rest finish in three minutes, what is in it",
+    "playwright command ends with 2/4, which tests are in my quarter",
+    "boxes named tests 1 to tests 10 and only number 7 is red",
+    "one numbered slice of tests",
+    "four teachers share the exams to correct, what do you call my pile"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Sharding (Playwright)",
+      "url": "https://playwright.dev/docs/test-sharding",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Test encyclopedia (Bazel)",
+      "url": "https://bazel.build/reference/test-encyclopedia",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

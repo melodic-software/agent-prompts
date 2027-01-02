@@ -1,0 +1,53 @@
+{
+  "term": "Threat modeling",
+  "aka": [],
+  "meaning": "Before building, a team sits down with a drawing of the system and works out who might attack it, how, and what to do about it.",
+  "definition": "Structured analysis of a system design to identify threats, rate them and choose mitigations.",
+  "phrases": [
+    "workshop where we imagine how someone could attack our app",
+    "find weaknesses in a design before any code exists",
+    "whiteboard session asking what can go wrong and what we do about it",
+    "before we write the payment app i want to list who would rob it and how",
+    "adam shostack's four questions, starting with what are we working on",
+    "we stick notes on a sketch of our app wherever a crook might get in",
+    "think like attacker before building",
+    "where would the fox get in, asks the farmer before he builds the hen house",
+    "threat model",
+    "threat modeling",
+    "threat modelling"
+  ],
+  "examples": [
+    {
+      "work": "Threat Modeling: Designing for Security",
+      "kind": "book",
+      "year": 2014,
+      "how": "Adam Shostack's practical guide to the method."
+    },
+    {
+      "work": "OWASP Threat Dragon",
+      "kind": "software",
+      "year": null,
+      "how": "Lets teams draw a system and record threats on the diagram."
+    },
+    {
+      "work": "Threat Modeling Manifesto",
+      "kind": "website",
+      "year": null,
+      "how": "States the values and principles of the practice."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Threat model",
+      "url": "https://en.wikipedia.org/wiki/Threat_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Threat Modeling Cheat Sheet",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

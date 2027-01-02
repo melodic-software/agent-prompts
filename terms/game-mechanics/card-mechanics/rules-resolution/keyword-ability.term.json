@@ -1,0 +1,63 @@
+{
+  "term": "Keyword ability",
+  "aka": ["keyword", "keyword mechanic"],
+  "meaning": "One short word on a card stands for a whole rule that many cards share, so the rule need not be written out.",
+  "definition": "Ability named by a word or short phrase whose full rule is defined elsewhere.",
+  "phrases": [
+    "cards just say Flying or Taunt instead of explaining it",
+    "make my card text shorter when many cards do the same thing",
+    "bold words on Hearthstone cards that stand for a longer rule",
+    "my cards are drowning in text, can one term replace the same three lines",
+    "hearthstone just prints stealth or rush and everyone knows what it does",
+    "only one bold word on the card, i had to look up what it does",
+    "single word replaces long rule",
+    "like road signs, one symbol instead of a whole paragraph, but on cards"
+  ],
+  "examples": [
+    {
+      "work": "Magic: The Gathering",
+      "kind": "game",
+      "year": 1993,
+      "how": "Words such as Flying and Trample replace full rules text."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Keywords and Abilities",
+      "url": "https://rules.gatcg.com/glossary/keywords-and-abilities",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Magic: The Gathering rules",
+      "url": "https://en.wikipedia.org/wiki/Magic:_The_Gathering_rules",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Card Games - What's in a Keyword",
+      "url": "https://www.gamedeveloper.com/game-platforms/card-games-what-s-in-a-keyword",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "MTG keywords and what they mean - Wargamer",
+      "url": "https://www.wargamer.com/magic-the-gathering/mtg-keywords",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Last updated on August 26, 2024",
+      "url": "https://draftsim.com/mtg-keyword-ability/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ability - New Hearthstone Wiki",
+      "url": "https://hearthstone.wiki.gg/wiki/Mechanic",
+      "kind": "community",
+      "checked": "2027-01-02"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

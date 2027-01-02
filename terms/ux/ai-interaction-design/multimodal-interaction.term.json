@@ -1,0 +1,37 @@
+{
+  "term": "Multimodal interaction",
+  "aka": ["multimodal interface"],
+  "meaning": "Being able to communicate with a system in several ways together, such as talking while pointing, or sending a picture with words.",
+  "definition": "Human-computer interaction combining two or more input or output modalities.",
+  "phrases": [
+    "I want to point at something and say what to do with it",
+    "let users mix voice, typing and photos in one request",
+    "the assistant can see my camera while I talk to it",
+    "an app you can both speak to and tap",
+    "send a screenshot and ask a question about it by voice",
+    "use more than one way of input at the same time",
+    "what is it when a computer takes pictures and sound and text",
+    "in the car I talk and also press the screen"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "developers.meta.com",
+      "url": "https://developers.meta.com/vr/design/controllers",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wearable Haptic Technology for 3D Selection and Guidance",
+      "url": "https://ediss.sub.uni-hamburg.de/bitstream/ediss/8926/1/DissertationCompressed10MB.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "UI designer",
+      "url": "https://en.wikipedia.org/wiki/UI_designer",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "SSTable",
+  "aka": ["sorted string table"],
+  "meaning": "The database writes its records to disk as a file ordered by key that is never changed afterward, only merged into newer ones.",
+  "definition": "Immutable on-disk file of key-value pairs sorted by key.",
+  "phrases": [
+    "what are the many Data.db files in my Cassandra folder",
+    "file format with ordered keys that is written once and never edited",
+    "why does an update create another file instead of changing the old one",
+    "how can a database find a key quickly in a file it may only write once",
+    "leveldb folder full of .ldb files in my chrome profile",
+    "a new file appears every time memory fills up, and the old ones never change",
+    "unchangeable disk file ordered by key",
+    "like a printed phone book: alphabetical, can't be corrected, only reissued with the new entries"
+  ],
+  "examples": [
+    {
+      "work": "Apache Cassandra",
+      "kind": "software",
+      "year": null,
+      "how": "Stores table data on disk in such files."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Apache Cassandra documentation: Storage Engine",
+      "url": "https://cassandra.apache.org/doc/latest/cassandra/architecture/storage-engine.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hotcloud18 paper kadekodi",
+      "url": "https://usenix.org/system/files/conference/hotcloud18/hotcloud18-paper-kadekodi.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

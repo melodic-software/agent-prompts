@@ -1,0 +1,39 @@
+{
+  "term": "Map control",
+  "aka": [],
+  "meaning": "Owning more of the playing field than your opponent: you move freely, take the good spots and items, and they are stuck at home.",
+  "definition": "Command of key map areas, granting safe movement, vision and access to resources.",
+  "phrases": [
+    "the enemy is everywhere and I cannot leave my base",
+    "how do good players always get the best weapons and armor first",
+    "want teams to fight over space and not only over kills",
+    "we win our shootouts but still sit cornered and never know where they are",
+    "counter-strike they hold banana and middle and we can't get out of spawn",
+    "my team's color covers just a corner and theirs nearly everything",
+    "hold more ground opponent boxed in",
+    "my chess teacher says take the middle and the other side can't breathe"
+  ],
+  "examples": [
+    {
+      "work": "Company of Heroes",
+      "kind": "game",
+      "year": 2006,
+      "how": "Held sectors supply resources, so armies fight over ground."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Map balance (The Level Design Book)",
+      "url": "https://book.leveldesignbook.com/process/combat/balance",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Are We Fighting For? Winning and Victory Conditions in RTS",
+      "url": "https://www.gamedeveloper.com/design/what-are-we-fighting-for-winning-and-victory-conditions-in-rts",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

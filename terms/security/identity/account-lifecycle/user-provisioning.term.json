@@ -1,0 +1,31 @@
+{
+  "term": "User provisioning",
+  "aka": ["Account provisioning", "Identity provisioning"],
+  "meaning": "When someone joins or changes jobs, the accounts and access rights they need in the company's systems are set up for them.",
+  "definition": "Creating and maintaining a user's accounts and access rights in target systems.",
+  "phrases": [
+    "New colleague should have every account ready on the first day",
+    "Set up mail, chat and file access for new staff automatically",
+    "I started a job and waited a week for my logins",
+    "every new hire means me clicking through nine systems to make them logins",
+    "first day at work, opened okta and slack, zoom and mail were all there already",
+    "hr adds a name and a minute later there's a mailbox and a shared folder",
+    "new employee accounts setup all systems",
+    "like a coat peg with my name on the first school day, but for logins"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What is app provisioning in Microsoft Entra ID?",
+      "url": "https://learn.microsoft.com/en-us/entra/identity/app-provisioning/user-provisioning",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "User provisioning",
+      "url": "https://en.wikipedia.org/wiki/User_provisioning",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

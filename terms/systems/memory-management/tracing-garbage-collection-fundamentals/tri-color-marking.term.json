@@ -1,0 +1,31 @@
+{
+  "term": "Tri-color marking",
+  "aka": ["tri-color abstraction"],
+  "meaning": "During cleanup, sort everything into three groups: not seen yet, seen but its links not followed yet, and completely done. Whatever stays unseen is thrown away.",
+  "definition": "Marking abstraction with white unreached, gray reached but unscanned, and black fully scanned objects.",
+  "phrases": [
+    "cleanup must remember what is done and what is still waiting",
+    "how can memory cleanup stop halfway and continue later",
+    "what do white, gray and black objects mean in Go",
+    "my own collector must run in small steps, how do i keep track of progress",
+    "lua cleans in small steps and calls its things white, gray and black",
+    "i paint objects i have seen, and those whose links i followed get another shade",
+    "white gray black object groups",
+    "painter: bare, first coat, finished, how does that help to clean up memory"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Memory Management Reference: Glossary T",
+      "url": "https://www.memorymanagement.org/glossary/t.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tracing garbage collection",
+      "url": "https://en.wikipedia.org/wiki/Tracing_garbage_collection",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

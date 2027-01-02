@@ -1,0 +1,49 @@
+{
+  "term": "Plaintext",
+  "aka": ["cleartext"],
+  "meaning": "The original readable information that is not scrambled.",
+  "definition": "Unencrypted data that is the input to encryption or the output of decryption.",
+  "phrases": [
+    "passwords were saved readable, what is that called",
+    "the message before it gets locked",
+    "unscrambled original text",
+    "someone can read our data straight off the disk",
+    "what you get after decrypting",
+    "opposite of the scrambled output",
+    "sent over the network with no protection",
+    "readable secrets in a config file"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 5116: An Interface and Algorithms for Authenticated Encryption",
+      "url": "https://www.rfc-editor.org/rfc/rfc5116",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Archer Rohloff Security Privacy",
+      "url": "https://web.njit.edu/~rohloff/papers/2015/Archer_Rohloff_Security_Privacy.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Seny thesis",
+      "url": "https://www.cs.umd.edu/~jkatz/THESES/seny-thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Authenticated encryption",
+      "url": "https://en.wikipedia.org/wiki/Authenticated_encryption",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Password Storage Cheat Sheet, OWASP",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Context parallelism",
+  "aka": [],
+  "meaning": "A text is too long for one chip, so it is cut into stretches, and each chip handles its own stretch in every layer while trading what the others need.",
+  "definition": "Parallelism that splits the sequence dimension across devices in all layers, communicating keys and values for attention.",
+  "phrases": [
+    "one very long document does not fit in a single graphics card",
+    "spread one million-word input over several graphics cards",
+    "video generator runs out of memory because the clip is one huge sequence",
+    "hundred thousand tokens blow up one gpu, and batch size is already one",
+    "llama 3 report divides long inputs into chunks over several gpus, what is that method",
+    "every gpu gets only paragraph one, two, three or four of the same text",
+    "split sequence dimension across gpus",
+    "four people read one chapter each of a thick book and keep whispering what matters"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Context parallelism - Hugging Face Accelerate",
+      "url": "https://huggingface.co/docs/accelerate/concept_guides/context_parallelism",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Release Notes",
+      "url": "https://docs.nvidia.com/nemo/automodel/nightly/whats-new/release-notes.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

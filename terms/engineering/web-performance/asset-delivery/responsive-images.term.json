@@ -1,0 +1,37 @@
+{
+  "term": "Responsive images",
+  "aka": [],
+  "meaning": "Pictures on a website that adapt to the visitor's device: the browser gets a suitable size, crop or file type for its screen instead of one file for everyone.",
+  "definition": "HTML techniques letting the browser choose an image variant by viewport, pixel density, layout or format support.",
+  "phrases": [
+    "one huge photo file is sent to every device",
+    "make pictures on my site suit phones, tablets and big monitors",
+    "blog photos eat my mobile data although the screen is tiny",
+    "our travel blog is painful on the phone because of the giant photos",
+    "wordpress makes several copies of my upload and phones get a lighter one",
+    "tablet and phone get a different file for the same spot on my site",
+    "browser picks picture size, crop, format",
+    "one picture for the watch, one for the phone, one for the tv, website decides"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "> Documentation index: https://web.dev/articles/llms.txt",
+      "url": "https://web.dev/articles/serve-responsive-images.md",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Responsive images - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Responsive_images",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Ultimate Guide To Responsive Images On The Web",
+      "url": "https://www.debugbear.com/blog/responsive-images",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

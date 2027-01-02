@@ -1,0 +1,31 @@
+{
+  "term": "Unnecessary re-render",
+  "aka": ["wasted render"],
+  "meaning": "Parts of an app's screen are worked out again although nothing about them has changed, which wastes time and can make it sluggish.",
+  "definition": "Re-render that produces unchanged output, wasting work.",
+  "phrases": [
+    "whole list flashes in the developer tool when I change one item",
+    "stop components from being recalculated when their data stayed the same",
+    "typing in one form field makes every other field work again",
+    "my big table redraws whenever i open a menu that has nothing to do with it",
+    "react scan shows purple boxes all over my page whenever i type",
+    "i put console.log in my footer and it prints every time i type in the search box",
+    "component updates although nothing changed",
+    "repainting the whole house because one light bulb was replaced"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "memo, React",
+      "url": "https://react.dev/reference/react/memo",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rate Limiter API Reference",
+      "url": "https://tanstack.com/pacer/latest/docs/framework/preact/reference/functions/useRateLimitedState",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

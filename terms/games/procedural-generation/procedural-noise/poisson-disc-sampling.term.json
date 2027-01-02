@@ -1,0 +1,31 @@
+{
+  "term": "Poisson-disc sampling",
+  "aka": ["Poisson disk sampling"],
+  "meaning": "Scattering points at random so that none is closer to another than a set distance, which avoids both clumps and a visible grid.",
+  "definition": "Random point sampling that enforces a minimum distance between points, yielding even, irregular spacing.",
+  "phrases": [
+    "my randomly placed trees overlap in some spots and leave holes in others",
+    "place dots at random but always keep a minimum distance between them",
+    "trees in a game forest are irregular, yet never grow into each other",
+    "trees must never stand closer than three meters, but rows look stupid",
+    "the light cells in our eyes are scattered like this, random but never crowded",
+    "dots keep popping up around the old ones until no more fit",
+    "random points minimum spacing",
+    "people on the meadow keep arm's length but don't stand in a line"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Fast Poisson Disk Sampling in Arbitrary Dimensions",
+      "url": "https://www.cs.ubc.ca/~rbridson/docs/bridson-siggraph07-poissondisk.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Poisson disk sampling",
+      "url": "https://en.wikipedia.org/wiki/Poisson_disk_sampling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

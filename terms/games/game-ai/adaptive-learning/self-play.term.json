@@ -1,0 +1,38 @@
+{
+  "term": "Self-play",
+  "aka": [],
+  "meaning": "A program gets better at a game by playing countless matches against copies of itself, without needing human opponents or recorded human games.",
+  "definition": "Reinforcement learning in which an agent improves by playing against current or past copies of itself.",
+  "phrases": [
+    "computer that learned chess by playing against itself",
+    "train a game bot without any human games to learn from",
+    "the computer in WarGames plays tic-tac-toe with itself until it understands",
+    "i have no good opponents for my checkers bot, who should it train against",
+    "alphazero became a chess monster in hours with nobody else at the table",
+    "both sides of the board are the same program and it gets stronger every night",
+    "bot versus its own clone",
+    "i play both hands of cards alone, but a machine would really improve that way"
+  ],
+  "examples": [
+    {
+      "work": "WarGames",
+      "kind": "film",
+      "year": 1983,
+      "how": "A military computer plays tic-tac-toe against itself and learns that nobody wins."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Winning Isn’t Everything: Enhancing Game Development with Intelligent Agents",
+      "url": "https://arxiv.org/pdf/1903.10545",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Self-play",
+      "url": "https://en.wikipedia.org/wiki/Self-play",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

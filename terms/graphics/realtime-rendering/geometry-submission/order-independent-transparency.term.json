@@ -1,0 +1,44 @@
+{
+  "term": "Order-independent transparency",
+  "aka": ["OIT"],
+  "meaning": "Overlapping see-through things, such as glass, smoke and hair, get the right mixed color, no matter which of them the computer draws first.",
+  "definition": "Techniques that composite transparent surfaces correctly, or approximately so, without transparency sorting.",
+  "phrases": [
+    "glass panes look wrong depending on which one is drawn first",
+    "see-through objects suddenly swap front and back when I turn the camera",
+    "correct colors where two transparent shapes cut through each other",
+    "smoke, glass and hair cross each other and sorting them never gets it right",
+    "dreamcast got overlapping glass right by itself, many pc games still do not",
+    "two windows behind each other look right now, even if i swap them in the list",
+    "mix transparent layers without sorting",
+    "stack colored foils in any sequence and still get the same tint"
+  ],
+  "examples": [
+    {
+      "work": "Dreamcast",
+      "kind": "device",
+      "year": null,
+      "how": "Its graphics chip sorts transparent surfaces for each pixel by itself."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Order-independent transparency",
+      "url": "https://en.wikipedia.org/wiki/Order-independent_transparency",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Blending (LearnOpenGL)",
+      "url": "https://learnopengl.com/Advanced-OpenGL/Blending",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Compute based Culling, Vulkan Guide",
+      "url": "https://vkguide.dev/docs/gpudriven/compute_culling/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

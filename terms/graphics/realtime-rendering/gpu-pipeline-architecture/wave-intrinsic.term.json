@@ -1,0 +1,31 @@
+{
+  "term": "Wave intrinsic",
+  "aka": ["subgroup operation", "wave operation", "subgroup intrinsic"],
+  "meaning": "A built-in command that lets the threads running in lockstep work out something together, such as their sum, smallest value or whether all agree.",
+  "definition": "Built-in shader function that shares or combines values across a subgroup, such as sum, vote or broadcast.",
+  "phrases": [
+    "add up values across neighboring graphics threads without using memory",
+    "ask in my shader whether all lanes have the same value",
+    "speed up counting by letting 32 threads write only once",
+    "find the brightest of the pixels processed together without a detour through memory",
+    "DirectX shader functions that start with WaveActive, what are they good for",
+    "i call one function and all 32 lanes get the same total back",
+    "shader function sum across lanes",
+    "everyone in the rowing boat calls a number and all know the biggest at once"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "HLSL Shader Model 6.0 Features",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/direct3dhlsl/hlsl-shader-model-6-0-features-for-direct3d-12",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WebGPU Shading Language",
+      "url": "https://www.w3.org/TR/WGSL/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

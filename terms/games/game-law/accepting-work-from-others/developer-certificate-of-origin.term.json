@@ -1,0 +1,38 @@
+{
+  "term": "Developer certificate of origin",
+  "aka": ["DCO"],
+  "meaning": "With each code change, the helper adds a line with their name that promises they have the right to hand it in; no contract is signed.",
+  "definition": "Contributor's sign-off certifying the right to submit a change under the project's license.",
+  "phrases": [
+    "what does the Signed-off-by line in a commit mean",
+    "simple way for helpers to promise the code is theirs, no contract",
+    "my Linux kernel patch was refused because one line was missing",
+    "our helpers hate legal forms, one line per change must be enough to vouch for it",
+    "git commit -s, what am i really promising there",
+    "the check is red because my name and mail are missing under the commit text",
+    "sign each commit, no contract",
+    "like signing the delivery slip for every single parcel, but with code"
+  ],
+  "examples": [
+    {
+      "work": "Linux kernel",
+      "kind": "software",
+      "year": null,
+      "how": "Every patch needs a Signed-off-by line from its author."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Developer Certificate of Origin",
+      "url": "https://developercertificate.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Developer Certificate of Origin",
+      "url": "https://en.wikipedia.org/wiki/Developer_Certificate_of_Origin",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

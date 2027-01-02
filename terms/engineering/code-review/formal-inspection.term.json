@@ -1,0 +1,31 @@
+{
+  "term": "Formal inspection",
+  "aka": ["software inspection"],
+  "meaning": "A very strict, meeting-based check of work, where people have assigned roles and write down every defect found.",
+  "definition": "Structured peer examination with defined roles, preparation, a defect-logging meeting and tracked rework.",
+  "phrases": [
+    "A review meeting with a moderator, reader and recorder",
+    "The old rigorous way of checking code line by line in a room",
+    "safety critical project needs a documented review process",
+    "IBM method for finding defects in meetings",
+    "strict step by step peer examination with checklists and roles",
+    "code courtroom meeting where someone reads it aloud",
+    "How did teams review printouts before online tools?",
+    "process with preparation, meeting, rework and verification"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Fagan inspection",
+      "url": "https://en.wikipedia.org/wiki/Fagan_inspection",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "8 Requirements Management Best Practices",
+      "url": "https://www.jamasoftware.com/requirements-management-guide/requirements-management/requirements-management-best-practices/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

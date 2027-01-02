@@ -1,0 +1,44 @@
+{
+  "term": "AI-generated content",
+  "aka": ["AIGC", "Generative AI content"],
+  "meaning": "Pictures, text, music or video made by a computer that learned from huge numbers of examples, rather than by a person or by hand-written rules.",
+  "definition": "Text, images, audio, video or 3D assets produced by generative models.",
+  "phrases": [
+    "what do you call pictures and songs a computer made by itself",
+    "I need to label images in my game that no artist drew",
+    "a store asks whether my game's art came from a trained model",
+    "my teacher asks whether i drew it myself or let a program do it",
+    "youtube wants me to tick a box when the video was not really filmed",
+    "i typed a sentence and got a song, who is the author now",
+    "text and images not made by humans",
+    "grandpa asks if the robot painted this card by itself"
+  ],
+  "examples": [
+    {
+      "work": "Théâtre D'opéra Spatial",
+      "kind": "artwork",
+      "year": 2022,
+      "how": "Picture made with Midjourney that won a state fair art prize."
+    },
+    {
+      "work": "Steam",
+      "kind": "website",
+      "year": null,
+      "how": "Developers disclose its use, and store pages can show their statement."
+    }
+  ],
+  "sources": [
+    {
+      "title": "A Comprehensive Survey of AI-Generated Content (AIGC)",
+      "url": "https://arxiv.org/abs/2303.04226",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AI slop",
+      "url": "https://en.wikipedia.org/wiki/AI_slop",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

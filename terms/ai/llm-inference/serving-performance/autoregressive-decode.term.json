@@ -1,0 +1,31 @@
+{
+  "term": "Autoregressive decode",
+  "aka": ["decode", "decode phase"],
+  "meaning": "After a short pause, the chatbot writes its answer piece by piece, because each new piece can only be worked out once the one before it exists.",
+  "definition": "Inference phase after prefill, generating one token per pass and feeding each back as input.",
+  "phrases": [
+    "why does the chatbot write one word after another",
+    "the answer starts quickly but then trickles out slowly",
+    "why can't the AI produce the whole answer at once",
+    "a thousand-word answer takes ten times as long as a hundred-word one, can't it work in parallel",
+    "like tapping the suggestion on my phone keyboard again and again until a sentence exists",
+    "it reads my question quickly, then spits out a bit, and another bit, and another",
+    "each word depends on previous word",
+    "like knitting, you can't do the next stitch before this one, but with computer text"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Optimization and tuning, vLLM",
+      "url": "https://docs.vllm.ai/en/latest/configuration/optimization.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mastering LLM Techniques: Inference Optimization (NVIDIA)",
+      "url": "https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

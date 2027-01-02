@@ -1,0 +1,31 @@
+{
+  "term": "ETag",
+  "aka": ["Entity tag"],
+  "meaning": "The server sends a short version label along with each file, and the label changes whenever the file changes, so both sides can tell whether a copy is current.",
+  "definition": "HTTP response header field giving an opaque validator for one version of a resource's representation.",
+  "phrases": [
+    "strange quoted code in the response headers that changes with the file",
+    "tell whether my copy matches the server version without comparing whole files",
+    "web API wants a version label back before it accepts my update",
+    "need a short fingerprint per file so that clients can tell if theirs is old",
+    "amazon s3 shows a quoted md5-like string for every file i upload",
+    "there is a W/ and then a code in quotes in the server's reply",
+    "version fingerprint in http response",
+    "batch number on the milk carton, same number means same milk, for files on the web"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "MDN: ETag header",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/ETag",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTTP ETag",
+      "url": "https://en.wikipedia.org/wiki/HTTP_ETag",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

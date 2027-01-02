@@ -1,0 +1,37 @@
+{
+  "term": "Depfile",
+  "aka": ["dependency file", ".d file"],
+  "meaning": "A small text file written beside a compiled result, listing every file actually read, so the next run knows which changes require redoing it.",
+  "definition": "Compiler-written file listing the files read to produce an output, used to trigger rebuilds.",
+  "phrases": [
+    "what are these small text files next to my object files",
+    "recompile C files when a header they include has changed",
+    "compiler should write down which headers it read for the build tool",
+    "i changed a header and make did not recompile anything",
+    "gcc -mmd writes something beside main.o and the makefile reads it",
+    "small text with main.o: main.c util.h config.h and nothing else",
+    "gcc header list for make",
+    "cook notes each spice he really took, so somebody knows when to recook, for c"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Ninja build system",
+      "url": "https://ninja-build.org/manual.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Options (LD)",
+      "url": "https://sourceware.org/binutils/docs/ld/Options.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Command-Line Reference",
+      "url": "https://bazel.build/reference/command-line-reference",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Pipes and filters",
+  "aka": ["pipeline architecture", "pipe-and-filter architecture"],
+  "meaning": "Work flows through a row of independent stations, each changing the data a little and handing its output to the next, and stations can be swapped or reordered.",
+  "definition": "Architecture style chaining independent processing steps (filters) through channels (pipes).",
+  "phrases": [
+    "chain small programs so each one works on the previous output",
+    "process a stream of files in separate interchangeable steps",
+    "that vertical bar in the terminal that connects commands",
+    "want to slot in a spam check between reading and saving without rewriting either",
+    "ffmpeg takes a video through scale, crop and subtitle steps one after another",
+    "cat, then grep, then sort on one line and the text gets shorter each time",
+    "data through interchangeable stations in line",
+    "car wash, soap, brush, rinse, dry, each station only does its bit, but for data"
+  ],
+  "examples": [
+    {
+      "work": "GStreamer",
+      "kind": "software",
+      "year": null,
+      "how": "Audio and video run through chains of linked elements."
+    },
+    {
+      "work": "Unix shell",
+      "kind": "software",
+      "year": null,
+      "how": "The vertical bar sends one command's output into the next."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pipes and Filters pattern",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/pipes-and-filters",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pipes and Filters",
+      "url": "https://www.enterpriseintegrationpatterns.com/patterns/messaging/PipesAndFilters.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "term": "KPI row",
+  "aka": ["KPI strip"],
+  "meaning": "Several boxes with one big number each stand side by side across the top of a page, so you see the main totals first.",
+  "definition": "Horizontal row of KPI cards, usually atop a dashboard, showing headline metrics side by side.",
+  "phrases": [
+    "four boxes with big numbers in a line at the top",
+    "I want the main totals side by side above the charts",
+    "the line of large totals at the top of a shop's admin page",
+    "managers open my report and can't find the totals, i want them all first in one strip",
+    "youtube studio lists views, watch time and subscribers next to each other above the graph",
+    "first thing on the page is visitors, orders, income and returns, next to each other",
+    "summary numbers strip top of report",
+    "like the gauges lined up over a car's steering wheel, but for my bakery's sales"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "KPI block in Admin pages :: PrestaShop Developer Documentation",
+      "url": "https://devdocs.prestashop-project.org/8/modules/concepts/controllers/kpi-blocks/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "term": "Hermetic build",
+  "aka": ["build hermeticity"],
+  "meaning": "Producing the software uses only listed files and tools, never whatever happens to be installed on the computer, so the same source gives the same result anywhere.",
+  "definition": "Build isolated from the host system, depending only on declared sources, tools and dependencies.",
+  "phrases": [
+    "works on my machine but the server produces a different program",
+    "build must not depend on what is installed on the computer",
+    "old release can no longer be built because the tools changed",
+    "new laptop, wrong python installed, and compiling breaks, it should not care",
+    "nix and bazel fans say the compile must not look at the machine around it",
+    "i uninstalled some program and suddenly our project no longer compiles",
+    "build unaffected by installed programs",
+    "astronaut meal: everything is in the bag, nothing from the ship's kitchen, for making software",
+    "hermeticity",
+    "hermetic build"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Hermeticity",
+      "url": "https://bazel.build/basics/hermeticity",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Base direction",
+  "aka": ["base paragraph direction", "paragraph direction"],
+  "meaning": "The setting for a whole paragraph that decides at which side it starts, and how pieces of Hebrew and English in it are ordered overall.",
+  "definition": "Overall left-to-right or right-to-left direction of a paragraph or block, which orders its directional runs.",
+  "phrases": [
+    "full stop lands on the wrong end of my Hebrew sentence",
+    "set a whole paragraph to start from the right side",
+    "English words in an Arabic chat message come out in the wrong order",
+    "my mixed hebrew and english paragraph is jumbled until i flip one setting for all of it",
+    "the two paragraph buttons with little arrows in microsoft word for arabic and english",
+    "i press ctrl and the right shift key and the whole line hops to the other side",
+    "paragraph runs rightward or leftward setting",
+    "the bricklayer has to know from which end of the wall the row begins"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Unicode Bidirectional Algorithm basics (W3C)",
+      "url": "https://www.w3.org/International/articles/inline-bidi-markup/uba-basics",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "UAX #9: Unicode Bidirectional Algorithm",
+      "url": "https://www.unicode.org/reports/tr9/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

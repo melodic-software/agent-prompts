@@ -1,0 +1,31 @@
+{
+  "term": "Stereoscopic rendering",
+  "aka": ["stereo rendering"],
+  "meaning": "Drawing the scene twice from slightly different positions, one picture for each eye, so that it appears to have real depth.",
+  "definition": "Rendering of separate left-eye and right-eye views to produce binocular depth.",
+  "phrases": [
+    "why does a VR headset show two nearly identical pictures",
+    "draw one picture per eye so things look deep",
+    "make my game work with 3D glasses",
+    "my headset game looks flat because both eyes get the same image",
+    "how avatar made things pop out of the screen",
+    "two slightly shifted copies of the game appear side by side",
+    "two views for left right eyes",
+    "child asks why there are two tvs inside the goggles"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What Is Stereoscopy? How 3D Depth Perception Works",
+      "url": "https://unity.com/glossary/stereoscopy",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

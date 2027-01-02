@@ -1,0 +1,44 @@
+{
+  "term": "L-system",
+  "aka": ["Lindenmayer system"],
+  "meaning": "Grow a plant from a short string of letters: every letter is replaced by a rule at each step, and the long result is drawn as stems, turns and branches.",
+  "definition": "Parallel rewriting system that replaces all symbols each step, often drawn as branching plants.",
+  "phrases": [
+    "letters that get replaced again and again and then draw a fern",
+    "grow realistic plants from a few text rules",
+    "turtle drawing where F means forward and brackets make branches",
+    "i want bushes and ferns for my game from a line of text",
+    "the book the algorithmic beauty of plants with its computer weeds",
+    "i start with a, next round it is ab, then aba, then abaab",
+    "string rewriting plant branches drawing",
+    "secret language whose words grow longer and longer and turn into trees"
+  ],
+  "examples": [
+    {
+      "work": "The Algorithmic Beauty of Plants",
+      "kind": "book",
+      "year": 1990,
+      "how": "The classic book on drawing plants with this method."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Algorithmic Beauty of Plants, chapter 1",
+      "url": "https://algorithmicbotany.org/papers/abop/abop-ch1.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "L-system",
+      "url": "https://en.wikipedia.org/wiki/L-system",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Procedural Content Generation in Games, Chapter 5: Grammars and L-systems",
+      "url": "https://pcgbook.com/wp-content/uploads/chapter05.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "term": "Ordered journaling",
+  "aka": ["Ordered mode", "data=ordered"],
+  "meaning": "When saving, the disk always writes a file's contents first and only then confirms its new size and location, so a crash never exposes old garbage.",
+  "definition": "Metadata journaling that writes file data to disk before committing the metadata that references it.",
+  "phrases": [
+    "After a crash, could a new file show someone's old deleted data?",
+    "Crash-safe disk setting without writing all contents twice",
+    "Which default setting does ext4 use for saving safely?",
+    "after a crash no customer may find another's old data in a new file",
+    "the middle one of ext4's three modes, between slow and safe and fast and risky",
+    "pulled the plug while copying, file is shorter but everything in it is right",
+    "contents first, then size and location",
+    "shopkeeper: goods on the shelf first, then the stock list, does my disk do so"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "ext4 General Information, Linux kernel",
+      "url": "https://docs.kernel.org/admin-guide/ext4.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Journaling File Systems",
+      "url": "https://pages.cs.wisc.edu/~dusseau/Classes/CS537-F05/Lectures/lecture23.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "42 file journaling",
+      "url": "https://www.ece.villanova.edu/~rperry/os/ostep/Chapters/42-file-journaling.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "L journaling filesystems pdf",
+      "url": "https://download.boulder.ibm.com/ibmdl/pub/software/dw/linux/l-journaling-filesystems/l-journaling-filesystems-pdf.pdf",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

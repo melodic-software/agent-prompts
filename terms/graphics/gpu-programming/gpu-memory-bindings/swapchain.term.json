@@ -1,0 +1,31 @@
+{
+  "term": "Swapchain",
+  "aka": ["swap chain"],
+  "meaning": "The small set of pictures that takes turns: one is shown in the window while the program draws the next, then they trade places.",
+  "definition": "Set of presentable images for a window surface, rendered into and displayed in turn.",
+  "phrases": [
+    "which images does my window rotate through while drawing frames",
+    "draw the next frame out of sight and then show it",
+    "setting up a Vulkan window asks how many images I want",
+    "i want to draw into the window without anyone seeing the half-done picture",
+    "that triple buffering option in games, the group of pictures it adds one to",
+    "i ask for the next image, paint it, hand it back, and get another one",
+    "window images take turns display",
+    "two easels behind a curtain: show one, paint the other, then trade"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Swap chain",
+      "url": "https://en.wikipedia.org/wiki/Swap_chain",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Swap chain, Vulkan Tutorial",
+      "url": "https://vulkan-tutorial.com/Drawing_a_triangle/Presentation/Swap_chain",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

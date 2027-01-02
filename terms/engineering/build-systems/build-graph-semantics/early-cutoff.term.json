@@ -1,0 +1,31 @@
+{
+  "term": "Early cutoff",
+  "aka": ["early cutoff optimization", "change pruning"],
+  "meaning": "A step ran again, but its result came out identical to last time, so everything that depends on it is skipped instead of being redone.",
+  "definition": "Optimization that skips rebuilding dependents when a rebuilt output matches the previous one.",
+  "phrases": [
+    "I only changed a comment, why rebuild everything that depends on it",
+    "stop rebuilding when the regenerated file is the same as before",
+    "build redoes all later steps although nothing really changed",
+    "reformatted one file, same object code, yet 400 later steps ran",
+    "bazel compiles the file with my new comment, then reports all tests as cached",
+    "it compiled one file and then suddenly said the rest is fine",
+    "unchanged output stops further rebuilding",
+    "one domino wobbles but stays up, so the rest keep standing, for compiling"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Build Systems à la Carte",
+      "url": "https://www.microsoft.com/en-us/research/uploads/prod/2018/03/build-systems.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Skyframe",
+      "url": "https://bazel.build/reference/skyframe",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

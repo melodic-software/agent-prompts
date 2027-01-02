@@ -1,0 +1,32 @@
+{
+  "term": "Head tracking",
+  "aka": [],
+  "meaning": "Earphones or a headset notice which way you turn your face and adjust the sound at once, so the film's voices still come from the screen.",
+  "definition": "Continuous measurement of head orientation or position so that sound or picture responds to movement.",
+  "phrases": [
+    "headphones where the sound stays at the screen when I look away",
+    "voices should stay in place in VR when I turn my face",
+    "my earbuds shift the music sideways when I look left",
+    "when i glance away from my tablet the actor should keep talking from the tablet",
+    "airpods pro, the voice stays at my ipad when i turn my face",
+    "i shake my head no and the song wanders from ear to ear",
+    "earbuds sense which way i face",
+    "how do my earphones know that i looked out of the train window"
+  ],
+  "examples": [
+    {
+      "work": "Meta Quest",
+      "kind": "device",
+      "year": null,
+      "how": "The headset adapts picture and sound to every head movement."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Degrees of freedom",
+      "url": "https://developers.google.com/vr/discover/degrees-of-freedom",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

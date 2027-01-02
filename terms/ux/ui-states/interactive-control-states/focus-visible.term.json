@@ -1,0 +1,37 @@
+{
+  "term": "Focus-visible",
+  "aka": ["Focus-visible state"],
+  "meaning": "The outline around a button appears when you reach it with the Tab key, but not when you click it with the mouse.",
+  "definition": "Pseudo-class matching a focused element when the browser judges a focus indicator should show.",
+  "phrases": [
+    "outline shows with the Tab key but not with the mouse",
+    "remove the ugly ring on click but keep it for keyboards",
+    "browser draws a ring only when I use the keyboard",
+    "my boss hates the blue frame after a click, but keyboard people need it",
+    "chrome stopped drawing a frame around buttons i click, tabbing still shows it",
+    "clicking gives no ring, but going there with the keys does",
+    "css outline keyboard only",
+    "a lamp just for guests who come by keyboard, mouse guests don't get it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Button, GitLab Pajamas Design System",
+      "url": "https://design.gitlab.com/components/button/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Selectors Level 4",
+      "url": "https://www.w3.org/TR/selectors-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": ":focus-visible (MDN Web Docs)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/:focus-visible",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "C4 code diagram",
+  "aka": ["code diagram"],
+  "meaning": "The most zoomed-in of four linked drawings of a software system: it shows the classes and functions inside one building block.",
+  "definition": "Level four of the C4 model: code elements, such as classes, implementing one component.",
+  "phrases": [
+    "drawing that shows the classes inside one part of our app",
+    "have my editor draw the classes of one module automatically",
+    "fourth and deepest zoom level when drawing a software system",
+    "one tricky part of our program needs a picture of its classes and who inherits whom",
+    "google maps zoomed in until you see single houses, but the houses are functions",
+    "boxes with class names and method lists and arrows, only for one small part",
+    "lowest level software drawing, single classes",
+    "blueprint of the gears inside one little box, not the whole machine, for programmers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "C4 model",
+      "url": "https://en.wikipedia.org/wiki/C4_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Code diagram",
+      "url": "https://c4model.com/diagrams/code",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

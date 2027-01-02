@@ -1,0 +1,31 @@
+{
+  "term": "Damping ratio",
+  "aka": ["Damping fraction"],
+  "meaning": "One number that says whether a springy movement overshoots its goal: below one it swings past and back, at one it stops exactly, above one it creeps.",
+  "definition": "Dimensionless ratio of a spring's damping coefficient to its critical damping; below one it overshoots.",
+  "phrases": [
+    "single value that decides if a springy panel overshoots",
+    "fastest springy movement that stops without swinging past the end",
+    "spring setting where 1 means no wobble and 0.5 wobbles",
+    "i want it right on the border between swinging over and crawling in",
+    "android springs offer 0.2, 0.5, 0.75 and 1 from very bouncy to not bouncy",
+    "at 0.3 the box swings over the line, at 1 it just arrives",
+    "overshoot yes or no number",
+    "saloon doors swing through, good doors close just right, one figure for that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Animate movement using spring physics, Android Developers",
+      "url": "https://developer.android.com/develop/ui/views/animations/spring-animation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Damping",
+      "url": "https://en.wikipedia.org/wiki/Damping",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

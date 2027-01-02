@@ -1,0 +1,38 @@
+{
+  "term": "Context sensitivity",
+  "aka": ["Context-sensitive analysis"],
+  "meaning": "Whether a code checker keeps the different places a function is used from apart, instead of blending all of them into one answer for that function.",
+  "definition": "Precision property of interprocedural analysis that distinguishes a function's results by calling context.",
+  "phrases": [
+    "checker mixes up two uses of the same helper function",
+    "analyze a function separately for each place it is used from",
+    "one caller passes safe text, another unsafe, and both get flagged",
+    "helper is used in ten spots and one bad use paints all ten red",
+    "compiler class, 0-cfa against 1-cfa, what does the bigger number buy me",
+    "i go into the function and remember which door i came in by",
+    "separate results per caller",
+    "same order form for all tables, but don't mix up what table 3 and table 7 want"
+  ],
+  "examples": [
+    {
+      "work": "WALA",
+      "kind": "software",
+      "year": null,
+      "how": "Lets users choose how callers are kept apart."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Static Program Analysis, Møller and Schwartzbach",
+      "url": "https://cs.au.dk/~amoeller/spa/spa.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data-flow analysis",
+      "url": "https://en.wikipedia.org/wiki/Data-flow_analysis",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

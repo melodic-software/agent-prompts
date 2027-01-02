@@ -1,0 +1,31 @@
+{
+  "term": "High cardinality",
+  "aka": ["high-cardinality data"],
+  "meaning": "A field in the recorded data has an enormous number of different values, such as a customer number or request number, instead of a handful like country.",
+  "definition": "Property of a field or label having very many distinct values, such as user IDs.",
+  "phrases": [
+    "column with millions of different customer numbers, what is that called",
+    "search our records by single user instead of only by region",
+    "monitoring tool gets slow as soon as I add the order number",
+    "want to filter by individual shopper but the tool says too many unique values",
+    "clickhouse has a special column type for few distinct values, what is the opposite called",
+    "when i open the dropdown for this field the list never ends",
+    "field with very many unique values",
+    "phone book versus traffic light: a list where nearly every entry is different"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "High cardinality, Honeycomb documentation",
+      "url": "https://docs.honeycomb.io/get-started/basics/observability/concepts/high-cardinality/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Metric and label naming, Prometheus",
+      "url": "https://prometheus.io/docs/practices/naming/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

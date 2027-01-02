@@ -1,0 +1,31 @@
+{
+  "term": "Dimming curve",
+  "aka": ["dimmer curve"],
+  "meaning": "How the brightness of a lamp follows its slider: whether it rises evenly, or does almost nothing at first and then jumps.",
+  "definition": "Transfer function from dimmer control level to light output, shaping how fades look.",
+  "phrases": [
+    "lamp barely changes, then suddenly gets bright when I move the slider",
+    "make the stage lights fade out smoothly at the end",
+    "LED lamp snaps off at the bottom instead of fading gently",
+    "bedroom light goes from dark to blinding within a hair's width of the knob",
+    "cinema lights go down so evenly before the film starts, mine drop in steps",
+    "at 50 on the desk it already looks like full, at 10 it's gone",
+    "lamp brightness versus slider position",
+    "like a gas pedal that only reacts at the very end, but on my lamp"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Dimmer",
+      "url": "https://en.wikipedia.org/wiki/Dimmer",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Introducing FilmGrade SmoothDim technology - gradual and smooth LED dimming",
+      "url": "https://www.waveformlighting.com/film-photography/introducing-filmgrade-smoothdim-technology-gradual-and-smooth-led-dimming",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

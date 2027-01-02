@@ -1,0 +1,31 @@
+{
+  "term": "font-display",
+  "aka": ["Font display strategy"],
+  "meaning": "A style setting that decides what readers see while special lettering is still downloading: nothing, a stand-in, and whether it may still change later.",
+  "definition": "CSS @font-face descriptor setting the block and swap periods while a web font loads.",
+  "phrases": [
+    "choose whether text is hidden or shown while my lettering downloads",
+    "stop lettering from changing when it arrives too late",
+    "speed report says text should stay visible while lettering loads",
+    "should visitors wait briefly for my typeface or get a plain one first, my choice",
+    "google fonts links end in display=swap, what does that part do",
+    "i changed one word to optional and the letters stopped flipping",
+    "css rule for webfont waiting time",
+    "star singer is late: silence or a substitute, where do i set that for letters"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Ensure text remains visible during webfont load - Chrome for Developers",
+      "url": "https://developer.chrome.com/docs/lighthouse/performance/font-display",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "font-display - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

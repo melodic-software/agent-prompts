@@ -1,0 +1,31 @@
+{
+  "term": "Touch input",
+  "aka": ["touchscreen input"],
+  "meaning": "Controlling something by tapping and sliding your fingers on the screen.",
+  "definition": "Input from fingers or a stylus contacting a touch-sensitive surface.",
+  "phrases": [
+    "make my game work on phones with fingers",
+    "players tap the screen instead of using buttons",
+    "swipe to move the character",
+    "my computer game does nothing on a tablet",
+    "handle several fingers on the glass at once",
+    "controls for mobile without a gamepad",
+    "read where someone pressed on the display",
+    "drawing on the screen with a finger to cast spells"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "XBOX Accessibility Guideline 107 - Microsoft Game Dev | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/107",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Pattern Language for Interactive Tabletops in Collaborative Workspaces",
+      "url": "https://almeida.informatik.rwth-aachen.de/publications/remy2010b.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    }
+  ]
+}

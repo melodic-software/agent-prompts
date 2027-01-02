@@ -1,0 +1,61 @@
+{
+  "term": "VMAF",
+  "aka": ["Video Multimethod Assessment Fusion"],
+  "meaning": "A score from 0 to 100 for how good a compressed film looks beside its original, trained on real viewers’ ratings.",
+  "definition": "Netflix-led open-source full-reference video quality metric fusing several measures by machine learning.",
+  "phrases": [
+    "score of 93 out of 100 for my compressed film, is that good",
+    "check whether viewers would notice the loss in the smaller file",
+    "the picture score that Netflix developed and gave away for free",
+    "how small can i make the file before the netflix grade falls under 90",
+    "the trained score on netflix's github for comparing a clip with its source",
+    "ffmpeg printed 95.3 out of a hundred after comparing my two files",
+    "netflix 0 to 100 picture score",
+    "school grade for squashed movies, made by the red n people"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Towards AI-Assisted Sustainable Adaptive Video Streaming Systems: Tutorial and Survey",
+      "url": "https://arxiv.org/pdf/2406.02302",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Machine Learning for Per-Title Encoding",
+      "url": "https://journal.smpte.org/periodicals/SMPTE%20Motion%20Imaging%20Journal/131/3/14/",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "video dev",
+      "url": "https://websites.fraunhofer.de/video-dev/?p=119",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Two Pass Encoding for Live Video Streaming BEIT25",
+      "url": "https://athena.itec.aau.at/wp-content/uploads/sites/12/2025/01/Two_Pass_Encoding_for_Live_Video_Streaming_BEIT25.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Video Multimethod Assessment Fusion",
+      "url": "https://en.wikipedia.org/wiki/Video_Multimethod_Assessment_Fusion",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "VMAF on GitHub",
+      "url": "https://github.com/Netflix/vmaf",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

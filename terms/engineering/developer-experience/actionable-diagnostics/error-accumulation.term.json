@@ -1,0 +1,31 @@
+{
+  "term": "Error accumulation",
+  "aka": [],
+  "meaning": "Instead of stopping at the first mistake, the check goes on and hands back the full list of everything that is wrong at once.",
+  "definition": "Validation that runs independent checks and collects all failures instead of short-circuiting.",
+  "phrases": [
+    "fix one config mistake, run again, get the next one, over and over",
+    "show all invalid form fields at once instead of only the first",
+    "sign-up form reports one problem per click on submit",
+    "the spreadsheet import complains about row 3, i fix it, then row 4, then row 9",
+    "rust's compiler lists twenty mistakes in one go, my own checker quits after one",
+    "i press save and get five red lines together instead of a single one",
+    "collect every validation problem before failing",
+    "a teacher marks the whole dictation and doesn't hand it back at the first typo"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Working with typed errors, Arrow",
+      "url": "https://arrow-kt.io/learn/typed-errors/working-with-typed-errors/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Validated, Cats",
+      "url": "https://typelevel.org/cats/datatypes/validated.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

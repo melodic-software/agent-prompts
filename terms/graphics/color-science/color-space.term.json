@@ -1,0 +1,37 @@
+{
+  "term": "Color space",
+  "aka": [],
+  "meaning": "the agreed system that says which real color each set of numbers means",
+  "definition": "Color model with a defined mapping from its numeric values to actual colors.",
+  "phrases": [
+    "same picture looks different on two screens",
+    "what are sRGB and P3 examples of",
+    "my renders come out washed out after export",
+    "I want to work with wider, richer colors",
+    "setting in video software that changes how colors are read",
+    "numbers for red are not the same red everywhere",
+    "Rec 709 or Rec 2020, what category is that",
+    "is it the area on screen filled with color"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "WebGPU",
+      "url": "https://www.w3.org/TR/webgpu/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "darktable 5.8 user manual - color calibration",
+      "url": "https://docs.darktable.org/usermanual/5.8/en/module-reference/processing-modules/color-calibration/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Color and Contrast.com: Color space",
+      "url": "https://colorandcontrast.com/color-space/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

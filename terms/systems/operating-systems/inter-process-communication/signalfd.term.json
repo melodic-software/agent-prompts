@@ -1,0 +1,31 @@
+{
+  "term": "Signalfd",
+  "aka": ["Signal file descriptor"],
+  "meaning": "On Linux, a program reads stop requests and similar notices like incoming data from a file, in its normal waiting loop, instead of being interrupted anywhere.",
+  "definition": "Linux file descriptor from which a process reads its signals as data.",
+  "phrases": [
+    "wait for stop requests and network data in the same Linux loop",
+    "avoid being interrupted in the middle of my code by a stop request",
+    "read notices from the kill command like data from a file",
+    "my linux loop watches sockets, now ctrl+c should turn up there as normal input too",
+    "how systemd's main loop hears that a child ended, together with all its other input",
+    "i read 128 bytes and they tell me who sent the stop request",
+    "read kill notices through file number",
+    "shouting neighbor should put his stop complaints in my linux letterbox with the other mail"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "signalfd(2), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man2/signalfd.2.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Event loop",
+      "url": "https://en.wikipedia.org/wiki/Event_loop",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Asynchronous spacewarp",
+  "aka": ["ASW", "async spacewarp"],
+  "meaning": "The headset game only manages half the pictures it needs, so the system invents every second one by guessing where things will have moved.",
+  "definition": "Frame synthesis that extrapolates motion from earlier frames, letting the app render at half the refresh rate.",
+  "phrases": [
+    "headset makes up extra pictures when my computer is too slow",
+    "keep virtual reality smooth although the game runs at half speed",
+    "wobbly smears around moving hands when my headset game slows down",
+    "my graphics card cannot reach 90 images, can the goggles fill the gaps",
+    "oculus rift drops to 45 images per second yet motion still looks fluid",
+    "a ghostly outline follows my controller whenever the counter shows 45",
+    "made-up in-between frames for vr",
+    "somebody at the cartoon studio draws the missing drawings, does my headset do that too"
+  ],
+  "examples": [
+    {
+      "work": "Oculus Rift",
+      "kind": "device",
+      "year": null,
+      "how": "Its PC software inserts synthesized frames when games run too slowly."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Asynchronous Spacewarp",
+      "url": "https://developers.meta.com/vr/blog/asynchronous-spacewarp/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Asynchronous Spacewarp",
+      "url": "https://en.wikipedia.org/wiki/Asynchronous_Spacewarp",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

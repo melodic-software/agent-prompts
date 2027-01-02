@@ -1,0 +1,43 @@
+{
+  "term": "Relying party",
+  "aka": ["RP"],
+  "meaning": "The app or site that trusts another service's word about who you are.",
+  "definition": "Application that relies on an identity provider or authenticator to authenticate its users.",
+  "phrases": [
+    "what is my app called in SSO setup",
+    "the side that accepts the login, not the one doing it",
+    "WebAuthn asks for an rp id",
+    "website that trusts Google's confirmation of users",
+    "OpenID term for the client app",
+    "relying something in my passkey code",
+    "the consumer of a sign-in assertion",
+    "service provider equivalent in newer login standards"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Web Authentication Level 2, W3C",
+      "url": "https://www.w3.org/TR/webauthn-2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OpenID Connect Core 1.0",
+      "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "NIST SP 800-63B",
+      "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OpenID Connect",
+      "url": "https://en.wikipedia.org/wiki/OpenID_Connect",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

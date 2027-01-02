@@ -1,0 +1,39 @@
+{
+  "term": "Hold note",
+  "aka": ["long note", "LN", "sustain note"],
+  "meaning": "A note in a music game with a long tail: you press it at the start, keep the button down, and stay on it until the tail ends.",
+  "definition": "Note with duration: press at its start and hold until its end.",
+  "phrases": [
+    "notes with a long tail that I have to keep pressing",
+    "how do I show that a button must stay down",
+    "I let go too early and lost the rest of it",
+    "my game only has short presses, how do i show a long singing tone",
+    "guitar hero long strips, i stay on the color and wiggle the bar",
+    "there is a ribbon behind it, as long as the ribbon runs i stay on",
+    "long press note with ribbon",
+    "ringing the doorbell without letting go until someone comes, but in a song"
+  ],
+  "examples": [
+    {
+      "work": "Guitar Hero",
+      "kind": "game",
+      "year": 2005,
+      "how": "Notes with tails are held for extra points."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hit object / Hold note · wiki | osu!",
+      "url": "https://osu.ppy.sh/wiki/en/Gameplay/Hit_object/Hold_note",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Guitar Hero",
+      "url": "https://en.wikipedia.org/wiki/Guitar_Hero",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Magic number",
+  "aka": ["Unnamed numerical constant"],
+  "meaning": "A bare figure such as 86400 or 0.07 sits in the middle of the code, and nobody can tell what it stands for or why it was chosen.",
+  "definition": "Unnamed numeric literal in source code whose meaning is unclear to the reader.",
+  "phrases": [
+    "there is a 37 in this code and nobody knows why",
+    "how to give meaning to bare values scattered through my code",
+    "had to change the tax rate in twenty places in our shop code",
+    "someone wrote if status == 7 and left the company",
+    "quake's fast inverse square root has that weird 0x5f3759df in it",
+    "why does it say times 1.19 here, where does that come from",
+    "unexplained hardcoded number named constant",
+    "the recipe says 42 but not 42 of what"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Magic number (programming)",
+      "url": "https://en.wikipedia.org/wiki/Magic_number_(programming)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "magic number from FOLDOC",
+      "url": "https://foldoc.org/magic+number",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Software Unit Test Smells",
+      "url": "https://testsmells.org/pages/testsmells.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

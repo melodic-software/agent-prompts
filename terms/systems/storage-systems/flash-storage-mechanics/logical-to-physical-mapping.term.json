@@ -1,0 +1,31 @@
+{
+  "term": "Logical-to-physical mapping",
+  "aka": ["L2P mapping", "L2P table", "logical-to-physical mapping table"],
+  "meaning": "A solid-state drive keeps a lookup table that tells where each block the computer asks for really sits on the chips, because that place keeps changing.",
+  "definition": "Address table in the flash translation layer linking logical block addresses to physical flash pages.",
+  "phrases": [
+    "how does an SSD find my data if it keeps moving it around",
+    "need the table in the drive that turns block numbers into chip locations",
+    "why does an SSD without its own memory chip get slower on large drives",
+    "building my own flash firmware, how do I remember where each block went",
+    "the thing cheap SSDs borrow some of the PC's memory for",
+    "I overwrite the same file but it lands elsewhere on the chips, who keeps track",
+    "SSD address lookup table",
+    "front desk inside the flash drive that knows which room each guest was moved to"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "SPDK: Flash Translation Layer",
+      "url": "https://spdk.io/doc/ftl.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Flash translation layer",
+      "url": "https://en.wikipedia.org/wiki/Flash_translation_layer",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

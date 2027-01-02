@@ -1,0 +1,44 @@
+{
+  "term": "Page margin",
+  "aka": ["margin"],
+  "meaning": "The empty strip between the printed text and the edge of the paper, on all four sides, where readers hold the book or write notes.",
+  "definition": "Blank area between the text block or content and the page edge.",
+  "phrases": [
+    "blank border around the text in a book",
+    "text runs too close to the paper edge, add empty space",
+    "space at the side of a school book where people scribble notes",
+    "printer cuts off my line ends because i wrote right up to the border",
+    "the word setting normal or narrow that changes the blank paper around my letter",
+    "white strip all around the writing where my thumbs go when i hold the book",
+    "empty edge around printed text",
+    "where the teacher puts red comments next to my essay"
+  ],
+  "examples": [
+    {
+      "work": "Gutenberg Bible",
+      "kind": "book",
+      "year": 1455,
+      "how": "Wide empty borders surround two dense columns of text."
+    },
+    {
+      "work": "Microsoft Word",
+      "kind": "software",
+      "year": null,
+      "how": "Users set the blank space around the text of a document."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Page margin",
+      "url": "https://en.wikipedia.org/wiki/Page_margin",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Grid Systems, Interaction Design Foundation",
+      "url": "https://www.interaction-design.org/literature/topics/grid-systems",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Forward compatibility",
+  "aka": ["upward compatibility"],
+  "meaning": "An older version of a program can still cope with files or messages made by a newer version, by ignoring the parts it does not know.",
+  "definition": "Design characteristic letting a system accept input intended for a later version, typically by ignoring unknown parts.",
+  "phrases": [
+    "friend with the old version cannot open the save from my updated game",
+    "how can old apps survive data fields that we add later",
+    "old web browsers simply skip new page elements they do not recognize",
+    "half our customers never update, what happens when the server sends them something new",
+    "black and white tvs could still show the later color broadcasts",
+    "my old word opens the new document and just leaves out what it can't show",
+    "old program, newer file, ignore extras",
+    "grandpa's phone skips the new emojis i send but he can still read the message"
+  ],
+  "examples": [
+    {
+      "work": "HTML",
+      "kind": "standard",
+      "year": 1993,
+      "how": "Browsers ignore tags that they do not recognize"
+    },
+    {
+      "work": "Protocol Buffers",
+      "kind": "software",
+      "year": null,
+      "how": "Older programs can read newer messages and pass over unknown fields"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Apache Iceberg: Table Spec",
+      "url": "https://iceberg.apache.org/spec/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Forward compatibility",
+      "url": "https://en.wikipedia.org/wiki/Forward_compatibility",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

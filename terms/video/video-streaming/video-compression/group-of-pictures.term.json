@@ -1,0 +1,31 @@
+{
+  "term": "Group of pictures",
+  "aka": ["GOP"],
+  "meaning": "Shrunken video is divided into repeating runs, each starting with one complete picture followed by others that mostly store changes.",
+  "definition": "Sequence of coded frames starting with an I-frame, followed mainly by inter-predicted frames.",
+  "phrases": [
+    "jumping around in my video lands seconds away from where I clicked",
+    "set how often a complete picture comes in my live broadcast",
+    "streaming site tells me to use a two second interval",
+    "my cutter only lets me cut at spots two seconds apart, what lies between them",
+    "obs keyframe interval is 2, what is the bunch in between called",
+    "one whole picture, then lots of little changes, then a whole one again",
+    "keyframe to next keyframe unit",
+    "same three letters as the us republicans, but it's about video files"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Output (Write) Nodes",
+      "url": "https://learn.foundry.com/nuke/17.1/content/comp_environment/rendering/output_write_nodes.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Group of pictures",
+      "url": "https://en.wikipedia.org/wiki/Group_of_pictures",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

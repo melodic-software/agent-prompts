@@ -1,0 +1,44 @@
+{
+  "term": "Controlled vocabulary",
+  "aka": [],
+  "meaning": "An agreed list of allowed words for labeling things, so everyone tags a sofa as sofa and nobody writes couch or settee.",
+  "definition": "Managed set of preferred terms, one per concept, for indexing and retrieving information.",
+  "phrases": [
+    "everyone tags the same thing with different words",
+    "agree on one fixed list of tags for our photo archive",
+    "medical article database uses official headings instead of free keywords",
+    "one writes car, one auto, one vehicle, and nobody finds all the photos",
+    "pilots may only say certain words on the radio, i want that for tags",
+    "i can't type my own keyword, only pick from the ones they approved",
+    "approved words only, tagging, synonyms",
+    "in my warehouse it's screw m6, not bolt thingy, and everyone sticks to it"
+  ],
+  "examples": [
+    {
+      "work": "Art & Architecture Thesaurus",
+      "kind": "website",
+      "year": null,
+      "how": "Provides agreed terms for describing art, architecture and objects."
+    },
+    {
+      "work": "Medical Subject Headings",
+      "kind": "website",
+      "year": null,
+      "how": "Supplies the fixed headings used to index articles in PubMed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Controlled vocabulary",
+      "url": "https://en.wikipedia.org/wiki/Controlled_vocabulary",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Essential complexity",
+  "aka": [],
+  "meaning": "The difficulty that comes with the job itself: the rules really are that complicated, however you write the code.",
+  "definition": "Complexity inherent in the problem itself, which no design or tool can remove.",
+  "phrases": [
+    "some difficulty cannot be removed by better code",
+    "the business rules themselves are just complicated",
+    "tax calculation is hard no matter the language",
+    "Brooks No Silver Bullet, the unavoidable kind",
+    "can we simplify or is the problem really like this",
+    "complexity that belongs to the task",
+    "why a new framework will not fix it",
+    "the necessary hard part of software"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "No Silver Bullet",
+      "url": "https://en.wikipedia.org/wiki/No_Silver_Bullet",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Site Reliability Engineering: Simplicity",
+      "url": "https://sre.google/sre-book/simplicity/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

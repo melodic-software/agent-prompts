@@ -1,0 +1,37 @@
+{
+  "term": "Off-heap memory",
+  "aka": ["native memory", "unmanaged memory"],
+  "meaning": "Memory that a program uses outside the area that automatic cleanup looks after, so the cleanup neither sees nor frees it and the usual numbers leave it out.",
+  "definition": "Memory allocated outside the garbage-collected heap, directly from the operating system or native libraries.",
+  "phrases": [
+    "program uses far more memory than its own memory report shows",
+    "want to keep a giant cache where automatic cleanup never looks",
+    "Java server gets killed for too much memory although its limit looks fine",
+    "long freezes come from my big lookup table, i want to store it somewhere else",
+    "netty and its direct buffers take memory that my java chart does not show",
+    "the memory dump is only 200 mb but the process is at 2 gb",
+    "java memory beyond collector control",
+    "storage unit across town that the house cleaner never enters, for a program's data"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "JEP 454: Foreign Function & Memory API",
+      "url": "https://openjdk.org/jeps/454",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GC.AddMemoryPressure Method (.NET)",
+      "url": "https://learn.microsoft.com/en-us/dotnet/api/system.gc.addmemorypressure",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Command-line API, Node.js",
+      "url": "https://nodejs.org/api/cli.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

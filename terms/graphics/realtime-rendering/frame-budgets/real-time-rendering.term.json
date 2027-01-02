@@ -1,0 +1,38 @@
+{
+  "term": "Real-time rendering",
+  "aka": ["real-time graphics"],
+  "meaning": "Computer pictures are calculated live, many times per second, so that the view reacts at once to what the person does, as in games.",
+  "definition": "Rendering fast enough for interaction, typically 30 or more frames per second.",
+  "phrases": [
+    "3D picture that reacts immediately when I move",
+    "show a client a building they can walk through live",
+    "why do games look simpler than animated films",
+    "clients want to change the sofa color and see the new picture instantly",
+    "the mandalorian's led wall shifts its scenery as the camera moves",
+    "i push the stick and the world turns straight away, no waiting",
+    "live 3d images while you interact",
+    "puppet theater instead of a film reel, it answers when the audience shouts"
+  ],
+  "examples": [
+    {
+      "work": "The Mandalorian",
+      "kind": "series",
+      "year": 2019,
+      "how": "Actors stand before screens with landscapes that follow the camera live."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Real-Time Volume-Rendering Image Denoising Based on Spatiotemporal Weighted Kernel Prediction - PMC",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12028196/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Real-time rendering",
+      "url": "https://en.wikipedia.org/wiki/Real-time_rendering",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

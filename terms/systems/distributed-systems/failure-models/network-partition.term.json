@@ -1,0 +1,38 @@
+{
+  "term": "Network partition",
+  "aka": ["netsplit"],
+  "meaning": "The connection breaks so that the computers fall into groups: inside each group they still reach each other, but not across the gap, although all are running.",
+  "definition": "Communication failure splitting nodes into groups that cannot exchange messages with each other.",
+  "phrases": [
+    "both data centers are running but cannot reach each other",
+    "test what my servers do when the cable between them is cut",
+    "chat server split and half the people vanished at once",
+    "half our servers cannot see the other half, yet none of them crashed",
+    "github trouble in 2018 after a data center lost contact for 43 seconds",
+    "i can ping some of the machines but not the rest, and everything is switched on",
+    "servers cut off into separate islands",
+    "the bridge washed away, both villages are fine but nobody can visit the other"
+  ],
+  "examples": [
+    {
+      "work": "Internet Relay Chat",
+      "kind": "software",
+      "year": null,
+      "how": "Users vanish in groups when two servers lose their connection."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CAP theorem",
+      "url": "https://en.wikipedia.org/wiki/CAP_theorem",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

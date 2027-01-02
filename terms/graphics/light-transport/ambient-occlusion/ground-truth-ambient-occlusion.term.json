@@ -1,0 +1,37 @@
+{
+  "term": "Ground-truth ambient occlusion",
+  "aka": ["GTAO"],
+  "meaning": "Darkening corners and creases in a game using only the visible picture, with the math built to match a slow, exact reference calculation as closely as possible.",
+  "definition": "Screen-space ambient occlusion integrating horizon angles, designed to match ray-traced ground truth.",
+  "phrases": [
+    "corner darkening in my game looks too strong compared with the exact result",
+    "fast crease shading that matches a slow reference picture",
+    "choosing the most accurate corner shading without ray tracing in graphics settings",
+    "our corner shade must match the offline picture using just what is on screen",
+    "the corner shade method from activision that agrees with the exact math",
+    "of all the corner shade kinds in the menu this one looks least dirty",
+    "most exact screen corner shading",
+    "quick estimate that ends up nearly equal to the full sum, for dim creases"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Signed Distance Fields Dynamic Diffuse Global Illumination",
+      "url": "https://arxiv.org/pdf/2007.14394",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Horizon-based ambient occlusion",
+      "url": "https://en.wikipedia.org/wiki/Horizon-based_ambient_occlusion",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "XeGTAO",
+      "url": "https://github.com/GameTechDev/XeGTAO",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

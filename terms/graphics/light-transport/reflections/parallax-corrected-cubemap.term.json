@@ -1,0 +1,37 @@
+{
+  "term": "Parallax-corrected cubemap",
+  "aka": ["Box projection", "Box-projected cubemap"],
+  "meaning": "A stored all-around picture of a room used for reflections, adjusted to the room's box shape so mirrored walls and windows sit in the right place on a shiny floor.",
+  "definition": "Cubemap reflection whose lookup is intersected with proxy geometry, usually a box, to correct parallax.",
+  "phrases": [
+    "reflections on my polished floor slide around and never line up with the walls",
+    "make a stored room reflection match the real position of the windows",
+    "shiny hallway floor in a game where the doors mirror in the wrong spot",
+    "the mirrored window on my shiny floor follows me instead of staying under the real one",
+    "unity checkbox that fits a room's stored mirror picture to its walls",
+    "i walk along and the reflected lamp stays put, though it is only one saved photo",
+    "room shape fix for stored reflections",
+    "i lay tiles, and the shine on my drawn ones misses the door frame by a metre"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Reflection probes — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/global_illumination/reflection_probes.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Image-based Lighting approaches and parallax-corrected cubemap",
+      "url": "https://seblagarde.wordpress.com/2012/09/29/image-based-lighting-approaches-and-parallax-corrected-cubemap/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dead Space 3 – Diffuse Reflections | Simonschreibt.",
+      "url": "https://simonschreibt.de/gat/dead-space-3-diffuse-reflections/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

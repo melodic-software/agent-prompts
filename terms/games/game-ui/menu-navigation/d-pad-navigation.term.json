@@ -1,0 +1,31 @@
+{
+  "term": "D-pad navigation",
+  "aka": ["Directional navigation", "Spatial navigation"],
+  "meaning": "You move a highlight from one button to the next by pressing up, down, left or right, without any mouse pointer.",
+  "definition": "Focus navigation that moves the highlight to the nearest element in the pressed direction.",
+  "phrases": [
+    "move through my menu with arrow presses instead of a mouse",
+    "pressing right on my gamepad jumps to the wrong button",
+    "picking a film with the arrows on a television remote",
+    "my menu only reacts to the mouse, the cross buttons should work too",
+    "choosing a game on the switch home screen with the cross buttons",
+    "one tile lights up and the light hops over when i push right",
+    "arrow keys move between menu buttons",
+    "hopping from square to square like a chess piece, but on menu buttons"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Spatial Navigation Level 1",
+      "url": "https://www.w3.org/TR/css-nav-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Spatial navigation",
+      "url": "https://en.wikipedia.org/wiki/Spatial_navigation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

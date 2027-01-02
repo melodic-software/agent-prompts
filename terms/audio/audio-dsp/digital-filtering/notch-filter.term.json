@@ -1,0 +1,37 @@
+{
+  "term": "Notch filter",
+  "aka": ["band-stop filter", "band-reject filter"],
+  "meaning": "One annoying steady tone, such as electrical hum or a whistle, is cut out very precisely while everything above and below it stays as it was.",
+  "definition": "Filter that rejects a narrow frequency band and passes everything else.",
+  "phrases": [
+    "remove the electrical hum from my recording without touching the voice",
+    "one single pitch squeals through the speakers, how do I cut it",
+    "TV stations tried to hide the droning horns at a football match",
+    "the fridge buzzes at one pitch under my whole interview",
+    "the button on my icom radio that kills one whistle on the band",
+    "i drag a super thin dip across the eq until the whine is gone",
+    "remove one whistle only",
+    "pull out a single weed and leave the lawn alone, for a beep in my recording"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Live Audio Effect Reference (Ableton Reference Manual)",
+      "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "De-hum - iZotope RX 9 documentation",
+      "url": "https://s3.amazonaws.com/izotopedownloads/docs/rx9/en/de-hum/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Band-stop filter",
+      "url": "https://en.wikipedia.org/wiki/Band-stop_filter",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

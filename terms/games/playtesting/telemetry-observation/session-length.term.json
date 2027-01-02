@@ -1,0 +1,44 @@
+{
+  "term": "Session length",
+  "aka": ["session duration"],
+  "meaning": "You want to know how many minutes people usually keep playing from opening the game until they leave it.",
+  "definition": "Duration of one play session, from opening the game to leaving it.",
+  "phrases": [
+    "most people close our game after three minutes, what is this number called",
+    "measure how long people stay each time they open the app",
+    "a round of Clash Royale fits my bus ride, what do designers call that",
+    "are our levels too long for somebody waiting at the bus stop",
+    "candy crush lives run out after a few rounds, do they plan how long i stay",
+    "i start, i stop, and the clock always says about twenty minutes",
+    "average minutes per visit in game",
+    "shopkeeper: i time how long customers stay per visit, what about people in an app"
+  ],
+  "examples": [
+    {
+      "work": "Clash Royale",
+      "kind": "game",
+      "year": 2016,
+      "how": "Matches of a few minutes suit short visits on a phone."
+    },
+    {
+      "work": "Google Analytics",
+      "kind": "software",
+      "year": null,
+      "how": "It reports how long visits to websites and apps last."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Design of A 2D Rhythm-Based Shooting Game for Skill Development",
+      "url": "https://papers.academic-conferences.org/index.php/ecgbl/article/download/3890/3673/14850",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is App Engagement and Key Metrics",
+      "url": "https://adapty.io/glossary/app-engagement/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

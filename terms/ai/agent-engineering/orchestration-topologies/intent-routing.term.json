@@ -1,0 +1,33 @@
+{
+  "term": "Intent routing",
+  "aka": [],
+  "meaning": "A first step works out what kind of request came in and passes it to the instructions, model or helper that suits it best.",
+  "definition": "Workflow that classifies an input and directs it to a specialized prompt, model or agent.",
+  "phrases": [
+    "one chatbot answers refund and technical questions equally badly",
+    "send easy questions to a cheap AI and hard ones to a better one",
+    "support chat works out what I want and passes me to the right bot",
+    "billing questions land with the tech bot and the other way round, fix that",
+    "like 'press 1 for billing', only the computer understands where my question belongs",
+    "i wrote 'my parcel is missing' and it went straight to the delivery helper",
+    "sort requests to the right bot",
+    "sorting hat from harry potter, but for customer questions",
+    "routing",
+    "router"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Building effective agents (Anthropic)",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Workflows and agents (LangGraph documentation)",
+      "url": "https://docs.langchain.com/oss/python/langgraph/workflows-agents",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

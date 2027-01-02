@@ -1,0 +1,49 @@
+{
+  "term": "Logits",
+  "aka": [],
+  "meaning": "The plain scores a network gives every possible next word or answer, before they are turned into percentages.",
+  "definition": "Raw, unnormalized scores a model outputs before softmax turns them into probabilities.",
+  "phrases": [
+    "the numbers before they become percentages",
+    "raw scores for each next word",
+    "how to boost or ban a word by editing scores",
+    "network output that can be negative or huge",
+    "what goes into the softmax function",
+    "get the model's scores, not just its answer",
+    "unnormalized output of a classifier",
+    "log odds thing coming out of the last layer"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "MusicGen",
+      "url": "https://huggingface.co/docs/transformers/model_doc/musicgen",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "signals - Faust Libraries",
+      "url": "https://faustlibraries.grame.fr/libs/signals/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Watermark for Large Language Models",
+      "url": "https://ar5iv.labs.arxiv.org/html/2301.10226",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Recurrent Neural Network Implementation from Scratch (Dive into Deep Learning)",
+      "url": "https://d2l.ai/chapter_recurrent-neural-networks/rnn-scratch.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Knowledge distillation",
+      "url": "https://en.wikipedia.org/wiki/Knowledge_distillation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

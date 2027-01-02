@@ -1,0 +1,38 @@
+{
+  "term": "Luhn check",
+  "aka": ["Luhn algorithm", "Luhn validation", "Mod 10 algorithm"],
+  "meaning": "A quick sum over the digits of a card number that reveals a mistyped digit at once, before any bank is asked.",
+  "definition": "Check-digit checksum, modulo 10, that detects typing errors in identifiers such as payment card numbers.",
+  "phrases": [
+    "how does a shop know my card number has a typo",
+    "catch a mistyped card number without contacting the bank",
+    "what is the last digit of a credit card number for",
+    "customers swap two digits of their visa, spot that before we pay for a bank request",
+    "the last digit of my phone's imei is worked out from the others",
+    "i typed one wrong digit and the shop knew instantly that the card can't exist",
+    "double every second digit checksum",
+    "math trick from school to see if a credit card number is made up"
+  ],
+  "examples": [
+    {
+      "work": "ISO/IEC 7812",
+      "kind": "standard",
+      "year": 1989,
+      "how": "Defines payment card numbers whose last digit is computed this way."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Luhn algorithm",
+      "url": "https://en.wikipedia.org/wiki/Luhn_algorithm",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Usability Testing of Inline Form Validation (Baymard Institute)",
+      "url": "https://baymard.com/blog/inline-form-validation",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

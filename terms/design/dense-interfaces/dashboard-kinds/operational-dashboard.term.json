@@ -1,0 +1,31 @@
+{
+  "term": "Operational dashboard",
+  "aka": [],
+  "meaning": "A screen with live numbers and warnings that people watch while working, so that they can step in the moment something goes wrong.",
+  "definition": "Dashboard showing continuously updating operational data so people can spot deviations and respond immediately.",
+  "phrases": [
+    "live screen that shows right away when something breaks",
+    "I want the team to see problems now and act immediately",
+    "the big wall screen with waiting calls in a call center",
+    "we only find out the server is down when customers call, show it to us live",
+    "mission control at nasa, with the staff staring at readings to react",
+    "numbers keep changing by themselves and one box just turned red during my shift",
+    "real time monitoring display for staff",
+    "as a nurse i watch one monitor with every patient's values and alarms"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Dashboards: Making Charts and Graphs Easier to Understand",
+      "url": "https://www.nngroup.com/articles/dashboards-preattentive/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Instrumenting distributed systems for operational visibility | AWS Builder Center",
+      "url": "https://builder.aws.com/content/3EuxPBdIiiUhB5IK47p3O3fxhy7/instrumenting-distributed-systems-for-operational-visibility",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

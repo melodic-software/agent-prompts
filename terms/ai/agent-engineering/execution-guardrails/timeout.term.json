@@ -1,0 +1,38 @@
+{
+  "term": "Timeout",
+  "aka": [],
+  "meaning": "The program waits only a set number of seconds for an answer, then gives up and reports an error instead of hanging forever.",
+  "definition": "Maximum time a program waits for an operation before treating it as failed.",
+  "phrases": [
+    "app spins forever when the server does not answer",
+    "stop waiting after five seconds and show an error",
+    "browser says the site took too long to respond",
+    "my program freezes for minutes when the other side is dead",
+    "the 504 page from nginx when the server behind it took too long",
+    "the little wheel turns, and after thirty seconds it says try again later",
+    "give up waiting after seconds",
+    "i let the phone ring ten times and then i hang up"
+  ],
+  "examples": [
+    {
+      "work": "curl",
+      "kind": "software",
+      "year": null,
+      "how": "Lets the user limit how long a transfer may take."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Timeouts, retries, and backoff with jitter",
+      "url": "https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Timeout (computing)",
+      "url": "https://en.wikipedia.org/wiki/Timeout_(computing)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

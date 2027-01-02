@@ -1,0 +1,31 @@
+{
+  "term": "Hoare logic",
+  "aka": ["Floyd-Hoare logic"],
+  "meaning": "A set of reasoning rules for proving code correct line by line: if this is true before a command, then that is true after it.",
+  "definition": "Axiomatic system of inference rules for proving program correctness using Hoare triples.",
+  "phrases": [
+    "rules for proving a program correct by hand, one statement at a time",
+    "proof rules for assignment, if and while",
+    "university course on proving small programs with before and after conditions",
+    "exam wants me to show by hand that this little swap program is right",
+    "the quicksort inventor's 1969 paper with rules for proving programs",
+    "i go through the program and write a true sentence between every two lines",
+    "proof rules assignment sequence while",
+    "bookkeeping for programs, each line must follow from the one before by a fixed rule"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Writings of Leslie Lamport",
+      "url": "https://lamport.azurewebsites.net/pubs/pubs.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hoare logic",
+      "url": "https://en.wikipedia.org/wiki/Hoare_logic",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Monospaced font",
+  "aka": ["monospace font", "fixed-width font", "fixed-pitch font", "monospace"],
+  "meaning": "Letters that each take up exactly the same width, so an i gets as much room as an m and characters stack in neat columns.",
+  "definition": "Font in which every character has the same advance width.",
+  "phrases": [
+    "letters where i and m are equally wide",
+    "characters in my code do not stack up in columns",
+    "typewriter-like lettering used in movie scripts",
+    "my ascii art falls apart when i paste it into an email",
+    "letters like in the windows command prompt, each in its own little cell",
+    "so much air around the i, as if it sat in a box for a w",
+    "every character same width font",
+    "egg carton writing: one letter per hollow and all hollows alike"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Improved font fallbacks - Chrome for Developers",
+      "url": "https://developer.chrome.com/blog/font-fallbacks",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Monospaced font",
+      "url": "https://en.wikipedia.org/wiki/Monospaced_font",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Adventures in Text Rendering: Kerning and Glyph Atlases",
+      "url": "https://www.warp.dev/blog/adventures-text-rendering-kerning-glyph-atlases",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

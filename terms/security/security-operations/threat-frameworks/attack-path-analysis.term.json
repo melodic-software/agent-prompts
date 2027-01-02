@@ -1,0 +1,31 @@
+{
+  "term": "Attack path analysis",
+  "aka": ["Attack path modeling"],
+  "meaning": "Working out how an intruder could hop from one small weakness to the next until they reach our most valuable system, and which single link to cut.",
+  "definition": "Analysis of how weaknesses, permissions and connectivity chain from an entry point to a critical asset.",
+  "phrases": [
+    "Three harmless-looking weaknesses together let someone reach our customer database",
+    "I want to see every route from the internet to our crown jewels",
+    "Which one fix would block most ways to the administrator account",
+    "a thousand findings, but which one actually leads on to the customer database",
+    "bloodhound drawing the shortest way to domain admin",
+    "i see a graph: forgotten test server, then a saved key, then the database",
+    "chain of weaknesses to important system",
+    "like tracing how water runs from roof to cellar and where to put one plug"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Attack path analysis in Microsoft Defender for Cloud",
+      "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/concept-attack-path",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Threat model",
+      "url": "https://en.wikipedia.org/wiki/Threat_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

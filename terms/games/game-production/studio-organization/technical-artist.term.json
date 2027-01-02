@@ -1,0 +1,37 @@
+{
+  "term": "Technical artist",
+  "aka": ["Tech artist", "TA"],
+  "meaning": "The person between a game's artists and programmers, who builds tools for the artists and makes beautiful work run smoothly without slowing the game down.",
+  "definition": "Specialist bridging art and programming through tools, shaders and pipelines within technical budgets.",
+  "phrases": [
+    "someone who understands both art and code at a game studio",
+    "our artwork looks great but makes the game slow",
+    "artists and programmers at our studio keep misunderstanding each other",
+    "our painters export everything by hand for hours, someone should write them a button for it",
+    "someone who builds shaders in unreal and scripts for blender, half in both worlds",
+    "i write little tools for the artists and trim their models until the game runs smoothly",
+    "half artist, half coder, game studio",
+    "translator between two villages, one speaks only pictures and the other only numbers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Identifying Video Game Debugging Bottlenecks: An Industry Perspective",
+      "url": "https://arxiv.org/pdf/2510.08834v2",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Technical artist",
+      "url": "https://en.wikipedia.org/wiki/Technical_artist",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deep Dive: The art and science of creating weather in Slime Rancher 2",
+      "url": "https://www.gamedeveloper.com/programming/the-art-and-science-of-creating-weather-in-slime-rancher-2",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

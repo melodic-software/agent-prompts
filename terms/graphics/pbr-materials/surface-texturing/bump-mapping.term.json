@@ -1,0 +1,47 @@
+{
+  "term": "Bump mapping",
+  "aka": [],
+  "meaning": "A gray picture of highs and lows fakes dents and wrinkles through light and shade only. The object stays smooth, so its outline does not change.",
+  "definition": "Texture mapping that perturbs shading normals from a height map, leaving geometry and silhouette unchanged.",
+  "phrases": [
+    "orange peel looks rough but the edge of the ball is smooth",
+    "fake small wrinkles from a black and white height picture",
+    "old 3D demo with dents that vanish when seen from the side",
+    "want leather grain on my sofa without extra geometry, only have a gray image",
+    "the fake ripples that the matrox g400 graphics card was advertised with in 1999",
+    "plugged a gray photo into height, ball looks dented but its border stays round",
+    "imitation bumps, silhouette stays round",
+    "wrinkles drawn on a balloon, looks crumpled but feels smooth",
+    "bump map",
+    "bump mapping",
+    "height bump"
+  ],
+  "examples": [
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Its Bump node turns a height image into shading relief."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Glossary - Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/glossary/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bump mapping",
+      "url": "https://en.wikipedia.org/wiki/Bump_mapping",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Forward vs Deferred vs Forward+ Rendering",
+      "url": "https://www.3dgep.com/forward-plus/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

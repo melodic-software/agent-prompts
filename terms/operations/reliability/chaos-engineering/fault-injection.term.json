@@ -1,0 +1,37 @@
+{
+  "term": "Fault injection",
+  "aka": [],
+  "meaning": "Deliberately causing a breakdown, such as cutting a connection, slowing replies or filling a disk, to see whether the system copes with it.",
+  "definition": "Testing technique that deliberately introduces faults to observe how a system responds.",
+  "phrases": [
+    "break things on purpose to see if our system survives",
+    "simulate a lost connection or slow disk in a test",
+    "testers pull the network cable while the program is running",
+    "how can i see what my app does with a full disk without filling my disk",
+    "aws has a service that breaks my own servers for me when i ask",
+    "i told the test tool to make every third answer an error and watch my program",
+    "simulate errors in test deliberately",
+    "electrician here, i pull one wire and watch what the machine does, how do programmers do it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CWE-476: NULL Pointer Dereference",
+      "url": "https://cwe.mitre.org/data/definitions/476.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Machine Learning Testing: Survey, Landscapes and Horizons",
+      "url": "https://arxiv.org/pdf/1906.10742",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fault injection",
+      "url": "https://en.wikipedia.org/wiki/Fault_injection",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

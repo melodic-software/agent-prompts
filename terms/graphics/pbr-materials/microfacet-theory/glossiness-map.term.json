@@ -1,0 +1,31 @@
+{
+  "term": "Glossiness map",
+  "aka": ["gloss map", "smoothness map"],
+  "meaning": "A black and white picture wrapped around a model in which bright areas are polished and mirror-like, and dark areas are dull.",
+  "definition": "Texture setting per-point smoothness; the inverse of a roughness map.",
+  "phrases": [
+    "grayscale texture where white means shiny and black means dull",
+    "polished spots look dull because the picture works the wrong way around",
+    "older asset pack has an image for how polished the surface is",
+    "floor wax should show only on the walked path, lighter gray meaning more polish",
+    "older downloads from poliigon have this gray file where white is mirror-like",
+    "the lighter i paint the picture, the more the boot mirrors",
+    "light gray mirrors, dark gray chalky",
+    "i shine shoes, mark white where i rubbed and black where i did not"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Marmoset: Physically Based Rendering, and You Can Too",
+      "url": "https://marmoset.co/posts/physically-based-rendering-and-you-can-too/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LearnOpenGL: PBR Theory",
+      "url": "https://learnopengl.com/PBR/Theory",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

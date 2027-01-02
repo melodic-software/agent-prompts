@@ -1,0 +1,31 @@
+{
+  "term": "Booting",
+  "aka": ["boot"],
+  "meaning": "Everything a computer does between pressing the power button and being ready to use.",
+  "definition": "Startup sequence that loads the operating system into memory and runs it.",
+  "phrases": [
+    "what happens after I press the power button",
+    "computer hangs on the logo screen after I switch it on",
+    "laptop takes two minutes until I can use it",
+    "my pc takes ages from switching on until the desktop appears",
+    "the spinning dots under the windows logo or the apple with a bar",
+    "black screen with scrolling text, then the login appears",
+    "computer startup loading the system",
+    "child asks how the computer wakes up in the morning"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Persistence, Tactic TA0003 (MITRE ATT&CK)",
+      "url": "https://attack.mitre.org/tactics/TA0003/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Radiant flux",
+  "aka": ["Radiant power"],
+  "meaning": "The total energy that a lamp sends out as light each second, in all directions together, counted in watts and regardless of how bright it looks to people.",
+  "definition": "Radiant energy emitted, transmitted or received per unit time, measured in watts.",
+  "phrases": [
+    "how much light energy does a lamp give off in total per second",
+    "set a lamp's strength by the watts that leave it, not the electricity used",
+    "what do the milliwatts on a laser pointer label measure",
+    "i need the whole light power leaving my infrared lamp, eyes do not see it",
+    "old 100 watt bulb gives only a few watts as real light, what is that small number",
+    "i put the led inside a white hollow ball and the meter reads 0.4 watts",
+    "total light energy per second",
+    "i fit heaters, how much power leaves this lamp as rays, all sides summed up"
+  ],
+  "examples": [
+    {
+      "work": "Laser pointer",
+      "kind": "device",
+      "year": null,
+      "how": "The warning label gives the maximum power of the beam in milliwatts."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Physically Based Rendering: Radiometry",
+      "url": "https://pbr-book.org/4ed/Radiometry,_Spectra,_and_Color/Radiometry",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Radiant flux",
+      "url": "https://en.wikipedia.org/wiki/Radiant_flux",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

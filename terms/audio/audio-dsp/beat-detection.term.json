@@ -1,0 +1,44 @@
+{
+  "term": "Beat detection",
+  "aka": ["beat tracking"],
+  "meaning": "Software listens to a song and finds by itself where you would tap your foot, for instance to match two tracks or make lights pulse with the music.",
+  "definition": "Automatic analysis that locates the beats in a music signal, often also estimating tempo.",
+  "phrases": [
+    "make my lights flash in time with any song",
+    "game that builds its level from my own music files",
+    "find out automatically where the pulse of a track falls",
+    "i have 500 songs and need the tempo of each without tapping along",
+    "how does the sync button in rekordbox know where the kicks are",
+    "the program blinks exactly when i nod my head",
+    "software finds rhythm in song",
+    "can a robot hear when to clap"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Edit to the beat in Final Cut Pro for Mac - Apple Support",
+      "url": "https://support.apple.com/guide/final-cut-pro/edit-to-the-beat-ver65b55a2b7/mac",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "2025 Fall G8 SD2 Design Doc",
+      "url": "https://creol.ucf.edu/wp-content/uploads/sites/2/2025/12/2025_Fall_G8_SD2_Design_Doc.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design of A 2D Rhythm-Based Shooting Game for Skill Development",
+      "url": "https://papers.academic-conferences.org/index.php/ecgbl/article/download/3890/3673/14850",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Beat detection",
+      "url": "https://en.wikipedia.org/wiki/Beat_detection",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

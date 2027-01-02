@@ -1,0 +1,37 @@
+{
+  "term": "Split-sum approximation",
+  "aka": [],
+  "meaning": "A trick for instant reflections of the surroundings on shiny and dull things: one hard calculation is cut into two easier parts, both worked out beforehand, then multiplied.",
+  "definition": "Image-based specular approximation splitting one integral into a prefiltered environment map and BRDF integration map.",
+  "phrases": [
+    "fast reflections of the surroundings by multiplying two precomputed parts",
+    "how do games light shiny metal from a panorama photo in real time",
+    "why does my real-time reflection lose its long streak at low angles",
+    "reflecting the room on a metal ball needs hundreds of samples, too slow for games",
+    "how unreal engine 4 got quick reflections from a blurred sky and a little lookup table",
+    "red and green square image in every engine for shiny stuff, what for",
+    "blurred surroundings times lookup table",
+    "can i break one nasty integral into two easy ones and just multiply, for lighting"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Physically Based Rendering in Filament",
+      "url": "https://google.github.io/filament/Filament.md.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Surfel-based Gaussian Inverse Rendering for Fast and Relightable Dynamic Human Reconstruction from Monocular Videos",
+      "url": "https://arxiv.org/html/2407.15212v3",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Specular IBL - LearnOpenGL",
+      "url": "https://learnopengl.com/PBR/IBL/Specular-IBL",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

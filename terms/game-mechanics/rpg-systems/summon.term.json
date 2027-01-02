@@ -1,0 +1,51 @@
+{
+  "term": "Summon",
+  "aka": ["summoned creature"],
+  "meaning": "You call a creature or spirit out of nowhere with magic, and it fights on your side for a while before it disappears.",
+  "definition": "Creature called by magic or skill to fight for its summoner for a limited time.",
+  "phrases": [
+    "call up skeletons or a dragon to fight for me",
+    "I want a mage who brings creatures into battle for a while",
+    "the giant beasts you call in Final Fantasy battles",
+    "i play alone, can i conjure a helper that takes the hits for me",
+    "ringing the bell in elden ring so the three ghost wolves come",
+    "drew a glowing circle and a big fire guy climbed out and punched them",
+    "conjure temporary creature fights beside me",
+    "i whistle and a dragon comes instead of my dog, then it goes poof"
+  ],
+  "examples": [
+    {
+      "work": "Elden Ring",
+      "kind": "game",
+      "year": 2022,
+      "how": "Spirit ashes call up helpers for a fight."
+    },
+    {
+      "work": "Final Fantasy X",
+      "kind": "game",
+      "year": 2001,
+      "how": "Yuna calls powerful aeons that take the party's place in battle."
+    },
+    {
+      "work": "Diablo II",
+      "kind": "game",
+      "year": 2000,
+      "how": "The Necromancer raises skeletons that fight for him."
+    }
+  ],
+  "sources": [
+    {
+      "title": "System Reference Document 5.1",
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Summon (Final Fantasy)",
+      "url": "https://en.wikipedia.org/wiki/Summon_(Final_Fantasy)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

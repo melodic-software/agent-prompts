@@ -1,0 +1,37 @@
+{
+  "term": "Imperative programming",
+  "aka": [],
+  "meaning": "Writing code as step-by-step orders: do this, then change that, then repeat, instead of only describing the wanted result.",
+  "definition": "Programming paradigm in which explicit sequences of statements change program state.",
+  "phrases": [
+    "coding style where you tell the computer every step",
+    "opposite of just describing the result you want",
+    "code like a recipe, one order after another",
+    "i want to control exactly how the machine does each thing in order",
+    "like old basic on a home computer with numbered lines",
+    "the code keeps reassigning variables line after line",
+    "step by step commands changing state",
+    "like flat pack furniture instructions, do this then that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Verse Glossary | Fortnite Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/fortnite/verse-glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reading 14: Recursion",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/14-recursion/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

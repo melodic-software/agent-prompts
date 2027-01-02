@@ -1,0 +1,34 @@
+{
+  "term": "Debug symbol",
+  "aka": ["debugging symbol"],
+  "meaning": "Extra information kept with a finished program that turns bare memory addresses in a failure message back into function names and line numbers.",
+  "definition": "Build-generated metadata mapping machine code to source-level names, types and line numbers.",
+  "phrases": [
+    "failure message shows only numbers instead of function names",
+    "get line numbers from a released program that stopped working",
+    "debugger says it cannot load some file and shows only addresses",
+    "customer's failure log only has hex numbers, how do i make it readable",
+    "visual studio output says cannot find or open the pdb file",
+    "the call list shows question marks where the function names should be",
+    "map addresses to function names lines",
+    "like a city map without street names, where do i get the names for this program",
+    "symbol",
+    "PDB",
+    "debug symbols"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Debug symbol",
+      "url": "https://en.wikipedia.org/wiki/Debug_symbol",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distribution of debug information",
+      "url": "https://maskray.me/blog/2022-10-30-distribution-of-debug-information",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

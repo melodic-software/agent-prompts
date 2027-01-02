@@ -1,0 +1,31 @@
+{
+  "term": "Custom element lifecycle callback",
+  "aka": ["Lifecycle callback"],
+  "meaning": "Functions with fixed names in your own HTML tag that the browser runs by itself when the tag is put into the page, removed, moved or given a changed attribute.",
+  "definition": "Reserved custom element method the browser calls on connection, disconnection, adoption or attribute change.",
+  "phrases": [
+    "run code when my own html tag is added to the page",
+    "clean up timers when my homemade tag is removed",
+    "my widget does not react when its attribute changes",
+    "i delete my own tag but its interval goes on forever, where to stop it",
+    "react has useeffect with a cleanup, what do my plain homemade tags have",
+    "i log hello when my tag shows up and goodbye when it leaves",
+    "own tag added or removed function",
+    "i want a door bell for when my homemade tag comes in or goes out"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "HTML Standard: Custom elements",
+      "url": "https://html.spec.whatwg.org/multipage/custom-elements.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using custom elements (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_components/Using_custom_elements",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

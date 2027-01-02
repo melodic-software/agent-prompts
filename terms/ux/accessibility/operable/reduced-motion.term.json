@@ -1,0 +1,31 @@
+{
+  "term": "Reduced motion",
+  "aka": ["prefers-reduced-motion", "Reduce motion", "Motion reduction"],
+  "meaning": "A setting for people who get dizzy from sliding, zooming or shaking screens, so that things fade or switch instantly instead.",
+  "definition": "User preference, and responsive design, that removes or replaces nonessential motion.",
+  "phrases": [
+    "Turn off the zooming and sliding effects that make me dizzy",
+    "Camera shake and swooping menus make me feel sick",
+    "My website's animations should calm down for people who get nauseous",
+    "slides flying in give me a headache, i want them simply to appear",
+    "iphone apps fly open from their icon, i want that to be a plain change",
+    "everything swoops and bounces when i open a window, make it sit still",
+    "calm interface without swooping effects",
+    "grandma says the telephone jumps about too much and her tummy turns"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "prefers-reduced-motion - CSS",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS-Tricks: Animating with Clip-Path",
+      "url": "https://css-tricks.com/animating-with-clip-path/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

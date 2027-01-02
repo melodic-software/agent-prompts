@@ -1,0 +1,37 @@
+{
+  "term": "Onion architecture",
+  "aka": [],
+  "meaning": "The code is arranged in rings with the business rules at the center; outer rings such as database and screens may rely on inner ones, never the other way around.",
+  "definition": "Jeffrey Palermo's concentric-layer architecture around a domain model, with dependencies pointing inward to it.",
+  "phrases": [
+    "our business rules should not know which database we use",
+    "structure an app in circles with the domain in the middle",
+    "a .NET project template has domain, application and infrastructure rings",
+    "our .net project has data access at the bottom, i want the business model in the centre",
+    "jeffrey palermo's ring drawing from the .net world, domain model in the very middle",
+    "ring after ring around my domain classes, database all the way out at the edge",
+    "domain model centre, database outermost ring",
+    "shrek's vegetable with the layers, but as a way to build programs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "ArchUnit User Guide",
+      "url": "https://www.archunit.org/userguide/html/000_Index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hexagonal architecture (software)",
+      "url": "https://en.wikipedia.org/wiki/Hexagonal_architecture_(software)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Onion Architecture: part 1",
+      "url": "https://jeffreypalermo.com/2008/07/the-onion-architecture-part-1/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

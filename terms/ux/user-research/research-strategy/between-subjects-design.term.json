@@ -1,0 +1,37 @@
+{
+  "term": "Between-subjects design",
+  "aka": ["between-groups design", "independent measures design"],
+  "meaning": "Each participant tries only one version, and a different group of people tries the other, so nobody's experience with one version affects the other.",
+  "definition": "Experimental design in which each participant experiences only one condition, so comparisons run across groups.",
+  "phrases": [
+    "should each person test only one of our two designs",
+    "compare two versions without people learning from the first one",
+    "half the volunteers got one story and the other half got another",
+    "whoever has seen version a knows the trick for version b, so split them up",
+    "vaccine trials, some get the real shot, others salt water, nobody gets both",
+    "i only got to see the blue one, my neighbor only the green one",
+    "separate groups, one version each",
+    "two school classes, each learns from a different book, then we compare the grades"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Exploring Context-aware and LLM-driven Locomotion for Immersive Virtual Reality",
+      "url": "https://arxiv.org/html/2504.17331v2",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Between-subjects design",
+      "url": "https://en.wikipedia.org/wiki/Between-subjects_design",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Between-Subjects vs. Within-Subjects Study Design",
+      "url": "https://www.nngroup.com/articles/between-within-subjects/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

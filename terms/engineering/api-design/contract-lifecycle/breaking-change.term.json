@@ -1,0 +1,37 @@
+{
+  "term": "Breaking change",
+  "aka": ["backward-incompatible change"],
+  "meaning": "The makers of a library or service rename, remove or alter something, and programs that used to work with it fail until their owners rewrite them.",
+  "definition": "Change that is not backward compatible, so existing clients fail unless they adapt.",
+  "phrases": [
+    "my code stopped working after updating a library",
+    "what do you call an update that forces everyone to change their code",
+    "a service renamed a field and all our apps crashed",
+    "we want to rename a function, but then all our users have to touch their code",
+    "moving from python 2 to 3, suddenly print without brackets was an error",
+    "yesterday it ran, today after the update it says this function does not exist",
+    "update that ruins existing programs",
+    "they changed the locks and now all the old keys are useless, same with this library"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Breaking changes - GitHub Docs",
+      "url": "https://docs.github.com/en/rest/about-the-rest-api/breaking-changes",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AIP-180: Backwards compatibility",
+      "url": "https://google.aip.dev/180",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Visual regression testing for design systems with Figma branches",
+      "url": "https://honzatmn.substack.com/p/visual-regression-testing-for-design?open=false",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

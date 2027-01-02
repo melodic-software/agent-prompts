@@ -1,0 +1,37 @@
+{
+  "term": "Draft model",
+  "aka": ["drafter"],
+  "meaning": "A small, quick AI runs beside a big, slow one and guesses several words ahead, so that the big one only has to check them.",
+  "definition": "Small, fast model in speculative decoding that proposes tokens for the target model to verify.",
+  "phrases": [
+    "small AI guesses ahead so the big one only has to check",
+    "which little helper fits my big model to speed it up",
+    "speed up a large model without changing its answers",
+    "my 70b crawls, what should i load next to it to help it along",
+    "lm studio lets me choose a second tiny model to go with the big one",
+    "two models are loaded, the tiny one scribbles ahead and gets corrected",
+    "tiny companion model for faster big one",
+    "the apprentice who writes in pencil first so that the master only goes over it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Accelerating Large Language Model Decoding with Speculative Sampling",
+      "url": "https://arxiv.org/abs/2302.01318",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Speculative decoding",
+      "url": "https://en.wikipedia.org/wiki/Speculative_decoding",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "NVIDIA: An Introduction to Speculative Decoding",
+      "url": "https://developer.nvidia.com/blog/an-introduction-to-speculative-decoding-for-reducing-latency-in-ai-inference/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

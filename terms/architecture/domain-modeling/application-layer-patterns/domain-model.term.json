@@ -1,0 +1,37 @@
+{
+  "term": "Domain model",
+  "aka": [],
+  "meaning": "A simplified picture, in ideas or in code, of the things a business deals with, how they relate and what rules they follow, leaving out everything technical.",
+  "definition": "Conceptual model of a domain that incorporates both behavior and data.",
+  "phrases": [
+    "code that mirrors how the business really works",
+    "map the things, relations and rules of a library before programming",
+    "business rules are scattered over screens and database scripts",
+    "programmers and insurance people talk past each other, we need one picture of the business",
+    "the rules and pieces of monopoly written as classes, without any screens",
+    "i draw member, book and loan with lines between them before i write code",
+    "business concepts and rules as classes",
+    "a toy railway of our company, small and simple, but it works the same way"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Design a microservice domain model",
+      "url": "https://learn.microsoft.com/en-us/dotnet/architecture/microservices/microservice-ddd-cqrs-patterns/microservice-domain-model",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Domain model",
+      "url": "https://en.wikipedia.org/wiki/Domain_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Domain Model",
+      "url": "https://martinfowler.com/eaaCatalog/domainModel.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Gooch shading",
+  "aka": ["cool-to-warm shading"],
+  "meaning": "A 3D object is colored from bluish on the side away from the light to yellowish on the lit side, so no part sinks into black.",
+  "definition": "Non-photorealistic lighting model for technical illustration that shades by cool-to-warm hue shift instead of darkening.",
+  "phrases": [
+    "technical illustration of a machine with blue shadows and yellow lit sides",
+    "shade a 3D part so details stay visible in the dark areas",
+    "replace black shadows with blue and highlights with yellow on a model",
+    "in my repair manual the underside of the engine is just a black patch without any bolts",
+    "pictures in car manuals with bluish shade and yellowish light on the parts",
+    "the pipe is yellowish on top and bluish underneath, never black",
+    "3d machine yellow light blue shade",
+    "i teach mechanics and want gears whose dark side is tinted cold so it stays readable"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Mitchell team fortress",
+      "url": "https://www.cs.princeton.edu/courses/archive/fall07/cos597B/papers/mitchell-team-fortress.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Gooch shading",
+      "url": "https://en.wikipedia.org/wiki/Gooch_shading",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

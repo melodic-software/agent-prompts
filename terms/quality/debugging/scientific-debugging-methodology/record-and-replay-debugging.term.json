@@ -1,0 +1,38 @@
+{
+  "term": "Record and replay debugging",
+  "aka": ["record and replay", "record-replay debugging"],
+  "meaning": "Capture one failing run of a program completely, then run that exact same failure again as often as you like while you examine it.",
+  "definition": "Debugging by recording an execution's nondeterministic inputs, then replaying it exactly under a debugger.",
+  "phrases": [
+    "test fails once in a thousand runs, how do I keep that one",
+    "want to capture a failing run and repeat it exactly",
+    "a colleague caught the rare failure and sent me the whole run to examine",
+    "flaky test finally failed, how do i keep this very run to study later",
+    "mozilla's rr tool that tapes a failing firefox test",
+    "i tape the program once, and then i can watch that failure again and again",
+    "capture program execution, rerun same failure",
+    "instant replay for the referee, but of my program falling over"
+  ],
+  "examples": [
+    {
+      "work": "WinDbg",
+      "kind": "software",
+      "year": null,
+      "how": "Records a Windows program as a trace and replays it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "rr: lightweight recording and deterministic debugging",
+      "url": "https://rr-project.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Record and replay debugging",
+      "url": "https://en.wikipedia.org/wiki/Record_and_replay_debugging",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

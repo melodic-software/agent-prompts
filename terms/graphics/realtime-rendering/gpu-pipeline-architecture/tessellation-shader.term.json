@@ -1,0 +1,31 @@
+{
+  "term": "Tessellation shader",
+  "aka": [],
+  "meaning": "A small program on the graphics card controls how a coarse surface is split into many finer triangles during drawing, and where the new corner points go.",
+  "definition": "Shader controlling how patches are subdivided into finer primitives and where new vertices are placed.",
+  "phrases": [
+    "graphics card should add triangles to my rough model while drawing",
+    "program that makes cobblestones really stick out when I come close",
+    "smooth a blocky curved surface on the fly without a heavier model",
+    "snow should deform finely under the boots without storing a dense ground model",
+    "unigine heaven demo, dragon grows spikes and roof tiles bulge when it is switched on",
+    "wireframe fills with more and more lines while i fly closer",
+    "gpu code subdivides surface patches",
+    "origami paper that folds itself into smaller bits when you look closely"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Shader",
+      "url": "https://en.wikipedia.org/wiki/Shader",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tessellation",
+      "url": "https://learnopengl.com/Guest-Articles/2021/Tessellation/Tessellation",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

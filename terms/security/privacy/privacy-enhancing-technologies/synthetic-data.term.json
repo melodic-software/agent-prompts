@@ -1,0 +1,31 @@
+{
+  "term": "Synthetic data",
+  "aka": [],
+  "meaning": "You want made-up records that behave like the real ones, so a team can test or train on them without touching real people's details.",
+  "definition": "Artificially generated data mimicking real data's statistical properties, substituting for private or scarce data.",
+  "phrases": [
+    "fake patients that look realistic for testing our software",
+    "we cannot share real customer records, can we generate similar ones",
+    "train a model on computer-generated examples instead of real people",
+    "testers need a full customer database but the real one is off limits",
+    "like the faces on this person does not exist, but as rows of customers",
+    "i opened the table and none of these people exist, but it all looks real",
+    "artificial records same statistics as original",
+    "stunt doubles for our patient files"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "GenOpticalFlow: A Generative Approach to Unsupervised Optical Flow Learning",
+      "url": "https://arxiv.org/pdf/2603.22270",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Synthetic data",
+      "url": "https://en.wikipedia.org/wiki/Synthetic_data",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

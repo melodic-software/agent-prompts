@@ -1,0 +1,38 @@
+{
+  "term": "Multiplane effect",
+  "aka": ["multiplane"],
+  "meaning": "As the view glides through a cartoon landscape, near painted trees slide past quickly and far hills hardly move, so a stack of flat pictures feels like a deep place.",
+  "definition": "Depth illusion from flat artwork layers moving at different speeds according to their apparent distance.",
+  "phrases": [
+    "flat drawings that seem deep when the view moves",
+    "make my painted cartoon scene feel deep without modeling it",
+    "opening of Beauty and the Beast gliding through the flat forest",
+    "moving into my painted forest looks like moving into a postcard",
+    "train window, poles race by and mountains stay, i saw that in a painted cartoon",
+    "front branches slide off the screen while the castle stays put",
+    "painted layers drift at different speeds",
+    "feels like wiggling a pop-up book left and right, only it is a cartoon"
+  ],
+  "examples": [
+    {
+      "work": "Beauty and the Beast",
+      "kind": "film",
+      "year": 1991,
+      "how": "The opening glides through layers of painted forest toward the castle."
+    }
+  ],
+  "sources": [
+    {
+      "title": "How to Create a Multiplane",
+      "url": "https://docs.toonboom.com/help/harmony-20/premium/getting-started/multiplane.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Multiplane camera",
+      "url": "https://en.wikipedia.org/wiki/Multiplane_camera",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

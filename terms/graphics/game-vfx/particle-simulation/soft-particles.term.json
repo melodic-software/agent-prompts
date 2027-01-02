@@ -1,0 +1,37 @@
+{
+  "term": "Soft particles",
+  "aka": ["depth fade", "depth-faded particles"],
+  "meaning": "Smoke or mist fades gently where it meets a wall or the ground, instead of ending in a hard straight line that exposes flat pictures.",
+  "definition": "Particles that fade near opaque geometry, hiding hard intersection edges.",
+  "phrases": [
+    "ugly straight line where my smoke cuts into the floor",
+    "make mist blend gently into the ground it touches",
+    "fog cards show hard edges where they hit walls",
+    "you can see exactly where each mist card stabs through the floor",
+    "smoke in playstation 2 games gets cut off sharply at walls, new ones hide that",
+    "the steam ends along the floor as if cut with scissors",
+    "hide hard line smoke meets wall",
+    "like smudging the pencil line with a finger where fog touches the street"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Unity Manual: Standard Particle Shaders",
+      "url": "https://docs.unity3d.com/2022.3/Documentation/Manual/shader-StandardParticleShaders.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Physically based animation",
+      "url": "https://en.wikipedia.org/wiki/Physically_based_animation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems 3, chapter 23: High-Speed, Off-Screen Particles",
+      "url": "https://developer.nvidia.com/gpugems/gpugems3/part-iv-image-effects/chapter-23-high-speed-screen-particles",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

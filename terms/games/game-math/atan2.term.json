@@ -1,0 +1,49 @@
+{
+  "term": "atan2",
+  "aka": [],
+  "meaning": "A function that takes how far something is sideways and upward and returns the direction angle, correct in every quarter.",
+  "definition": "Two-argument arctangent function that returns the angle of a point or direction over the full circle.",
+  "phrases": [
+    "How do I get the angle to face the mouse?",
+    "Turn my enemy so it points at the player in 2D",
+    "Angle from x and y without getting the wrong quadrant",
+    "My arrow points backward when the target is on the left",
+    "Dividing by zero when finding direction straight up",
+    "Convert a direction into a heading number",
+    "Which code function gives the aim angle from two offsets?",
+    "Joystick push to compass angle"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "math: Mathematical functions",
+      "url": "https://docs.python.org/3/library/math.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS Values and Units Module Level 4 (W3C)",
+      "url": "https://www.w3.org/TR/css-values-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LLVM Language Reference Manual",
+      "url": "https://llvm.org/docs/LangRef.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rotation in Three Dimensions - 3D Math Primer for Graphics and Game Development",
+      "url": "https://gamemath.com/book/orient.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Physically Based Rendering: Spherical Geometry",
+      "url": "https://www.pbr-book.org/4ed/Geometry_and_Transformations/Spherical_Geometry",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

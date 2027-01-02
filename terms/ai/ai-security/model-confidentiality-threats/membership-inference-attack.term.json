@@ -1,0 +1,37 @@
+{
+  "term": "Membership inference attack",
+  "aka": ["MIA", "Membership inference"],
+  "meaning": "Someone queries a finished AI model to find out whether one particular person's record was among the examples it learned from.",
+  "definition": "Privacy attack that infers whether a given record was in a model's training data.",
+  "phrases": [
+    "find out whether my medical record was used to train an AI",
+    "can outsiders tell if a certain photo was in the training set",
+    "model is suspiciously confident on examples that it has already seen",
+    "i never allowed them to use my blog, how can i test the ai for it",
+    "something like have i been pwned, but for ai and my own photos",
+    "it's far too sure of the next word in my sentence, so it knew it",
+    "check if ai learned my data",
+    "teachers can tell who saw the exam beforehand, can you tell with a computer"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "SentencePiece training options",
+      "url": "https://github.com/google/sentencepiece/blob/master/doc/options.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Membership Inference Attacks against Machine Learning Models",
+      "url": "https://arxiv.org/abs/1610.05820",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Membership inference attack",
+      "url": "https://en.wikipedia.org/wiki/Membership_inference_attack",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

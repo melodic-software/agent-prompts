@@ -1,0 +1,31 @@
+{
+  "term": "Text-to-3D generation",
+  "aka": ["Text-to-3D"],
+  "meaning": "You type a sentence, and an AI builds an object that you can turn around, view from every side and place in a game.",
+  "definition": "Generation of a 3D asset or scene from a text prompt.",
+  "phrases": [
+    "type a description and get an object I can spin around",
+    "I can't sculpt on a computer, can AI build the object from words",
+    "need quick props for my game just by describing them",
+    "i need an old stone well for my level and have no modeler",
+    "scribblenauts, type a word and the thing appears, but as a real solid object",
+    "i write wooden pirate chest and can turn it around with the mouse",
+    "words in, solid model out",
+    "i'm a potter, can i describe a vase and get a shape for the printer"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DreamFusion: Text-to-3D using 2D Diffusion",
+      "url": "https://arxiv.org/abs/2209.14988",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "3D computer graphics",
+      "url": "https://en.wikipedia.org/wiki/3D_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

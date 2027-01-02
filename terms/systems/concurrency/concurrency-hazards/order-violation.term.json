@@ -1,0 +1,31 @@
+{
+  "term": "Order violation",
+  "aka": [],
+  "meaning": "A bug in which one part of a program acts before another has done the step that had to come first, such as using something not yet set up.",
+  "definition": "Concurrency bug in which the intended order between two operations is not enforced.",
+  "phrases": [
+    "thread uses an object before the other thread has created it",
+    "crash at startup only sometimes, because something was not ready yet",
+    "code assumed the other thread would already be finished",
+    "the worker starts reading the settings before they are loaded, only on fast machines",
+    "mozilla bug in the os textbook, new thread used its own handle before it was stored",
+    "i add sleep one second at the start and the crash is gone",
+    "used before created thread bug",
+    "two helpers dress the child, one is too quick, shoes go on before socks"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Common Concurrency Problems - Operating Systems: Three Easy Pieces",
+      "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-bugs.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "An Empirical Analysis of Flaky Tests",
+      "url": "https://mir.cs.illinois.edu/marinov/publications/LuoETAL14FlakyTestsAnalysis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

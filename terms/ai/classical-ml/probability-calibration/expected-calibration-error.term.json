@@ -1,0 +1,31 @@
+{
+  "term": "Expected calibration error",
+  "aka": ["ECE"],
+  "meaning": "One number for how far a program's stated certainty is from how often it is right, averaged over groups of answers with similar certainty.",
+  "definition": "Calibration metric: case-weighted average gap between confidence and accuracy across confidence bins.",
+  "phrases": [
+    "it says 90 percent sure but is right only 70 percent of the time",
+    "single number that tells how honest the stated percentages are",
+    "compare two image classifiers by how overconfident they are",
+    "our triage tool always sounds certain, i want to report its boasting as one number",
+    "the 2017 paper on overconfident image networks, with bars hanging below a diagonal",
+    "i sort answers into ten bins of sureness and average the gaps to how often right",
+    "average gap, certainty versus correctness",
+    "my husband is a hundred percent sure and right half the time, give me a number"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Calibration Error",
+      "url": "https://lightning.ai/docs/torchmetrics/stable/classification/calibration_error.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Calibration (statistics)",
+      "url": "https://en.wikipedia.org/wiki/Calibration_(statistics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

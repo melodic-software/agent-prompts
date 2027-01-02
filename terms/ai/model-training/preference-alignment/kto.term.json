@@ -1,0 +1,31 @@
+{
+  "term": "KTO",
+  "aka": ["Kahneman-Tversky optimization"],
+  "meaning": "Teach a chatbot what people like from single thumbs-up or thumbs-down marks, without needing two answers to the same question to compare.",
+  "definition": "Direct alignment algorithm learning from binary desirable or undesirable labels, with a prospect-theory loss.",
+  "phrases": [
+    "train a chatbot from thumbs up and thumbs down only",
+    "I have likes and dislikes but no pairs of answers to compare",
+    "use the rating buttons under chat answers to improve the AI",
+    "users click like or dislike, never compare two replies, can i still tune on that",
+    "method for tuning chatbots named after the thinking fast and slow author",
+    "my table has one answer per row and a true or false next to it",
+    "single answer good bad label tuning",
+    "only a smile or a frown after each dish, no comparing plates, the cook improves"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "KTO Trainer - TRL",
+      "url": "https://huggingface.co/docs/trl/kto_trainer",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "KTO: Model Alignment as Prospect Theoretic Optimization",
+      "url": "https://arxiv.org/abs/2402.01306",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

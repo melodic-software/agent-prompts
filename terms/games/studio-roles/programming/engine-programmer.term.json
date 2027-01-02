@@ -1,0 +1,31 @@
+{
+  "term": "Engine programmer",
+  "aka": ["engine developer"],
+  "meaning": "The programmer who builds the technical base under a game, such as memory, file loading and the main loop, on which everybody else's code and content runs.",
+  "definition": "Programmer of core engine technology: memory, file loading, threading, platform support and subsystem integration.",
+  "phrases": [
+    "who writes the low-level code that all other game code runs on",
+    "our game loads slowly and wastes memory, which kind of programmer fixes that",
+    "I want to work on technology like Unreal itself, not on one game",
+    "we want to make our own technology instead of paying for unity, who do we hire",
+    "john carmack built the base that quake and then other companies' games ran on",
+    "i never touch the game itself, i write the part that loads files and runs the loop",
+    "codes foundation underneath the whole game",
+    "he pours the concrete and lays the pipes, others decorate the rooms, but in software for games"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Identifying Video Game Debugging Bottlenecks: An Industry Perspective",
+      "url": "https://arxiv.org/pdf/2510.08834v2",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game programmer",
+      "url": "https://en.wikipedia.org/wiki/Game_programmer",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

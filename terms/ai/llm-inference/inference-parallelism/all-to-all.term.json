@@ -1,0 +1,31 @@
+{
+  "term": "All-to-all",
+  "aka": ["all-to-all communication"],
+  "meaning": "In a group of computers, each one sends a different package to each of the others, like everyone at a party handing every guest a personal letter.",
+  "definition": "Collective operation in which every rank sends a distinct data chunk to every other rank.",
+  "phrases": [
+    "network jams when every machine sends something different to every other machine",
+    "each computer must hand every other one its own separate piece",
+    "how words reach the right expert on another graphics card and come back",
+    "matrix is split by rows over my machines, i need it split by columns instead",
+    "spark shuffle sends each machine pieces from every other, what is that on gpu clusters",
+    "every gpu has a little box for each other gpu and they swap at once",
+    "each node swaps distinct chunks pairwise",
+    "secret santa where everybody buys a different present for every single other person"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Switch Transformers",
+      "url": "https://arxiv.org/pdf/2101.03961",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "All-to-all (parallel pattern)",
+      "url": "https://en.wikipedia.org/wiki/All-to-all_(parallel_pattern)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

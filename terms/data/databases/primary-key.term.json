@@ -1,0 +1,43 @@
+{
+  "term": "Primary key",
+  "aka": ["PK"],
+  "meaning": "The one field or combination that tells every record apart, such as an ID number, never empty and never repeated.",
+  "definition": "Column or column set that uniquely identifies each table row and is never null.",
+  "phrases": [
+    "The ID column that makes every row unique",
+    "Duplicate customers keep showing up in my table",
+    "How does the database tell two identical names apart?",
+    "Error says a row with this ID already exists",
+    "which field should identify each record",
+    "Designing a table, what goes in the first ID column?",
+    "Is it the most important password of the database?",
+    "Update one specific record and never its look-alikes"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Active Record Query Interface, Rails Guides",
+      "url": "https://guides.rubyonrails.org/active_record_querying.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "prim from FOLDOC",
+      "url": "https://foldoc.org/prim",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Database normalization",
+      "url": "https://en.wikipedia.org/wiki/Database_normalization",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is Database Normalization? | IBM",
+      "url": "https://www.ibm.com/think/topics/database-normalization",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

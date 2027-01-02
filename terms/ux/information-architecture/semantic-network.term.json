@@ -1,0 +1,31 @@
+{
+  "term": "Semantic network",
+  "aka": [],
+  "meaning": "A web of ideas in which labeled lines say how they belong together, such as a canary is a bird and a bird has wings.",
+  "definition": "Knowledge representation in the form of a graph whose nodes are concepts and whose edges are semantic relations.",
+  "phrases": [
+    "diagram of ideas linked by lines like is a and has",
+    "store meanings of words as a web for a computer",
+    "canary is a bird, bird is an animal, drawn as a net",
+    "i want a computer to infer that a robin has feathers because it is a bird",
+    "wordnet style web linking words to broader and narrower words",
+    "circles with words joined by arrows labeled is a and part of",
+    "concepts linked by labeled relations",
+    "a teacher's mind map where every line says how two ideas relate"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Knowledge organization system (IEKO)",
+      "url": "https://www.isko.org/cyclo/kos.htm",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

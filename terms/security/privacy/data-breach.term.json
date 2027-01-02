@@ -1,0 +1,37 @@
+{
+  "term": "Data breach",
+  "aka": ["personal data breach", "privacy breach"],
+  "meaning": "Private information about people gets out, gets lost or is seen or changed by someone who should not have it.",
+  "definition": "Security incident causing unauthorized access, disclosure, alteration, loss or destruction of protected data.",
+  "phrases": [
+    "Our customer list was sent to the wrong person, what now?",
+    "I got a letter saying my details were exposed",
+    "Someone copied the user database, what is this called legally",
+    "company says hackers got my email and password",
+    "laptop with client records was left on a train",
+    "we accidentally made a folder of personal files public",
+    "news says millions of accounts leaked",
+    "employee looked at records they had no reason to see"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Apple privacy features",
+      "url": "https://www.apple.com/privacy/features/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "EDPB Guidelines 03/2022 on deceptive design patterns in social media platform interfaces",
+      "url": "https://www.edpb.europa.eu/system/files/2023-02/edpb_03-2022_guidelines_on_deceptive_design_patterns_in_social_media_platform_interfaces_v2_en_0.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Breach notification",
+      "url": "https://en.wikipedia.org/wiki/Breach_notification",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Task scenario",
+  "aka": ["Usability task scenario"],
+  "meaning": "The short everyday story given to a test participant, such as \"your friend has a birthday, find a gift under 30 dollars\", without revealing which button to press.",
+  "definition": "Realistic, goal-oriented task description for usability test participants that avoids revealing interface steps.",
+  "phrases": [
+    "how to tell test participants what to do without giving away the answer",
+    "write realistic little stories for people trying out my website",
+    "participant just looked for the word I used in the instruction",
+    "if i say 'click on returns' i've already given it away, how should i word it",
+    "like the card at a murder mystery dinner that says what you want, but for app testers",
+    "the paper says: your shoes are too small, send them back, now go",
+    "little situation description for testers",
+    "maths teacher: word problems with anna and the apples, but for trying out an app"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Pluralistic walkthrough",
+      "url": "https://en.wikipedia.org/wiki/Pluralistic_walkthrough",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Task Scenarios for Usability Testing",
+      "url": "https://www.nngroup.com/articles/task-scenarios-usability-testing/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

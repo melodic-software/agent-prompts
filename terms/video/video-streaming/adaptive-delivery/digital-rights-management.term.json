@@ -1,0 +1,44 @@
+{
+  "term": "Digital rights management",
+  "aka": ["DRM"],
+  "meaning": "A movie I paid for plays only in approved apps and devices. Copies won't open elsewhere, and screenshots or recordings of it come out black.",
+  "definition": "Access control that encrypts media and licenses keys only to authorized players under usage rules.",
+  "phrases": [
+    "my screen recording of a movie app is just a black picture",
+    "stop people from copying the films I sell online",
+    "rented film refuses to play on my old monitor",
+    "i bought this film and still can't watch it on my linux laptop",
+    "old itunes songs that only worked on five computers i had approved",
+    "it says this content can't be played on this device, though i paid",
+    "copy protection for paid video",
+    "e-books that customers can't pass on to their friends, how does the shop do that"
+  ],
+  "examples": [
+    {
+      "work": "Encrypted Media Extensions",
+      "kind": "standard",
+      "year": 2017,
+      "how": "Lets web pages play protected video through the browser."
+    },
+    {
+      "work": "Netflix",
+      "kind": "website",
+      "year": null,
+      "how": "Streams films that only approved browsers, apps and devices can unlock."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Encrypted Media Extensions - W3C",
+      "url": "https://www.w3.org/TR/encrypted-media/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Digital rights management",
+      "url": "https://en.wikipedia.org/wiki/Digital_rights_management",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

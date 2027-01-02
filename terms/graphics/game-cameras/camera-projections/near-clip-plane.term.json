@@ -1,0 +1,37 @@
+{
+  "term": "Near clip plane",
+  "aka": ["near plane", "near clipping plane"],
+  "meaning": "Anything closer to the viewer than a tiny set distance is not drawn, so a wall or your own weapon gets sliced open when you get right up to it.",
+  "definition": "Near boundary of the view frustum, in front of which geometry is clipped.",
+  "phrases": [
+    "I can see through the wall when I stand right against it",
+    "stop my gun from being sliced open near the view",
+    "set how close something may come before it stops being drawn",
+    "when i step very close to somebody i look inside their hollow head",
+    "in vrchat my friend's face gets cut open when they lean in close",
+    "i push my nose against the wall and it is gone",
+    "objects too close get cut away",
+    "doctor here, it looks like a scan slice, the front of things is missing up close"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Understanding the view frustum",
+      "url": "https://docs.unity3d.com/Manual/UnderstandingFrustum.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Filament - Filament",
+      "url": "https://google.github.io/filament/main/filament.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Forward vs Deferred vs Forward+ Rendering",
+      "url": "https://www.3dgep.com/forward-plus/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

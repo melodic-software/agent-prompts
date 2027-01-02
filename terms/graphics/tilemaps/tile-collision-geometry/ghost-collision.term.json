@@ -1,0 +1,31 @@
+{
+  "term": "Ghost collision",
+  "aka": ["internal edge collision"],
+  "meaning": "A character or ball sliding over a perfectly flat floor made of several pieces suddenly trips or hops at an invisible seam between two of them.",
+  "definition": "False collision against an internal edge or vertex where adjoining colliders form a smooth surface.",
+  "phrases": [
+    "My character gets stuck on a flat floor made of tiles",
+    "I want a ball to roll smoothly over the joins between floor pieces",
+    "In my Box2D platformer the player trips over nothing",
+    "my skateboard suddenly jumps in the middle of an even street built from segments",
+    "unity tilemap ground, my player stops dead at the line between two squares",
+    "the floor is level but my marble jumps at one spot",
+    "stumbling over seams between tiles",
+    "like catching your shoe on a paving stone that is not sticking up at all"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Box2D: Ghost Collisions",
+      "url": "https://box2d.org/posts/2020/06/ghost-collisions/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using Jolt Physics — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/physics/using_jolt_physics.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

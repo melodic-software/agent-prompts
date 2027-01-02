@@ -1,0 +1,31 @@
+{
+  "term": "Retry topic",
+  "aka": ["non-blocking retry topic"],
+  "meaning": "A separate stream where failed messages wait before they are tried again, often one for each waiting time, so that the main stream stays free.",
+  "definition": "Extra message topic where failed messages wait before being consumed again.",
+  "phrases": [
+    "where do failed Kafka messages wait before the next attempt",
+    "separate streams for trying again after one minute and ten minutes",
+    "extra streams with a delay in the name appeared beside mine",
+    "want a side stream that holds failures for ten minutes and then feeds them back",
+    "uber wrote about failed kafka events hopping through delayed side streams, what are those",
+    "i find my failed message again in a second stream that ends with 5m",
+    "delayed side stream for failures kafka",
+    "naughty step for messages, sit there a bit and then have another go"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "How the Pattern Works - Spring for Apache Kafka",
+      "url": "https://docs.spring.io/spring-kafka/reference/retrytopic/how-the-pattern-works.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Building Reliable Reprocessing and Dead Letter Queues with Apache Kafka",
+      "url": "https://www.uber.com/blog/reliable-reprocessing/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

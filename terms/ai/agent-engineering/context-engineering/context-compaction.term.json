@@ -1,0 +1,43 @@
+{
+  "term": "Context compaction",
+  "aka": ["Compaction", "Conversation compaction"],
+  "meaning": "When a long conversation with an AI nears its size limit, the older part is replaced by a short summary so that work can go on.",
+  "definition": "Context management that replaces earlier session history with a summary to stay within the context window.",
+  "phrases": [
+    "AI summarized our long chat and then forgot a detail I had mentioned",
+    "keep a very long AI session going without starting a new one",
+    "coding assistant pauses, shortens the history and carries on",
+    "the chat is nearly full, boil it down so i needn't start over",
+    "claude code made room in our conversation and now knows only the outline",
+    "a bar hits 100 percent, then a short recap stands where our messages were",
+    "shorten old chat, keep going",
+    "'previously on' recap like in a tv series, but for my endless ai chat"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Effective context engineering for AI agents (Anthropic)",
+      "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Context Engineering - DeepLearning.AI",
+      "url": "https://www.deeplearning.ai/courses/context-engineering/lesson/qj78xk/compaction",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "# Context compaction",
+      "url": "https://arize.com/glossary/context-compaction.md",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Agent Architecture",
+      "url": "https://www.langchain.com/blog/autonomous-context-compression",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

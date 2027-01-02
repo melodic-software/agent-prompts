@@ -1,0 +1,31 @@
+{
+  "term": "Collapsed state",
+  "aka": ["Collapsed"],
+  "meaning": "A section of a page is folded shut, so only its heading or a small arrow shows and its contents are out of sight.",
+  "definition": "State of a disclosure, menu or tree node whose content is hidden but can be expanded.",
+  "phrases": [
+    "only the heading shows until I click the little arrow",
+    "fold long sections away so the page is shorter",
+    "questions on a help page with the answers folded away",
+    "my help page is endless, i'd rather show only the questions at first",
+    "wikipedia on my phone shows only the section titles until i tap one",
+    "the text is gone, there's just the title and an arrow pointing right",
+    "section folded shut heading only",
+    "like a hand fan that is closed, you only see the outer stick"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Disclosure Pattern (W3C ARIA Authoring Practices Guide)",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "aria-expanded (MDN Web Docs)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes/aria-expanded",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Intrinsic aspect ratio",
+  "aka": ["Intrinsic ratio"],
+  "meaning": "The relation of width to height that a picture or video has by nature, from its own file, before any styling stretches it.",
+  "definition": "Width-to-height ratio that an image or video has by itself, used to compute a missing dimension.",
+  "phrases": [
+    "how does the browser know a picture's shape before resizing it",
+    "my photos look squashed when I set their width and height",
+    "video in a blog post should keep its own shape",
+    "faces get fat when i force the photo into my box, what are its proportions",
+    "old friends episodes look stretched on a wide tv, what was the original shape",
+    "the file says 1600 by 900, so it should always stay a bit wide",
+    "natural width to height from file",
+    "i frame pictures, and first i ask what shape the print itself has"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Scalable Vector Graphics (SVG) 2: Coordinate Systems",
+      "url": "https://www.w3.org/TR/SVG2/coords.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Understanding and setting aspect ratios - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_box_sizing/Understanding_aspect-ratio",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

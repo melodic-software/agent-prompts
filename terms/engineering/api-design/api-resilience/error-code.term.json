@@ -1,0 +1,38 @@
+{
+  "term": "Error code",
+  "aka": ["Machine-readable error code"],
+  "meaning": "When something goes wrong, the message carries a short fixed number or label that never changes, so people can look it up and programs can react to it.",
+  "definition": "Stable machine-readable identifier of an error condition, distinct from its human-readable message.",
+  "phrases": [
+    "the failure message shows a weird number, what is that for",
+    "want programs to recognize each kind of failure even if the wording changes",
+    "blue Windows crash screen shows a short label I can look up",
+    "customer describes a failure over the phone, i need something short to google",
+    "my playstation shows ce-34878-0 and throws me out of the game",
+    "a box pops up with letters and digits under \"something went wrong\"",
+    "number shown when app crashes",
+    "washing machine blinks e18 and stops, what is it trying to tell me"
+  ],
+  "examples": [
+    {
+      "work": "Windows",
+      "kind": "software",
+      "year": null,
+      "how": "Its stop screens and update failures show codes that people look up."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Error codes (Stripe documentation)",
+      "url": "https://docs.stripe.com/error-codes",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Error code",
+      "url": "https://en.wikipedia.org/wiki/Error_code",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

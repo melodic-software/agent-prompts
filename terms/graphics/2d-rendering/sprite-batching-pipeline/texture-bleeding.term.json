@@ -1,0 +1,43 @@
+{
+  "term": "Texture bleeding",
+  "aka": ["texel bleeding", "atlas bleeding"],
+  "meaning": "Thin lines in the wrong color along the edges of map squares or pictures, because color from the picture stored next to them leaks in.",
+  "definition": "Rendering artifact in which texels from neighboring atlas regions show, usually as edge seams.",
+  "phrases": [
+    "thin colored lines between the ground squares when the camera moves",
+    "get rid of stray edge color from the picture next to it",
+    "seams flicker in my 2D map when I zoom out",
+    "hairlines between my floor tiles show a color that is not in the tile",
+    "pokemon style map i made in tiled shows hairlines as i walk",
+    "a bit of the neighbor picture peeks in at the edge of my button",
+    "stray color lines tile edges",
+    "wallpaper strip where the pattern next door shows at the seam, in my game"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Using TileSets - Godot Engine documentation",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/2d/using_tilesets.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Table of Contents",
+      "url": "https://game-forest.github.io/Citrus/articles/assets/texture_bleeding.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "How to prevent texture bleeding with a texture atlas",
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-qna-how-to-prevent-texture-bleeding-with-a-texture-atlas.html",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "# MSAA causing texture atlas bleeding",
+      "url": "https://forums.unrealengine.com/t/msaa-causing-texture-atlas-bleeding/468677.md",
+      "kind": "community",
+      "checked": "2027-01-02"
+    }
+  ]
+}

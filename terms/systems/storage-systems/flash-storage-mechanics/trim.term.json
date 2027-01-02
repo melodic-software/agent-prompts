@@ -1,0 +1,31 @@
+{
+  "term": "TRIM",
+  "aka": ["discard", "UNMAP", "Deallocate"],
+  "meaning": "After files are deleted, the computer tells the memory-chip drive which blocks are no longer needed, so it can clear them early and stay fast.",
+  "definition": "Command informing an SSD that logical blocks are unused and need not be preserved.",
+  "phrases": [
+    "solid drive got slower after I deleted and refilled it often",
+    "how does a drive learn that deleted files are gone",
+    "why can't deleted files be recovered from my solid drive",
+    "virtual machine deleted 100 GB but the flash below still treats it as occupied",
+    "what Windows really does on a solid drive when I press Optimize",
+    "emptied the bin, a moment later the recovery tool finds only zeros",
+    "tell flash drive blocks are free",
+    "hotel guest must tell reception he left or the room never gets cleaned, but for SSDs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "TRIM (computing)",
+      "url": "https://en.wikipedia.org/wiki/TRIM_(computing)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "TRIM Definition",
+      "url": "https://techterms.com/definition/trim",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

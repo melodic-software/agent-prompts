@@ -1,0 +1,44 @@
+{
+  "term": "Index-only scan",
+  "aka": [],
+  "meaning": "The sorted lookup list already contains everything that was asked for, so the system answers from it alone and never opens the actual table.",
+  "definition": "Access path that answers a query from the index, largely without fetching table rows.",
+  "phrases": [
+    "answer from the lookup list without opening the actual rows",
+    "lookup finds entries fast, but fetching each row is slow",
+    "counting orders per customer shouldn't need the whole order records",
+    "want the count per status without touching the wide rows at all",
+    "postgres explain prints heap fetches 0, is that the good case",
+    "ran vacuum and the same query stopped visiting the table",
+    "answered from index, no heap access",
+    "book's register lists tomato on three pages, i only wanted how many, no flipping there"
+  ],
+  "examples": [
+    {
+      "work": "PostgreSQL",
+      "kind": "software",
+      "year": null,
+      "how": "Shows it in query plans as \"Index Only Scan\"."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Index-only scans and covering indexes (PostgreSQL documentation)",
+      "url": "https://www.postgresql.org/docs/current/indexes-index-only-scans.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Active Record Query Interface, Rails Guides",
+      "url": "https://guides.rubyonrails.org/active_record_querying.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Use The Index, Luke: Index-Only Scan",
+      "url": "https://use-the-index-luke.com/sql/clustering/index-only-scan-covering-index",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

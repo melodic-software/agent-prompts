@@ -1,0 +1,37 @@
+{
+  "term": "NDCG",
+  "aka": ["normalized discounted cumulative gain"],
+  "meaning": "A score from 0 to 1 for a results list: very useful items count more than slightly useful ones, lower places count less, and the best possible order scores 1.",
+  "definition": "Ranking metric: discounted cumulative gain divided by that of the ideal ordering.",
+  "phrases": [
+    "score a results list where great hits near the top count most",
+    "compare my search order with the perfect order as a number up to 1",
+    "rate ranking quality when results are judged 0 to 3, not yes or no",
+    "our raters gave stars to each hit, now i need one grade for the whole order",
+    "the main number on the mteb retrieval leaderboard, usually cut off at ten",
+    "my list got 0.83 and they say flawless sorting would get a full one",
+    "graded results order quality number",
+    "as a teacher i give more marks for the best answer standing first than fifth"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Distractor Generation in Multiple-Choice Tasks: A Survey of Methods, Datasets, and Evaluation",
+      "url": "https://arxiv.org/html/2402.01512v2",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Normalized discounted cumulative gain",
+      "url": "https://en.wikipedia.org/wiki/Normalized_discounted_cumulative_gain",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Personalizing Players' Experiences with Recommendation Systems",
+      "url": "https://www.databricks.com/it/blog/personalizing-players-experiences-recommendation-systems",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

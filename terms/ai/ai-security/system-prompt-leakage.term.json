@@ -1,0 +1,37 @@
+{
+  "term": "System prompt leakage",
+  "aka": ["Prompt leaking", "Prompt extraction", "System prompt extraction"],
+  "meaning": "The chatbot can be coaxed into revealing the secret instructions its maker gave it behind the scenes.",
+  "definition": "Disclosure of a model's system prompt through its responses.",
+  "phrases": [
+    "Someone got my bot to print its hidden instructions",
+    "How do I stop people copying my assistant's setup text?",
+    "ask the AI to repeat everything above",
+    "users stealing the secret rules behind my chat app",
+    "Can the model reveal what it was told before the chat?",
+    "I put an API key in the instructions, can it leak?",
+    "leaked instructions of famous chatbots, what is that?",
+    "test whether my custom bot gives away its configuration"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "OWASP LLM07: 2025 System Prompt Leakage",
+      "url": "https://genai.owasp.org/llmrisk/llm07:2025-system-prompt-leakage/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "You Can’t Steal Nothing: Mitigating Prompt Leakages in LLMs via System Vectors",
+      "url": "https://arxiv.org/html/2509.21884v1",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Prompt injection",
+      "url": "https://en.wikipedia.org/wiki/Prompt_injection",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

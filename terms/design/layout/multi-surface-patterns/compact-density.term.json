@@ -1,0 +1,31 @@
+{
+  "term": "Compact density",
+  "aka": ["compact mode"],
+  "meaning": "A setting that squeezes rows, buttons and gaps closer together, so that far more of a long list fits on the screen without scrolling.",
+  "definition": "Display density setting with reduced padding, row height and control size, fitting more content on screen.",
+  "phrases": [
+    "too much empty space in this table, I want more rows visible",
+    "option to make the rows thinner so I scroll less",
+    "email inbox setting that packs the messages tightly together",
+    "i check 300 orders a day and only twelve fit on my screen",
+    "windows 11 explorer has a tick box under view that brings the rows closer",
+    "i switched something and now twice as many mails fit on one page",
+    "less padding, more rows per screen",
+    "sardine setting for my list, everything pressed together please"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Content density - Cloudscape Design System",
+      "url": "https://cloudscape.design/foundation/visual-foundation/content-density/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Firefox version history",
+      "url": "https://en.wikipedia.org/wiki/Firefox_version_history",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

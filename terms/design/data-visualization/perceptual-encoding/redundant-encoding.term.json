@@ -1,0 +1,31 @@
+{
+  "term": "Redundant encoding",
+  "aka": ["Redundant coding", "double coding", "Double encoding", "dual encoding"],
+  "meaning": "The same information is shown in two ways at once, such as by color and by shape, so I still understand it if I cannot see one of them.",
+  "definition": "Visual encoding of one variable through two or more visual channels, such as color and shape.",
+  "phrases": [
+    "each color also has its own shape so color blind people can play",
+    "do not rely on red and green alone to show status",
+    "candies in a matching game that differ in color and shape",
+    "the status lamp is only red or green, my colleague can't tell, add a symbol too",
+    "traffic light works for color blind people because red is also always on top",
+    "every line has its own color and also its own kind of dashes",
+    "color plus shape, same meaning",
+    "belt and suspenders, but for telling things apart in a chart"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Color code",
+      "url": "https://en.wikipedia.org/wiki/Color_code",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Redundant coding, Fundamentals of Data Visualization",
+      "url": "https://clauswilke.com/dataviz/redundant-coding.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

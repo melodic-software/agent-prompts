@@ -1,0 +1,45 @@
+{
+  "term": "Perfect information",
+  "aka": [],
+  "meaning": "Nothing is hidden: everyone can see the whole board and every move made so far, as in chess, and nobody holds secret cards.",
+  "definition": "Property of games where every player, when deciding, knows the full state and all prior moves.",
+  "phrases": [
+    "game where both players see everything, no secret cards",
+    "I want to lose only because I was outplayed, nothing concealed",
+    "chess versus poker, what is the difference called",
+    "i am sick of losing to cards i could not have known about",
+    "stratego hides the pieces but checkers does not, word for the checkers kind",
+    "all the pieces are out on the table and no one peeks behind a screen",
+    "everything visible to both players",
+    "lawyers say full disclosure on both sides, what do board game people say"
+  ],
+  "examples": [
+    {
+      "work": "Hive",
+      "kind": "game",
+      "year": 2001,
+      "how": "All pieces and moves are visible to both players."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tools for Mathematical Ludology",
+      "url": "https://arxiv.org/pdf/1912.03295",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Perfect information",
+      "url": "https://en.wikipedia.org/wiki/Perfect_information",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The More You Know: Making Decisions Interesting in Games",
+      "url": "https://www.gamedeveloper.com/design/the-more-you-know-making-decisions-interesting-in-games",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

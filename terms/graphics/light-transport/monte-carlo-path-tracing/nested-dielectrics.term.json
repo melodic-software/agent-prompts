@@ -1,0 +1,31 @@
+{
+  "term": "Nested dielectrics",
+  "aka": [],
+  "meaning": "Modeling a drink in a glass, or ice in the drink, so the see-through materials overlap slightly and a ranking decides which one counts, avoiding air gaps and wrong bending.",
+  "definition": "Handling of overlapping transparent volumes, using priorities to decide which medium applies.",
+  "phrases": [
+    "drink in my 3D glass looks wrong where it touches the wall",
+    "render ice cubes in whiskey without a dark gap around them",
+    "which see-through material wins where two of them overlap",
+    "black ring where the wine meets the glass in my product picture",
+    "arnold number that decides whether glass, wine or ice wins",
+    "i made the water slightly fatter than the cup so they overlap, now what",
+    "overlapping glass and liquid priority",
+    "i am a bartender and my drawn gin and tonic has ice floating in a bubble of air"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Nested dielectrics - Houdini documentation",
+      "url": "https://www.sidefx.com/docs/houdini/render/nested.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OpenPBR Surface specification",
+      "url": "https://academysoftwarefoundation.github.io/OpenPBR/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

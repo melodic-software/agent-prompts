@@ -1,0 +1,37 @@
+{
+  "term": "Broadcast safe",
+  "aka": ["broadcast legal", "legal colors"],
+  "meaning": "Keeping a video's brightness and colors within the limits that television stations accept, so nothing is too bright or too vivid to be transmitted.",
+  "definition": "Compliance of a video signal with broadcast limits on luma, chroma and gamut.",
+  "phrases": [
+    "TV station rejected my video because whites and reds are too strong",
+    "limit colors and brightness so my program passes television rules",
+    "television commercial needs its bright graphics toned down before airing",
+    "our local channel wants the commercial back with weaker reds, how do i cap them",
+    "premiere effect that pulls in too strong colors before the clip goes on tv",
+    "my editing program draws stripes on spots that are too bright for television",
+    "video limits for tv stations",
+    "a speed limit for brightness so the tv people don't send me a ticket"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using Color Correction effects in After Effects | After Effects",
+      "url": "https://helpx.adobe.com/after-effects/desktop/adjust-colors/work-with-color-correction-effects/color-correction-effects.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Detect out-of-gamut colors in Final Cut Pro for Mac - Apple Support",
+      "url": "https://support.apple.com/guide/final-cut-pro/detect-out-of-gamut-colors-vera31558f71/mac",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

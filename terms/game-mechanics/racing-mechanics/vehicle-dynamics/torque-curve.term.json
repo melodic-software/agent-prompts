@@ -1,0 +1,31 @@
+{
+  "term": "Torque curve",
+  "aka": ["engine torque curve"],
+  "meaning": "A graph that shows how strongly the engine turns the wheels at each engine speed, weak at first, strongest somewhere in the middle, then weaker again.",
+  "definition": "Graph of engine torque against engine speed.",
+  "phrases": [
+    "graph of how hard an engine pulls at different revs",
+    "car feels weak at low revs and then suddenly pulls",
+    "make each engine in my driving game pull differently",
+    "my game engine pulls the same at every rev and feels fake, which data do i need",
+    "car on rollers in the workshop, and the computer draws a line with a hump",
+    "the line climbs, makes a hill around 4000, then sinks",
+    "engine pull per rpm chart",
+    "my legs push hardest at medium pedaling, can you draw that for a motor"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Torque curve",
+      "url": "https://en.wikipedia.org/wiki/Torque_curve",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Horsepower and Torque Explained Simply… By Riding a Bicycle",
+      "url": "https://www.paradigmshiftracing.com/racing-basics/horsepower-and-torque-explained-simply-by-riding-a-bicycle",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Vector field",
+  "aka": [],
+  "meaning": "Invisible arrows fill a space, and each says which way and how hard to push whatever drifts past, so sparks follow swirling paths.",
+  "definition": "Direction-and-magnitude vectors distributed through space, used to push or steer particles.",
+  "phrases": [
+    "steer thousands of sparks along paths I designed in space",
+    "invisible currents that carry dust around a statue",
+    "grid of little arrows that tells smoke where to go",
+    "i want my magic dust to snake through the air as if on rails",
+    "like the moving wind map on windy, but for the sparks in my game",
+    "at every spot in the box there is a push in another direction",
+    "3d grid of directions for particles",
+    "iron filings lining up around a magnet, but for glitter"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Unity Visual Effect Graph: Vector Fields",
+      "url": "https://docs.unity3d.com/Packages/com.unity.visualeffectgraph@14.0/manual/VectorFields.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "3D particle attractors - Godot documentation",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/particles/attractors.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

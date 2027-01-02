@@ -1,0 +1,55 @@
+{
+  "term": "Distributed system",
+  "aka": [],
+  "meaning": "Many separate machines work together so closely that users feel they are dealing with a single one.",
+  "definition": "System of independent computers that coordinate over a network to act as one.",
+  "phrases": [
+    "one website that really runs on hundreds of machines",
+    "computers in several cities that act like a single one",
+    "some of our machines fail, yet the whole should keep working",
+    "one machine cannot cope and we need many to share the job",
+    "how google search answers from data centres all over the world",
+    "several servers keep talking to each other and one dying goes unnoticed",
+    "many machines working as one",
+    "like an ant colony but made of computers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "REL03-BP01 Choose how to segment your workload - AWS Well-Architected Framework",
+      "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/rel03-bp01.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Writings of Leslie Lamport",
+      "url": "https://lamport.azurewebsites.net/pubs/pubs.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Efficient Data Structures for Tamper-Evident Logging (USENIX)",
+      "url": "https://static.usenix.org/event/sec09/tech/full_papers/crosby.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Google SRE - System Design: Non-Abstract Large System Design",
+      "url": "https://sre.google/workbook/non-abstract-design/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

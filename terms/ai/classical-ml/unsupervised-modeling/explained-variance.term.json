@@ -1,0 +1,31 @@
+{
+  "term": "Explained variance",
+  "aka": [],
+  "meaning": "The share of all the ups and downs in the measurements that a simplified description still accounts for, such as eighty percent with only two new columns.",
+  "definition": "Share of total variance in data that a model or set of components accounts for.",
+  "phrases": [
+    "how much of the differences is still there after shrinking to two columns",
+    "how many summary columns do I need to keep 95 percent",
+    "chart axis says 43 percent next to the first component, what is that",
+    "a reviewer asks how much information i lost by keeping just three summary columns",
+    "iris flower example where the first bar stands at 92 percent",
+    "the bars get smaller and smaller and i add them up until 90 percent",
+    "percent of spread kept",
+    "how much of the kids' height differences comes down to the parents, as a percent"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "PCA",
+      "url": "https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.PCA.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Explained variance",
+      "url": "https://en.wikipedia.org/wiki/Explained_variance",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

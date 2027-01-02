@@ -1,0 +1,37 @@
+{
+  "term": "Recursive descent parsing",
+  "aka": ["recursive descent"],
+  "meaning": "Reading structured text by writing one function per kind of phrase, with those functions calling each other.",
+  "definition": "Top-down parsing by mutually recursive functions, typically one for each nonterminal.",
+  "phrases": [
+    "How do I hand write a parser for my little language?",
+    "one function for each rule of my syntax",
+    "simplest way to read nested brackets and expressions",
+    "parse a config format without any library",
+    "functions that call each other to read code",
+    "recursive decent parser",
+    "how many production compilers read source by hand",
+    "build an interpreter tutorial reading tokens top down"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Reading 19: Parsers",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/19-parsers/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memoization",
+      "url": "https://en.wikipedia.org/wiki/Memoization",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Compiling Expressions",
+      "url": "https://craftinginterpreters.com/compiling-expressions.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

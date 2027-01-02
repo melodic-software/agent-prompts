@@ -1,0 +1,38 @@
+{
+  "term": "Bisection",
+  "aka": ["Regression bisection", "commit bisection", "bisecting"],
+  "meaning": "It worked some weeks ago and is broken now: test a saved version halfway between, and keep halving until the one change that broke it is found.",
+  "definition": "Binary search through version history between known good and bad revisions to find the change introducing a behavior.",
+  "phrases": [
+    "which of these 500 changes broke my program",
+    "it worked last month, find the exact change that broke it",
+    "Linux developer asks me to test versions halfway between good and bad",
+    "an update broke printing and there are hundreds of commits since the last release",
+    "mozilla tool that keeps opening old firefox builds and asks if the problem is there",
+    "i check out an old version, test it, answer good or bad, and it jumps to another",
+    "find commit that introduced bug",
+    "leafing through old photos to find the day the vase got its crack"
+  ],
+  "examples": [
+    {
+      "work": "Git",
+      "kind": "software",
+      "year": null,
+      "how": "Has a command that picks the next version to test."
+    }
+  ],
+  "sources": [
+    {
+      "title": "git-bisect documentation",
+      "url": "https://git-scm.com/docs/git-bisect",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bisection (software engineering)",
+      "url": "https://en.wikipedia.org/wiki/Bisection_(software_engineering)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "term": "Immersive sim",
+  "aka": ["immersive simulation", "imsim"],
+  "meaning": "I can get past a guard by sneaking, hacking, talking, stacking boxes or setting a fire, and the world reacts sensibly to whatever I try.",
+  "definition": "Game of consistent interacting systems and broad player abilities enabling emergent solutions, usually first-person.",
+  "phrases": [
+    "game where every locked door has five different ways in",
+    "want real freedom to solve problems with odd ideas and tools",
+    "like Deus Ex, Dishonored or Prey",
+    "i hate it when only the one way the maker thought of is allowed",
+    "thief, putting out torches with water arrows and picking my own way into the manor",
+    "i throw a bottle, the guard looks, i crawl into the vent and cut the power",
+    "many solutions, systems react, sneak, hack",
+    "macgyver would love this, a toaster and a crate get me into any building"
+  ],
+  "examples": [
+    {
+      "work": "Prey",
+      "kind": "game",
+      "year": 2017,
+      "how": "A glue gun can block, climb or repair on a space station."
+    },
+    {
+      "work": "Dishonored",
+      "kind": "game",
+      "year": 2012,
+      "how": "An assassin reaches targets by many routes, even without killing."
+    },
+    {
+      "work": "Deus Ex",
+      "kind": "game",
+      "year": 2000,
+      "how": "An agent can fight, sneak, hack or talk."
+    },
+    {
+      "work": "Ultima Underworld: The Stygian Abyss",
+      "kind": "game",
+      "year": 1992,
+      "how": "An early model with a simulated dungeon full of interactions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Immersive sim",
+      "url": "https://en.wikipedia.org/wiki/Immersive_sim",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Guide to Systems-Based Game Development",
+      "url": "https://gamedeveloper.com/design/a-guide-to-systems-based-game-development",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

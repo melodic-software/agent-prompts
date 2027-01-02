@@ -1,0 +1,31 @@
+{
+  "term": "Automatic table layout",
+  "aka": ["auto table layout", "table-layout: auto"],
+  "meaning": "Rows and columns of data where each column becomes as wide as its longest content needs, so widths differ and may shift when new rows arrive.",
+  "definition": "CSS table layout algorithm that derives column widths from the content of all cells.",
+  "phrases": [
+    "The columns change width whenever a longer name is loaded",
+    "I want each column to be as wide as its text needs",
+    "One long web address makes a single column squeeze all the others",
+    "short columns should not waste room, let the browser work out how wide each one is",
+    "double-click the border in excel and the column fits its longest entry",
+    "one column is huge, the others tiny, and i never typed in any width",
+    "columns fit longest cell content",
+    "a shelf where each compartment gets as wide as the fattest book in it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Tables, CSS 2.1 (W3C)",
+      "url": "https://www.w3.org/TR/CSS21/tables.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "table-layout, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/table-layout",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

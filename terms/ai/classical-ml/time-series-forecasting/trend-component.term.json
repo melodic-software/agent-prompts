@@ -1,0 +1,38 @@
+{
+  "term": "Trend component",
+  "aka": ["Trend"],
+  "meaning": "The slow, long-run direction of numbers over time, up, down or level, once the regular yearly swings and the random jitter are taken out.",
+  "definition": "Time series component capturing the long-term increase or decrease in level, apart from seasonal variation and noise.",
+  "phrases": [
+    "are sales really growing once I ignore the yearly ups and downs",
+    "smooth line through a bumpy chart that shows the overall direction",
+    "temperature goes up and down, but where is it heading over decades",
+    "is the shop dying or is it just the usual summer hole",
+    "hawaii co2 chart has a black line through the red zigzag, what is that line",
+    "i took out the december peaks and a slow climb was left",
+    "underlying long term direction",
+    "my weight jumps daily, but am i getting fatter over the years"
+  ],
+  "examples": [
+    {
+      "work": "Keeling Curve",
+      "kind": "website",
+      "year": null,
+      "how": "Carbon dioxide climbs over decades beneath its yearly up and down."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Time series components, Forecasting: Principles and Practice",
+      "url": "https://otexts.com/fpp3/components.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Decomposition of time series",
+      "url": "https://en.wikipedia.org/wiki/Decomposition_of_time_series",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

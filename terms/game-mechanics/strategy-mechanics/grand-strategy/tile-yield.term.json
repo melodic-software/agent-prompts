@@ -1,0 +1,32 @@
+{
+  "term": "Tile yield",
+  "aka": ["yield"],
+  "meaning": "Each field of the map produces a certain amount of food, materials or money, depending on its ground and what I built there.",
+  "definition": "Food, production, gold or other output a map tile gives when worked or owned.",
+  "phrases": [
+    "small food and hammer icons on every field of the map",
+    "make grassland feed a city and hills give it materials",
+    "Civilization which field should my citizens work on",
+    "where should i put my city so it gets plenty to eat and enough stone",
+    "catan, the forest hexes hand out wood and the hills hand out brick",
+    "this square says two wheat and one gear, with a mine it's three gears",
+    "what each map square produces",
+    "how much comes off this acre, asks the farmer in a hexagon game"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "2018 Book GeogamesAndGeoplay",
+      "url": "https://ccl.northwestern.edu/2018/2018_Book_GeogamesAndGeoplay.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Old World Designer Notes #6: Citizens and Specialists",
+      "url": "https://www.designer-notes.com/2021/08/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

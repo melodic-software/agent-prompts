@@ -1,0 +1,31 @@
+{
+  "term": "Use of color",
+  "aka": ["WCAG 1.4.1"],
+  "meaning": "An official web rule: never let red, green or another hue alone carry a message; add a word, symbol, line or pattern too.",
+  "definition": "WCAG Level A criterion barring color as the only visual means of conveying information.",
+  "phrases": [
+    "wrong fields are only marked red and I cannot see it",
+    "show good and bad without relying on red and green",
+    "train map where I cannot tell the lines apart by hue",
+    "colleague can't tell our status dots apart, may dots be the only sign",
+    "wordle shows with green and yellow tiles whether a letter is right, is that enough",
+    "it says the green seats are free, but all the seats look alike to me",
+    "not just a colored dot, design",
+    "i'm an electrician, wires have stripes as well as shades, should my charts too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Understanding Success Criterion 1.4.1: Use of Color",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WebAIM - Web Accessibility In Mind",
+      "url": "https://webaim.org/articles/contrast/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Atomicity",
+  "aka": [],
+  "meaning": "Either every change in a group takes effect or none does; a failure in the middle never leaves things half done.",
+  "definition": "Transaction guarantee that either all of its writes take effect or none do.",
+  "phrases": [
+    "money left one account but never arrived in the other",
+    "save several related changes so that an error undoes all of them",
+    "order was stored without its items because the server crashed between",
+    "import stopped at row 500 and now half my customers are in and half aren't",
+    "pulling the link cable during a Pokemon trade left the same monster in both games",
+    "i press save, an error comes, and it's as if i'd done nothing at all",
+    "everything or nothing, no halves",
+    "both say yes or nobody is married, i want that for saving data"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Democratizing Scalable Cloud Applications: Transactional Stateful Functions on Streaming Dataflows",
+      "url": "https://arxiv.org/pdf/2512.17429",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Atomicity (database systems)",
+      "url": "https://en.wikipedia.org/wiki/Atomicity_(database_systems)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Backtracking",
+  "aka": [],
+  "meaning": "The game sends you through places that you have already crossed, for example to open a door that was locked before. It can be exciting or tedious.",
+  "definition": "Return through previously visited areas, usually with a newly gained ability, item or knowledge.",
+  "phrases": [
+    "I have to walk through the same rooms all over again",
+    "Make returning to old areas interesting instead of boring",
+    "Returning to locked doors in the Resident Evil mansion",
+    "testers complain that they cross the same empty hallways three times to fetch a key",
+    "metroid prime, going all the way across the planet again to use a new thing",
+    "i was here before, the game sends me to the first house once more",
+    "going back through old areas",
+    "like forgetting your gym bag and walking the whole way to school twice"
+  ],
+  "examples": [
+    {
+      "work": "Metroid Prime",
+      "kind": "game",
+      "year": 2002,
+      "how": "New equipment sends players back to earlier regions."
+    },
+    {
+      "work": "Resident Evil",
+      "kind": "game",
+      "year": 1996,
+      "how": "Keys found later open doors passed earlier in the mansion."
+    },
+    {
+      "work": "Super Metroid",
+      "kind": "game",
+      "year": 1994,
+      "how": "Players return to known caverns with new powers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Metroidvania",
+      "url": "https://en.wikipedia.org/wiki/Metroidvania",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Typology - The Level Design Book",
+      "url": "https://book.leveldesignbook.com/process/layout/typology",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

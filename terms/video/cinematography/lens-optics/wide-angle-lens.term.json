@@ -1,0 +1,31 @@
+{
+  "term": "Wide-angle lens",
+  "aka": ["wide lens", "short lens"],
+  "meaning": "Camera glass that takes in much more of the scene than usual, so a whole small room fits in the picture and spaces look deeper.",
+  "definition": "Lens with focal length shorter than a normal lens, giving a broad angle of view.",
+  "phrases": [
+    "fit the whole tiny room in the picture without stepping back",
+    "which camera glass makes a hallway look longer and deeper",
+    "action camera on a helmet shows nearly everything around the rider",
+    "selling my flat, but the photos only ever show half of the bathroom",
+    "the 0.5x button on my iphone that suddenly gets everyone at the table in",
+    "i swap the front part of the camera and now both walls are in view",
+    "camera glass for small rooms",
+    "plumber here, i need the entire boiler cupboard in one photo, what do i screw on"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Physical light and camera units - Godot documentation",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/physical_light_and_camera_units.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wide-angle lens",
+      "url": "https://en.wikipedia.org/wiki/Wide-angle_lens",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

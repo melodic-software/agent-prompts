@@ -1,0 +1,37 @@
+{
+  "term": "Global contrast",
+  "aka": ["overall contrast"],
+  "meaning": "How far apart the darkest and brightest parts of the entire picture are, as opposed to differences between small neighboring areas.",
+  "definition": "Tonal difference between the darkest and brightest areas of the whole image.",
+  "phrases": [
+    "my whole picture looks flat from the darkest to the brightest parts",
+    "I want darker darks and brighter brights across the entire image",
+    "foggy landscape video looks gray all over, how do I give it punch",
+    "drone shot is dull everywhere, how to push light and dark further apart",
+    "basic lightroom slider that makes the entire photo harder or softer",
+    "everything is medium gray, no real black and no real white anywhere",
+    "distance between blackest and whitest overall",
+    "the tv knob dad turned when the whole football match looked foggy"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Portrait lighting | Portrait photography lighting setups | Adobe",
+      "url": "https://www.adobe.com/creativecloud/photography/discover/portrait-lighting.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RawPedia - Tone Mapping",
+      "url": "https://rawpedia.pixls.us/tone_mapping/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Local tone mapping",
+      "url": "https://en.wikipedia.org/wiki/Local_tone_mapping",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

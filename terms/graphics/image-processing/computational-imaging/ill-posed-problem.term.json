@@ -1,0 +1,31 @@
+{
+  "term": "Ill-posed problem",
+  "aka": [],
+  "meaning": "The picture alone cannot settle the question: many different answers fit it equally well, or a tiny error changes the answer completely, so an extra assumption is needed.",
+  "definition": "Problem lacking a solution, uniqueness or stable dependence on the data.",
+  "phrases": [
+    "small thing nearby or big thing far away, photo looks identical",
+    "why can nobody truly recover detail from a blurry photo",
+    "tiny noise makes my reconstructed result go completely wild",
+    "my unblurring gives a totally different answer when one pixel changes",
+    "father ted explaining that these cows are small but those are far away",
+    "is that a toy car close to me or a real one down the road, photo can't say",
+    "many possible answers not enough information",
+    "two numbers add up to ten, which ones were they, nobody can know"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Deep Learning-Based Human Pose Estimation: A Survey",
+      "url": "https://ar5iv.labs.arxiv.org/html/2012.13392",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ridge regression",
+      "url": "https://en.wikipedia.org/wiki/Ridge_regression",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

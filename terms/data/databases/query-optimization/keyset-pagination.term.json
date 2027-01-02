@@ -1,0 +1,37 @@
+{
+  "term": "Keyset pagination",
+  "aka": ["seek method", "Seek pagination"],
+  "meaning": "Loading a long list piece by piece, where each request says \"continue after this last item\" instead of \"skip this many\", so deep pieces stay fast and nothing repeats.",
+  "definition": "Pagination that requests rows following the last seen sort key instead of skipping an offset.",
+  "phrases": [
+    "later pages of my list get slower and slower to load",
+    "load the next twenty items without repeats when new ones arrive",
+    "endless scrolling through a feed with millions of posts",
+    "page 4000 of our product api times out, want a version that doesn't count past rows",
+    "twitter's old api, pass the id of the last tweet and get older ones",
+    "link says after=83712 where i expected page=3",
+    "where id greater than last, limit",
+    "bookmark in my novel, i carry on from there, no counting pages from the front"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "REST API, GitLab documentation",
+      "url": "https://docs.gitlab.com/api/rest/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "We need tool support for keyset pagination",
+      "url": "https://use-the-index-luke.com/no-offset",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "api pagination",
+      "url": "https://nordicapis.com/everything-you-need-to-know-about-api-pagination/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

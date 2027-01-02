@@ -1,0 +1,63 @@
+{
+  "term": "Block-pushing puzzle",
+  "aka": [
+    "Sokoban-like",
+    "Sokoban",
+    "Sokoban puzzle",
+    "Crate-pushing puzzle",
+    "box-pushing puzzle"
+  ],
+  "meaning": "You walk around a small grid warehouse and shove crates onto marked spots; you cannot pull them, so one wrong shove can ruin everything.",
+  "definition": "Grid-based transport puzzle in which the player pushes, usually never pulls, boxes onto target cells.",
+  "phrases": [
+    "I shoved a crate into a corner and now I am stuck",
+    "make a grid game about moving boxes onto marked spots",
+    "old warehouse keeper game with crates",
+    "want levels where players think ahead because a wrong shove can't be taken back",
+    "pushing round boulders onto floor switches in pokemon's victory road",
+    "i walk against a box, it moves one square, but i can't drag it back",
+    "push boxes onto targets grid",
+    "storage worker game, me little man, many crates, must put all on the dots"
+  ],
+  "examples": [
+    {
+      "work": "Patrick's Parabox",
+      "kind": "game",
+      "year": 2022,
+      "how": "Boxes can be pushed into other boxes and even into themselves."
+    },
+    {
+      "work": "Baba Is You",
+      "kind": "game",
+      "year": 2019,
+      "how": "Pushing word blocks changes the rules of the level."
+    },
+    {
+      "work": "Stephen's Sausage Roll",
+      "kind": "game",
+      "year": 2016,
+      "how": "Large sausages are pushed over grills to cook each side."
+    },
+    {
+      "work": "Sokoban",
+      "kind": "game",
+      "year": 1982,
+      "how": "A warehouse keeper pushes crates onto storage spots."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sokoban",
+      "url": "https://en.wikipedia.org/wiki/Sokoban",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Designing the mind-bending puzzles in Patrick's Parabox",
+      "url": "https://gamedeveloper.com/design/patrick-s-parabox-",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

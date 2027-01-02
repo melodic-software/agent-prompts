@@ -1,0 +1,49 @@
+{
+  "term": "Stacked bar chart",
+  "aka": [],
+  "meaning": "Bars cut into colored pieces piled on each other, showing both the total and what it is made of.",
+  "definition": "Bar chart dividing each bar into segments that add up to the category total.",
+  "phrases": [
+    "bars split into colored slices on top of each other",
+    "show total sales and each region's share in one column",
+    "graph with layers inside each bar",
+    "pile categories into one column per month",
+    "how much of each part makes up the total",
+    "spreadsheet chart where colors sit atop each other",
+    "budget breakdown per year as layered towers",
+    "bars like a layer cake"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Data visualisation: charts (Government Analysis Function)",
+      "url": "https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-charts/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Neutral Prompts, Non-Neutral People: Quantifying Gender and Skin-Tone Bias",
+      "url": "https://arxiv.org/pdf/2602.12133",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Stacked Bar Chart | Data Viz Project",
+      "url": "https://datavizproject.com/data-type/stacked-bar-chart/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bar chart",
+      "url": "https://en.wikipedia.org/wiki/Bar_chart",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Event Analytics | PagerDuty Docs",
+      "url": "https://docs.pagerduty.com/incident-management/analytics/event-analytics",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

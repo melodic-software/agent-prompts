@@ -1,0 +1,43 @@
+{
+  "term": "AES",
+  "aka": ["Advanced Encryption Standard", "Rijndael"],
+  "meaning": "The standard, widely trusted method for scrambling data with one secret key.",
+  "definition": "Standard symmetric block cipher with 128-bit blocks and 128-, 192- or 256-bit keys.",
+  "phrases": [
+    "what should I use to scramble files with a password key",
+    "the 256-bit thing banks and apps say protects data",
+    "government approved way to lock data with one key",
+    "military grade encryption, which one do they mean",
+    "same key locks and unlocks, the usual choice",
+    "what replaced DES",
+    "algorithm behind encrypted zip and disk tools",
+    "protect saved database fields with a secret key"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "HTTP Live Streaming 2nd Edition (IETF draft)",
+      "url": "https://datatracker.ietf.org/doc/html/draft-pantos-hls-rfc8216bis",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OpenID Connect Core 1.0",
+      "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Watermark for Large Language Models",
+      "url": "https://ar5iv.labs.arxiv.org/html/2301.10226",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Symmetric-key algorithm",
+      "url": "https://en.wikipedia.org/wiki/Symmetric-key_algorithm",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

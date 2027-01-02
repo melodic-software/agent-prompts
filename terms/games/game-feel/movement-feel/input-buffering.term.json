@@ -1,0 +1,46 @@
+{
+  "term": "Input buffering",
+  "aka": ["input buffer", "input queuing"],
+  "meaning": "I press the next button slightly too early, while my character is still finishing a move, and the game remembers the press and does it as soon as it can.",
+  "definition": "Storing an input made too early and executing it at the first frame the action is possible.",
+  "phrases": [
+    "my next attack comes out although I pressed too early",
+    "make the game remember a button pressed during another animation",
+    "in Dark Souls my character rolls late because I pressed twice",
+    "my combo drops because i hit the next button before the swing was over",
+    "my fireball in street fighter comes out right after the kick although i was early",
+    "i pressed roll while he was drinking and he rolled afterwards",
+    "early button remembered during animation",
+    "waiter brain for my game: note the next order while still serving the first",
+    "input buffer",
+    "buffering"
+  ],
+  "examples": [
+    {
+      "work": "Celeste",
+      "kind": "game",
+      "year": 2018,
+      "how": "A jump pressed just before landing still happens."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ELDEN RING Introduction Part 4 - Combat Guide",
+      "url": "https://www.bandainamcoent.com/pt_br/news/elden-ring-introduction-part-4-combat-guide",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Combat Design, Mechanics and Systems for Satisfying Game Combat",
+      "url": "https://gamedesignskills.com/game-design/combat-design/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Shieldstun - SmashWiki, the Super Smash Bros. wiki",
+      "url": "https://www.ssbwiki.com/Shieldstun",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

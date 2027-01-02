@@ -1,0 +1,38 @@
+{
+  "term": "Parallax mapping",
+  "aka": ["offset mapping", "virtual displacement mapping"],
+  "meaning": "A cheap trick that shifts the picture on a flat surface once, depending on viewing angle, so stones seem to rise and gaps to sink as you move.",
+  "definition": "Texture mapping that offsets texture coordinates by height and view angle to simulate depth.",
+  "phrases": [
+    "flat stone floor should seem deep when I walk past it",
+    "cheap way to slide the picture on a wall by viewing angle",
+    "bricks seem raised but smear when seen from the side",
+    "need some depth in my floor but the phone can only afford one extra lookup",
+    "bullet holes in the 2005 shooter fear that looked deep in the wall",
+    "the tiles slide a little when i move, at a flat angle everything swims",
+    "sliding brick photo pretend depth",
+    "those wiggle postcards where the picture seems deep when you tip them"
+  ],
+  "examples": [
+    {
+      "work": "F.E.A.R.",
+      "kind": "game",
+      "year": 2005,
+      "how": "Bullet holes in walls seem to have depth."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Parallax mapping",
+      "url": "https://en.wikipedia.org/wiki/Parallax_mapping",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LearnOpenGL: Parallax Mapping",
+      "url": "https://learnopengl.com/Advanced-Lighting/Parallax-Mapping",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

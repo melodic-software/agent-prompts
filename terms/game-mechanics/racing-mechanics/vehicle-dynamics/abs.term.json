@@ -1,0 +1,56 @@
+{
+  "term": "ABS",
+  "aka": ["anti-lock braking system", "anti-lock brakes"],
+  "meaning": "When you stamp on the brake pedal, the car releases and grips the wheels many times a second, so they keep turning and you can still steer.",
+  "definition": "Driver assist preventing wheel lockup under braking by modulating brake pressure, preserving steering.",
+  "phrases": [
+    "brake pedal shudders when I brake hard but the car still steers",
+    "stop my wheels from freezing up when I brake at full force",
+    "setting in Gran Turismo 7 that lets me brake fully and still turn",
+    "in the rain i hit the brakes and just slid straight on, what prevents that",
+    "forza driving aid for stopping hard that beginners are told to leave on",
+    "the pedal rattles under my foot and goes krrrr when i stop hard",
+    "brakes pulse, no skidding, still steer",
+    "my daughter asks why the car shivers when dad stomps on the left pedal"
+  ],
+  "examples": [
+    {
+      "work": "Gran Turismo 7",
+      "kind": "game",
+      "year": 2022,
+      "how": "Offers it as an assist for hard braking."
+    },
+    {
+      "work": "Assetto Corsa",
+      "kind": "game",
+      "year": 2013,
+      "how": "Lets drivers use it on cars that have it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "1. Trouble with the game?",
+      "url": "https://beamng.com/goto/post?id=1093628",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Highway Code - General rules, techniques and advice for all drivers and riders (103 to 158) - Guidance - GOV.UK",
+      "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Anti-lock braking system",
+      "url": "https://en.wikipedia.org/wiki/Anti-lock_braking_system",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Snow & Ice Driving Myths Busted | drivingfast.net",
+      "url": "https://www.drivingfast.net/snow-ice-driving-myths/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

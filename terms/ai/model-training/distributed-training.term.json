@@ -1,0 +1,31 @@
+{
+  "term": "Distributed training",
+  "aka": [],
+  "meaning": "Teaching one big AI using many graphics cards or computers working together.",
+  "definition": "Training of one model across several devices or machines by splitting data, model or both.",
+  "phrases": [
+    "my model will not fit on one GPU to train",
+    "use four graphics cards to learn faster",
+    "train across a cluster of machines",
+    "split the teaching work between computers",
+    "how do big labs use thousands of chips",
+    "speed up training by adding servers",
+    "multi-node learning job",
+    "one network, many computers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Parallelism methods (Hugging Face Transformers)",
+      "url": "https://huggingface.co/docs/transformers/perf_train_gpu_many",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Share the Load with Distributed CopyCat Training",
+      "url": "https://learn.foundry.com/nuke/17.1/content/comp_environment/air_tools/cc-dist-training.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

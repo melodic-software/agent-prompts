@@ -1,0 +1,38 @@
+{
+  "term": "GEMM",
+  "aka": ["general matrix multiply"],
+  "meaning": "The standard library operation that multiplies two large grids of numbers and adds the result to a third; most of the computing in neural networks comes down to it.",
+  "definition": "BLAS Level 3 general matrix multiply routine computing C = αAB + βC.",
+  "phrases": [
+    "which basic calculation takes most of the time when training neural networks",
+    "fast ready-made routine to multiply two big tables of numbers",
+    "math library function for two number grids, its name starting with s or d",
+    "my own triple loop for two big number tables is horribly slow",
+    "the thing numpy runs inside when i write @ between two big square tables",
+    "row times column, add up, for every cell, then plus what was there before",
+    "blas routine grid times grid",
+    "homework with two number squares times each other, a thousand by a thousand, super fast"
+  ],
+  "examples": [
+    {
+      "work": "OpenBLAS",
+      "kind": "software",
+      "year": null,
+      "how": "Supplies tuned versions of the routine for many processors."
+    }
+  ],
+  "sources": [
+    {
+      "title": "COSMIC: A Multi-Vector-Core Heterogeneous RISC-V SoC for Intelligent Audio DSP in Intel 16",
+      "url": "https://par.nsf.gov//servlets/purl/10615766",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Basic Linear Algebra Subprograms",
+      "url": "https://en.wikipedia.org/wiki/Basic_Linear_Algebra_Subprograms",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

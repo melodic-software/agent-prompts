@@ -1,0 +1,31 @@
+{
+  "term": "Render layer",
+  "aka": [],
+  "meaning": "Having the computer draw the hero, the props and the background of a 3D scene as separate pictures, so that one group of objects can be redone alone.",
+  "definition": "Chosen group of 3D scene objects, with its own settings, rendered as a separate image.",
+  "phrases": [
+    "output only the character from my 3D scene and the background separately",
+    "changing one object means I must redo the whole 3D picture",
+    "how animated films redo one character without redrawing the room",
+    "only the robot changed but i have to wait for the whole forest again every time",
+    "maya panel where i sort hero, props and sky into groups that come out as separate files",
+    "one file has just the dragon on nothing, the next has just the mountains",
+    "hero and background separate 3d outputs",
+    "cartoon figures on clear foil and the scenery on paper, how is that done in 3d"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Vector Blur Node, Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/compositing/types/filter/blur/vector_blur.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Render layers",
+      "url": "https://en.wikipedia.org/wiki/Render_layers",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

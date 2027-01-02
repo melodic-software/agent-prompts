@@ -1,0 +1,31 @@
+{
+  "term": "Fluid layout",
+  "aka": ["liquid layout"],
+  "meaning": "The page stretches and squeezes smoothly as you drag the window, using shares of the width instead of fixed sizes.",
+  "definition": "Layout sized in relative units so that it stretches and shrinks continuously with the window.",
+  "phrases": [
+    "website stretches smoothly when I resize the window",
+    "columns sized as percentages instead of fixed pixels",
+    "my page has big empty margins on wide monitors",
+    "content should fill whatever width the screen has",
+    "design that flows like water into the window",
+    "old fixed width site, want it to stretch",
+    "everything scales with the browser width continuously",
+    "lines of text get too long on huge screens after stretching"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "How People Read Online, Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/how-people-read-online/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fluid Grids, A List Apart",
+      "url": "https://alistapart.com/article/fluidgrids/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

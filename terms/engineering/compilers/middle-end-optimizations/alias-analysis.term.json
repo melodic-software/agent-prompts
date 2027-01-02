@@ -1,0 +1,31 @@
+{
+  "term": "Alias analysis",
+  "aka": ["Pointer alias analysis"],
+  "meaning": "Working out, without running the program, whether two differently named references could lead to the same spot in memory, so that changing one may change the other.",
+  "definition": "Static analysis determining whether two memory references must, may or cannot point to the same location.",
+  "phrases": [
+    "can the compiler know whether two pointers refer to the same memory",
+    "compiler reloads a value because another pointer might have changed it",
+    "find out which variables could be changed through this pointer",
+    "the optimizer won't touch my loop because it fears the two arrays overlap",
+    "the restrict keyword in c answers this question for the compiler",
+    "i write through p and suddenly the value behind q is different",
+    "may two pointers overlap check",
+    "i deliver mail, two names can share one mailbox, does a compiler notice that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "LLVM Alias Analysis Infrastructure",
+      "url": "https://llvm.org/docs/AliasAnalysis.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Alias analysis",
+      "url": "https://en.wikipedia.org/wiki/Alias_analysis",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

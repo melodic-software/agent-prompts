@@ -1,0 +1,37 @@
+{
+  "term": "Torn write",
+  "aka": [],
+  "meaning": "Power failed in the middle of saving a block, so it now holds a mix: the first part new, the rest still old.",
+  "definition": "Partially persisted write after crash or power loss, leaving old and new data mixed.",
+  "phrases": [
+    "database page is half new and half old after a power cut",
+    "how to detect a block that was only partly saved",
+    "save file broken after the console lost power while saving",
+    "16 KB database page was cut off after 4 KB when the server died",
+    "what the MySQL doublewrite buffer is there to protect against",
+    "top of the record is from today, the bottom from yesterday",
+    "half saved block after crash",
+    "like a letter ripped out of the typewriter: new beginning, old ending, but on disk"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Atomic Block Writes, Linux kernel documentation",
+      "url": "https://docs.kernel.org/filesystems/ext4/atomic_writes.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "fio documentation",
+      "url": "https://fio.readthedocs.io/en/latest/fio_doc.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Journaling file system",
+      "url": "https://en.wikipedia.org/wiki/Journaling_file_system",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

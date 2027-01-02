@@ -1,0 +1,35 @@
+{
+  "term": "First-strong detection",
+  "aka": [
+    "first-strong heuristic",
+    "First-strong direction detection",
+    "First strong character heuristic"
+  ],
+  "meaning": "The app looks at the first real letter someone typed, Latin or Hebrew, to guess whether the whole line should run from the left or the right.",
+  "definition": "Heuristic taking base direction from the first strongly directional character, ignoring digits, spaces and punctuation.",
+  "phrases": [
+    "comment jumps to the right edge when it begins with an Arabic letter",
+    "guess from the typed text which side it should start on",
+    "Hebrew chat message starting with an English brand name is laid out wrongly",
+    "chat bubbles should pick their side by themselves from what people write",
+    "what does dir=auto on a text box look at to choose the side",
+    "i type a smiley and a number, then one arabic letter, and the line hops over",
+    "guess line side from opening letter",
+    "a typist who waits for the opening letter before deciding at which edge to begin"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "UAX #9: Unicode Bidirectional Algorithm",
+      "url": "https://www.unicode.org/reports/tr9/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Strings on the Web: Language and Direction Metadata (W3C)",
+      "url": "https://www.w3.org/TR/string-meta/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

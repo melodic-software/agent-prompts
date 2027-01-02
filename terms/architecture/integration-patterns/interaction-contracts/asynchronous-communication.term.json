@@ -1,0 +1,39 @@
+{
+  "term": "Asynchronous communication",
+  "aka": ["asynchronous integration"],
+  "meaning": "One program hands over its request and carries on with other work, without waiting for the other program to answer or even to be running right now.",
+  "definition": "Interaction style in which the sender continues without waiting for the receiver.",
+  "phrases": [
+    "my service freezes whenever the other service is slow or down",
+    "let the sender continue while the receiver handles the work later",
+    "shop should still take orders while the billing system is offline",
+    "customers stare at a spinner because we wait for the mail server before answering",
+    "like sending a whatsapp instead of calling, but between two programs",
+    "i click export, it says we will email you, and i can keep working",
+    "hand over request, carry on working",
+    "i leave a note on his desk instead of standing beside him until he answers",
+    "asynchronous",
+    "async"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Communication in a microservice architecture",
+      "url": "https://learn.microsoft.com/en-us/dotnet/architecture/microservices/architect-microservice-container-applications/communication-in-microservice-architecture",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Pub/Sub Messaging? (AWS)",
+      "url": "https://aws.amazon.com/what-is/pub-sub-messaging/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Message passing",
+      "url": "https://en.wikipedia.org/wiki/Message_passing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

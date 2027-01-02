@@ -1,0 +1,43 @@
+{
+  "term": "Ambisonic order",
+  "aka": ["order"],
+  "meaning": "The detail level of a full-sphere sound format: higher levels use more channels and place sounds more sharply.",
+  "definition": "Highest spherical harmonic degree in an Ambisonics signal, setting channel count and spatial resolution.",
+  "phrases": [
+    "how many channels do I need for sharper 360 sound",
+    "first, second or third level of sphere audio",
+    "why does a 16 channel surround file exist",
+    "choose the detail level of my VR soundfield",
+    "directions sound blurry in headset audio",
+    "setting that changes four channels to nine",
+    "trade channel count for precision in sphere sound",
+    "what does third level mean in surround for VR"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "User’s Guide — Steam Audio Unity Integration documentation",
+      "url": "https://valvesoftware.github.io/steam-audio/doc/unity/guide.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "View in English",
+      "url": "https://developer-mdn.apple.com/videos/play/meet-with-apple/223/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Studio Gear Chapter Two: Microphones 2",
+      "url": "https://cmtext.com/studio/chapter2_mics2.php",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ambisonic decoding",
+      "url": "https://en.wikipedia.org/wiki/Ambisonic_decoding",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

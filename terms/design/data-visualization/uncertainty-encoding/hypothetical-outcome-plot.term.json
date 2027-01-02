@@ -1,0 +1,31 @@
+{
+  "term": "Hypothetical outcome plot",
+  "aka": ["HOP"],
+  "meaning": "Instead of one fixed result with a margin, a short loop flicks through many possible results, so you see how much chance could change the picture.",
+  "definition": "Animated uncertainty visualization showing one draw from a probability distribution per frame.",
+  "phrases": [
+    "animation that flips through possible results to show chance",
+    "help readers feel how random these numbers could be",
+    "news graphic where the same job numbers keep jumping around",
+    "people take my single poll number as certain, i want them to see it wobble",
+    "New York Times election night needle that kept trembling",
+    "the chart changes every half second and each time it could have been like that",
+    "flickering chart of possible results",
+    "like rolling the dice again and again and filming every throw, but for my statistics"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Hypothetical Outcome Plots Outperform Error Bars and Violin Plots",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0142444",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Visualizing uncertainty, Fundamentals of Data Visualization",
+      "url": "https://clauswilke.com/dataviz/visualizing-uncertainty.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

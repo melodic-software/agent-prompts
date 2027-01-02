@@ -1,0 +1,53 @@
+{
+  "term": "Isometric projection",
+  "aka": ["true isometric projection"],
+  "meaning": "A way to draw a box from its corner so that width, depth and height are all shortened equally, and distant parts do not get smaller.",
+  "definition": "Axonometric projection with all three axes equally foreshortened, appearing 120 degrees apart.",
+  "phrases": [
+    "draw a cube from the corner with all edges the same length",
+    "technical drawing of a box with lines at thirty degrees",
+    "the cubes in Q*bert all have equal edges",
+    "my drawn box looks wrong because the back edges shrink, they should match",
+    "monument valley stairs, drawn so that a far block is as big as a near one",
+    "i draw on paper with little triangles and the cube looks solid",
+    "cube from corner, 120 degree angles",
+    "the cupboard in the furniture manual, drawn corner-on with every side measurable",
+    "isometric",
+    "2:1 isometric",
+    "iso"
+  ],
+  "examples": [
+    {
+      "work": "Monument Valley",
+      "kind": "game",
+      "year": 2014,
+      "how": "Its impossible paths work because distance does not shrink things."
+    },
+    {
+      "work": "Q*bert",
+      "kind": "game",
+      "year": 1982,
+      "how": "The pyramid consists of cubes seen exactly from a corner."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Isometric projection",
+      "url": "https://en.wikipedia.org/wiki/Isometric_projection",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fundamentals of Isometric Pixel Art",
+      "url": "https://pixelparmesan.com/fundamentals-of-isometric-pixel-art/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pixelblog - 41 - Isometric Pixel art / by Raymond Schlitter",
+      "url": "https://www.slynyrd.com/blog/2022/11/28/pixelblog-41-isometric-pixel-art",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

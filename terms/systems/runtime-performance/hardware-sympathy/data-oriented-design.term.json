@@ -1,0 +1,37 @@
+{
+  "term": "Data-oriented design",
+  "aka": ["DOD"],
+  "meaning": "Planning a program around how its information lies in memory and gets read, instead of around objects that mirror real things, so that huge crowds of items update quickly.",
+  "definition": "Optimization approach organizing programs around data layout and access patterns for CPU cache efficiency.",
+  "phrases": [
+    "my game slows down with thousands of objects although each one is simple",
+    "organize code around what the processor reads instead of around real-world things",
+    "game engine talk saying classes that mirror real objects are slow",
+    "rewriting my class zoo so a hundred thousand bullets run smoothly",
+    "unity dots way of thinking, tight rows of numbers instead of smart objects",
+    "threw away my enemy class and now have plain rows of positions and speeds",
+    "plan code around memory layout",
+    "factory planner: arrange by what goes down the belt, not by product name, for software"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Data-oriented design",
+      "url": "https://en.wikipedia.org/wiki/Data-oriented_design",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data Locality, Game Programming Patterns",
+      "url": "https://gameprogrammingpatterns.com/data-locality.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ECS FAQ",
+      "url": "https://github.com/SanderMertens/ecs-faq",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

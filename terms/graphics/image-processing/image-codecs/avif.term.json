@@ -1,0 +1,44 @@
+{
+  "term": "AVIF",
+  "aka": ["AV1 Image File Format"],
+  "meaning": "A newer kind of picture file, borrowed from a royalty-free video format, that makes web photos much smaller at the same quality and can hold transparency and brighter highlights.",
+  "definition": "Image file format storing AV1-compressed still images or image sequences in a HEIF container.",
+  "phrases": [
+    "downloaded a web picture and my old program cannot open the new file type",
+    "smallest photo files for a website that modern browsers can show",
+    "image type based on the free video format used for streaming",
+    "our shop's photos are heavy on phones, what's smaller than webp at the same look",
+    "netflix wrote about using a single av1 frame as a still picture for their artwork",
+    "right click save gave me a file that won't open, not jpg, not webp",
+    "av1 based still image file",
+    "that new picture ending that sounds like a bird, avi-something"
+  ],
+  "examples": [
+    {
+      "work": "AV1 Image File Format",
+      "kind": "standard",
+      "year": 2019,
+      "how": "Defines how the format stores still images"
+    },
+    {
+      "work": "Google Chrome",
+      "kind": "software",
+      "year": null,
+      "how": "Shows these pictures on web pages"
+    }
+  ],
+  "sources": [
+    {
+      "title": "AV1 Image File Format specification",
+      "url": "https://aomediacodec.github.io/av1-avif/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AVIF",
+      "url": "https://en.wikipedia.org/wiki/AVIF",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

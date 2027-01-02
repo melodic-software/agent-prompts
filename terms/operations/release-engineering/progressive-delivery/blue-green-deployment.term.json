@@ -1,0 +1,44 @@
+{
+  "term": "Blue-green deployment",
+  "aka": ["red/black deployment"],
+  "meaning": "We keep two identical live setups. The new version goes onto the idle one and is tested, then all visitors are switched over at once, and can be switched back.",
+  "definition": "Deployment strategy that switches traffic between two identical production environments, one live and one idle.",
+  "phrases": [
+    "update the site without downtime by switching between two identical copies",
+    "want to go back to the old version instantly if the new one fails",
+    "all traffic moved from one server group to another in a single moment",
+    "our shop closes for an hour at every update, can't we prepare a second one and flip over",
+    "aws elastic beanstalk lets me swap the addresses of two environments",
+    "there are two of everything, one is live and the other just sits there until the next version",
+    "two identical environments, instant switch",
+    "revolving stage in the theater, the next scene is set up behind and then it turns around"
+  ],
+  "examples": [
+    {
+      "work": "AWS CodeDeploy",
+      "kind": "software",
+      "year": null,
+      "how": "Offers shifting traffic from an original to a replacement environment."
+    },
+    {
+      "work": "Spinnaker",
+      "kind": "software",
+      "year": null,
+      "how": "Offers this strategy under the name red/black."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Blue-green deployment",
+      "url": "https://en.wikipedia.org/wiki/Blue-green_deployment",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Martin Fowler: Blue Green Deployment",
+      "url": "https://martinfowler.com/bliki/BlueGreenDeployment.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

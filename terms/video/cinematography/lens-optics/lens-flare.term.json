@@ -1,0 +1,44 @@
+{
+  "term": "Lens flare",
+  "aka": ["flare"],
+  "meaning": "When the camera points toward the sun or a lamp, streaks, rings and a row of colored spots appear across the picture.",
+  "definition": "Streaks, veiling haze and ghosts from bright light scattering and reflecting inside a lens.",
+  "phrases": [
+    "row of colored circles when I film toward the sun",
+    "add bright streaks from headlights to my space scene",
+    "blue light streaks all over the 2009 Star Trek movie",
+    "my rendered sun looks fake, misses those glowing dots and rays",
+    "battlefield 3, sun and flashlights blind you with streaks and circles",
+    "when the sun peeks past the tree, see-through hexagons line up in my picture",
+    "sun streaks and rings in photo",
+    "are the light bubbles in my beach photo ghosts"
+  ],
+  "examples": [
+    {
+      "work": "Star Trek",
+      "kind": "film",
+      "year": 2009,
+      "how": "Streaks of light cross many scenes on the bridge"
+    },
+    {
+      "work": "Easy Rider",
+      "kind": "film",
+      "year": 1969,
+      "how": "Sun spots and rings cross the motorcycle rides"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Filament - Filament",
+      "url": "https://google.github.io/filament/main/filament.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Lens flare",
+      "url": "https://en.wikipedia.org/wiki/Lens_flare",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

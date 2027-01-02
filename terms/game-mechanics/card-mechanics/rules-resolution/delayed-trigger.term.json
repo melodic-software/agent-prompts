@@ -1,0 +1,43 @@
+{
+  "term": "Delayed trigger",
+  "aka": ["delayed triggered ability"],
+  "meaning": "An effect that a card sets up now but that happens once later, at a stated moment, even if the card itself is gone.",
+  "definition": "Triggered ability created by an earlier effect that waits for a stated event, usually firing once.",
+  "phrases": [
+    "card says something will happen at the start of the next turn",
+    "I want an effect to happen later, not immediately",
+    "Magic spell that returns the creature at the end of the turn",
+    "card already left the table, does the thing it promised for later still happen",
+    "pact of negation in magic, free now, but next turn i must pay or lose",
+    "i played it, nothing happened, and next turn it suddenly went off once",
+    "one time effect happens later",
+    "like a parcel ordered today that arrives tomorrow even if the shop has closed"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Abilities - Triggered Abilities",
+      "url": "https://rules.gatcg.com/game-mechanics/game-mechanics-abilities/abilities-triggered-abilities",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Last updated on October 20, 2025",
+      "url": "https://draftsim.com/triggered-ability-mtg/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Innistrad: Midnight Hunt Missed Triggers Guide - Rules Resources",
+      "url": "https://blogs.magicjudges.org/rules/?p=10099",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Triggered ability",
+      "url": "https://mtg.wiki/page/Triggered_ability",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

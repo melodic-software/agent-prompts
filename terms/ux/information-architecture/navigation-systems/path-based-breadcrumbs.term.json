@@ -1,0 +1,31 @@
+{
+  "term": "Path-based breadcrumbs",
+  "aka": ["History-based breadcrumbs", "Path breadcrumbs", "History breadcrumbs"],
+  "meaning": "A small line of links at the top lists the pages I opened on my way here, in my order, so it looks different for everyone.",
+  "definition": "Breadcrumbs showing the visitor's own sequence of previously viewed pages.",
+  "phrases": [
+    "line of links that repeats the pages I just visited",
+    "trail at the top changes depending on how I got here",
+    "shop page shows my previous clicks instead of the product's category",
+    "users want to jump back three steps to something they opened before, in one click",
+    "like holding the back button in chrome to see the last pages, but shown on the page",
+    "the small links at the top were different yesterday for the very same page",
+    "trail of my own clicks",
+    "footprints in the snow on a website, showing where i walked"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Breadcrumbs",
+      "url": "https://design.visa.com/components/breadcrumbs/usage/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Breadcrumbs in Web Design - Smashing Magazine",
+      "url": "https://www.smashingmagazine.com/2009/03/breadcrumbs-in-web-design-examples-and-best-practices/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "term": "Tooltip",
+  "aka": [],
+  "meaning": "Rest the mouse on an icon without clicking, and a tiny label with its name appears beside it, then vanishes when you move away.",
+  "definition": "Popup description of an element, shown on hover or keyboard focus.",
+  "phrases": [
+    "tiny text appears when the mouse rests on an icon",
+    "explain what an icon does without adding permanent text",
+    "pointing at an item in a game shows a small info box",
+    "nobody understands my icons, but i have no space for words next to them",
+    "world of warcraft shows me the numbers of a sword when i point at it in my bag",
+    "i leave the arrow on the scissors and a small yellow label says cut",
+    "mouse over icon small label",
+    "the whisper note that tells you what a button is if you wait on it"
+  ],
+  "examples": [
+    {
+      "work": "World of Warcraft",
+      "kind": "game",
+      "year": 2004,
+      "how": "Pointing at an item shows a box with its properties."
+    },
+    {
+      "work": "Microsoft Word",
+      "kind": "software",
+      "year": null,
+      "how": "Resting the pointer on a command shows its name and purpose."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tooltip Pattern, ARIA Authoring Practices Guide",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/tooltip/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tooltip",
+      "url": "https://en.wikipedia.org/wiki/Tooltip",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

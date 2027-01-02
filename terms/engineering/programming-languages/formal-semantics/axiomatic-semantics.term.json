@@ -1,0 +1,31 @@
+{
+  "term": "Axiomatic semantics",
+  "aka": [],
+  "meaning": "The meaning of each kind of statement is given only by logical rules: if this is true before it runs, then that is true afterward.",
+  "definition": "Formal semantics that defines statements by Hoare-logic rules over preconditions and postconditions.",
+  "phrases": [
+    "define what a program means through before and after conditions",
+    "I want to prove on paper that my loop is correct",
+    "computer science course writes conditions in braces around each statement",
+    "i want rules for while and if that say what holds afterwards, with no machine involved",
+    "tony hoare's 1969 paper with a p, then the program, then a q",
+    "our professor writes {x=1} x:=x+1 {x=2} and calls that a rule",
+    "logic rules per statement, before, after",
+    "i am a lawyer: facts hold at signing, others hold afterwards, is there that for code"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Program Analysis",
+      "url": "https://cmu-program-analysis.github.io/2024/resources/program-analysis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Axiomatic semantics",
+      "url": "https://en.wikipedia.org/wiki/Axiomatic_semantics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

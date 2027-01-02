@@ -1,0 +1,44 @@
+{
+  "term": "Regression testing",
+  "aka": ["Regression test"],
+  "meaning": "After every change, repeat the earlier checks to make sure that everything that already worked still works.",
+  "definition": "Rerunning tests after a change to confirm that previously working behavior still works.",
+  "phrases": [
+    "make sure my fix did not break anything else",
+    "every update breaks old features, how do we catch that",
+    "recheck the whole app before the new version goes out",
+    "customers are angry that each release kills something old, what routine prevents that",
+    "like flipping every switch in the house again after the electrician left",
+    "new version is ready, now we go through the same old list once more",
+    "retry old features after change",
+    "why do they try everything again when only one tiny thing was changed"
+  ],
+  "examples": [
+    {
+      "work": "SQLite",
+      "kind": "software",
+      "year": null,
+      "how": "Its developers rerun a very large set of tests before each release."
+    }
+  ],
+  "sources": [
+    {
+      "title": "doctest, Python documentation",
+      "url": "https://docs.python.org/3/library/doctest.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "An Empirical Analysis of Flaky Tests",
+      "url": "https://mir.cs.illinois.edu/marinov/publications/LuoETAL14FlakyTestsAnalysis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Regression testing",
+      "url": "https://en.wikipedia.org/wiki/Regression_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

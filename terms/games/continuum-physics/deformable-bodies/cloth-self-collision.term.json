@@ -1,0 +1,37 @@
+{
+  "term": "Cloth self-collision",
+  "aka": ["self-collision"],
+  "meaning": "Folded fabric lies on top of itself in layers, instead of one part of the cape or skirt passing straight through another part of the same piece.",
+  "definition": "Cloth simulation stage that detects and resolves contact between parts of the same fabric.",
+  "phrases": [
+    "skirt folds pass through each other when the character sits",
+    "make layers of one cape stack instead of sinking together",
+    "fabric dropped in a heap turns into a flickering tangle",
+    "the coat flaps sink into one another when my hero crouches",
+    "blender towel falls through its own folds until i tick a box",
+    "i drop a blanket on the floor and its layers mix and jitter",
+    "fabric goes through its own folds",
+    "my napkin is a ghost, it walks through its own corner"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Cloth collisions, Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/physics/cloth/settings/collisions.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Soft-body dynamics",
+      "url": "https://en.wikipedia.org/wiki/Soft-body_dynamics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Position Based Dynamics",
+      "url": "https://matthias-research.github.io/pages/publications/posBasedDyn.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

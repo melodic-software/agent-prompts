@@ -1,0 +1,37 @@
+{
+  "term": "Double tap",
+  "aka": ["double-tap input"],
+  "meaning": "You press the same button or touch the same spot two times quickly, and something different happens than with one press.",
+  "definition": "Two quick presses on the same button, key or spot, recognized as one input.",
+  "phrases": [
+    "press forward twice quickly to dash",
+    "make two quick presses do something different from one",
+    "pressing jump two times quickly to start flying in Minecraft",
+    "no free button left, let two quick presses mean the dodge",
+    "on instagram you hit the photo two times for a heart",
+    "once it selects, twice quickly it opens",
+    "same button, two fast presses",
+    "knock knock with one finger on the glass and the bunny does a trick"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "GestureDetector.OnDoubleTapListener, Android Developers",
+      "url": "https://developer.android.com/reference/android/view/GestureDetector.OnDoubleTapListener",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Xbox Accessibility Guideline 107: Input",
+      "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/107",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game controls",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/game-controls.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

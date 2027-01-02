@@ -1,0 +1,31 @@
+{
+  "term": "Sound absorption",
+  "aka": ["acoustic absorption", "absorption"],
+  "meaning": "Curtains, carpets and foam swallow part of the noise that hits them instead of bouncing it back, so a furnished room rings less than an empty one.",
+  "definition": "Conversion of incident sound energy into heat within a material, reducing what is reflected.",
+  "phrases": [
+    "why does my empty apartment ring until the furniture is in",
+    "which materials swallow noise instead of bouncing it back",
+    "foam panels on the walls of a recording studio",
+    "my video calls from a bare office sound hollow, what can i hang up",
+    "egg cartons on the rehearsal room wall, does that do anything at all",
+    "i clap, we roll out a thick rug, i clap again and it's drier",
+    "soft stuff eats room echo",
+    "do pillows drink up noise like a sponge drinks water"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Pyroomacoustics: Room Simulation",
+      "url": "https://pyroomacoustics.readthedocs.io/en/pypi-release/pyroomacoustics.room.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Absorption (acoustics)",
+      "url": "https://en.wikipedia.org/wiki/Absorption_(acoustics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

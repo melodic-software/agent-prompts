@@ -1,0 +1,49 @@
+{
+  "term": "UV mapping",
+  "aka": [],
+  "meaning": "Telling a 3D model which spot of a flat picture goes on each part of its surface.",
+  "definition": "Assignment of 2D texture coordinates to a 3D surface, placing an image on it.",
+  "phrases": [
+    "how to wrap a picture around a 3D model",
+    "my texture is stretched and in the wrong places",
+    "paint a skin for a game character flat",
+    "like a paper pattern folded onto a shape",
+    "put a label image onto a bottle model",
+    "what are those U and V letters in Blender",
+    "image lands sideways on my cube",
+    "match flat art to model surfaces"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What Is 3D Modeling? Techniques and Workflow",
+      "url": "https://unity.com/glossary/3d-modeling",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Physically Based Rendering (PBR)#",
+      "url": "https://gp-ds.tohoku.ac.jp/media/curriculum/course/visual-computing/markdown/material/PBR.html",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "File dfc0dc14 d586 4c25 add6 a2a0fb36fb13",
+      "url": "https://repository.tudelft.nl/file/File_dfc0dc14-d586-4c25-add6-a2a0fb36fb13",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "UV unwrapping",
+      "url": "https://en.wikipedia.org/wiki/UV_unwrapping",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems, Chapter 16: Real-Time Approximations to Subsurface Scattering",
+      "url": "https://developer.nvidia.com/gpugems/gpugems/part-iii-materials/chapter-16-real-time-approximations-subsurface-scattering",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Eventual consistency",
+  "aka": [],
+  "meaning": "After a change, people in different places may briefly see old information, but once the changes stop, everyone ends up seeing the same thing, with no promise of when.",
+  "definition": "Consistency model in which replicas converge if writes stop, although earlier reads may be stale.",
+  "phrases": [
+    "friend already sees my new profile picture but I still see the old one",
+    "is it normal that copies of my data differ for a few seconds",
+    "the like count under a video differs between my phone and my laptop",
+    "a customer changes her address and the next page still shows the previous one",
+    "i changed my dns and it took hours until every place showed the new website",
+    "i refresh: 12 comments, refresh: 11, a minute later always 12",
+    "copies match after a while",
+    "the new price is in our city shop today and in the village shop sometime later"
+  ],
+  "examples": [
+    {
+      "work": "Amazon DynamoDB",
+      "kind": "software",
+      "year": null,
+      "how": "Offers reads that may briefly return older data."
+    },
+    {
+      "work": "Apache Cassandra",
+      "kind": "software",
+      "year": null,
+      "how": "Lets copies differ for a while and repairs them later."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Eventual consistency",
+      "url": "https://en.wikipedia.org/wiki/Eventual_consistency",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Why Strong Consistency? - Marc's Blog",
+      "url": "https://brooker.co.za/blog/2025/11/18/consistency.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

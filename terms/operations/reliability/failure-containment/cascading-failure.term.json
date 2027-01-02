@@ -1,0 +1,31 @@
+{
+  "term": "Cascading failure",
+  "aka": [],
+  "meaning": "One part breaks, its work lands on the others, they become overloaded and break too, and so on until everything is down, like dominoes.",
+  "definition": "Failure that spreads through positive feedback as each failed part raises load on the rest.",
+  "phrases": [
+    "one server died and then the rest went down one after another",
+    "how do I stop one breakdown from dragging everything else down",
+    "a single power line fails and half the country goes dark",
+    "we lost one machine and the others choked on its visitors",
+    "2003 blackout in america started with a few lines in ohio and spread everywhere",
+    "one red light on the wall, then two, then all of them within minutes",
+    "one failure triggers the next",
+    "one cook goes home sick, the others get too much work and faint too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Cascading failure",
+      "url": "https://en.wikipedia.org/wiki/Cascading_failure",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Addressing Cascading Failures (Google SRE Book)",
+      "url": "https://sre.google/sre-book/addressing-cascading-failures/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

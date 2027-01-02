@@ -1,0 +1,38 @@
+{
+  "term": "Deadlock detection",
+  "aka": [],
+  "meaning": "The system notices that two or more jobs are each waiting for something another one holds, so none can ever continue, and it cancels one to free the rest.",
+  "definition": "Search for cycles of transactions waiting on each other's locks, resolved by aborting a victim.",
+  "phrases": [
+    "two updates wait for each other forever, can the system notice that",
+    "one of my updates was cancelled because two blocked each other",
+    "bank transfers in opposite directions between two accounts freeze each other",
+    "nightly jobs hang on each other until i kill one by hand, should happen automatically",
+    "sql server message 1205, my transaction was chosen as the victim",
+    "error told me to rerun my transaction because it was stuck in a circle with another",
+    "waits-for circle, kill one transaction",
+    "two polite people at a door, each letting the other go first, someone must step in"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft SQL Server",
+      "kind": "software",
+      "year": null,
+      "how": "Ends one transaction as the deadlock victim."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Deadlocks guide (SQL Server)",
+      "url": "https://learn.microsoft.com/en-us/sql/relational-databases/sql-server-deadlocks-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wait-for graph",
+      "url": "https://en.wikipedia.org/wiki/Wait-for_graph",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Throughput",
+  "aka": [],
+  "meaning": "How much work a system finishes in a given time, such as orders per minute or requests per second, no matter how long each single one takes.",
+  "definition": "Amount of work a system completes per unit of time.",
+  "phrases": [
+    "how many requests per second can our server finish",
+    "get more jobs done per hour, even if each takes longer",
+    "measure how many items a system completes each minute",
+    "a million invoices by tomorrow, how many per minute does our system manage",
+    "factorio, how many gears per minute come out of my factory",
+    "i count how many pictures the program converts in an hour",
+    "jobs completed per second, total rate",
+    "how many cars get through the tunnel per hour, not how fast one drives"
+  ],
+  "examples": [
+    {
+      "work": "TPC-C",
+      "kind": "standard",
+      "year": 1992,
+      "how": "Database benchmark that reports completed orders per minute."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Deadlocks guide (SQL Server)",
+      "url": "https://learn.microsoft.com/en-us/sql/relational-databases/sql-server-deadlocks-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Calvin: Fast Distributed Transactions for Partitioned Database Systems",
+      "url": "https://www.cs.umd.edu/~abadi/papers/calvin-sigmod12.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

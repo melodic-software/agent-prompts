@@ -1,0 +1,31 @@
+{
+  "term": "GPU upload",
+  "aka": ["upload"],
+  "meaning": "Copying pictures, models or numbers from the computer’s main memory to the graphics card so it can use them.",
+  "definition": "Transfer of resource data from CPU memory to GPU memory.",
+  "phrases": [
+    "game stutters the first time a new picture appears",
+    "send my texture to the graphics card",
+    "copy vertex data from the program to video hardware",
+    "loading many images each frame is slow",
+    "getting data across to the GPU before drawing",
+    "update a dynamic mesh every frame on the card",
+    "profiler shows time spent copying to graphics memory",
+    "beginner: moving stuff from RAM to the graphics chip"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "GPU Programming for High-Performance Graphics Workstation Applications",
+      "url": "https://developer.download.nvidia.com/GTC/PDF/GTC2012/PresentationPDF/SS101A-Scaling-GL-Transfer-Rendering.pdf",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "WebGPU Device Loss best practices",
+      "url": "https://toji.dev/webgpu-best-practices/device-loss.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

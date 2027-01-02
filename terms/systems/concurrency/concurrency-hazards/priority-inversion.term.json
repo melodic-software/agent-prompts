@@ -1,0 +1,37 @@
+{
+  "term": "Priority inversion",
+  "aka": [],
+  "meaning": "The most urgent task is stuck because a minor task holds something it needs, and medium tasks keep pushing that minor one aside.",
+  "definition": "Scheduling fault in which medium-priority tasks delay a low-priority lock holder that a high-priority task awaits.",
+  "phrases": [
+    "important task waits while less important ones keep running",
+    "what went wrong on the Mars Pathfinder when it kept resetting",
+    "real-time thread misses its deadline because a background thread holds the lock",
+    "my motor control has the top level and still comes too late now and then",
+    "xcode warns that my user-interactive thread is waiting on a lower qos thread",
+    "the trace shows a middle thread running while the top one is blocked",
+    "urgent thread blocked by unimportant one",
+    "ambulance stuck behind a parked van whose driver is held up by chatting neighbors, in computers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Concurrent marking in V8",
+      "url": "https://v8.dev/blog/concurrent-marking",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Practical lock-freedom (Technical Report UCAM-CL-TR-579)",
+      "url": "https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-579.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Priority inversion",
+      "url": "https://en.wikipedia.org/wiki/Priority_inversion",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

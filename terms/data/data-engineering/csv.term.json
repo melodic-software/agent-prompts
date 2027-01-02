@@ -1,0 +1,31 @@
+{
+  "term": "CSV",
+  "aka": ["comma-separated values"],
+  "meaning": "A simple text file holding a table: each line is a row, with commas between the columns. Any spreadsheet program opens it.",
+  "definition": "Plain-text format for tabular data, with one record per line and comma-separated fields.",
+  "phrases": [
+    "text file with commas that opens in a spreadsheet",
+    "export my contacts so another program can read them",
+    "table file where columns break because of a comma",
+    "i need to move a list from my bank into excel",
+    "the download transactions button on a banking website gives this file",
+    "opening it in notepad i see rows like name,age,town",
+    "plain text table comma separated file",
+    "secretary asks about the spreadsheet that is not really a spreadsheet"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "NIST SP 800-92: Guide to Computer Security Log Management",
+      "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-92.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

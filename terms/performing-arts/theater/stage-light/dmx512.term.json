@@ -1,0 +1,50 @@
+{
+  "term": "DMX512",
+  "aka": ["DMX"],
+  "meaning": "The standard digital signal that runs by cable from a lighting desk to stage lamps and fog machines and sets each one's brightness, color or movement.",
+  "definition": "Digital control protocol for stage lighting and effects, carrying 512 channels of 8-bit values per universe.",
+  "phrases": [
+    "what signal goes through the cable from light desk to stage lamps",
+    "I want to control club lights and a fog machine from my computer",
+    "stage lamp has a start address setting and two round plugs",
+    "bought four led party lamps, how do i link them so one controller runs all",
+    "concert moving lights are chained with something that looks like a microphone cable",
+    "tiny switches on the back of the lamp give it a number the desk can find",
+    "wired control language for show lamps",
+    "i'm an electrician, what does the control desk speak to the lamps over that wire"
+  ],
+  "examples": [
+    {
+      "work": "USITT DMX512",
+      "kind": "standard",
+      "year": 1986,
+      "how": "The theater technology institute's original text that defined the signal."
+    },
+    {
+      "work": "QLab",
+      "kind": "software",
+      "year": null,
+      "how": "Show control software that can send levels to stage lights."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Studio Gear Chapter Two: Cables",
+      "url": "https://cmtext.com/studio/chapter2_cables.php",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DMX512",
+      "url": "https://en.wikipedia.org/wiki/DMX512",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Theatrecrafts - Glossary of Terms - Lighting (All)",
+      "url": "https://theatrecrafts.com/pages/home/topics/lighting/glossary/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

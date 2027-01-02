@@ -1,0 +1,39 @@
+{
+  "term": "Checkmate",
+  "aka": ["mate"],
+  "meaning": "The king is under attack and nothing can save it: no escape square, no piece to step in between, no way to take the attacker. The match ends at once.",
+  "definition": "Check with no legal reply, which ends a chess game as a win.",
+  "phrases": [
+    "king is attacked and has nowhere to go, is it over",
+    "how do I finish the opponent when I have queen and rook left",
+    "knight plays against Death on the beach and loses, what is that ending",
+    "i chase his king all over the board and never manage to win",
+    "ron sacrifices his horse so harry can trap the king, giant chess in harry potter",
+    "they say i lost but my king is still standing there",
+    "king trapped, cannot escape, game over",
+    "that persian saying, the shah is dead, when you win at the board"
+  ],
+  "examples": [
+    {
+      "work": "Battle Chess",
+      "kind": "game",
+      "year": 1988,
+      "how": "Animated chess pieces fight until a king is trapped."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FIDE Laws of Chess",
+      "url": "https://handbook.fide.com/chapter/E012023",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Checkmate",
+      "url": "https://en.wikipedia.org/wiki/Checkmate",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

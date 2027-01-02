@@ -1,0 +1,37 @@
+{
+  "term": "Base model",
+  "aka": ["Pretrained model"],
+  "meaning": "The raw AI straight after its bulk reading, which continues text but does not yet follow instructions well.",
+  "definition": "Model as it leaves pretraining, before instruction tuning or other post-training.",
+  "phrases": [
+    "model that just continues my text instead of answering",
+    "raw version before it was taught to chat",
+    "which download should I start from to fine-tune",
+    "the one without Instruct in the name",
+    "starting network before any specialization",
+    "why does it ramble and not follow orders",
+    "untamed language model",
+    "original model my finetune was built on"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "LoRA developer guide (Hugging Face PEFT)",
+      "url": "https://huggingface.co/docs/peft/developer_guides/lora",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Yuxuan wu thesis 2023",
+      "url": "https://www.cs.cmu.edu/%7Emusic/cmp/theses/yuxuan_wu_thesis_2023.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "What Is A Pretrained Model? | IBM",
+      "url": "https://www.ibm.com/think/topics/pretrained-model",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

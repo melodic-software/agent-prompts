@@ -1,0 +1,31 @@
+{
+  "term": "Ray-sphere intersection",
+  "aka": [],
+  "meaning": "You want to calculate whether a straight beam hits a ball, and where it enters and leaves it.",
+  "definition": "Computation of whether and where a ray enters, touches or exits a sphere.",
+  "phrases": [
+    "does my laser hit the ball or pass beside it",
+    "find the two spots where a straight line enters and exits a ball",
+    "first shape in a homemade image renderer, a round one",
+    "players should be able to click the planets in my solar system, all perfectly round",
+    "ray tracing in one weekend, the red circle on the blue background at the start",
+    "i push a knitting needle through an orange, where are the two holes",
+    "line through ball two hits",
+    "is the satellite's view of the other satellite blocked by the earth"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Line-sphere intersection",
+      "url": "https://en.wikipedia.org/wiki/Line-sphere_intersection",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ray Tracing in One Weekend",
+      "url": "https://raytracing.github.io/books/RayTracingInOneWeekend.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "MITRE ATT&CK",
+  "aka": ["ATT&CK"],
+  "meaning": "A free public reference that sorts everything real hackers have been seen doing into a big table, with goals as columns and their methods below, each with a number.",
+  "definition": "MITRE knowledge base of real-world adversary tactics, techniques and procedures.",
+  "phrases": [
+    "big table of hacker methods with goals across the top",
+    "check which real attack methods our monitoring would miss",
+    "security report lists codes such as T1566 next to each attacker action",
+    "want to describe what the hacker did in words every security team understands",
+    "like the periodic table, but every box is a hacker trick",
+    "huge chart where colored boxes show which tricks we can detect and which we can't",
+    "hacker techniques matrix with numbers",
+    "is there an encyclopedia of burglar tricks, but for people who break into computers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "MITRE ATT&CK",
+      "url": "https://attack.mitre.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ATT&CK",
+      "url": "https://en.wikipedia.org/wiki/ATT%26CK",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

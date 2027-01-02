@@ -1,0 +1,31 @@
+{
+  "term": "Streaming SSR",
+  "aka": ["streaming server-side rendering", "streaming server rendering"],
+  "meaning": "The website's computer sends a page in pieces as each is finished, so the top is readable while the slow parts are still being prepared.",
+  "definition": "Server-side rendering that sends HTML in chunks as they become ready.",
+  "phrases": [
+    "page header shows right away while slow reviews arrive later",
+    "one slow database query holds up my whole page, send the rest first",
+    "store page fills in section by section, although the server builds it",
+    "server waits for the slowest query before it sends even the first letter",
+    "youtube plays before the film is fully loaded, can my server do that with html",
+    "the tab still spins, but i can already read the top half while the rest trickles in",
+    "send html in chunks while rendering",
+    "courses come out one after another, not the whole dinner once the dessert is ready"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Suspense, React",
+      "url": "https://react.dev/reference/react/Suspense",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hydration (web development)",
+      "url": "https://en.wikipedia.org/wiki/Hydration_(web_development)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

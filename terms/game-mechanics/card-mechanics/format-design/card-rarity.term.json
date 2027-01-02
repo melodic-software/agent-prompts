@@ -1,0 +1,62 @@
+{
+  "term": "Card rarity",
+  "aka": ["rarity"],
+  "meaning": "The class printed on a card, often shown by a colored symbol, that tells how seldom it turns up in packs or rewards.",
+  "definition": "Card grade, such as common or mythic rare, setting how often it appears in packs or rewards.",
+  "phrases": [
+    "what does the gold or orange symbol on my card mean",
+    "why do I get this card all the time but never that one",
+    "Hearthstone gems in different colors in the middle of the card",
+    "swapping with a friend, how can i tell whether his card is harder to get than mine",
+    "pokemon cards with a star, diamond or circle in the bottom corner",
+    "little sign on the edge is black on mine and orange on his",
+    "common or hard to get",
+    "i collect stamps, which of these cards are one in a hundred and where is it printed"
+  ],
+  "examples": [
+    {
+      "work": "Hearthstone",
+      "kind": "game",
+      "year": 2014,
+      "how": "A colored gem marks a card as common, rare, epic or legendary."
+    },
+    {
+      "work": "Magic: The Gathering",
+      "kind": "game",
+      "year": 1993,
+      "how": "The color of the set symbol shows the class of a card."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Magic: The Gathering Comprehensive Rules",
+      "url": "https://media.wizards.com/2024/downloads/MagicCompRules%2020240206.txt",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Collectible card game",
+      "url": "https://en.wikipedia.org/wiki/Collectible_card_game",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Rarities of Magic: All About Cards from Common to Mythic - Draftsim",
+      "url": "https://draftsim.com/mtg-rarity/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Correlated Randomness in Slay the Spire",
+      "url": "https://forgottenarbiter.github.io/Correlated-Randomness/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rarity",
+      "url": "https://mtg.wiki/page/Rarity",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

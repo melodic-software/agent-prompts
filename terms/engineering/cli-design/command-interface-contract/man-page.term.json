@@ -1,0 +1,50 @@
+{
+  "term": "Man page",
+  "aka": ["manpage", "manual page"],
+  "meaning": "The built-in reference text for a command on Linux or Mac, opened right in the command window by typing three letters and the name.",
+  "definition": "Unix reference page for a command, function or file format, read with the man command.",
+  "phrases": [
+    "read the full instructions for a Linux command without internet",
+    "where do I find every option of ls explained on my Mac",
+    "how to ship proper offline reference pages with my own Unix tool",
+    "on the train without wifi i need every switch of tar explained",
+    "forum people answer rtfm, where is that manual for grep on my linux box",
+    "a page of text fills the window, arrow keys scroll it and q closes it",
+    "offline handbook inside linux terminal",
+    "linux thing where you type the word for a guy, then the command"
+  ],
+  "examples": [
+    {
+      "work": "Git",
+      "kind": "software",
+      "year": null,
+      "how": "Ships a page for each of its main commands."
+    },
+    {
+      "work": "Linux",
+      "kind": "software",
+      "year": null,
+      "how": "Distributions offer such pages for commands, system calls and files."
+    },
+    {
+      "work": "macOS",
+      "kind": "software",
+      "year": null,
+      "how": "Shows such pages for its command-line tools in Terminal."
+    }
+  ],
+  "sources": [
+    {
+      "title": "man-pages(7), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man7/man-pages.7.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Man page",
+      "url": "https://en.wikipedia.org/wiki/Man_page",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

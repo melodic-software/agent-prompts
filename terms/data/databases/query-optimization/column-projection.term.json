@@ -1,0 +1,44 @@
+{
+  "term": "Column projection",
+  "aka": ["projection"],
+  "meaning": "Ask only for the fields you need, such as name and email, instead of getting every field of each record.",
+  "definition": "Query operation that reads or returns only selected columns of a table.",
+  "phrases": [
+    "my list page loads whole records although it shows only names",
+    "return just two fields of each customer, not all forty",
+    "everyone says not to write SELECT star in real programs",
+    "api sends the password hash and photo too when the app only wants the nickname",
+    "graphql lets me list exactly which fields come back, how is that called in databases",
+    "i wrote the column names after select and now the answer is much smaller",
+    "select specific columns, not all",
+    "just the name and the phone number please, not the whole file on that person"
+  ],
+  "examples": [
+    {
+      "work": "MongoDB",
+      "kind": "software",
+      "year": null,
+      "how": "Queries take a list of fields to return."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Apache Iceberg: Table Spec",
+      "url": "https://iceberg.apache.org/spec/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Application Services (ABP documentation)",
+      "url": "https://abp.io/docs/latest/framework/architecture/domain-driven-design/application-services",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Projection (relational algebra)",
+      "url": "https://en.wikipedia.org/wiki/Projection_(relational_algebra)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

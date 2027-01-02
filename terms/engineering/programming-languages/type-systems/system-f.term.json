@@ -1,0 +1,38 @@
+{
+  "term": "System F",
+  "aka": ["Polymorphic lambda calculus", "Second-order lambda calculus"],
+  "meaning": "A tiny theoretical language of functions that can also take a kind of data as an input, so one function provably works the same way for every kind.",
+  "definition": "Typed lambda calculus extended with parametric polymorphism through type abstraction and type application.",
+  "phrases": [
+    "mathematical foundation behind generics in programming languages",
+    "theory where a function receives the kind of data as an argument",
+    "the small calculus that Girard and Reynolds discovered independently",
+    "my thesis needs a minimal formal language that has generics",
+    "the calculus with a letter in its name that haskell's ghc core is built on",
+    "lecture slide with a big capital lambda and an upside-down a for all types",
+    "functions abstracting over types theory",
+    "a mould that first asks which material, then shapes every one of them alike"
+  ],
+  "examples": [
+    {
+      "work": "Glasgow Haskell Compiler",
+      "kind": "software",
+      "year": null,
+      "how": "Its intermediate language Core is based on an extension of this calculus."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Parametricity, Philip Wadler",
+      "url": "https://homepages.inf.ed.ac.uk/wadler/topics/parametricity.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "System F",
+      "url": "https://en.wikipedia.org/wiki/System_F",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

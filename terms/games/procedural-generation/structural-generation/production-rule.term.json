@@ -1,0 +1,44 @@
+{
+  "term": "Production rule",
+  "aka": ["Rewriting rule", "Rewrite rule"],
+  "meaning": "One line in a recipe for growing shapes, words or levels that says: wherever you find this piece, swap it for these pieces.",
+  "definition": "Rewrite rule of a grammar, replacing its left-hand side with its right-hand side.",
+  "phrases": [
+    "a single instruction that says replace A with AB wherever it appears",
+    "write down that a room can become a corridor plus two smaller rooms",
+    "an arrow with a symbol on the left and its replacement on the right",
+    "i need to tell my plant drawing program what each letter turns into next round",
+    "that line in the algorithmic beauty of plants where f turns into more f's",
+    "i write one letter, an arrow, then several letters, and the picture grows",
+    "swap this symbol for these symbols",
+    "like one line in a recipe: take a dough ball, put back two smaller ones"
+  ],
+  "examples": [
+    {
+      "work": "The Algorithmic Beauty of Plants",
+      "kind": "book",
+      "year": 1990,
+      "how": "Grows plants from short lists of replacement instructions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Procedural Content Generation",
+      "url": "https://www.cs.cornell.edu/courses/cs5152/2026sp/lectures/lecture14/slides-14.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Production rule (formal languages)",
+      "url": "https://en.wikipedia.org/wiki/Production_rule_(formal_languages)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Procedural Content Generation in Games, Chapter 5: Grammars and L-systems",
+      "url": "https://pcgbook.com/wp-content/uploads/chapter05.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

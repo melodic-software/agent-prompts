@@ -1,0 +1,26 @@
+{
+  "term": "Trail renderer",
+  "aka": [],
+  "meaning": "Something fixed to a moving thing that draws a fading band along the path just traveled.",
+  "definition": "Engine component drawing a fading or tapering strip behind a moving object.",
+  "phrases": [
+    "attach something to my ball that draws its path behind it",
+    "component that leaves a fading line behind a moving object",
+    "path line too short, where do I set how long it stays",
+    "my bullets are hard to follow, i want a streak drawn behind each one",
+    "like the light bikes in tron, which unity part draws that ribbon",
+    "i drag the cube around and a ribbon should follow it",
+    "unity ribbon behind moving object",
+    "slug slime line for my spaceship that slowly dries up",
+    "trail"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Unity Manual: Trail Renderer component",
+      "url": "https://docs.unity3d.com/2022.3/Documentation/Manual/class-TrailRenderer.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

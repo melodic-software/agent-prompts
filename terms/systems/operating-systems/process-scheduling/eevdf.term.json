@@ -1,0 +1,44 @@
+{
+  "term": "EEVDF",
+  "aka": ["Earliest eligible virtual deadline first", "EEVDF scheduler"],
+  "meaning": "The newer Linux way of sharing the processor fairly: among programs that have not had more than their share, the one whose next slice is due soonest goes first.",
+  "definition": "Linux fair scheduling algorithm that runs the eligible task with the earliest virtual deadline.",
+  "phrases": [
+    "what replaced the completely fair scheduler in Linux",
+    "give short, urgent tasks quick turns without giving them extra time",
+    "desktop feels different after a kernel update, what shares processor time now",
+    "game stutters while i compile on linux 6.6, what decides whose turn is next",
+    "the thing that came with linux 6.6 and picks which program runs next",
+    "linux runs whoever has the nearest deadline and is still owed time",
+    "linux processor sharing by nearest deadline",
+    "teacher wonders how linux picks: kids still owed a turn, earliest deadline first"
+  ],
+  "examples": [
+    {
+      "work": "Earliest Eligible Virtual Deadline First",
+      "kind": "paper",
+      "year": 1995,
+      "how": "Stoica and Abdel-Wahab describe the method for proportional sharing."
+    },
+    {
+      "work": "Linux",
+      "kind": "software",
+      "year": null,
+      "how": "Uses it to schedule ordinary tasks, in place of its earlier fair scheduler."
+    }
+  ],
+  "sources": [
+    {
+      "title": "EEVDF Scheduler, Linux kernel documentation",
+      "url": "https://docs.kernel.org/scheduler/sched-eevdf.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Earliest eligible virtual deadline first",
+      "url": "https://en.wikipedia.org/wiki/Earliest_eligible_virtual_deadline_first",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

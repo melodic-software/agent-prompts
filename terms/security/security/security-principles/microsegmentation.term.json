@@ -1,0 +1,31 @@
+{
+  "term": "Microsegmentation",
+  "aka": ["micro-segmentation"],
+  "meaning": "Inside a company's network, every single machine or program gets its own small fenced area with its own rules, so an intruder in one cannot wander to the others.",
+  "definition": "Network segmentation down to individual workloads, with access policy on the traffic between them.",
+  "phrases": [
+    "one infected computer spread to every other machine in the office",
+    "keep an intruder stuck on the first machine they break into",
+    "set rules between every two programs in our data center",
+    "ransomware jumped from the printer to the accounting server, every machine should be fenced alone",
+    "vmware nsx puts a little firewall at each virtual machine",
+    "i can reach the web server but not the database right beside it, separate rules",
+    "separate tiny zones every server network",
+    "like watertight chambers in a ship, but one for each single computer"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Architecture strategies for building a segmentation strategy - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/security/segmentation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Microsegmentation (network security)",
+      "url": "https://en.wikipedia.org/wiki/Microsegmentation_(network_security)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

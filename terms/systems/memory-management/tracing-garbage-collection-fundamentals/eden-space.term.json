@@ -1,0 +1,25 @@
+{
+  "term": "Eden space",
+  "aka": ["Eden"],
+  "meaning": "The area of memory where nearly every new object starts out; at the next quick cleanup, the few still in use move elsewhere and it is emptied.",
+  "definition": "Young generation area where new objects are allocated, emptied at each young collection.",
+  "phrases": [
+    "which part of Java memory do brand new objects land in",
+    "make the area for newborn objects bigger so quick cleanups happen less often",
+    "memory chart climbs like a sawtooth and drops to zero at each small cleanup",
+    "measure how fast my java program fills the spot where fresh objects are put",
+    "visualvm shows one box that fills up, empties and fills up again all the time",
+    "i write new in java, where exactly does the thing get put first",
+    "java heap first stop new objects",
+    "part of java memory named after the garden where adam and eve began"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "HotSpot Glossary of Terms",
+      "url": "https://openjdk.org/groups/hotspot/docs/HotSpotGlossary.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

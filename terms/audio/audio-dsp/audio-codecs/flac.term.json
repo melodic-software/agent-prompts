@@ -1,0 +1,44 @@
+{
+  "term": "FLAC",
+  "aka": ["Free Lossless Audio Codec"],
+  "meaning": "A file type that makes music take about half the space while every detail of the original comes back exactly when it is played.",
+  "definition": "Open lossless audio coding format that reconstructs the original samples exactly.",
+  "phrases": [
+    "Store my CD collection smaller without losing any sound quality",
+    "Which download option should I choose for full quality at a smaller size?",
+    "Music shop offers several file types, which is exact but not huge?",
+    "my drive is full of wavs, which free file type halves them and keeps them perfect",
+    "the bandcamp download choice beside mp3 for people who want an exact copy",
+    "my copied discs take about 300 megabytes each and sound just like the disc",
+    "free half-size perfect music files",
+    "which zip-like file ending do record collectors use when they swap exact copies"
+  ],
+  "examples": [
+    {
+      "work": "RFC 9639",
+      "kind": "standard",
+      "year": 2024,
+      "how": "The official internet specification of the format."
+    },
+    {
+      "work": "Bandcamp",
+      "kind": "website",
+      "year": null,
+      "how": "Offers it among the download formats for purchased music."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 9639: Free Lossless Audio Codec (FLAC)",
+      "url": "https://www.rfc-editor.org/rfc/rfc9639.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FLAC",
+      "url": "https://en.wikipedia.org/wiki/FLAC",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

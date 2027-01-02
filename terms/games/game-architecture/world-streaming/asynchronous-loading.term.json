@@ -1,0 +1,31 @@
+{
+  "term": "Asynchronous loading",
+  "aka": ["async loading", "background loading"],
+  "meaning": "The game keeps moving and reacting to your buttons while files are read in the background, instead of freezing until they are all there.",
+  "definition": "Loading that runs in the background without blocking the game loop, signaling completion when ready.",
+  "phrases": [
+    "game freezes whenever it opens a big file, how to avoid",
+    "want an animated progress bar while the next level gets ready",
+    "doors stay shut until the next room is ready, without a freeze",
+    "my spinning wait icon gets stuck while the level is being opened",
+    "mass effect elevators where you stand and chat while the next area gets read in",
+    "i can still run around in the lobby while the big map is being prepared",
+    "read files in background without freezing",
+    "the washing machine runs while i cook, can my game fetch files like that too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Background loading, Godot documentation",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/io/background_loading.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Loading screen",
+      "url": "https://en.wikipedia.org/wiki/Loading_screen",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

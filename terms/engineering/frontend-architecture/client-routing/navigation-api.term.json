@@ -1,0 +1,31 @@
+{
+  "term": "Navigation API",
+  "aka": [],
+  "meaning": "A modern built-in way for a web app to catch every link click, back step and address change in one place, and swap the content without reloading.",
+  "definition": "API for initiating, intercepting and inspecting navigations and history entries in single-page applications.",
+  "phrases": [
+    "back button breaks in my web app that never reloads",
+    "handle all link clicks and back steps with one browser event",
+    "replacing the history.pushState code in my single-page app",
+    "i put handlers on every link and still miss the back arrow",
+    "react router does this for me, is there something in the browser itself now",
+    "i click a link, the address changes, only the middle part is swapped",
+    "intercept links and back, no reload",
+    "my web app needs one receptionist who sees everyone come, go and turn back"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Same-document view transitions for single-page applications, Chrome for Developers",
+      "url": "https://developer.chrome.com/docs/web-platform/view-transitions/same-document",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Navigation API - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Navigation_API",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

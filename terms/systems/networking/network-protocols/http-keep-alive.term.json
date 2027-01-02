@@ -1,0 +1,40 @@
+{
+  "term": "HTTP keep-alive",
+  "aka": ["HTTP persistent connection"],
+  "meaning": "After delivering one web file, the line to the website stays open for the next requests instead of being set up anew each time.",
+  "definition": "Reuse of one TCP connection for successive HTTP requests and responses.",
+  "phrases": [
+    "every small web request is slow because it connects from scratch",
+    "keep the line to the website open between requests",
+    "response header says timeout=5, max=100, what does that control",
+    "load balancer throws random 502 because node hangs up after five idle seconds",
+    "apache setting for how many files one visitor may fetch before it hangs up",
+    "first request takes 200 ms, the next ones right after only 50",
+    "one connection, many page requests, sequential",
+    "don't hang up after every sentence when you phone the shop, for browsers",
+    "keep-alive",
+    "persistent connection"
+  ],
+  "examples": [
+    {
+      "work": "NGINX",
+      "kind": "software",
+      "year": null,
+      "how": "Has settings for how long idle client connections stay open."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Apache module mod_proxy",
+      "url": "https://httpd.apache.org/docs/2.4/mod/mod_proxy.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTTP persistent connection",
+      "url": "https://en.wikipedia.org/wiki/HTTP_persistent_connection",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

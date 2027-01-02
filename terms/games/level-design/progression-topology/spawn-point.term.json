@@ -1,0 +1,38 @@
+{
+  "term": "Spawn point",
+  "aka": ["spawn"],
+  "meaning": "The place where your character appears when a match starts, or where you come back after being defeated.",
+  "definition": "Fixed or calculated location where a character enters or returns to play.",
+  "phrases": [
+    "where do I show up again after I die in the game",
+    "set the place on the map where each team starts",
+    "Minecraft puts me back at my bed after I die",
+    "every time i fall in the lava i'm miles away, can i change that place",
+    "rust sleeping bag, i wake up there when somebody kills me",
+    "the round begins and i'm always standing in the same corner",
+    "where character starts level position",
+    "stage manager asking, what's the floor mark called where each player makes his entrance"
+  ],
+  "examples": [
+    {
+      "work": "Battlefield 1942",
+      "kind": "game",
+      "year": 2002,
+      "how": "Captured flags become places where your soldiers enter."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Level Design Patterns in 2D Games",
+      "url": "https://par.nsf.gov/servlets/purl/10132604",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Spawn point",
+      "url": "https://en.wikipedia.org/wiki/Spawn_point",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

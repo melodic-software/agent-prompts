@@ -1,0 +1,31 @@
+{
+  "term": "Internet bot",
+  "aka": ["bot", "web robot"],
+  "meaning": "A program that visits websites or posts messages by itself, often pretending to be a person or doing it very fast.",
+  "definition": "Software application that runs automated tasks over the internet.",
+  "phrases": [
+    "fake visitors are filling in my web form",
+    "program that posts on social media by itself",
+    "why does the site ask if I am human",
+    "concert tickets sell out in seconds to some script, not people",
+    "those twitter accounts that reply instantly with the same crypto pitch",
+    "i have to click all the traffic lights to prove something",
+    "automated program browsing posting online",
+    "the robot people on the internet who aren't real"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Understanding Success Criterion 1.1.1: Non-text Content",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-content.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

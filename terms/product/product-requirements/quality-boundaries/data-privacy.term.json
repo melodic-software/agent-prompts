@@ -1,0 +1,44 @@
+{
+  "term": "Data privacy",
+  "aka": ["Information privacy", "Privacy"],
+  "meaning": "The whole question of who may collect, see, use and pass on facts about people, and how much say those people have.",
+  "definition": "Field governing collection, use, sharing and deletion of personal data and individuals' control over it.",
+  "phrases": [
+    "who gets to see and use information about me online",
+    "apps know too much about me and I want a say",
+    "documentary about a firm that exploited social network profiles",
+    "phone shows ads for things i only talked about and i am fed up",
+    "apple's billboard saying what happens on your iphone stays on your iphone",
+    "everyone seems to know where i live and what i buy",
+    "control over facts about me",
+    "is the tablet allowed to tell strangers my name"
+  ],
+  "examples": [
+    {
+      "work": "The Great Hack",
+      "kind": "film",
+      "year": 2019,
+      "how": "Documentary on how Cambridge Analytica used Facebook users' personal data."
+    },
+    {
+      "work": "General Data Protection Regulation",
+      "kind": "standard",
+      "year": 2016,
+      "how": "Sets European rules for handling personal data."
+    }
+  ],
+  "sources": [
+    {
+      "title": "App Review Guidelines",
+      "url": "https://developer.apple.com/app-store/review/guidelines/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Information privacy",
+      "url": "https://en.wikipedia.org/wiki/Information_privacy",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

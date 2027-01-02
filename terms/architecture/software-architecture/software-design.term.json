@@ -1,0 +1,37 @@
+{
+  "term": "Software design",
+  "aka": [],
+  "meaning": "Working out how a program will be split into parts and how those parts work together, rather than simply starting to type code.",
+  "definition": "Process of defining a software system's components, interfaces and behavior to meet its requirements.",
+  "phrases": [
+    "planning how a program is put together before writing the code",
+    "how do I decide which parts my app should be made of",
+    "our code grew without a plan and every change is painful",
+    "before i start this big project, how should i split it up",
+    "like sketching a lego city plan before snapping any bricks",
+    "people at a whiteboard drawing boxes and arrows about an app",
+    "plan program structure components before coding",
+    "my architect friend asks who draws the blueprint for a program"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "A Study and Implementation of Turn-Based Combat Systems in Role-Playing Games",
+      "url": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/9eb57411-982e-4e64-ad57-377a5eb78f19/content",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reading 9: Avoiding Debugging",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/09-avoiding-debugging/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

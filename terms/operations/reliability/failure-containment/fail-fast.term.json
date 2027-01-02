@@ -1,0 +1,37 @@
+{
+  "term": "Fail-fast",
+  "aka": ["Fail-fast principle"],
+  "meaning": "The program stops at once with a clear error as soon as something is wrong, instead of carrying on with bad data and breaking somewhere else much later.",
+  "definition": "Design principle of detecting faults early, then halting and reporting rather than continuing in doubtful state.",
+  "phrases": [
+    "program should stop right away when a setting is missing",
+    "error shows up hours later, far from where things went wrong",
+    "server starts fine with wrong settings, then crashes on the first customer",
+    "spent two days on a bug that began somewhere completely different",
+    "java throws concurrentmodificationexception as soon as i change the list in the loop",
+    "the program won't even start and says in red: database address missing",
+    "crash immediately with clear message",
+    "a cook smells the milk before he pours it in, not after the cake is baked"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Reading 4: Code Review",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/04-code-review/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fault tolerance",
+      "url": "https://en.wikipedia.org/wiki/Fault_tolerance",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fail fast principle and human behavior · Vladimir Khorikov",
+      "url": "https://khorikov.org/posts/2019-10-08-fail-fast-principle-human-behavior/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

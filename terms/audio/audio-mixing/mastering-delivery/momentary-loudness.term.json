@@ -1,0 +1,37 @@
+{
+  "term": "Momentary loudness",
+  "aka": ["momentary LUFS"],
+  "meaning": "I want a reading of how loud my sound seems to people right now, over less than half a second, so that single shouts and bangs show up.",
+  "definition": "Ungated loudness measured over a sliding 400-millisecond window.",
+  "phrases": [
+    "which loudness number jumps with every shout or bang",
+    "see how loud one door slam seems to listeners",
+    "fastest moving number on a broadcast loudness display",
+    "one scream in my program got flagged, which reading shows such a brief thing",
+    "the m next to s and i on the tv loudness meter, the one that twitches most",
+    "i clap once and the bar jumps up and falls right back",
+    "loudness over 400 milliseconds",
+    "driving instructor, not the trip average, the needle right this instant, for how loud it feels"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "EBU Tech 3341: Loudness metering, EBU Mode",
+      "url": "https://tech.ebu.ch/docs/tech/tech3341.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "iZotope RX: Mouth De-click",
+      "url": "https://www.izotope.com/en/products/rx/features/mouth-de-click.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

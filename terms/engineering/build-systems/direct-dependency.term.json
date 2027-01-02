@@ -1,0 +1,31 @@
+{
+  "term": "Direct dependency",
+  "aka": [],
+  "meaning": "A library your project asks for by name, as opposed to ones that come along with it.",
+  "definition": "Dependency a project declares and uses itself, not one pulled in by another dependency.",
+  "phrases": [
+    "Which libraries did we actually add ourselves?",
+    "packages listed in my manifest file",
+    "difference between what I installed and what came along",
+    "vulnerable library, did we ask for it or not",
+    "first level items in the dependency tree",
+    "things my code imports that I declared",
+    "too many packages but I only added five",
+    "update only the ones we chose"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Metric: Upstream Code Dependencies - CHAOSS",
+      "url": "https://chaoss.community/?p=3977",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Transitive dependency",
+      "url": "https://en.wikipedia.org/wiki/Transitive_dependency",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

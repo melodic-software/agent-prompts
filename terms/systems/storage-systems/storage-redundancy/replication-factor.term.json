@@ -1,0 +1,31 @@
+{
+  "term": "Replication factor",
+  "aka": ["RF"],
+  "meaning": "The number that says on how many machines each piece of data is kept, for example three, which decides how many may break before something is lost.",
+  "definition": "Number of replicas kept for each piece of data.",
+  "phrases": [
+    "how many copies of each file should our storage cluster keep",
+    "setting that decides how many servers hold the same row",
+    "storage bill tripled because everything is saved three times",
+    "how many machines can break before my files are gone, and where do i set that",
+    "hadoop file system setting that is three by default and eats all my disks",
+    "i type a 3 into the settings and every file takes three times the space",
+    "number of copies per item",
+    "how many spare keys should i have cut, but for data"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Apache Cassandra documentation: Dynamo",
+      "url": "https://cassandra.apache.org/doc/latest/cassandra/architecture/dynamo.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Chain Replication for Supporting High Throughput and Availability (van Renesse and Schneider)",
+      "url": "https://www.cs.cornell.edu/home/rvr/papers/OSDI04.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

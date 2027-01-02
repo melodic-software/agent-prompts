@@ -1,0 +1,37 @@
+{
+  "term": "Routing table",
+  "aka": [],
+  "meaning": "The list a device checks to decide where to send data next, a bit like signposts for each destination.",
+  "definition": "Table of routes that a device consults to choose the next hop for a packet.",
+  "phrases": [
+    "how does a router know where to send each packet",
+    "list of destinations and the next stop for each",
+    "computer on a VPN sends traffic the wrong way",
+    "traffic to one subnet vanishes and i need to see where it goes",
+    "what shows up when you type netstat -r or ip route",
+    "lines with destination, gateway and interface printed in my terminal",
+    "next hop list for destinations",
+    "postman's sorting chart but for internet parcels"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 4271: A Border Gateway Protocol 4 (BGP-4)",
+      "url": "https://www.rfc-editor.org/rfc/rfc4271",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Virtual Connection over UDP | Gaffer On Games",
+      "url": "https://gafferongames.com/post/virtual_connection_over_udp/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

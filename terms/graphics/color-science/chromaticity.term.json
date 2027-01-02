@@ -1,0 +1,49 @@
+{
+  "term": "Chromaticity",
+  "aka": [],
+  "meaning": "The color itself, its hue and how pure it is, ignoring how bright or dark it is.",
+  "definition": "Specification of color independent of luminance, given by two coordinates.",
+  "phrases": [
+    "describe a color without saying how bright it is",
+    "two numbers that fix the tint of a light",
+    "compare color of two lamps regardless of brightness",
+    "the x and y values on the horseshoe color chart",
+    "my LED spec lists coordinates for color, what are they",
+    "same color but dimmer, which part stays the same",
+    "separate the colorfulness from the lightness",
+    "beginner: the color part of a color minus the brightness"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "W3C: Portable Network Graphics (PNG) Specification",
+      "url": "https://www.w3.org/TR/png-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Chromaticity",
+      "url": "https://en.wikipedia.org/wiki/Chromaticity",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RESEARCH STARTER",
+      "url": "https://ebsco.com/research-starters/physics/colorimetry",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "CG Cinematography, Chapter 1: Color Management",
+      "url": "https://chrisbrejon.com/cg-cinematography/chapter-1-color-management/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Color Addition",
+      "url": "https://www.spie.org/x33087.xml",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

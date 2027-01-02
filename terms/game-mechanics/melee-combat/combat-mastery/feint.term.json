@@ -1,0 +1,39 @@
+{
+  "term": "Feint",
+  "aka": ["fake attack"],
+  "meaning": "Starting a blow and breaking it off on purpose, so that the other person defends against nothing and leaves an opening for the real one.",
+  "definition": "Deceptive attack begun to draw a reaction, then aborted or changed.",
+  "phrases": [
+    "he pretended to swing, I defended too early, then he hit me",
+    "I want players to trick each other with swings that never come",
+    "pulling back a swing to fool people in Mordhau",
+    "he blocks everything i throw at him, how do i fool him",
+    "for honor, start a heavy and pull it back so they react to nothing",
+    "i start the slash, press another key, the sword goes back and he covers up for nothing",
+    "fake swing to trick opponent",
+    "like a striker who pretends to shoot and the keeper dives"
+  ],
+  "examples": [
+    {
+      "work": "Mordhau",
+      "kind": "game",
+      "year": 2019,
+      "how": "Players break off swings to draw an early parry."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Combat System Design for Action Games: Key Concepts and Styles",
+      "url": "https://dl.digra.org/index.php/dl/article/download/2805/2789/2848",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Feint",
+      "url": "https://en.wikipedia.org/wiki/Feint",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

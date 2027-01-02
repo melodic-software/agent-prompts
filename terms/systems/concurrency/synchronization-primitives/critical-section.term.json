@@ -1,0 +1,31 @@
+{
+  "term": "Critical section",
+  "aka": [],
+  "meaning": "The stretch of my program that touches shared data, in which only one worker at a time may be, while the others wait outside.",
+  "definition": "Code region accessing shared state that at most one thread may execute at a time.",
+  "phrases": [
+    "name for the lines of code between lock and unlock",
+    "only one thread at a time may run this stretch of code",
+    "everything waits because too much code runs while holding the lock",
+    "which part of my function do i have to protect and which not",
+    "old windows code with enter and leave calls around a few lines, what is inside them",
+    "i wrap a few lines in synchronized so nobody else gets into them meanwhile",
+    "one thread inside code block",
+    "a single-track railway stretch where only one train may be, but in a program"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Memory-Efficient Object-Oriented Programming on GPUs",
+      "url": "https://arxiv.org/pdf/1908.05845",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Critical section",
+      "url": "https://en.wikipedia.org/wiki/Critical_section",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

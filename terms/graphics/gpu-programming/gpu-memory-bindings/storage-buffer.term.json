@@ -1,0 +1,31 @@
+{
+  "term": "Storage buffer",
+  "aka": ["SSBO", "shader storage buffer object"],
+  "meaning": "I want a large list in graphics memory, such as a million particles, that programs on the card can both read and change, with a length set later.",
+  "definition": "Large shader-accessible buffer that can be read and written, optionally with a run-time-sized array.",
+  "phrases": [
+    "let my compute shader update a million particle positions",
+    "my data is too big for the small settings block",
+    "write results from a WebGPU program into graphics memory",
+    "64 kilobytes is not enough, and my shader also has to write into the list",
+    "what unity calls rwstructuredbuffer, but in webgpu or vulkan",
+    "my shader changes entry 5000 of a long array, and in the next frame it is still changed",
+    "big read write list for shaders",
+    "a huge shared notebook for all the little workers, where they may also scribble"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "WebGPU",
+      "url": "https://www.w3.org/TR/webgpu/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Vulkan specification: Shaders",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/shaders.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

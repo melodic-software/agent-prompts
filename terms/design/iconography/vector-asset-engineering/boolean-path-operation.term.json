@@ -1,0 +1,38 @@
+{
+  "term": "Boolean path operation",
+  "aka": ["Boolean operation", "path Boolean", "pathfinder"],
+  "meaning": "In a drawing program, combining two overlapping shapes into a new one: melt them together, punch one out of the other, or keep only the overlap.",
+  "definition": "Command combining overlapping shapes into new paths by union, subtraction, intersection or exclusion.",
+  "phrases": [
+    "use one shape like a cookie cutter on another",
+    "make a crescent moon from two circles",
+    "join several overlapping shapes into one outline in my logo drawing",
+    "i need a ring, so how do i cut a small circle out of a big one",
+    "figma's menu with two overlapping squares, where one bites a hole in the other",
+    "i put a star on a square, pressed something, and now there's a star-shaped hole",
+    "add or subtract overlapping shapes",
+    "like playing with dough, press two blobs together or stamp one out of the other"
+  ],
+  "examples": [
+    {
+      "work": "Inkscape",
+      "kind": "software",
+      "year": null,
+      "how": "The Path menu offers union, difference, intersection and exclusion."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Boolean operations, Inkscape Beginners' Guide",
+      "url": "https://inkscape-manuals.readthedocs.io/en/latest/boolean-operations.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Boolean operations on polygons",
+      "url": "https://en.wikipedia.org/wiki/Boolean_operations_on_polygons",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

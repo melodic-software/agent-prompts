@@ -1,0 +1,31 @@
+{
+  "term": "Scene-linear",
+  "aka": ["Scene-linear light", "Scene-referred linear"],
+  "meaning": "Picture numbers that follow the real light in front of the camera: twice the light gives twice the number, with no upper limit at white.",
+  "definition": "Encoding whose values are proportional to scene light, without an upper limit at diffuse white.",
+  "phrases": [
+    "blurred lights look dull gray instead of glowing in my composite",
+    "pixel values that double when the light in the shot doubles",
+    "file from the 3D renderer looks far too dark and contrasty",
+    "a pixel in my exr file reads 40, i thought 1 was white",
+    "how does nuke treat pixels inside after reading a file, before the viewer",
+    "i open the lens one stop and every pixel value becomes exactly double, above 1 too",
+    "unlimited true light values exr",
+    "astronomer, i need counts from the sky proportional to light, not prettified"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Scene Linear Painting — Krita Manual 5.3.0 documentation",
+      "url": "https://docs.krita.org/en/general_concepts/colors/scene_linear_painting.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OpenColorIO documentation: How to author a config",
+      "url": "https://opencolorio.readthedocs.io/en/latest/guides/authoring/authoring.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

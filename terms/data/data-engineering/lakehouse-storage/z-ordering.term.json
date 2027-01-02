@@ -1,0 +1,31 @@
+{
+  "term": "Z-ordering",
+  "aka": ["Z-order clustering"],
+  "meaning": "Arrange the rows of a huge table so that ones alike in several columns at once share the same files, and searches on any of them skip most files.",
+  "definition": "Data clustering technique that sorts rows along a space-filling curve over several columns to improve data skipping.",
+  "phrases": [
+    "sort a huge table for fast filtering on two columns at once",
+    "sorting by date made searches by customer slow",
+    "searches read nearly every file although I need few rows",
+    "half of us filter by customer, the others by date, one sort order can't please both",
+    "databricks optimize command with that odd letter word before the column names",
+    "i arrange the table by shop and day together, now both kinds of lookup are quick",
+    "multi column layout to skip files",
+    "zigzag path through a grid so that neighbours in both directions stay close together"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Databricks: Data skipping for Delta Lake",
+      "url": "https://docs.databricks.com/aws/en/delta/data-skipping",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Optimizations - Delta Lake Documentation",
+      "url": "https://docs.delta.io/latest/optimizations-oss.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Composed event",
+  "aka": [],
+  "meaning": "A click inside a sealed-off page component still reaches the page around it, while the component's own home-made signals stay stuck inside unless a switch is set.",
+  "definition": "Event whose composed flag lets it propagate across shadow boundaries into the light DOM.",
+  "phrases": [
+    "my component's own signal never reaches the page outside",
+    "parent page does not hear what my web component sends",
+    "clicks get out of the component but my own notification does not",
+    "i fire my own message in the widget, the app listens outside, nothing arrives",
+    "salesforce lightning component, my message stops at the edge unless i set a flag",
+    "i set bubbles to true and it still does not leave my sealed component",
+    "own event crosses component border",
+    "my widget shouts in a soundproof room, which switch lets the page hear it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Event: composed property - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Event/composed",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Shadow DOM and events (javascript.info)",
+      "url": "https://javascript.info/shadow-dom-events",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

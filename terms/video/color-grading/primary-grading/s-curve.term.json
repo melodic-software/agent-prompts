@@ -1,0 +1,37 @@
+{
+  "term": "S-curve",
+  "aka": ["S-shaped tone curve"],
+  "meaning": "My picture looks flat; I want darker shadows and brighter highlights with soft ends, by bending the diagonal line of a brightness graph down below and up above.",
+  "definition": "S-shaped tone curve that raises contrast by darkening shadows and brightening highlights, with gentle roll-off.",
+  "phrases": [
+    "flat video needs more punch without harsh blacks and whites",
+    "bend the diagonal line in the editor for more contrast",
+    "why does film fade softly into white instead of cutting off",
+    "washed-out beach clip, want it snappy but the sky must not burn out",
+    "photoshop curves lesson everyone teaches, pull down lower left, push up upper right",
+    "the line looks like a lazy snake and the picture suddenly has punch",
+    "snake-shaped line for stronger picture",
+    "ski slope shape, flat at top and bottom, steep in the middle, for photos"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Use Style modules in Color mode | Premiere",
+      "url": "https://helpx.adobe.com/premiere/desktop/correct-color/adjust-and-grade-color/available-style-modules.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "darktable 5.8 user manual - filmic rgb",
+      "url": "https://docs.darktable.org/usermanual/5.8/en/module-reference/processing-modules/filmic-rgb/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RawPedia - Exposure",
+      "url": "https://rawpedia.pixls.us/exposure/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

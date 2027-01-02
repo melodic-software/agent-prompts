@@ -1,0 +1,43 @@
+{
+  "term": "Term frequency",
+  "aka": ["TF"],
+  "meaning": "How many times a word appears in one particular text, used as a hint of what that text is about.",
+  "definition": "Number of times a term occurs in a document, often normalized by document length.",
+  "phrases": [
+    "Count how often a word appears in one article",
+    "Page repeating a keyword ranks higher, why?",
+    "First half of the classic word weighting formula",
+    "Score documents by how much they mention the query",
+    "occurrences of a word inside a single text",
+    "Word cloud sizes come from which count?",
+    "Is it how often people search a phrase?",
+    "Keyword stuffing fools our simple search scoring"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Automatic subject indexing of text (IEKO)",
+      "url": "https://www.isko.org/cyclo/automatic.htm",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tf-idf",
+      "url": "https://en.wikipedia.org/wiki/Tf-idf",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is information retrieval? | IBM",
+      "url": "https://www.ibm.com/think/topics/information-retrieval",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

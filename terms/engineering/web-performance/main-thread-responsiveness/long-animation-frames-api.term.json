@@ -1,0 +1,31 @@
+{
+  "term": "Long Animation Frames API",
+  "aka": ["LoAF API"],
+  "meaning": "A browser feature that tells your own code whenever a whole screen update took over a twentieth of a second, and names the scripts that held it up.",
+  "definition": "Browser API reporting long animation frames with their timing and contributing scripts.",
+  "phrases": [
+    "get a report from visitors' browsers naming the script behind slow redraws",
+    "log slow screen updates together with the guilty code file",
+    "which browser feature tells me why clicks feel slow for real users",
+    "users complain about laggy scrolling and i need their browser to send me the culprit file",
+    "newer chrome feature that reports slow redraws including style and drawing time, with script names",
+    "my code should print the function name each time a redraw was slow",
+    "observer entries slow redraw script names",
+    "can the browser snitch on whichever script made the picture stutter"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Long Animation Frames API - Chrome for Developers",
+      "url": "https://developer.chrome.com/docs/web-platform/long-animation-frames",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Long animation frame timing - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Performance_API/Long_animation_frame_timing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

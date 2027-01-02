@@ -1,0 +1,38 @@
+{
+  "term": "Non-root container",
+  "aka": ["runAsNonRoot"],
+  "meaning": "The packaged program runs as an ordinary account without administrator powers, so that someone who breaks into it can do less damage.",
+  "definition": "Container whose processes run under a nonzero UID rather than root.",
+  "phrases": [
+    "program in my container runs as administrator, how do I stop that",
+    "platform refuses to start my container because its image will run as root",
+    "security scan complains that our image has no USER line",
+    "whoami in my container prints root and the security team is not happy",
+    "openshift will not let my image run as uid 0",
+    "i put user 1000 in my dockerfile and now it can't write to /app",
+    "container process uid not zero",
+    "give the cleaner a normal key, not the master key to the whole building"
+  ],
+  "examples": [
+    {
+      "work": "OpenShift",
+      "kind": "software",
+      "year": null,
+      "how": "By default, runs containers under an arbitrary ordinary user number."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pod Security Standards",
+      "url": "https://kubernetes.io/docs/concepts/security/pod-security-standards/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Permission modes",
+      "url": "https://code.claude.com/docs/en/permission-modes",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

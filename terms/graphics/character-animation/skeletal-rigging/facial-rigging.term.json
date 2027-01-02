@@ -1,0 +1,33 @@
+{
+  "term": "Facial rigging",
+  "aka": ["Face rigging"],
+  "meaning": "Building the handles and hidden controls with which an animator can make a digital head smile, frown and speak.",
+  "definition": "Rigging of a face with joints, blend shapes and controls for expression and speech.",
+  "phrases": [
+    "I have a 3D head and want sliders to make it smile",
+    "what is the job called that prepares a head for lip sync",
+    "the sliders and handles around a digital human's head in MetaHuman",
+    "i finished sculpting a head and now somebody must be able to make it talk",
+    "woody in toy story had over two hundred controls for his face, who builds those",
+    "a panel next to the head with little joysticks for mouth and lids",
+    "add smile and jaw controls to head",
+    "i build ventriloquist dummies, how do i put the levers into a digital head",
+    "facial rig",
+    "face rig"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CloudRig | Blender Studio",
+      "url": "https://studio.blender.org/tools/addons/cloudrig/introduction",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Technical Animator",
+      "url": "https://en.wikipedia.org/wiki/Technical_Animator",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

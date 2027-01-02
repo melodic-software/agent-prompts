@@ -1,0 +1,31 @@
+{
+  "term": "Platt scaling",
+  "aka": ["Sigmoid calibration"],
+  "meaning": "My classifier gives raw scores, not believable chances. I fit one smooth S-shaped curve on held-out cases to turn each score into a percentage.",
+  "definition": "Probability calibration fitting a logistic function to classifier scores on held-out data.",
+  "phrases": [
+    "turn raw classifier scores into real percentages with an S-curve",
+    "my support vector machine gives scores, but I need chances",
+    "fix overconfident scores when I have only a few spare examples",
+    "scores run from minus three to plus five and my boss wants to see percent",
+    "scikit-learn svc has a probability switch, what does it do behind the scenes",
+    "i draw an s through the dots and read off the chance for each score",
+    "bend raw scores into chances",
+    "is it called plate scaling, the thing that turns classifier points into odds"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Support Vector Machines, scikit-learn",
+      "url": "https://scikit-learn.org/stable/modules/svm.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Platt scaling",
+      "url": "https://en.wikipedia.org/wiki/Platt_scaling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

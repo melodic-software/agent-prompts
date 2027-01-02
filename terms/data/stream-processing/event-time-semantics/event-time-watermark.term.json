@@ -1,0 +1,37 @@
+{
+  "term": "Event-time watermark",
+  "aka": ["Watermark", "Low watermark"],
+  "meaning": "How does the system know that everything up to 12:00 has probably arrived, so it can close that hour and publish the result?",
+  "definition": "Marker of event-time progress asserting that events up to a given timestamp have probably all arrived.",
+  "phrases": [
+    "when is it safe to close the hour if events come out of order",
+    "signal that says no older records are expected from now on",
+    "hourly result never appears because the system still waits for older data",
+    "records come in mixed up and i never know when an hour is finished enough to total",
+    "flink table setting that takes the newest timestamp minus five seconds and calls older hours done",
+    "the hour only gets its number after an event with a later time comes in",
+    "is data up to noon complete",
+    "teacher decides that all homework up to friday has surely been handed in by now"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Apache Beam Programming Guide",
+      "url": "https://beam.apache.org/documentation/programming-guide/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Dataflow Model (VLDB 2015)",
+      "url": "https://www.vldb.org/pvldb/vol8/p1792-Akidau.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Streaming 102: The world beyond batch",
+      "url": "https://www.oreilly.com/radar/the-world-beyond-batch-streaming-102/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

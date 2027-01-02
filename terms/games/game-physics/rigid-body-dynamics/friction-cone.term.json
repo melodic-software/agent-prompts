@@ -1,0 +1,37 @@
+{
+  "term": "Friction cone",
+  "aka": ["Coulomb friction cone"],
+  "meaning": "A funnel-shaped range of directions at a touching point: if the push between two surfaces points inside it they grip, and if it would point outside they slip.",
+  "definition": "Region of contact forces that Coulomb friction allows without slipping, forming a cone about the contact normal.",
+  "phrases": [
+    "How steeply can I push against a surface before my foot slips",
+    "I want to see from the push direction whether a grip holds",
+    "How does a robot hand know whether a cup will slip away",
+    "my robot gripper drops mugs, which angles of finger pressure are safe",
+    "graspit shows little party hats at each fingertip, what are they",
+    "ice cream waffle shape at the foot, arrow in it means it holds",
+    "allowed push directions without slipping",
+    "ladder against a wall, how slanted may it stand before its feet shoot away"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "MuJoCo documentation: Computation",
+      "url": "https://mujoco.readthedocs.io/en/stable/computation/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Modern Robotics: 12.2.1 Friction",
+      "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/12-2-1-friction/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Support polygon",
+      "url": "https://en.wikipedia.org/wiki/Support_polygon",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

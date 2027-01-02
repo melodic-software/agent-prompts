@@ -1,0 +1,31 @@
+{
+  "term": "Dominator tree",
+  "aka": ["Dominance tree"],
+  "meaning": "A chart of which steps in a program can only be reached by first going through which others, with each step hanging below its nearest unavoidable predecessor.",
+  "definition": "Tree of control-flow graph nodes in which each node's parent is its immediate dominator.",
+  "phrases": [
+    "which code must always have run before this line is reached",
+    "chart of unavoidable steps on the way to each block",
+    "find the one object that keeps all this memory alive",
+    "which check is guaranteed to have happened before this line, however i got here",
+    "eclipse memory analyzer shows who holds on to all my ram",
+    "every arrow to box seven goes through box three, so seven hangs under three",
+    "must pass through first, graph",
+    "i plan houses, no way into the bedroom except by the hallway, same with code steps"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "LLVM's Analysis and Transform Passes",
+      "url": "https://llvm.org/docs/Passes.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dominator (graph theory)",
+      "url": "https://en.wikipedia.org/wiki/Dominator_(graph_theory)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

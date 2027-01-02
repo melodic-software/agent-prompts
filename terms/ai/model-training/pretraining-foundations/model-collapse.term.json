@@ -1,0 +1,37 @@
+{
+  "term": "Model collapse",
+  "aka": [],
+  "meaning": "AIs that are trained again and again on text or pictures made by earlier AIs get worse each time, until rare things vanish and the results turn to nonsense.",
+  "definition": "Degradation of generative models across generations trained largely on earlier models' outputs.",
+  "phrases": [
+    "what happens when AI learns from AI-made text over and over",
+    "keep my AI from getting worse as the web fills with AI text",
+    "like a photocopy of a photocopy, but with AI",
+    "our new model learned mostly from chatbot output and has become dull and wrong",
+    "in the film multiplicity the clone of a clone gets dumber, chatbots too?",
+    "each round trained on the last one's writing sounds blander and repeats itself",
+    "training on own output generations degrade",
+    "is there something like inbreeding when computers only learn from each other"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data",
+      "url": "https://arxiv.org/abs/2404.01413",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bias Amplification in Stable Diffusion’s Representation of Stigma Through Skin Tones and Their Homogeneity",
+      "url": "https://techpolicylab.uw.edu/wp-content/uploads/2026/02/2508.17465v1.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Model collapse",
+      "url": "https://en.wikipedia.org/wiki/Model_collapse",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

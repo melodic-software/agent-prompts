@@ -1,0 +1,43 @@
+{
+  "term": "Man-in-the-middle attack",
+  "aka": ["MITM attack", "on-path attack", "adversary-in-the-middle attack"],
+  "meaning": "Someone secretly sits between two sides, reading or changing what they send while each thinks it is direct.",
+  "definition": "Attack in which an adversary secretly relays, and can alter, communication between two parties.",
+  "phrases": [
+    "fake wifi hotspot reads everything I send",
+    "someone between me and the bank changes messages",
+    "can a coffee shop network spy on my logins",
+    "attacker pretends to be each side to the other",
+    "why does the app refuse a proxy's fake certificate",
+    "intercepting traffic and relaying it unnoticed",
+    "payment email account number swapped in transit",
+    "eavesdropper in between two computers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Target groups for your Application Load Balancers",
+      "url": "https://docs.aws.amazon.com/elasticloadbalancing/latest/application/load-balancer-target-groups.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "TLS/SSL certificates — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/networking/ssl_certificates.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Public-key cryptography",
+      "url": "https://en.wikipedia.org/wiki/Public-key_cryptography",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is Account Takeover Fraud and How Can You Prevent It?",
+      "url": "https://www.experian.com/blogs/ask-experian/what-is-account-takeover-fraud-how-to-prevent-it/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Failure model",
+  "aka": ["Fault model"],
+  "meaning": "Before building, you write down in which ways computers may break: stop for good, stop and return, lose messages or even lie. The design only promises to survive those.",
+  "definition": "Stated assumptions about how nodes and network may fail, which an algorithm is designed to tolerate.",
+  "phrases": [
+    "which kinds of breakdowns does this group of servers actually promise to survive",
+    "write down what can go wrong before we choose how servers agree",
+    "paper says machines may stop but never lie; what is that assumption called",
+    "a customer asks what our cluster can withstand, and i have no list to show",
+    "the raft paper says it handles lost messages and reboots, but no liars",
+    "on page one they say how nodes may break, and everything after relies on it",
+    "assumptions about how nodes break",
+    "my insurance lists fire and flood but not war, i need such a list for servers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Consensus in the Presence of Partial Synchrony",
+      "url": "https://groups.csail.mit.edu/tds/papers/Lynch/jacm88.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Systems Fun at HotOS - Marc's Blog",
+      "url": "https://brooker.co.za/blog/2025/06/02/hotos.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

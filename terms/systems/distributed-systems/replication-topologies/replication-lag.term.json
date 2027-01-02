@@ -1,0 +1,31 @@
+{
+  "term": "Replication lag",
+  "aka": ["Replica lag"],
+  "meaning": "A change saved on the main database shows up on its copies only seconds or minutes later, so people who read from a copy see old data.",
+  "definition": "Delay between a write on the leader and its application on a replica.",
+  "phrases": [
+    "I saved my profile but the page still shows the old name",
+    "measure how far our database copy is behind the main one",
+    "report server shows numbers from ten minutes ago during busy hours",
+    "customers call because their order is not listed yet, the reading server is behind",
+    "mysql shows seconds behind master and the number keeps rising",
+    "i delete a row on the main server and still see it on the other for a while",
+    "copy trails main database by seconds",
+    "my neighbors cheer before the goal shows on my tv, but with databases"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "MongoDB manual: Troubleshoot Replica Sets",
+      "url": "https://www.mongodb.com/docs/manual/tutorial/troubleshoot-replica-sets/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Replication (computing)",
+      "url": "https://en.wikipedia.org/wiki/Replication_(computing)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

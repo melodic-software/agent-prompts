@@ -1,0 +1,31 @@
+{
+  "term": "Cubic Hermite spline",
+  "aka": ["Hermite spline"],
+  "meaning": "A smooth path that goes exactly through each given point, where you also set the direction and speed it has at every point.",
+  "definition": "Spline of cubic segments, each defined by its endpoint positions and tangents.",
+  "phrases": [
+    "path goes through my points but I also want to set its direction there",
+    "make a camera pass each point at a speed I choose",
+    "animation curve editor where each key has a slope I can tilt",
+    "my plane must cross each ring facing the way i say, and just as fast",
+    "unreal's curvy path tool where each point has an arrow for direction and pull",
+    "i turn the arrow at a dot and the line leaves the dot that way",
+    "path points with own arrows",
+    "bobsled track builder, i fix the gates and how steeply the run leaves each one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Cubic Hermite spline",
+      "url": "https://en.wikipedia.org/wiki/Cubic_Hermite_spline",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Snapshot Interpolation - Gaffer On Games",
+      "url": "https://gafferongames.com/post/snapshot_interpolation/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

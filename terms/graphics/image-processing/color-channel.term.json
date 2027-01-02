@@ -1,0 +1,55 @@
+{
+  "term": "Color channel",
+  "aka": ["image channel"],
+  "meaning": "One of the separate layers, such as only the red part, that together make up a full-color picture.",
+  "definition": "Single color component of an image, stored as one value per pixel.",
+  "phrases": [
+    "show only the red part of a photo",
+    "split a picture into red, green and blue",
+    "fix a blue tint by changing just one part",
+    "i want to pack roughness and metal into separate parts of one image",
+    "the red green blue tabs next to layers in photoshop",
+    "i open one part of my photo and it shows as a grey picture",
+    "single colour layer of image",
+    "like taking away the blue and green glasses and keeping only red"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DisplacementMapFilter",
+      "url": "https://help.adobe.com/en_US/FlashPlatform/reference/actionscript/3/flash/filters/DisplacementMapFilter.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unity Blog: Realistic smoke lighting with 6-way lighting in VFX Graph",
+      "url": "https://unity.com/blog/engine-platform/realistic-smoke-with-6-way-lighting-in-vfx-graph",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Boris FX Post-Production Blog",
+      "url": "https://borisfx.com/blog/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Use the Color Curves effect in Final Cut Pro for Mac - Apple Support",
+      "url": "https://support.apple.com/guide/final-cut-pro/use-the-color-curves-effect-verf87ca7b62/mac",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ChannelPacking",
+      "url": "https://wiki.polycount.com/wiki/ChannelPacking",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

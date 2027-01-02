@@ -1,0 +1,31 @@
+{
+  "term": "Avatar fallback",
+  "aka": [],
+  "meaning": "People without a profile photo get a colored circle with the first letters of their name in it instead.",
+  "definition": "Substitute avatar content, usually initials or a silhouette, shown when the image is unavailable.",
+  "phrases": [
+    "colored circle with someone's first letters where their photo should be",
+    "what to show when a user has not uploaded a profile picture",
+    "my email shows a round letter next to senders without a photo",
+    "half our members have no picture and the list is full of broken images",
+    "google contacts gives my aunt a purple circle with an m",
+    "instead of a face there's just \"jk\" on a green round thing",
+    "initials instead of profile picture",
+    "like the name sticker on a coat hook when we have no photo of the child"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Avatar, Radix Primitives",
+      "url": "https://www.radix-ui.com/primitives/docs/components/avatar",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Avatar UI Design: Best practices, Design variants & Examples",
+      "url": "https://mobbin.com/glossary/avatar",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "term": "Glicko-2",
+  "aka": [],
+  "meaning": "A formula that gives each player a strength number, notes how certain it is, and also tracks how much the player's results swing over time.",
+  "definition": "Skill rating system by Mark Glickman tracking rating, rating deviation and volatility.",
+  "phrases": [
+    "my rank jumps a lot after a long break, why",
+    "strength number for players that also shows how sure it is",
+    "online chess site shows a question mark behind my number",
+    "ranking for my chess club that trusts people's old results less after a long pause",
+    "lichess number that jumps around wildly at first and calms down after many games",
+    "my profile says 1500 plus or minus 200, and the second part shrinks when i play",
+    "player number with certainty and swings",
+    "as a bookmaker i need how strong, how sure and how moody each player is",
+    "Glicko",
+    "Glicko-2"
+  ],
+  "examples": [
+    {
+      "work": "Guild Wars 2",
+      "kind": "game",
+      "year": 2012,
+      "how": "Rates players for competitive matchmaking."
+    },
+    {
+      "work": "Lichess",
+      "kind": "website",
+      "year": null,
+      "how": "Rates chess players and marks uncertain ratings with a question mark."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Glicko rating system",
+      "url": "https://en.wikipedia.org/wiki/Glicko_rating_system",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glicko ratings",
+      "url": "https://www.glicko.net/glicko.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

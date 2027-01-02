@@ -1,0 +1,31 @@
+{
+  "term": "CSS custom state",
+  "aka": ["Custom state", ":state()", "Custom state pseudo-class"],
+  "meaning": "A homemade web page element announces its own condition, such as loading or collapsed, so that outside style rules can react to it as they do to hover.",
+  "definition": "Custom element state set through ElementInternals and matched by the :state() pseudo-class.",
+  "phrases": [
+    "style my own web component while it is loading",
+    "homemade element needs its own version of :checked",
+    "show a component's inner condition to styles without a class",
+    "how can page authors color my widget when it is collapsed, without me adding classes",
+    "the built-in details box can be styled when it's open, want that for my tag",
+    "my tag knows it's busy but the stylesheet outside can't see it",
+    "own :something for homemade tag",
+    "my homemade lamp tag should tell the stylesheet i'm on or i'm off"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "HTML Standard: Custom elements",
+      "url": "https://html.spec.whatwg.org/multipage/custom-elements.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": ":state()",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/:state",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

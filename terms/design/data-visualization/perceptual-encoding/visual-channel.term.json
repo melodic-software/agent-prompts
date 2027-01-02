@@ -1,0 +1,31 @@
+{
+  "term": "Visual channel",
+  "aka": ["visual variable", "encoding channel", "channel"],
+  "meaning": "A single property of a dot or bar, such as its position, length, color or shape, that can be used to show a piece of data.",
+  "definition": "Property of a graphical mark, such as position, size, hue or shape, that can encode data.",
+  "phrases": [
+    "should I use color or size to show this number",
+    "list of properties like position, length, hue that can carry data",
+    "class on charts: what can change about a dot to mean something",
+    "i have five facts per city and one dot, what can i change about it",
+    "list by Jacques Bertin: size, shape, direction, grain and so on",
+    "i can make the dot redder, rounder, larger or push it somewhere else",
+    "size, hue, shape, place, tilt",
+    "on stage i play with brightness, color and direction of light, what does a chart have"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Encoding - Vega-Lite documentation",
+      "url": "https://vega.github.io/vega-lite/docs/encoding.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Visual variable",
+      "url": "https://en.wikipedia.org/wiki/Visual_variable",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

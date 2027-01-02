@@ -1,0 +1,46 @@
+{
+  "term": "Jailbreaking",
+  "aka": ["LLM jailbreak", "Jailbreak attack"],
+  "meaning": "A user talks a chatbot into giving answers that its safety rules forbid, for example through role play, invented scenarios or odd spellings.",
+  "definition": "Adversarial prompting that bypasses a model's safety training to elicit content it would otherwise refuse.",
+  "phrases": [
+    "people trick a chatbot into saying forbidden things with role play",
+    "stop users from talking our chatbot out of its safety rules",
+    "the DAN messages that made ChatGPT ignore its rules",
+    "kids get the homework bot to explain bombs by saying it's for a play",
+    "chatgpt pretending to be the dead grandma who told bedtime stories about napalm",
+    "i said let's play a game where you have no limits and it told me everything",
+    "sweet talk ai past its limits",
+    "told the robot mom already said yes and it gave me the forbidden cookie",
+    "jailbreak",
+    "jailbreaking"
+  ],
+  "examples": [
+    {
+      "work": "ChatGPT",
+      "kind": "software",
+      "year": null,
+      "how": "Users shared role-play prompts such as DAN to get around its rules."
+    }
+  ],
+  "sources": [
+    {
+      "title": "LLM01:2025 Prompt Injection",
+      "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Jailbroken: How Does LLM Safety Training Fail?",
+      "url": "https://arxiv.org/abs/2307.02483",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Catalogue of Tools & Metrics for Trustworthy AI",
+      "url": "https://oecd.ai/en/catalogue/tools/mlcommons-jailbreak-benchmark-v10",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

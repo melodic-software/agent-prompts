@@ -1,0 +1,31 @@
+{
+  "term": "HPACK",
+  "aka": ["HTTP/2 header compression"],
+  "meaning": "Browsers send nearly the same descriptive lines with every request; here both sides remember lines already sent and replace them with short numbers.",
+  "definition": "HTTP/2 header compression format using static and dynamic tables and Huffman coding.",
+  "phrases": [
+    "every request repeats the same long cookie and browser description",
+    "shrink the repeated lines sent with each web request",
+    "table of 61 predefined web request lines replaced by numbers",
+    "our cookies are bigger than the answers and go out again with every call",
+    "what http/2 invented after the crime attack broke spdy's squeezing of request lines",
+    "capture shows method get as just a single byte",
+    "http/2 shrinks repeated header lines",
+    "regulars at the snack bar just say number four instead of the full order"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 7541: HPACK: Header Compression for HTTP/2",
+      "url": "https://www.rfc-editor.org/rfc/rfc7541.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "High Performance Browser Networking: HTTP/2",
+      "url": "https://hpbn.co/http2/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

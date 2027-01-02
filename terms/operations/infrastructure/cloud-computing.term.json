@@ -1,0 +1,49 @@
+{
+  "term": "Cloud computing",
+  "aka": ["cloud"],
+  "meaning": "Renting computers and storage over the internet when you need them, instead of buying and running your own.",
+  "definition": "On-demand network access to shared, rapidly scalable computing resources, usually billed by use.",
+  "phrases": [
+    "rent servers by the hour instead of buying them",
+    "run my website on computers owned by Amazon or Google",
+    "pay only for the computing power that I use",
+    "our office server keeps dying and we can't afford new hardware",
+    "netflix running on amazon's machines instead of its own",
+    "i click a button online and a new computer appears to use",
+    "rented servers over internet pay as you go",
+    "my files and programs live on someone else's computer somewhere"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Microsoft uses a scream test to silence its unused servers",
+      "url": "https://www.microsoft.com/insidetrack/blog/microsoft-uses-a-scream-test-to-silence-its-unused-servers/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AWS Glossary - AWS Glossary",
+      "url": "https://docs.aws.amazon.com/glossary/latest/reference/glos-chap.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deterministic and Synchronous Computation Between Client and Server in Mobile Games",
+      "url": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/783d7d7c-8168-451b-a7e9-8de5a67db5a4/content",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CNCF Glossary: Serverless",
+      "url": "https://glossary.cncf.io/serverless/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

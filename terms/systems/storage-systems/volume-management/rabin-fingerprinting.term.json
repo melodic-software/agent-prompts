@@ -1,0 +1,37 @@
+{
+  "term": "Rabin fingerprinting",
+  "aka": [],
+  "meaning": "A calculation with random polynomials that turns a stretch of bytes into a short number, quickly updated as a window slides along, often to find cut points in files.",
+  "definition": "Rolling hash that treats bytes as a polynomial modulo an irreducible one, often for content-defined chunking.",
+  "phrases": [
+    "hash that updates cheaply when I slide one byte further",
+    "find the same cut points in a file after text was inserted",
+    "backup paper cuts files where the low bits of a polynomial hash match",
+    "chunk borders shift whenever I insert a line, they should depend on the content itself",
+    "the math restic uses to decide where to split files for its backups",
+    "small window slides over the bytes and a number gets refreshed at each step",
+    "sliding window polynomial checksum",
+    "something that sounds like rabbit and cuts files into pieces so copies are found"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Foundation: Introducing Content Defined Chunking",
+      "url": "https://restic.net/blog/2015-09-12/restic-foundation1-cdc/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rabin fingerprint",
+      "url": "https://en.wikipedia.org/wiki/Rabin_fingerprint",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

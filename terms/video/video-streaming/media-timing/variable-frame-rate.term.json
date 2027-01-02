@@ -1,0 +1,31 @@
+{
+  "term": "Variable frame rate",
+  "aka": ["VFR"],
+  "meaning": "A recording in which the number of pictures per second changes along the way, as in many phone and screen recordings, so sound may drift away in editing.",
+  "definition": "Video timing with varying intervals between frames, each frame carrying its own timestamp.",
+  "phrases": [
+    "sound drifts away from the picture when I edit my phone clip",
+    "screen recording that saves fewer pictures while nothing moves",
+    "phone videos that make trouble in an editing program",
+    "make a clip with uneven pictures per second steady before i edit it",
+    "iphone screen recordings that premiere can't keep in step",
+    "file info says minimum 12, maximum 60 pictures a second",
+    "uneven pictures per second, phone clip",
+    "the drummer speeds up and slows down, so the singer ends up out of time"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Variable frame rate",
+      "url": "https://en.wikipedia.org/wiki/Variable_frame_rate",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

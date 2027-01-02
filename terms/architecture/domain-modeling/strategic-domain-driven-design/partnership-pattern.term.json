@@ -1,0 +1,37 @@
+{
+  "term": "Partnership pattern",
+  "aka": ["Partnership"],
+  "meaning": "Two teams whose software parts can only succeed or fail together plan jointly and coordinate every change to how their parts connect, with neither team in charge.",
+  "definition": "Context mapping pattern in which mutually dependent teams coordinate planning and integration.",
+  "phrases": [
+    "our two teams always break each other's releases, neither is the boss",
+    "have two teams plan their connected features and releases together as equals",
+    "checkout team and payment team must ship together or both fail",
+    "if their half is late ours is worthless, and it is the same the other way round",
+    "two teams at my old job shared one weekly planning because one launch needed both",
+    "we sit with the other team and change both sides of the connection on the same day",
+    "mutual dependency, joint planning, equal teams",
+    "three-legged race, our legs are tied, so we must step at the same time"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Domain-driven design",
+      "url": "https://en.wikipedia.org/wiki/Domain-driven_design",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Domain-Driven Design Reference",
+      "url": "https://www.domainlanguage.com/wp-content/uploads/2016/05/DDD_Reference_2015-03.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Context Mapping (DDD Crew)",
+      "url": "https://github.com/ddd-crew/context-mapping",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

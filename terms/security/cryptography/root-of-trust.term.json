@@ -1,0 +1,31 @@
+{
+  "term": "Root of trust",
+  "aka": [],
+  "meaning": "The one thing you have to take on faith, from which all other checks of trustworthiness start.",
+  "definition": "Inherently trusted hardware, firmware or software component that anchors a system's chain of trust.",
+  "phrases": [
+    "What does every signature check ultimately rely on?",
+    "the first thing a device trusts when it boots",
+    "chip that holds secrets everything else depends on",
+    "starting point of a chain of verification",
+    "who verifies the verifier",
+    "built-in key that cannot be replaced by attackers",
+    "foundation the security of the whole system rests on",
+    "first key a client gets out of band"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Hardware Roots of Trust, NIST",
+      "url": "https://csrc.nist.gov/projects/hardware-roots-of-trust",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Confidential Computing Consortium",
+      "url": "https://confidentialcomputing.io/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

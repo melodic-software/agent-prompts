@@ -1,0 +1,31 @@
+{
+  "term": "Monte Carlo integration",
+  "aka": [],
+  "meaning": "Working out a total that is too complicated to solve exactly by testing it at many random spots and averaging the answers; more tests make it more accurate.",
+  "definition": "Numerical integration that averages random samples of a function, weighted by their probability density.",
+  "phrases": [
+    "estimate an area by throwing random darts and counting hits",
+    "add up light from every direction when no exact formula exists",
+    "why does averaging random guesses give the right answer in renderers",
+    "this sum has no neat solution, can i just try random values and average",
+    "school exercise dropping rice on a circle inside a square to get pi",
+    "the more random points i take, the closer my answer creeps to the right one",
+    "random spots average area estimate",
+    "pollsters ask a few random people and guess the country, can i do that with curves"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Monte Carlo Integration - Physically Based Rendering, 4th edition",
+      "url": "https://www.pbr-book.org/4ed/Monte_Carlo_Integration",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Monte Carlo integration",
+      "url": "https://en.wikipedia.org/wiki/Monte_Carlo_integration",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

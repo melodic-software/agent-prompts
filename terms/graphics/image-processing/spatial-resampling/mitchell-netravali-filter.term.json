@@ -1,0 +1,31 @@
+{
+  "term": "Mitchell-Netravali filter",
+  "aka": ["Mitchell filter"],
+  "meaning": "A way to resize pictures that was tuned by asking people, as a compromise between blurry, blocky and rippled results.",
+  "definition": "BC-spline filter with B and C both one third, balancing blur, ringing and blockiness.",
+  "phrases": [
+    "balanced resizing that is neither too soft nor too sharp",
+    "enlarge a photo without jagged steps or ghost lines at edges",
+    "resize setting with two numbers, B and C, both one third",
+    "scaling frames up, one setting rings and the other is mush, want the middle",
+    "imagemagick enlarges with this one by default, named after two men",
+    "edges look okay, not jagged, not milky, no ghost line",
+    "cubic b c one third",
+    "they asked people which picture looks best and built the scaling recipe from the votes"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Mitchell–Netravali filters",
+      "url": "https://en.wikipedia.org/wiki/Mitchell%E2%80%93Netravali_filters",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ImageMagick Examples - Resampling Filters",
+      "url": "https://usage.imagemagick.org/filter/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

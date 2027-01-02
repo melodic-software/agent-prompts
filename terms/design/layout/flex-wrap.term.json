@@ -1,0 +1,43 @@
+{
+  "term": "Flex-wrap",
+  "aka": [],
+  "meaning": "When items no longer fit side by side, the extra ones drop onto a new line instead of squashing or spilling out.",
+  "definition": "CSS property letting flex items move onto further lines when one line cannot hold them.",
+  "phrases": [
+    "move extra buttons to the next line when crowded",
+    "row of tags overflows off the screen",
+    "items squish instead of dropping down",
+    "chips should flow onto a second row",
+    "cards break into more rows on small windows",
+    "css property so a row can become several rows",
+    "things in my toolbar get crushed together",
+    "let boxes fall underneath when there is no room"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Flex wrap | GC Design System",
+      "url": "https://design-system.canada.ca/en/css-shortcuts/flex-wrap/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "CSS Flexible Box Layout Module Level 1",
+      "url": "https://drafts.csswg.org/css-flexbox/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Flexbox",
+      "url": "https://en.wikipedia.org/wiki/Flexbox",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Mastering wrapping of flex items - CSS | MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout/Mastering_Wrapping_of_Flex_Items",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

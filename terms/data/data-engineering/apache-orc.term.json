@@ -1,0 +1,37 @@
+{
+  "term": "Apache ORC",
+  "aka": ["Optimized Row Columnar", "ORC"],
+  "meaning": "A file type for huge tables that stores values column by column with small indexes, common in older Hadoop setups.",
+  "definition": "Columnar file format from the Hive ecosystem, with stripes, built-in indexes and compression.",
+  "phrases": [
+    "Compressed column-wise file type from the Hadoop world",
+    "Our old Hive tables use which file format?",
+    "Skip irrelevant chunks when reading large warehouse files",
+    "Data files with stripes and built-in indexes",
+    "convert text tables in Hive to something faster",
+    "Big data file that is not Parquet but similar",
+    "Is it the fantasy monster file type in my data folder?",
+    "Shrink storage for huge log tables queried with SQL"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Apache Iceberg: Table Spec",
+      "url": "https://iceberg.apache.org/spec/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "User behavior patterns",
+      "url": "https://docs.aws.amazon.com/wellarchitected/latest/saas-lens/user-behavior-patterns.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Lakehouse: A New Generation of Open Platforms",
+      "url": "https://www.cidrdb.org/cidr2021/papers/cidr2021_paper17.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

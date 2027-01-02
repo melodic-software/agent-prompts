@@ -1,0 +1,49 @@
+{
+  "term": "Outlier",
+  "aka": [],
+  "meaning": "One value that sits far away from all the rest.",
+  "definition": "Observation lying far from the other values or the overall pattern of a dataset.",
+  "phrases": [
+    "one dot way off from all the others",
+    "a weird huge value is ruining my average",
+    "data point that doesn't fit the pattern",
+    "should I delete the strange measurement",
+    "lonely point far above the cluster on a graph",
+    "one customer spends a thousand times more",
+    "spot the odd one in my numbers",
+    "that freak result in the experiment"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Eyes Have It (Shneiderman, 1996)",
+      "url": "https://www.cs.umd.edu/~ben/papers/Shneiderman1996eyes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "From Passive Viewer to Active Fan",
+      "url": "https://eprints.whiterose.ac.uk/211999/1/IMX_Weavr_Overlay.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Anomaly detection",
+      "url": "https://en.wikipedia.org/wiki/Anomaly_detection",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is Linear Regression? | IBM",
+      "url": "https://www.ibm.com/think/topics/linear-regression",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "What to consider when creating tables | Datawrapper Blog",
+      "url": "https://www.datawrapper.de/blog/guide-what-to-consider-when-creating-tables",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

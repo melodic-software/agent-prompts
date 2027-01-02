@@ -1,0 +1,31 @@
+{
+  "term": "High dimensionality",
+  "aka": ["high-dimensionality data"],
+  "meaning": "Every recorded event carries a great many different details, perhaps hundreds of fields, so that I can slice the data by any combination later.",
+  "definition": "Property of telemetry events carrying very many fields, allowing analysis across any combination.",
+  "phrases": [
+    "store hundreds of details with each request so I can filter later",
+    "failures only hit one phone model, app version and language together",
+    "we log only time and status, and can never answer new questions",
+    "i never know beforehand which detail i'll need, so i want to attach everything",
+    "honeycomb people say put hundreds of columns on every event and slice it any way",
+    "my table of requests has endless columns: version, region, device, plan and so on",
+    "many attributes per event, any combination",
+    "a wine list with grape, slope, year, barrel and soil, so i can search any mix"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "High cardinality, Honeycomb documentation",
+      "url": "https://docs.honeycomb.io/get-started/basics/observability/concepts/high-cardinality/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Observability is a Many-Splendored Definition, charity.wtf",
+      "url": "https://charity.wtf/2020/03/03/observability-is-a-many-splendored-thing/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

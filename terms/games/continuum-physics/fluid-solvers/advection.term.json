@@ -1,0 +1,37 @@
+{
+  "term": "Advection",
+  "aka": [],
+  "meaning": "Smoke, dye or heat is carried along by the moving air or water it is in, like ink drifting down a stream.",
+  "definition": "Transport of a quantity, such as heat, smoke or velocity, by a fluid's bulk motion.",
+  "phrases": [
+    "ink drifts along with the stream and gets pulled into swirls",
+    "make smoke be carried along by the wind",
+    "which step moves the color along in a fluid demo",
+    "the dye in my fluid program stays where i put it although the water moves",
+    "windy map shows desert dust travelling to europe with the wind",
+    "i pour milk in coffee, stir, and the white goes round with the swirl",
+    "flow carries color heat along",
+    "leaves on a creek go where the creek goes, is there a science word for that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Improving the Realism of Real-Time Simulation of Fluids in Computer Games",
+      "url": "https://projekter.aau.dk/projekter/files/76946426/Thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Advection",
+      "url": "https://en.wikipedia.org/wiki/Advection",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems, Chapter 38: Fast Fluid Dynamics Simulation on the GPU",
+      "url": "https://developer.nvidia.com/gpugems/gpugems/part-vi-beyond-triangles/chapter-38-fast-fluid-dynamics-simulation-gpu",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

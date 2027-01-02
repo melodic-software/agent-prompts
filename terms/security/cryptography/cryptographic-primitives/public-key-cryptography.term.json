@@ -1,0 +1,49 @@
+{
+  "term": "Public-key cryptography",
+  "aka": ["Asymmetric cryptography", "PKC"],
+  "meaning": "Anyone can lock a message for you with a lock you hand out openly, but only you hold the different key that opens it.",
+  "definition": "Cryptography using key pairs: a shareable public key and a private key kept secret.",
+  "phrases": [
+    "send secrets to a stranger without first agreeing on a shared password",
+    "one key I can publish and another I must keep hidden",
+    "why does GitHub want only one half of my SSH key",
+    "a hundred customers want to send me locked files, i can't share a password with each",
+    "pgp email, where people put their key on their website for everyone",
+    "the program made me two files, one ending in .pub and one it says never share",
+    "key pair one open one hidden",
+    "open padlocks for everybody to take, but only i have the thing that opens them"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Architecture strategies for encryption - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/security/encryption",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "NIST SP 800-63B",
+      "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Exporting packs, patches, and mods — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/export/exporting_pcks.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design Patterns for Blockchain-based Self-Sovereign Identity",
+      "url": "https://arxiv.org/pdf/2005.12112",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Public-key cryptography",
+      "url": "https://en.wikipedia.org/wiki/Public-key_cryptography",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

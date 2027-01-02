@@ -1,0 +1,31 @@
+{
+  "term": "Test case reduction",
+  "aka": ["test case minimization"],
+  "meaning": "Cutting a huge input that makes a program fail down to the few lines that still make it fail.",
+  "definition": "Shrinking a failure-inducing input while it still triggers the same failure, manually or automatically.",
+  "phrases": [
+    "a 5,000-line file breaks the compiler, which part matters",
+    "tool that shrinks a failing input automatically while it still fails",
+    "random testing found a failure, but the input is far too long to read",
+    "compiler people want ten lines, i have a generated monster that breaks it",
+    "c-reduce chewing on my c file until twenty lines are left",
+    "i delete a line, run it, still fails, delete another",
+    "smaller input, same failure",
+    "sculptor: chip off everything that isn't the fault from a huge failing file"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Integrating a Python project | OSS-Fuzz",
+      "url": "https://google.github.io/oss-fuzz//getting-started/new-project-guide/python-lang/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Test case reduction",
+      "url": "https://en.wikipedia.org/wiki/Test_case_reduction",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

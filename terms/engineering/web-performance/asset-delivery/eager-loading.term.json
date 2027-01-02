@@ -1,0 +1,31 @@
+{
+  "term": "Eager loading",
+  "aka": ["loading=eager"],
+  "meaning": "Pictures or other parts are fetched right away when the page opens, whether or not the visitor has scrolled to them yet.",
+  "definition": "Loading a resource immediately instead of when needed; the default for HTML images and iframes.",
+  "phrases": [
+    "Main photo at the top starts downloading too late",
+    "Fetch this picture immediately, not only when someone scrolls near",
+    "Page downloads all fifty gallery photos before I scroll",
+    "printing my page leaves empty spots for pictures i never scrolled to",
+    "wordpress makes my pictures wait for scrolling, how do i exempt the first one",
+    "even the photos way down are already there before i get to them",
+    "load all pictures immediately on open",
+    "bring all the photo dishes at once, don't wait until someone looks hungry"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "HTML Standard: Media elements",
+      "url": "https://html.spec.whatwg.org/multipage/media.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Lazy loading",
+      "url": "https://en.wikipedia.org/wiki/Lazy_loading",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

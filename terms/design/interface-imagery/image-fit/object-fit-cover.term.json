@@ -1,0 +1,37 @@
+{
+  "term": "object-fit: cover",
+  "aka": ["cover", "aspect fill"],
+  "meaning": "A picture fills its box completely without being stretched, and whatever sticks out at the edges is cut off.",
+  "definition": "CSS value that scales replaced content to fill its box, preserving aspect ratio and clipping overflow.",
+  "phrases": [
+    "photo should fill the whole box without looking stretched",
+    "picture fills the card but its sides are cut away",
+    "square thumbnails made from wide photos on a profile page",
+    "uploaded photos leave ugly white stripes in my tiles and i want none",
+    "my phone wallpaper fills the screen but the friends at the sides are missing",
+    "no gaps around the photo, but grandma's elbow at the edge is gone",
+    "fill frame, trim leftovers, no distortion",
+    "paper the whole wall and snip off what hangs over"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Images Module Level 4 (W3C)",
+      "url": "https://www.w3.org/TR/css-images-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "object-fit (MDN Web Docs)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/object-fit",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

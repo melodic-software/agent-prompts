@@ -1,0 +1,38 @@
+{
+  "term": "SSAO",
+  "aka": ["Screen-space ambient occlusion"],
+  "meaning": "Games cheaply darken corners and gaps between things by looking only at what is already visible in the finished view, sometimes leaving dark halos around objects.",
+  "definition": "Screen-space method estimating ambient occlusion from the depth buffer.",
+  "phrases": [
+    "graphics option that adds soft dark corners in games",
+    "dark halo around my character against the wall",
+    "cheap way to make objects look like they touch the floor",
+    "furniture looks like it floats in my game, need cheap dark edges where things touch",
+    "corner darkening trick first seen in crysis in 2007",
+    "when i switch it on, smudges appear where walls meet and around people",
+    "cheap corner shading depth picture",
+    "somebody went over all the corners of the game with a soft pencil"
+  ],
+  "examples": [
+    {
+      "work": "Crysis",
+      "kind": "game",
+      "year": 2007,
+      "how": "Crytek's jungle shooter made the technique famous."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Environment and post-processing — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/environment_and_post_processing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Screen space ambient occlusion",
+      "url": "https://en.wikipedia.org/wiki/Screen_space_ambient_occlusion",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

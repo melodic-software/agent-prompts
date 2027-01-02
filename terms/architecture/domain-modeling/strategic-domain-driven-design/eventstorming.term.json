@@ -1,0 +1,31 @@
+{
+  "term": "EventStorming",
+  "aka": [],
+  "meaning": "A workshop where business people and programmers cover a long paper wall with colored sticky notes of what happens in the business, ordered in time, to understand it together.",
+  "definition": "Workshop-based modeling method in which participants explore a domain by placing domain events on a timeline.",
+  "phrases": [
+    "workshop with orange sticky notes along a long paper wall",
+    "get experts and programmers to understand a business process together",
+    "nobody in the company knows the whole process from start to end",
+    "experts and programmers talk past each other, i want them all standing at one wall",
+    "alberto brandolini's method with markers, a paper roll and no chairs",
+    "we stand at the wall, write what happened on notes, and push them into order",
+    "sticky note workshop for business processes",
+    "arts and crafts for grown-ups, with notes along the wall about how the shop works"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Event storming",
+      "url": "https://en.wikipedia.org/wiki/Event_storming",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "EventStorming",
+      "url": "https://www.eventstorming.com/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

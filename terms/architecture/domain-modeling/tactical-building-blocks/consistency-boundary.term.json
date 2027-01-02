@@ -1,0 +1,31 @@
+{
+  "term": "Consistency boundary",
+  "aka": ["Transactional consistency boundary"],
+  "meaning": "The line around all data that must be correct together at every moment: inside, everything is saved at once or not at all; outside, things may catch up later.",
+  "definition": "Scope within which domain invariants hold after every transaction; beyond it, eventual consistency suffices.",
+  "phrases": [
+    "Which data must be saved together, and what can wait?",
+    "Two users edit different parts of an order, and its limit is broken",
+    "How much should one transaction cover in our warehouse software?",
+    "locking the entire warehouse for one order makes everyone wait, how small can i go",
+    "vaughn vernon's advice to keep the groups small and let the rest follow later",
+    "i draw a circle around what gets saved in one go, the rest comes afterwards",
+    "atomic inside, eventually correct outside",
+    "the money in the till must add up at once, the bank may hear of it tomorrow"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Event Sourcing pattern",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/event-sourcing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Effective Aggregate Design, Part I (Vaughn Vernon)",
+      "url": "https://www.dddcommunity.org/wp-content/uploads/files/pdf_articles/Vernon_2011_1.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

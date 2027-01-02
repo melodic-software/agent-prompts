@@ -1,0 +1,43 @@
+{
+  "term": "Encryption",
+  "aka": [],
+  "meaning": "Scrambling information so that anyone who gets hold of it sees only nonsense, unless they have the right secret.",
+  "definition": "Transformation of plaintext into ciphertext with a cipher, readable only with the right key.",
+  "phrases": [
+    "make my files unreadable if someone steals my laptop",
+    "how do messages stay secret while they travel over the internet",
+    "turn text into gibberish that only my friend can turn back",
+    "if i lose my usb stick nobody should read the tax papers",
+    "whatsapp saying only you and the other person can read chats",
+    "my drive asks for a password, otherwise files look like garbage",
+    "lock data so others can't read",
+    "like putting my diary in a language only my key speaks"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 9317: Operational Considerations for Streaming Media",
+      "url": "https://www.rfc-editor.org/rfc/rfc9317.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PCI SSC Glossary",
+      "url": "https://www.pcisecuritystandards.org/glossary/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AV1 Codec ISO Media File Format Binding",
+      "url": "https://aomediacodec.github.io/av1-isobmff/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Seny thesis",
+      "url": "https://www.cs.umd.edu/~jkatz/THESES/seny-thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

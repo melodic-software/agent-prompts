@@ -1,0 +1,50 @@
+{
+  "term": "Audio bit depth",
+  "aka": ["bit depth"],
+  "meaning": "How finely the loudness of each tiny slice of digital sound is stored: with too few steps, quiet passages turn hissy and gritty, as in old video games.",
+  "definition": "Number of bits per sample, setting the number of quantization levels and the noise floor.",
+  "phrases": [
+    "16 or 24, which should I choose when exporting my song",
+    "quiet fade-outs sound grainy and hissy in my file",
+    "why do old game consoles and samplers sound so crunchy",
+    "how many loudness steps do i need so my soft piano has no grit",
+    "crunchy drums from the e-mu sp-1200, what makes them so rough",
+    "the fade gets coarser and coarser, like stairs, until it's only fizz",
+    "loudness steps 8 16 24",
+    "a ruler with millimeters or only centimeters, but for how loud"
+  ],
+  "examples": [
+    {
+      "work": "Audacity",
+      "kind": "software",
+      "year": null,
+      "how": "Lets you choose the sample format of tracks and exports."
+    },
+    {
+      "work": "E-mu SP-1200",
+      "kind": "device",
+      "year": null,
+      "how": "Twelve-bit drum sampler prized for its gritty sound."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RFC 9639: Free Lossless Audio Codec (FLAC)",
+      "url": "https://www.rfc-editor.org/rfc/rfc9639.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Audio bit depth",
+      "url": "https://en.wikipedia.org/wiki/Audio_bit_depth",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

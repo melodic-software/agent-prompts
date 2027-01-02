@@ -1,0 +1,43 @@
+{
+  "term": "Vector (math)",
+  "aka": ["vector"],
+  "meaning": "An arrow written as numbers that says which way and how far or how fast something moves.",
+  "definition": "Quantity with magnitude and direction, represented by an ordered set of components.",
+  "phrases": [
+    "arrow that stores direction and speed as numbers",
+    "how do I describe which way and how fast something moves",
+    "numbers for x and y that say where to push",
+    "i want the ball to fly off at an angle with some speed",
+    "despicable me villain who says he has direction and magnitude",
+    "there are little arrows with x y z values next to the object",
+    "arrow numbers direction and strength",
+    "sailor describing wind as which way and how hard, written down"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Aircraft Translations | Glenn Research Center | NASA",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-translations/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mechanics 2: Linear and Rotational Dynamics - 3D Math Primer for Graphics and Game Development",
+      "url": "https://gamemath.com/book/dynamics.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Vector Definition | GIS Dictionary",
+      "url": "https://support.esri.com/en-us/gis-dictionary/vector",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ray Tracing in One Weekend",
+      "url": "https://raytracing.github.io/books/RayTracingInOneWeekend.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

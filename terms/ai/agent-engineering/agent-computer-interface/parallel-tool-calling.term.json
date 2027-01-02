@@ -1,0 +1,30 @@
+{
+  "term": "Parallel tool calling",
+  "aka": ["Parallel tool use", "Parallel function calling"],
+  "meaning": "The assistant asks for several lookups or actions in one go instead of waiting for each to finish before it starts the next.",
+  "definition": "Tool use in which a model issues several independent tool calls in one response.",
+  "phrases": [
+    "AI opens ten files one after another and takes forever",
+    "let the assistant look up several things at once in one step",
+    "asked about weather in three cities and it checked all together",
+    "it checks stock, price and delivery one by one, why not all together",
+    "i see four searches start at the same moment",
+    "ai runs several lookups together",
+    "waiter takes the table's order in one trip, my ai runs for each drink"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Parallel tool use (Claude documentation)",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/parallel-tool-use",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Function calling (OpenAI documentation)",
+      "url": "https://platform.openai.com/docs/guides/function-calling",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

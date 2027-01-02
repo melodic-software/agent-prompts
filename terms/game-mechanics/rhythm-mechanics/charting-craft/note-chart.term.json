@@ -1,0 +1,57 @@
+{
+  "term": "Note chart",
+  "aka": ["chart", "beatmap"],
+  "meaning": "The plan of a playable song in a music game: every button, arrow or block you must hit, and exactly when it comes.",
+  "definition": "Set of notes for one song at one difficulty, specifying each input's lane and timing.",
+  "phrases": [
+    "the sequence of arrows made for a song in a dance game",
+    "who decides which notes I press in a music game song",
+    "fan-made osu! level file for a song",
+    "my favorite band is there but nobody has put in the button presses for it yet",
+    "the files people make for clone hero with all the frets for a track",
+    "every press of the song written down in order with its exact moment",
+    "song button layout with timing",
+    "is there sheet music for arrows instead of piano keys"
+  ],
+  "examples": [
+    {
+      "work": "Beat Saber",
+      "kind": "game",
+      "year": 2018,
+      "how": "Blocks for each song are laid out in a beatmap."
+    },
+    {
+      "work": "osu!",
+      "kind": "game",
+      "year": 2007,
+      "how": "Players create and share beatmaps for songs."
+    },
+    {
+      "work": "Dance Dance Revolution",
+      "kind": "game",
+      "year": 1998,
+      "how": "Each song has step charts of different difficulty."
+    }
+  ],
+  "sources": [
+    {
+      "title": "osu!mania ranking criteria",
+      "url": "https://osu.ppy.sh/wiki/en/Ranking_criteria/osu!mania",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "2025 Fall G8 Conference Paper",
+      "url": "https://creol.ucf.edu/wp-content/uploads/sites/2/2025/12/2025_Fall_G8_Conference_Paper.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tips for Intermediate Level Players | beatmania IIDX guide [iidx.org]",
+      "url": "https://iidx.org/intermediate/tips",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

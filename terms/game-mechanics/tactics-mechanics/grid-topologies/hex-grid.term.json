@@ -1,0 +1,56 @@
+{
+  "term": "Hex grid",
+  "aka": ["hexagonal grid", "hex map"],
+  "meaning": "A board of six-sided cells like a honeycomb, where each step to any of the six neighbors covers the same distance.",
+  "definition": "Grid of hexagonal cells, each with up to six equidistant neighbors.",
+  "phrases": [
+    "diagonal steps on my square board cover more distance than straight ones",
+    "honeycomb board where every neighbor is equally far away",
+    "board with six directions to move, as in Catan",
+    "i want a board where all fields touching mine share a full side, no corner contacts",
+    "civilization gave up squares for this kind of board in the fifth game",
+    "the playing field looks like bathroom mosaic with six corners on each piece",
+    "honeycomb playing field six neighbors",
+    "can i lay out a board game like the combs in my beehive"
+  ],
+  "examples": [
+    {
+      "work": "Civilization VI",
+      "kind": "game",
+      "year": 2016,
+      "how": "Cities, units and districts occupy six-sided cells."
+    },
+    {
+      "work": "Civilization V",
+      "kind": "game",
+      "year": 2010,
+      "how": "Units move across a world of six-sided cells."
+    },
+    {
+      "work": "The Battle for Wesnoth",
+      "kind": "game",
+      "year": 2003,
+      "how": "Armies move and fight on six-sided cells."
+    },
+    {
+      "work": "Catan",
+      "kind": "game",
+      "year": 1995,
+      "how": "The island is built from six-sided land pieces."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hex map",
+      "url": "https://en.wikipedia.org/wiki/Hex_map",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hexagonal Grids, Red Blob Games",
+      "url": "https://www.redblobgames.com/grids/hexagons/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

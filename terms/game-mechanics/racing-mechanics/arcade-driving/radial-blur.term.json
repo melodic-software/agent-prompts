@@ -1,0 +1,31 @@
+{
+  "term": "Radial blur",
+  "aka": [],
+  "meaning": "The picture streaks outward from one point, like rushing through a tunnel: sharp in the middle, more and more smeared toward the edges.",
+  "definition": "Blur that smears pixels along lines through a center, increasing with distance from it.",
+  "phrases": [
+    "screen edges streak outward when the car uses boost",
+    "make a zoom rush effect from the center of the picture",
+    "light beams made by smearing bright spots away from the sun",
+    "my superhero's flight looks slow, the surroundings should whoosh past him toward the borders",
+    "photo taken while twisting the zoom ring, lights shoot out of the middle",
+    "the middle is clear, farther out everything is pulled apart",
+    "zoom streaks from center, speed feeling",
+    "it looks like falling down a hole when the hero drinks the potion"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Applying Effects — OpenToonz 1.7.1 documentation",
+      "url": "https://opentoonz.readthedocs.io/en/latest/applying_special_fx.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Shutter speed",
+      "url": "https://en.wikipedia.org/wiki/Shutter_speed",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

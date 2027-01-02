@@ -1,0 +1,37 @@
+{
+  "term": "Shader permutation",
+  "aka": [],
+  "meaning": "The same small graphics program is prepared in several ready-made versions, for instance one with fog and one without, and the right one is picked when drawing.",
+  "definition": "One compiled version of shader source for a particular combination of feature keywords.",
+  "phrases": [
+    "separate version of the same graphics program with fog and without",
+    "one source code, several compiled versions for each feature switch",
+    "why does my material get compiled so many times",
+    "if statements in my material code are slow, better to make a ready build for each case",
+    "unity multi_compile line gives me a fog build and a no fog build of one file",
+    "one file, eight compiled results, depending on which words i switch on",
+    "precompiled gpu program per feature switch",
+    "same cake recipe baked once with nuts and once without, you grab the right one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Shader variants (Unity Manual)",
+      "url": "https://docs.unity3d.com/Manual/shader-variants.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Micro stuttering",
+      "url": "https://en.wikipedia.org/wiki/Micro_stuttering",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Shader Permutation Problem, Part 1",
+      "url": "https://therealmjp.github.io/posts/shader-permutations-part1/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

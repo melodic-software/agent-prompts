@@ -1,0 +1,31 @@
+{
+  "term": "Chain-of-verification",
+  "aka": ["CoVe"],
+  "meaning": "The AI drafts an answer, writes itself questions that test each fact in it, answers those separately, and then corrects the draft.",
+  "definition": "Prompting method: draft, plan verification questions, answer them independently, then revise the draft.",
+  "phrases": [
+    "make the AI double-check its own facts before the final answer",
+    "prompt where the model writes test questions about its own draft",
+    "AI lists of famous people from a city keep including wrong names",
+    "it gets small details wrong, can it quiz itself before it hands me the text",
+    "meta researchers had the bot list politicians born in new york, then ask about each one",
+    "first it answers, then it asks itself little questions, then it fixes the answer",
+    "draft, self quiz, corrected answer",
+    "like a pupil who invents control questions for his own test before handing it in"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Chain-of-Verification Reduces Hallucination in Large Language Models",
+      "url": "https://arxiv.org/abs/2309.11495",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Extrinsic Hallucinations in LLMs",
+      "url": "https://lilianweng.github.io/posts/2024-07-07-hallucination/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

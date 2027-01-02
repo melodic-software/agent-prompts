@@ -1,0 +1,50 @@
+{
+  "term": "Higher-order ambisonics",
+  "aka": ["HOA"],
+  "meaning": "A sharper version of full-sphere sound recording that stores many more direction channels, so single noises are easier to pinpoint and more seats hear them correctly.",
+  "definition": "Ambisonics above first order, using more channels for finer spatial resolution.",
+  "phrases": [
+    "my four-channel 360 recording sounds blurry, I need sharper directions",
+    "microphone ball with dozens of capsules for full-sphere sound",
+    "sound dome where people outside the middle also hear correct directions",
+    "four channels smear my birds together, would sixteen make them clearer",
+    "what format comes out of the eigenmike, that metal ball with 32 little mics",
+    "with more channels i can point right at the cricket, before it was a smudge",
+    "sixteen channel sphere recording sharper",
+    "from blocky picture to high definition, for noise from all around"
+  ],
+  "examples": [
+    {
+      "work": "MPEG-H 3D Audio",
+      "kind": "standard",
+      "year": 2015,
+      "how": "Carries it alongside speaker channels and sound objects."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Introduction to immersive audio: The basics",
+      "url": "https://www.dpamicrophones.com/mic-university/background-knowledge/introduction-to-immersive-audio-the-basics/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "XY, MS, and First-Order Ambisonics | Springer Nature Link",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-030-17207-7_1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Studio Gear Chapter Two: Microphones 2",
+      "url": "https://cmtext.com/studio/chapter2_mics2.php",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ambisonics",
+      "url": "https://en.wikipedia.org/wiki/Ambisonics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

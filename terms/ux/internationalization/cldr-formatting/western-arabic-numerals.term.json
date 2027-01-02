@@ -1,0 +1,44 @@
+{
+  "term": "Western Arabic numerals",
+  "aka": ["Latin digits", "European digits", "ASCII digits"],
+  "meaning": "The number signs 0 1 2 3 4 5 6 7 8 9 as written in Europe and America, in contrast to the differently shaped ones in Egypt or India.",
+  "definition": "Digits 0 to 9, used in most of the world, derived from Indian numerals through Arabic.",
+  "phrases": [
+    "Arabic page should show 123 and not the local number shapes",
+    "what are the ordinary number signs 0 to 9 properly called",
+    "price tags in Morocco use the same number signs as in France",
+    "my form in cairo must accept only 0 to 9 the european way",
+    "the signs in a sudoku, one to nine, what are they properly called",
+    "i press 1 2 3 on my keyboard, is there a name for these shapes",
+    "normal digits used in europe",
+    "history class: the number signs fibonacci made popular instead of the roman ones"
+  ],
+  "examples": [
+    {
+      "work": "Liber Abaci",
+      "kind": "book",
+      "year": 1202,
+      "how": "Fibonacci showed European readers how to calculate with the ten digits."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unicode Core Specification, chapter 9: Middle East-I",
+      "url": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-9/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Arabic and Persian Layout Requirements",
+      "url": "https://www.w3.org/TR/alreq/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Western Arabic numerals",
+      "url": "https://en.wikipedia.org/wiki/Western_Arabic_numerals",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

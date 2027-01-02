@@ -1,0 +1,31 @@
+{
+  "term": "Multi-head latent attention",
+  "aka": ["MLA"],
+  "meaning": "An AI keeps only a small compressed summary of each word in memory and expands it when looking back at earlier text.",
+  "definition": "Attention storing one compressed latent vector per token, from which all heads' keys and values derive.",
+  "phrases": [
+    "how does DeepSeek need so little memory for long texts",
+    "store a compressed summary per word instead of full notes",
+    "AI design that squeezes its memory of earlier words",
+    "sharing notes between heads costs quality, is there a design that compresses them instead",
+    "deepseek v2 introduced it together with its very low prices",
+    "the config has kv_lora_rank 512, and what gets stored per word is tiny",
+    "squeezed key value storage inside model",
+    "vacuum-packed winter clothes that you fluff up again when you need them, inside deepseek"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model",
+      "url": "https://arxiv.org/abs/2405.04434",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SGLang v0.4 with cache-aware load balancer (LMSYS)",
+      "url": "https://lmsys.org/blog/2024-12-04-sglang-v0-4/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

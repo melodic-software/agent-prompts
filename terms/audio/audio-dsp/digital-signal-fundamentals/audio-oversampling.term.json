@@ -1,0 +1,31 @@
+{
+  "term": "Audio oversampling",
+  "aka": ["oversampling"],
+  "meaning": "A quality option in sound effects that secretly calculates at several times the normal speed, so heavy distortion does not add wrong, whistling tones; it costs more computing power.",
+  "definition": "Processing or conversion at a multiple of the sample rate, followed by downsampling, to reduce aliasing.",
+  "phrases": [
+    "what does the 2x 4x 8x button in my distortion plugin do",
+    "get rid of harsh out of tune whistles from my distortion effect",
+    "mastering limiter has a quality switch that eats processor power",
+    "my amp simulation whistles on high bends, can it calculate finer on the inside",
+    "the menu that goes up to 32x in fabfilter pro-l 2",
+    "i switch from 1x to 8x, the fizz is gone and the fan starts spinning",
+    "distortion plugin higher internal rate",
+    "chop the sound into finer slices before you burn it, then glue it back"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Live Audio Effect Reference (Ableton Reference Manual)",
+      "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Web Audio API (W3C)",
+      "url": "https://www.w3.org/TR/webaudio/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

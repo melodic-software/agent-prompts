@@ -1,0 +1,25 @@
+{
+  "term": "Frame budget",
+  "aka": ["Frame time budget"],
+  "meaning": "The few thousandths of a second in which one picture must be finished; every effect takes a share, and if the sum is too large, motion gets choppy.",
+  "definition": "Time available to produce one frame at the target frame rate, such as 16.7 ms.",
+  "phrases": [
+    "how many milliseconds may each picture take at 60 per second",
+    "share out the available time between light, physics and effects",
+    "which effects can I afford and still stay smooth",
+    "my game needs 20 milliseconds but only 16 are allowed, where do i cut",
+    "vr headset at 90 hertz leaves me only eleven milliseconds for everything",
+    "the bar turns red when shadows and physics together take too long",
+    "16.6 ms time allowance per image",
+    "like pocket money for one blink, sound, light and monsters all want some"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Best practices for profiling game performance, Unity",
+      "url": "https://unity.com/how-to/best-practices-for-profiling-game-performance",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

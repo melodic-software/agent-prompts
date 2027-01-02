@@ -1,0 +1,37 @@
+{
+  "term": "If-None-Match",
+  "aka": ["If-None-Match header"],
+  "meaning": "The browser sends back the version label of its saved copy and wants the file only if the server's current label is a different one.",
+  "definition": "HTTP request header making a request conditional on no listed ETag matching the current one.",
+  "phrases": [
+    "request header that sends the quoted version code back to the server",
+    "get the full answer only if its version code is different",
+    "create a file through a web API only if none exists yet",
+    "server gave me a code for the file, how do i hand it back next time",
+    "github api tells me to send the quoted code again to save my limit",
+    "my browser sent a line with \"33a64df5\" in it and got no file back",
+    "send stored fingerprint with request",
+    "my edition has stamp x7, only send me one that has another stamp"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 9110: HTTP Semantics",
+      "url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MDN: If-None-Match header",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/If-None-Match",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTTP ETag",
+      "url": "https://en.wikipedia.org/wiki/HTTP_ETag",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

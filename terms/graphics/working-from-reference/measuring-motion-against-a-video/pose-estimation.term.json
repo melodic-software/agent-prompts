@@ -1,0 +1,38 @@
+{
+  "term": "Pose estimation",
+  "aka": ["human pose estimation"],
+  "meaning": "I want the computer to look at an ordinary picture or video of a person and mark where the knees, elbows, wrists and head are, without a special suit.",
+  "definition": "Computer vision task of locating body keypoints in images or video and linking them into a skeleton.",
+  "phrases": [
+    "stick figure drawn over a person in a video by software",
+    "get knee and elbow positions from a phone video without a suit",
+    "fitness app that knows from the camera how deep I squat",
+    "i want to measure the knee angle of my patients from a normal phone clip",
+    "google's mediapipe draws dots and lines on my arms and legs in the webcam",
+    "i wave and the little skeleton on the screen waves too",
+    "find body joints in video",
+    "yoga teacher here, can the camera see whether my pupil's back is straight"
+  ],
+  "examples": [
+    {
+      "work": "Kinect",
+      "kind": "device",
+      "year": null,
+      "how": "Tracks players' body joints with a depth camera."
+    }
+  ],
+  "sources": [
+    {
+      "title": "What Is Computer Vision? How Machines See",
+      "url": "https://unity.com/glossary/computer-vision",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deep Learning-Based Human Pose Estimation: A Survey",
+      "url": "https://ar5iv.labs.arxiv.org/html/2012.13392",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

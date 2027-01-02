@@ -1,0 +1,44 @@
+{
+  "term": "OSI model",
+  "aka": ["Open Systems Interconnection model", "seven-layer model", "OSI reference model"],
+  "meaning": "The textbook chart that divides everything computers do to talk to each other into seven stacked levels, from the cable at the bottom to the app at the top.",
+  "definition": "ISO reference model dividing network communication into seven layers, from physical to application.",
+  "phrases": [
+    "chart with seven levels from cable to application",
+    "which level is the network problem on, cable or software",
+    "memorize the seven levels for a networking exam",
+    "admin says it's a layer 2 problem, what are they counting",
+    "that please do not throw sausage pizza away sentence from class",
+    "teacher draws a tower with physical at the bottom and application on top",
+    "physical data link network transport session",
+    "cake with seven layers that explains the internet"
+  ],
+  "examples": [
+    {
+      "work": "ISO 7498",
+      "kind": "standard",
+      "year": 1984,
+      "how": "The international standard that defines the seven layers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 1122: Requirements for Internet Hosts",
+      "url": "https://www.rfc-editor.org/rfc/rfc1122",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OSI model",
+      "url": "https://en.wikipedia.org/wiki/OSI_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PlayStation 2 Architecture",
+      "url": "https://www.copetti.org/writings/consoles/playstation-2/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

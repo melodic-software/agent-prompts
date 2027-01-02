@@ -1,0 +1,38 @@
+{
+  "term": "Condenser microphone",
+  "aka": ["capacitor microphone", "condenser mic"],
+  "meaning": "You want to catch the finest details of a voice or guitar in a quiet studio, with sensitive recording gear that needs power through its cable.",
+  "definition": "Microphone whose diaphragm and fixed backplate form a capacitor that converts sound pressure into a signal.",
+  "phrases": [
+    "studio mic that catches every breath and lip noise",
+    "my mic stays silent until I press the 48 volt button",
+    "the big shiny mic singers use in recording studios",
+    "i whisper stories and my cheap mic loses all the fine stuff",
+    "the neumann u87 you see in every recording studio video, what kind is that",
+    "i switch on the power on the little box and then it hears everything",
+    "sensitive studio mic that needs power",
+    "a mic so touchy it hears my neighbor's clock, like the princess on the pea"
+  ],
+  "examples": [
+    {
+      "work": "Neumann U 87",
+      "kind": "device",
+      "year": null,
+      "how": "The studio microphone is widely used for voices."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Live Audio Effect Reference (Ableton Reference Manual)",
+      "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Condenser microphone",
+      "url": "https://en.wikipedia.org/wiki/Condenser_microphone",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

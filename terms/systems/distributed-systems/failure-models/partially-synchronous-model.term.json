@@ -1,0 +1,31 @@
+{
+  "term": "Partially synchronous model",
+  "aka": ["Partial synchrony"],
+  "meaning": "The assumption that messages may take arbitrarily long for a while, but that sooner or later delays stay within some limit again.",
+  "definition": "System model in which message delays are eventually bounded after an unknown period of asynchrony.",
+  "phrases": [
+    "how can servers agree when delays are only sometimes predictable",
+    "what may I assume about message delays on the real internet",
+    "algorithm should stay correct during chaos and finish once things calm down",
+    "my proof breaks because i cannot promise that messages always come quickly",
+    "tendermint expects the network to behave again after some unknown moment",
+    "lecturer draws a line on the timeline and says from here on all messages are fast enough",
+    "delay limit holds after unknown time",
+    "trains are late for who knows how long, but some day the timetable holds again"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Consensus in the Presence of Partial Synchrony",
+      "url": "https://groups.csail.mit.edu/tds/papers/Lynch/jacm88.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Decentralized Thoughts: Synchrony, Asynchrony and Partial synchrony",
+      "url": "https://decentralizedthoughts.github.io/2019-06-01-2019-5-31-models/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

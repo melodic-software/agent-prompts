@@ -1,0 +1,31 @@
+{
+  "term": "Grammatical agreement",
+  "aka": ["inflectional agreement"],
+  "meaning": "Words in a sentence change form to match each other, as in \"she walks\" but \"they walk\", or endings that follow number, person or case.",
+  "definition": "Inflection of a word to match another in number, person, gender or case.",
+  "phrases": [
+    "sentence with an inserted name or number sounds ungrammatical",
+    "\"1 files were deleted\", the words do not fit together",
+    "item names dropped into translated game sentences get wrong endings",
+    "our sentence builder writes \"the players has won\" when there are several",
+    "word puts a blue line under \"he go to school\"",
+    "i swap one word in the sentence and three others have to change too",
+    "words must match within sentence",
+    "mum, why am i not allowed to say they is"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "UTS #35 Part 3: Numbers",
+      "url": "https://www.unicode.org/reports/tr35/tr35-numbers.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Agreement (linguistics)",
+      "url": "https://en.wikipedia.org/wiki/Agreement_(linguistics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

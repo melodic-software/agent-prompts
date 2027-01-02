@@ -1,0 +1,31 @@
+{
+  "term": "Measure",
+  "aka": ["line length", "line measure"],
+  "meaning": "How wide a column of text runs from left to right, counted in characters; too wide, and the eye loses its way back to the next row.",
+  "definition": "Width of a text column, often counted in characters per line.",
+  "phrases": [
+    "paragraphs stretch across the whole monitor and are tiring to read",
+    "how many characters per row are comfortable for reading",
+    "book pages feel easier to read than wide websites, why",
+    "readers get lost on my blog when the browser is full screen",
+    "wikipedia made its articles narrower and people argued about it, why",
+    "my head goes left and right like at a tennis match when i read this page",
+    "best column width for reading",
+    "how broad may a swimming lane of words be before my eyes get tired"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Line length",
+      "url": "https://en.wikipedia.org/wiki/Line_length",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Line length (Butterick's Practical Typography)",
+      "url": "https://practicaltypography.com/line-length.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

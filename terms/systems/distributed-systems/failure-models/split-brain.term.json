@@ -1,0 +1,31 @@
+{
+  "term": "Split-brain",
+  "aka": ["Split-brain syndrome"],
+  "meaning": "After the connection between machines breaks, two of them both believe that they are in charge, accept different changes, and the data drifts apart.",
+  "definition": "Failure in which partitioned parts of a cluster each act as the one in charge.",
+  "phrases": [
+    "two database servers both think they are the main one",
+    "stop both data centers from taking over when the link fails",
+    "after a network outage our cluster had two different versions of orders",
+    "both machines grabbed the same address and started taking orders",
+    "elasticsearch before version 7 when minimum master nodes was set wrong",
+    "i log in to either server and each one says it is the boss",
+    "two primaries after connection loss",
+    "mom and dad cannot reach each other and promise the kids different things"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Split-brain (computing)",
+      "url": "https://en.wikipedia.org/wiki/Split-brain_(computing)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Google SRE: Distributed Consensus algorithms and CAP Theorem",
+      "url": "https://sre.google/sre-book/managing-critical-state/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

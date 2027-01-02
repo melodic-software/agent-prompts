@@ -1,0 +1,31 @@
+{
+  "term": "Layer-based compositing",
+  "aka": [],
+  "meaning": "Build a picture or effect by stacking elements like sheets in a pile along a timeline, where whatever lies higher covers what is below.",
+  "definition": "Compositing paradigm stacking elements as ordered layers, each with its own timing, effects and transparency.",
+  "phrases": [
+    "video effects program where elements are stacked like sheets of paper",
+    "arrange titles, footage and effects in a pile over time",
+    "simple way to combine pictures without boxes and connecting wires",
+    "i only know photoshop, are there video effects that feel the same with a time bar",
+    "after effects way of working, list on the left, bars on the right, top one wins",
+    "dragged the title below the footage in the list and it disappeared behind it",
+    "stacked clips timeline top covers bottom",
+    "felt board in kindergarten, sun on cloud on sky, but as a moving film"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Merge, Nuke Reference Guide",
+      "url": "https://learn.foundry.com/nuke/content/reference_guide/merge_nodes/merge.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Layer-based compositing",
+      "url": "https://en.wikipedia.org/wiki/Layer-based_compositing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

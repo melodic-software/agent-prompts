@@ -1,0 +1,37 @@
+{
+  "term": "Median",
+  "aka": ["p50", "50th percentile"],
+  "meaning": "The value right in the middle when you sort everything, with half above and half below.",
+  "definition": "Middle value of ordered data, separating the lower half from the upper half.",
+  "phrases": [
+    "Typical response time that ignores a few extreme ones",
+    "Sort the numbers and take the middle one",
+    "What does p50 in my dashboard mean?",
+    "Half of users are faster than this value",
+    "Central number not skewed by outliers",
+    "Middle house price rather than the total divided by count",
+    "the halfway number",
+    "Which summary stays stable when one request takes forever?"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "SocialGym: Evaluating LLM Social Intelligence through Verifiable Multi-Agent Games",
+      "url": "https://arxiv.org/pdf/2608.09128",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Box plot",
+      "url": "https://en.wikipedia.org/wiki/Box_plot",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Median Definition | GIS Dictionary",
+      "url": "https://support.esri.com/en-us/gis-dictionary/median",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

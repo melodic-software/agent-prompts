@@ -1,0 +1,38 @@
+{
+  "term": "ML-DSA",
+  "aka": ["Module-lattice-based digital signature algorithm"],
+  "meaning": "The new standard way to sign files and certificates that should resist quantum computers, built on math with grids of points.",
+  "definition": "Lattice-based post-quantum digital signature algorithm standardized in FIPS 204, derived from CRYSTALS-Dilithium.",
+  "phrases": [
+    "which algorithm replaces ECDSA signing because of quantum computers",
+    "sign firmware so that a future quantum computer cannot forge it",
+    "new name for the Dilithium algorithm in the NIST standard",
+    "our update signing must be quantum safe by 2030, which one do we pick",
+    "fips 204, the lattice signing one of the three nist released in august 2024",
+    "the proof on my file is suddenly over 3000 bytes instead of 64",
+    "lattice signing quantum safe nist",
+    "a pen whose writing even the future super computer can't fake"
+  ],
+  "examples": [
+    {
+      "work": "FIPS 204",
+      "kind": "standard",
+      "year": 2024,
+      "how": "Defines the algorithm and its three strength levels."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FIPS 204: Module-Lattice-Based Digital Signature Standard",
+      "url": "https://csrc.nist.gov/pubs/fips/204/final",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ML-DSA",
+      "url": "https://en.wikipedia.org/wiki/ML-DSA",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

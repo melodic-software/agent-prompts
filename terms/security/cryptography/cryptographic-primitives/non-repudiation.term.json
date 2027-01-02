@@ -1,0 +1,38 @@
+{
+  "term": "Non-repudiation",
+  "aka": [],
+  "meaning": "Someone approved a contract or sent an order and later claims it was not them, but the proof is strong enough that the denial fails.",
+  "definition": "Security property providing verifiable evidence so a party cannot credibly deny an action.",
+  "phrases": [
+    "customer says they never signed it, how can I prove they did",
+    "make sure nobody can later deny having sent a message",
+    "proof in a dispute over an electronically signed contract",
+    "buyer claims he never ordered the 500 chairs, we need proof that holds",
+    "docusign keeps a record so that nobody can back out by saying it wasn't me",
+    "he clicked approve and now says someone else did it",
+    "cannot deny having signed",
+    "pinky promise with proof, so my sister can't say she never promised"
+  ],
+  "examples": [
+    {
+      "work": "DocuSign",
+      "kind": "software",
+      "year": null,
+      "how": "Keeps signatures and a record of events as evidence of who signed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Non-repudiation, NIST CSRC Glossary",
+      "url": "https://csrc.nist.gov/glossary/term/non_repudiation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Non-repudiation",
+      "url": "https://en.wikipedia.org/wiki/Non-repudiation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

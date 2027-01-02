@@ -1,0 +1,37 @@
+{
+  "term": "Programmatically determinable",
+  "aka": ["programmatically determined"],
+  "meaning": "Information on a page is written in the code so that helper software can work it out, not only people who see the layout.",
+  "definition": "Determinable by software from author-supplied data, so that assistive technology can present it in different modalities.",
+  "phrases": [
+    "Looks like a heading, but the blind user's software doesn't know that",
+    "Put meaning in the code so helper tools can extract it",
+    "The required fields are only red, and the reading software misses it",
+    "you can see which price belongs to which room, but a program can't",
+    "in word i made titles by hand with bold and the contents list stayed empty",
+    "i can see it is a table, the voice just reads loose numbers",
+    "meaning readable by machines, not eyes",
+    "i'm an archivist, must the label be in the web file and not only in its looks"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "WCAG 2.2: programmatically determinable",
+      "url": "https://www.w3.org/TR/WCAG22/#dfn-programmatically-determinable",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Information and communication technology: Revised 508 Standards",
+      "url": "https://www.access-board.gov/ict/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTML attribute: autocomplete",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/autocomplete",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

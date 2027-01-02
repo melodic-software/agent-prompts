@@ -1,0 +1,31 @@
+{
+  "term": "Bindless rendering",
+  "aka": ["bindless resources", "bindless"],
+  "meaning": "The graphics card gets one huge list of all pictures and data up front, and its programs pick what they need by number, instead of swapping before each object.",
+  "definition": "Resource binding model in which shaders index large descriptor arrays instead of fixed per-draw slots.",
+  "phrases": [
+    "switching textures before every object costs too much processor time",
+    "let a shader choose any texture by its number",
+    "draw thousands of differently textured objects in one go",
+    "i hit the limit of sixteen textures in my shader, how do engines use thousands",
+    "how did doom eternal join differently textured objects without swapping textures",
+    "my shader gets only an index and looks up the picture in one giant array",
+    "descriptor heap index any texture",
+    "librarian: readers grab any book by shelf number, nobody carries it to the desk first"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Descriptor indexing (Vulkan Documentation)",
+      "url": "https://docs.vulkan.org/samples/latest/samples/extensions/descriptor_indexing/README.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Driven Rendering Overview, Vulkan Guide",
+      "url": "https://vkguide.dev/docs/gpudriven/gpu_driven_engines/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

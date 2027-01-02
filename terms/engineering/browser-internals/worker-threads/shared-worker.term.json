@@ -1,0 +1,31 @@
+{
+  "term": "Shared worker",
+  "aka": [],
+  "meaning": "Several open tabs of the same website use one common background script, so they share one connection or one state instead of each starting its own.",
+  "definition": "Web worker shared by several same-origin tabs, windows or frames.",
+  "phrases": [
+    "ten tabs of my web app open ten connections to the server",
+    "one background script for all open tabs of my site",
+    "web chat open in two tabs should share a single connection",
+    "only one websocket however many windows of our dashboard are open",
+    "stock ticker page open in five windows, prices should be fetched only once",
+    "i opened my page twice and both should show the same counter",
+    "one background thread, many browser tabs",
+    "one cook for all tables instead of one per table, for windows of a site"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Web workers",
+      "url": "https://html.spec.whatwg.org/multipage/workers.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SharedWorker",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/SharedWorker",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

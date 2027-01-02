@@ -1,0 +1,55 @@
+{
+  "term": "Trilinear filtering",
+  "aka": [],
+  "meaning": "Smoothly mixing a sharper and a blurrier version of a surface picture, so no visible line appears where the floor gets blurrier with distance.",
+  "definition": "Texture filtering that blends bilinear samples from two adjacent mipmap levels.",
+  "phrases": [
+    "visible line on the floor where the picture suddenly gets blurry",
+    "smooth the jump between sharp and blurry ground in the distance",
+    "game graphics option between bilinear and anisotropic",
+    "i see a moving seam on the road where sharpness changes",
+    "that filtering choice between two others in old pc game menus",
+    "as i walk forward a band of blur slides ahead of me on the floor",
+    "blend two mipmap sizes smoothly",
+    "tiler asks why the virtual floor changes crispness in stripes"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Physically Based Rendering in Filament",
+      "url": "https://google.github.io/filament/Filament.md.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU optimization — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/performance/gpu_optimization.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using Vertex Texture Displacement for Realistic Water Rendering",
+      "url": "https://developer.nvidia.com/gpugems/gpugems2/part-ii-shading-lighting-and-shadows/chapter-18-using-vertex-texture-displacement",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Specular IBL - LearnOpenGL",
+      "url": "https://learnopengl.com/PBR/IBL/Specular-IBL",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Version/1.2.2719 - RimWorld Wiki",
+      "url": "https://rimworldwiki.com/wiki/Version/1.2.2719",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

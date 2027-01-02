@@ -1,0 +1,49 @@
+{
+  "term": "Response time",
+  "aka": [],
+  "meaning": "How long you wait between asking a system for something and getting the answer back.",
+  "definition": "Time from sending a request or input until its response arrives.",
+  "phrases": [
+    "how long the server takes to answer",
+    "measure the wait after clicking a button",
+    "the app reacts slowly, what number should I track",
+    "time between request and reply",
+    "set a maximum wait for my API",
+    "under load each answer takes seconds",
+    "how quick does it reply, as a metric",
+    "delay from asking to getting the result"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Stress testing: definition, checklist, and how It differs from load testing",
+      "url": "https://www.gatling.io/blog/stress-testing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AutoPerf: Automated Load Testing and Resource Usage Profiling of Multi-Tier Internet Applications",
+      "url": "https://research.spec.org/icpe_proceedings/2017/proceedings/p115.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Open Versus Closed: A Cautionary Tale (paper)",
+      "url": "https://www.usenix.org/legacy/event/nsdi06/tech/full_papers/schroeder/schroeder.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Software performance testing",
+      "url": "https://en.wikipedia.org/wiki/Software_performance_testing",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "What Is An AI Gateway? | IBM",
+      "url": "https://www.ibm.com/think/topics/ai-gateway",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

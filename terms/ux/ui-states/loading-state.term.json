@@ -1,0 +1,43 @@
+{
+  "term": "Loading state",
+  "aka": ["pending state"],
+  "meaning": "What the screen looks like while you wait for things to arrive.",
+  "definition": "UI state shown while requested content or an action's result is not yet available.",
+  "phrases": [
+    "what to show while data is still coming",
+    "screen is blank for a few seconds, feels broken",
+    "spinning circle or grey shapes while waiting",
+    "design the in-between before content appears",
+    "button should show it's working after click",
+    "handle slow network in my app screen",
+    "the waiting look of a page",
+    "loady thingy before stuff shows up"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "useOptimistic, React",
+      "url": "https://react.dev/reference/react/useOptimistic",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fetching Data, Next.js",
+      "url": "https://nextjs.org/docs/app/getting-started/fetching-data",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Button, GitLab Pajamas Design System",
+      "url": "https://design.gitlab.com/components/button/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Why your user interface is awkward: you're ignoring the UI Stack, Scott Hurff",
+      "url": "https://www.scotthurff.com/posts/why-your-user-interface-is-awkward-youre-ignoring-the-ui-stack/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

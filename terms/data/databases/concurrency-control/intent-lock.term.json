@@ -1,0 +1,31 @@
+{
+  "term": "Intent lock",
+  "aka": ["intention lock"],
+  "meaning": "A note on the whole table saying \"someone is working on rows in here\", so that anyone who wants the entire table knows at once without checking each row.",
+  "definition": "Coarse-grained lock announcing that a transaction holds or wants finer-grained locks beneath it.",
+  "phrases": [
+    "check quickly whether anyone is using any row of the table",
+    "mark the whole table while I only change one row",
+    "removing a table waits because someone edits a single row",
+    "drop table should not have to inspect a billion rows to see if one is busy",
+    "sql server shows ix on the table though i only update a single row",
+    "locked one row, but the monitor lists a second lock on the table itself",
+    "is and ix table locks",
+    "sign at the hotel entrance, some room is occupied, so don't tear the building down"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Microsoft Learn: Transaction locking and row versioning guide",
+      "url": "https://learn.microsoft.com/en-us/sql/relational-databases/sql-server-transaction-locking-and-row-versioning-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "InnoDB locking (MySQL Reference Manual)",
+      "url": "https://dev.mysql.com/doc/refman/8.0/en/innodb-locking.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

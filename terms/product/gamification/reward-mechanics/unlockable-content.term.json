@@ -1,0 +1,51 @@
+{
+  "term": "Unlockable content",
+  "aka": ["Unlockable", "unlock"],
+  "meaning": "Characters, levels or extras that are already in the game but closed at first, and that become yours when you achieve something.",
+  "definition": "Characters, levels, cosmetics or cheats withheld until the player earns access.",
+  "phrases": [
+    "characters that only appear after I beat the game",
+    "hide extras that players earn by doing something special",
+    "how do I get the missing fighters in Super Smash Bros.",
+    "people who finish my racing game should get cars they could not pick before",
+    "mario kart wii, i won the cup and a new driver showed up",
+    "there is a grey shape with a question mark where another fighter should be",
+    "earn hidden characters and levels",
+    "grandpa paid for the whole game, why can't he pick all the cars right away"
+  ],
+  "examples": [
+    {
+      "work": "Super Smash Bros. Ultimate",
+      "kind": "game",
+      "year": 2018,
+      "how": "Most fighters join the roster only through play."
+    },
+    {
+      "work": "The Binding of Isaac",
+      "kind": "game",
+      "year": 2011,
+      "how": "Achievements add new characters and items to later runs."
+    },
+    {
+      "work": "GoldenEye 007",
+      "kind": "game",
+      "year": 1997,
+      "how": "Finishing missions within target times grants cheats."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unlockable (gaming)",
+      "url": "https://en.wikipedia.org/wiki/Unlockable_(gaming)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Key Design Elements of Roguelikes",
+      "url": "https://code.tutsplus.com/the-key-design-elements-of-roguelikes--cms-23510a",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

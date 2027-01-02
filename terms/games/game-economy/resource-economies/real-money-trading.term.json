@@ -1,0 +1,50 @@
+{
+  "term": "Real-money trading",
+  "aka": ["RMT"],
+  "meaning": "People sell their game gold, rare items or whole accounts to others for actual cash, usually on outside websites and against the rules.",
+  "definition": "Selling virtual currency, items, accounts or services for real money, usually against the terms of service.",
+  "phrases": [
+    "website that sells online game gold for dollars",
+    "stop people from selling their accounts on eBay",
+    "is it allowed to pay cash for someone's rare sword",
+    "somebody whispers 10,000 gold for five dollars at me all day, what is that business",
+    "diablo ii runes on shady websites, paid with paypal",
+    "he handed me the sword after i transferred 20 euros to his bank account",
+    "game gold for cash outside game",
+    "my son sold his wizard to a stranger for 300 dollars, is that even legal?"
+  ],
+  "examples": [
+    {
+      "work": "Diablo III",
+      "kind": "game",
+      "year": 2012,
+      "how": "At first, an official auction house let players sell items for money."
+    },
+    {
+      "work": "Second Life",
+      "kind": "game",
+      "year": 2003,
+      "how": "Residents sell virtual goods and can exchange the currency for dollars."
+    },
+    {
+      "work": "EverQuest",
+      "kind": "game",
+      "year": 1999,
+      "how": "Players sold items and characters to each other on auction websites."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unconventional Exchange: Methods for Statistical Analysis of Virtual Goods",
+      "url": "https://arxiv.org/pdf/1905.06721",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Real-money trading",
+      "url": "https://en.wikipedia.org/wiki/Real-money_trading",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

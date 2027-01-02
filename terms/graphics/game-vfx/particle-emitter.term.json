@@ -1,0 +1,37 @@
+{
+  "term": "Particle emitter",
+  "aka": ["emitter"],
+  "meaning": "The invisible source in a scene that keeps producing sparks, smoke or drops.",
+  "definition": "Particle system component that spawns particles and sets their rate, shape and initial properties.",
+  "phrases": [
+    "the invisible point where sparks come out of",
+    "thing that keeps spawning smoke puffs from a chimney",
+    "my fire effect has no source, what do I add",
+    "controls how many particles appear per second",
+    "the spawner inside a visual effect",
+    "make droplets come from a nozzle in my game",
+    "effect editor lists several sources in one explosion",
+    "beginner: the particle fountain object"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Unity Manual: Shape module",
+      "url": "https://docs.unity3d.com/Manual/PartSysShapeModule.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fortnite Glossary | Fortnite Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/fortnite/fortnite-glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How great game explosions are made | PC Gamer",
+      "url": "https://www.pcgamer.com/how-great-game-explosions-are-made",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

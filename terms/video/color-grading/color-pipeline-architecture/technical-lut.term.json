@@ -1,0 +1,37 @@
+{
+  "term": "Technical LUT",
+  "aka": ["conversion LUT", "transform LUT"],
+  "meaning": "My camera footage is flat and gray, and I want a file that converts it correctly to normal screen colors, without adding any style.",
+  "definition": "LUT converting accurately between color encodings, such as camera log to display, without adding a look.",
+  "phrases": [
+    "gray washed-out camera clips need to look normal",
+    "file that converts camera colors for a TV without a style",
+    "drone footage is pale, which file makes it look right",
+    "dji clips are pale, i just want them honest, no mood, which cube do i download",
+    "sony's website offers a file that turns their gray recordings into a normal tv picture",
+    "i load it and the pale picture simply looks ordinary, not fancy",
+    "plain gray to normal color file",
+    "inches to centimeters converter, but for camera color, and no decoration please"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Configure clips for Color Management in Premiere | Premiere",
+      "url": "https://helpx.adobe.com/premiere/desktop/correct-color/set-up-color-management/color-management-using-clip-modify.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Use the mFilmLook effect in Final Cut Pro for Mac - Apple Support",
+      "url": "https://support.apple.com/guide/final-cut-pro/use-mfilmlook-ver874a22f18/mac",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Camera Color Profile | RAW vs Log vs LUTs and Looks | FilmDaft",
+      "url": "https://filmdaft.com/guide-look-log-lut-white-balance-picture-profile-raw/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

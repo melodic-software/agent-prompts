@@ -1,0 +1,45 @@
+{
+  "term": "Minesweeper",
+  "aka": [],
+  "meaning": "You open squares on a covered board; a number tells how many hidden bombs touch that square, and opening a bomb ends the game.",
+  "definition": "Logic puzzle video game: open every safe cell, using numbers counting adjacent hidden mines.",
+  "phrases": [
+    "gray squares with numbers and I lose if I click a bomb",
+    "old Windows game with flags and a smiley face",
+    "how do I know which covered square is safe from the numbers",
+    "office computer without internet, want that number game with the hidden bombs back",
+    "windows xp, next to solitaire, the one with the gray field and the bombs",
+    "i clicked, it says 2, so two of the squares around it are bad",
+    "bomb field numbers flags",
+    "soldier checks a field step by step and puts little red flags, on my pc"
+  ],
+  "examples": [
+    {
+      "work": "Hexcells",
+      "kind": "game",
+      "year": 2014,
+      "how": "Number clues tell which hexagonal cells to mark or remove."
+    },
+    {
+      "work": "Microsoft Minesweeper",
+      "kind": "software",
+      "year": null,
+      "how": "The version that came with Windows made the puzzle widely known."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Minesweeper (video game)",
+      "url": "https://en.wikipedia.org/wiki/Minesweeper_(video_game)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Minesweeper - Wolfram MathWorld",
+      "url": "https://mathworld.wolfram.com/Minesweeper.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

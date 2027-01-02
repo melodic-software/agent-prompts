@@ -1,0 +1,31 @@
+{
+  "term": "Database index",
+  "aka": ["index"],
+  "meaning": "Like the list at the back of a book: a shortcut that lets the computer find things without reading everything.",
+  "definition": "Auxiliary data structure that locates matching rows or documents without scanning all of them.",
+  "phrases": [
+    "my query is slow on a big table",
+    "make lookups by email instant",
+    "the book back page thing but for data",
+    "why does searching one column take forever",
+    "structure that avoids reading every row",
+    "add something so search is fast",
+    "should I add one to every column",
+    "where the search engine keeps documents ready to find"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Index Definition - What is an index?",
+      "url": "https://techterms.com/definition/index",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "A Complete Guide to Filtering in Vector Search",
+      "url": "https://qdrant.tech/articles/vector-search-filtering/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

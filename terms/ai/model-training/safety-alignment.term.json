@@ -1,0 +1,31 @@
+{
+  "term": "Safety alignment",
+  "aka": [],
+  "meaning": "Teaching a finished language AI to turn down dangerous requests and act the way its makers and users intend.",
+  "definition": "Post-training that steers a model to refuse harmful requests and behave according to intended values.",
+  "phrases": [
+    "Why does the AI refuse to tell me some things?",
+    "How do companies teach a chatbot not to cause harm?",
+    "training so the assistant says no to weapon questions",
+    "My fine-tune lost its manners and answers dangerous stuff",
+    "make the model behave and follow human values",
+    "the guardrails built inside the network itself",
+    "Is censoring an AI during training a separate step?",
+    "word for making AI want what we want"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "TeleAI-Safety: A comprehensive LLM jailbreaking benchmark towards attacks, defenses, and evaluations",
+      "url": "https://arxiv.org/html/2512.05485v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Thinking Twice Makes Large Language Models Safer and More Helpful",
+      "url": "https://aclanthology.org/2026.findings-acl.1812.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    }
+  ]
+}

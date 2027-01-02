@@ -1,0 +1,31 @@
+{
+  "term": "Binocular disparity",
+  "aka": ["retinal disparity"],
+  "meaning": "My left and right eye see the same object in slightly different places, and the nearer it is, the bigger that difference.",
+  "definition": "Difference in an object's image position between the left and right eyes, a basis of stereopsis.",
+  "phrases": [
+    "finger jumps sideways when I switch which eye is closed",
+    "how big is the left and right eye image offset for near things",
+    "hidden picture pops out of a dotted pattern when I stare through it",
+    "robot has two cameras, get distance from how far the cup shifts between them",
+    "view-master reels hold two photos that are almost but not quite the same",
+    "i blink left, right, left, right and my thumb hops against the wall",
+    "left eye right eye offset, nearness",
+    "why are our eyes side by side, what small difference does the brain use"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Binocular disparity",
+      "url": "https://en.wikipedia.org/wiki/Binocular_disparity",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Calculating Stereo Pairs",
+      "url": "https://paulbourke.net/stereographics/stereorender/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

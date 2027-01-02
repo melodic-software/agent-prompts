@@ -1,0 +1,31 @@
+{
+  "term": "Token throughput",
+  "aka": ["tokens per second"],
+  "meaning": "How much text an AI server turns out each second for all its users together.",
+  "definition": "Tokens a serving system processes or generates per second, usually summed across concurrent requests.",
+  "phrases": [
+    "how many users' answers can one graphics card write at once",
+    "get more generated text out of the same hardware",
+    "chart comparing AI servers by total output each second",
+    "we must rewrite ten million product texts, how many gpus do i need to finish by friday",
+    "mlperf ranks nvidia and amd servers by this in its offline test",
+    "one chat shows 40 a second, but with sixty chats the meter reads 2400",
+    "total generated words per second server",
+    "bakery: rolls per hour for the whole shop, not how long one customer waits"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Metrics, NVIDIA NIM LLM benchmarking",
+      "url": "https://docs.nvidia.com/nim/benchmarking/llm/latest/metrics.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LLM inference performance engineering: best practices, Databricks",
+      "url": "https://www.databricks.com/blog/llm-inference-performance-engineering-best-practices",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

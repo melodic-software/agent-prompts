@@ -1,0 +1,51 @@
+{
+  "term": "Aggro deck",
+  "aka": ["aggro", "Aggressive deck"],
+  "meaning": "A set of cards built to attack from the first turn with cheap fighters and win before the slower opponent gets going.",
+  "definition": "Aggressive deck archetype using cheap, fast threats to kill the opponent before stronger cards matter.",
+  "phrases": [
+    "opponent floods the table with cheap attackers and I'm dead by turn five",
+    "I want to build cards that win fast before the other player sets up",
+    "what do Hearthstone players call the style that just rushes your face",
+    "i only have my lunch break, i need cards that finish people off quickly",
+    "magic, red cards with goblins and fire, opponent is dead on turn four",
+    "he puts down little guys every turn and i am dead before my good cards come",
+    "cheap fast attackers, win early",
+    "boxer who storms out of the corner swinging before the other is warm, as a pile of cards"
+  ],
+  "examples": [
+    {
+      "work": "Magic: The Gathering",
+      "kind": "game",
+      "year": 1993,
+      "how": "Red decks with cheap creatures and burn spells are the classic example."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Different Forms of Imbalance in Strongly Playable Discrete Games I: Two-Player RPSRPS Games",
+      "url": "https://arxiv.org/html/2511.00374v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Magic: The Gathering deck types",
+      "url": "https://en.wikipedia.org/wiki/Magic:_The_Gathering_deck_types",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Complete Guide to Control Decks in Magic: the Gathering - Draftsim",
+      "url": "https://draftsim.com/mtg-control-deck/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Aggro",
+      "url": "https://mtg.wiki/page/Aggro",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

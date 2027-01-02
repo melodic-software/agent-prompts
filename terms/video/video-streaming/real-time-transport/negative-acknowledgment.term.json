@@ -1,0 +1,31 @@
+{
+  "term": "Negative acknowledgment",
+  "aka": ["NACK"],
+  "meaning": "In a video call, the receiver notices gaps in the numbered data and sends back a short note saying which pieces never arrived, so that they can be sent again.",
+  "definition": "Receiver feedback listing missing packets for the sender to retransmit.",
+  "phrases": [
+    "Receiver should tell the sender which pieces of the call went missing",
+    "Repair small gaps in live video by asking for them again",
+    "Call over bad hotel Wi-Fi has gaps but recovers at once",
+    "lost bits of our video call should be requested again, not just skipped",
+    "chrome's webrtc statistics count these little please-resend messages",
+    "my side says number 57 is missing and the other side sends it once more",
+    "please resend missing packet message",
+    "like saying what, i missed the third word, during a phone call"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 4585: Extended RTP Profile for RTCP-Based Feedback",
+      "url": "https://www.rfc-editor.org/rfc/rfc4585",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "NACK: negative acknowledgement meaning in WebRTC",
+      "url": "https://bloggeek.me/webrtcglossary/nack/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

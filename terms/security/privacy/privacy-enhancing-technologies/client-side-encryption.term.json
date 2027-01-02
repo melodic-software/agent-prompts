@@ -1,0 +1,50 @@
+{
+  "term": "Client-side encryption",
+  "aka": [],
+  "meaning": "Your own device scrambles data before sending it, so it arrives at the company's computers already unreadable.",
+  "definition": "Encryption by the sending application before data reaches the server.",
+  "phrases": [
+    "store files online so that even the storage company cannot read them",
+    "cloud service cannot reset my password because it has no key to my data",
+    "encrypt backups on my laptop before they are uploaded",
+    "i don't trust my cloud drive, lock everything on my pc first",
+    "how cryptomator locks my folder before dropbox gets it",
+    "files in my online storage have gibberish names and only open on my laptop",
+    "lock files before upload own key",
+    "i put my diary in a safe at home and then give the safe to the storage man"
+  ],
+  "examples": [
+    {
+      "work": "Bitwarden",
+      "kind": "software",
+      "year": null,
+      "how": "Encrypts the password vault on the device before syncing."
+    },
+    {
+      "work": "Cryptomator",
+      "kind": "software",
+      "year": null,
+      "how": "Encrypts files on the computer before a cloud folder syncs them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Azure Data Encryption at rest",
+      "url": "https://learn.microsoft.com/en-us/azure/security/fundamentals/encryption-atrest",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Secrets (GitHub Docs)",
+      "url": "https://docs.github.com/en/actions/concepts/security/secrets",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Client-side encryption",
+      "url": "https://en.wikipedia.org/wiki/Client-side_encryption",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

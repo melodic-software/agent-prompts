@@ -1,0 +1,31 @@
+{
+  "term": "Prefix sum",
+  "aka": ["scan"],
+  "meaning": "Turning a list of numbers into its running totals, so that every entry knows the sum of all before it, for example to tell each thread where to write.",
+  "definition": "Operation replacing each list element with the sum of elements up to it, inclusively or exclusively.",
+  "phrases": [
+    "turn a list of counts into the start position of each group",
+    "thousands of threads must write results side by side without gaps",
+    "running total of a long list, calculated on the graphics card",
+    "i know how many items each group has, now i want to know where each group starts",
+    "leetcode range sum problem, where you add up once and then just subtract",
+    "3 1 4 turns into 0 3 4, each place holds everything that came before",
+    "add up everything before each entry",
+    "bank statement: every line shows what was in the account before that line"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Prefix sum",
+      "url": "https://en.wikipedia.org/wiki/Prefix_sum",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems 3, Chapter 39: Parallel Prefix Sum (Scan) with CUDA",
+      "url": "https://developer.nvidia.com/gpugems/gpugems3/part-vi-gpu-computing/chapter-39-parallel-prefix-sum-scan-cuda",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

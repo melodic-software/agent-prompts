@@ -1,0 +1,38 @@
+{
+  "term": "Continuous localization",
+  "aka": [],
+  "meaning": "New and changed texts go to translators automatically all the time and come back into the product, instead of in one large batch before release.",
+  "definition": "Localization integrated with development, where new and changed strings flow automatically to translators and back.",
+  "phrases": [
+    "translations always hold up our release at the end",
+    "send new app texts to translators automatically with every code change",
+    "how do apps with weekly updates stay translated in 30 languages",
+    "we ship every day but the spanish version is always a month behind",
+    "crowdin picks up our new sentences from github and brings them back in french",
+    "i add a sentence in the morning and the italian one turns up by itself next day",
+    "automatic ongoing translation with every update",
+    "a conveyor belt for translators instead of one big truckload before christmas"
+  ],
+  "examples": [
+    {
+      "work": "Weblate",
+      "kind": "software",
+      "year": null,
+      "how": "Exchanges translations directly with code repositories"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Weblate: Continuous localization",
+      "url": "https://docs.weblate.org/en/latest/admin/continuous.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Continuous localization: What it is, why it matters, and how to implement it | SimpleLocalize",
+      "url": "https://simplelocalize.io/blog/posts/continuous-localization-guide/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

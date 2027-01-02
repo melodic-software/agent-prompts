@@ -1,0 +1,31 @@
+{
+  "term": "Closed-form solution",
+  "aka": ["Analytic solution"],
+  "meaning": "One finished formula gives the exact result for any moment at once, so the computer need not creep toward it in many small, repeated steps.",
+  "definition": "Solution written as a finite expression of standard operations, evaluated directly without iteration.",
+  "phrases": [
+    "jump straight to the result at any time without simulating",
+    "is there a direct formula instead of looping thousands of times",
+    "where will a thrown ball be after three seconds, exactly",
+    "offline earnings for two weeks take forever because i add them second by second",
+    "like young gauss adding 1 to 100 with one quick trick",
+    "i put in the time, press equals once and get the answer",
+    "one formula instead of stepping",
+    "banker, i get the balance after 30 years from one line, no year by year table"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Closed-form expression",
+      "url": "https://en.wikipedia.org/wiki/Closed-form_expression",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Integration Basics (Gaffer On Games)",
+      "url": "https://gafferongames.com/post/integration_basics/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

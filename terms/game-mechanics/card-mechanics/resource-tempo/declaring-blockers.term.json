@@ -1,0 +1,44 @@
+{
+  "term": "Declaring blockers",
+  "aka": ["block assignment"],
+  "meaning": "The moment when the defending player chooses which of their creatures will step in front of which attackers.",
+  "definition": "Combat step in which the defending player assigns untapped creatures to block particular attackers.",
+  "phrases": [
+    "choosing which of my creatures stops which attacker",
+    "I want defenders to decide who takes each hit",
+    "the step after attackers are chosen in Magic",
+    "three monsters run at me, how do i say who stops whom",
+    "magic arena, i click my creature and then the attacker it should stop",
+    "they attacked, now the game waits for me to pick defenders",
+    "assign defenders to attackers step",
+    "coach shouting who marks which striker, but my players are cards"
+  ],
+  "examples": [
+    {
+      "work": "Magic: The Gathering",
+      "kind": "game",
+      "year": 1993,
+      "how": "The defender assigns creatures in a separate step of combat."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Magic: The Gathering Comprehensive Rules",
+      "url": "https://media.wizards.com/2018/downloads/MagicCompRules%2020180810.pdf",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Magic: The Gathering rules",
+      "url": "https://en.wikipedia.org/wiki/Magic:_The_Gathering_rules",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Declare blockers step",
+      "url": "https://mtg.wiki/page/Blocked",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

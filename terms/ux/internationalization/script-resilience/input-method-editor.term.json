@@ -1,0 +1,38 @@
+{
+  "term": "Input method editor",
+  "aka": ["IME", "input method"],
+  "meaning": "A helper program that lets people type thousands of Chinese or Japanese characters on an ordinary keyboard, by spelling the sound and choosing from a list.",
+  "definition": "Software that converts key sequences into characters missing from the keyboard, usually through a candidate list.",
+  "phrases": [
+    "how do people type Chinese with only 26 letter keys",
+    "list of characters pops up while I type Japanese sounds",
+    "write Japanese on my normal laptop keyboard",
+    "my laptop only has latin keys and i must answer a client in mandarin",
+    "gboard offers chinese signs above the keys when i type nihao",
+    "i type ka, it turns into a japanese letter, and the space bar gives me choices",
+    "type asian characters by sound",
+    "do the chinese have a keyboard with ten thousand keys, or how do they do it"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft Windows",
+      "kind": "software",
+      "year": null,
+      "how": "Includes input programs for Chinese, Japanese and Korean."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Input method",
+      "url": "https://en.wikipedia.org/wiki/Input_method",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Input method editor, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Input_method_editor",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

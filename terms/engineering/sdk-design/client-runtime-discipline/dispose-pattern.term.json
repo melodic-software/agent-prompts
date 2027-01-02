@@ -1,0 +1,44 @@
+{
+  "term": "Dispose pattern",
+  "aka": [],
+  "meaning": "Every object that holds a file or connection offers the same agreed cleanup method, and the code using it calls that method when it is done.",
+  "definition": "Design pattern where resource-holding objects expose a cleanup method that clients call explicitly.",
+  "phrases": [
+    "how should my C# class release its file handle properly",
+    "what does the using statement call at the end",
+    "close connections by an agreed method instead of waiting for cleanup",
+    "my database class holds a connection, how should callers tell it to let go",
+    "streamreader in c# has a cleanup method, how do i give my own class the same",
+    "i called my close method twice by accident and it crashed, how is it done properly",
+    "standard cleanup method for classes",
+    "every hotel guest hands the key back at the desk in the same way, but with objects"
+  ],
+  "examples": [
+    {
+      "work": "Java",
+      "kind": "software",
+      "year": null,
+      "how": "AutoCloseable objects are closed by try-with-resources."
+    },
+    {
+      "work": ".NET",
+      "kind": "software",
+      "year": null,
+      "how": "The IDisposable interface and using blocks follow it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Implement a Dispose method - .NET",
+      "url": "https://learn.microsoft.com/en-us/dotnet/standard/garbage-collection/implementing-dispose",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dispose pattern",
+      "url": "https://en.wikipedia.org/wiki/Dispose_pattern",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

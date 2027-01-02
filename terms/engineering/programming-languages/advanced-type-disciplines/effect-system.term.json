@@ -1,0 +1,44 @@
+{
+  "term": "Effect system",
+  "aka": ["Type and effect system", "Effect tracking"],
+  "meaning": "The compiler notes for every function not only what it returns, but also what else it may do, such as change memory, print or fail.",
+  "definition": "Type system extension that statically tracks a computation's side effects.",
+  "phrases": [
+    "see from a function's signature whether it touches files or the network",
+    "compiler should stop me from doing input or output in this function",
+    "Koka shows things like console and exceptions next to the return type",
+    "a harmless-looking helper deleted a file, its type should have warned me",
+    "java's throws list behind a method, but also for printing and changing memory",
+    "i hover over the function and see io and exn in front of the result",
+    "type lists what function may do",
+    "food labels say may contain nuts, i want functions that say may print, may fail"
+  ],
+  "examples": [
+    {
+      "work": "Java",
+      "kind": "software",
+      "year": null,
+      "how": "Checked exceptions make methods declare which errors they may throw."
+    },
+    {
+      "work": "Koka",
+      "kind": "software",
+      "year": null,
+      "how": "Function types list the effects that a function may have."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Koka language documentation",
+      "url": "https://koka-lang.github.io/koka/doc/book.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Effect system",
+      "url": "https://en.wikipedia.org/wiki/Effect_system",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

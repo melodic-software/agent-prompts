@@ -1,0 +1,44 @@
+{
+  "term": "Client patch",
+  "aka": ["client update"],
+  "meaning": "Before I can play again, the game on my own device must download and install a new version of its files.",
+  "definition": "Update that replaces program or content files in a player's installed game client.",
+  "phrases": [
+    "game makes me download an update before it lets me log in",
+    "ship a fix that changes the program on every player's machine",
+    "launcher stuck on updating files before I can press play",
+    "wanted one quick match, got a forced 4 gb download first",
+    "steam shows a blue update button where play used to be",
+    "message says my version is too old, please get the new one",
+    "new game version must install first",
+    "mechanic: every customer has to fit the new part at home, but it's a game"
+  ],
+  "examples": [
+    {
+      "work": "League of Legends",
+      "kind": "game",
+      "year": 2009,
+      "how": "Regular updates are downloaded by the launcher before players can enter matches."
+    },
+    {
+      "work": "World of Warcraft",
+      "kind": "game",
+      "year": 2004,
+      "how": "New content arrives in patches that the launcher installs on players' computers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "How Hologryph Built SAND: Raiders of Sophie For A Sustainable Live Ops Cadence | Unity",
+      "url": "https://unity.com/blog/hologryph-sand-raiders-of-sophie",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deterministic and Synchronous Computation Between Client and Server in Mobile Games",
+      "url": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/783d7d7c-8168-451b-a7e9-8de5a67db5a4/content",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

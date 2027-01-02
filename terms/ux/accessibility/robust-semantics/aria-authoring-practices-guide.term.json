@@ -1,0 +1,25 @@
+{
+  "term": "ARIA Authoring Practices Guide",
+  "aka": ["APG", "WAI-ARIA Authoring Practices"],
+  "meaning": "The W3C's free online handbook showing web developers how menus, tabs and pop-ups should react to keys and reading-aloud software, with examples.",
+  "definition": "W3C guide to building components with ARIA, covering ARIA patterns, keyboard interaction and example code.",
+  "phrases": [
+    "official examples of how tabs and menus should react to the keyboard",
+    "where do I look up which keys a dropdown must support",
+    "W3C website with sample code for dialogs that blind people can use",
+    "our developers argue what escape should do in a menu, where is it written",
+    "w3c pages with a carousel, a tree and a slider you can try out",
+    "a long list from accordion to window splitter, each with a table of keys",
+    "free handbook keyboard behavior web controls",
+    "cookbook for coders with a recipe for every kind of blind-friendly menu"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "ARIA Authoring Practices Guide (APG)",
+      "url": "https://www.w3.org/WAI/ARIA/apg/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

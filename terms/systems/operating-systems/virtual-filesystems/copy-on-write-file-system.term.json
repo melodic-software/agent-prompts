@@ -1,0 +1,50 @@
+{
+  "term": "Copy-on-write file system",
+  "aka": ["CoW filesystem"],
+  "meaning": "A way to organize a disk that never overwrites data in place: changes go to free space and the pointers switch over, so old states can be kept almost free.",
+  "definition": "File system that writes modified blocks to free space and updates pointers, never overwriting data in place.",
+  "phrases": [
+    "disk setup where I can go back to yesterday's state instantly",
+    "keep my disk consistent after a power cut without writing everything twice",
+    "instant snapshots of a whole drive, as on a home storage box",
+    "i want cheap hourly states of my whole disk without duplicating it each time",
+    "btrfs and zfs, what is the family called that never writes over old blocks",
+    "free space doesn't grow after deleting because older states still hold on to the files",
+    "never overwrite disk blocks, snapshots",
+    "bookkeeper never erases, always writes a new line and moves the bookmark, but a hard drive"
+  ],
+  "examples": [
+    {
+      "work": "Apple File System",
+      "kind": "software",
+      "year": null,
+      "how": "Duplicates files instantly by sharing their blocks"
+    },
+    {
+      "work": "Btrfs",
+      "kind": "software",
+      "year": null,
+      "how": "Linux file system with snapshots and shared file copies"
+    },
+    {
+      "work": "ZFS",
+      "kind": "software",
+      "year": null,
+      "how": "Writes changes to new blocks and keeps snapshots cheaply"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Btrfs introduction",
+      "url": "https://btrfs.readthedocs.io/en/latest/Introduction.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Copy-on-write",
+      "url": "https://en.wikipedia.org/wiki/Copy-on-write",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Sandboxing",
+  "aka": ["sandbox", "execution sandboxing"],
+  "meaning": "A program that you do not fully trust runs in a closed-off area where it cannot touch your files, other programs or the rest of the computer.",
+  "definition": "Running code in a restricted environment that limits its access to files, network and system resources.",
+  "phrases": [
+    "open a suspicious file without risking my computer",
+    "let players' add-ons run without giving them access to everything",
+    "can a web page in my browser read the files on my disk",
+    "i must open an invoice that smells fishy, how do i keep my files out of reach",
+    "iphone apps cannot look into each other's files, what is that protection called",
+    "my program gets operation not permitted when it wants to read the documents folder",
+    "lock program away from my files",
+    "let the wild puppy play in the pen, not in the living room, but for software"
+  ],
+  "examples": [
+    {
+      "work": "Google Chrome",
+      "kind": "software",
+      "year": null,
+      "how": "Web pages run in processes that cannot freely reach your files."
+    },
+    {
+      "work": "iOS",
+      "kind": "software",
+      "year": null,
+      "how": "Each app is kept apart from the data of other apps."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Permission modes",
+      "url": "https://code.claude.com/docs/en/permission-modes",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bazel: Sandboxing",
+      "url": "https://bazel.build/docs/sandboxing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sandbox (computer security)",
+      "url": "https://en.wikipedia.org/wiki/Sandbox_(computer_security)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

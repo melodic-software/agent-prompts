@@ -1,0 +1,38 @@
+{
+  "term": "Shared-nothing architecture",
+  "aka": ["shared nothing", "SN architecture"],
+  "meaning": "Every machine has its own processor, memory and disk and depends on no common part, so you can grow by simply adding more machines.",
+  "definition": "Architecture in which nodes own their memory and storage and communicate only over the network.",
+  "phrases": [
+    "adding servers does not help because they all wait for one disk",
+    "build a database cluster where no machine depends on a common part",
+    "data warehouse that gets faster with every extra box",
+    "our big central storage box is the bottleneck for every server",
+    "teradata or greenplum, where each box keeps its own slice of the tables",
+    "every computer works on its own pile with its own disk, and they only send messages",
+    "independent servers, own disk and memory",
+    "everyone in the flat has their own fridge, so nobody waits at the kitchen door"
+  ],
+  "examples": [
+    {
+      "work": "Teradata",
+      "kind": "software",
+      "year": null,
+      "how": "Database whose parallel units each manage their own part of the data."
+    }
+  ],
+  "sources": [
+    {
+      "title": "A Deep Dive into Rescalable State in Apache Flink",
+      "url": "https://flink.apache.org/2017/07/04/a-deep-dive-into-rescalable-state-in-apache-flink/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Shared-nothing architecture",
+      "url": "https://en.wikipedia.org/wiki/Shared-nothing_architecture",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "term": "Data parallelism",
+  "aka": [],
+  "meaning": "To teach an AI faster, every computer chip gets its own copy of it and a different portion of the examples; then the chips combine what they learned.",
+  "definition": "Parallelism in which model replicas process different batch shards and synchronize their updates.",
+  "phrases": [
+    "I have eight graphics cards, how can they all teach one AI",
+    "split the examples over several machines instead of splitting the AI itself",
+    "teaching my AI takes weeks on one card, want to share the work",
+    "one epoch takes two days, can four copies learn at once from different photos",
+    "tensorflow mirrored strategy puts the same model on all my gpus, what's the idea called",
+    "each gpu chews on other pictures, then they average what they found out",
+    "same model many gpus different batches",
+    "ten clerks with the same rulebook each take a stack of forms, then compare notes",
+    "data parallelism",
+    "DP",
+    "replicas"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Parallelism methods (Hugging Face Transformers)",
+      "url": "https://huggingface.co/docs/transformers/perf_train_gpu_many",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Switch Transformers",
+      "url": "https://arxiv.org/pdf/2101.03961",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mastering LLM Techniques: Inference Optimization (NVIDIA)",
+      "url": "https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

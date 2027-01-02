@@ -1,0 +1,31 @@
+{
+  "term": "Query decomposition",
+  "aka": ["sub-question decomposition", "sub-query decomposition"],
+  "meaning": "Breaking one complicated question into several simpler ones, looking up each on its own, and putting the partial answers together.",
+  "definition": "Query transformation that splits a complex question into sub-questions, retrieved separately and then combined.",
+  "phrases": [
+    "AI fails when I ask about three things in one question",
+    "split a big question into smaller ones and search each",
+    "compare two companies' yearly reports with one question to the assistant",
+    "which of our five branches grew most and why, that's too much for one search",
+    "google ai mode turns my question into lots of small searches",
+    "i asked one long thing and it listed four little questions it's working on",
+    "one complicated question, many little lookups",
+    "nobody swallows a roast whole, so carve up my question too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Advanced RAG: Query Decomposition and Reasoning (Haystack)",
+      "url": "https://haystack.deepset.ai/blog/query-decomposition",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Searching for Best Practices in Retrieval-Augmented Generation",
+      "url": "https://arxiv.org/html/2407.01219v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

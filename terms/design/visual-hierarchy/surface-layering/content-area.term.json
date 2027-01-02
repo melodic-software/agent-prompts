@@ -1,0 +1,31 @@
+{
+  "term": "Content area",
+  "aka": ["Content region"],
+  "meaning": "The main part of a screen, holding the article, photo or document you came for, as opposed to the menus, bars and buttons around it.",
+  "definition": "Interface region holding primary content, as distinct from navigation, toolbars, and other UI chrome.",
+  "phrases": [
+    "the big middle part of an app where the actual stuff is",
+    "give the document more room and the toolbars less",
+    "which part of a web page changes while the menu stays put",
+    "my side menu squeezes the space where the article should be",
+    "in gmail, the bit in the middle with the mails, not the menu on the left",
+    "when i click something on the left, only the large part on the right changes",
+    "main part of screen without menus",
+    "newspaper man asking: what's the printed part inside the margins on a website"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "UI shell header, Carbon Design System",
+      "url": "https://carbondesignsystem.com/components/UI-shell-header/usage/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The main element, MDN Web Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/main",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Do Not Disturb",
+  "aka": ["DND"],
+  "meaning": "A switch on the phone that silences calls and notices for a while, for example at night, except from people you allow.",
+  "definition": "Device or app mode that silences notifications and calls, except allowed exceptions.",
+  "phrases": [
+    "stop my phone from buzzing during the meeting",
+    "let users silence all notices for a few hours",
+    "little moon symbol at the top of my phone",
+    "work chat wakes me at three at night but my mother must still get through",
+    "slack shows a little z beside the name and no pings until tomorrow",
+    "i switched something on and now my phone stays dark and silent",
+    "mute calls overnight except family",
+    "the cardboard sign on a hotel door, but for my phone"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Limit interruptions with modes and Do Not Disturb, Android Help",
+      "url": "https://support.google.com/android/answer/9069335",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mobile App Settings | PagerDuty Docs",
+      "url": "https://docs.pagerduty.com/get-started/mobile-app-settings",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

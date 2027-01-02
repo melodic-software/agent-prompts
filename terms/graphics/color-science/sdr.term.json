@@ -1,0 +1,49 @@
+{
+  "term": "SDR",
+  "aka": ["standard dynamic range", "LDR", "low dynamic range"],
+  "meaning": "Normal, non-extra-bright picture as on older screens, where the brightest white is modest and highlights cannot shine beyond it.",
+  "definition": "Imaging limited to conventional display brightness and range, typically about 100 nits reference white.",
+  "phrases": [
+    "what is the normal picture mode called when it is not the bright kind",
+    "my game looks washed out on an ordinary monitor",
+    "export a video for regular screens, not the extra bright ones",
+    "opposite of the super bright TV mode",
+    "highlights clip to flat white on my old display",
+    "setting toggle for screens that cannot get very bright",
+    "regular 8-bit brightness range for images",
+    "beginner: the not-high-range version of the video"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "darktable 5.8 user manual - output color profile",
+      "url": "https://docs.darktable.org/usermanual/5.8/en/module-reference/processing-modules/output-color-profile/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS Color HDR Module Level 1",
+      "url": "https://www.w3.org/TR/css-color-hdr-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "High-dynamic-range television",
+      "url": "https://en.wikipedia.org/wiki/High-dynamic-range_television",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Color Space | What It Is, Rec. 709 vs DCI-P3 vs Rec. 2020 | FilmDaft",
+      "url": "https://filmdaft.com/what-is-color-space-definition/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is HDRI? How HDRI Lighting Works in 3D Rendering | RebusFarm",
+      "url": "https://rebusfarm.net/blog/what-is-hdri-how-image-based-lighting-works-in-3d-rendering",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

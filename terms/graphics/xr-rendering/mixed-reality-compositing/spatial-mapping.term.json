@@ -1,0 +1,39 @@
+{
+  "term": "Spatial mapping",
+  "aka": ["room scanning", "room mapping", "scene reconstruction", "scene meshing"],
+  "meaning": "The headset looks around your real room and builds a 3D copy of its walls, floor and furniture, so virtual things can use them.",
+  "definition": "Reconstruction of the surroundings' 3D geometry from camera or depth sensing.",
+  "phrases": [
+    "headset asks me to look around so it learns my room",
+    "make monsters hide behind my real sofa",
+    "game where aliens break through your own living room walls",
+    "my app does not know where the furniture is, how can it measure the flat",
+    "hololens scans my office before the robots of roboraid crawl out",
+    "i look into each corner and a little model of my flat grows",
+    "headset scans room into model",
+    "a bat feels out the cave and then knows every rock, can goggles do that"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft HoloLens",
+      "kind": "device",
+      "year": null,
+      "how": "Scans the surfaces of the surrounding room."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Spatial mapping",
+      "url": "https://learn.microsoft.com/en-us/windows/mixed-reality/design/spatial-mapping",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unity - Manual: Spatial Mapping components",
+      "url": "https://docs.unity3d.com/2018.1/Documentation/Manual/SpatialMappingComponents.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Interaural time difference",
+  "aka": ["ITD"],
+  "meaning": "A noise from the left reaches your left ear a tiny fraction of a second before the right, and your brain turns that delay into direction.",
+  "definition": "Difference in a sound's arrival time between the two ears, a lateral localization cue up to 0.7 milliseconds.",
+  "phrases": [
+    "sound reaches one ear slightly earlier than the other",
+    "delay one headphone side a little so a sound seems to move over",
+    "how does my brain know the side of a deep hum",
+    "panned the bass drum by volume and still can't place it, should one side come later",
+    "school experiment with a hose held to both ears, tap beside the middle and you hear the side",
+    "clap on my left and the left ear gets it a blink before the right",
+    "tiny arrival delay between ears",
+    "which ear wins the race when somebody shouts from the side, and does my head notice"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Resonance Audio: Fundamental Concepts",
+      "url": "https://resonance-audio.github.io/resonance-audio/discover/concepts.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Interaural time difference",
+      "url": "https://en.wikipedia.org/wiki/Interaural_time_difference",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

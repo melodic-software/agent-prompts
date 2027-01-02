@@ -1,0 +1,45 @@
+{
+  "term": "Inspector panel",
+  "aka": [
+    "Property inspector",
+    "inspector",
+    "properties panel",
+    "property editor",
+    "details panel"
+  ],
+  "meaning": "An area at the side of an editing program that shows the settings of whatever you have just clicked on and lets you change them.",
+  "definition": "Panel showing, and allowing edits to, the properties of the currently selected object.",
+  "phrases": [
+    "side area that shows size and color of whatever I click",
+    "I want to edit the selected object's settings in one place",
+    "the area in game-making software listing an object's values",
+    "i am tired of opening a popup every time i want to recolor one object",
+    "figma's right side where you type width, height and fill for the chosen shape",
+    "when i pick a different shape, the boxes on the right change to its numbers",
+    "properties sidebar for selected item",
+    "the place where you look inside a thing and turn its knobs, next to the drawing",
+    "property sheet",
+    "properties"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Inspector window - Unity Manual",
+      "url": "https://docs.unity3d.com/Manual/UsingTheInspector.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Runtime Virtual Texturing in Unreal Engine",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/runtime-virtual-texturing-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "User’s Guide — Steam Audio Unity Integration documentation",
+      "url": "https://valvesoftware.github.io/steam-audio/doc/unity/guide.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

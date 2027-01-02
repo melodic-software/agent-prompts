@@ -1,0 +1,44 @@
+{
+  "term": "Sightline",
+  "aka": ["Line of sight", "LOS", "sight line"],
+  "meaning": "The straight, unblocked view from one spot to another. It decides who can see or shoot whom, and what you notice when you enter a room.",
+  "definition": "Unobstructed straight line between viewer and target, shaped by level geometry to control combat and attention.",
+  "phrases": [
+    "snipers can see across the whole map, how do I block that",
+    "what can the player see from this doorway",
+    "the long view down the street in Counter-Strike where you get shot",
+    "people get shot while still at their start, how do i check who sees whom",
+    "gap between the doors at mid in dust 2 where you snipe people running past",
+    "i open the door and look straight through two rooms to the boss",
+    "straight open view between two spots",
+    "i sell theater tickets, can row twelve see the stage past that pillar"
+  ],
+  "examples": [
+    {
+      "work": "Valorant",
+      "kind": "game",
+      "year": 2020,
+      "how": "Players block long views with smoke to cross dangerous openings."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sightline",
+      "url": "https://en.wikipedia.org/wiki/Sightline",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Phenomenal AI Level-of-Detail Control with the LOD Trader (Game AI Pro)",
+      "url": "https://www.gameaipro.com/GameAIPro/GameAIPro_Chapter14_Phenomenal_AI_Level-of-Detail_Control_with_the_LOD_Trader.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Map balance (The Level Design Book)",
+      "url": "https://book.leveldesignbook.com/process/combat/balance",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

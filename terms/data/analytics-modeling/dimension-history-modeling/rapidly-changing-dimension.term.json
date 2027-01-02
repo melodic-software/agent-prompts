@@ -1,0 +1,31 @@
+{
+  "term": "Rapidly changing dimension",
+  "aka": ["Rapidly changing monster dimension"],
+  "meaning": "Details of customers or products change so often that keeping every old version makes the descriptive list grow out of control.",
+  "definition": "Dimension whose attributes change too often for SCD Type 2 rows to be practical.",
+  "phrases": [
+    "customer list grows by millions of versions each month",
+    "how to keep history when details change almost daily",
+    "loyalty points level changes weekly and bloats the member list",
+    "we save a new copy of every member whenever points change, and now have 90 million lines",
+    "pokemon go player level and stardust change all the time, saving each old version would explode",
+    "the list was small in january, and now it is full of near identical customer lines",
+    "customer details changing too often history",
+    "my lambs weigh something else every day, must i write a new animal card each time"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Kimball Dimensional Modeling Techniques - Kimball Group",
+      "url": "https://www.kimballgroup.com/wp-content/uploads/2013/08/2013.09-Kimball-Dimensional-Modeling-Techniques11.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Slowly changing dimension",
+      "url": "https://en.wikipedia.org/wiki/Slowly_changing_dimension",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

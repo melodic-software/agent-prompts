@@ -1,0 +1,56 @@
+{
+  "term": "Co-existence",
+  "aka": [],
+  "meaning": "Several programs run side by side on the same machine, sharing its memory and files, without one slowing down or breaking another.",
+  "definition": "Compatibility subcharacteristic: efficient operation in a shared environment without detrimental impact on other products.",
+  "phrases": [
+    "installing one program made another one on the same computer stop working",
+    "want our software to share a server without hurting its neighbors",
+    "two antivirus programs on one laptop keep fighting each other",
+    "our tool goes onto hospital pcs that already run twenty others, will they get along",
+    "virtualbox and hyper-v on the same windows pc used to knock each other out",
+    "when i open the second program the first one gets slow and odd",
+    "programs sharing one computer peacefully",
+    "good flatmates who share a kitchen and don't fight, but they are apps"
+  ],
+  "examples": [
+    {
+      "work": "Docker",
+      "kind": "software",
+      "year": null,
+      "how": "Keeps each application's libraries separate on a shared machine"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Product quality |",
+      "url": "https://www.scielo.br/j/sdeb/a/FJXQhtgNM3S5qvGHNfLMk3Q/abstract/?lang=en",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "CourSys - Quality",
+      "url": "https://coursys.sfu.ca/2026sp-cmpt-473-e1/pages/Quality",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Compatibility testing",
+      "url": "https://en.wikipedia.org/wiki/Compatibility_testing",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "ISO/IEC 25010 (ISO 25000 portal)",
+      "url": "https://iso25000.com/index.php/en/iso-25000-standards/iso-25010",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Co-existence",
+      "url": "https://quality.arc42.org/qualities/co-existence",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

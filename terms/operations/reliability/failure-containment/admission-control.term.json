@@ -1,0 +1,31 @@
+{
+  "term": "Admission control",
+  "aka": [],
+  "meaning": "Before taking on a new job or connection, the system checks whether it has enough room, and turns it away at the door if the ones already inside would suffer.",
+  "definition": "Check that accepts or rejects new work based on available resources and existing commitments.",
+  "phrases": [
+    "check for enough capacity before accepting new work, otherwise refuse it",
+    "new connections should be refused rather than making existing ones worse",
+    "like a full restaurant that stops seating guests so the kitchen keeps up",
+    "better to tell ten people no than let everyone wait forever, how do i build that",
+    "phone network says all lines are busy instead of ruining the calls already running",
+    "i click connect and it says at once: server is full, come back later",
+    "reject new jobs when full",
+    "the elevator beeps when one too many steps in, and that one has to get out"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Admission control",
+      "url": "https://en.wikipedia.org/wiki/Admission_control",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fairness in multi-tenant systems | AWS Builder Center",
+      "url": "https://builder.aws.com/content/3Eupj3d2bo4fEvlzYbICMZNhQ3B/fairness-in-multi-tenant-systems",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

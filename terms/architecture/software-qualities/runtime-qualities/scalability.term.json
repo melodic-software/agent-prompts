@@ -1,0 +1,37 @@
+{
+  "term": "Scalability",
+  "aka": [],
+  "meaning": "When far more users or data arrive, you can add machines or power and it keeps working just as well, without a redesign.",
+  "definition": "Ability to handle growing workload by adding resources without unacceptable performance loss.",
+  "phrases": [
+    "site is fine with 100 users but dies with 100,000",
+    "how to design it so that growth only means adding servers",
+    "game servers collapsed on launch day because everyone joined",
+    "we grow tenfold every year, can we just keep adding boxes or must we start over",
+    "whatsapp served 900 million people with fifty engineers, how was it built to grow",
+    "with my three friends the chat was quick, with the whole school it crawls",
+    "more users, more machines, same speed",
+    "a lemonade stand that could serve the whole city if i just add tables"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Democratizing Scalable Cloud Applications: Transactional Stateful Functions on Streaming Dataflows",
+      "url": "https://arxiv.org/pdf/2512.17429",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Calvin: Fast Distributed Transactions for Partitioned Database Systems",
+      "url": "https://www.cs.umd.edu/~abadi/papers/calvin-sigmod12.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Scalability",
+      "url": "https://en.wikipedia.org/wiki/Scalability",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

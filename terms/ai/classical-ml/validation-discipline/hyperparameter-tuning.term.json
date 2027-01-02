@@ -1,0 +1,50 @@
+{
+  "term": "Hyperparameter tuning",
+  "aka": ["Hyperparameter optimization", "HPO"],
+  "meaning": "My learning program has knobs that I must set before it starts, such as learning speed or size, and I want to find the combination that works best.",
+  "definition": "Search for the best settings fixed before training, such as learning rate or tree depth.",
+  "phrases": [
+    "how do I find the best settings before training starts",
+    "trying many combinations of learning speed and size automatically",
+    "my model is mediocre with default settings, how do I search for better ones",
+    "depth 3 or 8, speed 0.1 or 0.01, i have been trying by hand for days",
+    "weights and biases sweeps that run fifty variants overnight and show the best",
+    "a table of runs with different knob positions and the winning row on top",
+    "search best knobs before learning",
+    "like finding the right oven heat and time by baking many trays"
+  ],
+  "examples": [
+    {
+      "work": "Optuna",
+      "kind": "software",
+      "year": null,
+      "how": "The framework searches for good settings automatically."
+    },
+    {
+      "work": "scikit-learn",
+      "kind": "software",
+      "year": null,
+      "how": "The library offers grid search and random search."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Random Feature Representation Boosting",
+      "url": "https://arxiv.org/html/2501.18283v3",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hyperparameter optimization",
+      "url": "https://en.wikipedia.org/wiki/Hyperparameter_optimization",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deep Learning Tuning Playbook",
+      "url": "https://github.com/google-research/tuning_playbook",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

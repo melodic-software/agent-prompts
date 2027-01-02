@@ -1,0 +1,31 @@
+{
+  "term": "Gold layer",
+  "aka": [],
+  "meaning": "The last, polished stage of a company's information store: tables already cleaned, combined and summed up for one business question, ready for reports and dashboards.",
+  "definition": "Medallion architecture layer holding curated, often aggregated, business-ready tables for analytics, dashboards and machine learning.",
+  "phrases": [
+    "which tables are finished and safe to use for reports",
+    "final set of summarized tables made for managers and dashboards",
+    "stages from raw to cleaned to ready, what is the last one",
+    "managers build reports on half finished tables, which ones should they be using",
+    "databricks course, the third and top step with tables made for business people",
+    "i see neat tables like sales per region per month, nothing left to clean or add up",
+    "report ready summary tables, final stage",
+    "after washing and chopping comes the plated dish, what is that step for company numbers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Microsoft Learn: Medallion lakehouse architecture",
+      "url": "https://learn.microsoft.com/en-us/azure/databricks/lakehouse/medallion",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Databricks: What is the medallion lakehouse architecture?",
+      "url": "https://docs.databricks.com/aws/en/lakehouse/medallion",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

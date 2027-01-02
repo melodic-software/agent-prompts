@@ -1,0 +1,31 @@
+{
+  "term": "Model card",
+  "aka": [],
+  "meaning": "A short information sheet published with an AI that says what it is meant for, how it was tested, and where it fails.",
+  "definition": "Short document reporting a model's intended use, training data, evaluation results, limitations and risks.",
+  "phrases": [
+    "information sheet that says what an AI is good and bad at",
+    "what should I write down before sharing my trained AI",
+    "the description page of an AI on Hugging Face",
+    "customer asks for a document about limits and bias of the ai we deliver",
+    "google puts out a page for each gemma version with intended use and test results",
+    "page with training data, known weaknesses and license next to the download button",
+    "ai fact sheet intended use limitations",
+    "where is the package leaflet with side effects for this chatbot"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Model Cards - Hugging Face",
+      "url": "https://huggingface.co/docs/hub/model-cards",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Model Cards for Model Reporting",
+      "url": "https://arxiv.org/abs/1810.03993",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

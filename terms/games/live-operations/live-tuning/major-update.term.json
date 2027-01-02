@@ -1,0 +1,56 @@
+{
+  "term": "Major update",
+  "aka": ["major content update"],
+  "meaning": "Every now and then the game gets a really big free or paid addition at once: new areas, new systems, new story, far more than the usual small fixes.",
+  "definition": "Large, infrequent release adding or reworking whole features, areas or systems.",
+  "phrases": [
+    "huge new version that adds whole areas and features, not just fixes",
+    "want one big release that brings old players back",
+    "No Man's Sky got a giant free addition and feels like a new game",
+    "tell me when there is really something big to come back for, not just repairs",
+    "terraria journey's end, tons of new items all at once years later",
+    "after the download there is a whole new continent and the menu looks different",
+    "huge new version new areas features",
+    "builder: a whole extra floor on the house, not just a repaired tap, for a game"
+  ],
+  "examples": [
+    {
+      "work": "Cyberpunk 2077",
+      "kind": "game",
+      "year": 2020,
+      "how": "Update 2.0 reworked skills, police and other core systems."
+    },
+    {
+      "work": "No Man's Sky",
+      "kind": "game",
+      "year": 2016,
+      "how": "Large free releases added bases, multiplayer and other features."
+    },
+    {
+      "work": "Terraria",
+      "kind": "game",
+      "year": 2011,
+      "how": "Big free releases added enemies, items and new places."
+    }
+  ],
+  "sources": [
+    {
+      "title": "LiveOps essentials",
+      "url": "https://create.roblox.com/docs/en-us/production/game-design/liveops-essentials.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Late Game Lessons of Live Service Design",
+      "url": "https://www.gamedeveloper.com/game-platforms/late-game-lessons-of-live-service-design",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Navigation structures - EVE University Wiki",
+      "url": "https://wiki.eveuniversity.org/Navigation_structures",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

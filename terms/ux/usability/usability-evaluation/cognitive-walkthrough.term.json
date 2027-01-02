@@ -1,0 +1,31 @@
+{
+  "term": "Cognitive walkthrough",
+  "aka": [],
+  "meaning": "Experts without any test users go through a job one click at a time, asking at each step whether a newcomer would know what to do next.",
+  "definition": "Usability inspection method in which reviewers step through a task, judging each action's learnability for new users.",
+  "phrases": [
+    "check if first-time users can figure out our app without recruiting anyone",
+    "team goes step by step asking \"would a beginner notice this button?\"",
+    "review method for a ticket machine that people use without training",
+    "we have no budget for testers, but want to know where newcomers get stuck",
+    "playing the first level of your own game while pretending you've never held a controller",
+    "we sit together, look at every click and ask would somebody new get this",
+    "expert check step by step newcomers",
+    "a cook reads his recipe line by line as if he had never seen a kitchen"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Cognitive walkthrough",
+      "url": "https://en.wikipedia.org/wiki/Cognitive_walkthrough",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Evaluate Interface Learnability with Cognitive Walkthroughs",
+      "url": "https://www.nngroup.com/articles/cognitive-walkthroughs/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

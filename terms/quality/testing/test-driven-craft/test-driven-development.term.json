@@ -1,0 +1,31 @@
+{
+  "term": "Test-driven development",
+  "aka": ["TDD"],
+  "meaning": "A way of programming in tiny rounds: write a small check that fails, write just enough code to pass it, tidy up, and repeat, so the checks steer the design.",
+  "definition": "Development practice of writing a failing test before the code, in red-green-refactor cycles.",
+  "phrases": [
+    "programming in tiny loops of fail, pass, clean up",
+    "I want my checks to shape the code while I write it",
+    "coworker at a coding dojo refuses to write code before a failing check",
+    "my code becomes a tangle, someone said let each piece start with its test",
+    "uncle bob's three rules, no production code without a failing test",
+    "two lines of test, two lines of code, tidy, and again, all day long",
+    "tests guide design small steps",
+    "climb the code like a wall, hook first, then the next step up"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Test-driven development",
+      "url": "https://en.wikipedia.org/wiki/Test-driven_development",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Test Driven Development - Martin Fowler",
+      "url": "https://martinfowler.com/bliki/TestDrivenDevelopment.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

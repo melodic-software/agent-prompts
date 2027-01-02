@@ -1,0 +1,45 @@
+{
+  "term": "Leaderboard league",
+  "aka": [],
+  "meaning": "Every week I compete in a group of about thirty people; the best few move up to a higher level, and the last few drop down.",
+  "definition": "Tiered leaderboard where small cohorts compete for fixed periods, with promotion and relegation.",
+  "phrases": [
+    "top ten move up on Sunday and the last five drop",
+    "weekly competition where users climb from bronze to diamond",
+    "language app moved me from silver to gold this week",
+    "my users stop trying, i want fresh weekly groups with going up and down",
+    "duolingo put me in the sapphire group, now i must stay out of the bottom",
+    "first few names are green, the last ones red, and sunday decides",
+    "weekly promotion and relegation for app users",
+    "like football clubs dropping to the second division, but for vocabulary learners"
+  ],
+  "examples": [
+    {
+      "work": "Duolingo",
+      "kind": "software",
+      "year": null,
+      "how": "Learners compete weekly and move between tiers named after metals and gems."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Analysis, Design and Development of a Serious Game to Enhance Motivation for Strength and Endurance Workouts",
+      "url": "https://repositum.tuwien.at/bitstream/20.500.12708/202228/1/Senn%20Nicholas%20-%202024%20-%20Analysis%20Design%20and%20Development%20of%20a%20Serious%20Game%20to...pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Duolingo leagues and leaderboards",
+      "url": "https://blog.duolingo.com/duolingo-leagues-leaderboards/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mobile App Gamification: Real Examples and How to Add It (2026)",
+      "url": "https://trophy.so/blog/mobile-app-gamification-examples",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

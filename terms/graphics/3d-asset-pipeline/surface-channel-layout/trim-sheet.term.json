@@ -1,0 +1,37 @@
+{
+  "term": "Trim sheet",
+  "aka": ["trim texture"],
+  "meaning": "One image made of long strips, such as moldings, panel borders and metal edges, that I lay on many different buildings or props instead of painting each one.",
+  "definition": "Texture laid out as strips of reusable trim detail onto which many models map their UVs.",
+  "phrases": [
+    "one picture with strips of moldings and borders for many buildings",
+    "decorate lots of walls and edges without a new image for each",
+    "how do game cities reuse the same borders on every building",
+    "i have forty houses and no time to paint every window ledge separately",
+    "how sunset overdrive covered a whole city with a few images full of stripes",
+    "an image in rows: bricks on top, then a ledge, then a metal rim",
+    "reusable edge strips image for buildings",
+    "one roll of wallpaper border for every room, but in game levels"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Develop polished assets | Documentation - Roblox Creator Hub",
+      "url": "https://create.roblox.com/docs/tutorials/curriculums/environmental-art/develop-polished-assets",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DECALmachine documentation",
+      "url": "https://machin3.io/DECALmachine/docs/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Texturing | The Level Design Book",
+      "url": "https://book.leveldesignbook.com/process/env-art/texturing",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

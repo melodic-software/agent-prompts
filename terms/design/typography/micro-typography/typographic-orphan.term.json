@@ -1,0 +1,31 @@
+{
+  "term": "Typographic orphan",
+  "aka": ["orphan", "orphan line"],
+  "meaning": "A paragraph's first line is stranded alone at the bottom of a page or column, and the rest of the paragraph continues on the next one.",
+  "definition": "Paragraph's first line stranded at the foot of a page or column.",
+  "phrases": [
+    "a new paragraph starts on the very last line of the page",
+    "keep the opening line together with the rest on the next page",
+    "only one line of the paragraph fits at the bottom of the column",
+    "the beginning of my paragraph stays down at the page end, everything else goes overleaf",
+    "my thesis template keeps dumping a section's first sentence at the foot of a page",
+    "one line has just started down there and i already have to turn the page",
+    "lonely first line page bottom",
+    "the paragraph says hello at the foot of the page and then runs off to the next"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Widows and orphans",
+      "url": "https://en.wikipedia.org/wiki/Widows_and_orphans",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Guide To The State Of Print Stylesheets In 2018, Smashing Magazine",
+      "url": "https://www.smashingmagazine.com/2018/05/print-stylesheets-in-2018/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

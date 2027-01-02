@@ -1,0 +1,38 @@
+{
+  "term": "Shader compilation stutter",
+  "aka": ["shader stutter", "shader comp stutter"],
+  "meaning": "The game freezes for a moment the first time a new effect, weapon or area appears, but runs smoothly when the same thing comes up again.",
+  "definition": "Frame hitch caused by compiling a shader or pipeline state object at first use.",
+  "phrases": [
+    "game freezes briefly the first time I see an explosion",
+    "PC version hitches on every new effect, later it is fine",
+    "why does the game prepare graphics for minutes on first start",
+    "reviews say our pc port jerks on every first spell, second cast is fine",
+    "callisto protocol on pc jerked at each new splash of blood on launch day",
+    "first time i fire the gun everything hangs for a blink, then never again",
+    "hitch only on first effect use",
+    "actor who must read his line for the first time while already on stage"
+  ],
+  "examples": [
+    {
+      "work": "The Callisto Protocol",
+      "kind": "game",
+      "year": 2022,
+      "how": "The PC version was widely criticized for such freezes at launch."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Prewarm shaders (Unity Manual)",
+      "url": "https://docs.unity3d.com/Manual/shader-prewarm.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fixing jitter, stutter and input lag — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/rendering/jitter_stutter.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "True peak",
+  "aka": ["inter-sample peak", "ISP", "true-peak level"],
+  "meaning": "The real highest point that a sound wave reaches once it is played back, which can lie above every stored number because it falls between two of them.",
+  "definition": "Maximum level of the continuous waveform, including inter-sample peaks, expressed in dBTP.",
+  "phrases": [
+    "my song stays under zero but still distorts on a phone",
+    "highest level of the smooth wave, not of the stored numbers",
+    "streaming service wants my master no higher than minus one",
+    "how high does my wave really go once it leaves the headphone jack",
+    "youlean says plus 0.3 and my editor 0.0 for one song, what is the higher value",
+    "the two highest dots are level but the curve between them goes up further",
+    "real top of played wave",
+    "the summit lies between two signposts and both of them stand lower"
+  ],
+  "examples": [
+    {
+      "work": "EBU R 128",
+      "kind": "standard",
+      "year": 2010,
+      "how": "European broadcast recommendation that sets a maximum for this level."
+    }
+  ],
+  "sources": [
+    {
+      "title": "EBU Recommendation R 128",
+      "url": "https://tech.ebu.ch/docs/r/r128.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DBFS",
+      "url": "https://en.wikipedia.org/wiki/DBFS",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

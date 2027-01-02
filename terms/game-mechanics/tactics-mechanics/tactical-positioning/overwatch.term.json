@@ -1,0 +1,51 @@
+{
+  "term": "Overwatch",
+  "aka": ["Reaction fire", "opportunity fire", "overwatch fire"],
+  "meaning": "A soldier gives up shooting now and waits; the first enemy who moves into view is shot at during the enemy's own turn.",
+  "definition": "Reaction stance: a unit holds fire and shoots enemies moving into view on their turn.",
+  "phrases": [
+    "the aliens shot at me while I was moving on my turn",
+    "I want a unit to guard a corridor and shoot whoever comes",
+    "soldier waits and fires when the enemy moves in XCOM",
+    "enemies run across the open street between my turns and i can't do anything",
+    "space hulk, the marine who stands still and shoots when something moves in the corridor",
+    "i press wait, end my turn and he shoots by himself when somebody moves",
+    "wait and shoot whoever moves",
+    "like a speed camera, it does nothing until somebody drives past"
+  ],
+  "examples": [
+    {
+      "work": "Gears Tactics",
+      "kind": "game",
+      "year": 2020,
+      "how": "Soldiers watch an area and shoot enemies who cross it."
+    },
+    {
+      "work": "XCOM 2",
+      "kind": "game",
+      "year": 2016,
+      "how": "Soldiers hold their shot for the enemy's turn."
+    },
+    {
+      "work": "Space Hulk",
+      "kind": "game",
+      "year": 1989,
+      "how": "Terminators guard corridors and shoot at approaching Genestealers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "X-COM: UFO Defense",
+      "url": "https://en.wikipedia.org/wiki/X-COM:_UFO_Defense",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Incentives and Intent: XCOM’s Creeping Forward Problem",
+      "url": "https://evizaer.github.io/Incentives-and-Intent/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

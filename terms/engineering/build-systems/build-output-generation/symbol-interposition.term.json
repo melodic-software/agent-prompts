@@ -1,0 +1,31 @@
+{
+  "term": "Symbol interposition",
+  "aka": ["interposition"],
+  "meaning": "A program calls a function from one loaded file, but another file loaded earlier offers the same name, so that version runs instead.",
+  "definition": "Overriding a shared library's symbol with a same-named definition the dynamic loader finds first.",
+  "phrases": [
+    "replace a system function without recompiling the program",
+    "my program calls the wrong function because two .so files define it",
+    "how does LD_PRELOAD swap in another malloc",
+    "want to log every file a closed program opens, without having its source",
+    "libfaketime makes a program believe it is another day, how does it sneak in",
+    "wrote my own malloc in a .so and now the finished program uses mine",
+    "override libc function at load time",
+    "teacher calls a name and another kid with that name answers first, same with my functions"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Options That Control Optimization (GCC)",
+      "url": "https://gcc.gnu.org/onlinedocs/gcc/Optimize-Options.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ELF interposition and -Bsymbolic",
+      "url": "https://maskray.me/blog/2021-05-16-elf-interposition-and-bsymbolic",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

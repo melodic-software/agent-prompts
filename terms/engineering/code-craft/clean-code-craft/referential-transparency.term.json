@@ -1,0 +1,31 @@
+{
+  "term": "Referential transparency",
+  "aka": [],
+  "meaning": "Anywhere in the code, you can swap an expression for its result, or the other way around, and the program still behaves exactly the same.",
+  "definition": "Property that replacing an expression with its value leaves program behavior unchanged.",
+  "phrases": [
+    "can I replace this call with its answer without breaking anything",
+    "reason about code like algebra, equals for equals",
+    "pulling a repeated call into a variable changed what my program does",
+    "may i store the answer of this call once instead of calling it five times",
+    "in excel i can replace =2+3 by 5 and no other cell changes",
+    "i replaced roll() + roll() by 2 * roll() and the numbers came out different",
+    "swap expression with its value safely",
+    "in school i may write 4 instead of 2 + 2 anywhere on the page, in code too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Referential transparency",
+      "url": "https://en.wikipedia.org/wiki/Referential_transparency",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "On domain model purity · Vladimir Khorikov",
+      "url": "https://khorikov.org/posts/2021-05-17-domain-model-purity/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

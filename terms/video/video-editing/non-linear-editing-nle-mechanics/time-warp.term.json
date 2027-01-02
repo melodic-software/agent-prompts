@@ -1,0 +1,44 @@
+{
+  "term": "Time warp",
+  "aka": ["timewarp"],
+  "meaning": "A curve decides which moment of a recording is shown at each instant, so single moments can come earlier, later or backward, for example to line up two performances.",
+  "definition": "Retiming by a keyframed curve that maps output time to source time, varying speed freely.",
+  "phrases": [
+    "bend the timing of one dancer so both land together",
+    "shift single moments of a shot without changing its total length",
+    "draw a curve that decides which frame plays when",
+    "guitarist is a hair behind the beat in one bar only, bend just that bit",
+    "after effects graph where i set which second of the clip shows when",
+    "the man runs, hangs, goes back a little, then on, all in one take",
+    "keyframe curve for playback moments",
+    "same name as the dance in rocky horror, but it's for bending a clip"
+  ],
+  "examples": [
+    {
+      "work": "Avid Media Composer",
+      "kind": "software",
+      "year": null,
+      "how": "A motion effect lets editors shape speed with a graph."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Time-stretching and time-remapping",
+      "url": "https://helpx.adobe.com/after-effects/using/time-stretching-time-remapping.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Importing Sequences",
+      "url": "https://learn.foundry.com/nuke/17.1/content/timeline_environment/conforming/importing_sequences.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Boris FX Post-Production Blog",
+      "url": "https://borisfx.com/blog/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

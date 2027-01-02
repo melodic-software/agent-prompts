@@ -1,0 +1,41 @@
+{
+  "term": "Rate limiting",
+  "aka": [],
+  "meaning": "A service lets each caller make only so many calls per minute and turns away the rest, so that nobody can flood it.",
+  "definition": "Restriction on how many requests a client may make per time window, rejecting or delaying excess.",
+  "phrases": [
+    "my script gets \"too many requests\" errors after a few seconds",
+    "stop one customer from hammering our service with calls",
+    "the login page blocks me for a minute after many quick tries",
+    "a bot fires a thousand requests a second and real visitors cannot get in",
+    "discord says i am sending messages too quickly and makes me wait",
+    "works ten times, then error 429, later it works again",
+    "maximum calls per minute per user",
+    "bouncer lets ten people in per minute, i want one for my website",
+    "rate limit",
+    "429",
+    "rate limiting",
+    "throttling"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "GraphQL: Security",
+      "url": "https://graphql.org/learn/security/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rate limiting",
+      "url": "https://en.wikipedia.org/wiki/Rate_limiting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How we built rate limiting capable of scaling to millions of domains (Cloudflare)",
+      "url": "https://blog.cloudflare.com/counting-things-a-lot-of-different-things/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

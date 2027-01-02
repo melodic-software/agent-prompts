@@ -1,0 +1,31 @@
+{
+  "term": "Mask feathering",
+  "aka": ["Feathering", "Mask blur", "feather", "mask feather"],
+  "meaning": "The border of a selected or cut-out area fades out gradually over some distance instead of stopping at a hard line, so the change inside blends into its surroundings.",
+  "definition": "Softening of a matte's edge, fading its effect from full to none across a pixel band.",
+  "phrases": [
+    "make the edge of my cut-out fade softly instead of a hard line",
+    "brightened a face but you can see the outline of the area",
+    "how to soften the border of a selected area in a photo editor",
+    "made only the sky darker and now there is a visible step at the horizon",
+    "lightroom oval whose effect fades toward the outside instead of stopping",
+    "pulled a second dotted line away from my shape and the edge got mushy",
+    "soften selection border gradually",
+    "a good neck fade at the barber, no hard line, for the area i brightened"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Alpha channels, masks, and mattes, Adobe After Effects",
+      "url": "https://helpx.adobe.com/after-effects/using/alpha-channels-masks-mattes.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Roto, Nuke documentation",
+      "url": "https://learn.foundry.com/nuke/content/reference_guide/draw_nodes/roto.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

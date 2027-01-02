@@ -1,0 +1,31 @@
+{
+  "term": "Gonioreflectometer",
+  "aka": [],
+  "meaning": "A lab machine that moves a lamp and a sensor around a small sample of material, recording how much light bounces back in every direction.",
+  "definition": "Instrument that measures a sample's BRDF across many light and view directions.",
+  "phrases": [
+    "device that measures how real fabric or paint reflects light",
+    "robot arm with lamp and light sensor around a material sample",
+    "where do measured tables of real material reflections come from",
+    "we want our car paint recorded from every side, which apparatus do we buy",
+    "the setup in cornell's light lab that turned a sample under a lamp",
+    "an arm crept around a small tile and took a reading at each stop",
+    "apparatus scans shine all angles",
+    "physios have a tool for joint angles, is there one for how surfaces throw light"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Physically Based Rendering, 4th ed.: Measured BSDFs",
+      "url": "https://pbr-book.org/4ed/Reflection_Models/Measured_BSDFs",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Gonioreflectometer",
+      "url": "https://en.wikipedia.org/wiki/Gonioreflectometer",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

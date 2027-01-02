@@ -1,0 +1,31 @@
+{
+  "term": "Agentic RAG",
+  "aka": ["agentic retrieval", "agentic retrieval-augmented generation"],
+  "meaning": "An assistant researches like a person: it plans its own searches, picks where to look, judges the findings, and searches again until it can answer.",
+  "definition": "Retrieval-augmented generation in which agents control retrieval: tools, queries and when to stop.",
+  "phrases": [
+    "AI that keeps searching different places until it has enough to answer",
+    "I want my document bot to plan its own research steps",
+    "research mode where the assistant searches many pages and then writes a report",
+    "one lookup is never enough for my topic, i need it to dig like a journalist",
+    "perplexity deep research visits dozens of sites and decides itself where to go next",
+    "i can watch it try another database, throw results away and change its plan",
+    "ai plans and runs own research",
+    "like a detective who decides himself which door to knock on next"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Search tools for context engineering | Elasticsearch Labs",
+      "url": "https://www.elastic.co/search-labs/blog/search-tools-context-engineering",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG",
+      "url": "https://arxiv.org/abs/2501.09136",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

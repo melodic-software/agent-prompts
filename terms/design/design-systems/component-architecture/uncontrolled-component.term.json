@@ -1,0 +1,37 @@
+{
+  "term": "Uncontrolled component",
+  "aka": ["uncontrolled"],
+  "meaning": "A form field that remembers by itself what was typed; the surrounding code gives only a starting value and reads the result when needed.",
+  "definition": "Component holding its own state internally, taking at most an initial value from its parent.",
+  "phrases": [
+    "let the text box keep its own value until I submit",
+    "read a form field only at the end, not on every keystroke",
+    "React input with defaultValue and a ref instead of value",
+    "my big form gets sluggish because every letter i type redraws everything",
+    "react hook form mostly leaves fields alone until submit, what is that kind of input called",
+    "i type into the box and my code knows nothing about it until i press send",
+    "input stores its own text react",
+    "a guest book i only read in the evening, but it's a text field in react"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Sharing State Between Components - React",
+      "url": "https://react.dev/learn/sharing-state-between-components",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Packages ui",
+      "url": "https://developer.wordpress.org/block-editor/reference-guide/packages/packages-ui/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Cloudscape Design System",
+      "url": "https://cloudscape.design/get-started/dev-guides/state-management/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

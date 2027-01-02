@@ -1,0 +1,37 @@
+{
+  "term": "Attack time",
+  "aka": ["attack", "compressor attack"],
+  "meaning": "The setting for how quickly an automatic volume reducer clamps down once a sound gets too loud; slower lets the initial hit of a drum through.",
+  "definition": "Compressor setting for how quickly gain reduction takes hold after the signal exceeds the compression threshold.",
+  "phrases": [
+    "my drums lost their punch after I evened out the volume",
+    "let the first hit through before the volume gets pulled down",
+    "knob that decides how fast loud sounds get turned down",
+    "my kick gets eaten the instant it starts, which setting makes the squashing wait",
+    "the 1176 knob that works backwards, turned up means faster",
+    "i set it from 1 to 30 milliseconds and the snare cracks again",
+    "how soon the squashing starts",
+    "how quickly does the bouncer grab the loud guy, as a knob for drums"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Live Audio Effect Reference (Ableton Reference Manual)",
+      "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dynamic range compression",
+      "url": "https://en.wikipedia.org/wiki/Dynamic_range_compression",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Adaptive sampling",
+  "aka": [],
+  "meaning": "The renderer spends extra work only on the parts of the picture that are still grainy and stops early on parts that already look clean.",
+  "definition": "Sampling method that spends more samples per pixel where noise or detail remains, and fewer elsewhere.",
+  "phrases": [
+    "stop rendering pixels that are already clean and focus on grainy ones",
+    "plain wall takes as long to render as the complicated glass",
+    "render setting with a noise threshold so easy areas finish sooner",
+    "the plain sky gets as many rays as the hair, such a waste of time",
+    "in blender some parts finish early and only the difficult bits go on",
+    "the smooth wall stops changing while the machine is still busy with the vase",
+    "more rays only where grainy",
+    "when i iron i only press longer on the wrinkles, can rendering do that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Blender Manual: Sampling",
+      "url": "https://docs.blender.org/manual/en/latest/render/cycles/render_settings/sampling.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Physically Based Rendering: Sampling Theory",
+      "url": "https://pbr-book.org/4ed/Sampling_and_Reconstruction/Sampling_Theory",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

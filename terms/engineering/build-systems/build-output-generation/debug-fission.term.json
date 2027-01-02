@@ -1,0 +1,31 @@
+{
+  "term": "Debug Fission",
+  "aka": ["split debug info", "DWARF fission"],
+  "meaning": "Most of the information for finding bugs stays in side files next to each compiled piece, so the final joining step reads far less, needs less memory and finishes sooner.",
+  "definition": "Compilation mode writing most DWARF debug information to separate object files that the linker skips.",
+  "phrases": [
+    "linker runs out of memory when I compile with debugging information",
+    "make linking faster but still be able to step through the code",
+    "huge C++ project takes minutes to link only in debug mode",
+    "our c++ binary with symbols is six gigabytes and joining it eats all ram",
+    "like microsoft's pdb files with symbols outside the exe, but on linux",
+    "gcc put .dwo files beside my .o files, what are they for",
+    "debug symbols separate .dwo files",
+    "bookbinder leaves the heavy notes in side folders so binding goes quicker, for c++"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DebugFission",
+      "url": "https://gcc.gnu.org/wiki/DebugFission",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distribution of debug information",
+      "url": "https://maskray.me/blog/2022-10-30-distribution-of-debug-information",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

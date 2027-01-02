@@ -1,0 +1,49 @@
+{
+  "term": "Sampling steps",
+  "aka": ["Inference steps", "Denoising steps"],
+  "meaning": "The setting for how many rounds an image maker takes to turn static into a picture; more is slower.",
+  "definition": "Number of iterative denoising updates a diffusion or flow model performs to produce one output.",
+  "phrases": [
+    "what does the steps slider do in image AI",
+    "my generated pictures look mushy at 5 rounds",
+    "faster generation by doing fewer passes",
+    "is 50 better than 20 when making images",
+    "how many times it cleans the noise",
+    "speed versus quality knob in the generator",
+    "turbo models only need 4 of these",
+    "number of iterations to draw the picture"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Wan",
+      "url": "https://huggingface.co/docs/diffusers/api/pipelines/wan",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Stable Diffusion 3: Research Paper",
+      "url": "https://stability.ai/news/stable-diffusion-3-research-paper",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AssetGen: Deployable 3D Asset Generation at Interactive Speed",
+      "url": "https://arxiv.org/pdf/2605.26137",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Stable Diffusion",
+      "url": "https://en.wikipedia.org/wiki/Stable_Diffusion",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The paradox of diffusion distillation",
+      "url": "https://sander.ai/2024/02/28/paradox.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

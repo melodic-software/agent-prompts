@@ -1,0 +1,38 @@
+{
+  "term": "Digital signature",
+  "aka": ["asymmetric signature"],
+  "meaning": "A mark on a file that only its author could make but everyone can check, proving who approved it and that nothing changed since.",
+  "definition": "Value made with a private key, verifiable with the public key, proving data integrity and signer authenticity.",
+  "phrases": [
+    "prove that this software update really comes from its maker",
+    "anyone should be able to check my document but nobody should fake my approval",
+    "computer warns that the program comes from an unknown publisher",
+    "need to approve a contract by email so that it can't be changed afterwards",
+    "iphone only runs apps that carry apple's approval, how is that approval attached",
+    "pdf shows a bar on top saying who approved it and that nothing was modified",
+    "prove author and unchanged file publicly",
+    "grandpa's wax seal with his ring, but for computer files"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Acrobat",
+      "kind": "software",
+      "year": null,
+      "how": "Signs PDF documents and shows whether a signature is valid."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FIPS 186-5: Digital Signature Standard",
+      "url": "https://csrc.nist.gov/pubs/fips/186-5/final",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Digital signature",
+      "url": "https://en.wikipedia.org/wiki/Digital_signature",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Register-based virtual machine",
+  "aka": ["Register VM", "Register-based VM"],
+  "meaning": "An interpreter design where each instruction says exactly which numbered slots to read and write, like \"add slot 1 and slot 2 into slot 3\".",
+  "definition": "Virtual machine whose instructions name virtual registers as operands and destinations.",
+  "phrases": [
+    "interpreter where instructions name numbered slots instead of pushing and popping",
+    "reduce the number of instructions my script interpreter has to run",
+    "how do Lua's internal instructions work",
+    "my interpreter pushes and pops all day, is there a layout with fewer steps",
+    "android's dalvik worked like this, unlike normal java",
+    "the listing says add 3 1 2, so nothing gets pushed anywhere",
+    "opcode with three operand numbers",
+    "labeled drawers and no pile of plates, that's how this interpreter keeps its things"
+  ],
+  "examples": [
+    {
+      "work": "Dalvik",
+      "kind": "software",
+      "year": null,
+      "how": "Android's former virtual machine ran register-based bytecode."
+    },
+    {
+      "work": "Lua",
+      "kind": "software",
+      "year": null,
+      "how": "Since version 5.0 its instructions address numbered registers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Implementation of Lua 5.0",
+      "url": "https://www.lua.org/doc/jucs05.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Virtual Machine",
+      "url": "https://craftinginterpreters.com/a-virtual-machine.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Critical path analysis",
+  "aka": [],
+  "meaning": "Finding the longest chain of steps that wait on each other in a job with many parallel parts, because only shortening that chain makes the whole job finish sooner.",
+  "definition": "Analysis finding the longest chain of dependent tasks, which bounds the minimum total time.",
+  "phrases": [
+    "I sped up several steps but the whole job still takes just as long",
+    "find which chain of dependent steps decides when everything is finished",
+    "parallel software build stays slow even after adding more machines",
+    "which of these 40 build steps should i speed up so we finish earlier",
+    "gantt chart with the red bars you may not delay",
+    "everything runs side by side, but one string of arrows is the longest",
+    "longest chain of dependent tasks",
+    "the roast decides when we eat, not the salad, which step is my program's roast"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Lightweight Critical Path Analysis, Holistic Trace Analysis",
+      "url": "https://hta.readthedocs.io/en/latest/source/features/lightweight_critical_path_analysis.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Critical path method",
+      "url": "https://en.wikipedia.org/wiki/Critical_path_method",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

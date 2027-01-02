@@ -1,0 +1,31 @@
+{
+  "term": "Associativity property",
+  "aka": [],
+  "meaning": "I want to check that grouping does not matter: joining the first two pieces and then the third must give the same as starting with the last two.",
+  "definition": "Property that regrouping operands leaves the result unchanged: (a + b) + c = a + (b + c).",
+  "phrases": [
+    "result changes depending on which pairs I combine first",
+    "test that combining in any grouping gives the same answer",
+    "parallel sum of chunks differs from adding them one after another",
+    "merging monday with tuesday and then wednesday gives another report than starting with the later two",
+    "in javascript 0.1 plus 0.2 plus 0.3 comes out different depending on the brackets",
+    "i move the brackets and the answer must not change",
+    "brackets don't matter, test it",
+    "glue a to b then c, or b to c then a in front, same plank?"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Delta State Replicated Data Types",
+      "url": "https://arxiv.org/pdf/1603.01529",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Associative property",
+      "url": "https://en.wikipedia.org/wiki/Associative_property",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

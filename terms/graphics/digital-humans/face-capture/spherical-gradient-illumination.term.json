@@ -1,0 +1,31 @@
+{
+  "term": "Spherical gradient illumination",
+  "aka": ["gradient illumination"],
+  "meaning": "Instead of hundreds of flashes, a face is photographed under a few smooth light fades from all around, which reveals which way each spot of skin points.",
+  "definition": "Capture under smooth spherical lighting gradients, from which per-pixel surface normals are computed.",
+  "phrases": [
+    "scan pores with only a few light patterns in a dome",
+    "light fading from top to bottom all around the actor's face",
+    "get fine surface direction from photos in a few seconds",
+    "actor can't hold still for hundreds of flashes, is there a faster pore scan",
+    "for the 2009 avatar scans the lamps went from bright to dark around the actor",
+    "ball of lamps is bright above and dark below, then left to right, then even",
+    "brightness ramps around head, surface direction",
+    "shade from above, left and front, and you know how each leaf is tilted"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Rapid Acquisition of Specular and Diffuse Normal Maps",
+      "url": "https://vgl.ict.usc.edu/Research/FaceScanning/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Relightable Neural Human Assets from Multi-view Gradient Illuminations",
+      "url": "https://arxiv.org/pdf/2212.07648v3.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

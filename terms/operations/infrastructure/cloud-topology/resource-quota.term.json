@@ -1,0 +1,31 @@
+{
+  "term": "Resource quota",
+  "aka": [],
+  "meaning": "Each team on our shared cluster may use only so much processor, memory and storage in total; beyond that, new programs are refused.",
+  "definition": "Hard limit on aggregate resource consumption by a namespace, project or tenant.",
+  "phrases": [
+    "limit how much of the shared cluster each team can use",
+    "new container refused because our team has used up its share",
+    "cap the total memory for one project on a shared platform",
+    "one group started 200 containers and left no memory for the rest of us",
+    "kubernetes says forbidden because our namespace already used its 16 gigabytes",
+    "i cannot start anything new until i delete one of our old programs",
+    "maximum cpu and memory per namespace",
+    "every class gets only so many copier sheets a month, same for our computers please"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Kubernetes documentation: Resource Quotas",
+      "url": "https://kubernetes.io/docs/concepts/policy/resource-quotas/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cluster multi-tenancy | Google Kubernetes Engine (GKE) | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/kubernetes-engine/docs/concepts/multitenancy-overview",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

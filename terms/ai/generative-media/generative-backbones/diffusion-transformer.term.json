@@ -1,0 +1,44 @@
+{
+  "term": "Diffusion transformer",
+  "aka": ["DiT"],
+  "meaning": "An image or video AI that removes speckle with the kind of network behind chatbots: it cuts the picture into small patches and lets every patch look at all others.",
+  "definition": "Denoising network built as a transformer over latent patches, replacing the convolutional U-Net backbone.",
+  "phrases": [
+    "which network design do newer video generators use",
+    "image model that gets better simply by making it bigger",
+    "is there a picture AI built like a chatbot inside",
+    "our picture network stopped improving with size, what do the big labs use now",
+    "what is sora built on, the patches thing openai wrote about",
+    "the picture is cut into little squares and every square talks with all the others",
+    "patches instead of u-net for images",
+    "like a puzzle where each piece phones all other pieces before it gets its color"
+  ],
+  "examples": [
+    {
+      "work": "Sora",
+      "kind": "software",
+      "year": null,
+      "how": "OpenAI described its video model as built on this design."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Scalable Diffusion Models with Transformers",
+      "url": "https://arxiv.org/abs/2212.09748",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sparse Mixture-of-Experts Routing in Visual Diffusion Transformers",
+      "url": "https://huggingface.co/papers/2605.19378.md",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Diffusion model",
+      "url": "https://en.wikipedia.org/wiki/Diffusion_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

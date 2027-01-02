@@ -1,0 +1,50 @@
+{
+  "term": "Linter",
+  "aka": ["lint tool"],
+  "meaning": "A program that reads your code without running it and underlines likely mistakes, suspicious habits and breaches of the team's style rules.",
+  "definition": "Static analysis tool that checks source code against rules for likely bugs, suspicious constructs and style violations.",
+  "phrases": [
+    "squiggly lines in my editor about unused variables, what makes them",
+    "want something that points out sloppy code before my colleagues do",
+    "a build failed because of an unused import, which program complains",
+    "i keep forgetting to use variables i made and want a tool that nags me about it",
+    "yellow underlines in vs code that show up before i even run my javascript",
+    "wavy line under my code, i hover and it says this is never used",
+    "program that flags sloppy code",
+    "spell checker, but for programming instead of letters to grandma"
+  ],
+  "examples": [
+    {
+      "work": "ESLint",
+      "kind": "software",
+      "year": null,
+      "how": "Checks JavaScript code against rules that a team can configure."
+    },
+    {
+      "work": "Pylint",
+      "kind": "software",
+      "year": null,
+      "how": "Reports errors and style problems in Python code."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Getting started, mypy documentation",
+      "url": "https://mypy.readthedocs.io/en/stable/getting_started.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Checker Framework Manual",
+      "url": "https://checkerframework.org/manual/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Linter (software)",
+      "url": "https://en.wikipedia.org/wiki/Linter_(software)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

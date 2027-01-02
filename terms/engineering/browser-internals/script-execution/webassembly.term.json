@@ -1,0 +1,38 @@
+{
+  "term": "WebAssembly",
+  "aka": ["Wasm"],
+  "meaning": "Programs written in languages such as C++ or Rust run inside a web page at almost the speed of installed software, without a plugin.",
+  "definition": "Portable binary instruction format, a compilation target that runs sandboxed at near-native speed.",
+  "phrases": [
+    "run my C++ program inside a web page",
+    "browser version of a desktop design program is surprisingly fast",
+    "JavaScript is too slow for my video filter",
+    "i have an old c library for pdf files and want it in the browser",
+    "google earth runs in chrome without installing anything, with which technique",
+    "the page downloads strange binary code, not javascript, and runs it",
+    "compile c or rust for browser",
+    "flash is dead, what do people use now for fast 3d games on websites"
+  ],
+  "examples": [
+    {
+      "work": "Figma",
+      "kind": "website",
+      "year": null,
+      "how": "The design editor runs compiled C++ code in the browser."
+    }
+  ],
+  "sources": [
+    {
+      "title": "WebAssembly",
+      "url": "https://webassembly.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WebAssembly",
+      "url": "https://en.wikipedia.org/wiki/WebAssembly",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

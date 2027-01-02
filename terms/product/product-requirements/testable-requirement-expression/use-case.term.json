@@ -1,0 +1,44 @@
+{
+  "term": "Use case",
+  "aka": [],
+  "meaning": "A step-by-step written account of how someone and a system work together to reach one aim, including what happens when something goes wrong along the way.",
+  "definition": "Description of actor-system interaction toward a goal, with a main success scenario and extensions.",
+  "phrases": [
+    "write down step by step what the customer and system each do",
+    "document with main success path and what happens when things go wrong",
+    "stick figures joined to ovals in a software diagram",
+    "describe what happens when a customer pays, also when the card is refused",
+    "taking cash from an atm written as steps, including what if the pin is wrong",
+    "1. she clicks pay 2. system asks for the card 3. if declined, go back",
+    "numbered steps between person and system",
+    "a recipe that also says what to do if the dough won't rise, for software"
+  ],
+  "examples": [
+    {
+      "work": "Writing Effective Use Cases",
+      "kind": "book",
+      "year": 2000,
+      "how": "Alistair Cockburn's guide to writing them as text."
+    },
+    {
+      "work": "Unified Modeling Language",
+      "kind": "standard",
+      "year": 1997,
+      "how": "Includes a diagram of actors and their use cases."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HangoutVR (HoVR)",
+      "url": "https://scholar.uc.edu/downloads/mp48sf33q?locale=fr",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Use case",
+      "url": "https://en.wikipedia.org/wiki/Use_case",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

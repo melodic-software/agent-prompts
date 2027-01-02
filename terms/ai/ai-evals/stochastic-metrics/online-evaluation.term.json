@@ -1,0 +1,31 @@
+{
+  "term": "Online evaluation",
+  "aka": ["online eval"],
+  "meaning": "Judging how good an AI product is from what happens with real users while it is running, not from a prepared set of test cases.",
+  "definition": "Evaluation on live production traffic, by grading sampled outputs or tracking user signals.",
+  "phrases": [
+    "the AI passed all our tests but real users complain",
+    "keep scoring the live chatbot while customers are using it",
+    "thumbs up and down under chatbot answers, what are they used for",
+    "how do i see whether the bot is doing well right now, with actual customers",
+    "netflix tries out changes on some viewers at home and watches what happens",
+    "a dashboard with today's chats, how many got solved and how many people gave up",
+    "measure ai quality in live use",
+    "the test kitchen was happy, now i want to know how it tastes to paying guests"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Evaluation concepts (LangSmith documentation)",
+      "url": "https://docs.langchain.com/langsmith/evaluation-concepts",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Productivity Assessment of Neural Code Completion",
+      "url": "https://ar5iv.labs.arxiv.org/html/2205.06537",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

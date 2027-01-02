@@ -1,0 +1,31 @@
+{
+  "term": "Erasure coding",
+  "aka": ["EC"],
+  "meaning": "Instead of keeping full copies, split a file into pieces and add a few calculated extras, so that any lost pieces can be worked out again using much less space.",
+  "definition": "Redundancy scheme that splits data into fragments plus parity, recoverable from a sufficient subset.",
+  "phrases": [
+    "protect against several failed servers without storing everything three times",
+    "recover a file when some of its parts are missing",
+    "cloud storage survives broken disks using only half extra space",
+    "triple copies eat our budget, i want the same safety with half the disks",
+    "par2 files from usenet that fix a download with missing parts",
+    "i deleted three of the twelve parts for fun and the file still came back",
+    "spare fragments rebuild lost parts cheaply",
+    "know any three of the five numbers and my pupils can work out the other two"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "AIS Buckets: Design and Operations",
+      "url": "https://docs.nvidia.com/aistore/bucket.md",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Erasure coding",
+      "url": "https://en.wikipedia.org/wiki/Erasure_coding",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Load more",
+  "aka": ["Load more button"],
+  "meaning": "At the end of the results sits a button. Press it and the next batch appears underneath, while everything you already saw stays in place.",
+  "definition": "Button that appends the next batch of results to the same page on demand.",
+  "phrases": [
+    "button at the bottom that adds further results below the ones I have",
+    "let people ask for the next batch without leaving the current page",
+    "shop shows 24 shoes, then a button to reveal another 24",
+    "page is slow with all 600 comments, visitors should decide whether they want further ones",
+    "google's old image search had a button at the end for further pictures",
+    "i press the button at the very bottom and twenty shoes join the ones above",
+    "button to reveal next batch",
+    "kid wants another spoonful and the plate keeps what's on it, but for a website"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Infinite Scrolling, Pagination Or Load More Buttons?",
+      "url": "https://www.smashingmagazine.com/2016/03/pagination-infinite-scrolling-load-more-buttons/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Infinite Scrolling: When to Use It, When to Avoid It",
+      "url": "https://www.nngroup.com/articles/infinite-scrolling-tips/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

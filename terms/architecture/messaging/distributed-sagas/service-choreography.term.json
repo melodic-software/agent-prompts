@@ -1,0 +1,37 @@
+{
+  "term": "Service choreography",
+  "aka": ["choreography", "event choreography"],
+  "meaning": "Several programs complete a job together without a boss: each one knows by itself what to do when it hears that another has finished something.",
+  "definition": "Decentralized coordination in which services react to one another's events without a central controller.",
+  "phrases": [
+    "let programs react to each other without a central controller",
+    "nobody can see the whole process because every program just reacts",
+    "order placed, then payment and shipping start on their own",
+    "we don't want a boss service, each team should just listen and do its part",
+    "netflix said services reacting to each other got messy before conductor, what was that style",
+    "payment hears order created, warehouse hears paid, and no program is in charge",
+    "decentralized workflow through events only",
+    "dancers who take their cue from each other with nobody in front giving orders"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Choreography pattern - Azure Architecture Center",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/choreography",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Service choreography",
+      "url": "https://en.wikipedia.org/wiki/Service_choreography",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pattern: Saga",
+      "url": "https://microservices.io/patterns/data/saga.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

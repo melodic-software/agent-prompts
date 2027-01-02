@@ -1,0 +1,37 @@
+{
+  "term": "Impossible state",
+  "aka": ["Invalid state", "Illegal state"],
+  "meaning": "A combination of values that the program can hold but that makes no sense in reality, such as \"still loading\" and \"finished\" both being true.",
+  "definition": "State the types or data permit although it is meaningless in the domain.",
+  "phrases": [
+    "the page shows the spinner and the error message together",
+    "several true/false flags that contradict each other",
+    "an order marked as delivered although it has no shipping date",
+    "our system has a door stored as wide open and locked at the same time",
+    "schrodinger's cat in my app, logged in and logged out at once",
+    "i see the message saved and the message failed next to each other",
+    "contradictory flags both true",
+    "the light switch is up and down at once, that cannot be"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Make Impossible States Impossible",
+      "url": "https://kentcdodds.com/blog/make-impossible-states-impossible",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Designing with types: Making illegal states unrepresentable",
+      "url": "https://fsharpforfunandprofit.com/posts/designing-with-types-making-illegal-states-unrepresentable/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "State - Game Programming Patterns",
+      "url": "https://gameprogrammingpatterns.com/state.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

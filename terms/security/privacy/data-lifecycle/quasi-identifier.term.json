@@ -1,0 +1,31 @@
+{
+  "term": "Quasi-identifier",
+  "aka": ["Indirect identifier"],
+  "meaning": "A detail such as birth date, postcode or job title, which names nobody by itself but together with a few others can point to exactly one person.",
+  "definition": "Attribute not identifying alone but identifying when combined with others or external data.",
+  "phrases": [
+    "birth date, sex and postcode together give away who someone is",
+    "which columns are risky even after we delete the names",
+    "harmless details that in combination point to one person",
+    "we dropped the name column, which of the remaining columns still need care",
+    "guess who, the board game, where glasses plus beard plus hat leaves only one person",
+    "my job or my village alone says little, but both together can only be me",
+    "indirect details that combine to identify",
+    "half a fingerprint kind of information, like shoe size plus street"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "De-Identification of Personal Information",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ir/2015/NIST.IR.8053.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Quasi-identifier",
+      "url": "https://en.wikipedia.org/wiki/Quasi-identifier",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

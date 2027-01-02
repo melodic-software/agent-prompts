@@ -1,0 +1,31 @@
+{
+  "term": "Class hierarchy analysis",
+  "aka": ["CHA"],
+  "meaning": "A quick way to find which versions of a method a line might run: assume any version in the declared type or its subtypes, even if never created.",
+  "definition": "Call graph construction that resolves each virtual call to any override within the receiver's declared type hierarchy.",
+  "phrases": [
+    "which overridden methods could this line run, looking only at the family of types",
+    "cheap way to resolve method calls using only inheritance",
+    "compiler turned an overridable method into a direct one, how",
+    "want to get rid of slow virtual calls without tracking which objects exist",
+    "java's hotspot looks which subclasses are loaded and then jumps straight to the method",
+    "line says animal.speak, so i list dog, cat and cow even if nobody makes a cow",
+    "possible overrides from inheritance tree only",
+    "anyone in the family might answer the door, i don't check who is at home"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Static Program Analysis, Møller and Schwartzbach",
+      "url": "https://cs.au.dk/~amoeller/spa/spa.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Program Analysis",
+      "url": "https://cmu-program-analysis.github.io/2024/resources/program-analysis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

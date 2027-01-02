@@ -1,0 +1,31 @@
+{
+  "term": "Futex",
+  "aka": ["Fast userspace mutex"],
+  "meaning": "Threads take turns with a shared number in memory and bother the system's core only when one really has to sleep until another wakes it.",
+  "definition": "Linux system call for waiting on a memory address, letting locks enter the kernel only under contention.",
+  "phrases": [
+    "lock that costs almost nothing when nobody else wants it",
+    "let a thread sleep until a number in memory changes",
+    "trace of a stuck Linux program shows threads waiting on a memory address",
+    "threads taking turns should not cost a trip into the system when nobody waits",
+    "valve got a new variant of it into linux 5.16 so windows games wait faster",
+    "i change a number in memory, call the system, and one sleeping thread gets up",
+    "linux sleep and wake on integer",
+    "toilet door sign for threads: look yourself first, call the attendant only if occupied"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "futex(2), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man2/futex.2.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Futex",
+      "url": "https://en.wikipedia.org/wiki/Futex",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

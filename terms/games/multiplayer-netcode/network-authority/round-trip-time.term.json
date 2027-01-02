@@ -1,0 +1,37 @@
+{
+  "term": "Round-trip time",
+  "aka": ["RTT", "round-trip delay"],
+  "meaning": "How many milliseconds a message needs to reach the other computer and for the reply to come back.",
+  "definition": "Time for a signal to reach the peer plus time for its acknowledgment or reply to return.",
+  "phrases": [
+    "what does the ms number next to players' names mean",
+    "time until the server's answer is back at my computer",
+    "everything on a faraway server reacts late though my internet is fast",
+    "our branch in sydney finds the program sluggish, each click costs a third of a second",
+    "league of legends corner shows 180 ms when i play on the american server",
+    "i type a command and the letters appear a moment later on the remote machine",
+    "there and back time milliseconds network",
+    "shout into the canyon and count until the echo comes back, for internet"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 8289: Controlled Delay Active Queue Management",
+      "url": "https://www.rfc-editor.org/rfc/rfc8289",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Round-trip delay",
+      "url": "https://en.wikipedia.org/wiki/Round-trip_delay",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reliable Ordered Messages - Gaffer On Games",
+      "url": "https://gafferongames.com/post/reliable_ordered_messages/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

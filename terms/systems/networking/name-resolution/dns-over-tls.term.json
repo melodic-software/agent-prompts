@@ -1,0 +1,44 @@
+{
+  "term": "DNS over TLS",
+  "aka": ["DoT"],
+  "meaning": "Website name lookups are encrypted on a separate port of their own, so outsiders cannot read them, but network managers can still see and block that kind of traffic.",
+  "definition": "Protocol that encrypts DNS queries and responses with TLS on dedicated port 853.",
+  "phrases": [
+    "Android has a private name lookup setting, what does it use",
+    "encrypt name lookups for the whole phone, not only the browser",
+    "our firewall blocks port 853, what traffic is that",
+    "want my router to ask for site addresses encrypted, on the port made for that",
+    "adguard home wants an upstream that starts with tls://",
+    "phone says the private lookup server can't be reached on the hotel wifi",
+    "encrypted name lookup own port",
+    "sealed envelopes in a special colour, the postman spots them but can't read them"
+  ],
+  "examples": [
+    {
+      "work": "RFC 7858",
+      "kind": "standard",
+      "year": 2016,
+      "how": "Specifies it and its port."
+    },
+    {
+      "work": "Android 9 Pie",
+      "kind": "software",
+      "year": null,
+      "how": "Introduced the Private DNS setting, which uses it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 7858: DNS over Transport Layer Security",
+      "url": "https://www.rfc-editor.org/rfc/rfc7858.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DNS over TLS",
+      "url": "https://en.wikipedia.org/wiki/DNS_over_TLS",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

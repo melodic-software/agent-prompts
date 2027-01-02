@@ -1,0 +1,31 @@
+{
+  "term": "Audio latency",
+  "aka": ["latency"],
+  "meaning": "The annoying delay between doing something, such as striking a key or singing into a microphone, and hearing it from the computer.",
+  "definition": "End-to-end delay from audio input or trigger to audible output, usually in milliseconds.",
+  "phrases": [
+    "I press a key and hear the note a moment later",
+    "singing with headphones on, my own voice comes back late",
+    "guitar through the computer feels sluggish to play",
+    "can't play drums on my pad, everything comes out late",
+    "strumming in rocksmith and the note reaches me too late",
+    "i hit the pad, tiny pause, then the drum sounds",
+    "late sound after key press",
+    "my computer piano is slow to answer, like a phone call to australia"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Low Latency Audio - Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/windows-hardware/drivers/audio/low-latency-audio",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Latency (audio)",
+      "url": "https://en.wikipedia.org/wiki/Latency_(audio)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

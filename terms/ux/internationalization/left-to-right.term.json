@@ -1,0 +1,43 @@
+{
+  "term": "Left-to-right",
+  "aka": ["LTR"],
+  "meaning": "The reading direction of English, where lines start at the left and move rightwards, and layouts usually follow suit.",
+  "definition": "Writing direction in which text and layout progress from left to right.",
+  "phrases": [
+    "direction English is read",
+    "setting for normal text flow versus Arabic",
+    "dir attribute value for European languages",
+    "my phone number flips inside Hebrew text, which direction should it have",
+    "layout that starts at the left side",
+    "opposite of how Arabic is written",
+    "force a code snippet to read the normal way",
+    "which way the lines go in Western languages"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RTL Guidelines (Firefox Source Docs)",
+      "url": "https://firefox-source-docs.mozilla.org/code-quality/coding-style/rtl_guidelines.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Support different languages and cultures (Android)",
+      "url": "https://developer.android.com/training/basics/supporting-devices/languages",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Navigating Comics: strategies of reading comic page layouts",
+      "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2013.00186/full",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Accessibility checklist for multilingual websites: What developers miss | SimpleLocalize",
+      "url": "https://simplelocalize.io/blog/posts/website-accessibility/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Smoothing length",
+  "aka": ["smoothing radius", "kernel radius"],
+  "meaning": "The setting that decides how far each water particle looks for neighbors: large makes thick, soft water, small gives detail but can fall apart.",
+  "definition": "Length setting the radius of each particle's smoothing kernel.",
+  "phrases": [
+    "how far should each water particle look for its neighbors",
+    "my particle water looks blobby, which distance setting do I lower",
+    "particle fluid falls apart when each one has too few neighbors",
+    "my splash breaks into lonely single dots, do they need a wider reach",
+    "slider for the circle around each dot in a liquid tutorial, big got mushy",
+    "everything inside the circle around a water ball counts, how big a circle",
+    "particle water reach too short",
+    "how far can every little water dot see its friends"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Smoothed-particle hydrodynamics",
+      "url": "https://en.wikipedia.org/wiki/Smoothed-particle_hydrodynamics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Position Based Fluids",
+      "url": "https://mmacklin.com/pbf_sig_preprint.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "splashsurf: surface reconstruction for particle data",
+      "url": "https://github.com/InteractiveComputerGraphics/splashsurf",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

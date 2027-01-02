@@ -1,0 +1,37 @@
+{
+  "term": "Penetration testing",
+  "aka": ["pentest", "penetration test"],
+  "meaning": "Hiring someone, with permission, to try to break into your system and report how they managed it.",
+  "definition": "Authorized simulated attack that tries to exploit weaknesses in a system to show real risk.",
+  "phrases": [
+    "Can we pay someone to try hacking our site?",
+    "Customer requires a yearly test where experts attack us",
+    "ethical hacker report before launching an app",
+    "what is it called when you break in to find holes",
+    "have an agent try to break my login, with permission",
+    "friendly attack to check our defenses",
+    "security consultants found a way into the network for us",
+    "is running a scanner the same as a real hacking test"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Architecture strategies for security testing - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/security/test",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Open Challenges in Multi-Agent Security: Towards Secure Systems of Interacting AI Agents",
+      "url": "https://arxiv.org/pdf/2505.02077",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Vulnerability (computer security)",
+      "url": "https://en.wikipedia.org/wiki/Vulnerability_(computer_security)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

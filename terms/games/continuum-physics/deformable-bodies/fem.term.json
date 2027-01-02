@@ -1,0 +1,37 @@
+{
+  "term": "FEM",
+  "aka": ["finite element method"],
+  "meaning": "A solid thing is divided into many small connected blocks, and the bending of each is calculated, to find how the whole squashes, bends or breaks.",
+  "definition": "Numerical method dividing a body into simple elements and solving their assembled equations.",
+  "phrases": [
+    "calculate how a bridge bends by dividing it into small blocks",
+    "accurate squashy flesh or rubber made of many tiny pyramids",
+    "colorful stress picture engineers use to see where a part breaks",
+    "will my 3d printed bracket hold 20 kilos, test it before printing",
+    "solidworks picture where the part goes from blue to red under load",
+    "i cut the beam into little bricks on screen and push on the end",
+    "mesh part load test computer",
+    "dentist wants to see in rainbow colors where a crown would crack"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Soft Bodies - PhysX documentation",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.1.0/docs/SoftBodies.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memory-Efficient Object-Oriented Programming on GPUs",
+      "url": "https://arxiv.org/pdf/1908.05845",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Finite element method",
+      "url": "https://en.wikipedia.org/wiki/Finite_element_method",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

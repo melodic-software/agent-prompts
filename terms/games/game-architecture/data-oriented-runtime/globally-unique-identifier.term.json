@@ -1,0 +1,44 @@
+{
+  "term": "Globally unique identifier",
+  "aka": ["GUID", "UUID"],
+  "meaning": "A very long label that any computer can make up by itself for a thing, without asking anyone, and that practically never equals another label anywhere.",
+  "definition": "128-bit identifier, practically unique without central coordination, usually written as 32 hexadecimal digits.",
+  "phrases": [
+    "long code with letters, digits and dashes in a file name",
+    "give records a label on many computers without numbers ever clashing",
+    "saved game must recognize the same chest again after loading",
+    "phones create notes offline, and later the note numbers collide",
+    "the windows registry is full of those codes in curly brackets",
+    "the address of my document contains 32 random looking characters in five groups",
+    "random unique code without server",
+    "no two snowflakes are supposed to match, i need numbers like that for my museum's objects"
+  ],
+  "examples": [
+    {
+      "work": "RFC 9562",
+      "kind": "standard",
+      "year": 2024,
+      "how": "Defines the current formats of these identifiers."
+    },
+    {
+      "work": "Windows",
+      "kind": "software",
+      "year": null,
+      "how": "Uses them to identify software components in the registry."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 9562: Universally Unique IDentifiers (UUIDs)",
+      "url": "https://www.rfc-editor.org/rfc/rfc9562.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Universally unique identifier",
+      "url": "https://en.wikipedia.org/wiki/Universally_unique_identifier",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

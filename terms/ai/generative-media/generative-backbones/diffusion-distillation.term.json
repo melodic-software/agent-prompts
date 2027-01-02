@@ -1,0 +1,31 @@
+{
+  "term": "Diffusion distillation",
+  "aka": [],
+  "meaning": "Training a fast copy of an image AI that makes in one to a few rounds nearly the same picture for which the slow original needs dozens.",
+  "definition": "Knowledge distillation of a diffusion teacher into a cheaper student, chiefly to cut the number of sampling steps.",
+  "phrases": [
+    "make my image model finish in four steps instead of fifty",
+    "why are turbo versions of image models so much faster",
+    "pictures appear while I type, how is that possible",
+    "server bill is huge since each image needs fifty rounds, can fewer be taught",
+    "flux schnell needs only four steps while the big flux needs many",
+    "old model counts to 40, new one counts to 4, pictures look alike",
+    "teach fast student image model",
+    "boil a long lecture down to a cheat sheet that gives the same answers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Adversarial Diffusion Distillation",
+      "url": "https://arxiv.org/abs/2311.17042",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The paradox of diffusion distillation",
+      "url": "https://sander.ai/2024/02/28/paradox.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

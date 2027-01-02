@@ -1,0 +1,31 @@
+{
+  "term": "Popover",
+  "aka": ["Flyout"],
+  "meaning": "A small floating box that opens beside the button you clicked, with a few options or details, and closes when you click elsewhere.",
+  "definition": "Non-modal floating panel anchored to its trigger, holding text or controls.",
+  "phrases": [
+    "click a button and a little box with settings opens right next to it",
+    "show a few extra options without leaving the page or dimming it",
+    "clicking an event in the calendar shows its details beside it",
+    "choosing a color needs a little space by the button, not a whole new page",
+    "in google docs i click the text color letter and a small palette hangs under it",
+    "i clicked, a little box stuck to it, i clicked somewhere else and it was gone",
+    "small floating panel next to button",
+    "the thing i touched blew a soap bubble with a few switches inside"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Buttons, Windows app design",
+      "url": "https://learn.microsoft.com/en-us/windows/apps/design/controls/buttons",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Popover (GUI)",
+      "url": "https://en.wikipedia.org/wiki/Popover_(GUI)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

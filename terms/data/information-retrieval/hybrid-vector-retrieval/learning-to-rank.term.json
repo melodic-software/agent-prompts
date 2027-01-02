@@ -1,0 +1,44 @@
+{
+  "term": "Learning to rank",
+  "aka": ["LTR", "Machine-learned ranking"],
+  "meaning": "Letting a computer learn from examples of good and bad results how to put search results in the best order, instead of setting the rules by hand.",
+  "definition": "Supervised machine learning that trains a model to order documents by relevance to a query.",
+  "phrases": [
+    "I keep adjusting weights by hand and the result order never gets right",
+    "teach the system from clicks and ratings which results belong on top",
+    "how do travel sites learn which hotels to show first",
+    "we have a year of clicks, can the machine work out the best order itself",
+    "airbnb trained a model on bookings to decide which flats come first",
+    "i show it pairs, this one is better than that one, and it picks up the rule",
+    "train model on clicks for sorting",
+    "like a waiter who notices which dishes sell and moves them up the menu"
+  ],
+  "examples": [
+    {
+      "work": "Yahoo! Learning to Rank Challenge",
+      "kind": "event",
+      "year": 2010,
+      "how": "Teams competed to learn the best order of web results."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Learning to Rank",
+      "url": "https://xgboost.readthedocs.io/en/stable/tutorials/learning_to_rank.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reciprocal Rank Fusion outperforms Condorcet and individual Rank Learning Methods",
+      "url": "https://plg.uwaterloo.ca/~gvcormac/cormacksigir09-rrf.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Learning to rank",
+      "url": "https://en.wikipedia.org/wiki/Learning_to_rank",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

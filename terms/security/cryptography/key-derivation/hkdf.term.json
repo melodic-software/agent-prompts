@@ -1,0 +1,47 @@
+{
+  "term": "HKDF",
+  "aka": [
+    "HMAC-based key derivation function",
+    "HMAC-based extract-and-expand key derivation function"
+  ],
+  "meaning": "A standard two-step recipe that first condenses a strong but uneven shared secret into one clean key, then stretches it into several labeled keys.",
+  "definition": "HMAC-based KDF that extracts a pseudorandom key from input keying material, then expands it.",
+  "phrases": [
+    "get several separate keys from one shared secret after a handshake",
+    "standard recipe: first condense the secret, then expand it with labels",
+    "which function does TLS 1.3 use to make its session keys",
+    "i have the raw result from x25519, how do i get two proper keys out of it",
+    "signal's ratchet keeps squeezing new keys out of old ones, which recipe does it name",
+    "function wants salt, info and length, what do i write into info",
+    "extract then expand session keys",
+    "boil the soup down to one cube, then make several labelled cups from it"
+  ],
+  "examples": [
+    {
+      "work": "RFC 5869",
+      "kind": "standard",
+      "year": 2010,
+      "how": "Defines the function and its two steps."
+    },
+    {
+      "work": "Signal",
+      "kind": "software",
+      "year": null,
+      "how": "Derives its message keys with it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 5869: HMAC-based Extract-and-Expand Key Derivation Function (HKDF)",
+      "url": "https://www.rfc-editor.org/rfc/rfc5869",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HKDF",
+      "url": "https://en.wikipedia.org/wiki/HKDF",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

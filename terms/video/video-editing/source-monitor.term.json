@@ -1,0 +1,31 @@
+{
+  "term": "Source monitor",
+  "aka": ["source viewer"],
+  "meaning": "The preview window for looking at one raw clip and marking the bit you want before putting it into the edit.",
+  "definition": "Viewer showing an unedited source clip, used to choose the part to add to the edit.",
+  "phrases": [
+    "Which of the two preview windows shows the raw clip?",
+    "I want to preview footage and mark a section before adding it",
+    "The left screen in editing programs, what is it for?",
+    "Pick start and end of a take before dropping it in",
+    "window for checking unedited clip, choosing part",
+    "Is it the input screen next to the output screen?",
+    "My editing app needs a second preview for footage from the bin",
+    "Tutorial says load the take there and set your marks"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using Source Monitor and Program Monitor in Premiere Elements | Premiere Elements",
+      "url": "https://helpx.adobe.com/dk/premiere-elements/desktop/workspace-and-workflow/using-source-monitor.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

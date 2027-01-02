@@ -1,0 +1,37 @@
+{
+  "term": "Ground truth",
+  "aka": [],
+  "meaning": "What is really so, known from direct observation or measurement, against which a guess, a prediction or a computed picture is checked.",
+  "definition": "Verified actual values, from direct observation or labeling, against which predictions are checked.",
+  "phrases": [
+    "how do I know the real answer to compare the prediction with",
+    "check the satellite map by going there and looking",
+    "compare the computed depth with what a laser measured",
+    "the model says there are 40 trees, how do i find out how many there are",
+    "weather app says sunny, i look out of the window and it rains, what's the window called",
+    "somebody walks the field with a tape measure to see if the drone picture is right",
+    "actual reality versus predicted",
+    "detective: not what the witness thinks, what truly happened, for checking computers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Metrics and scoring",
+      "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Quantifying Point-Prediction Uncertainty in Neural Networks via Residual Estimation with an I/O Kernel",
+      "url": "https://arxiv.org/pdf/1906.00588",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ground truth",
+      "url": "https://en.wikipedia.org/wiki/Ground_truth",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

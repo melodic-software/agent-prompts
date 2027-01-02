@@ -1,0 +1,45 @@
+{
+  "term": "Initiative order",
+  "aka": ["Initiative", "turn order"],
+  "meaning": "When a fight begins, everyone rolls a die or compares quickness, and the results decide who acts first, second and third.",
+  "definition": "Turn sequence of combatants, set by initiative rolls, speed stats or both.",
+  "phrases": [
+    "we all roll a die when combat starts to see who goes first",
+    "portraits in a row show which fighter moves next",
+    "decide fairly in which sequence heroes and monsters act in a fight",
+    "everyone shouts at once when a fight starts, how do i sort who goes when",
+    "the faces along the top of baldur's gate 3 after everyone has rolled",
+    "he wrote our names on a list, i rolled 4 and had to wait till last",
+    "who acts first combat roll",
+    "drawing numbers at the butcher's, but for hitting goblins"
+  ],
+  "examples": [
+    {
+      "work": "Dungeons & Dragons",
+      "kind": "game",
+      "year": 1974,
+      "how": "Players roll at the start of combat to sort turns."
+    }
+  ],
+  "sources": [
+    {
+      "title": "System Reference Document 5.1",
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Initiative (role-playing games)",
+      "url": "https://en.wikipedia.org/wiki/Initiative_(role-playing_games)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Combat (Pathfinder SRD)",
+      "url": "https://www.d20pfsrd.com/gamemastering/combat/",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

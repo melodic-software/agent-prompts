@@ -1,0 +1,31 @@
+{
+  "term": "Text-to-audio",
+  "aka": ["T2A", "Text-to-audio generation"],
+  "meaning": "Typing a description like rain on a tin roof and getting that sound back.",
+  "definition": "Generation of audio from a text prompt.",
+  "phrases": [
+    "make a sound effect by describing it",
+    "AI that creates noises from words",
+    "I want a creaking door sound without recording",
+    "generate background ambience from a sentence",
+    "type dog barking in a cave and hear it",
+    "sound maker from a written prompt",
+    "not speech, just any audio I describe",
+    "where to get custom whooshes for my video"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "MMAudio: Taming Multimodal Joint Training for High-Quality Video-to-Audio Synthesis",
+      "url": "https://arxiv.org/abs/2412.15322",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GraphRAG",
+      "url": "https://en.wikipedia.org/wiki/GraphRAG",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

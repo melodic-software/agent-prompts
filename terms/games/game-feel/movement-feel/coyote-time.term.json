@@ -1,0 +1,38 @@
+{
+  "term": "Coyote time",
+  "aka": ["coyote jump"],
+  "meaning": "You run off a ledge, press jump a split second too late, and the game still lets you jump as if you were on the ground.",
+  "definition": "Grace period after leaving a ledge in which a jump input still registers.",
+  "phrases": [
+    "I can still jump just after running off a platform",
+    "players say they pressed jump but fell off the edge",
+    "the late jump off a ledge that Celeste allows",
+    "testers swear they pressed in time, but the hero drops like a stone at the edge",
+    "road runner cartoons, where he's already over the abyss and doesn't fall yet",
+    "there's already air under my feet and he still takes off when i press",
+    "late jump after leaving platform",
+    "is there a bit of invisible floor behind the cliff, or why can i still hop?"
+  ],
+  "examples": [
+    {
+      "work": "Celeste",
+      "kind": "game",
+      "year": 2018,
+      "how": "A jump still works just after Madeline leaves a ledge."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Coyote time",
+      "url": "https://en.wikipedia.org/wiki/Coyote_time",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Celeste & Forgiveness",
+      "url": "https://www.maddymakesgames.com/articles/celeste_and_forgiveness/index.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

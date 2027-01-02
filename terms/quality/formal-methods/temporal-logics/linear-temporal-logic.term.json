@@ -1,0 +1,38 @@
+{
+  "term": "Linear temporal logic",
+  "aka": ["LTL", "linear-time temporal logic"],
+  "meaning": "A precise way to write rules about one timeline, such as \"every request is eventually answered\" or \"the door stays shut until the train stops\".",
+  "definition": "Temporal logic over single execution paths, with operators next, until, always and eventually.",
+  "phrases": [
+    "write \"always\", \"eventually\" and \"until\" as exact formulas",
+    "state that every request gets an answer at some point",
+    "formula with box and diamond symbols about the order of events",
+    "the alarm must keep ringing until someone presses the button, how do i write that without ambiguity",
+    "spin takes rules made of square brackets and angle brackets about one run",
+    "letters g, f, x and u in front of conditions about what happens later",
+    "always next until formulas, single path",
+    "grammar for never, someday and from now on, exact enough for a machine"
+  ],
+  "examples": [
+    {
+      "work": "Principles of Model Checking",
+      "kind": "book",
+      "year": 2008,
+      "how": "Textbook with a chapter on this logic."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Linear temporal logic",
+      "url": "https://en.wikipedia.org/wiki/Linear_temporal_logic",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Temporal Logic (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/logic-temporal/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

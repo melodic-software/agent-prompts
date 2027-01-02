@@ -1,0 +1,31 @@
+{
+  "term": "WGSL",
+  "aka": ["WebGPU Shading Language"],
+  "meaning": "The language in which I write small graphics card programs for web pages, made for the newer browser interface that follows WebGL; its look resembles Rust.",
+  "definition": "W3C-standard shading language of WebGPU, translated by browsers to the platform's native shader format.",
+  "phrases": [
+    "what language are graphics programs in the browser written in now",
+    "shader code with fn and @vertex, which language is that",
+    "my old WebGL shader text does not work in WebGPU",
+    "i want to write a compute program for Chrome, which language must i learn",
+    "three.js turns my node materials into this kind of code when it draws with WebGPU",
+    "i see vec4f and @fragment in the code of a web page with 3D graphics",
+    "webgpu shader code language",
+    "is that rust in my browser that tells the graphics chip what to do"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "WebGPU Shading Language",
+      "url": "https://www.w3.org/TR/WGSL/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WebGPU Shading Language",
+      "url": "https://en.wikipedia.org/wiki/WebGPU_Shading_Language",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

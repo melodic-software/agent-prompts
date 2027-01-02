@@ -1,0 +1,31 @@
+{
+  "term": "Character key shortcut",
+  "aka": ["single-key shortcut", "single-character shortcut"],
+  "meaning": "Pressing just one letter, without holding Ctrl or anything else, triggers an action in a web app, sometimes by accident while typing or speaking.",
+  "definition": "Keyboard shortcut using only a letter, number, punctuation or symbol character, without a modifier key.",
+  "phrases": [
+    "I pressed one letter and my email got archived",
+    "turn off commands that fire when I press a lone letter",
+    "pressing M on YouTube mutes the video, what is that called",
+    "i dictate by voice and my words set off commands in the mail program",
+    "in gmail the letter c alone opens a new message",
+    "i leaned on the keyboard and the page started doing ten things at once",
+    "single letter triggers command without ctrl",
+    "my cat walked over the keyboard and closed three support tickets"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Understanding Success Criterion 2.1.4: Character Key Shortcuts",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/character-key-shortcuts.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Keyboard shortcuts (GitHub Docs)",
+      "url": "https://docs.github.com/en/get-started/accessibility/keyboard-shortcuts",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

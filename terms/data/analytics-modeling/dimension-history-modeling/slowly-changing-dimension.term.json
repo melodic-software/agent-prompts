@@ -1,0 +1,38 @@
+{
+  "term": "Slowly changing dimension",
+  "aka": ["SCD"],
+  "meaning": "Details of customers, products or staff change now and then, and you must decide whether old reports show the former or the present value.",
+  "definition": "Dimension whose attributes change occasionally, handled by numbered SCD types.",
+  "phrases": [
+    "customer moved, which address should last year's report show",
+    "what to do when a product gets a new category",
+    "employee changed department, and the old figures moved along",
+    "a colleague married and changed her name, what do we do with her earlier records in reports",
+    "twitter became x, should the old numbers appear under the former or the new name",
+    "i updated one customer and suddenly last year's figures looked different",
+    "customer details change, keep old reports",
+    "country was renamed, do my old stamps go under the former or the new one"
+  ],
+  "examples": [
+    {
+      "work": "The Data Warehouse Toolkit",
+      "kind": "book",
+      "year": 1996,
+      "how": "Introduces numbered methods for changed descriptions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Understand star schema and the importance for Power BI - Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/power-bi/guidance/star-schema",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Slowly changing dimension",
+      "url": "https://en.wikipedia.org/wiki/Slowly_changing_dimension",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Replica",
+  "aka": [],
+  "meaning": "One of the several kept-up-to-date duplicates of the same data living on different machines or devices.",
+  "definition": "One of several maintained copies of the same data, each held on a separate node or device.",
+  "phrases": [
+    "each server holds its own duplicate of the database",
+    "what do you call one copy among many that stay updated",
+    "my phone and laptop each keep their own version of the notes",
+    "extra database machine holding the same data",
+    "the docs say three of these per partition",
+    "keep the data alive if one disk or server dies",
+    "a mirror of my data that stays current",
+    "clone server for reading, not a backup file"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "md(4) Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man4/md.4.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CRUSH Maps",
+      "url": "https://docs.ceph.com/en/latest/rados/operations/crush-map/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Asynchronous replication",
+      "url": "https://en.wikipedia.org/wiki/Asynchronous_replication",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

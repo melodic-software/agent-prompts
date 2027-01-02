@@ -1,0 +1,31 @@
+{
+  "term": "Single-source publishing",
+  "aka": ["Single sourcing"],
+  "meaning": "Write the content once, in one place, and automatically produce the website, the PDF and the printed manual from it, instead of maintaining separate copies.",
+  "definition": "Publishing method that generates multiple output formats from one source of content.",
+  "phrases": [
+    "same text lives in the PDF and the website, tired of fixing both",
+    "write it once and get web page, print and e-book",
+    "the warning in the printed manual differs from the one online",
+    "i corrected the phone number online but the brochure still has the old one",
+    "pandoc turns my one text file into word, pdf and a website",
+    "i write one file, press a button, and get three kinds of books",
+    "one manuscript, many output formats",
+    "one dough, many cookie shapes, my baker brain wants that for handbooks"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Single-source publishing",
+      "url": "https://en.wikipedia.org/wiki/Single-source_publishing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "single sourcing from FOLDOC",
+      "url": "https://foldoc.org/single+sourcing",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

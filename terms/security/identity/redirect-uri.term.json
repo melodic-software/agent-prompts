@@ -1,0 +1,43 @@
+{
+  "term": "Redirect URI",
+  "aka": ["redirect URL", "callback URL"],
+  "meaning": "The web address the login service sends you back to after you sign in.",
+  "definition": "Registered client address to which the authorization server returns the user with the authorization response.",
+  "phrases": [
+    "Google login fails with a return address mismatch error",
+    "where does the user land after signing in",
+    "the callback address I must register",
+    "login works locally but not in production",
+    "URL to whitelist in the developer console",
+    "how the app receives the code after approval",
+    "return address for OAuth",
+    "after I click allow it goes to the wrong page"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 9700: Best Current Practice for OAuth 2.0 Security",
+      "url": "https://www.rfc-editor.org/rfc/rfc9700",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OpenID Connect Core 1.0",
+      "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unfurling links in messages",
+      "url": "https://docs.slack.dev/messaging/unfurling-links-in-messages",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PagerDuty Documentation",
+      "url": "https://docs.pagerduty.com/llms-full.txt",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Shimmering",
+  "aka": ["shimmer"],
+  "meaning": "Fences, wires and distant leaves sparkle and crawl as soon as the camera moves, although every single still picture looks fine.",
+  "definition": "Temporal aliasing in which subpixel detail and edges flicker unsteadily from frame to frame, especially in motion.",
+  "phrases": [
+    "distant fences and power lines flicker when I walk",
+    "fine details crawl and sparkle as the camera moves",
+    "grass in the distance looks like it is boiling",
+    "screenshot is clean, but in motion my chain-link fence goes crazy",
+    "gran turismo on ps2, guard rails and grandstands buzz along the track",
+    "the wires on the poles blink like morse code when i drive",
+    "thin lines flicker while camera moves",
+    "far away trees look like ants are running all over them"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Anti-aliasing and Upscaling",
+      "url": "https://documentation.beamng.com/support/troubleshooting/antialiasing_upscaling/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Survey of Temporal Antialiasing Techniques",
+      "url": "https://diglib.eg.org/server/api/core/bitstreams/53732e70-b64d-46f4-bbae-865eb7673a35/content",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

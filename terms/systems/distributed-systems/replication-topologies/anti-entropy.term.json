@@ -1,0 +1,31 @@
+{
+  "term": "Anti-entropy",
+  "aka": ["Anti-entropy repair"],
+  "meaning": "In the background, copies of the same data on different machines regularly compare themselves with each other and fix whatever differs, even for data that nobody has read lately.",
+  "definition": "Background replica synchronization that compares data and exchanges missing or outdated entries until replicas converge.",
+  "phrases": [
+    "copies of my data slowly became different and nobody noticed",
+    "background job where servers compare their copies and fix the differences",
+    "the nightly cluster job that compares data between machines",
+    "one of my three database machines silently misses old records that nobody asks for",
+    "cassandra wants a regular repair job or deleted rows come back to life",
+    "at night the machines go through their whole lists together and swap what is missing",
+    "sync drifted copies in background",
+    "two librarians check their catalogs against each other every month, even for the dusty books"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Riak KV documentation: Glossary",
+      "url": "https://docs.riak.com/riak/kv/latest/learn/glossary/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Deterministic archive",
+  "aka": [],
+  "meaning": "Packing the same files into a zip or tar twice gives exactly the same bytes, because file order, dates and owners are fixed instead of taken from the machine.",
+  "definition": "Archive that is bit-for-bit identical whenever packed from the same file contents.",
+  "phrases": [
+    "zip file has a different checksum each time although the files are identical",
+    "create a tar file that is always byte for byte the same",
+    "release tarball from two computers does not match",
+    "nothing changed, yet our docker layer has a new checksum because of the tar",
+    "debian compares packages made on two machines, how must the tar be written",
+    "i zipped the folder twice and the two files are not equal",
+    "tar fixed dates sorted file order",
+    "two packers fill the same suitcase in exactly the same way, for zip files"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Archive metadata",
+      "url": "https://reproducible-builds.org/docs/archives/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Working With Files",
+      "url": "https://docs.gradle.org/current/userguide/working_with_files.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

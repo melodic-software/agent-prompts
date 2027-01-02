@@ -1,0 +1,31 @@
+{
+  "term": "Mouse DPI",
+  "aka": ["CPI", "counts per inch", "DPI"],
+  "meaning": "The setting inside the mouse itself for how far the pointer jumps per hand movement.",
+  "definition": "Number of movement counts a mouse reports per inch of travel.",
+  "phrases": [
+    "my mouse moves the cursor way too fast",
+    "setting on a mouse with numbers like 800 and 1600",
+    "button on my mouse that changes pointer speed",
+    "what number do pro shooters set on their mouse",
+    "how sensitive is the sensor in my mouse",
+    "cursor crawls on my big high resolution screen",
+    "mouse box advertises 26000 of something",
+    "tiny hand movement flings my aim across the screen"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Fixing jitter, stutter and input lag — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/rendering/jitter_stutter.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Computer mouse",
+      "url": "https://en.wikipedia.org/wiki/Computer_mouse",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

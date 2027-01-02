@@ -1,0 +1,46 @@
+{
+  "term": "Display calibration",
+  "aka": ["Monitor calibration"],
+  "meaning": "Adjusting a screen with a measuring device until its white, brightness and grays match an agreed target, because it looked too blue, too bright or drifted with age.",
+  "definition": "Adjustment of a display to target white point, peak luminance and tone response, usually with a colorimeter.",
+  "phrases": [
+    "my screen is too blue and too bright for editing photos",
+    "I want my two monitors to show the same white and grays",
+    "run through colored patches with a sensor to set up the screen",
+    "prints come out darker than my screen, i guess the screen is set up wrong",
+    "windows wizard with little dots in circles that you make disappear with a slider",
+    "i adjust until white is white and the gray steps look gray",
+    "set up monitor colors correctly",
+    "my piano gets tuned once a year, does my monitor need that too",
+    "color calibration",
+    "color matching"
+  ],
+  "examples": [
+    {
+      "work": "DisplayCAL",
+      "kind": "software",
+      "year": null,
+      "how": "Guides the user through adjusting and measuring a screen."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Display calibration — International Color Consortium",
+      "url": "https://color.org/displaycalibration.xalter",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Calibration vs. Characterization (ArgyllCMS)",
+      "url": "https://www.argyllcms.com/doc/calvschar.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Color calibration",
+      "url": "https://en.wikipedia.org/wiki/Color_calibration",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

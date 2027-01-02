@@ -1,0 +1,31 @@
+{
+  "term": "Conditional compilation",
+  "aka": [],
+  "meaning": "Parts of the source are left out or included when the program is built, so the finished version for one system or for customers does not contain them at all.",
+  "definition": "Compilation that includes or excludes source code according to build-time flags or settings.",
+  "phrases": [
+    "leave debug menus out of the version we ship",
+    "same source, but different code for Windows and Linux",
+    "what do #ifdef lines in C files do",
+    "the cheat commands must not be in the file that players download",
+    "unity's #if unity_editor lines, that code is gone in the finished game",
+    "half my code is greyed out in visual studio and never gets built",
+    "leave code out per platform build",
+    "print the cookbook without the meat pages for vegetarians, but with source code"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Conditional compilation - The Rust Reference",
+      "url": "https://doc.rust-lang.org/reference/conditional-compilation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Conditional compilation",
+      "url": "https://en.wikipedia.org/wiki/Conditional_compilation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

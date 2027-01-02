@@ -1,0 +1,31 @@
+{
+  "term": "Signal prompt",
+  "aka": ["Signal", "Signal trigger"],
+  "meaning": "A simple reminder for people who already want to do something and easily can. It only tells them that now is the moment.",
+  "definition": "Fogg Behavior Model prompt that merely reminds people with sufficient motivation and ability.",
+  "phrases": [
+    "I want to take my pills but simply forget the time",
+    "how to remind willing users without persuading or explaining",
+    "washing machine beeps and I go and empty it",
+    "they are keen and it's easy, they only forget, how short can the message be",
+    "the seat belt sign in a plane, just a ping and everybody clicks",
+    "my phone goes ding at eight, i take out the trash, done",
+    "plain reminder for willing people",
+    "the green light doesn't talk me into driving, it only says go now"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CyberCraft, a security serious game",
+      "url": "https://webthesis.biblio.polito.it/9474/1/tesi.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Prompts - Fogg Behavior Model",
+      "url": "https://behaviormodel.org/prompts/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

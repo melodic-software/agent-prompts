@@ -1,0 +1,44 @@
+{
+  "term": "Deinterlacing",
+  "aka": [],
+  "meaning": "Old television or camcorder footage shows comb-like stripes on moving things; this turns its alternating half-pictures into whole pictures for modern screens.",
+  "definition": "Conversion of interlaced video fields into progressive frames.",
+  "phrases": [
+    "horizontal comb lines on moving people in old camcorder video",
+    "make old TV recordings look clean on a computer screen",
+    "stripes around the players in my old VHS football recording",
+    "digitized our hi8 tapes and everyone who moves has frayed edges",
+    "vlc has a menu for this with yadif and bob in it",
+    "her arm looks like a comb when she waves",
+    "remove comb lines old video",
+    "zebra lines on our wedding tape when we dance, how do i iron them out"
+  ],
+  "examples": [
+    {
+      "work": "HandBrake",
+      "kind": "software",
+      "year": null,
+      "how": "Includes filters that remove comb lines during conversion."
+    },
+    {
+      "work": "VLC media player",
+      "kind": "software",
+      "year": null,
+      "how": "Offers several modes for playing old television footage."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deinterlacing",
+      "url": "https://en.wikipedia.org/wiki/Deinterlacing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

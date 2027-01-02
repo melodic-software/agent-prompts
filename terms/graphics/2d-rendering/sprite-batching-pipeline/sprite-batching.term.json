@@ -1,0 +1,25 @@
+{
+  "term": "Sprite batching",
+  "aka": ["quad batching"],
+  "meaning": "Sending hundreds of flat pictures to the graphics chip together in one go, rather than one at a time, so that a crowded game stays smooth.",
+  "definition": "Draw call batching that submits many sprites sharing one texture and render state together.",
+  "phrases": [
+    "game slows down when hundreds of bullets are on screen",
+    "draw thousands of small pictures in one go",
+    "my 2D game sends a separate drawing command for every coin",
+    "too many draw calls from coins and sparks in my flat game",
+    "vampire survivors shows thousands of enemies and still runs, how are they drawn",
+    "frame rate drops with every little star i add although they are all the same image",
+    "many pictures, single draw call",
+    "one full bus instead of a taxi for each passenger, but for game pictures"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What Is 2D Rendering? Definition and Techniques",
+      "url": "https://unity.com/glossary/2d-rendering",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

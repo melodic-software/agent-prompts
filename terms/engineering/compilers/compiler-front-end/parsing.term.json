@@ -1,0 +1,40 @@
+{
+  "term": "Parsing",
+  "aka": ["Syntax analysis", "Syntactic analysis"],
+  "meaning": "After code is split into words and symbols, the tool works out how they belong together by the grammar, as a nested tree, and complains if something is missing.",
+  "definition": "Analysis of a token sequence against a grammar to build its syntactic structure, usually a tree.",
+  "phrases": [
+    "error about an unexpected symbol because I forgot a closing bracket",
+    "work out how the parts of a formula nest inside each other",
+    "editor underlines a line because a parenthesis is missing",
+    "my calculator already has the numbers and signs, how does it know what belongs together",
+    "python says invalid syntax because a bracket was never closed",
+    "the editor tells me 'expected )' and i haven't even run it",
+    "nesting from words and symbols",
+    "finding subject and object in a latin sentence, only the latin is code",
+    "parser",
+    "parsing"
+  ],
+  "examples": [
+    {
+      "work": "Compilers: Principles, Techniques, and Tools",
+      "kind": "book",
+      "year": 1986,
+      "how": "Covers the main methods in detail."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Parsing",
+      "url": "https://en.wikipedia.org/wiki/Parsing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Compiling Expressions",
+      "url": "https://craftinginterpreters.com/compiling-expressions.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

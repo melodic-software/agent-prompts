@@ -1,0 +1,31 @@
+{
+  "term": "Asset variant",
+  "aka": ["variant"],
+  "meaning": "An alternative form of the same 3D object that exists beside the original, such as a clean and a broken car, to be picked as the scene needs.",
+  "definition": "Alternative version of a 3D asset, sharing its identity but differing in look, shape or purpose.",
+  "phrases": [
+    "same car model but clean, rusty and wrecked to choose from",
+    "how to offer one 3D chair in several fabrics",
+    "game has intact and damaged forms of the same crate",
+    "shop wants the sofa in leather and in linen without listing two products",
+    "one fortnite skin has several selectable styles, how are such choices set up",
+    "i can choose summer tree or snowy tree in a dropdown, same tree",
+    "alternate looks of one model",
+    "same doll with different outfits in the box, pick one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "USD Terms and Concepts - OpenUSD documentation",
+      "url": "https://openusd.org/release/glossary.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Asset Variants#",
+      "url": "https://nvidia.github.io/simready-foundation/dsx-develop/rules_and_reqs/core/asset_variants/capability-asset_variants.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

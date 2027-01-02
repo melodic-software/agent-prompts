@@ -1,0 +1,31 @@
+{
+  "term": "Poison message",
+  "aka": ["poison pill", "poison-pill message"],
+  "meaning": "A single message that makes the receiving program fail every time it tries to handle it, so that it comes back again and again and can block everything behind it.",
+  "definition": "Message that repeatedly fails processing, however often it is redelivered.",
+  "phrases": [
+    "the same message crashes my worker again and again",
+    "find and remove the one message that stops the whole line",
+    "Kafka reader is stuck on one broken record",
+    "worker restarts every ten seconds and always dies on that one order",
+    "azure service bus delivered one message ten times, then moved it away, what was wrong",
+    "my log shows the identical error and message number hundreds of times",
+    "one malformed message endless crash loop",
+    "the one bent coin that jams the machine each time somebody puts it in"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Poison Message Handling - WCF",
+      "url": "https://learn.microsoft.com/en-us/dotnet/framework/wcf/feature-details/poison-message-handling",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Redundant against what? - Marc's Blog",
+      "url": "https://brooker.co.za/blog/2021/04/14/redundancy.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

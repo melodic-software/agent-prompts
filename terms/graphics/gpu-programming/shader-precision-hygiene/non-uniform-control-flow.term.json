@@ -1,0 +1,37 @@
+{
+  "term": "Non-uniform control flow",
+  "aka": ["divergent control flow"],
+  "meaning": "A spot in a graphics program where neighboring pixels may have taken different branches, so reading surface images there can give blocky glitches.",
+  "definition": "Shader execution reached by only some threads of a group, because a branch condition differs among them.",
+  "phrases": [
+    "small blocky glitches where an if-statement surrounds an image read",
+    "compiler complains that an image read depends on a per-pixel condition",
+    "read surface images safely inside an if that differs between pixels",
+    "my texture looks up fine outside the if and gets ugly little squares inside",
+    "chrome refuses my webgpu code because texturesample sits inside an if",
+    "some pixels return early, and after that line the images read strangely",
+    "pixels branched differently before texture read",
+    "half the choir turned to another page, so singing together goes wrong from there"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The OpenGL Shading Language 4.60 Specification",
+      "url": "https://registry.khronos.org/OpenGL/specs/gl/GLSLangSpec.4.60.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WebGPU Shading Language",
+      "url": "https://www.w3.org/TR/WGSL/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DirectX specifications: D3D12 work graphs",
+      "url": "https://microsoft.github.io/DirectX-Specs/d3d/WorkGraphs.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

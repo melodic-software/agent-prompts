@@ -1,0 +1,38 @@
+{
+  "term": "C2PA",
+  "aka": ["Coalition for Content Provenance and Authenticity"],
+  "meaning": "An open industry standard lets cameras and editing programs attach a signed, tamper-evident record to a photo or video: who or what made it and how it changed.",
+  "definition": "Open standard, from the coalition of the same name, for cryptographically signed content provenance in media files.",
+  "phrases": [
+    "is there a common standard for proving where a photo came from",
+    "my camera should sign photos so others can check them",
+    "a news site wants to show how a picture was made and edited",
+    "our newspaper wants one system that all camera makers and adobe share for proof of origin",
+    "leica m11-p signs its photos, which shared rulebook does it follow",
+    "site says the file has a signed history, which rules are behind that",
+    "open standard signed photo origin",
+    "like the worldwide rules for passports, but for pictures and films"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Photoshop",
+      "kind": "software",
+      "year": null,
+      "how": "Can attach signed information about edits to exported pictures."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Coalition for Content Provenance and Authenticity",
+      "url": "https://c2pa.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Coalition for Content Provenance and Authenticity",
+      "url": "https://en.wikipedia.org/wiki/Coalition_for_Content_Provenance_and_Authenticity",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

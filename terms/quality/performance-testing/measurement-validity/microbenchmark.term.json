@@ -1,0 +1,31 @@
+{
+  "term": "Microbenchmark",
+  "aka": ["micro-benchmark", "microbenchmarking"],
+  "meaning": "Timing one tiny piece of code on its own, often millions of times in a row, to see which way of writing it is faster.",
+  "definition": "Benchmark of one small, isolated operation, repeated many times to obtain measurable timings.",
+  "phrases": [
+    "which of two ways to sort a list is faster",
+    "time a single function that takes only nanoseconds",
+    "my code snippet timing says zero, did the compiler remove it",
+    "arguing with a colleague whether a loop or a map call is quicker",
+    "jsperf website where people raced two bits of javascript",
+    "i run one line ten million times and divide the time",
+    "race two tiny code snippets",
+    "stopwatch only for tying one shoelace, not for the whole morning, but in python"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "PEP 492",
+      "url": "https://peps.python.org/pep-0492/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Magazines and Vmem: Extending the Slab Allocator to Many CPUs and Arbitrary Resources",
+      "url": "https://www.usenix.org/legacy/publications/library/proceedings/usenix01/full_papers/bonwick/bonwick_html/index.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

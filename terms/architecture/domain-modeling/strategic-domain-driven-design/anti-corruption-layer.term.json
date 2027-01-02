@@ -1,0 +1,37 @@
+{
+  "term": "Anti-corruption layer",
+  "aka": ["ACL"],
+  "meaning": "A translator between our new program and an old or foreign one, so that their strange names and structures never leak into our own design.",
+  "definition": "Isolating layer that translates between another system's model and your own domain model.",
+  "phrases": [
+    "The old system's weird field names are spreading through our new code",
+    "How do I connect to a messy legacy system but keep my design clean?",
+    "Our new shop must talk to a thirty-year-old stock system",
+    "sap uses cryptic german abbreviations, and i do not want those in my code",
+    "eric evans's translation wall between the new program and the old junk",
+    "i write a class that turns their odd records into my own neat ones",
+    "translation layer shields our own model",
+    "an interpreter at the border so the neighbors' slang does not creep into our language"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Anti-corruption Layer pattern - Azure Architecture Center",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/anti-corruption-layer",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Gateway Pattern",
+      "url": "https://martinfowler.com/articles/gateway-pattern.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Getting Started with DDD When Surrounded by Legacy Systems (Eric Evans)",
+      "url": "https://www.domainlanguage.com/wp-content/uploads/2016/04/GettingStartedWithDDDWhenSurroundedByLegacySystemsV1.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Floyd-Steinberg dithering",
+  "aka": ["Floyd-Steinberg error diffusion"],
+  "meaning": "A photo reduced to very few colors still seems smoothly shaded, because each dot hands its exact rounding error, in fixed sixteenths, to the four nearby dots not yet done.",
+  "definition": "Error diffusion that spreads quantization error to four neighbors with weights 7, 3, 5 and 1 sixteenths.",
+  "phrases": [
+    "old computer photo made of irregular black and white specks",
+    "turn a photo into pure black and white dots but keep shading",
+    "wormy dot patterns in a picture saved with few colors",
+    "label printer does black or white only, which classic recipe with fixed shares gives nice portraits",
+    "gimp indexed mode, the option marked normal, named after two people",
+    "leftover goes right, down left, down and down right, with seven, three, five and one",
+    "7 3 5 1 sixteenths speckles",
+    "something like lloyd and steinway dots for black and white photos"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Floyd-Steinberg dithering",
+      "url": "https://en.wikipedia.org/wiki/Floyd-Steinberg_dithering",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

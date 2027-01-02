@@ -1,0 +1,31 @@
+{
+  "term": "Picture loss indication",
+  "aka": ["PLI"],
+  "meaning": "In a video call, the receiver's short message that its image is broken, without listing the missing data. The sender usually answers with a complete new image.",
+  "definition": "RTCP feedback message reporting lost picture data, usually answered with a new I-frame.",
+  "phrases": [
+    "Call picture stays frozen or smeared until a fresh full picture comes",
+    "Receiver should report a broken picture, not single missing pieces",
+    "Group call log shows many requests right after somebody joins",
+    "remote camera picture is stuck garbage, how does my app ask for a new one",
+    "chrome's webrtc statistics count these whenever a face freezes in the call",
+    "my browser tells the other side i can't see anything useful, send a whole one",
+    "broken image message, request full picture",
+    "waving to the projectionist that the screen is a mess, without saying what is wrong"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 4585: Extended RTP Profile for RTCP-Based Feedback",
+      "url": "https://www.rfc-editor.org/rfc/rfc4585",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FIR: Full Intra Request",
+      "url": "https://bloggeek.me/webrtcglossary/fir/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

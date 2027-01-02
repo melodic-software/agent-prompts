@@ -1,0 +1,31 @@
+{
+  "term": "Definition of ready",
+  "aka": ["DoR"],
+  "meaning": "A short shared checklist for whether a task is clear and small enough that the team can begin it without guessing.",
+  "definition": "Team's shared criteria that a work item should meet before work on it starts.",
+  "phrases": [
+    "we start tasks and then discover that half the information is missing",
+    "checklist to see if a request is clear enough to begin",
+    "print shop keeps receiving orders without size or paper type",
+    "developers ask me ten questions about each ticket that i thought was clear",
+    "some scrum teams have a rule for letting stories into the sprint, not out of it",
+    "card stays on the left until it has a sketch, a size and test examples",
+    "entry checklist before work begins",
+    "as a cook i do not light the stove until all ingredients are on the counter"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Definition of Ready - Engineering Fundamentals Playbook",
+      "url": "https://microsoft.github.io/code-with-engineering-playbook/agile-development/team-agreements/definition-of-ready/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Definition of ready",
+      "url": "https://agilealliance.org/glossary/definition-of-ready/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

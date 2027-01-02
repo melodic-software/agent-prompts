@@ -1,0 +1,44 @@
+{
+  "term": "Target number",
+  "aka": ["TN"],
+  "meaning": "The figure your dice roll, with bonuses added, has to reach or beat for the action to succeed. Harder jobs ask for a higher one.",
+  "definition": "Value a die roll, usually with modifiers, must meet or beat to succeed.",
+  "phrases": [
+    "how high do I have to roll to succeed",
+    "my game master needs a figure for how hard a lock is",
+    "the value you must meet with dice in a tabletop game",
+    "player wants to climb a wet wall, what should i make him roll at least",
+    "dungeon master in dungeons and dragons says you have to beat a 15",
+    "threw a 12, added 3, and she said it wasn't quite enough for the door",
+    "minimum dice result needed for success",
+    "the bar in high jump, how high do i put it for a dice game"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Dice pool",
+      "url": "https://en.wikipedia.org/wiki/Dice_pool",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Single Target Number: SlyFlourish.com",
+      "url": "https://slyflourish.com/single_target_number.html",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Target Numbers",
+      "url": "https://roll20.net/compendium/marvel616/Rules:Target%20Numbers",
+      "kind": "community",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Agent's Guide for SCP RPG",
+      "url": "https://www.enworld.org/threads/agents-guide-for-scp-rpg.717725/latest",
+      "kind": "community",
+      "checked": "2027-01-02"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

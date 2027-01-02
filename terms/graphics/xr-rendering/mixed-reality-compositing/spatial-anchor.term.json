@@ -1,0 +1,37 @@
+{
+  "term": "Spatial anchor",
+  "aka": ["world anchor"],
+  "meaning": "A point pinned to a real spot, so the virtual lamp you put on your desk stays exactly there when you walk around or look away.",
+  "definition": "Tracked real-world pose that keeps attached virtual content fixed as the device refines its map.",
+  "phrases": [
+    "my virtual objects slowly slide away from where I put them",
+    "pin a virtual picture to my real wall so it stays",
+    "virtual screens that stay on the desk when I leave the room",
+    "the fake lamp creeps a few centimeters whenever i circle the desk",
+    "hololens: the little ballerina on my table stays put while i go round her",
+    "i go to the kitchen, come back, and the ball is right where i left it",
+    "fix digital thing to real place",
+    "a thumbtack for things that only exist in my goggles"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Spatial anchors",
+      "url": "https://learn.microsoft.com/en-us/windows/mixed-reality/design/spatial-anchors",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mr overview",
+      "url": "https://developers.meta.com/vr/design/mr-overview",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OpenXR spatial entities — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/xr/openxr_spatial_entities.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

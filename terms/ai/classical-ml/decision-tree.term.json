@@ -1,0 +1,43 @@
+{
+  "term": "Decision tree",
+  "aka": [],
+  "meaning": "A prediction made by answering a chain of simple questions, each branching to the next, until you land on a result.",
+  "definition": "Model that predicts by following branching tests on feature values to a leaf.",
+  "phrases": [
+    "flowchart of yes or no questions that predicts an outcome",
+    "model that I can print and explain to my boss",
+    "bank form sorts loan applicants step by step into groups",
+    "i need predictions where every step can be justified to an auditor",
+    "akinator style guessing by one question after another",
+    "a diagram starts at one box and splits on age over 30",
+    "if then branching prediction model",
+    "the twenty questions game that a computer builds from data"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Ensembles: gradient boosting, random forests, bagging, voting, stacking",
+      "url": "https://scikit-learn.org/stable/modules/ensemble.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Random Feature Representation Boosting",
+      "url": "https://arxiv.org/html/2501.18283v3",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Interpretable Machine Learning",
+      "url": "https://christophm.github.io/interpretable-ml-book/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

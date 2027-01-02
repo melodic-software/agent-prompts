@@ -1,0 +1,38 @@
+{
+  "term": "Hard to cancel",
+  "aka": ["roach motel"],
+  "meaning": "Signing up took one click, but getting out again means searching menus, calling a phone number or clicking through page after page.",
+  "definition": "Deceptive pattern making sign-up easy but cancellation deliberately difficult.",
+  "phrases": [
+    "joined online in a minute but must phone them to quit",
+    "let customers leave as easily as they signed up",
+    "gym membership that I cannot end on the website",
+    "for three weeks i've tried to leave and they keep passing me around",
+    "amazon prime took six clicks over four pages to leave, staff called it iliad",
+    "i look in every menu for a way out and only find offers",
+    "easy to join, impossible to leave",
+    "like grandpa's fish trap, they swim in but never find the way out"
+  ],
+  "examples": [
+    {
+      "work": "Amazon Prime",
+      "kind": "website",
+      "year": null,
+      "how": "US regulators sued over its long route for ending membership."
+    }
+  ],
+  "sources": [
+    {
+      "title": "An Ontology of Dark Patterns Knowledge (Gray et al.)",
+      "url": "https://arxiv.org/pdf/2309.09640",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deceptive Patterns: Hard to cancel",
+      "url": "https://www.deceptive.design/types/hard-to-cancel",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

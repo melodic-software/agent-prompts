@@ -1,0 +1,34 @@
+{
+  "term": "Expressive range analysis",
+  "aka": ["ERA"],
+  "meaning": "Make thousands of levels with your level-making program, score each on things like difficulty and openness, and plot them all to see how varied its results really are.",
+  "definition": "Generator evaluation that plots metrics over many outputs to show its expressive range and biases.",
+  "phrases": [
+    "my random levels all feel the same, how do I measure that",
+    "chart that shows how varied my level maker's output is",
+    "compare two versions of a dungeon maker by the spread of their results",
+    "does my level maker really give variety or always the same thing in other paint",
+    "paper with heat squares showing how linear and how lenient the platform levels were",
+    "each level is a dot on the chart and all dots sit in one corner",
+    "plot many levels by difficulty openness",
+    "a school report for the level making machine, not for one level",
+    "expressive range",
+    "ERA",
+    "expressive range analysis"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Procedural Content Generation via Knowledge Transformation (PCG-KT)",
+      "url": "https://arxiv.org/pdf/2305.00644",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Procedural Content Generation in Games, chapter 12: Evaluating content generators",
+      "url": "https://pcgbook.com/wp-content/uploads/chapter12.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

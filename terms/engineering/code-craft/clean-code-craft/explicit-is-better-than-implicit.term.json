@@ -1,0 +1,31 @@
+{
+  "term": "Explicit is better than implicit",
+  "aka": ["Explicit over implicit"],
+  "meaning": "Code should say openly what it does and needs, such as units or side effects, instead of relying on hidden assumptions that readers must guess.",
+  "definition": "Zen of Python aphorism favoring visibly stated behavior and dependencies over hidden assumptions.",
+  "phrases": [
+    "a setting changes the result and nothing in the code shows it",
+    "guideline against hidden behavior and silent defaults in code",
+    "timeout of 30, but nobody knows whether seconds or minutes",
+    "our framework does things by magic and i can't see where they come from",
+    "second line in the zen of python when you import this",
+    "why must i write self everywhere in python",
+    "no hidden magic spell it out",
+    "say what you mean, don't make me guess it from your face"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "PEP 20 - The Zen of Python",
+      "url": "https://peps.python.org/pep-0020/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Convention over configuration",
+      "url": "https://en.wikipedia.org/wiki/Convention_over_configuration",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

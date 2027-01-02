@@ -1,0 +1,37 @@
+{
+  "term": "Visibility timeout",
+  "aka": ["message visibility timeout", "acknowledgment deadline"],
+  "meaning": "After a worker takes a message, others cannot see it for a limited time; if the worker has not confirmed by then, it reappears for someone else.",
+  "definition": "Period during which a received message stays hidden from other consumers.",
+  "phrases": [
+    "a slow job gets done twice by two workers",
+    "give a message to another worker if the first one crashes",
+    "Amazon SQS message comes back although it is still being worked on",
+    "my video job takes ten minutes but another worker grabs it after thirty seconds",
+    "google pub/sub sends it again if i don't confirm within ten seconds, how to extend",
+    "message vanishes from the queue when i read it, then pops up half a minute later",
+    "message hidden temporarily while being processed",
+    "reserved sign on the table, if i'm not back in time the next guests get it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Amazon SQS visibility timeout",
+      "url": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-visibility-timeout.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Adaptive message processing duration using C# SDK - Simple Message Queue (formerly MNS) - Alibaba Cloud Documentation Center",
+      "url": "https://intl.aliyun.com/help/en/mns/use-cases/message-visibility-timeout",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "View a markdown version of this page",
+      "url": "https://docs.amazonaws.cn/en_us/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-visibility-timeout.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

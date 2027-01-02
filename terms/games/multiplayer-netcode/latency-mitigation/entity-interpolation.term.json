@@ -1,0 +1,31 @@
+{
+  "term": "Entity interpolation",
+  "aka": ["snapshot interpolation"],
+  "meaning": "Other players in an online game glide smoothly, although their positions arrive only a few times per second, because the game draws the path between two received positions.",
+  "definition": "Rendering remote entities slightly in the past, interpolated between two received snapshots.",
+  "phrases": [
+    "other players move in small jerks, I want them to glide",
+    "server sends 20 updates a second but the game shows 60 frames",
+    "fill in the movement between two received positions of another player",
+    "friends in my game look like a slideshow although it runs at 60 pictures",
+    "half-life 2 deathmatch, others arrive twenty times a second yet walk without a hitch",
+    "the dot hops from a to b and i want it to walk the bit in between",
+    "smooth other players between updates",
+    "cartoon artist here, only the key poses come in, who draws the pictures in between"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Photon Quantum 3 | Entity View — Linking Entities to GameObjects",
+      "url": "https://doc.photonengine.com/quantum/v3/manual/entityview",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Entity Interpolation (Gabriel Gambetta)",
+      "url": "https://www.gabrielgambetta.com/entity-interpolation.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Work factor",
+  "aka": ["Cost factor", "Cost parameter"],
+  "meaning": "A setting for how slow scrambling a login should be; you raise it over the years as computers get faster.",
+  "definition": "Tunable password hashing parameter setting the computation, and sometimes memory, per hash.",
+  "phrases": [
+    "how many rounds should I set for storing logins",
+    "make guessing leaked logins slower without annoying people who log in",
+    "what does the number 12 in a bcrypt hash mean",
+    "hardware got faster since 2015, should our stored logins be made harder to crack now",
+    "lastpass left old accounts at 5000 rounds and got blamed, what setting is that",
+    "i raised it from 10 to 14 and logging in now takes a full second",
+    "login hash rounds slowness setting",
+    "turn the grinder's slowness knob up a notch every few years"
+  ],
+  "examples": [
+    {
+      "work": "bcrypt",
+      "kind": "software",
+      "year": null,
+      "how": "Writes the chosen cost into every hash."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bcrypt",
+      "url": "https://en.wikipedia.org/wiki/Bcrypt",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Password Storage Cheat Sheet, OWASP",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Pipeline bubble",
+  "aka": ["bubble"],
+  "meaning": "An AI is split over several machines like an assembly line, and at the start and end of each round some machines stand idle, waiting for work.",
+  "definition": "Idle device time in pipeline parallelism while stages wait for work at schedule start and end.",
+  "phrases": [
+    "some graphics cards sit idle at the start and end of every training step",
+    "get rid of waiting gaps when an AI is split across machines in layers",
+    "the timeline of our training run shows empty triangles",
+    "i pay for eight gpus and some do nothing while the first batch trickles through",
+    "the white gaps in the timeline pictures of google's gpipe",
+    "last gpu shows zero usage for a moment, later the first one does",
+    "idle time filling draining layer stages",
+    "car wash where the first and last car leave most stations empty"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Zero Bubble Pipeline Parallelism",
+      "url": "https://arxiv.org/abs/2401.10241",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mastering LLM Techniques: Inference Optimization (NVIDIA)",
+      "url": "https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

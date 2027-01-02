@@ -1,0 +1,38 @@
+{
+  "term": "Keyframe animation",
+  "aka": ["Keyframing", "Hand-keyed animation"],
+  "meaning": "An artist sets the important poses of a figure by hand at chosen moments, and the computer or an assistant fills in the movement between them.",
+  "definition": "Animation defined by poses or values at chosen frames, with in-betweens drawn or interpolated.",
+  "phrases": [
+    "set a few poses and let the computer fill in the rest",
+    "move a cartoon figure by hand instead of recording an actor",
+    "how were the toys in the first Toy Story made to move",
+    "no actor and no suit, i want to pose my robot myself at a few moments",
+    "finding nemo, no fish ever wore a suit, so how were they moved",
+    "ball left at second one, right at second two, and it rolls over by itself",
+    "pose yourself, computer does the rest",
+    "i used to draw flip books, now i only want to do the important pages"
+  ],
+  "examples": [
+    {
+      "work": "Toy Story",
+      "kind": "film",
+      "year": 1995,
+      "how": "Animators set the poses of the toys on the computer."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Glossary - Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/glossary/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "History of computer animation",
+      "url": "https://en.wikipedia.org/wiki/History_of_computer_animation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

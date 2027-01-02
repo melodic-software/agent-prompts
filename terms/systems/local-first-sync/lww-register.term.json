@@ -1,0 +1,31 @@
+{
+  "term": "LWW register",
+  "aka": ["last-writer-wins register"],
+  "meaning": "A single shared value where, if two devices change it, the change stamped latest stays and the other disappears.",
+  "definition": "Register CRDT holding one value, where merge keeps the write with the greatest timestamp.",
+  "phrases": [
+    "two people changed the same field and one edit vanished",
+    "store one value that syncs and keeps the newest change",
+    "offline edit of a title got overwritten by another device",
+    "the simplest conflict-free box holding one value",
+    "each property carries a timestamp and newest one stays",
+    "Figma-like property sync where the latest change sticks",
+    "newest save beats older save for a single setting",
+    "last one wins variable for syncing"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Merge What You Can, Fork What You Can’t: Managing Data Integrity in Local-First Software",
+      "url": "https://par.nsf.gov/servlets/purl/10353997",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Extending JSON CRDTs with Move Operations",
+      "url": "https://arxiv.org/pdf/2311.14007",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

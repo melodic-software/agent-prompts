@@ -1,0 +1,55 @@
+{
+  "term": "View space",
+  "aka": ["camera space", "eye space"],
+  "meaning": "Describing where everything is as seen from the viewer: how far right, up and ahead of the lens.",
+  "definition": "Coordinate space with the camera at its origin and axes aligned with the camera.",
+  "phrases": [
+    "positions measured from the viewer instead of the world",
+    "how far is an object in front of the lens",
+    "make the eye the center of all coordinates",
+    "my shader needs every position measured relative to the player's eyes",
+    "in a first person shooter, where an enemy is from where i look",
+    "the numbers stay the same if me and the world move together",
+    "coordinates relative to the camera",
+    "like saying the chair is on my left instead of north"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Common Techniques to Improve Shadow Depth Maps",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/dxtecharts/common-techniques-to-improve-shadow-depth-maps",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Spatial shaders — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/shader_reference/spatial_shader.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Texture Sampling and Antialiasing, Physically Based Rendering",
+      "url": "https://www.pbr-book.org/4ed/Textures_and_Materials/Texture_Sampling_and_Antialiasing",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Multiple Coordinate Spaces - 3D Math Primer for Graphics and Game Development",
+      "url": "https://gamemath.com/book/multiplespaces.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Coordinate Systems",
+      "url": "https://learnopengl.com/Getting-started/Coordinate-Systems",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

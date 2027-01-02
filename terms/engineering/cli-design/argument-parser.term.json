@@ -1,0 +1,31 @@
+{
+  "term": "Argument parser",
+  "aka": ["option parser"],
+  "meaning": "The code that reads what was typed after the command, checks it and hands your program tidy values.",
+  "definition": "Library or component that turns command-line arguments into typed options and values.",
+  "phrases": [
+    "library to handle flags and options in my script",
+    "argparse or commander, what are they",
+    "auto generate the help screen from option definitions",
+    "stop writing my own loop over typed words",
+    "reject unknown options with a friendly message",
+    "convert typed text into numbers and switches for my tool",
+    "what should read the command line in my CLI",
+    "code that understands -v and --out file"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Testing Configurations - The Fuzzing Book",
+      "url": "https://www.fuzzingbook.org/html/ConfigurationFuzzer.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Command Line Interface Guidelines",
+      "url": "https://clig.dev/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Wang tile",
+  "aka": ["Wang domino"],
+  "meaning": "Square pieces with colored sides that may only be laid next to each other where the colors match, without turning them, forming large patterns that need not repeat.",
+  "definition": "Square tile with colored edges, placed only against matching colors, never rotated or reflected.",
+  "phrases": [
+    "squares with colored edges that must match their neighbors",
+    "cover a large area from few pieces without visible repetition",
+    "math puzzle about colored squares that never repeat a pattern",
+    "can i fill an endless floor with a few pieces so it never starts over",
+    "tetravex on old windows, touching sides must match and you can't turn the pieces",
+    "i have squares with four colored sides and i am not allowed to rotate them",
+    "colored sides squares no rotating",
+    "math teacher asked if a computer can tell whether some colored squares fill everything"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Wang tile",
+      "url": "https://en.wikipedia.org/wiki/Wang_tile",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems 2, Chapter 12: Tile-Based Texture Mapping",
+      "url": "https://developer.nvidia.com/gpugems/gpugems2/part-ii-shading-lighting-and-shadows/chapter-12-tile-based-texture-mapping",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Systematic Chaos - Procedural Map Generation in The Riftbreaker",
+      "url": "https://www.gamedeveloper.com/design/systematic-chaos-procedural-map-generation-in-the-riftbreaker",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

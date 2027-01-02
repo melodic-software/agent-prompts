@@ -1,0 +1,31 @@
+{
+  "term": "Toggletip",
+  "aka": ["popup tip"],
+  "meaning": "Clicking or tapping a small i or question mark opens a little explanation bubble that stays until you close it, so it also works on a phone.",
+  "definition": "Click-triggered informational popover from an icon button, persisting until dismissed.",
+  "phrases": [
+    "tap the small i icon and a help bubble stays open",
+    "explanation next to a field that works on touch screens",
+    "help bubble with a clickable link that does not vanish",
+    "our hints only show up with a mouse, so people on phones never see them",
+    "question mark on the tax website that opens a note until i shut it",
+    "i press the round i, some text comes up, i press again and it's gone",
+    "click info icon note stays open",
+    "my hands shake, so the little help note must stay put and not run away"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Toggletip usage, Carbon Design System",
+      "url": "https://carbondesignsystem.com/components/toggletip/usage/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tooltips & Toggletips, Inclusive Components",
+      "url": "https://inclusive-components.design/tooltips-toggletips/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

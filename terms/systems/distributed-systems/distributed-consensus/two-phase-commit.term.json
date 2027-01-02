@@ -1,0 +1,31 @@
+{
+  "term": "Two-phase commit",
+  "aka": ["2PC", "Two-phase commit protocol"],
+  "meaning": "Before a change across several databases becomes final, an organizer asks each one if it can do it; only if all agree does it give the go-ahead.",
+  "definition": "Atomic commitment protocol in which a coordinator collects votes, then orders all to commit or abort.",
+  "phrases": [
+    "money left one bank database but never arrived in the other",
+    "save in two databases at once, or in neither",
+    "databases stay locked because the coordinator crashed after everybody said yes",
+    "take money here and add it there, and never end up with only one half",
+    "mysql has xa prepare and xa commit for saving in more than one database",
+    "first every database says ready, then the boss says do it",
+    "prepare vote, then commit across databases",
+    "the priest asks both first, and only after two yeses are they married"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "PostgreSQL documentation: Two-Phase Transactions",
+      "url": "https://www.postgresql.org/docs/current/two-phase.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Two-phase commit",
+      "url": "https://en.wikipedia.org/wiki/Two-phase_commit",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

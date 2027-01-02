@@ -1,0 +1,37 @@
+{
+  "term": "Metric definition",
+  "aka": [],
+  "meaning": "Two teams report different numbers under the same name, such as \"active customers\", because nobody wrote down exactly what is counted, how and over which period.",
+  "definition": "Agreed specification of a metric's calculation, filters, time grain and source data.",
+  "phrases": [
+    "sales and finance show different revenue for the same month",
+    "write down exactly how we calculate a business number",
+    "dashboard says 500 active users, the slide says 800",
+    "our two bosses argue because each counts new customers in another way",
+    "youtube and my own website disagree about what counts as a view",
+    "i added up the customers myself and got another total than my colleague",
+    "agree what counts as customer",
+    "at our school one teacher counts late kids as absent, another doesn't, we need one rule"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "dbt Semantic Layer - dbt Developer Hub",
+      "url": "https://docs.getdbt.com/docs/use-dbt-semantic-layer/dbt-sl",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Metrics",
+      "url": "https://www.metabase.com/docs/latest/data-modeling/semantic-layer/metrics.md",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Define statistical metrics",
+      "url": "https://help.aliyun.com/en/maxcompute/user-guide/specify-statistical-metrics",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

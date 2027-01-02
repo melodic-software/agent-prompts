@@ -1,0 +1,44 @@
+{
+  "term": "Qualitative research",
+  "aka": ["qual"],
+  "meaning": "Studying people through conversations, observation and their own words, with few participants, to understand why and how they do something instead of counting how many do.",
+  "definition": "Research that interprets non-numerical data, such as words and observations, to understand meanings and reasons.",
+  "phrases": [
+    "numbers show people leave, but I want to understand why",
+    "study with a few long conversations instead of a big survey",
+    "researcher visited ten families at home and only collected stories",
+    "the dashboard tells me what happened but not what went on in people's heads",
+    "humans of new york style stories from a handful of people, but done as proper science",
+    "i talk with eight people for an hour each and write down what they tell me",
+    "few participants, deep answers, no statistics",
+    "is it still science if you only listen to folks and don't count anything"
+  ],
+  "examples": [
+    {
+      "work": "The Discovery of Grounded Theory",
+      "kind": "book",
+      "year": 1967,
+      "how": "Glaser and Strauss show how to build theory from observations and interviews."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Report full edit version",
+      "url": "https://projekter.aau.dk/projekter/files/414942586/Report_FULL_edit_version.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Qualitative research",
+      "url": "https://en.wikipedia.org/wiki/Qualitative_research",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to recruit for user research – O’Reilly",
+      "url": "https://oreilly.com/ideas/how-to-recruit-for-user-research",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

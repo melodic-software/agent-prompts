@@ -1,0 +1,37 @@
+{
+  "term": "Transition system",
+  "aka": ["state transition system"],
+  "meaning": "A description of a system as the situations it can be in and the allowed jumps between them.",
+  "definition": "Mathematical model of states, initial states and a transition relation between them.",
+  "phrases": [
+    "Model my protocol as states and allowed steps",
+    "Formal version of a state diagram, possibly infinite",
+    "What is init plus next-step relation called?",
+    "Basic object that verification reasons about",
+    "Describe a program as configurations and moves",
+    "Like a state machine but without input alphabet or accepting states",
+    "states and arrows math model",
+    "Define which state can follow which for a proof"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Measuring the Quality of B Abstract Machines with ISO/IEC 25010",
+      "url": "https://arxiv.org/pdf/2003.02619",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Basic modelling with mCRL2 — mCRL2 202607.0 documentation",
+      "url": "https://www.mcrl2.org/web/user_manual/fundamentals/basic_modelling.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Modal mu-calculus",
+      "url": "https://en.wikipedia.org/wiki/Modal_mu-calculus",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

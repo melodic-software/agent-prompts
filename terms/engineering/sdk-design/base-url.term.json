@@ -1,0 +1,31 @@
+{
+  "term": "Base URL",
+  "aka": ["Base address"],
+  "meaning": "The starting part of a server's web address that all requests are added onto, changeable for testing.",
+  "definition": "Common leading part of the address to which a client appends the path of each request.",
+  "phrases": [
+    "point my client library at a test server instead",
+    "where to set the server address once for all requests",
+    "requests go to the wrong host with double slashes",
+    "use a proxy or local server with this API package",
+    "the common first part of every endpoint address",
+    "change from sandbox to live address in settings",
+    "library option for the website root of the service",
+    "my calls give not found because the prefix is wrong"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 9162: Certificate Transparency Version 2.0",
+      "url": "https://www.rfc-editor.org/rfc/rfc9162",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Transports, HTTPX documentation",
+      "url": "https://www.python-httpx.org/advanced/transports/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

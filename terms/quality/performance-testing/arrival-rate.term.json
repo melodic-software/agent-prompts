@@ -1,0 +1,49 @@
+{
+  "term": "Arrival rate",
+  "aka": [],
+  "meaning": "How often new requests or visitors show up, regardless of how fast they are served.",
+  "definition": "Number of new requests or users entering a system per unit of time.",
+  "phrases": [
+    "How many new users per second should my test send?",
+    "Keep sending at the same pace even when the server slows",
+    "Incoming traffic speed, not completed work",
+    "k6 option that starts iterations at a fixed pace",
+    "Queueing math lambda, what does it stand for?",
+    "How fast do customers show up at the service?",
+    "how quick stuff comes in",
+    "Set load by newcomers per minute instead of concurrent people"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Arrival-rate VU allocation, Grafana k6",
+      "url": "https://grafana.com/docs/k6/latest/using-k6/scenarios/concepts/arrival-rate-vu-allocation/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Open Versus Closed: A Cautionary Tale (paper)",
+      "url": "https://www.usenix.org/legacy/event/nsdi06/tech/full_papers/schroeder/schroeder.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Little's law",
+      "url": "https://en.wikipedia.org/wiki/Little's_law",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Telling Stories About Little's Law - Marc's Blog",
+      "url": "https://brooker.co.za/blog/2018/06/20/littles-law.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "On Coordinated Omission",
+      "url": "https://www.scylladb.com/2021/04/22/on-coordinated-omission/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

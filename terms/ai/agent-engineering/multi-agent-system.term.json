@@ -1,0 +1,49 @@
+{
+  "term": "Multi-agent system",
+  "aka": ["MAS"],
+  "meaning": "Several independent programs that each pursue their own job, talk to each other and together handle something bigger.",
+  "definition": "System of multiple autonomous agents that interact in a shared environment to cooperate, coordinate or compete.",
+  "phrases": [
+    "several AI helpers that split a job and talk to each other",
+    "one bot plans, another codes, a third checks the result",
+    "independent robots in a warehouse that coordinate among themselves",
+    "one ai gets overwhelmed, i want a team of them with different roles",
+    "the video game village where ai characters each have goals and chat",
+    "several bots message each other and hand over pieces of work",
+    "many autonomous programs interacting together",
+    "like an ant colony where each ant decides alone, but software"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "How we built our multi-agent research system (Anthropic)",
+      "url": "https://www.anthropic.com/engineering/multi-agent-research-system",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Towards Informed Design and Validation Assistance in Computer Games Using Imitation Learning",
+      "url": "https://media.contentapi.ea.com/content/dam/ea/seed/presentations/seed-imitation-learning-design-validation-games-paper.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Open Challenges in Multi-Agent Security: Towards Secure Systems of Interacting AI Agents",
+      "url": "https://arxiv.org/pdf/2505.02077",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "How to fix your context (Drew Breunig)",
+      "url": "https://www.dbreunig.com/2025/06/26/how-to-fix-your-context.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

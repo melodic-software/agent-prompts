@@ -1,0 +1,38 @@
+{
+  "term": "L2 cache",
+  "aka": ["level 2 cache"],
+  "meaning": "The processor's second place to look for data: larger but a little slower than the tiny first store, and still far quicker than main memory.",
+  "definition": "Second-level CPU cache serving L1 cache misses, often private to each core.",
+  "phrases": [
+    "where the processor looks when its first tiny store lacks the data",
+    "my loop slows down once the data exceeds a few hundred kilobytes",
+    "middle one of three memory sizes in a processor's specifications",
+    "my data is too big for the innermost 32 kb but fits in one megabyte",
+    "the old pentium ii cartridge had this extra memory sitting beside the chip",
+    "spec sheet says 1 mb per core, between the tiny one and the shared one",
+    "one megabyte per core, middle step",
+    "not my pocket and not the cellar but the drawer in between, for a processor"
+  ],
+  "examples": [
+    {
+      "work": "Intel Pentium Pro",
+      "kind": "device",
+      "year": null,
+      "how": "Placed this store in the same package as the processor."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cache hierarchy",
+      "url": "https://en.wikipedia.org/wiki/Cache_hierarchy",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "IBM PS/1 2168 Restoration: L2 cache",
+      "url": "https://fabiensanglard.net/2168/L2/index.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Screen blend mode",
+  "aka": ["screen blending", "screen"],
+  "meaning": "A way to lay one picture over another so that it can only brighten: black disappears, white stays white. Good for fire, sparks or light filmed on black.",
+  "definition": "Blend mode that inverts both layers, multiplies them and inverts the result, never darkening.",
+  "phrases": [
+    "lay fire filmed on a black background over my video without cutting it out",
+    "make the black in the top layer disappear and keep the glow",
+    "brighten a layer with another without harsh blown-out spots",
+    "bought a clip of snowflakes on black, want only the snow in my scene",
+    "like two slide projectors pointed at the same wall",
+    "picked another layer option, the dark went away and the lens flare stayed",
+    "lightening layer mode drops black",
+    "mom wants the fireworks on the family photo without the dark sky around them"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Roto, Nuke documentation",
+      "url": "https://learn.foundry.com/nuke/content/reference_guide/draw_nodes/roto.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Blend modes",
+      "url": "https://en.wikipedia.org/wiki/Blend_modes",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CanvasRenderingContext2D: globalCompositeOperation property",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/globalCompositeOperation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

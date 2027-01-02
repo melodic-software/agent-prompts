@@ -1,0 +1,31 @@
+{
+  "term": "L2 regularization",
+  "aka": ["L2 penalty", "Tikhonov regularization"],
+  "meaning": "I want to keep every input in my model but hold all its weights small, by adding a penalty on their squares, so that none dominates.",
+  "definition": "Penalty on the sum of squared weights that shrinks them, rarely exactly to zero.",
+  "phrases": [
+    "weights explode when two inputs say almost the same thing",
+    "keep all columns but stop any single one from dominating",
+    "penalty on squared weights to calm a model that memorizes noise",
+    "one coefficient is plus 900 and its twin minus 880, tame them without dropping either",
+    "scikit-learn's logistic regression does it by default, with that c setting",
+    "all coefficients shrink when i turn the knob up, but none ever reaches zero",
+    "squared penalty keeps weights small",
+    "a tax that hits the biggest earners hardest, so nobody in my formula dominates"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Linear Models",
+      "url": "https://scikit-learn.org/stable/modules/linear_model.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ridge regression",
+      "url": "https://en.wikipedia.org/wiki/Ridge_regression",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

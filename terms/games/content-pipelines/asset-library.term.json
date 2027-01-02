@@ -1,0 +1,32 @@
+{
+  "term": "Asset library",
+  "aka": ["shared asset library"],
+  "meaning": "A shared, searchable collection of ready-made models, sounds and props that a team or community can pick from and drop into their own levels.",
+  "definition": "Organized collection of reusable assets shared across projects or users.",
+  "phrases": [
+    "where can our level designers browse all the props we already made",
+    "want to reuse objects that other creators made in my own level",
+    "picking ready-made trees from a searchable panel while building in Roblox",
+    "every level designer builds chairs again because nobody can find the ones we have",
+    "blender panel where i drag my saved chairs and materials into the scene",
+    "i type tree and get little pictures of finished trees to drag into my map",
+    "searchable shared props collection team",
+    "stage designer here, where is the prop room that everybody borrows from in a game team"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Asset Libraries - Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/files/asset_libraries/introduction.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to Design a Recognizable Character for Your Video Game",
+      "url": "https://unity.com/blog/design-recognizable-video-game-characters",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

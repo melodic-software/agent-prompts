@@ -1,0 +1,31 @@
+{
+  "term": "Large viewport unit",
+  "aka": ["large viewport-percentage unit"],
+  "meaning": "A measure for heights on phones that counts the screen as it is when the browser's address bar has slid away, so a full-height block may start partly covered.",
+  "definition": "CSS viewport-percentage unit measured with retractable browser toolbars hidden.",
+  "phrases": [
+    "full-height page is partly covered until the address bar disappears",
+    "size a block to the screen without the browser's bars",
+    "phone website whose bottom button is hidden before I scroll",
+    "size my start picture for the moment when safari's bars have shrunk, not before",
+    "iphone safari, top photo fits exactly only after i scrolled and the bars went away",
+    "only after scrolling a bit, without the web address, i see the whole first picture",
+    "tallest possible phone screen height css",
+    "height of the shop window once the shutter is rolled all the way up, phone pages"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The large, small, and dynamic viewport units",
+      "url": "https://web.dev/blog/viewport-units",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS Values and Units Module Level 4 (W3C)",
+      "url": "https://www.w3.org/TR/css-values-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

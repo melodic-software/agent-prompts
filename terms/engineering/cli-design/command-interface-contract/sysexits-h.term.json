@@ -1,0 +1,44 @@
+{
+  "term": "sysexits.h",
+  "aka": ["sysexits"],
+  "meaning": "An old, shared list of numbers from 64 to 78 that programs hand back when they fail, each with a fixed meaning such as wrong usage.",
+  "definition": "BSD C header defining conventional exit codes 64 to 78 for common failures.",
+  "phrases": [
+    "my mail program ended with number 75, what does it mean",
+    "agreed failure numbers instead of always returning 1",
+    "is there a list where 64 means wrong usage",
+    "my script should tell the caller whether it was bad input or no permission",
+    "bsd header with EX_USAGE and EX_NOINPUT in it",
+    "the program quit and echo $? showed 65",
+    "standard exit codes 64 to 78",
+    "like hospital codes, but for how a program died"
+  ],
+  "examples": [
+    {
+      "work": "sendmail",
+      "kind": "software",
+      "year": null,
+      "how": "Uses these numbers to understand how mail delivery programs ended."
+    }
+  ],
+  "sources": [
+    {
+      "title": "sysexits(3), OpenBSD",
+      "url": "https://man.openbsd.org/sysexits.3",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "sysexits.h(3head)",
+      "url": "https://man7.org/linux/man-pages/man3/sysexits.h.3head.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Exit status",
+      "url": "https://en.wikipedia.org/wiki/Exit_status",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "API pagination",
+  "aka": ["Pagination", "Paging"],
+  "meaning": "A service with thousands of results hands them to the asking program in small portions, one request after another, instead of everything in one huge answer.",
+  "definition": "Returning a collection in successive pages that clients request one at a time.",
+  "phrases": [
+    "service only returns the first 100 results, how do I get the rest",
+    "how to send a huge list to an app in small portions",
+    "fetching all issues of a large GitHub project takes many requests",
+    "my program asks for all customers and chokes on the gigantic answer",
+    "google results come ten at a time and then next, how does my program do that",
+    "the answer has 50 entries and a link called next, what do i do with it",
+    "long list in portions service",
+    "nobody carries two hundred plates at once, so the server should bring the records in rounds"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "AIP-158: Pagination",
+      "url": "https://google.aip.dev/158",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using pagination in the REST API - GitHub Docs",
+      "url": "https://docs.github.com/en/rest/using-the-rest-api/using-pagination-in-the-rest-api",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

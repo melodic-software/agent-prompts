@@ -1,0 +1,37 @@
+{
+  "term": "Ray (geometry)",
+  "aka": [],
+  "meaning": "A straight line that starts at one point and goes forever in one direction, used to find what lies that way.",
+  "definition": "Half-line defined by an origin point and a direction, extending without end one way.",
+  "phrases": [
+    "A line starting at the gun and going forever forward",
+    "Point plus direction used for checking what I am aiming at",
+    "What do you call a one-ended line in math?",
+    "Find where a click on screen points into the 3D world",
+    "Laser beam math with a start and a heading",
+    "Difference between a segment and a line that only ends once",
+    "Data type holding origin and direction in my engine",
+    "Line from the eye through a pixel"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Geometry Queries — physx 5.4.1 documentation",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.4.1/docs/GeometryQueries.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Scene queries | Rapier",
+      "url": "https://rapier.rs/docs/user_guides/rust/scene_queries/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Light Transport Algorithms and Ray-Tracing: Whitted Ray-Tracing",
+      "url": "https://scratchapixel.com/lessons/3d-basic-rendering/ray-tracing-overview/light-transport-ray-tracing-whitted.html",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

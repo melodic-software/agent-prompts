@@ -1,0 +1,38 @@
+{
+  "term": "Inertia",
+  "aka": [],
+  "meaning": "A heavy thing resists any change in how it moves: it is slow to get going, slow to turn, and keeps going when you want it to stop.",
+  "definition": "Property of a body to resist changes in its state of rest or motion, increasing with mass.",
+  "phrases": [
+    "giant monster turns instantly and feels like it weighs nothing",
+    "make a big truck slow to start and hard to stop",
+    "why do passengers lurch forward when the bus brakes",
+    "my oil tanker halts the moment i let go of the key, feels like a toy",
+    "the tablecloth trick, plates stay on the table when you yank it",
+    "full shopping cart takes ages to get rolling and then will not brake",
+    "heavy things keep doing same",
+    "lazy things want to stay lazy, what does the science teacher call that"
+  ],
+  "examples": [
+    {
+      "work": "Asteroids",
+      "kind": "game",
+      "year": 1979,
+      "how": "The ship drifts on after its engine stops."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PhysX: Articulations",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.4.1/docs/Articulations.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Inertia",
+      "url": "https://en.wikipedia.org/wiki/Inertia",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

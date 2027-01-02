@@ -1,0 +1,31 @@
+{
+  "term": "HRIR",
+  "aka": ["head-related impulse response"],
+  "meaning": "A short measurement for each direction of how your head and ears change an incoming click, used to fake direction on headphones.",
+  "definition": "Impulse responses from one source direction to both ears; time-domain form of the HRTF.",
+  "phrases": [
+    "measured click responses for each ear and direction",
+    "files in a dataset used to fake direction on headphones",
+    "convolve a sound so it seems behind me",
+    "recording taken inside a dummy head's ears per angle",
+    "SOFA file contents for headphone positioning",
+    "time signal version of the ear filter",
+    "how my ears change a sharp click from above",
+    "short filters I load for each angle"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Ambisonic Amplitude Panning and Decoding in Higher Orders | Springer Nature Link",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-030-17207-7_4",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Head-related transfer function",
+      "url": "https://en.wikipedia.org/wiki/Head-related_transfer_function",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

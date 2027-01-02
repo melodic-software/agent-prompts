@@ -1,0 +1,31 @@
+{
+  "term": "Flexibility and efficiency of use",
+  "aka": [],
+  "meaning": "The same program suits newcomers and old hands: beginners follow the visible, slow way, while regulars can take optional shortcuts and adjust things to work faster.",
+  "definition": "Nielsen's usability heuristic serving novices and experts through optional accelerators and personalization.",
+  "phrases": [
+    "program is easy for beginners but painfully slow once you know it",
+    "let regular users skip steps without confusing newcomers",
+    "photo editor where pros press keys and beginners click menus",
+    "my power users beg for keyboard commands, my new ones need big buttons, i want both",
+    "gmail works with plain buttons, but you can switch on keyboard shortcuts if you like",
+    "i click through the menu, my colleague presses two keys and is done",
+    "optional shortcuts experts newcomers both",
+    "software like a kitchen where apprentices follow the recipe and the chef skips half of it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Usability",
+      "url": "https://en.wikipedia.org/wiki/Usability",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "10 Usability Heuristics for User Interface Design - Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/ten-usability-heuristics/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

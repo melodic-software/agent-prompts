@@ -1,0 +1,37 @@
+{
+  "term": "object-fit",
+  "aka": [],
+  "meaning": "The web setting that decides whether a picture is stretched, trimmed or fitted inside its space.",
+  "definition": "CSS property setting how an image or video is resized to fill its box.",
+  "phrases": [
+    "my image looks squashed inside its box",
+    "css to fill the box without stretching the photo",
+    "video has empty bars, how to fill the frame",
+    "keep aspect ratio of pictures in equal cards",
+    "setting with cover and contain values",
+    "thumbnails distorted on my website",
+    "make differently shaped photos fill equal squares",
+    "how does a picture scale within a fixed size"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Aspect ratio",
+      "url": "https://web.dev/articles/aspect-ratio.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "object-fit (MDN Web Docs)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/object-fit",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

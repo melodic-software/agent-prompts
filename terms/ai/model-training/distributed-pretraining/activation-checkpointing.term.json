@@ -1,0 +1,37 @@
+{
+  "term": "Activation checkpointing",
+  "aka": ["gradient checkpointing", "activation recomputation", "rematerialization"],
+  "meaning": "While an AI learns, the chip's memory fills with in-between results. So you throw most away and work them out again when needed, which is slower but fits.",
+  "definition": "Memory optimization that discards forward-pass activations and recomputes them during the backward pass.",
+  "phrases": [
+    "out of memory during learning because every layer's in-between results are kept",
+    "save graphics memory by calculating things twice instead of storing them",
+    "fine-tuning a language model at home, trade some speed for less memory",
+    "gpu is four gigabytes short, i don't mind if each step takes longer",
+    "hugging face trainer has a switch that saves vram but makes steps slower",
+    "memory use dropped a lot after i ticked a box and training became slower",
+    "recompute forward values save vram",
+    "i don't write down all my sums, i keep a few and redo the rest"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Current and New Activation Checkpointing Techniques in PyTorch",
+      "url": "https://pytorch.org/blog/activation-checkpointing-techniques/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Release Notes",
+      "url": "https://docs.nvidia.com/nemo/automodel/nightly/whats-new/release-notes.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reducing Activation Recomputation in Large Transformer Models",
+      "url": "https://arxiv.org/abs/2205.05198",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

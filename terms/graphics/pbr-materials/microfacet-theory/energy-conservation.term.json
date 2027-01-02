@@ -1,0 +1,31 @@
+{
+  "term": "Energy conservation",
+  "aka": [],
+  "meaning": "The rule that a surface may never send back more light than falls on it, so a sharper, brighter shine must leave less for its plain color.",
+  "definition": "BxDF constraint: reflected plus transmitted energy never exceeds incident energy.",
+  "phrases": [
+    "my shiny object looks brighter than the lamp that lights it",
+    "why should the highlight get dimmer when it gets wider",
+    "materials look wrong as soon as I change the lighting",
+    "adding shine to my red ball makes it brighter and brighter instead of balanced",
+    "unity's standard shader, raise the shine and the color fades by itself",
+    "the more mirror i give it, the darker its own color gets, on purpose?",
+    "reflection total maximum hundred percent",
+    "like my bank account, a surface can never spend more than comes in"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "LearnOpenGL: PBR Theory",
+      "url": "https://learnopengl.com/PBR/Theory",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Marmoset: Physically Based Rendering, and You Can Too",
+      "url": "https://marmoset.co/posts/physically-based-rendering-and-you-can-too/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

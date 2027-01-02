@@ -1,0 +1,44 @@
+{
+  "term": "In-loop filter",
+  "aka": ["Loop filter"],
+  "meaning": "Each rebuilt picture is cleaned of blocky edges and ripples before it is reused to guess the next ones, so flaws do not pass from picture to picture.",
+  "definition": "Codec filter applied to reconstructed frames before they serve as reference frames.",
+  "phrases": [
+    "blocky edges get worse from one picture to the next",
+    "clean up the picture inside the video format, not afterwards in the player",
+    "why does newer video look smooth instead of blocky at small sizes",
+    "square borders pile up over time in my encoder, smooth them before they get reused",
+    "the step vlc lets you skip for h.264 so that old computers keep up",
+    "when i switch this smoothing off, the picture gets dirtier with every second",
+    "smoothing inside encoder before next picture",
+    "wash the brush before painting the next picture or the dirt carries over"
+  ],
+  "examples": [
+    {
+      "work": "AV1",
+      "kind": "standard",
+      "year": 2018,
+      "how": "Cleans rebuilt frames in several filter stages before reusing them."
+    },
+    {
+      "work": "H.264/AVC",
+      "kind": "standard",
+      "year": 2003,
+      "how": "Smooths block edges before frames are used for prediction."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 6184: RTP Payload Format for H.264 Video",
+      "url": "https://www.rfc-editor.org/rfc/rfc6184",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "High Efficiency Video Coding",
+      "url": "https://en.wikipedia.org/wiki/High_Efficiency_Video_Coding",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

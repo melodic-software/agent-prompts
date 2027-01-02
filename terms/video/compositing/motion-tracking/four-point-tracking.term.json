@@ -1,0 +1,31 @@
+{
+  "term": "Four-point tracking",
+  "aka": ["4-point track"],
+  "meaning": "Follow the corners of a flat thing in a video, such as a phone screen or sign, so that a new picture moves, tilts and stretches exactly with it.",
+  "definition": "Point tracking of four feature points on a plane, capturing position, rotation, scale and perspective.",
+  "phrases": [
+    "put my own picture on a phone screen that tilts in the video",
+    "follow all corners of a billboard so the replacement keeps its perspective",
+    "new sign moves along but does not tilt with the wall",
+    "the tablet in my clip leans and turns, one spot isn't enough to hold my picture on it",
+    "car videos where a fake number plate sits perfectly on the turning car",
+    "i set a cross on each corner of the tablet and the picture bends along with it",
+    "follow corners of sign insert picture",
+    "me and three friends each hold one corner of a poster and walk with the moving wall"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Tracking and stabilizing motion, Adobe After Effects",
+      "url": "https://helpx.adobe.com/after-effects/using/tracking-stabilizing-motion-cs5.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Use the mTracker Surface effect in Final Cut Pro for Mac - Apple Support",
+      "url": "https://support.apple.com/guide/final-cut-pro/use-mtracker-surface-ver478943837/mac",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

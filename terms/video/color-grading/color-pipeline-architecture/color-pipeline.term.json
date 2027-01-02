@@ -1,0 +1,31 @@
+{
+  "term": "Color pipeline",
+  "aka": ["color workflow"],
+  "meaning": "The planned path that a picture's colors follow through every program and company, from camera to final screen, so that nobody's version looks different.",
+  "definition": "Production-wide chain of color spaces, transforms, file formats and viewing conditions from capture to delivery.",
+  "phrases": [
+    "effects shots come back with different colors than we sent",
+    "plan how color is handled from camera through editing to delivery",
+    "animation team needs every program to show the same colors",
+    "trailer people, effects team and editor all see a different blue, who decides what",
+    "that opencolorio file all programs on a film load, i need the plan behind it",
+    "my render looks one way in blender and another in the editing program",
+    "plan colors camera to cinema",
+    "i plan deliveries, who hands the picture to whom and in what color state"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CG Cinematography, Chapter 1: Color Management",
+      "url": "https://chrisbrejon.com/cg-cinematography/chapter-1-color-management/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Camera Color Profile | RAW vs Log vs LUTs and Looks | FilmDaft",
+      "url": "https://filmdaft.com/guide-look-log-lut-white-balance-picture-profile-raw/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Miter limit",
+  "aka": ["stroke-miterlimit"],
+  "meaning": "A number that decides how far the sharp tip of a corner between two thick lines may stick out before it is cut off flat.",
+  "definition": "Maximum ratio of miter length to stroke width before a miter join becomes a bevel join.",
+  "phrases": [
+    "long spikes stick out of the sharp corners of my lines",
+    "why is one narrow corner suddenly cut off flat",
+    "letter M drawn as an SVG line has spikes at the top",
+    "one corner of my zigzag is pointy and the next is chopped, same settings",
+    "illustrator has a box with a 10 next to the corner buttons, what does it do",
+    "when i make the angle narrower the tip suddenly disappears",
+    "how far may corner spike stick out",
+    "like a barber, how long may the tip get before it is snipped, for drawn corners"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "W3C: SVG 2, Painting",
+      "url": "https://www.w3.org/TR/SVG2/painting.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "stroke-miterlimit - SVG - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Attribute/stroke-miterlimit",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

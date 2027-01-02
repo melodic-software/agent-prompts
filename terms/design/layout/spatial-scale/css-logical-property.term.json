@@ -1,0 +1,31 @@
+{
+  "term": "CSS logical property",
+  "aka": ["logical property", "flow-relative properties"],
+  "meaning": "Styling that says start and end instead of left and right, so the spacing automatically swaps sides when a site is shown in Arabic or Hebrew.",
+  "definition": "CSS property mapped to flow-relative sides or dimensions, following writing mode and text direction.",
+  "phrases": [
+    "Icons and gaps are on the wrong side in our Arabic version",
+    "I want one stylesheet for English and Hebrew without mirrored copies",
+    "Is there a way to say start instead of left in CSS?",
+    "margin-left is on the wrong side as soon as the page turns arabic, i need something that follows",
+    "tailwind has ms-4 and me-4 beside ml-4, what are they for",
+    "i see margin-inline-start where i would have written margin-left",
+    "css start end not left right",
+    "sailors say port and starboard instead of left and right, do style sheets have that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Logical Properties and Values Level 1 (W3C)",
+      "url": "https://www.w3.org/TR/css-logical-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS logical properties and values (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_logical_properties_and_values",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

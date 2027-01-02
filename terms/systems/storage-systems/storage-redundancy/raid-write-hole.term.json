@@ -1,0 +1,38 @@
+{
+  "term": "RAID write hole",
+  "aka": ["write hole"],
+  "meaning": "Power fails while a drive group is updating data and its check data, so the two no longer match, and a later repair silently produces garbage.",
+  "definition": "Parity RAID flaw where a crash between data and parity writes leaves a stripe silently inconsistent.",
+  "phrases": [
+    "blackout during a save, later a dead disk was restored with garbage",
+    "keep data and check blocks in step when the server loses power",
+    "why do disk controllers have a battery for unfinished stripes",
+    "after outages our array's check data no longer fits the files, how do I prevent it",
+    "the reason the Btrfs docs warn against its RAID 5 and 6 modes",
+    "two disks got the new stripe, the third still has the old one, nobody complains",
+    "stale parity after power cut",
+    "crack that disk groups fall into when the lights go out halfway through a save"
+  ],
+  "examples": [
+    {
+      "work": "Btrfs",
+      "kind": "software",
+      "year": null,
+      "how": "Its documentation warns about it for the parity profiles."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Linux kernel documentation: Partial Parity Log",
+      "url": "https://docs.kernel.org/driver-api/md/raid5-ppl.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "zpoolconcepts(7), OpenZFS",
+      "url": "https://openzfs.github.io/openzfs-docs/man/master/7/zpoolconcepts.7.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

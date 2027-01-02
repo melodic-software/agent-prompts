@@ -1,0 +1,31 @@
+{
+  "term": "CLDR",
+  "aka": ["Common Locale Data Repository", "Unicode CLDR"],
+  "meaning": "A free shared collection that tells software how each language and country writes dates, numbers, currencies and names of months.",
+  "definition": "Unicode repository of locale data, such as formats, names and plural rules, used by operating systems and libraries.",
+  "phrases": [
+    "where do phones get month names in hundreds of languages",
+    "free data on how every country writes dates and numbers",
+    "which source do operating systems use for country and language names",
+    "i don't want to collect the month names of 80 countries by hand",
+    "where does javascript get the danish date style from when i use Intl",
+    "a giant download with a file per country saying how they write money and days",
+    "open worldwide database of country formats",
+    "an encyclopedia for computers about how every nation writes things"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Unicode CLDR Project",
+      "url": "https://cldr.unicode.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Common Locale Data Repository",
+      "url": "https://en.wikipedia.org/wiki/Common_Locale_Data_Repository",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

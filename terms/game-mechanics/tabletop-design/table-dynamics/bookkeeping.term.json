@@ -1,0 +1,38 @@
+{
+  "term": "Bookkeeping",
+  "aka": ["game bookkeeping"],
+  "meaning": "All the small chores between the interesting choices: moving markers, paying costs, refilling rows, adding up numbers and resetting pieces, just to keep everything on the table correct.",
+  "definition": "Routine manual tracking that keeps a game's state correct, involving little or no decision.",
+  "phrases": [
+    "too much moving tokens and adding numbers between turns",
+    "how do I cut the chores so people spend more time deciding",
+    "our war night was mostly tracking fuel and supplies on paper",
+    "each round we need five minutes to reset stuff before anyone may do something fun",
+    "campaign for north africa, where you even track water for the pasta",
+    "i move my cube down, take two coins, refill the row, and nobody decided anything",
+    "tedious token moving every round",
+    "accountant complaining: this game feels like my job, costs, income and updating little tables"
+  ],
+  "examples": [
+    {
+      "work": "The Campaign for North Africa",
+      "kind": "game",
+      "year": 1979,
+      "how": "Famous for detailed tracking of supplies such as water and fuel."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Game Design Concepts | An experiment in game design and teaching",
+      "url": "https://gamedesignconcepts.wordpress.com/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Emergent Storytelling in Roguelike Games: From Digital Systems to Physical Play",
+      "url": "https://webthesis.biblio.polito.it/secure/38944/1/tesi.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

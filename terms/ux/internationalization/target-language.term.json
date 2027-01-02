@@ -1,0 +1,43 @@
+{
+  "term": "Target language",
+  "aka": [],
+  "meaning": "The language you are turning the text into.",
+  "definition": "Language into which content is translated.",
+  "phrases": [
+    "the language we are translating into",
+    "setting in a translation tool for the to side",
+    "which languages will the app be converted to",
+    "output language of a translator",
+    "German text gets longer than the original, the German side is called what",
+    "the destination tongue of a document",
+    "list of languages we plan to add",
+    "where the translated version ends up, linguistically"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "English (USA) Timed Text Style Guide - Netflix",
+      "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/217350977-English-USA-Timed-Text-Style-Guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Internationalizing games — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/i18n/internationalizing_games.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Documentary film",
+      "url": "https://en.wikipedia.org/wiki/Documentary_film",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to translate YAML files for localization (2026 guide) | SimpleLocalize",
+      "url": "https://simplelocalize.io/blog/posts/translate-yaml-files/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

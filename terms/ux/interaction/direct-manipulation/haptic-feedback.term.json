@@ -1,0 +1,51 @@
+{
+  "term": "Haptic feedback",
+  "aka": ["Haptics"],
+  "meaning": "The phone or controller buzzes, taps or shakes in your hand to answer what you do or what happens on the screen.",
+  "definition": "Touch sensation, such as vibration or force, that a device generates to convey information.",
+  "phrases": [
+    "phone gives a tiny buzz when I press a key",
+    "let players feel explosions in their hands",
+    "controller shakes when my ship gets hit in Star Fox 64",
+    "drivers should feel the touch screen so they needn't look at it",
+    "nintendo switch joy-cons, you feel ice cubes rolling in a glass",
+    "the phone trembles a bit when i type letters",
+    "vibration as answer to touch",
+    "my game pad purrs like a cat when i drive over gravel"
+  ],
+  "examples": [
+    {
+      "work": "Astro's Playroom",
+      "kind": "game",
+      "year": 2020,
+      "how": "The controller lets players feel different surfaces and weather."
+    },
+    {
+      "work": "Star Fox 64",
+      "kind": "game",
+      "year": 1997,
+      "how": "Shipped with the Rumble Pak, which shakes the controller."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Haptics design guidelines",
+      "url": "https://developer.oculus.com/resources/haptics-design-guidelines",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is Haptics? How It Works and Where It’s Used",
+      "url": "https://unity.com/glossary/haptics",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Haptic technology",
+      "url": "https://en.wikipedia.org/wiki/Haptic_technology",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

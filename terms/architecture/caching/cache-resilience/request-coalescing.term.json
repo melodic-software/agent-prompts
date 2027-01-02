@@ -1,0 +1,31 @@
+{
+  "term": "Request coalescing",
+  "aka": ["request collapsing", "single-flight"],
+  "meaning": "A thousand people ask for the same missing thing at the same moment. Only one trip is made to fetch it, and everyone waiting gets that one answer.",
+  "definition": "Collapsing concurrent requests for the same resource into one upstream fetch whose result all share.",
+  "phrases": [
+    "hundreds of identical database queries run at the same instant",
+    "make simultaneous identical lookups share one result",
+    "live stream starts and every viewer asks our server for the same file",
+    "twelve people start the same slow report together, run it one time and give it to all",
+    "discord asks its database once when many people open the same message",
+    "ten parts of my page want the same thing, yet just one line shows in the network tab",
+    "merge simultaneous identical requests",
+    "whole table is thirsty, so the waiter walks once and brings a jug"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Request collapsing (Fastly Documentation)",
+      "url": "https://www.fastly.com/documentation/guides/concepts/edge-state/cache/request-collapsing/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Request Coalescing - bunny.net Documentation",
+      "url": "https://docs.bunny.net/cdn/request-coalescing",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

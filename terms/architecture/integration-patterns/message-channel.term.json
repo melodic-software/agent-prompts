@@ -1,0 +1,31 @@
+{
+  "term": "Message channel",
+  "aka": ["channel"],
+  "meaning": "The named pipe or mailbox that a program puts messages into and another takes them from.",
+  "definition": "Named logical pathway in a messaging system through which senders pass messages to receivers.",
+  "phrases": [
+    "the named pipe messages travel through",
+    "separate mailboxes for different kinds of messages",
+    "where does the sender put it and receiver look",
+    "general word for queue or topic",
+    "set up a pathway between two applications",
+    "should orders and refunds use separate routes",
+    "the conduit in messaging patterns books",
+    "a lane for a certain type of notification"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "AsyncAPI Specification",
+      "url": "https://www.asyncapi.com/docs/reference/specification/latest",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Competing Consumers (Enterprise Integration Patterns)",
+      "url": "https://www.enterpriseintegrationpatterns.com/patterns/messaging/CompetingConsumers.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Trait coherence",
+  "aka": ["Coherence"],
+  "meaning": "The compiler guarantees that for each kind of data there is at most one definition of a given shared behavior, so two libraries cannot supply conflicting ones.",
+  "definition": "Guarantee that each trait and type combination has at most one implementation program-wide.",
+  "phrases": [
+    "Rust will not let me add someone else's behavior to someone else's type",
+    "two libraries define printing for the same type, which one is used",
+    "error says conflicting implementations for my type",
+    "build broke after an upgrade because both crates now implement the same thing",
+    "the bigger guarantee behind rust's orphan rule",
+    "red message says only traits defined in the current crate can be implemented here",
+    "one implementation per type rule",
+    "a dictionary where no word may have two official pronunciations"
+  ],
+  "examples": [
+    {
+      "work": "Rust",
+      "kind": "software",
+      "year": null,
+      "how": "The compiler rejects overlapping implementations of a trait."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Implementations - The Rust Reference",
+      "url": "https://doc.rust-lang.org/reference/items/implementations.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Type class",
+      "url": "https://en.wikipedia.org/wiki/Type_class",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

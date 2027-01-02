@@ -1,0 +1,43 @@
+{
+  "term": "Rebase",
+  "aka": [],
+  "meaning": "Moving your changes so they start from the newest version of the project, as if just written.",
+  "definition": "History rewrite that reapplies a branch's commits on top of a different base commit.",
+  "phrases": [
+    "Bring my work up to date without extra combine commits",
+    "Git says my line is behind main, what now?",
+    "make history a straight line",
+    "replay my commits on the latest code",
+    "Agent should update my work onto the newest main",
+    "I had to force push after updating, why?",
+    "re base my commits",
+    "reorder or combine my recent commits before review"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Distributed Git: Contributing to a Project, Pro Git",
+      "url": "https://git-scm.com/book/en/v2/Distributed-Git-Contributing-to-a-Project",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Branches and baselines, Chromatic",
+      "url": "https://www.chromatic.com/docs/branching-and-baselines/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Weblate: Continuous localization",
+      "url": "https://docs.weblate.org/en/latest/admin/continuous.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Stacked Diffs Versus Pull Requests",
+      "url": "https://jg.gg/2018/09/29/stacked-diffs-versus-pull-requests/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

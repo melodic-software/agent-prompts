@@ -1,0 +1,37 @@
+{
+  "term": "Bulk action",
+  "aka": ["batch action"],
+  "meaning": "I want to do the same thing, such as deleting or archiving, to many chosen items in one go instead of one after another.",
+  "definition": "Single command applied to all selected items at once.",
+  "phrases": [
+    "delete fifty old entries at once instead of one by one",
+    "let users archive everything they ticked with a single click",
+    "mark all these emails as read together",
+    "clearing out 800 old photos singly would take me all evening",
+    "in gmail i tick twenty mails and hit archive just once",
+    "i mark a bunch of rows and press delete, and they are all gone",
+    "do same thing to many items",
+    "post office stamps a whole stack in one go, my customer list should too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Posts Screen, WordPress documentation",
+      "url": "https://wordpress.org/documentation/article/posts-screen/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data table: usage, Carbon Design System",
+      "url": "https://carbondesignsystem.com/components/data-table/usage/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Flexibility and Efficiency of Use (NN/g)",
+      "url": "https://www.nngroup.com/articles/flexibility-efficiency-heuristic/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

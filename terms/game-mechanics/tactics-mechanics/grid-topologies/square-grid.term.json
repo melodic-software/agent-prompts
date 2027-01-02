@@ -1,0 +1,44 @@
+{
+  "term": "Square grid",
+  "aka": ["square tile grid"],
+  "meaning": "Dividing a playing field into equal boxes like checkered paper, where each box has four neighbors along its sides and four more at its corners.",
+  "definition": "Regular tiling of equal squares, each with four edge neighbors and four corner neighbors.",
+  "phrases": [
+    "board split into equal boxes like graph paper",
+    "should pieces move in four or eight directions on a checkered field",
+    "fields that soldiers step across in Fire Emblem",
+    "a simple board where players can count steps up, down, left and right",
+    "divided like a chess board, but for my own tactics game",
+    "i draw lines down and across and get lots of same-sized boxes",
+    "checkered playing field equal boxes",
+    "can we use my math notebook paper as the battlefield"
+  ],
+  "examples": [
+    {
+      "work": "Into the Breach",
+      "kind": "game",
+      "year": 2018,
+      "how": "Battles take place on a board of eight by eight squares."
+    },
+    {
+      "work": "Sid Meier's Civilization IV",
+      "kind": "game",
+      "year": 2005,
+      "how": "The world map consists of squares; units also move diagonally."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Check (pattern)",
+      "url": "https://en.wikipedia.org/wiki/Check_(pattern)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Grid parts and relationships, Red Blob Games",
+      "url": "https://www.redblobgames.com/grids/parts/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

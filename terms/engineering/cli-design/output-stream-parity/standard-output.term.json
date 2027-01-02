@@ -1,0 +1,38 @@
+{
+  "term": "Standard output",
+  "aka": ["stdout"],
+  "meaning": "The normal channel on which a command delivers its actual result: it shows on the screen unless you send it to a file or another command.",
+  "definition": "Standard stream to which a program writes its results, by default the terminal.",
+  "phrases": [
+    "which part of a command's text goes into my file",
+    "send only the real result to the next command",
+    "what does the greater-than sign after a command capture",
+    "where should my program print the data so that others can pick it up",
+    "what python's print and c's printf write to by default",
+    "my hello world appears in the window, where does it actually go",
+    "default output normal results fd 1",
+    "the front door where a program hands out the finished goods"
+  ],
+  "examples": [
+    {
+      "work": "Bash",
+      "kind": "software",
+      "year": null,
+      "how": "Can redirect this channel to a file with one symbol."
+    }
+  ],
+  "sources": [
+    {
+      "title": "stdin(3)",
+      "url": "https://man7.org/linux/man-pages/man3/stdout.3.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Standard output",
+      "url": "https://en.wikipedia.org/wiki/Standard_output",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

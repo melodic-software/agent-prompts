@@ -1,0 +1,31 @@
+{
+  "term": "Keyboard accessibility",
+  "aka": ["keyboard operability", "keyboard access"],
+  "meaning": "Everything on a site or in a program can be reached and used by pressing keys alone, for people who cannot use a mouse.",
+  "definition": "Operability of all functionality through a keyboard interface, without requiring specific timing of keystrokes.",
+  "phrases": [
+    "I can't use a mouse and this menu only opens with one",
+    "make the whole site usable with only Tab, Enter and arrows",
+    "my mouse broke and I cannot finish this order form",
+    "my wrist pain means i only type, and half of this shop does nothing for me",
+    "gmail lets me do my mail with keys alone, our web app should too",
+    "the button won't react when i press enter, only when i click",
+    "site fully works without mouse",
+    "our customer presses keys with a stick in his mouth, can he do everything here"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Developing a Keyboard Interface (W3C ARIA Authoring Practices Guide)",
+      "url": "https://www.w3.org/WAI/ARIA/apg/practices/keyboard-interface/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Keyboard Accessibility - WebAIM",
+      "url": "https://webaim.org/techniques/keyboard/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

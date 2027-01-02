@@ -1,0 +1,44 @@
+{
+  "term": "Generative space",
+  "aka": [],
+  "meaning": "Everything a content-making program could possibly produce with its rules and settings, including all the results that you have not seen yet.",
+  "definition": "Set of all outputs a generator can produce with its rules and parameters.",
+  "phrases": [
+    "what do you call all the levels my level maker could ever make",
+    "I want my random creature maker to allow more kinds of results",
+    "game that boasts quintillions of planets, how is that total set called",
+    "i changed one setting, which new results are possible at all now",
+    "all the billions of guns borderlands could ever give me, not just those i found",
+    "i only saw twenty creatures, but how many different ones could come out",
+    "all possible outputs of generator",
+    "every cake you could bake with what is in this kitchen"
+  ],
+  "examples": [
+    {
+      "work": "No Man's Sky",
+      "kind": "game",
+      "year": 2016,
+      "how": "Its generator can produce about 18 quintillion planets."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PCG-Based Game Design Patterns",
+      "url": "https://arxiv.org/pdf/1610.03138.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Designing Procedurally Generated Levels",
+      "url": "https://repository.tudelft.nl/file/File_4d2961c4-b974-4ad2-b63a-75a4f25d2881",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ASP with applications to mazes and levels",
+      "url": "https://www.pcgbook.com/chapter08.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

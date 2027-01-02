@@ -1,0 +1,31 @@
+{
+  "term": "Definite assignment analysis",
+  "aka": ["Definite assignment"],
+  "meaning": "The compiler refuses code that reads a local variable which might not have a value yet on some route, for example when only one side of an \"if\" sets it.",
+  "definition": "Dataflow analysis proving that every local variable is assigned on all paths before it is read.",
+  "phrases": [
+    "Java says variable might not have been initialized",
+    "compiler complains because only one branch of my if sets the variable",
+    "make sure nobody can read a variable before it has a value",
+    "i know it always gets filled but the compiler won't believe me and stops",
+    "c# says use of unassigned local variable",
+    "i set x in the if, forget the else, and get a red line under x below",
+    "variable maybe empty compile error",
+    "don't let me ice the cake if on some days no cake was baked"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Java Language Specification, chapter 16: Definite Assignment",
+      "url": "https://docs.oracle.com/javase/specs/jls/se21/html/jls-16.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Definite assignment analysis",
+      "url": "https://en.wikipedia.org/wiki/Definite_assignment_analysis",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

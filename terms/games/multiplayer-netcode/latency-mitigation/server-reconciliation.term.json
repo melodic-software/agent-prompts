@@ -1,0 +1,37 @@
+{
+  "term": "Server reconciliation",
+  "aka": ["client-side reconciliation", "reconciliation"],
+  "meaning": "When the server's answer about your position arrives late, your game adopts it and then replays your newer, still unconfirmed key presses on top, so you are not pulled back.",
+  "definition": "Client-side prediction correction: adopt the authoritative state, then replay inputs the server has not processed.",
+  "phrases": [
+    "server answers are old, so my own character keeps jumping back",
+    "correct my position from the server without losing my latest moves",
+    "instant movement in an online shooter although the server decides",
+    "i'm five steps further when the answer comes and it throws me back to step two",
+    "rocket league rewinds my own car and runs my last presses again",
+    "server says you stand at 10, i add two steps it doesn't know yet, 12",
+    "reapply unconfirmed moves after correction",
+    "bank statement is days old, so i add the payments it doesn't show yet, for walking"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Client-side prediction",
+      "url": "https://en.wikipedia.org/wiki/Client-side_prediction",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Client-Side Prediction and Server Reconciliation - Gabriel Gambetta",
+      "url": "https://www.gabrielgambetta.com/client-side-prediction-server-reconciliation.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How Server-Authoritative Logic Prevents Cheating",
+      "url": "https://accelbyte.io/blog/server-authoritative-logic-to-prevent-cheating",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Reaching definitions",
+  "aka": ["reaching definitions analysis"],
+  "meaning": "Working out, for each line, which earlier assignments could have produced the values that are there.",
+  "definition": "Dataflow analysis that determines which assignments may reach each program point.",
+  "phrases": [
+    "Which assignment could have set this value at this line?",
+    "compiler course dataflow example with gen and kill sets",
+    "find possibly uninitialized variables automatically",
+    "which earlier writes can still be in effect here?",
+    "analysis for tracing where a value came from",
+    "Dragon book forward flow problem",
+    "reach definition thing",
+    "list all possible origins of a variable at a point"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Program Analysis",
+      "url": "https://cmu-program-analysis.github.io/2024/resources/program-analysis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Static Program Analysis, Møller and Schwartzbach",
+      "url": "https://cs.au.dk/~amoeller/spa/spa.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data-flow analysis",
+      "url": "https://en.wikipedia.org/wiki/Data-flow_analysis",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

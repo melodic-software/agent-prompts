@@ -1,0 +1,38 @@
+{
+  "term": "OOM killer",
+  "aka": ["Out-of-memory killer"],
+  "meaning": "When memory has completely run out, a part of the system picks one running program and ends it, so that the rest can carry on.",
+  "definition": "Linux kernel component that kills a selected process when memory is exhausted and reclaim fails.",
+  "phrases": [
+    "Linux closed my database by itself when the RAM was full",
+    "Choose which program gets sacrificed when memory runs out",
+    "The system log says a process was sacrificed for lack of memory",
+    "server has no ram left, who decides to shoot mysql so the rest lives",
+    "dmesg on linux says killed process 1234 (mysqld), who did that",
+    "computer froze for a minute, then one program was gone and everything worked again",
+    "linux part that ends memory hogs",
+    "who throws the heaviest sack out of the balloon when linux runs out of ram"
+  ],
+  "examples": [
+    {
+      "work": "Linux",
+      "kind": "software",
+      "year": null,
+      "how": "The kernel log names the process that was ended and its memory use."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Documentation for /proc/sys/vm/ (Linux kernel documentation)",
+      "url": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OOM killer",
+      "url": "https://en.wikipedia.org/wiki/OOM_killer",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "DSD",
+  "aka": ["Direct Stream Digital"],
+  "meaning": "A way to store music as an extremely fast stream of single on-or-off values, liked by hi-fi fans.",
+  "definition": "One-bit audio encoding at a very high sample rate, used on Super Audio CD.",
+  "phrases": [
+    "music stored as millions of ones and zeros per second instead of samples",
+    "special hi-fi download that my normal player cannot open",
+    "what is inside those expensive super quality music discs",
+    "my new dac boasts a format with millions of one bit samples",
+    "like the super audio cd releases audiophiles collect",
+    "files end in dsf or dff and are enormous",
+    "one bit high rate audiophile recording",
+    "child: music made from super fast yes and no dots"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Mic Dictionary – need an audio definition? Find it here",
+      "url": "https://www.dpamicrophones.com/dictionary/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FFmpeg formats documentation",
+      "url": "https://ffmpeg.org/ffmpeg-formats.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of digital audio",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_digital_audio",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

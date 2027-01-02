@@ -1,0 +1,31 @@
+{
+  "term": "Negative prompt",
+  "aka": [],
+  "meaning": "A second text box where you list what you do not want to see in the generated picture, such as blur, extra fingers or lettering.",
+  "definition": "Separate prompt naming what classifier-free guidance should steer the output away from.",
+  "phrases": [
+    "how do I tell the AI what to leave out of the picture",
+    "keep getting extra fingers and watermarks, want to ban them",
+    "the other text field under the description in Stable Diffusion",
+    "typing no people in my description gives me even more people, where do i put that",
+    "midjourney's --no at the end of the line",
+    "i write ugly, blurry, text into the lower field and those things go away",
+    "list of things ai should avoid",
+    "pizza without onions, please, but for a drawing: where do i say that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Understanding the Impact of Negative Prompts: When and How Do They Take Effect?",
+      "url": "https://arxiv.org/abs/2406.02965",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Stable Diffusion",
+      "url": "https://en.wikipedia.org/wiki/Stable_Diffusion",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

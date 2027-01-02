@@ -1,0 +1,31 @@
+{
+  "term": "SOAR",
+  "aka": ["Security orchestration, automation, and response"],
+  "meaning": "Software that connects a security team's tools and carries out routine steps by itself when an alarm comes in, such as looking up an address or locking an account.",
+  "definition": "Platform that integrates security tools, automates alert response through playbooks and manages cases.",
+  "phrases": [
+    "security staff copy the same facts between five tools for every alarm",
+    "automatically lock an account when an alarm comes in, after someone approves",
+    "our security center wants robots to do the boring first checks",
+    "my people look up ip addresses by hand all day for every warning, automate it",
+    "like ifttt or zapier, but for security alarms",
+    "alarm came in and before i clicked anything the laptop was locked and a ticket written",
+    "automatic reaction to security alarms",
+    "something with eagles or flying, security robots that do chores after an alarm"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Automation in Microsoft Sentinel",
+      "url": "https://learn.microsoft.com/en-us/azure/sentinel/automation/automation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Security orchestration",
+      "url": "https://en.wikipedia.org/wiki/Security_orchestration",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

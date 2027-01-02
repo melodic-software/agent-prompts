@@ -1,0 +1,31 @@
+{
+  "term": "Unified memory",
+  "aka": ["unified memory architecture", "UMA"],
+  "meaning": "The main chip and the graphics chip work from the same pool of working space instead of each having its own.",
+  "definition": "Memory architecture in which CPU and GPU share one physical memory pool.",
+  "phrases": [
+    "laptop where graphics and main chip share the same RAM",
+    "avoid copying data back and forth to the graphics card",
+    "why does my console have no separate graphics RAM",
+    "i want to buy one laptop amount of memory that the graphics can also use",
+    "apple silicon macs where the graphics borrows from the same gigabytes",
+    "task manager says part of my ram is taken by the built in graphics",
+    "cpu and gpu share one memory",
+    "both brains eat from one bowl instead of two separate plates"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Vulkan specification: Memory allocation",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/memory.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Nintendo 64 Architecture",
+      "url": "https://www.copetti.org/writings/consoles/nintendo-64/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

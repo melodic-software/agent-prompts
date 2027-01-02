@@ -1,0 +1,38 @@
+{
+  "term": "Inpainting",
+  "aka": ["Image inpainting"],
+  "meaning": "Marking a spot inside a picture and having it filled in again to match the surroundings, to remove a stranger, mend a scratch or swap an object.",
+  "definition": "Mask-based image editing that fills a selected region with content consistent with its surroundings, optionally prompted.",
+  "phrases": [
+    "remove a stranger from my vacation photo and fill the hole",
+    "paint over one area and let AI redraw only that part",
+    "repair scratches and missing pieces in an old scanned photo",
+    "my ex is in the best wedding photo, take him out so nobody notices",
+    "google's magic eraser on pixel phones, circle something and it's gone",
+    "i smear over the trash can with a brush and there is grass instead",
+    "brush over object, ai replaces it",
+    "mending a hole in a sweater so you can't see it, but in a photo"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Photoshop",
+      "kind": "software",
+      "year": null,
+      "how": "Generative Fill replaces a selected area, with or without a prompt."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Inpainting, Diffusers documentation",
+      "url": "https://huggingface.co/docs/diffusers/using-diffusers/inpaint",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Grounding DINO: Marrying DINO with Grounded Pre-Training for Open-Set Object Detection",
+      "url": "https://ar5iv.labs.arxiv.org/html/2303.05499",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

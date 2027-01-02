@@ -1,0 +1,31 @@
+{
+  "term": "Screen-space motion",
+  "aka": [],
+  "meaning": "What counts is the path that things trace across the flat picture, not how they travel through the room or the 3D scene.",
+  "definition": "Movement measured as displacement across the two-dimensional image, whether object, camera or both cause it.",
+  "phrases": [
+    "movement looks smooth in the 3D scene but jerky in the final picture",
+    "check the paths across the flat picture instead of in depth",
+    "fast object flying straight at the viewer hardly seems to move",
+    "my spaceship flies a nice curve in the 3d editor but zigzags on the finished picture",
+    "cartoon makers put a sheet on the monitor and draw dots where the nose goes",
+    "from the side it is a big jump, from the front it hardly moves on my monitor",
+    "path on flat picture, not depth",
+    "i play shadow puppets, only the shadow on the cloth counts, not where my hand is"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Particle System Renderer module - Unity Manual",
+      "url": "https://docs.unity3d.com/Manual/PartSysRendererModule.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MotionCanvas: Cinematic Shot Design with Controllable Image-to-Video Generation",
+      "url": "https://arxiv.org/pdf/2502.04299",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

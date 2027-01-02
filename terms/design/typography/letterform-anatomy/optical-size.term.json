@@ -1,0 +1,37 @@
+{
+  "term": "Optical size",
+  "aka": ["optical sizing", "design size"],
+  "meaning": "The same lettering drawn differently for tiny and for huge text: sturdier and roomier when small, finer and tighter when large.",
+  "definition": "Intended text size for which a design's proportions, weight, spacing and detail are tuned.",
+  "phrases": [
+    "thin strokes vanish when I use this headline font for small print",
+    "same font looks clumsy when blown up to poster size",
+    "font family with separate Caption, Text and Display versions",
+    "footnotes in my elegant font are unreadable, is there a tougher cut for small print",
+    "apple has sf pro text for small and sf pro display for big, why two",
+    "blown-up small print looks coarse and shrunken titles look brittle, even in one family",
+    "separate cuts for small and big",
+    "baby shoes aren't shrunken adult shoes, and the same goes for little letters"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Fonts Module Level 4 (W3C)",
+      "url": "https://www.w3.org/TR/css-fonts-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design-variation axis tag: 'opsz' (Microsoft Learn)",
+      "url": "https://learn.microsoft.com/en-us/typography/opentype/spec/dvaraxistag_opsz",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Optical size",
+      "url": "https://en.wikipedia.org/wiki/Optical_size",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

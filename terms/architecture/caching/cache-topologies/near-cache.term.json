@@ -1,0 +1,31 @@
+{
+  "term": "Near cache",
+  "aka": ["near caching"],
+  "meaning": "Each app keeps the entries it uses most from the big shared memory store also in its own memory, to save even the short trip over the network.",
+  "definition": "Client-local cache of frequently read entries from a distributed cache.",
+  "phrases": [
+    "the shared memory store is fast, but the network trip still costs time",
+    "keep a small local copy of what we read from the shared store",
+    "same few entries are fetched from the data cluster thousands of times",
+    "half a millisecond to redis times two hundred lookups per page is too much",
+    "hazelcast lets the client hold some entries of the big map itself",
+    "read the same entry again and no traffic shows up, although the data lives in the cluster",
+    "local front copy of cluster data",
+    "central warehouse is fine, but the screws i need daily lie on my own bench"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Hazelcast: Near Cache",
+      "url": "https://docs.hazelcast.com/hazelcast/latest/cluster-performance/near-cache",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Apache Ignite: Near caches",
+      "url": "https://ignite.apache.org/docs/latest/configuring-caches/near-cache",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

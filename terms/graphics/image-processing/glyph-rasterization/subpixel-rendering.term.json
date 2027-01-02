@@ -1,0 +1,37 @@
+{
+  "term": "Subpixel rendering",
+  "aka": ["Subpixel anti-aliasing", "LCD anti-aliasing", "LCD text rendering"],
+  "meaning": "Makes small letters crisper on flat screens by using the red, green and blue stripes inside each pixel separately. Zoomed in, the letters have colored edges.",
+  "definition": "Text rendering that addresses LCD color subpixels individually to raise horizontal resolution.",
+  "phrases": [
+    "red and blue fringes on letters when I zoom into a screenshot",
+    "make small text look sharper on an older flat monitor",
+    "why does text have colored edges on my rotated monitor",
+    "letters on my office monitor have greenish and pinkish seams, why",
+    "windows helper that lets me pick which sample of writing is easiest to read",
+    "under the magnifying glass the black l is orange left and blue right",
+    "crisp small text rgb stripes",
+    "as a typesetter, can i move a letter stem by a third of a dot"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CanvasItem - Godot Engine documentation",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_canvasitem.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Subpixel rendering",
+      "url": "https://en.wikipedia.org/wiki/Subpixel_rendering",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "font-smooth - CSS | MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/font-smooth",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

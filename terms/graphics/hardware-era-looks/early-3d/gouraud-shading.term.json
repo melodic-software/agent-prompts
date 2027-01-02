@@ -1,0 +1,38 @@
+{
+  "term": "Gouraud shading",
+  "aka": [],
+  "meaning": "Old 3D models look softly rounded because light is worked out only at the corners and blended across each triangle; shiny spots look blotchy or go missing.",
+  "definition": "Shading method that computes lighting at vertices and interpolates the colors across each triangle.",
+  "phrases": [
+    "old 3D figure has soft shading but an angular outline",
+    "cheap way to make a blocky model look round, calculating light only at corners",
+    "nineties console characters with smooth color blends between corners instead of textures",
+    "my tiny handheld is too slow for light per pixel, smooth it between corners",
+    "crash bandicoot himself is mostly colored by corners, not by pictures",
+    "the shine on my ball jumps from corner to corner when i turn it",
+    "per vertex lighting interpolated colors",
+    "like smudging pastel between three dots at the corners of a triangle"
+  ],
+  "examples": [
+    {
+      "work": "Crash Bandicoot",
+      "kind": "game",
+      "year": 1996,
+      "how": "The hero is mostly colored polygons with blended shading instead of textures."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gouraud shading",
+      "url": "https://en.wikipedia.org/wiki/Gouraud_shading",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PlayStation Architecture",
+      "url": "https://www.copetti.org/writings/consoles/playstation/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

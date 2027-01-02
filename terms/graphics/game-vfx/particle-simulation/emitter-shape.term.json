@@ -1,0 +1,31 @@
+{
+  "term": "Emitter shape",
+  "aka": ["emission shape", "spawn shape"],
+  "meaning": "The choice of where new sparks or smoke puffs come into being: from a single dot, along a line, inside a ball, or out of a funnel.",
+  "definition": "Point, line, surface or volume where an emitter spawns particles, often setting initial direction.",
+  "phrases": [
+    "sparks all start from one dot, I want them from a ring",
+    "set the area where new smoke puffs are born",
+    "campfire tool lets me pick cone or sphere as starting area",
+    "my rain falls from one single spot instead of the whole ceiling",
+    "blender option to let dots start from corners, faces or the inside of an object",
+    "the bubbles should rise from the whole bottom of the pot, not the middle",
+    "sparks start area ring line box",
+    "like swapping the nozzle on a garden hose or an icing bag"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Unity Manual: Shape module",
+      "url": "https://docs.unity3d.com/Manual/PartSysShapeModule.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Godot documentation: ParticleProcessMaterial",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_particleprocessmaterial.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

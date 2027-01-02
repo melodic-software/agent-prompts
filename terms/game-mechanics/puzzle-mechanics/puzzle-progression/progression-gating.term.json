@@ -1,0 +1,50 @@
+{
+  "term": "Progression gating",
+  "aka": ["gating"],
+  "meaning": "Parts of a game stay closed until you have a certain item, ability, level or finished task, so the makers control what you reach and when.",
+  "definition": "Restricting access to areas, abilities or content until the player meets a requirement.",
+  "phrases": [
+    "door I can only open after I get a certain ability",
+    "how to stop players from reaching late areas too early",
+    "areas in Metroid that stay closed until you find the right item",
+    "testers wander into the final castle on day one, how do i hold them back nicely",
+    "zelda, big cracked rock in the way and i have no bombs yet",
+    "there is a ledge i can see but my jump is too short for now",
+    "blocked path needs tool first",
+    "you must be this tall for the roller coaster, but for parts of a game"
+  ],
+  "examples": [
+    {
+      "work": "Hollow Knight",
+      "kind": "game",
+      "year": 2017,
+      "how": "New movement abilities open parts of the map that were out of reach."
+    },
+    {
+      "work": "Super Metroid",
+      "kind": "game",
+      "year": 1994,
+      "how": "Weapons and suit upgrades open previously blocked routes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gating Mechanism",
+      "url": "https://dgmiwiki.wpi.edu/mechanic/gating_mechanism",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Let’s Spec Into Talent Trees: A Primer for Game Designers | Envato Tuts+",
+      "url": "https://code.tutsplus.com/lets-spec-into-talent-trees-a-primer-for-game-designers--gamedev-6691a",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Teslagrad and Progress Gating",
+      "url": "https://gamedeveloper.com/design/teslagrad-and-progress-gating",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

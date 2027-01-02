@@ -1,0 +1,37 @@
+{
+  "term": "Inverted index",
+  "aka": ["postings file"],
+  "meaning": "Like the keyword pages at the back of a book: for every word, a list of all documents in which it appears, so that nothing has to be read through.",
+  "definition": "Index mapping each term to the postings list of documents that contain it.",
+  "phrases": [
+    "searching all files for one word takes forever because each is read completely",
+    "look up a word and instantly get every document that has it",
+    "how can a web search find my words in billions of pages so fast",
+    "my own little search scans every text file from start to finish and takes minutes",
+    "like a bible concordance, every word with all the verses where it occurs",
+    "i write bread, page 3, page 18, page 40, and so on for every word",
+    "word to document list, fast lookup",
+    "that upside down list search engines use, word first and then the pages"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "doc_values, Elasticsearch documentation",
+      "url": "https://www.elastic.co/guide/en/elasticsearch/reference/current/doc-values.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Inverted index",
+      "url": "https://en.wikipedia.org/wiki/Inverted_index",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

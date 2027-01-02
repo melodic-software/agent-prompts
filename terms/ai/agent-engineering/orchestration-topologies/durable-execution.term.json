@@ -1,0 +1,31 @@
+{
+  "term": "Durable execution",
+  "aka": [],
+  "meaning": "A long job with many stages survives crashes and restarts: it picks up exactly where it stopped, with finished stages remembered, even if it waits for days.",
+  "definition": "Execution model that persists each step's result, so code resumes after crashes without losing progress.",
+  "phrases": [
+    "server crashed halfway through an order and everything started over from the first step",
+    "program that waits three days for an approval and then simply carries on",
+    "my AI assistant lost an hour of work when its machine restarted",
+    "my signup process sleeps a week before the reminder mail, and we restart servers daily",
+    "temporal, from the people behind cadence, where code just carries on after a crash",
+    "i killed the program during step four, and after the restart it went on right there",
+    "crash proof long running code",
+    "a bookmark for programs: read on at the right page even after a power cut"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Temporal documentation",
+      "url": "https://docs.temporal.io/temporal",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AWS Lambda durable functions",
+      "url": "https://docs.aws.amazon.com/lambda/latest/dg/durable-functions.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

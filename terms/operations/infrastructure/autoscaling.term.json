@@ -1,0 +1,37 @@
+{
+  "term": "Autoscaling",
+  "aka": [],
+  "meaning": "The system adds more machines or copies when busy and removes them when quiet, by itself.",
+  "definition": "Automatic adjustment of the amount of computing capacity to match demand.",
+  "phrases": [
+    "add servers automatically when traffic spikes",
+    "site crashes when many people visit at once",
+    "stop paying for idle machines at night",
+    "grow and shrink capacity without me",
+    "rules that launch extra instances when load is high",
+    "handle a sale day rush on its own",
+    "cloud group with minimum and maximum machine counts",
+    "automatic more computers thing"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Architecture strategies for designing a reliable scaling strategy - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/reliability/scaling",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Democratizing Scalable Cloud Applications: Transactional Stateful Functions on Streaming Dataflows",
+      "url": "https://arxiv.org/pdf/2512.17429",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Autoscaling",
+      "url": "https://en.wikipedia.org/wiki/Autoscaling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

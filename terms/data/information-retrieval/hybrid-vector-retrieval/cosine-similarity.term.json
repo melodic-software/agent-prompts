@@ -1,0 +1,37 @@
+{
+  "term": "Cosine similarity",
+  "aka": [],
+  "meaning": "Telling how alike two texts are by treating each as an arrow made of numbers and checking only whether both arrows point the same way, whatever their length.",
+  "definition": "Similarity measure equal to the cosine of the angle between two vectors, independent of their lengths.",
+  "phrases": [
+    "compare two lists of numbers by direction, ignoring their size",
+    "score from minus one to one for how alike two texts are",
+    "short note and long article on one topic should count as alike",
+    "long product texts never match short ones, although both describe the same chair",
+    "king minus man plus woman is nearly queen, how do they measure nearly",
+    "i get 0.92 for two sentences that say the same thing and 0.1 for others",
+    "angle between two vectors score",
+    "two people point at the same star, it does not matter how long their arms are"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Dense vector field type, Elasticsearch documentation",
+      "url": "https://www.elastic.co/guide/en/elasticsearch/reference/current/dense-vector.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cosine similarity",
+      "url": "https://en.wikipedia.org/wiki/Cosine_similarity",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Context Rot (Chroma Research)",
+      "url": "https://research.trychroma.com/context-rot",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

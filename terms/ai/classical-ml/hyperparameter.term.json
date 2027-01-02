@@ -1,0 +1,61 @@
+{
+  "term": "Hyperparameter",
+  "aka": [],
+  "meaning": "A setting that people choose before a program starts learning, such as how big its learning steps are; the program does not learn it itself.",
+  "definition": "Configuration value of a learning algorithm that is set before training rather than learned from data.",
+  "phrases": [
+    "settings I have to pick before training a model",
+    "knobs of a learning program that it does not adjust itself",
+    "where do I set step size and number of trees before training",
+    "my model does poorly and i want to tune the dials before retraining",
+    "the grid search step in scikit-learn, what is it searching over",
+    "i type learning_rate=0.01 and max_depth=5 before calling fit",
+    "preset training knobs not learned",
+    "the oven temperature you choose before baking, but for a learning program"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Train Regression Models in Regression Learner App - MATLAB & Simulink",
+      "url": "https://ch.mathworks.com/help/stats/train-regression-models-in-regression-learner-app.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Predictable Scale: Part II, Farseer",
+      "url": "https://arxiv.org/html/2506.10972v3",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Machine Learning Basics - Deep Learning",
+      "url": "https://www.deeplearningbook.org/contents/ml.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Playing Dialogue-Based Games with Large Language Models",
+      "url": "https://ai4lt.iar.kit.edu/334.php",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Towards Monosemanticity: Decomposing Language Models With Dictionary Learning",
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/index.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AI Traceability: What It Is and How to Implement It",
+      "url": "https://www.jamasoftware.com/requirements-management-guide/requirements-traceability/ai-traceability/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

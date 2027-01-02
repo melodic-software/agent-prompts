@@ -1,0 +1,38 @@
+{
+  "term": "Standard error",
+  "aka": ["stderr"],
+  "meaning": "You save a command's results to a file, yet its warnings and failure messages still appear on the screen, because they travel on a separate channel.",
+  "definition": "Standard stream for diagnostics and warnings, kept separate from standard output.",
+  "phrases": [
+    "saved results to a file but warnings still show on screen",
+    "keep failure messages out of my saved results",
+    "what does the 2 in 2> mean",
+    "my json file is broken because a warning got mixed into it",
+    "curl shows its speed table even when i send the page to a file",
+    "i used > to save everything but the red complaints still popped up",
+    "2>/dev/null hide error messages",
+    "a separate drain for dirty water so it doesn't mix with the clean"
+  ],
+  "examples": [
+    {
+      "work": "Bash",
+      "kind": "software",
+      "year": null,
+      "how": "Can redirect this channel separately by its number, 2."
+    }
+  ],
+  "sources": [
+    {
+      "title": "githooks documentation",
+      "url": "https://git-scm.com/docs/githooks",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Standard error (programming)",
+      "url": "https://en.wikipedia.org/wiki/Standard_error_(programming)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

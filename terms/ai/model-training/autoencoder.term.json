@@ -1,0 +1,49 @@
+{
+  "term": "Autoencoder",
+  "aka": [],
+  "meaning": "A network that squeezes something into a short summary and then tries to rebuild the original from that summary alone.",
+  "definition": "Neural network trained to compress input into a code and reconstruct the input from it.",
+  "phrases": [
+    "network that shrinks a picture and then rebuilds it",
+    "learn a compact summary of data without any labels",
+    "hourglass-shaped network diagram with a narrow middle",
+    "i want to spot odd machine readings by seeing what cannot be rebuilt well",
+    "the trick behind early face swap videos that squeezed faces down and redrew them",
+    "the blurry copy comes out of the other side after passing a tiny middle",
+    "compress then reconstruct, small code",
+    "like describing a drawing in five words so a friend can draw it again"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Unsupervised Learning of Style-Aware Facial Animation from Real Acting Performances",
+      "url": "https://arxiv.org/pdf/2306.10006v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DeepPhase: Periodic Autoencoders for Learning Motion Phase Manifolds",
+      "url": "https://i.cs.hku.hk/~taku/deepphase.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "User-Centred Artificial Intelligence for Game Design and Development with GAGeTx",
+      "url": "https://bura.brunel.ac.uk/bitstream/2438/30775/1/FulltextThesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "What is Residual Vector Quantization?",
+      "url": "https://www.assemblyai.com/blog/what-is-residual-vector-quantization",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

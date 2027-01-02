@@ -1,0 +1,31 @@
+{
+  "term": "Help and documentation",
+  "aka": [],
+  "meaning": "Ideally nobody needs instructions, but when someone is stuck, they can quickly look up short, concrete steps for exactly what they are trying to do.",
+  "definition": "Nielsen's usability heuristic requiring searchable, task-focused documentation with concrete steps.",
+  "phrases": [
+    "stuck in the program and can't find any instructions",
+    "what makes a good set of instructions for an app",
+    "searchable page with step-by-step answers inside a spreadsheet program",
+    "i just need to know how to merge two cells, not read a whole book",
+    "pressing f1 in old windows programs opened a searchable manual",
+    "there is a little question mark, i click it and type my problem",
+    "searchable how-to guide inside program",
+    "grandma wants a recipe card for the app: one, two, three, done"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Usability",
+      "url": "https://en.wikipedia.org/wiki/Usability",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "10 Usability Heuristics for User Interface Design - Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/ten-usability-heuristics/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

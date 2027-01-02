@@ -1,0 +1,56 @@
+{
+  "term": "Digital collectible card game",
+  "aka": ["digital CCG", "DCCG"],
+  "meaning": "You open packs on your phone or computer, build a deck from the cards in your account, and duel strangers online.",
+  "definition": "Collectible card game played digitally, with account-bound collections and software-enforced rules.",
+  "phrases": [
+    "online card duels where I open packs and make my own deck",
+    "I want quick card battles on my phone against real people",
+    "card game set in the Warcraft tavern",
+    "nobody near me plays cards, i need opponents on the train at any hour",
+    "marvel snap, six short rounds with superheroes at three places",
+    "i tap on a shiny pack, five cards turn over, then a stranger from brazil attacks",
+    "online deck, virtual packs, ranked duels",
+    "card duels without cardboard, my son's are all in the tablet"
+  ],
+  "examples": [
+    {
+      "work": "Marvel Snap",
+      "kind": "game",
+      "year": 2022,
+      "how": "Short duels with small decks over three locations."
+    },
+    {
+      "work": "Legends of Runeterra",
+      "kind": "game",
+      "year": 2020,
+      "how": "Uses champions from League of Legends, with players alternating actions."
+    },
+    {
+      "work": "Hearthstone",
+      "kind": "game",
+      "year": 2014,
+      "how": "Made online card duels popular with Warcraft characters."
+    },
+    {
+      "work": "Magic: The Gathering Online",
+      "kind": "game",
+      "year": 2002,
+      "how": "Brings the paper game's cards and rules online."
+    }
+  ],
+  "sources": [
+    {
+      "title": "11institutetext: Universidade Federal de Minas Gerais, Belo Horizonte, Brazil",
+      "url": "https://arxiv.org/html/2410.06299v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Digital collectible card game",
+      "url": "https://en.wikipedia.org/wiki/Digital_collectible_card_game",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

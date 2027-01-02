@@ -1,0 +1,31 @@
+{
+  "term": "Chart annotation",
+  "aka": ["annotation"],
+  "meaning": "Short notes written right on a graph, often with an arrow, that explain a peak or a drop, such as \"Store opened here\".",
+  "definition": "Text, arrow or shape added to a chart to explain or emphasize a point or range.",
+  "phrases": [
+    "note with an arrow on the graph explaining the sudden drop",
+    "how do I point out the important moment in my graph",
+    "news graphic with little comments next to the line",
+    "everyone asks why sales fell in march, the answer should be on the picture",
+    "the economist puts little remarks right beside the bend in the curve",
+    "i draw a pointer to the peak and write heat wave next to it",
+    "explaining remark inside the graph",
+    "scribbling beside the curve like my teacher does in the margin of my essay"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Narrative Visualization: Telling Stories with Data (PDF)",
+      "url": "https://idl.cs.washington.edu/files/2010-Narrative-InfoVis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Annotations",
+      "url": "https://ggplot2-book.org/annotations",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

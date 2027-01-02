@@ -1,0 +1,31 @@
+{
+  "term": "Duration token",
+  "aka": ["Motion duration token"],
+  "meaning": "Instead of typing 200 milliseconds everywhere, designers and programmers use one shared name for that length of time and can change it in one place.",
+  "definition": "Design token that stores one standard animation duration under a reusable name.",
+  "phrases": [
+    "change the speed of all popups in one place",
+    "named value for 200 milliseconds shared by designers and programmers",
+    "milliseconds are typed by hand all over our style sheets",
+    "i want all fades a bit quicker without searching through 80 files",
+    "what is motiondurationmid in ant design for",
+    "instead of 0.2s the code says var(--speed-fast)",
+    "shared css variable transition time",
+    "my recipes say one pinch, decided once how much that is, for milliseconds"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Motion, Carbon Design System",
+      "url": "https://carbondesignsystem.com/elements/motion/overview/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design Tokens Format Module",
+      "url": "https://www.designtokens.org/tr/drafts/format/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

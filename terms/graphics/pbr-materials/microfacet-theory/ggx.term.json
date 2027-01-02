@@ -1,0 +1,37 @@
+{
+  "term": "GGX",
+  "aka": ["Trowbridge-Reitz distribution", "GGX distribution"],
+  "meaning": "The formula most modern games and films use for shine: a bright center with a long soft glow around it, instead of a spot that stops abruptly.",
+  "definition": "Microfacet normal distribution function with a narrow peak and long tails.",
+  "phrases": [
+    "highlight should fade out slowly like on real metal",
+    "which highlight formula do modern engines use by default",
+    "my old shine looks like a hard round dot on plastic",
+    "my bright spots end too abruptly, i want them to taper into a haze",
+    "the three letter choice in blender's glossy dropdown, next to beckmann",
+    "lamp on the metal ball has a tiny hot middle and a misty ring",
+    "highlight with misty halo formula",
+    "three letters, something like xxg or gxg, for the haze around a bright spot"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Physically Based Rendering in Filament",
+      "url": "https://google.github.io/filament/Filament.md.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "glTF 2.0 Specification",
+      "url": "https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LearnOpenGL: PBR Theory",
+      "url": "https://learnopengl.com/PBR/Theory",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "NUMA",
+  "aka": ["non-uniform memory access"],
+  "meaning": "In a big computer with several processors, each has its own memory close by. It can also use the memory of the others, but that takes longer.",
+  "definition": "Multiprocessor memory architecture where access time depends on memory location relative to the processor.",
+  "phrases": [
+    "server with two processors reads some of its RAM slower than the rest",
+    "why does my program slow down when it spreads over both processor sockets",
+    "computer where each processor has its own nearby memory but shares all",
+    "added a second cpu to the server and the database got slower",
+    "early threadripper chips where some ram was near and some far for each core",
+    "my server lists node0 and node1, each with its own cpus and ram",
+    "two sockets, near and far ram",
+    "i may use your filing cabinet but must walk down the hall, inside a server"
+  ],
+  "examples": [
+    {
+      "work": "Linux",
+      "kind": "software",
+      "year": null,
+      "how": "The kernel tracks memory nodes and tries to allocate close to the running thread."
+    }
+  ],
+  "sources": [
+    {
+      "title": "What is NUMA? - The Linux Kernel documentation",
+      "url": "https://docs.kernel.org/mm/numa.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Non-uniform memory access",
+      "url": "https://en.wikipedia.org/wiki/Non-uniform_memory_access",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

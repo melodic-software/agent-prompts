@@ -1,0 +1,31 @@
+{
+  "term": "Split button",
+  "aka": [],
+  "meaning": "A button in two parts: pressing the large part does the usual thing at once, and pressing the small arrow beside it lists other versions of it.",
+  "definition": "Two-part button: main segment runs the default action, arrow segment opens a menu.",
+  "phrases": [
+    "button with a little arrow part that opens more versions of it",
+    "offer Save with one click but also Save as and Save copy",
+    "Send button with an arrow beside it for sending later",
+    "most people want the normal export, a few want pdf or csv, all in one spot",
+    "github merge button where the arrow lets me choose squash instead",
+    "the left half does it right away, the right half with the triangle shows more choices",
+    "button plus arrow other options",
+    "one door with a big handle for every day and a tiny handle for special cases"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Buttons, Windows app design",
+      "url": "https://learn.microsoft.com/en-us/windows/apps/design/controls/buttons",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dropdowns, Bootstrap documentation",
+      "url": "https://getbootstrap.com/docs/5.3/components/dropdowns/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

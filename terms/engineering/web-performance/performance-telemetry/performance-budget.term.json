@@ -1,0 +1,31 @@
+{
+  "term": "Performance budget",
+  "aka": [],
+  "meaning": "The team agrees in advance on hard limits, such as how heavy a page may be or how long it may take, and nothing may exceed them.",
+  "definition": "Limits on performance metrics or asset sizes, agreed early, that a product must not exceed.",
+  "phrases": [
+    "set a maximum size for our website that nobody may exceed",
+    "our app gets slower with every new feature, how do we stop it",
+    "fixed limits for loading time agreed before we start building",
+    "marketing keeps adding stuff and the site gets heavier, we need a rule that says enough",
+    "webpack warns me that my file is over the recommended 244 kib",
+    "we wrote on the wall, page opens in two seconds and weighs under 300 kb",
+    "maximum page weight team rule",
+    "like a household money plan, but for kilobytes and seconds"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Performance budgets 101",
+      "url": "https://web.dev/articles/performance-budgets-101",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Performance budgets - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/Performance_budgets",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

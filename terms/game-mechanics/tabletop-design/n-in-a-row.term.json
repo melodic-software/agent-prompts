@@ -1,0 +1,57 @@
+{
+  "term": "N-in-a-row",
+  "aka": ["alignment game"],
+  "meaning": "You win by being first to get a certain number of your own pieces into one unbroken straight line, across, down or diagonally.",
+  "definition": "Games or win condition of first lining up a set number of your pieces.",
+  "phrases": [
+    "first to line up four discs wins",
+    "family of games like tic-tac-toe and Connect Four",
+    "I want a simple game about making lines and blocking them",
+    "need a pen and paper game for the train, lines of five on squared paper",
+    "gomoku: five black stones next to each other and you've won",
+    "i had three, he didn't notice, then i put the fourth beside them",
+    "five stones line wins board game",
+    "noughts and crosses but bigger, where three isn't enough"
+  ],
+  "examples": [
+    {
+      "work": "Clubhouse Games: 51 Worldwide Classics",
+      "kind": "game",
+      "year": 2020,
+      "how": "The collection includes several line-making games"
+    },
+    {
+      "work": "Quarto",
+      "kind": "game",
+      "year": 1991,
+      "how": "Four pieces sharing a trait in a line win"
+    },
+    {
+      "work": "Pente",
+      "kind": "game",
+      "year": 1977,
+      "how": "Five stones in a line win, and pairs can be captured"
+    },
+    {
+      "work": "Connect Four",
+      "kind": "game",
+      "year": 1974,
+      "how": "Dropped discs must form a line of four"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tools for Mathematical Ludology",
+      "url": "https://arxiv.org/pdf/1912.03295",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Board game",
+      "url": "https://en.wikipedia.org/wiki/Board_game",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

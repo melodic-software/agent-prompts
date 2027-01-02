@@ -1,0 +1,37 @@
+{
+  "term": "Lead time for changes",
+  "aka": ["change lead time"],
+  "meaning": "How long it takes from the moment a developer saves a finished piece of code until it runs for real users.",
+  "definition": "DORA metric: time from code commit until the change is deployed in production.",
+  "phrases": [
+    "my small repair was done Monday but users got it three weeks later",
+    "measure how fast finished code reaches our users",
+    "DevOps book number about time from commit to production",
+    "my fix was finished weeks ago and customers still complain, i want to count the days",
+    "one of the four dora numbers, under an hour for the best teams, months for the slow ones",
+    "i look up when i committed it and when it went live, and write down the difference",
+    "days between coding and customers",
+    "the post office knows how long a letter takes, how long does a code change travel"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DORA's software delivery performance metrics",
+      "url": "https://dora.dev/guides/dora-metrics/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GitOps",
+      "url": "https://en.wikipedia.org/wiki/GitOps",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CNCF Platforms White Paper",
+      "url": "https://tag-app-delivery.cncf.io/whitepapers/platforms/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

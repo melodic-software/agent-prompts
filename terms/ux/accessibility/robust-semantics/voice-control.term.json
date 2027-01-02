@@ -1,0 +1,44 @@
+{
+  "term": "Voice control",
+  "aka": ["speech control"],
+  "meaning": "Someone works their phone or computer hands-free by saying things like \"press Send\" or \"scroll down\", and the device does it.",
+  "definition": "Hands-free operation of a device or app through spoken commands.",
+  "phrases": [
+    "use my computer by talking because my hands hurt",
+    "say the name of a button and it gets pressed",
+    "open apps and scroll by talking while my arm is in a cast",
+    "both arms in plaster and i have to get through my emails",
+    "iron man just tells jarvis to open something, i want that for my pc",
+    "i say open mail, and it opens without me touching anything",
+    "speak commands instead of clicking",
+    "like telling my dog to sit, but the laptop should obey"
+  ],
+  "examples": [
+    {
+      "work": "Dragon NaturallySpeaking",
+      "kind": "software",
+      "year": null,
+      "how": "Lets people dictate text and operate their computer by speaking."
+    },
+    {
+      "work": "macOS",
+      "kind": "software",
+      "year": null,
+      "how": "Built-in feature presses buttons and scrolls on spoken command."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Understanding Success Criterion 2.5.3: Label in Name",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/label-in-name.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Voice user interface",
+      "url": "https://en.wikipedia.org/wiki/Voice_user_interface",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

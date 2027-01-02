@@ -1,0 +1,43 @@
+{
+  "term": "Underfitting",
+  "aka": [],
+  "meaning": "The computer has not picked up the pattern at all, doing badly even on the examples it learned from.",
+  "definition": "Failure of a model too simple or undertrained to capture the pattern, erring even on training data.",
+  "phrases": [
+    "My model is bad on both old and new data",
+    "it always guesses roughly the average",
+    "straight line through obviously curved points",
+    "training error stays high no matter what",
+    "network too small to learn the task",
+    "opposite of memorizing the data",
+    "stopped training too early and it knows nothing",
+    "predictions are too simple and miss the trend"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Time-related feature engineering, scikit-learn",
+      "url": "https://scikit-learn.org/stable/auto_examples/applications/plot_cyclical_feature_engineering.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Machine Learning Basics - Deep Learning",
+      "url": "https://www.deeplearningbook.org/contents/ml.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Overfitting",
+      "url": "https://en.wikipedia.org/wiki/Overfitting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is Underfitting? | IBM",
+      "url": "https://www.ibm.com/think/topics/underfitting",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

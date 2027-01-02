@@ -1,0 +1,43 @@
+{
+  "term": "Tangent space",
+  "aka": [],
+  "meaning": "A local sense of up, right and outward at each point of a surface, so bump pictures know which way to push light.",
+  "definition": "Per-point coordinate frame on a surface, formed by tangent, bitangent and normal.",
+  "phrases": [
+    "why are normal maps mostly purple blue",
+    "bumps on my model are lit from the wrong side",
+    "directions relative to the surface instead of the world",
+    "shader needs the extra per vertex direction for bumps",
+    "coordinate system that follows the skin of a model",
+    "seams show in lighting after baking detail textures",
+    "what is the TBN matrix for",
+    "texture relief still works when the mesh deforms"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Mathematical Topics",
+      "url": "https://gamemath.com/book/graphics.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Normal mapping",
+      "url": "https://en.wikipedia.org/wiki/Normal_mapping",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Normal Mapping - LearnOpenGL",
+      "url": "https://learnopengl.com/Advanced-Lighting/Normal-Mapping",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Marmoset: Toolbag Baking Tutorial",
+      "url": "https://marmoset.co/posts/toolbag-baking-tutorial/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "term": "Currency formatting",
+  "aka": ["locale-aware currency formatting"],
+  "meaning": "Write the same price the way each country does: $1,234.50, 1.234,50 € or ¥1,235, with the symbol and separators in the right place.",
+  "definition": "Locale-dependent formatting of monetary amounts: symbol and position, separators, decimal places and negative style.",
+  "phrases": [
+    "euro sign should come after the number for German customers",
+    "show prices correctly for shoppers in every country",
+    "online shop shows a comma where I expect a point in the price",
+    "swiss buyers laugh at our amounts because sign and dots are in the wrong spots",
+    "amazon writes 12,99 € in germany and $12.99 in the usa",
+    "on one site the dollar sign is in front, on another the euro is behind",
+    "money amounts correct style per country",
+    "my till prints €5.00 but in our bakery in berlin we write 5,00 €",
+    "currency format"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Intl.NumberFormat() constructor (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat/NumberFormat",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Handling dates, times, numbers, and currencies in i18n | SimpleLocalize",
+      "url": "https://simplelocalize.io/blog/posts/handling-dates-times-numbers-localization/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

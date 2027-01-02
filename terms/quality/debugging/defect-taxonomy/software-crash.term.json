@@ -1,0 +1,31 @@
+{
+  "term": "Software crash",
+  "aka": ["crash"],
+  "meaning": "The app suddenly closes by itself, or the whole device stops with an error screen, in the middle of what you were doing.",
+  "definition": "Abrupt termination of a program or system after an unrecoverable error.",
+  "phrases": [
+    "app closes by itself as soon as I open a photo",
+    "game quit to the desktop and my progress is gone",
+    "program vanished during a presentation, with only an error message left",
+    "lost an hour of work because the program shut itself in my face",
+    "skyrim suddenly gone and i'm looking at my desktop",
+    "i tap the icon, it opens for a second and is gone",
+    "program quits unexpectedly error message",
+    "the tablet fainted while i was drawing"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "ffmpeg Documentation",
+      "url": "https://ffmpeg.org/ffmpeg.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Crash (computing)",
+      "url": "https://en.wikipedia.org/wiki/Crash_(computing)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

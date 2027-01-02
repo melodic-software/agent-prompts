@@ -1,0 +1,37 @@
+{
+  "term": "2D sound",
+  "aka": ["non-positional sound"],
+  "meaning": "A game sound that plays the same no matter where you stand or turn, like menu clicks or background music.",
+  "definition": "Sound played straight to the output channels, unaffected by distance attenuation or spatialization.",
+  "phrases": [
+    "sound should stay same volume wherever the player walks",
+    "menu click noise that is not placed in the world",
+    "music must not move when the camera turns",
+    "why does my interface beep come from one side",
+    "turn off distance effects for a narrator voice",
+    "play a sound straight to both ears in my game",
+    "setting for audio with no location",
+    "my jingle fades when I leave the spawn point"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Audio Engine Overview in Unreal Engine | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/audio-engine-overview-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Introduction to the Audio Source component • Audio Source • 6000.7 • Unity Editor",
+      "url": "https://docs.unity.com/en-us/engine/6000.7/manual/audio/reference/class-audio-source/source-overview",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Report full edit version",
+      "url": "https://projekter.aau.dk/projekter/files/414942586/Report_FULL_edit_version.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

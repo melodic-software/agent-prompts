@@ -1,0 +1,43 @@
+{
+  "term": "Cumulative flow diagram",
+  "aka": ["CFD"],
+  "meaning": "A colored layered graph showing how many tasks sit in each stage over time, so pile-ups widen.",
+  "definition": "Stacked area chart of work item counts in each workflow state over time.",
+  "phrases": [
+    "stacked colored areas showing tasks in each column over time",
+    "where is work piling up in our process",
+    "Kanban graph with widening bands",
+    "one band keeps getting fatter, what chart is that",
+    "see bottleneck between testing and done",
+    "layered chart of to do, doing and done",
+    "graph of backlog growing faster than finished",
+    "rainbow mountain chart in our tracker"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What is Kanban? - Azure DevOps | Microsoft Learn",
+      "url": "https://learn.microsoft.com/devops/plan/what-is-kanban",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Cumulative flow diagram",
+      "url": "https://en.wikipedia.org/wiki/Cumulative_flow_diagram",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "The Official Guide to the Kanban Method",
+      "url": "https://kanban.university/kanban-guide/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Kanban in Project Management?",
+      "url": "https://www.atlassian.com/agile/kanban",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

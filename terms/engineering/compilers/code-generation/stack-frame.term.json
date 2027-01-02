@@ -1,0 +1,38 @@
+{
+  "term": "Stack frame",
+  "aka": ["Activation record", "Activation frame", "Call frame"],
+  "meaning": "Each time a function is called, it gets its own patch of memory for its variables and the place to return to; the patch vanishes when it ends.",
+  "definition": "Call stack region of one active function call, holding locals, saved registers and return address.",
+  "phrases": [
+    "where do a function's local variables live while it runs",
+    "debugger lets me click through the chain of calls and see each one's variables",
+    "why does endless recursion run out of memory",
+    "returned the address of a local variable in c and now it holds garbage",
+    "python tutor website draws a box with variables for every function that is running",
+    "gdb prints #0, #1, #2 and i can go up and down between them",
+    "memory of one call locals return address",
+    "each function gets a sticky note to scribble on and it's thrown away when it's done"
+  ],
+  "examples": [
+    {
+      "work": "GDB",
+      "kind": "software",
+      "year": null,
+      "how": "Lists the frames of a stopped program and lets you move between them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Stack Frames, Debugging with GDB",
+      "url": "https://sourceware.org/gdb/current/onlinedocs/gdb.html/Frames.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Stack frame",
+      "url": "https://en.wikipedia.org/wiki/Stack_frame",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

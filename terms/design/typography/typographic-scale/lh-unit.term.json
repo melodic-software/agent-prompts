@@ -1,0 +1,31 @@
+{
+  "term": "Lh unit",
+  "aka": ["lh", "line-height unit"],
+  "meaning": "On a web page, a size equal to one row of the text right there, so gaps and icons grow along with that text's row spacing.",
+  "definition": "CSS length equal to the computed line height of the element.",
+  "phrases": [
+    "make an icon exactly as tall as one row of its text",
+    "space paragraphs by exactly one row without doing the math",
+    "my text box in CSS should be exactly three rows tall",
+    "bullet picture is never level with its sentence, css should give both the same height",
+    "css comment field that shows four lines no matter what font is in it",
+    "i wrote 3 and two letters behind it and the box holds three lines",
+    "css height equals one text line",
+    "shelf builder: each shelf as high as one line of whatever text stands there"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Values and Units Module Level 4 (W3C)",
+      "url": "https://www.w3.org/TR/css-values-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "length - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/length",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

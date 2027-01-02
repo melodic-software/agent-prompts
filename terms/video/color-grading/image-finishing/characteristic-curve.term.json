@@ -1,0 +1,31 @@
+{
+  "term": "Characteristic curve",
+  "aka": ["H&D curve", "film curve"],
+  "meaning": "An S-shaped graph showing how dark a photographic material becomes for each amount of light, with gentle bends where shadows and bright areas fade out.",
+  "definition": "Plot of film or paper density against log exposure, showing toe, straight-line portion and shoulder.",
+  "phrases": [
+    "graph that shows how film reacts to more and more light",
+    "make digital pictures fade into white softly like old film",
+    "S-shaped line on the data sheet of a roll of film",
+    "comparing two films, how do i see which one keeps detail in bright clouds",
+    "kodak portra leaflet with the three bent lines in red, green and blue",
+    "line starts flat, climbs steeply, then goes flat again, below it says log exposure",
+    "film darkness versus light graph",
+    "my baby has a growth chart, is there one for how dark film gets"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of Motion Picture Terms | Kodak",
+      "url": "https://www.kodak.com/en/motion/page/glossary-of-motion-picture-terms/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Characteristic curve (photography)",
+      "url": "https://en.wikipedia.org/wiki/Characteristic_curve_(photography)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

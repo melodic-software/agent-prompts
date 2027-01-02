@@ -1,0 +1,50 @@
+{
+  "term": "Dependency injection",
+  "aka": ["DI"],
+  "meaning": "A piece of code does not create the helpers it needs; someone outside hands them over, so they can be swapped, for example for fakes in tests.",
+  "definition": "Form of inversion of control: an object's dependencies are supplied from outside rather than created internally.",
+  "phrases": [
+    "I cannot test my class because it creates its own database connection",
+    "how do I swap the real mail sender for a fake one",
+    "Angular gives my class what it needs through the constructor",
+    "my unit test sends real emails because the class builds its own mailer",
+    "spring hands me the objects i need when i write autowired, how is that called",
+    "i put the database as an argument when creating the class instead of making it inside",
+    "pass helpers in from outside",
+    "surgeon does not fetch the scalpel, somebody puts it into her hand, for code"
+  ],
+  "examples": [
+    {
+      "work": "Angular",
+      "kind": "software",
+      "year": null,
+      "how": "The framework hands services to components that request them."
+    },
+    {
+      "work": "ASP.NET Core",
+      "kind": "software",
+      "year": null,
+      "how": "Registered services are passed to the classes that ask for them."
+    },
+    {
+      "work": "Spring Framework",
+      "kind": "software",
+      "year": null,
+      "how": "A container creates objects and supplies what they need."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dependency injection",
+      "url": "https://en.wikipedia.org/wiki/Dependency_injection",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Inversion of Control Containers and the Dependency Injection pattern",
+      "url": "https://martinfowler.com/articles/injection.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

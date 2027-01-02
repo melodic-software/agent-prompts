@@ -1,0 +1,38 @@
+{
+  "term": "PKI",
+  "aka": ["Public key infrastructure"],
+  "meaning": "The whole system of trusted offices, rules and digital IDs that lets your computer know a website or sender really is who it claims.",
+  "definition": "Roles, policies and systems that issue, validate and revoke certificates binding public keys to identities.",
+  "phrases": [
+    "who decides which website certificates my computer trusts",
+    "set up our own company system for issuing and cancelling digital IDs",
+    "what sits behind the padlock in the browser",
+    "badges, vpn and email should all run on our own certificates, what do we have to build",
+    "estonia's id card lets people sign and log in everywhere, what stands behind it",
+    "i see a tree: root on top, some issuer in the middle, my site at the bottom",
+    "certificate offices rules trust system",
+    "passport offices, stamps and border checks, but for computers"
+  ],
+  "examples": [
+    {
+      "work": "Let's Encrypt",
+      "kind": "website",
+      "year": null,
+      "how": "A public authority that issues website certificates free and automatically."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Public Key Infrastructure, NIST CSRC Glossary",
+      "url": "https://csrc.nist.gov/glossary/term/public_key_infrastructure",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Public key infrastructure",
+      "url": "https://en.wikipedia.org/wiki/Public_key_infrastructure",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

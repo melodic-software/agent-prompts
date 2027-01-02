@@ -1,0 +1,25 @@
+{
+  "term": "Network culling",
+  "aka": [],
+  "meaning": "In a huge online world, the server does not send you news about players and things that are too far away or out of sight, to save data.",
+  "definition": "Interest management that omits updates about objects too distant or hidden to matter to a player.",
+  "phrases": [
+    "our server sends every player everything, even things across the map",
+    "only send players updates about what is near them",
+    "how can a hundred-player island match run on a home connection",
+    "our traffic is full of stuff the player can't even see, cut it out",
+    "fortnite with a hundred people, my pc knows nothing of someone on the far coast",
+    "debug view is on and the guy behind the mountain isn't in my data at all",
+    "skip distant hidden players traffic",
+    "i don't phone people abroad to tell them it's raining here, why does my server"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Culling Demo",
+      "url": "https://doc.photonengine.com/en/pun/current/manuals-and-demos/culling-demo",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

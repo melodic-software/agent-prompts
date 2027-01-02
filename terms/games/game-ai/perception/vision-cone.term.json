@@ -1,0 +1,56 @@
+{
+  "term": "Vision cone",
+  "aka": ["Perception cone", "view cone", "field-of-view cone", "sight cone", "cone of vision"],
+  "meaning": "The wedge-shaped area in front of a guard within which he can see me; if I stay outside it, he does not notice me.",
+  "definition": "Wedge-shaped sight volume, set by angle and range, within which an NPC can see targets.",
+  "phrases": [
+    "colored wedge on the ground shows where the guard is looking",
+    "make guards notice the player only in front of them",
+    "sneak past by staying out of the triangle before the guard's eyes",
+    "enemies spot my hero from behind, they should only notice what they face",
+    "little fans on the radar in metal gear solid that show what soldiers see",
+    "i walk behind the soldier and nothing happens, in front he yells at me",
+    "guard sight area stealth game",
+    "like a flashlight beam coming out of the policeman's eyes that i must not touch"
+  ],
+  "examples": [
+    {
+      "work": "Desperados III",
+      "kind": "game",
+      "year": 2020,
+      "how": "Players can display an enemy's view area on the ground."
+    },
+    {
+      "work": "Shadow Tactics: Blades of the Shogun",
+      "kind": "game",
+      "year": 2016,
+      "how": "Players can display a guard's view area and sneak around it."
+    },
+    {
+      "work": "Commandos: Behind Enemy Lines",
+      "kind": "game",
+      "year": 1998,
+      "how": "The view area of a chosen soldier can be shown on the ground."
+    },
+    {
+      "work": "Metal Gear Solid",
+      "kind": "game",
+      "year": 1998,
+      "how": "The radar shows the enemies' fields of view as small wedges."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Stealth game",
+      "url": "https://en.wikipedia.org/wiki/Stealth_game",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to Catch a Ninja: NPC Awareness in a 2D Stealth Platformer",
+      "url": "https://www.gameaipro.com/GameAIPro/GameAIPro_Chapter32_How_to_Catch_a_Ninja_NPC_Awareness_in_a_2D_Stealth_Platformer.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

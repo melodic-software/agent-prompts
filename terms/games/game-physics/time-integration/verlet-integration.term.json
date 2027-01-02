@@ -1,0 +1,37 @@
+{
+  "term": "Verlet integration",
+  "aka": ["Störmer-Verlet method", "Verlet method"],
+  "meaning": "Simulating motion without storing any speed: the next place follows from where a point is now and where it was a moment ago.",
+  "definition": "Integration method that computes each new position from current and previous positions and acceleration, storing no velocity.",
+  "phrases": [
+    "move points using only their current and previous positions",
+    "simple way to simulate cloth from points and sticks",
+    "limp bodies in early Hitman games, how were they calculated",
+    "my springs explode when i store speeds, is there a calmer calculation",
+    "the step formula chemists use to move atoms, now also used for game cloth",
+    "i subtract the old spot from the new one and the dot keeps going",
+    "update position without velocity variable",
+    "next place of a planet from its last two places, no speed written down"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Verlet integration",
+      "url": "https://en.wikipedia.org/wiki/Verlet_integration",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game Developer: Building a Million-Particle System",
+      "url": "https://www.gamedeveloper.com/programming/building-a-million-particle-system",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Position Based Dynamics",
+      "url": "https://matthias-research.github.io/pages/publications/posBasedDyn.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

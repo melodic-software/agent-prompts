@@ -1,0 +1,38 @@
+{
+  "term": "ADF test",
+  "aka": ["Augmented Dickey-Fuller test"],
+  "meaning": "I want a statistical check on whether a series of values over time keeps drifting like a random walk, starting from the suspicion that it does, before I forecast.",
+  "definition": "Hypothesis test whose null hypothesis is a unit root in a time series; rejection favors stationarity.",
+  "phrases": [
+    "how to check if my sales history wanders randomly before forecasting",
+    "which check assumes the series wanders and a small p-value says it does not",
+    "stock price chart never returns to an average, how do I prove that",
+    "my professor wants proof that the exchange rate is not simply stumbling around",
+    "python lesson with the airline passengers that prints a statistic and critical values before forecasting",
+    "p-value of 0.9, so my series still wanders and i should subtract and retry",
+    "drifting series check, small p good",
+    "does my sales chart walk home like a drunk man, and how do i rule it out"
+  ],
+  "examples": [
+    {
+      "work": "statsmodels",
+      "kind": "software",
+      "year": null,
+      "how": "Its adfuller function runs the test on a time series."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unconventional Exchange: Methods for Statistical Analysis of Virtual Goods",
+      "url": "https://arxiv.org/pdf/1905.06721",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Augmented Dickey-Fuller test",
+      "url": "https://en.wikipedia.org/wiki/Augmented_Dickey-Fuller_test",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

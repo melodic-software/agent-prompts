@@ -1,0 +1,31 @@
+{
+  "term": "Interaural level difference",
+  "aka": ["ILD", "interaural intensity difference", "IID"],
+  "meaning": "A noise from the right is louder in your right ear because your head shades the left one, and your brain reads that as direction.",
+  "definition": "Difference in sound level between the two ears, a lateral localization cue, strongest at high frequencies.",
+  "phrases": [
+    "one ear hears it louder because my head is in the way",
+    "which cue tells me the side of a high hiss",
+    "someone whispers at my right ear and the left hears almost nothing",
+    "turning one side down places a hiss nicely but not a low hum, why",
+    "biology class drawing of a head throwing a shadow of sound on the far ear",
+    "cricket on my right, and my left ear gets it much softer",
+    "louder one ear head blocks other",
+    "is my ear in the shade when the noise stands on my other side"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Resonance Audio: Fundamental Concepts",
+      "url": "https://resonance-audio.github.io/resonance-audio/discover/concepts.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Interaural level difference",
+      "url": "https://en.wikipedia.org/wiki/Interaural_level_difference",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

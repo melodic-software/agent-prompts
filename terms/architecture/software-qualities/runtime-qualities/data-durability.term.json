@@ -1,0 +1,38 @@
+{
+  "term": "Data durability",
+  "aka": ["Durability"],
+  "meaning": "How sure you can be that what you saved will still exist undamaged years later, even when disks break; cloud providers state it with many nines.",
+  "definition": "Probability that stored data survives intact over a period despite disk, server or site failures.",
+  "phrases": [
+    "how likely is it that the cloud loses my files",
+    "what does eleven nines mean for stored files",
+    "make sure saved photos survive the failure of several disks",
+    "are my baby photos still there in thirty years if i trust this company",
+    "amazon s3 promises 99.999999999 percent, percent of what",
+    "brochure says one file in so many million gets lost per year",
+    "probability files survive many years",
+    "stone tablets lasted three thousand years, how long does your computer hold out"
+  ],
+  "examples": [
+    {
+      "work": "Amazon S3",
+      "kind": "website",
+      "year": null,
+      "how": "Is designed for eleven nines of yearly object survival."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Data protection in Amazon S3",
+      "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/DataDurability.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dynamo: Amazon's Highly Available Key-value Store",
+      "url": "https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

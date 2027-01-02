@@ -1,0 +1,49 @@
+{
+  "term": "Sample ratio mismatch",
+  "aka": ["SRM"],
+  "meaning": "A test should split visitors evenly, but one side ends up with noticeably more people than chance allows, a sign that something in the setup is broken.",
+  "definition": "Experiment fault where observed variant sizes differ from the planned split by more than chance.",
+  "phrases": [
+    "50/50 test but one side has far more users, is that normal",
+    "users go missing from one version of our test",
+    "expected equal groups, got 50,000 and 48,500, can I trust this",
+    "some people seem to get lost on the way to one side of our test",
+    "microsoft found about six in a hundred of its tests had lopsided groups",
+    "10,321 on the left and 9,480 on the right, it should be half and half",
+    "uneven halves point to broken setup",
+    "i deal cards equally to two people, yet one always has more"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Sample ratio mismatch",
+      "url": "https://launchdarkly.com/docs/eu-docs/guides/statistical-methodology/sample-ratios",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Experimentation Platform (ExP) design element with the 'x' displayed as two crossed test tubes",
+      "url": "https://www.microsoft.com/en-us/research/articles/diagnosing-sample-ratio-mismatch-in-a-b-testing/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Ensure A/B Test Quality at Scale with Automated Randomization Validation and Sample Ratio Mismatch Detection",
+      "url": "https://arxiv.org/pdf/2208.07766v1",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Sample ratio mismatch",
+      "url": "https://en.wikipedia.org/wiki/Sample_ratio_mismatch",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "# What is a Sample Ratio Mismatch?",
+      "url": "https://confidence.spotify.com/glossary/sample-ratio-mismatch.md",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

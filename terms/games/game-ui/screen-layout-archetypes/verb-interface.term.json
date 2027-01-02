@@ -1,0 +1,51 @@
+{
+  "term": "Verb interface",
+  "aka": ["Verb-object interface", "SCUMM-style interface"],
+  "meaning": "In old adventure games, you click an action word such as Open, Push or Talk to, then click a thing in the picture to do it.",
+  "definition": "Point-and-click adventure interface where players pick a verb, then an object, forming a command.",
+  "phrases": [
+    "old adventure game with words like Open, Push and Pull at the bottom",
+    "let players combine an action word with an object, without typing",
+    "the list of actions below the picture in Monkey Island",
+    "typing commands is a pain, i'd rather click what to do and then on what",
+    "maniac mansion, where you click use and then the hamster",
+    "i click on pick up, then on the rope, and he takes it",
+    "click action words adventure game",
+    "like building a sentence at school, first the doing word, then the thing"
+  ],
+  "examples": [
+    {
+      "work": "Thimbleweed Park",
+      "kind": "game",
+      "year": 2017,
+      "how": "A list of actions below the picture is combined with objects."
+    },
+    {
+      "work": "The Secret of Monkey Island",
+      "kind": "game",
+      "year": 1990,
+      "how": "Actions below the picture are combined with objects and people."
+    },
+    {
+      "work": "Maniac Mansion",
+      "kind": "game",
+      "year": 1987,
+      "how": "Actions listed below the picture replace typed commands."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Adventure game",
+      "url": "https://en.wikipedia.org/wiki/Adventure_game",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How Maniac Mansion's verb-object interface revolutionised adventure games | PC Gamer",
+      "url": "https://www.pcgamer.com/how-maniac-mansions-verb-object-interface-revolutionised-adventure-games",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

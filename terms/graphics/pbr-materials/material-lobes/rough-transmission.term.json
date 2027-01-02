@@ -1,0 +1,31 @@
+{
+  "term": "Rough transmission",
+  "aka": ["rough refraction", "glossy refraction", "blurry refraction"],
+  "meaning": "Light passes through a bathroom window, but the tiny unevenness of the glass spreads it, so things behind it look blurred.",
+  "definition": "Transmission through a rough boundary, spreading refracted light and blurring the view.",
+  "phrases": [
+    "see-through but blurry, like a bathroom window in my render",
+    "glass should blur what is behind it, not just fade it",
+    "things near the milky shower door are clear, far ones are smeared",
+    "i raised the blur and only the mirror image got soft, not the view behind",
+    "sea glass from the beach, light comes in but you cannot see clearly through",
+    "pencil touching the back of the pane is clear, a hand farther is a smudge",
+    "hazy view through etched pane",
+    "i sandblast panes so everything behind goes soft, how do i simulate that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Physically Based Rendering: Rough Dielectric BSDF",
+      "url": "https://pbr-book.org/4ed/Reflection_Models/Rough_Dielectric_BSDF",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Microfacet Models for Refraction through Rough Surfaces",
+      "url": "https://www.graphics.cornell.edu/~bjw/microfacetbsdf.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Expected result",
+  "aka": ["expected behavior"],
+  "meaning": "What the program should have done at that point, written down so that everyone can see how the outcome seen differs from it.",
+  "definition": "Behavior specified as correct for given test or reproduction steps, against which the actual result is compared.",
+  "phrases": [
+    "what do I call the part that says what should have happened",
+    "write down the correct outcome before I try the feature",
+    "is this a fault, or is it meant to work like that",
+    "developer says that's no fault, so i have to state what it ought to do",
+    "cucumber tests have given, when, then; what is the then part",
+    "i type 2+2 and before pressing enter i note that 4 must come out",
+    "what should happen, test case column",
+    "checking an app like a dish against the photo in the cookbook, what is the photo called"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Bug Writing Guidelines, Bugzilla",
+      "url": "https://bugzilla.mozilla.org/page.cgi?id=bug-writing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Test case (software)",
+      "url": "https://en.wikipedia.org/wiki/Test_case_(software)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How To Report Bugs",
+      "url": "https://gamedeveloper.com/design/how-to-report-bugs",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

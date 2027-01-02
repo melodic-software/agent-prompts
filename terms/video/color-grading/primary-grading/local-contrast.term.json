@@ -1,0 +1,31 @@
+{
+  "term": "Local contrast",
+  "aka": [],
+  "meaning": "Differences in brightness between small neighboring areas, which make textures such as stone, clouds or wrinkles stand out without changing the overall picture.",
+  "definition": "Tonal difference between neighboring areas, which conveys texture and detail.",
+  "phrases": [
+    "make texture in clouds and rocks stand out more",
+    "picture has bright and dark parts but surfaces still look dull",
+    "real estate photos look gritty and overdone around every edge",
+    "old stone wall looks like smooth plastic in my shot, i want to feel the bumps",
+    "the clarity slider in lightroom that makes beards and bricks pop",
+    "i move it up and every wrinkle and cloud edge gets crunchy",
+    "crisper texture between nearby spots",
+    "rubbing a pencil over paper on a coin makes the bumps show, same thing for photos"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Local tone mapping",
+      "url": "https://en.wikipedia.org/wiki/Local_tone_mapping",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Localized tonemapping – is global exposure and global tonemapping operator enough for video games? | Bart Wronski",
+      "url": "https://bartwronski.com/2016/08/29/localized-tonemapping/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

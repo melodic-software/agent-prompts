@@ -1,0 +1,44 @@
+{
+  "term": "Blast radius",
+  "aka": [],
+  "meaning": "How much else gets hurt when one thing breaks or one change goes wrong: a single customer, one region, or everybody.",
+  "definition": "Extent of the impact of a single failure or change.",
+  "phrases": [
+    "if this change goes wrong, how many users will it hit",
+    "want one broken part to affect only a few customers",
+    "one bad update knocked out computers all over the world",
+    "before i touch this setting, i want to know who would notice if i'm wrong",
+    "facebook's 2021 network mistake took whatsapp and instagram down with it",
+    "i changed one small thing and suddenly three other teams are shouting",
+    "how far does damage spread",
+    "fireworks man asks how far people must stand back, and how is that with a computer change"
+  ],
+  "examples": [
+    {
+      "work": "CrowdStrike outage",
+      "kind": "event",
+      "year": 2024,
+      "how": "One faulty update crashed millions of Windows computers worldwide."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Architecture strategies for performing failure mode analysis - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/reliability/failure-mode-analysis",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Principles of Chaos Engineering",
+      "url": "https://principlesofchaos.org/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Now? Handling Errors in Large Systems - Marc's Blog",
+      "url": "https://brooker.co.za/blog/2025/11/20/what-now.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Data clump",
+  "aka": [],
+  "meaning": "The same few values always travel together through the program, such as street, city and postcode, but nobody has made them one thing.",
+  "definition": "Code smell in which the same group of data items recurs across fields and parameter lists.",
+  "phrases": [
+    "I pass the same four values together to every function",
+    "bundle start date and end date that always appear side by side",
+    "street, city and postcode repeated in every list of inputs",
+    "x, y and z are in every signature and i'm tired of typing them",
+    "refactoring books show it with host, port, user and password going around together",
+    "i copy the same three arguments from function to function",
+    "same variables always appear together group",
+    "three kids who always hang out together should get a team name"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Data clump",
+      "url": "https://en.wikipedia.org/wiki/Data_clump",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data Clump",
+      "url": "https://martinfowler.com/bliki/DataClump.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

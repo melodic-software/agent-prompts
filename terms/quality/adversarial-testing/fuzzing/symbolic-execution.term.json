@@ -1,0 +1,44 @@
+{
+  "term": "Symbolic execution",
+  "aka": [],
+  "meaning": "Running a program with placeholders such as x instead of real inputs, exploring both sides of each decision to learn which inputs lead where.",
+  "definition": "Program analysis that executes code on symbolic inputs, using a constraint solver to explore paths.",
+  "phrases": [
+    "find an input that triggers the crash without guessing",
+    "want test inputs for every branch worked out automatically",
+    "tool that solved a hacking puzzle by treating the password as unknown",
+    "random testing never gets past this magic number check, can a tool work the number out",
+    "klee found bugs in the gnu tools with inputs it came up with itself",
+    "tool runs my code with letters instead of numbers and splits in two at every if",
+    "run code with unknown inputs",
+    "like algebra class, leave x open and see what comes out, but for a whole program"
+  ],
+  "examples": [
+    {
+      "work": "KLEE",
+      "kind": "software",
+      "year": null,
+      "how": "Generates tests for programs compiled to LLVM code."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Data flow analysis: an informal introduction (Clang documentation)",
+      "url": "https://clang.llvm.org/docs/DataFlowAnalysisIntro.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Machine Learning Testing: Survey, Landscapes and Horizons",
+      "url": "https://arxiv.org/pdf/1906.10742",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Symbolic execution",
+      "url": "https://en.wikipedia.org/wiki/Symbolic_execution",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

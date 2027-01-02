@@ -1,0 +1,37 @@
+{
+  "term": "no-store",
+  "aka": ["Cache-Control: no-store"],
+  "meaning": "The server forbids the browser and everything in between to keep any copy of a page, for example because it shows private bank details.",
+  "definition": "Cache-Control directive forbidding any cache, private or shared, to store the request or response.",
+  "phrases": [
+    "bank statement must not remain on a shared computer after viewing",
+    "make sure that nothing along the way saves this private page",
+    "header for pages with personal data that nobody may keep",
+    "auditor found customer data in the browser's temp folder, that must never happen",
+    "hospital terminal, the next person presses back and sees my lab results",
+    "page loads from zero every time, even with the back and forward buttons",
+    "never write response to disk",
+    "read this letter and burn it, do not put it in any drawer, for web pages"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 9111: HTTP Caching",
+      "url": "https://www.rfc-editor.org/rfc/rfc9111.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cache-Control header (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cache-Control",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Session Management Cheat Sheet, OWASP",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

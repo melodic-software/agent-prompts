@@ -1,0 +1,31 @@
+{
+  "term": "Jailbreak benchmark",
+  "aka": [],
+  "meaning": "A fixed, shared collection of forbidden requests and scoring rules, used to compare how easily different chatbots can be tricked into breaking their safety rules.",
+  "definition": "Standardized set of harmful behaviors, jailbreak methods and scoring for measuring attack success rate and model robustness.",
+  "phrases": [
+    "compare which chatbot is easiest to trick into harmful answers",
+    "standard test for how well an AI resists rule-breaking tricks",
+    "after every model update I want to rerun the same trick questions",
+    "ready-made set of evil questions to put three models side by side",
+    "cars get crash stars from euro ncap, where are those for chatbots resisting bad requests",
+    "there is a table with models and how many nasty questions each one answered",
+    "shared exam of forbidden questions",
+    "same obstacle course full of sausages for every dog, but the dogs are chatbots"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "TeleAI-Safety: A comprehensive LLM jailbreaking benchmark towards attacks, defenses, and evaluations",
+      "url": "https://arxiv.org/html/2512.05485v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Catalogue of Tools & Metrics for Trustworthy AI",
+      "url": "https://oecd.ai/en/catalogue/tools/mlcommons-jailbreak-benchmark-v10",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

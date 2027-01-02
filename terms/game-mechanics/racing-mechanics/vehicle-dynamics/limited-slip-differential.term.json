@@ -1,0 +1,37 @@
+{
+  "term": "Limited-slip differential",
+  "aka": ["LSD", "limited-slip diff"],
+  "meaning": "A part between the two driven wheels that stops one from spinning uselessly and sends part of the push to the wheel that still grips.",
+  "definition": "Differential that restricts the speed difference between driven wheels, sending torque to the gripping one.",
+  "phrases": [
+    "inside wheel spins when I accelerate out of a corner, what part helps",
+    "both rear wheels should push but still turn at different speeds",
+    "upgrade part in Gran Turismo with settings for acceleration and braking",
+    "too much power, one wheel just smokes, and i lose all drive out of slow turns",
+    "old muscle car fans bragging about two black stripes on the road instead of one",
+    "since the upgrade both back tires dig in when i step on it in a bend",
+    "share power between driven wheels traction",
+    "one wheel is lazy and one is crazy, what makes them share the work"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Vehicles — physx 5.4.1 documentation",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.4.1/docs/Vehicles.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Limited-slip differential",
+      "url": "https://en.wikipedia.org/wiki/Limited-slip_differential",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Differentials Explained: Open, LSD & Locking Diffs | drivingfast.net",
+      "url": "https://www.drivingfast.net/differentials-explained/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

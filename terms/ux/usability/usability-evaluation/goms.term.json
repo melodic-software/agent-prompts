@@ -1,0 +1,31 @@
+{
+  "term": "GOMS",
+  "aka": ["GOMS model", "GOMS analysis"],
+  "meaning": "Experts break a computer task down on paper into aims, tiny actions, known ways to do it and rules for choosing between them, to predict how skilled people will perform.",
+  "definition": "Family of cognitive models predicting skilled performance from goals, operators, methods and selection rules.",
+  "phrases": [
+    "predict how long experts need for a screen without testing anyone",
+    "compare two screen designs on paper by listing every tiny action",
+    "textbook method that splits computer work into aims and small steps",
+    "boss wants proof on paper that the new call center screen saves time before we build it",
+    "telephone company study that foretold by calculation the new operator workstation would be slower",
+    "i write down the aim, each little action and which of two ways a pro would take",
+    "task breakdown predicting skilled users",
+    "psych student: card, moran and newell, something with aims, steps and choosing rules"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "GOMS",
+      "url": "https://en.wikipedia.org/wiki/GOMS",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Cognitive Task Analysis? | IxDF",
+      "url": "https://ixdf.org/literature/topics/cognitive-task-analysis",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Symmetric map",
+  "aka": ["symmetrical map"],
+  "meaning": "Both teams start with the same layout, mirrored or turned around, with equal distances and equal cover, so nobody can blame their side for losing.",
+  "definition": "Competitive map mirrored or rotated so every side has equal routes, distances and resources.",
+  "phrases": [
+    "make a battlefield where neither team's side has an advantage",
+    "players complain that one starting side always wins",
+    "arena where the left half is a mirror image of the right half",
+    "everybody wants to start in the south because the hill is closer there",
+    "2fort in team fortress 2, the same fort twice facing each other",
+    "the enemy base looks just like ours, only flipped",
+    "same layout both sides fair",
+    "both halves of a football pitch are alike, shooters should have that too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Startbox API - Zero-K",
+      "url": "https://zero-k.info/mediawiki/Startbox_API",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Quake III Arena",
+      "url": "https://en.wikipedia.org/wiki/Quake_III_Arena",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deathmatch Map Design: The Architecture of Flow",
+      "url": "https://www.gamedeveloper.com/design/deathmatch-map-design-the-architecture-of-flow",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Classic | League of Legends Wiki",
+      "url": "https://wiki.leagueoflegends.com/en-us/Classic",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

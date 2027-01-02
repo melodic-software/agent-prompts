@@ -1,0 +1,37 @@
+{
+  "term": "System under test",
+  "aka": ["SUT"],
+  "meaning": "The one thing that is being checked right now, as distinct from all the helpers, stand-ins and tools around it.",
+  "definition": "Component or system whose behavior a test examines.",
+  "phrases": [
+    "what do you call the part that a check is actually about",
+    "name for the thing being checked versus its helpers",
+    "short variable name in checks for the object being examined",
+    "writing a test guide and need a word for the piece we are examining",
+    "at euro ncap the car matters, wall and dummies only help, software word",
+    "pretend classes all around, the real one in the middle, what's that called",
+    "name for thing being tested",
+    "there is a patient, nurses and tools, what do programmers call the patient"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Apodex Discovery: Reality Benchmarks and Environments for Evaluating and Building Discoverative Artificial Intelligence",
+      "url": "https://arxiv.org/pdf/2608.11341",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "System under test",
+      "url": "https://en.wikipedia.org/wiki/System_under_test",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unit Testing, Software Engineering at Google",
+      "url": "https://abseil.io/resources/swe-book/html/ch12.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

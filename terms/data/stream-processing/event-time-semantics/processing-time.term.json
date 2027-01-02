@@ -1,0 +1,37 @@
+{
+  "term": "Processing time",
+  "aka": [],
+  "meaning": "Records are sorted by what the computer's own clock says when it handles them, not by when things really happened, so a rerun can give different numbers.",
+  "definition": "Wall-clock time of the machine when an operator processes a record.",
+  "phrases": [
+    "my hourly counts change when I replay the same data",
+    "group records by the server clock at the moment of handling",
+    "phone events sent after a flight are counted in the wrong hour",
+    "i don't care when it happened, just count whatever my server handles this minute, no waiting",
+    "proctime() in flink sql, which clock does it use",
+    "the same input gives other per-minute totals each time i run it",
+    "group by machine clock, no waiting",
+    "the baker counts cakes when he pulls them out of the oven, whatever date the order has"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Timely Stream Processing (Apache Flink)",
+      "url": "https://nightlies.apache.org/flink/flink-docs-release-1.20/docs/concepts/time/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Kafka Streams Concepts (Confluent)",
+      "url": "https://docs.confluent.io/platform/current/streams/concepts.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Streaming 102: The world beyond batch",
+      "url": "https://www.oreilly.com/radar/the-world-beyond-batch-streaming-102/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

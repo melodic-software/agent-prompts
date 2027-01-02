@@ -1,0 +1,31 @@
+{
+  "term": "9-slice scaling",
+  "aka": ["nine-patch", "9-slice", "nine-slice"],
+  "meaning": "A frame or speech bubble can grow to any width and height while its corners keep their size and only the borders and middle stretch.",
+  "definition": "Image scaling on a three-by-three grid: corners stay fixed, edges and center stretch or repeat.",
+  "phrases": [
+    "corners of my window frame get stretched and ugly when it grows",
+    "one speech bubble picture that fits any amount of text",
+    "game menu boxes of all sizes with the same neat corners",
+    "need one wooden frame picture for tiny and huge windows without blurry corners",
+    "whatsapp bubbles fit one word or a whole story, always the same round corners",
+    "cut the picture like a tic tac toe board and only the outside corners stay",
+    "stretch frame but keep corners",
+    "picture framers keep four corners and make the strips longer, how does software do it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "NinePatchRect - Godot Engine documentation",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_ninepatchrect.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "9-slice scaling",
+      "url": "https://en.wikipedia.org/wiki/9-slice_scaling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Flaky test detection",
+  "aka": ["flake detection"],
+  "meaning": "Find out which automatic checks give random results, by running each many times on unchanged code, in shuffled order, and looking for mixed passes and failures.",
+  "definition": "Identification of flaky tests by rerunning them on unchanged code or analyzing their result history.",
+  "phrases": [
+    "run a new check a hundred times to see whether it ever fails",
+    "find out which of our checks fail at random",
+    "prove that my repair really removed the random failure",
+    "some of our tests are dice rolls, how do i find out which ones",
+    "pytest plugin that runs every test fifty times to expose the shaky ones",
+    "a job repeats everything all night and lists the tests that changed their mind",
+    "list tests with inconsistent results automatically",
+    "which of my robot checkers are moody, sometimes yes, sometimes no, find them all"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Flaky test management, Cypress documentation",
+      "url": "https://docs.cypress.io/cloud/features/flaky-test-management",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unhealthy tests | GitLab Docs",
+      "url": "https://docs.gitlab.com/development/testing_guide/unhealthy_tests/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Software Engineering at Google: Large-Scale Changes",
+      "url": "https://abseil.io/resources/swe-book/html/ch22.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

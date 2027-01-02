@@ -1,0 +1,49 @@
+{
+  "term": "Penetration depth",
+  "aka": [],
+  "meaning": "How far two objects have sunk into each other, which is how far they must be pushed to come apart.",
+  "definition": "Shortest distance two overlapping colliders must be moved to separate them.",
+  "phrases": [
+    "How deep is my character stuck inside the wall?",
+    "Distance needed to push overlapping boxes apart",
+    "Objects sink into the floor a little before popping out",
+    "Measure how much two shapes intersect in a collision",
+    "Stacked crates melt into each other",
+    "Collision result gives a direction and a distance, what is the distance?",
+    "Push the player out by exactly the right amount",
+    "Items explode apart when spawned inside each other"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Geometry Queries — physx 5.4.1 documentation",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.4.1/docs/GeometryQueries.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bullet Solver",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/dop/bulletrbdsolver.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "dyn4j: EPA (Expanding Polytope Algorithm)",
+      "url": "https://dyn4j.org/2010/05/epa-expanding-polytope-algorithm/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mechanics 2: Linear and Rotational Dynamics - 3D Math Primer for Graphics and Game Development",
+      "url": "https://gamemath.com/book/dynamics.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game Physics: Resolution - Contact Constraints",
+      "url": "https://allenchou.net/2013/12/game-physics-resolution-contact-constraints/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

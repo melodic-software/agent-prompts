@@ -1,0 +1,31 @@
+{
+  "term": "Universal Scalability Law",
+  "aka": ["USL"],
+  "meaning": "A formula that predicts how adding machines or cores helps less and less and finally makes things slower, because they wait for each other and must keep in agreement.",
+  "definition": "Gunther's capacity model with contention and coherency penalties, under which throughput can decline with scale.",
+  "phrases": [
+    "adding more servers made our system slower instead of faster",
+    "predict the point where more cores stop helping",
+    "formula with waiting and coordination costs fitted to load test results",
+    "from tests with 1, 2, 4 and 8 servers, where does it stop paying off",
+    "neil gunther's curve that goes up, flattens and then drops again",
+    "i draw speed against number of machines and the curve bends back down",
+    "scaling curve peaks then declines",
+    "more people in the meeting first gets more done, then less, is there a formula"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Neil J. Gunther",
+      "url": "https://en.wikipedia.org/wiki/Neil_J._Gunther",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to Quantify Scalability",
+      "url": "https://www.perfdynamics.com/Manifesto/USLscalability.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

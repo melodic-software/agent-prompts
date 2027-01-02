@@ -1,0 +1,31 @@
+{
+  "term": "Bone hierarchy",
+  "aka": ["Skeleton hierarchy", "skeletal hierarchy", "joint hierarchy"],
+  "meaning": "Inside a digital figure, parts are linked like a family tree: turn the upper arm, and the forearm, hand and fingers come along.",
+  "definition": "Parent-child structure of a skeleton, in which each bone inherits its parent transform.",
+  "phrases": [
+    "when I rotate the shoulder the whole arm should follow",
+    "link the parts of a cutout puppet so they move together",
+    "the hand stays behind when I move my character's arm",
+    "i turned the upper leg and the foot stayed where it was",
+    "that song, the hip bone's connected to the back bone, but in a 3d program",
+    "i turn the shoulder, everything down to the little finger comes with it",
+    "parent and child body parts",
+    "crane operator swings the big arm and the hook comes too, how to link that in a figure"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "UsdSkel Schemas In-Depth",
+      "url": "https://openusd.org/release/api/_usd_skel__schemas.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "glTF 2.0 Specification",
+      "url": "https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

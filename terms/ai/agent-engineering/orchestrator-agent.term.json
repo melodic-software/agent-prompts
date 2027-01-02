@@ -1,0 +1,31 @@
+{
+  "term": "Orchestrator agent",
+  "aka": ["lead agent", "supervisor agent"],
+  "meaning": "The boss AI in a team of AIs: it breaks the job up, hands out pieces, and puts the answers together.",
+  "definition": "Agent that decomposes a task, delegates the subtasks to other agents and synthesizes their results.",
+  "phrases": [
+    "one AI that manages the other AIs",
+    "the boss bot that hands out jobs",
+    "who splits the work between several assistants",
+    "main assistant that collects answers from helpers",
+    "I want a manager over my team of bots",
+    "the coordinator in a multi-bot setup",
+    "top level model that never does the work itself",
+    "conductor of the AI orchestra, what is it called"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "How we built our multi-agent research system (Anthropic)",
+      "url": "https://www.anthropic.com/engineering/multi-agent-research-system",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AI Agents Are Here. So Are the Threats.",
+      "url": "https://unit42.paloaltonetworks.com/agentic-ai-threats/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

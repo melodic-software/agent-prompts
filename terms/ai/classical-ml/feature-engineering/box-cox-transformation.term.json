@@ -1,0 +1,31 @@
+{
+  "term": "Box-Cox transformation",
+  "aka": ["Box-Cox transform"],
+  "meaning": "My positive numbers, such as incomes, bunch up low with a long tail, and I want the data itself to choose the best power or logarithm to make them bell-shaped.",
+  "definition": "Power transformation of positive data, with parameter lambda estimated to approach normality; lambda zero gives the logarithm.",
+  "phrases": [
+    "automatically choose between square root and log for lopsided data",
+    "long right tail in house prices ruins my regression",
+    "lambda setting that turns skewed numbers into a bell curve",
+    "my hospital costs are squeezed to the left and the test wants a nice bell",
+    "the hump-shaped plot from r's mass package that tells me which power to use",
+    "computer said 0.5, so i took the square root and the chart looked normal",
+    "find best power for skewed positives",
+    "squash the rich people's incomes, and let the computer pick how hard"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Transformations and adjustments, Forecasting: Principles and Practice",
+      "url": "https://otexts.com/fpp3/transformations.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Box-Cox transformation",
+      "url": "https://en.wikipedia.org/wiki/Box-Cox_transformation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

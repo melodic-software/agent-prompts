@@ -1,0 +1,38 @@
+{
+  "term": "Harmonic exciter",
+  "aka": ["exciter", "aural exciter"],
+  "meaning": "A device that makes a dull voice or old tape sparkle by creating new high overtones that were not in the recording, rather than turning up existing treble.",
+  "definition": "Processor that synthesizes new high-frequency harmonics and blends them with the original signal.",
+  "phrases": [
+    "add sparkle to a dull recording that has no treble left",
+    "box that invents new high tones to make vocals shine",
+    "turning up the treble only adds hiss to my old cassette",
+    "cheap microphone made my vocals dark and the treble knob brings only noise",
+    "aphex box from the seventies that studios rented per minute of song",
+    "i turn it up and the voice gets fizzy and glittery on top",
+    "create new sparkle in dull audio",
+    "restorer of old tapes, the shine is gone for good, can a machine paint it back in"
+  ],
+  "examples": [
+    {
+      "work": "Aphex Aural Exciter",
+      "kind": "device",
+      "year": null,
+      "how": "The studio unit that made this kind of processing well known."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Exciter (effect)",
+      "url": "https://en.wikipedia.org/wiki/Exciter_(effect)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

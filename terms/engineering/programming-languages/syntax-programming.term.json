@@ -1,0 +1,31 @@
+{
+  "term": "Syntax (programming)",
+  "aka": ["syntax", "programming language syntax"],
+  "meaning": "The spelling and grammar rules of a coding language: where brackets, commas and words must go for the computer to accept it.",
+  "definition": "Rules that define which combinations of symbols form a valid program in a language.",
+  "phrases": [
+    "code will not run because of a missing bracket",
+    "grammar and spelling rules of a coding language",
+    "where do the commas and brackets go in code",
+    "the computer rejects my code before it even starts because of typos",
+    "the red squiggly underline in vs code for a missing quote",
+    "error says unexpected token or invalid something near a comma",
+    "grammar rules for writing valid code",
+    "like punctuation marks teacher, but the computer is very strict"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Shader preprocessor — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/shader_reference/shader_preprocessor.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

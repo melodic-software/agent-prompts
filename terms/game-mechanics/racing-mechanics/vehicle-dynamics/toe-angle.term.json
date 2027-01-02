@@ -1,0 +1,37 @@
+{
+  "term": "Toe angle",
+  "aka": ["toe", "wheel toe"],
+  "meaning": "Seen from above, the two front wheels do not point exactly straight ahead but slightly toward each other or slightly apart.",
+  "definition": "Alignment angle of a wheel, inward or outward from straight ahead, seen from above.",
+  "phrases": [
+    "front wheels point slightly inward when I look from above",
+    "make my car turn into corners more eagerly in the setup menu",
+    "car wanders on the straight after I changed the wheel settings",
+    "hit a curb, now the front wheels aim past each other and the car wanders",
+    "workshop printout says both front wheels aim two millimeters inward",
+    "i look down over the hood and the front wheels stand like a pigeon's feet",
+    "front wheels aim inward outward setup",
+    "ski lesson, pizza or french fries, but with car wheels"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Vehicles — physx 5.4.1 documentation",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.4.1/docs/Vehicles.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Toe (automotive)",
+      "url": "https://en.wikipedia.org/wiki/Toe_(automotive)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Racing and Motorsports Terms Glossary",
+      "url": "https://www.paradigmshiftracing.com/racing-basics/racing-and-motorsports-terms-glossary",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

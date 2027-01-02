@@ -1,0 +1,37 @@
+{
+  "term": "Causal stability",
+  "aka": [],
+  "meaning": "Knowing that a change has arrived on every device, and that nothing still on its way was made without knowing about it, so its bookkeeping can be thrown away.",
+  "definition": "Point after which no operation concurrent with a given update can still be delivered.",
+  "phrases": [
+    "how to know every device has already seen an edit",
+    "when is it safe to delete old change history in a shared document",
+    "shared notes app keeps growing because it never forgets old edits",
+    "deleted items leave markers in our synced list forever, when may i purge them safely",
+    "like whatsapp's second tick in a group, which comes only when everyone has got the message",
+    "each device reports what it has seen, and i take the smallest number in the table",
+    "everyone has received it, purge metadata",
+    "village gossip that has reached every house, so nobody must keep a note of it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Pure Operation-Based Replicated Data Types",
+      "url": "https://arxiv.org/pdf/1710.04469",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Conflict-free replicated data type",
+      "url": "https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A highly-available move operation for replicated trees",
+      "url": "https://martin.kleppmann.com/papers/move-op.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

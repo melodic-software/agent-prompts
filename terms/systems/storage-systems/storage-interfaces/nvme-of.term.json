@@ -1,0 +1,38 @@
+{
+  "term": "NVMe-oF",
+  "aka": ["NVMe over Fabrics"],
+  "meaning": "Using fast solid-state drives in another machine across the data center network, with the same drive commands and almost the speed of drives in your own machine.",
+  "definition": "NVMe extension that carries commands over a network fabric to remote storage.",
+  "phrases": [
+    "use flash drives in another server as if they were built in",
+    "share one box of fast SSDs among many servers over the network",
+    "some servers have idle SSDs while others run out of space",
+    "servers without any disks should run from a shared flash shelf at nearly local speed",
+    "like iSCSI, but made for modern flash and with far less delay",
+    "the disk shows up as if it sat inside, yet it is in the rack next door",
+    "remote flash over RDMA or TCP",
+    "can I plug my SSD into the network socket instead of the motherboard"
+  ],
+  "examples": [
+    {
+      "work": "Linux",
+      "kind": "software",
+      "year": null,
+      "how": "The kernel can offer and use such remote drives."
+    }
+  ],
+  "sources": [
+    {
+      "title": "SPDK: NVMe Driver",
+      "url": "https://spdk.io/doc/nvme.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "NVMe over Fabrics",
+      "url": "https://en.wikipedia.org/wiki/NVMe_over_Fabrics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

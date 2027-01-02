@@ -1,0 +1,32 @@
+{
+  "term": "Resource faucet",
+  "aka": ["Faucet", "resource source"],
+  "meaning": "Every spot where a game creates new money or goods out of nothing and hands them out, such as coins from beaten monsters or daily gifts.",
+  "definition": "Mechanic that creates new currency or items and injects them into a game economy.",
+  "phrases": [
+    "where does all the new gold in my game come from",
+    "too much money enters my game through quests",
+    "board game bank pays everyone a salary each lap",
+    "i need a list of all the places where my game gives out coins",
+    "super mario question blocks that hand out coins from nowhere",
+    "i cut the grass and money is lying there, and nobody lost it",
+    "where new game money is created",
+    "who prints the gold that the goblins carry around?"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "How to design a game economy that supports IAP, hybrid, and D2C transactions",
+      "url": "https://unity.com/en/resources/game-economy-design-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Book Excerpt: Game Economy Design: Metagame, Monetization and Live Operations",
+      "url": "https://gamedeveloper.com/design/book-excerpt-game-economy-design-metagame-monetization-and-live-operations",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

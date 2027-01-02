@@ -1,0 +1,38 @@
+{
+  "term": "Monitor object",
+  "aka": ["Monitor", "Monitor pattern"],
+  "meaning": "A shared thing guards itself: only one visitor can use any of its functions at a time, and a visitor can wait inside until something becomes true.",
+  "definition": "Object encapsulating shared data, a lock and condition variables, so only one thread executes its methods at once.",
+  "phrases": [
+    "object whose methods only one thread can run at a time",
+    "what does synchronized with wait and notify in Java build",
+    "keep the lock and the waiting condition inside the shared class",
+    "i forget the lock in some methods, can the class take care of it by itself",
+    "what does the c# lock keyword use underneath",
+    "i put synchronized on all methods and wait inside until the list is not empty",
+    "self locking class with waiting inside",
+    "one patient with the doctor, the others sit inside until called, but as a class"
+  ],
+  "examples": [
+    {
+      "work": "Java",
+      "kind": "software",
+      "year": null,
+      "how": "Every object has a built-in lock with wait and notify."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Monitor Object - Douglas C. Schmidt",
+      "url": "https://www.dre.vanderbilt.edu/~schmidt/PDF/monitor.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Monitor (synchronization)",
+      "url": "https://en.wikipedia.org/wiki/Monitor_(synchronization)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

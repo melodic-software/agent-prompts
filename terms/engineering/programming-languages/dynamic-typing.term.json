@@ -1,0 +1,43 @@
+{
+  "term": "Dynamic typing",
+  "aka": [],
+  "meaning": "A language where you need not say what kind of thing a variable holds, and mistakes show up only when running.",
+  "definition": "Type discipline in which values carry types and type errors are detected while the program runs.",
+  "phrases": [
+    "I never declare if a variable is a number or text",
+    "program crashes at runtime because text was used as number",
+    "variable can be a string now and a number later",
+    "why does Python let me put anything in a variable",
+    "errors only show up when that line actually runs",
+    "loose languages where kinds are checked while running",
+    "opposite of having to declare int or string",
+    "flexible variables in javascript, what is that property"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Type system concepts, Python typing specification",
+      "url": "https://typing.python.org/en/latest/spec/concepts.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memory-Efficient Object-Oriented Programming on GPUs",
+      "url": "https://arxiv.org/pdf/1908.05845",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Existential type",
+      "url": "https://en.wikipedia.org/wiki/Existential_type",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "str from FOLDOC",
+      "url": "https://foldoc.org/str",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

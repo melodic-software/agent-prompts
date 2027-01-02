@@ -1,0 +1,31 @@
+{
+  "term": "Read-through cache",
+  "aka": ["read-through", "read-through caching"],
+  "meaning": "The program only ever asks the quick store for data. If something is missing there, that store itself fetches it from the database, keeps it and hands it over.",
+  "definition": "Cache that itself loads missing entries from the data source on the application's behalf.",
+  "phrases": [
+    "tired of writing check, fetch and save code around every database lookup",
+    "want the fast store to load missing data from the database itself",
+    "our app talks to one data layer that fills itself on demand",
+    "five apps each copy the same loading code, the store in the middle should do it",
+    "dynamodb accelerator, i ask dax and it asks the table for me",
+    "i only call get and never write any sql, yet the data is there",
+    "store loads missing data itself",
+    "i ask the librarian, and if she lacks the book she orders it herself and hands it over"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Cache-Aside pattern - Azure Architecture Center",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Metastable Failures in Distributed Systems (HotOS 2021)",
+      "url": "https://sigops.org/s/conferences/hotos/2021/papers/hotos21-s11-bronson.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Closure capture",
+  "aka": [],
+  "meaning": "A piece of code meant for later quietly holds on to outside values it mentions, which can show the wrong number in a loop or keep large data in memory.",
+  "definition": "Taking of enclosing-scope variables into a closure, by value, by reference or by move.",
+  "phrases": [
+    "all my loop buttons print the last number",
+    "memory stays full because an event handler still refers to old data",
+    "choose whether a lambda copies a variable or refers to it",
+    "i start ten timers in a loop and every one of them says ten",
+    "[&] or [=] in front of my c++ lambda, which one is right",
+    "python list of lambdas, i call the first one and it uses the last i",
+    "lambda holds reference to loop variable",
+    "it dragged the whole suitcase along though it only needed the toothbrush, now memory is full"
+  ],
+  "examples": [
+    {
+      "work": "Rust",
+      "kind": "software",
+      "year": null,
+      "how": "Closures take variables by reference, mutable reference or move."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Rust Programming Language: Closures",
+      "url": "https://doc.rust-lang.org/book/ch13-01-closures.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Closure (Computer Science)",
+      "url": "https://en.wikipedia.org/wiki/Closure_(Computer_Science)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

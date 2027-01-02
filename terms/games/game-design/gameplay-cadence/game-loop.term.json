@@ -1,0 +1,31 @@
+{
+  "term": "Game loop",
+  "aka": ["main loop"],
+  "meaning": "The part of the program that repeats many times a second: read the buttons, move everything a little, draw the picture, start again until the player quits.",
+  "definition": "Central loop that repeatedly processes input, updates game state and renders until exit.",
+  "phrases": [
+    "how does a game keep moving when I press nothing",
+    "where in my code do I read input, update and draw over and over",
+    "program closes at once instead of keeping the window running and animated",
+    "my program prints once and stops, a game has to keep going somehow",
+    "arduino has a function that repeats forever, where is that in games",
+    "while running is true: check keys, move, draw, and again from the top",
+    "repeat input update draw until quit",
+    "heart of the program, beats sixty times a second and does everything once per beat"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Video game programming",
+      "url": "https://en.wikipedia.org/wiki/Video_game_programming",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game Loop - Game Programming Patterns",
+      "url": "https://gameprogrammingpatterns.com/game-loop.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

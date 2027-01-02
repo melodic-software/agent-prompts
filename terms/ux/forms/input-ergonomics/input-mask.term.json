@@ -1,0 +1,31 @@
+{
+  "term": "Input mask",
+  "aka": ["Input masking", "Masked input", "Field mask"],
+  "meaning": "As I type only digits, the box adds the slashes, spaces or brackets itself and allows nothing that breaks the pattern.",
+  "definition": "Fixed input template that constrains and formats typing, as for dates or phone numbers.",
+  "phrases": [
+    "slashes appear by themselves while I type a date",
+    "want the box to add spaces to a long number as people type",
+    "phone number box already shows brackets and blanks to fill in",
+    "everyone writes dates differently, make the dashes come by themselves",
+    "microsoft access had boxes with underscores where the phone digits go",
+    "i type 4 numbers and it puts a gap by itself, then 4 more",
+    "auto insert dashes while typing number",
+    "like a stencil that already has the brackets and i only fill the holes"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Input mask",
+      "url": "https://en.wikipedia.org/wiki/Input_mask",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Culture-aware UX patterns: Designing for global audiences | SimpleLocalize",
+      "url": "https://simplelocalize.io/blog/posts/culture-aware-ux-patterns/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

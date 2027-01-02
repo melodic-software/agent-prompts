@@ -1,0 +1,38 @@
+{
+  "term": "Dependency hoisting",
+  "aka": ["hoisting"],
+  "meaning": "When one project folder holds many packages, borrowed code is installed once at the top instead of again inside each package.",
+  "definition": "Install layout that lifts shared packages into a higher directory, avoiding duplicate copies.",
+  "phrases": [
+    "why are my package's libraries installed in the root folder",
+    "stop installing the same libraries in every package of our repository",
+    "package can import a library that it never listed",
+    "react native cannot find a package because it landed two folders up",
+    "yarn workspaces puts nearly everything into one node_modules at the top",
+    "my package's own node_modules folder is almost empty, where did it all go",
+    "monorepo shared node_modules root",
+    "one tool shed in the yard instead of a toolbox in each flat, for npm"
+  ],
+  "examples": [
+    {
+      "work": "pnpm",
+      "kind": "software",
+      "year": null,
+      "how": "Uses a linked layout by default and offers settings for hoisting."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lexicon",
+      "url": "https://yarnpkg.com/advanced/lexicon",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "npm-dedupe",
+      "url": "https://docs.npmjs.com/cli/v10/commands/npm-dedupe",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

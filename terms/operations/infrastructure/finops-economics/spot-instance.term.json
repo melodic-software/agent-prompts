@@ -1,0 +1,38 @@
+{
+  "term": "Spot instance",
+  "aka": ["spot VM", "preemptible VM", "interruptible capacity"],
+  "meaning": "The cloud provider sells its leftover machines very cheaply, but can take mine away at short notice whenever it needs it back.",
+  "definition": "Discounted virtual machine on spare cloud capacity that the provider can reclaim at short notice.",
+  "phrases": [
+    "very cheap cloud server that can be taken away any time",
+    "my cloud machine was shut down because the provider needed it back",
+    "save money on rendering jobs that can be restarted if interrupted",
+    "student budget, need a graphics card in the cloud for training, interruptions are fine",
+    "amazon gives a two minute warning and then the machine is gone",
+    "the same machine is listed twice, one costs seventy percent less but may stop",
+    "discount cloud machine, may vanish anytime",
+    "standby ticket at the airport, cheap seat but you may get bumped, for computers"
+  ],
+  "examples": [
+    {
+      "work": "Amazon EC2",
+      "kind": "software",
+      "year": null,
+      "how": "Sells unused capacity at a discount and can interrupt it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Amazon EC2 User Guide: Spot Instances",
+      "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-spot-instances.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rate Optimization, FinOps Framework",
+      "url": "https://www.finops.org/framework/capabilities/rate-optimization/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

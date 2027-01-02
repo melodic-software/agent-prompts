@@ -1,0 +1,38 @@
+{
+  "term": "Adaptive messaging",
+  "aka": ["adaptive help"],
+  "meaning": "The game watches what I do and only gives me advice when I seem stuck or doing it wrong, so people who already get it are never bothered.",
+  "definition": "Tutorial messaging triggered by the player's behavior, such as signs of confusion or error.",
+  "phrases": [
+    "game only gives tips to people who are doing it wrong",
+    "want help text to stay hidden when the player already knows",
+    "in Plants vs. Zombies advice showed up only after I planted badly",
+    "good players are annoyed by our tips but lost ones need them",
+    "left 4 dead stopped showing the healing tip once i had done it a few times",
+    "i pushed the wrong thing three times and only then a note came up",
+    "help only when player struggles",
+    "as a driving teacher i keep quiet until the student goes wrong, can an app"
+  ],
+  "examples": [
+    {
+      "work": "Plants vs. Zombies",
+      "kind": "game",
+      "year": 2009,
+      "how": "Advice appears when a beginner plants in an unwise way."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Aalborg University Copenhagen",
+      "url": "https://projekter.aau.dk/projekter/files/260122451/Adaptive_Tutorials_for_Complex_Mechanics_in_Video_Games.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "< Back to Blog",
+      "url": "https://filamentgames.com/blog/10-tips-designing-game-tutorial",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

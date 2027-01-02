@@ -1,0 +1,37 @@
+{
+  "term": "Jacobi method",
+  "aka": ["Jacobi iteration"],
+  "meaning": "Solving many linked equations in repeated rounds, where every unknown is updated at the same time using only the numbers from the previous round.",
+  "definition": "Iterative solver for linear systems that updates all unknowns at once from the previous iteration.",
+  "phrases": [
+    "solver where all cells update at once from the last round",
+    "simple way to solve water pressure on a graphics card",
+    "updating values in place gives different results, I need two copies",
+    "my gpu loop cannot read half updated cells, what is the plain way to repeat",
+    "gpu gems smoke chapter, read one texture, write another, many times",
+    "i fill a second sheet from the first, swap the sheets, and go again",
+    "two buffers, swap, repeat",
+    "whole class writes a new guess at once, looking only at last round's notes"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Improving the Realism of Real-Time Simulation of Fluids in Computer Games",
+      "url": "https://projekter.aau.dk/projekter/files/76946426/Thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Jacobi method",
+      "url": "https://en.wikipedia.org/wiki/Jacobi_method",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems, Chapter 38: Fast Fluid Dynamics Simulation on the GPU",
+      "url": "https://developer.nvidia.com/gpugems/gpugems/part-vi-beyond-triangles/chapter-38-fast-fluid-dynamics-simulation-gpu",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

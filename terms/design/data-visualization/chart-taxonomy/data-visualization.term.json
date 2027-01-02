@@ -1,0 +1,50 @@
+{
+  "term": "Data visualization",
+  "aka": ["data viz"],
+  "meaning": "Turning numbers into pictures, such as lines, bars and maps, so that patterns can be seen instead of read from long columns.",
+  "definition": "Graphical representation of data so people can see patterns, compare values and detect outliers.",
+  "phrases": [
+    "turn a spreadsheet into pictures that show the pattern",
+    "field of work where people make graphs and maps out of numbers",
+    "famous old drawing of Napoleon's army shrinking on the way to Moscow",
+    "nobody at work reads my long number lists, i need something to look at",
+    "Hans Rosling's TED talk with the moving bubbles, what is that kind of work called",
+    "i have loads of numbers and want to see them as a drawing",
+    "numbers shown as pictures",
+    "i'm a nurse, which subject teaches how to draw patient counts so everyone gets them"
+  ],
+  "examples": [
+    {
+      "work": "The Visual Display of Quantitative Information",
+      "kind": "book",
+      "year": 1983,
+      "how": "Edward Tufte's classic on good and bad statistical graphics."
+    },
+    {
+      "work": "Gapminder",
+      "kind": "website",
+      "year": null,
+      "how": "Shows countries as moving bubbles by income and life expectancy."
+    }
+  ],
+  "sources": [
+    {
+      "title": "What Is Data Visualization? Types and Uses",
+      "url": "https://unity.com/glossary/data-visualization",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is Motion Design? Definition and Examples | Figma",
+      "url": "https://www.figma.com/resource-library/what-is-motion-design/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data visualization",
+      "url": "https://en.wikipedia.org/wiki/Data_visualization",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

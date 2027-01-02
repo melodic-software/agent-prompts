@@ -1,0 +1,45 @@
+{
+  "term": "Rolling block puzzle",
+  "aka": ["Rolling-block maze"],
+  "meaning": "You move an upright brick across a tiled floor by tipping it over its edges. Sometimes it stands, sometimes it lies flat, and it must finish standing in a hole.",
+  "definition": "Puzzle in which a block tips over its edges, changing its orientation and fit with each move.",
+  "phrases": [
+    "tipping a long brick end over end into a square hole",
+    "I want a maze where a box tumbles instead of gliding",
+    "grilling sausages by turning them over on a small island",
+    "a brick you tip over and over, and the end only counts when it's standing up",
+    "bloxorz in the school computer room, my brick kept falling off the edge",
+    "press right and it lies down, press right again and it's standing",
+    "tip brick over edges, square hole",
+    "moving a fridge alone, tilting it from side to side until it stands on the right spot"
+  ],
+  "examples": [
+    {
+      "work": "Bloxorz",
+      "kind": "game",
+      "year": 2007,
+      "how": "A tall block tips across tiles into a square hole."
+    },
+    {
+      "work": "Devil Dice",
+      "kind": "game",
+      "year": 1998,
+      "how": "Dice roll under the player, which changes their top faces."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Playing Games with Algorithms: Algorithmic Combinatorial Game Theory",
+      "url": "https://arxiv.org/pdf/cs/0106019",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rob's Puzzle Page - Mazes and Other Route Finding Puzzles",
+      "url": "https://www.robspuzzlepage.com/routefind.htm",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

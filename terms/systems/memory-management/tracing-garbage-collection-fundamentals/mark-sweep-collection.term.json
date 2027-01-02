@@ -1,0 +1,31 @@
+{
+  "term": "Mark-sweep collection",
+  "aka": ["mark-and-sweep"],
+  "meaning": "Automatic memory cleanup in two passes: first tag everything the program can still reach, then walk through all of memory and free whatever has no tag, moving nothing.",
+  "definition": "Tracing garbage collection that marks reachable objects, then sweeps the heap, freeing unmarked ones.",
+  "phrases": [
+    "cleanup that tags what is still used and then frees all the rest",
+    "how to reclaim unused objects that point at each other in a circle",
+    "writing a small scripting language and need the simplest automatic memory cleanup",
+    "my interpreter needs a cleanup that handles loops and leaves objects at their address",
+    "old ruby flagged everything alive, then walked through memory and freed the unflagged",
+    "i set a flag on all objects i can reach, then loop over everything and free the others",
+    "flag reachable, free unflagged, two passes",
+    "put a sticker on every toy you still play with, toys without one go away"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Memory Management Reference: glossary",
+      "url": "https://www.memorymanagement.org/glossary/m.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tracing garbage collection",
+      "url": "https://en.wikipedia.org/wiki/Tracing_garbage_collection",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

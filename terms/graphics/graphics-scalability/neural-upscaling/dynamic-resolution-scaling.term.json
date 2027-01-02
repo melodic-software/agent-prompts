@@ -1,0 +1,44 @@
+{
+  "term": "Dynamic resolution scaling",
+  "aka": ["DRS", "dynamic resolution"],
+  "meaning": "The picture gets slightly blurrier when a lot is happening, because the game then draws fewer pixels to keep the motion smooth.",
+  "definition": "Per-frame adjustment of rendering resolution to hold a target frame rate.",
+  "phrases": [
+    "image turns softer during big fights and then sharp again",
+    "keep the game smooth by automatically drawing fewer pixels",
+    "why does DOOM on console look blurrier in busy scenes",
+    "fps drop in big explosions, i would rather have a softer image for a second",
+    "The Witcher 3 on the Switch gets mushy when i ride into the crowded city",
+    "picture goes soft when twenty enemies show up and crisp again in the empty hallway",
+    "pixel count changes with load",
+    "a painter who grabs a wider brush when in a hurry, then the fine one"
+  ],
+  "examples": [
+    {
+      "work": "Halo 5: Guardians",
+      "kind": "game",
+      "year": 2015,
+      "how": "It varies its pixel count to hold 60 images per second."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unity Manual: Dynamic resolution",
+      "url": "https://docs.unity3d.com/Manual/DynamicResolution.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AMD FidelityFX Contrast Adaptive Sharpening",
+      "url": "https://gpuopen.com/fidelityfx-cas/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Streamline: DLSS Frame Generation programming guide (NVIDIA)",
+      "url": "https://github.com/NVIDIA-RTX/Streamline/blob/main/docs/ProgrammingGuideDLSS_G.md",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

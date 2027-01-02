@@ -1,0 +1,31 @@
+{
+  "term": "Node taint",
+  "aka": ["taint"],
+  "meaning": "A keep-out sign on a machine that stops programs landing there unless they are allowed.",
+  "definition": "Marker on a node that repels pods which do not tolerate it.",
+  "phrases": [
+    "reserve some machines only for special jobs",
+    "nothing gets scheduled on this server, why",
+    "put a keep out mark on a node",
+    "stop normal apps using the expensive graphics machines",
+    "pod pending because the machine rejects it",
+    "push running programs off a sick node",
+    "label that pushes workloads away",
+    "node has NoSchedule written on it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Safely Drain a Node",
+      "url": "https://kubernetes.io/docs/tasks/administer-cluster/safely-drain-node/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tenant Isolation: Amazon EKS Best Practices",
+      "url": "https://docs.aws.amazon.com/eks/latest/best-practices/tenant-isolation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

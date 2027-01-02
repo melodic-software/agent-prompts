@@ -1,0 +1,37 @@
+{
+  "term": "Covariate shift",
+  "aka": [],
+  "meaning": "The cases my model now sees are of a different mix than those it learned from, for instance older customers, although the right answer for each case has not changed.",
+  "definition": "Distribution shift in which the input distribution changes while the conditional distribution of the target stays fixed.",
+  "phrases": [
+    "trained on young customers, now used mostly for older ones",
+    "inputs look different from the training data but the rules are the same",
+    "photos from the new camera confuse a model trained on old ones",
+    "we opened shops in the countryside, but the predictor only ever saw city customers",
+    "kaggle trick where you check if a program can tell training rows from test rows",
+    "the ages in my chart moved to the right, but 60-year-olds behave as before",
+    "input mix changed, same rules",
+    "the cook's recipes are still right, but pensioners come now instead of students"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Environment and Distribution Shift",
+      "url": "https://d2l.ai/chapter_linear-classification/environment-and-distribution-shift.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification",
+      "url": "https://arxiv.org/pdf/2107.07511",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Domain shift",
+      "url": "https://en.wikipedia.org/wiki/Domain_shift",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

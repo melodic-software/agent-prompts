@@ -1,0 +1,31 @@
+{
+  "term": "Camera path",
+  "aka": ["camera spline"],
+  "meaning": "The view travels along an invisible line laid out beforehand, for example in a flight through a building, the same way each time.",
+  "definition": "Predefined curve through a scene along which a virtual camera travels.",
+  "phrases": [
+    "make the view fly through my building along a fixed route",
+    "line with points that the view follows through a scene",
+    "smooth flight over the whole level before the race begins",
+    "want a ride through my finished castle for the trailer, same route every time",
+    "goldeneye mission starts with the picture circling down and landing inside bond's head",
+    "i place dots in the editor and the picture flies from dot to dot",
+    "planned route for flying view",
+    "as if the picture sits on my model train and rides the tracks"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "MotionCanvas: Cinematic Shot Design with Controllable Image-to-Video Generation",
+      "url": "https://arxiv.org/pdf/2502.04299",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Catmull–Rom spline",
+      "url": "https://en.wikipedia.org/wiki/Catmull%E2%80%93Rom_spline",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

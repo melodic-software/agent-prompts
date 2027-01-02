@@ -1,0 +1,38 @@
+{
+  "term": "Critical path",
+  "aka": [],
+  "meaning": "The row of jobs, each waiting for the one before, where a single day's delay pushes back the finish of everything.",
+  "definition": "Longest sequence of dependent tasks, whose duration sets the earliest possible project finish.",
+  "phrases": [
+    "which jobs will delay the whole thing if they slip a day",
+    "find the steps that decide our earliest possible finish date",
+    "house build is late although most of the trades finished early",
+    "i have two people free, which task should get help so we finish sooner",
+    "the red bars in microsoft project's gantt chart",
+    "if the plumber is a day late, moving day is a day late too",
+    "longest chain of dependent tasks",
+    "while the pasta boils i can make salad, but dinner still waits for the pasta"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft Project",
+      "kind": "software",
+      "year": null,
+      "how": "Can highlight the tasks that determine the finish date."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Project management Glossary | Terms used by project professional",
+      "url": "https://www.apm.org.uk/resources/glossary/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Critical path method",
+      "url": "https://en.wikipedia.org/wiki/Critical_path_method",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Ingest (streaming)",
+  "aka": ["contribution"],
+  "meaning": "The step where your original video feed arrives at the service, before it is converted and sent to viewers.",
+  "definition": "First stage of a streaming workflow, receiving source media into the processing platform.",
+  "phrases": [
+    "What do you call getting my live feed into the server?",
+    "Stream looks bad before it even reaches viewers, which leg?",
+    "Platform asks me to choose the closest server to send to",
+    "Uploading the source signal from the venue to the cloud",
+    "receiving incoming video feed into platform",
+    "Is it the upload part of streaming?",
+    "Footage from many cameras has to get into the system first",
+    "Agent should build the endpoint that accepts broadcasters feeds"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Wowza Streaming Engine",
+      "url": "https://en.wikipedia.org/wiki/Wowza_Streaming_Engine",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "What is Ingest | Video Glossary | Mux",
+      "url": "https://www.mux.com/video-glossary/ingest",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

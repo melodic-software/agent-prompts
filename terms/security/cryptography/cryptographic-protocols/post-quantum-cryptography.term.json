@@ -1,0 +1,38 @@
+{
+  "term": "Post-quantum cryptography",
+  "aka": ["PQC", "Quantum-resistant cryptography", "Quantum-safe cryptography"],
+  "meaning": "New ways to protect messages that run on today's computers but should hold up even when powerful machines built on subatomic physics can break current ones.",
+  "definition": "Cryptography for classical computers designed to resist attacks by large quantum computers.",
+  "phrases": [
+    "encryption that future super machines cannot crack",
+    "protect data recorded today from being decrypted in twenty years",
+    "why are messengers like Signal and iMessage changing their encryption math",
+    "archive must stay secret for fifty years, what if quantum computers arrive before that",
+    "nist's long contest for math that quantum machines can't break, what was it about",
+    "news says all our encryption breaks in ten years, what will we use then",
+    "encryption quantum computers can't break",
+    "a lock against robots from the future who can pick every lock we have now"
+  ],
+  "examples": [
+    {
+      "work": "Signal",
+      "kind": "software",
+      "year": null,
+      "how": "Adds a quantum-resistant method when a chat is set up."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Post-Quantum Cryptography, NIST CSRC",
+      "url": "https://csrc.nist.gov/projects/post-quantum-cryptography",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Post-quantum cryptography",
+      "url": "https://en.wikipedia.org/wiki/Post-quantum_cryptography",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

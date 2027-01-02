@@ -1,0 +1,44 @@
+{
+  "term": "Social engineering",
+  "aka": ["human hacking"],
+  "meaning": "Tricking people instead of breaking into machines: a con artist uses charm, pressure or a false identity to get passwords, access or confidential information.",
+  "definition": "Psychological manipulation of people into revealing information, granting access or sending money.",
+  "phrases": [
+    "caller pretended to be from IT and got my password",
+    "train staff not to let friendly strangers into the building",
+    "con man in Catch Me If You Can talks his way in everywhere",
+    "accounting paid a fake invoice because someone on the phone sounded like the boss",
+    "hackers from 1995, dade phones the night guard and gets the modem number",
+    "a nice man wanted the code i just got by text, was that a trick",
+    "fooling people into giving access",
+    "grandma got a call from a false policeman who wanted to keep her jewellery safe"
+  ],
+  "examples": [
+    {
+      "work": "Catch Me If You Can",
+      "kind": "film",
+      "year": 2002,
+      "how": "A con artist poses as a pilot and a doctor."
+    },
+    {
+      "work": "The Art of Deception",
+      "kind": "book",
+      "year": 2002,
+      "how": "Kevin Mitnick explains cons used to obtain secrets from employees."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Social engineering",
+      "url": "https://csrc.nist.gov/glossary/term/social_engineering",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Social engineering (security)",
+      "url": "https://en.wikipedia.org/wiki/Social_engineering_(security)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

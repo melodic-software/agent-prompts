@@ -1,0 +1,43 @@
+{
+  "term": "Gain staging",
+  "aka": ["gain structure"],
+  "meaning": "Setting the volume sensibly at every step from microphone to final output, so that nothing distorts along the way and nothing drowns in hiss.",
+  "definition": "Level management at each gain stage of a signal chain to preserve headroom and limit noise.",
+  "phrases": [
+    "my song crackles though the last volume slider is low",
+    "right volume at each step from microphone to speakers",
+    "live sound hisses badly because one box is low and the next high",
+    "everything is either hissing or crackling and i don't know which knob in the chain is wrong",
+    "school play where the wireless mic crackled although the main slider was nearly down",
+    "i turn the first knob until the light is green, then go on to the next box",
+    "healthy volume at every step",
+    "cooks season at each stage and not just at the end, is there such a rule for sound"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Mic Dictionary – need an audio definition? Find it here",
+      "url": "https://www.dpamicrophones.com/dictionary/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Gain staging",
+      "url": "https://en.wikipedia.org/wiki/Gain_staging",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Audio Gain Explained: Gain Staging & Input Gain Tips",
+      "url": "https://www.masteringbox.com/learn/audio-gain",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "4 Tips for Perfect Digital Gain Staging — Pro Audio Files",
+      "url": "https://theproaudiofiles.com/digital-gain-staging/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

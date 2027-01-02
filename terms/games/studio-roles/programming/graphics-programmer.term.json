@@ -1,0 +1,37 @@
+{
+  "term": "Graphics programmer",
+  "aka": ["rendering engineer", "graphics engineer"],
+  "meaning": "The programmer who works out how light, shadow and surfaces are calculated and drawn on the screen, beautifully and many times per second.",
+  "definition": "Programmer of the rendering pipeline that draws 3D scenes and optimizes GPU performance.",
+  "phrases": [
+    "who programs realistic light and reflections in games",
+    "the picture stutters when there are many shadows, which specialist can speed it up",
+    "I love math and light and want to code how games look",
+    "our water looks like blue plastic and still halves the frame rate",
+    "who coded the reflections in the windows in spider-man on ps5",
+    "i write small programs that run on the video card and color every pixel",
+    "codes light, shadow and shiny surfaces",
+    "maths teacher who ended up painting pictures with formulas instead of brushes"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Game programmer",
+      "url": "https://en.wikipedia.org/wiki/Game_programmer",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Advances in Real-Time Rendering, SIGGRAPH 2011",
+      "url": "https://advances.realtimerendering.com/s2011/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Video Game Blurs (and how the best one works)",
+      "url": "https://blog.frost.kiwi/dual-kawase/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

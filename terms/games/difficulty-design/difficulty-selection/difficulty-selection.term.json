@@ -1,0 +1,45 @@
+{
+  "term": "Difficulty selection",
+  "aka": ["difficulty select"],
+  "meaning": "The moment or screen where the player picks how tough the game will be, usually before the first real play, sometimes again later.",
+  "definition": "Player's choice of difficulty level, usually before play begins.",
+  "phrases": [
+    "screen at the start asking me easy or hard",
+    "when should a new player decide how tough the game is",
+    "I had to pick hard or easy before trying anything",
+    "players choose hard on the first screen, know nothing yet and give up",
+    "in the first quake i walk into one of several hallways to choose how tough",
+    "before anything starts it asks me 'how do you want to play' with three boxes",
+    "choose easy hard before starting",
+    "waiter asks mild or spicy before i've ever tasted anything, same with this game"
+  ],
+  "examples": [
+    {
+      "work": "Quake",
+      "kind": "game",
+      "year": 1996,
+      "how": "Players choose by walking through one of several portals."
+    },
+    {
+      "work": "Wolfenstein 3D",
+      "kind": "game",
+      "year": 1992,
+      "how": "The choices appear as faces of the hero, from baby to fierce."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Difficulty level",
+      "url": "https://en.wikipedia.org/wiki/Difficulty_level",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rebranding Difficulty Modes",
+      "url": "https://gamedeveloper.com/design/rebranding-difficulty-modes",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Shneiderman's eight golden rules",
+  "aka": ["Eight golden rules of interface design"],
+  "meaning": "A professor's famous short list of principles for designing screens, such as staying consistent, giving feedback, letting people undo and not overloading their memory.",
+  "definition": "Ben Shneiderman's interface design principles, including consistency, informative feedback, easy reversal and reduced memory load.",
+  "phrases": [
+    "famous list of principles for good screens by an American professor",
+    "checklist with consistency, feedback, closure and easy undo",
+    "which design textbook list includes \"design dialogs to yield closure\"",
+    "need a short classic list to judge our screens by, but not nielsen's ten",
+    "the numbered list from the textbook designing the user interface",
+    "my lecture slide has eight points, the last one is keep memory load low",
+    "eight principles good interface classic professor",
+    "that maryland professor with the hard name, his commandments for computer screens"
+  ],
+  "examples": [
+    {
+      "work": "Designing the User Interface",
+      "kind": "book",
+      "year": 1986,
+      "how": "Ben Shneiderman's textbook presents the rules to interface designers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Eight Golden Rules of Interface Design",
+      "url": "https://www.cs.umd.edu/~ben/goldenrules.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Heuristic evaluation",
+      "url": "https://en.wikipedia.org/wiki/Heuristic_evaluation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

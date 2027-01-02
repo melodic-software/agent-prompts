@@ -1,0 +1,38 @@
+{
+  "term": "Irradiance",
+  "aka": [],
+  "meaning": "How much light energy lands on each patch of a surface from all directions together, in watts, without adjusting for what human eyes see.",
+  "definition": "Radiometric quantity for radiant flux arriving per unit area, in watts per square meter.",
+  "phrases": [
+    "how many watts of sunshine hit one square meter of roof",
+    "add up all light energy arriving at a surface point",
+    "solar panel data sheet saying 1000 watts per square meter",
+    "i need the energy hitting my roof per square meter, not how bright it looks",
+    "the sun strength number in w/m2 on my home weather station",
+    "i point a sensor at the sky and it reads 800 at noon and little under clouds",
+    "watts per square meter arriving",
+    "how hard does the sun burn onto each patch of my greenhouse floor, as energy"
+  ],
+  "examples": [
+    {
+      "work": "Pyranometer",
+      "kind": "device",
+      "year": null,
+      "how": "Weather and solar stations use it to measure sunshine per area."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Physically Based Rendering: Radiometry",
+      "url": "https://pbr-book.org/4ed/Radiometry,_Spectra,_and_Color/Radiometry",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Irradiance",
+      "url": "https://en.wikipedia.org/wiki/Irradiance",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

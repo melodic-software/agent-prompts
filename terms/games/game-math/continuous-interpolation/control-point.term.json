@@ -1,0 +1,37 @@
+{
+  "term": "Control point",
+  "aka": ["Control vertex"],
+  "meaning": "One of the draggable dots that shape a smooth curve or surface; moving it bends the curve, even if the curve never touches the dot.",
+  "definition": "Point that shapes a curve or surface, which need not pass through it.",
+  "phrases": [
+    "the dots I drag to bend a curve",
+    "reshape a road in my level by moving just a few points",
+    "dots floating beside the line in my drawing program",
+    "i only want to nudge my curve a bit, what do i have to grab",
+    "the little squares i can drag after clicking edit points in powerpoint",
+    "there is a dot next to my curve and the line follows when i move it",
+    "handle dot that pulls a line",
+    "tailor, like pins that pull the hem line into shape"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "F-Curve properties, Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/editors/graph_editor/fcurves/properties.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Interaktives Gras Rendering in Echtzeit unter Verwendung moderner OpenGL Methoden",
+      "url": "https://www.cg.tuwien.ac.at/research/publications/2016/JAHRMANN-2016-IGR/JAHRMANN-2016-IGR-thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Control point (mathematics)",
+      "url": "https://en.wikipedia.org/wiki/Control_point_(mathematics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Onion skinning",
+  "aka": ["onion skin"],
+  "meaning": "While drawing one picture of a moving figure, you see faint, see-through copies of the pictures just before and after it, so you can place the new one correctly.",
+  "definition": "Drawing aid that overlays neighboring frames faintly on the frame being drawn.",
+  "phrases": [
+    "faint ghost of my last drawing while I animate",
+    "I want to see the previous frame while drawing the next",
+    "drawing app shows red and green shadows of neighboring frames",
+    "i lose track of where the foot was when i start a new page",
+    "flipaclip shows my last page pale underneath the new one",
+    "the page before shines through as if on baking paper",
+    "see neighboring drawings through the page",
+    "grandpa pressed the sheets against the window to see his last drawing, how on a tablet"
+  ],
+  "examples": [
+    {
+      "work": "Aseprite",
+      "kind": "software",
+      "year": null,
+      "how": "Shows neighboring frames faintly while a sprite is being drawn."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Frame-by-frame animation in Adobe Animate",
+      "url": "https://helpx.adobe.com/animate/using/frame-by-frame-animation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Onion skinning",
+      "url": "https://en.wikipedia.org/wiki/Onion_skinning",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

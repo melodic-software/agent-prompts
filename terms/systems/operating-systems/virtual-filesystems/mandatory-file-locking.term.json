@@ -1,0 +1,38 @@
+{
+  "term": "Mandatory file locking",
+  "aka": ["Mandatory locking", "Mandatory lock"],
+  "meaning": "While one program has a file reserved, the system itself refuses reading or writing by everyone else, even by programs that never check for a reservation.",
+  "definition": "File locking that the kernel enforces on every access, whether or not other processes cooperate.",
+  "phrases": [
+    "Windows says the file is open in another program and refuses",
+    "want no other program able to write to my file meanwhile",
+    "cannot delete a document because something still has it open",
+    "other programs ignore my polite do-not-touch marker, the system should enforce it",
+    "windows won't let me rename a report while word has it open",
+    "i try to copy the database file and get a sharing violation",
+    "system refuses access to reserved file",
+    "locksmith: i want a real bolt on a file, not just a please-stay-out sign"
+  ],
+  "examples": [
+    {
+      "work": "Windows",
+      "kind": "software",
+      "year": null,
+      "how": "Enforces locks and sharing limits that programs set on files."
+    }
+  ],
+  "sources": [
+    {
+      "title": "fcntl_locking(2) - Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man2/fcntl_locking.2.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "File locking",
+      "url": "https://en.wikipedia.org/wiki/File_locking",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

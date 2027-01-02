@@ -1,0 +1,37 @@
+{
+  "term": "SARSA",
+  "aka": ["state-action-reward-state-action"],
+  "meaning": "A program learns by trial and error how good each move is, counting the move it really makes next, including its own risky experiments.",
+  "definition": "On-policy temporal difference learning algorithm that updates action values using the next action actually taken.",
+  "phrases": [
+    "trial-and-error learner that accounts for its own random moves",
+    "bot learns the safer path away from the cliff edge",
+    "learn move values from what I actually do next, not the best",
+    "my learning robot should play it safe while it is still experimenting",
+    "the cliff walking exercise where one learner keeps further from the drop",
+    "each score gets nudged using whatever move the program picked next, even silly ones",
+    "on policy trial and error move values",
+    "like learning to cycle while remembering that you sometimes wobble by accident"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Automated Video Game Testing Using Synthetic and Human-Like Agents",
+      "url": "https://arxiv.org/pdf/1906.00317",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Safely Interruptible Agents",
+      "url": "https://intelligence.org/files/Interruptibility.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

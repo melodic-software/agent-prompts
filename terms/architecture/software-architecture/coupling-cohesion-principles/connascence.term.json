@@ -1,0 +1,31 @@
+{
+  "term": "Connascence",
+  "aka": [],
+  "meaning": "Two places in the code must agree on something, so changing one means changing the other; there is a scale for how bad each kind of agreement is.",
+  "definition": "Meilir Page-Jones's taxonomy of coupling: components where changing one requires changing another to stay correct.",
+  "phrases": [
+    "if I change this here I must also change it there",
+    "how do I compare which hidden link between classes is worse",
+    "talk ranked dependencies by name, type, position and timing",
+    "want a way to rank how nasty the hidden agreements between my classes are",
+    "that ruby conference talk by jim weirich, pieces of code that must change as a pair",
+    "i change the left file and the right file has to follow, what is that bond",
+    "code bound to change together, graded",
+    "born together twins, the strange latin sounding word for two code parts that move as one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Connascence",
+      "url": "https://en.wikipedia.org/wiki/Connascence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Connascence",
+      "url": "https://connascence.io/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

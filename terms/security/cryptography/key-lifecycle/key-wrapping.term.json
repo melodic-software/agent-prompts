@@ -1,0 +1,38 @@
+{
+  "term": "Key wrapping",
+  "aka": ["Key wrap"],
+  "meaning": "Scrambling one secret key with another, in a way that also reveals tampering, so that it can be stored or sent safely.",
+  "definition": "Encryption of a cryptographic key under another key, usually with integrity protection.",
+  "phrases": [
+    "how to send a secret key safely to another system",
+    "export a key from secure hardware without showing it in the open",
+    "store an encryption key in a database, itself encrypted",
+    "the copy of our keys must be useless to a thief and show if somebody fiddled with it",
+    "rfc 3394 in my java library, what do people use that for",
+    "i put a 32 byte key in and get 40 scrambled bytes back",
+    "encrypt one key using another",
+    "put the small key in a locked steel tube before giving it to the courier"
+  ],
+  "examples": [
+    {
+      "work": "RFC 3394",
+      "kind": "standard",
+      "year": 2002,
+      "how": "Describes the AES method for encrypting keys."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 3394: Advanced Encryption Standard (AES) Key Wrap Algorithm",
+      "url": "https://www.rfc-editor.org/rfc/rfc3394",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Key wrap",
+      "url": "https://en.wikipedia.org/wiki/Key_wrap",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

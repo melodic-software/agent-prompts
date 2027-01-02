@@ -1,0 +1,44 @@
+{
+  "term": "Scope aspect ratio",
+  "aka": ["Scope", "DCI Scope", "2.39:1"],
+  "meaning": "The very wide, low picture shape of many epic movies, the wider of the two usual cinema shapes, leaving thick bars on a TV.",
+  "definition": "DCI cinema aspect ratio of 2.39:1, the wider theatrical standard, named after CinemaScope.",
+  "phrases": [
+    "epic movie is so wide it leaves thick bars on my TV",
+    "which cinema shape suits wide landscapes and groups side by side",
+    "side curtains open wider before the main movie starts",
+    "my desert film should feel endless sideways, which cinema setting do i choose",
+    "star wars is a long low ribbon on my television, which theater shape is that",
+    "the theater file is 2048 by 858 and looks like a ribbon",
+    "widest standard cinema picture",
+    "like peeking out of a knight's helmet, which movie shape is so long and low"
+  ],
+  "examples": [
+    {
+      "work": "The Matrix",
+      "kind": "film",
+      "year": 1999,
+      "how": "Uses the wider of the two cinema shapes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Anamorphic format",
+      "url": "https://en.wikipedia.org/wiki/Anamorphic_format",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CinemaScope | Meaning, History and Anamorphic Lenses | FilmDaft",
+      "url": "https://filmdaft.com/what-is-cinemascope-meaning-history-impact-on-film/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is an Anamorphic Lens? How to Get that Cinematic Look",
+      "url": "https://www.studiobinder.com/blog/what-is-an-anamorphic-lens-definition/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

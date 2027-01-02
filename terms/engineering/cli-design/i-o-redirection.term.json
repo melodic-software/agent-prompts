@@ -1,0 +1,37 @@
+{
+  "term": "I/O redirection",
+  "aka": ["redirection"],
+  "meaning": "Sending what a command prints into a file, or feeding a file into it, using arrow symbols.",
+  "definition": "Shell feature that connects a command’s input or output streams to files or other streams.",
+  "phrases": [
+    "save command output to a file",
+    "what does > and >> do in terminal",
+    "send errors and normal messages to separate files",
+    "2>&1, what is going on there",
+    "feed a file into a program instead of typing",
+    "throw away output into dev null",
+    "write the printed results somewhere else",
+    "arrow symbols after a command"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Configure permissions",
+      "url": "https://code.claude.com/docs/en/permissions",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Standard streams",
+      "url": "https://en.wikipedia.org/wiki/Standard_streams",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "inp from FOLDOC",
+      "url": "https://foldoc.org/inp",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

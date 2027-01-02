@@ -1,0 +1,31 @@
+{
+  "term": "Evasion attack",
+  "aka": [],
+  "meaning": "Somebody slightly changes a picture, file or message so that an automatic detector lets it through or mistakes it for something else.",
+  "definition": "Inference-time attack that perturbs an input so that a trained model misclassifies or misses it.",
+  "phrases": [
+    "Stickers on a stop sign fool the car's camera",
+    "How do spammers tweak words to slip past filters?",
+    "My malware detector misses files that were changed a little",
+    "tiny invisible noise makes the AI see the wrong animal",
+    "Can someone trick face recognition with special glasses?",
+    "test whether crooks can sneak past my fraud model",
+    "AI fooled by edited input after it was already trained",
+    "Is it poisoning when you only change the photo you show?"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "A Survey of Defenses Against AI-Generated Visual Media: Detection,Disruption, and Authentication",
+      "url": "https://arxiv.org/pdf/2407.10575",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Data poisoning",
+      "url": "https://en.wikipedia.org/wiki/Data_poisoning",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Elliptical weighted average filter",
+  "aka": ["EWA", "EWA filtering", "Elliptical weighted average"],
+  "meaning": "Shrinking or warping a picture cleanly by averaging, for each new point, a stretched oval patch of the original, with the middle counting most.",
+  "definition": "Image resampling filter averaging source pixels over an elliptical footprint with Gaussian-like falloff.",
+  "phrases": [
+    "best quality way to sample a floor texture that runs to the horizon",
+    "warp a picture strongly without jagged or smeared areas",
+    "average an oval area of the texture instead of a square one",
+    "checkered floor in my ray tracer boils far away, i want top quality however slow",
+    "imagemagick distort looks cleaner than other tools, how does it pick its samples",
+    "one screen dot covers a long egg-shaped piece of the road texture",
+    "egg shaped footprint texture sampling",
+    "flashlight held at a slant makes a stretched spot, now average the paint inside it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Image Texture, Physically Based Rendering",
+      "url": "https://www.pbr-book.org/3ed-2018/Texture/Image_Texture",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distorting Images, ImageMagick Examples",
+      "url": "https://usage.imagemagick.org/distorts/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

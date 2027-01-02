@@ -1,0 +1,31 @@
+{
+  "term": "Vary header",
+  "aka": ["Vary"],
+  "meaning": "A line in a web response that tells in-between servers which details of a request, such as language or compression, need their own separately stored copy.",
+  "definition": "HTTP response header field naming request headers that influenced the response, extending the cache key.",
+  "phrases": [
+    "German visitors sometimes get the English page from the delivery network",
+    "store separate copies of one address for each language",
+    "some browsers received compressed data that they could not read",
+    "phone users get the desktop page because somebody on a computer opened it first",
+    "browser network tab has a line that only lists accept-encoding, what does the server mean by it",
+    "i switched the site to french and my colleague suddenly got french too",
+    "tell proxy which request details matter",
+    "same pizza number with or without cheese, the warming box has to keep them apart"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 9110: HTTP Semantics",
+      "url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Vary header (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Vary",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

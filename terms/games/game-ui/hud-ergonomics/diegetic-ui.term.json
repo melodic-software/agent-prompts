@@ -1,0 +1,50 @@
+{
+  "term": "Diegetic UI",
+  "aka": ["Diegetic interface", "Diegetic HUD"],
+  "meaning": "Information such as health or ammunition is shown on things that exist inside the game's world, so the characters themselves could see it too.",
+  "definition": "Interface existing within the game's fiction, perceived by characters as well as the player.",
+  "phrases": [
+    "health shown as lights on the character's back instead of a bar",
+    "I want ammo on the gun itself, not floating on the screen",
+    "how Dead Space shows information without normal screen overlays",
+    "floating numbers break my sci-fi world, the gear itself should show them",
+    "the wristwatch in metro 2033 that tells how long your air filter lasts",
+    "the dashboard in the cockpit really works, i read my fuel and speed off it",
+    "health display built into suit",
+    "in film there is music the actors can hear too, same idea for game displays"
+  ],
+  "examples": [
+    {
+      "work": "Dead Space",
+      "kind": "game",
+      "year": 2008,
+      "how": "Lights along the spine of the suit show the character's health."
+    },
+    {
+      "work": "Hypnospace Outlaw",
+      "kind": "game",
+      "year": 2019,
+      "how": "The whole game happens on the desktop of an invented operating system."
+    },
+    {
+      "work": "Metro 2033",
+      "kind": "game",
+      "year": 2010,
+      "how": "A wristwatch tells the player how long the gas mask filter lasts."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HUD (video games)",
+      "url": "https://en.wikipedia.org/wiki/HUD_(video_games)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game UI Discoveries: What Players Want",
+      "url": "https://www.gamedeveloper.com/design/game-ui-discoveries-what-players-want",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

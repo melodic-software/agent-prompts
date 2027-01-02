@@ -1,0 +1,49 @@
+{
+  "term": "Memory safety",
+  "aka": [],
+  "meaning": "A guarantee that a program cannot read or write the wrong part of the computer's memory by mistake.",
+  "definition": "Property of a program that accesses only valid memory, within its bounds and lifetime.",
+  "phrases": [
+    "Why do people say rewrite it in Rust for security?",
+    "language where you cannot overrun a list or use freed data",
+    "I want code that never crashes from bad pointers",
+    "which programming languages prevent buffer bugs automatically",
+    "government advises moving away from C, what property is meant",
+    "protection against reading memory that is not yours",
+    "program corrupts itself by writing past the end",
+    "guarantee that references always point at valid things"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Security",
+      "url": "https://webassembly.org/docs/security/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reference Cycles Can Leak Memory (The Rust Programming Language)",
+      "url": "https://doc.rust-lang.org/book/ch15-06-reference-cycles.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fuzzing: Breaking Things with Random Inputs - The Fuzzing Book",
+      "url": "https://www.fuzzingbook.org/html/Fuzzer.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Anonymous RPC",
+      "url": "https://static.usenix.org/publications/library/proceedings/cinci93/full_papers/yarvin.txt",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Memory safety",
+      "url": "https://en.wikipedia.org/wiki/Memory_safety",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

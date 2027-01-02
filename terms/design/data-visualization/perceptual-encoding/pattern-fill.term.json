@@ -1,0 +1,31 @@
+{
+  "term": "Pattern fill",
+  "aka": ["texture fill"],
+  "meaning": "Areas of a chart are filled with dots, stripes or little shapes instead of only flat color, so I can tell them apart without seeing the colors.",
+  "definition": "Area fill of repeated lines, dots or shapes that distinguishes regions without relying on color.",
+  "phrases": [
+    "dots and stripes inside the bars instead of plain color",
+    "tell chart areas apart when printed in black and white",
+    "labels that get textures in a color blind mode",
+    "my color blind boss can't tell the countries apart, could they get checks and crosses",
+    "old MacPaint with its tiles of bricks, dots and checks to pour into shapes",
+    "one column has little crosses in it, the next has waves",
+    "dots, checks, waves inside areas",
+    "like wallpaper glued into each piece of the diagram"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Pattern fills, Highcharts documentation",
+      "url": "https://www.highcharts.com/docs/chart-design-and-style/pattern-fills",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Plotly: Icicle charts in Python",
+      "url": "https://plotly.com/python/icicle-charts/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

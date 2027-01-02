@@ -1,0 +1,31 @@
+{
+  "term": "CRPS",
+  "aka": ["Continuous ranked probability score"],
+  "meaning": "My forecast is a whole spread of possible amounts, not one number, and I want one grade, in the same unit, for how close and how tight that spread was.",
+  "definition": "Proper scoring rule for probabilistic forecasts: integrated squared gap between forecast and observed cumulative distributions.",
+  "phrases": [
+    "grade a forecast that gives a whole range of rainfall amounts",
+    "compare a single-number forecast with one that gives a full curve of chances",
+    "score for weather ensembles that is in the same unit as the temperature",
+    "my river level forecast is a fan of 50 lines, how do i grade it",
+    "the number the european weather centre uses to judge its many parallel forecast runs",
+    "i shade the gap between my chance curve and the jump at the real value",
+    "grade full probability curve for amounts",
+    "i guessed 20 to 40 loaves, sold 33, how good was that, in loaves"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Evaluating distributional forecast accuracy, Forecasting: Principles and Practice",
+      "url": "https://otexts.com/fpp3/distaccuracy.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Scoring rule",
+      "url": "https://en.wikipedia.org/wiki/Scoring_rule",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

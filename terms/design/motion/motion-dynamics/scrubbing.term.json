@@ -1,0 +1,31 @@
+{
+  "term": "Scrubbing",
+  "aka": ["Animation scrubbing"],
+  "meaning": "I drag a handle along a time bar, and the video or animation runs forward or backward under my finger, as fast as I drag.",
+  "definition": "Dragging the playhead to move through video, audio or animation at the pace of the drag.",
+  "phrases": [
+    "drag back and forth through a video to find one moment",
+    "let people move through an animation by hand with a slider",
+    "pulling the red dot along the bar in YouTube",
+    "missed the goal by two seconds and want to creep back with my thumb",
+    "netflix shows little preview pictures when i pull the dot along",
+    "i move the knob left and the people walk backwards",
+    "slide timeline knob back forth",
+    "dj here: pushing the record to and fro by hand, just with a film"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Visual Logger in Unreal Engine, Epic Games documentation",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/visual-logger-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to Create Keyframe Animations in KeyShot",
+      "url": "https://keyshot.com/blog/how-to-create-keyframe-animations-in-keyshot",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

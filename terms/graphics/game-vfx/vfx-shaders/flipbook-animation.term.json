@@ -1,0 +1,37 @@
+{
+  "term": "Flipbook animation",
+  "aka": [
+    "flipbook",
+    "sprite-sheet animation",
+    "sub-UV animation",
+    "texture sheet animation",
+    "SubUV"
+  ],
+  "meaning": "A fire or explosion is really a row of small drawn or rendered pictures in one image, shown quickly one after another on a flat surface.",
+  "definition": "Animation playing successive cells of a texture grid on one surface.",
+  "phrases": [
+    "one image with a grid of explosion pictures, how to play it",
+    "play a fire as a series of small pictures on a flat card",
+    "old shooter where explosions are a few pictures in a row",
+    "real fire is too heavy for my phone game, tiny images in a loop must do",
+    "explosions in red alert are just a short strip of images",
+    "i opened the file and saw 64 little fireballs in rows and columns",
+    "fire picture grid played fast",
+    "like doodles in the corner of my schoolbook when i flick the pages, but fire"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Unity Manual: Texture Sheet Animation module",
+      "url": "https://docs.unity3d.com/Manual/PartSysTexSheetAnimModule.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "2D Animation",
+      "url": "https://cs.cornell.edu/courses/cs5152/2025sp/lectures/lecture7/slides-7.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

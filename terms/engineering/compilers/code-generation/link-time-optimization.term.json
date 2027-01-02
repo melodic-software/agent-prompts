@@ -1,0 +1,50 @@
+{
+  "term": "Link-time optimization",
+  "aka": ["LTO"],
+  "meaning": "The program is improved across all its files at the moment they are joined into one, so a function in one file can be merged into another file's code.",
+  "definition": "Whole-program optimization performed at link time across separately compiled modules.",
+  "phrases": [
+    "compiler cannot optimize a small function because it sits in another file",
+    "make the release build smaller by optimizing across all source files",
+    "turned on a whole-program build option and joining the files became slow",
+    "my getter lives in another .cpp and never melts into the caller, which switch helps",
+    "a line in cargo.toml under profile.release makes my rust binary smaller",
+    "i ticked an option, now joining the object files takes forever but the program is quicker",
+    "cross-file optimizing when linking",
+    "an editor who reads all chapters together before printing, not each one alone, for code"
+  ],
+  "examples": [
+    {
+      "work": "GCC",
+      "kind": "software",
+      "year": null,
+      "how": "Stores intermediate code in object files and optimizes it when linking."
+    },
+    {
+      "work": "LLVM",
+      "kind": "software",
+      "year": null,
+      "how": "Provides a library that lets linkers optimize across modules."
+    },
+    {
+      "work": "Microsoft Visual C++",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it under the name link-time code generation."
+    }
+  ],
+  "sources": [
+    {
+      "title": "LLVM Link Time Optimization: Design and Implementation",
+      "url": "https://llvm.org/docs/LinkTimeOptimization.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Link-time optimization",
+      "url": "https://en.wikipedia.org/wiki/Link-time_optimization",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

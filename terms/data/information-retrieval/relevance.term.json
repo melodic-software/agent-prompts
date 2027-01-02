@@ -1,0 +1,31 @@
+{
+  "term": "Relevance",
+  "aka": [],
+  "meaning": "How well a search result actually answers what the person was looking for, not just whether it contains their words.",
+  "definition": "Degree to which a retrieved item satisfies the information need behind a search.",
+  "phrases": [
+    "search results have my words but are useless",
+    "how good a match is each result for what I wanted",
+    "the best answer shows up on page three",
+    "scoring whether a document really helps the searcher",
+    "my site search returns junk first",
+    "why are these hits unrelated to what I meant",
+    "judge if results are on topic",
+    "how useful is what the search gave back"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Relevance feedback",
+      "url": "https://en.wikipedia.org/wiki/Relevance_feedback",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

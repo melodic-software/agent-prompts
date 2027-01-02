@@ -1,0 +1,37 @@
+{
+  "term": "Render scale",
+  "aka": ["resolution scale", "screen percentage"],
+  "meaning": "A slider that lets a game draw its 3D world with fewer or more dots than the screen has, then stretch or shrink it to fit, while menus stay sharp.",
+  "definition": "Rendering resolution of the 3D scene as a percentage of output resolution, excluding the interface.",
+  "phrases": [
+    "game world looks blurry but the menus and text are crisp",
+    "draw only the 3D world smaller to get more fps",
+    "Overwatch 2 percentage setting that makes the picture blurrier but faster",
+    "my card cannot do the landscape in 4k, but the inventory text must stay readable",
+    "Fortnite slider for 3D pixels, at half the island is mushy but buttons are fine",
+    "i pull the slider to 70 percent, trees get soft, the writing stays crisp",
+    "percent slider 3d world pixels",
+    "paint the landscape on a small canvas, stretch it, add the labels afterwards"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Universal Render Pipeline Asset (Unity)",
+      "url": "https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@17.0/manual/universalrp-asset.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Temporal Super Resolution, Unreal Engine documentation",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/temporal-super-resolution-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Resolution scaling — Godot Engine (4.8) documentation in English",
+      "url": "https://docs.godotengine.org/en/4.8/tutorials/3d/resolution_scaling.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

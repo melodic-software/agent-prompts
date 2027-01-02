@@ -1,0 +1,31 @@
+{
+  "term": "8-point grid",
+  "aka": ["8pt grid", "8-point grid system"],
+  "meaning": "Every gap, button height and box size on the screen is 8, 16, 24, 32 and so on, so everything looks evenly spaced and nobody argues about odd numbers.",
+  "definition": "Spacing scale that sets dimensions, padding and margins in multiples of eight.",
+  "phrases": [
+    "Why do designers always use 8, 16, 24 and 32 pixels?",
+    "I want one simple rule for spacing so my screens look consistent",
+    "My app's margins are 13, 17 and 22 pixels and look messy",
+    "developers keep asking whether the gap is 15 or 17, i want one fixed step",
+    "google's material design puts big components on steps of eight dp",
+    "i measure the gaps and it is always the eight times table",
+    "multiples of eight for spacing",
+    "why does the app lady count 8, 16, 24 when she draws her boxes"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "8-Point Grid (Spec)",
+      "url": "https://spec.fm/specifics/8-pt-grid",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Space, grids, and layouts (Figma Design Systems)",
+      "url": "https://www.designsystems.com/space-grids-and-layouts/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

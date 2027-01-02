@@ -1,0 +1,31 @@
+{
+  "term": "Motion tracking",
+  "aka": ["tracking"],
+  "meaning": "The computer follows something as it moves in a video so you can stick text or effects to it or copy its path.",
+  "definition": "Measurement of feature, object or camera movement through video frames, producing data that drives other elements.",
+  "phrases": [
+    "make a label follow a person's head in my video",
+    "get the path of a ball from footage for my animation",
+    "stick a picture onto a moving sign",
+    "phone app that keeps text glued to a moving object",
+    "computer follows dots in a clip and records where they go",
+    "copy how something moves in a recording onto my model",
+    "After Effects button that follows a point",
+    "sticker keeps sliding off the thing in the shot"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Track masks in Premiere | Premiere",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-video-effects/work-with-masks/track-masks.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Match moving",
+      "url": "https://en.wikipedia.org/wiki/Match_moving",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

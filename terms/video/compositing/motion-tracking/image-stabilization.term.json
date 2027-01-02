@@ -1,0 +1,38 @@
+{
+  "term": "Image stabilization",
+  "aka": ["stabilization"],
+  "meaning": "Take the wobble out of handheld footage by shifting every frame against the shake, so that the picture stays calm or one thing stands still.",
+  "definition": "Removal of unwanted motion by transforming or warping each frame to hold the picture or subject steady.",
+  "phrases": [
+    "my video is shaky because I walked while filming, make it smooth",
+    "hold a moving face still in the frame so I can retouch it",
+    "why does my video get zoomed in after removing the shaking",
+    "clip from my bike handlebar makes everybody seasick",
+    "youtube used to offer to fix my shaky video by itself",
+    "after the fix the people are calm but the black borders dance around",
+    "smooth wobbly handheld clip",
+    "my hands tremble, can the computer hold the camera still afterwards"
+  ],
+  "examples": [
+    {
+      "work": "iMovie",
+      "kind": "software",
+      "year": null,
+      "how": "Offers a control that steadies shaky clips."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tracking and stabilizing motion, Adobe After Effects",
+      "url": "https://helpx.adobe.com/after-effects/using/tracking-stabilizing-motion-cs5.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Gate weave",
+      "url": "https://en.wikipedia.org/wiki/Gate_weave",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

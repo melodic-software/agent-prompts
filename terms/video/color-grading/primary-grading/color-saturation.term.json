@@ -1,0 +1,44 @@
+{
+  "term": "Color saturation",
+  "aka": ["saturation"],
+  "meaning": "How strong and pure a color looks: turned all the way down, a picture becomes gray; turned up, grass and lips start to scream.",
+  "definition": "Color appearance attribute: colorfulness of an area relative to its own brightness.",
+  "phrases": [
+    "slider that makes a photo go from gray to screaming colors",
+    "I want the colors of my picture less loud but not darker",
+    "movie scenes where everything looks washed out and almost gray",
+    "my kids' photos look like candy wrappers, calm everything down",
+    "instagram edit slider, far left my photo is black and white",
+    "i turn it all the way down and the parrot is gray",
+    "how colorful or grayish picture",
+    "washed my red shirt too often and it got pale, what is that for pictures"
+  ],
+  "examples": [
+    {
+      "work": "Pleasantville",
+      "kind": "film",
+      "year": 1998,
+      "how": "Strong colors gradually enter a black-and-white town."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Choosing color palettes - seaborn",
+      "url": "https://seaborn.pydata.org/tutorial/color_palettes.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Color saturation",
+      "url": "https://en.wikipedia.org/wiki/Color_saturation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pixelblog 1: Color Palettes (Slynyrd)",
+      "url": "https://www.slynyrd.com/blog/2018/1/10/pixelblog-1-color-palettes",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

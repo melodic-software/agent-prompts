@@ -1,0 +1,31 @@
+{
+  "term": "MutationObserver",
+  "aka": ["Mutation Observer API"],
+  "meaning": "Your code asks the browser to tell it whenever elements, text or attributes in a page are added, removed or changed, instead of checking again and again.",
+  "definition": "API delivering batched records of changes to a DOM tree's nodes, text and attributes.",
+  "phrases": [
+    "run my code when another script adds something to the page",
+    "get told when an element appears without checking every second",
+    "browser extension must react when a feed loads new posts",
+    "someone else's script adds a cookie banner, hide it the moment it shows up",
+    "how does ublock notice ads that are put into the page later",
+    "somebody changes a word on the page and my function gets a list of changes",
+    "watch page for added elements",
+    "nanny cam for my web page that tells me who moved the furniture"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DOM Standard",
+      "url": "https://dom.spec.whatwg.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MutationObserver - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/MutationObserver",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

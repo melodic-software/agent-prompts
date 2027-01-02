@@ -1,0 +1,31 @@
+{
+  "term": "Hinge loss",
+  "aka": [],
+  "meaning": "I want a penalty for a yes-or-no sorter that is zero once an example is safely on the right side, and grows steadily the closer or further wrong it is.",
+  "definition": "Margin-based classification loss, zero beyond the margin and rising linearly otherwise.",
+  "phrases": [
+    "penalty that ignores examples already sorted correctly with room to spare",
+    "error curve that is flat at zero and then rises in a straight line",
+    "which error measure makes a separating line keep its distance from both groups",
+    "i don't want to punish points that are already well clear of the border",
+    "the penalty inside support vector machines, the larger of zero and one minus something",
+    "the graph looks like a bent stick, flat on one side, sloping up on the other",
+    "zero when safe, then straight up",
+    "parking fine: nothing well inside the lines, more the further you stick out"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Metrics and scoring",
+      "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hinge loss",
+      "url": "https://en.wikipedia.org/wiki/Hinge_loss",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

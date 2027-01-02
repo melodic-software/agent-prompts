@@ -1,0 +1,38 @@
+{
+  "term": "Bullet graph",
+  "aka": ["bullet chart"],
+  "meaning": "A slim bar for the current number, with a short crossing line for the goal and shaded zones behind it for poor, okay and good.",
+  "definition": "Compact bar chart variant showing a measure against a target marker and qualitative range bands.",
+  "phrases": [
+    "bar with a small line for the goal and gray zones behind",
+    "show whether we reached the target without a speedometer dial",
+    "compact dashboard row for actual sales against the plan",
+    "speedometers eat up my whole dashboard, i need target and actual in one thin line",
+    "stephen few's replacement for round gauges",
+    "a dark strip runs over light grey bands and should reach a small upright tick",
+    "target tick, slim strip, grey bands",
+    "thermometer lying on its side with a mark where i wanted to get to"
+  ],
+  "examples": [
+    {
+      "work": "Information Dashboard Design",
+      "kind": "book",
+      "year": 2006,
+      "how": "Stephen Few presents the chart as a replacement for dashboard gauges."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bullet graph",
+      "url": "https://en.wikipedia.org/wiki/Bullet_graph",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dashboards: Making Charts and Graphs Easier to Understand",
+      "url": "https://www.nngroup.com/articles/dashboards-preattentive/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

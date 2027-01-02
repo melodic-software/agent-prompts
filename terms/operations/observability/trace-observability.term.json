@@ -1,0 +1,37 @@
+{
+  "term": "Trace (observability)",
+  "aka": ["distributed trace"],
+  "meaning": "A timeline of everything that happened for one single request, including what called what and how long each took.",
+  "definition": "Record of one request’s path through a system, as a tree of trace spans.",
+  "phrases": [
+    "follow one request through all my services",
+    "waterfall chart showing what took so long",
+    "see every model and function call for one answer",
+    "why was this particular page load slow",
+    "timeline of a single user action across servers",
+    "nested bars in the monitoring tool",
+    "record linking all the steps of one call",
+    "breadcrumb trail of what my app did for one click"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Agent tracing overview - Microsoft Foundry | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/observability/concepts/trace-agent-concept",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Causal AI-based Root Cause Identification: Research to Practice at Scale",
+      "url": "https://export.arxiv.org/pdf/2502.18240",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tracing, Arize Phoenix",
+      "url": "https://arize.com/docs/phoenix/tracing/llm-traces",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

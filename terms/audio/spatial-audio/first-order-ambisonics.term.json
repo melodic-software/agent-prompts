@@ -1,0 +1,43 @@
+{
+  "term": "First-order ambisonics",
+  "aka": ["FOA"],
+  "meaning": "The simplest full-sphere sound format, with four channels covering overall sound, front-back, left-right and up-down.",
+  "definition": "Ambisonics with four channels: one omnidirectional and three directional components.",
+  "phrases": [
+    "four channel 360 audio for VR video",
+    "simplest sphere surround recording",
+    "microphone with four capsules records all directions",
+    "what can headset video platforms accept as spatial sound",
+    "cheap way to capture sound all around",
+    "basic W X Y Z recording",
+    "rotating ambience with only a few channels",
+    "entry level surround that includes height"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Immersive/object-based audio recording techniques",
+      "url": "https://www.dpamicrophones.com/mic-university/audio-production/immersiveobject-based-audio-recording-techniques/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "XY, MS, and First-Order Ambisonics | Springer Nature Link",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-030-17207-7_1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "10 Audio Recording",
+      "url": "https://www.tonmeister.ca/main/textbook/intro_to_sound_recordingch11.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ambisonic decoding",
+      "url": "https://en.wikipedia.org/wiki/Ambisonic_decoding",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

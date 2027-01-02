@@ -1,0 +1,31 @@
+{
+  "term": "Sphere tracing",
+  "aka": [],
+  "meaning": "To find what a line of sight hits, it jumps ahead each time by exactly the distance to the nearest surface, so it never goes through anything.",
+  "definition": "Ray marching that steps by the signed distance field value, safely advancing to the nearest surface.",
+  "phrases": [
+    "jump along the ray by the distance to the nearest object",
+    "draw 3D shapes from pure formulas without any triangles",
+    "safe step size so that the ray never skips a thin wall",
+    "my fixed steps miss thin walls or take forever, how long can i safely leap",
+    "claybook clay has no triangles, the view hops toward it by a safe distance",
+    "big hops in empty space, tiny hops next to the wall, then it stops",
+    "distance guided steps along ray",
+    "blind man asks how far the nearest thing is, walks exactly that far, and asks again"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Sphere tracing",
+      "url": "https://en.wikipedia.org/wiki/Sphere_tracing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "2D Global Illumination in Godot",
+      "url": "https://samuelbigos.github.io/posts/2dgi1-2d-global-illumination-in-godot.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

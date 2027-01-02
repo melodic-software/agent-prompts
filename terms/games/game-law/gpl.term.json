@@ -1,0 +1,43 @@
+{
+  "term": "GPL",
+  "aka": ["GNU General Public License"],
+  "meaning": "A software license saying if you share a program built on this code, share your code too.",
+  "definition": "Copyleft software license requiring distributed derivative programs to be released under the same terms.",
+  "phrases": [
+    "can I use this free code in my paid game",
+    "library forces me to publish my source",
+    "which license makes others keep their changes open",
+    "the Linux kernel's rules for reuse",
+    "found code online that says version 3 GNU",
+    "if I link this in must everything be shared",
+    "free software license with strings attached",
+    "stop companies from closing up my code"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "fio documentation",
+      "url": "https://fio.readthedocs.io/en/latest/fio_doc.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "License — Ren'Py Documentation",
+      "url": "https://www.renpy.org/doc/html/license.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Games as Authorial Platforms? An Exploration of the Legal Status of User-Created Content from Digital Games | International Journal for the Semiotics of Law - Revue internationale de Sémiotique juridique | Springer Nature Link",
+      "url": "https://link.springer.com/article/10.1007/s11196-023-09976-z",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LilyPond Music Glossary",
+      "url": "https://lilypond.org/doc/v2.24/Documentation/music-glossary-big-page.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

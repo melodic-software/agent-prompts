@@ -1,0 +1,44 @@
+{
+  "term": "Gear ratio",
+  "aka": ["gearing"],
+  "meaning": "How often the engine turns for each turn of the wheels: one choice makes the car jump off the line, another lets it go faster at the end.",
+  "definition": "Ratio of input to output gear rotations, trading torque against speed.",
+  "phrases": [
+    "car accelerates well but hits the limiter halfway down the straight",
+    "want more top speed and can accept a slower start",
+    "why do bikes climb more easily with a bigger cog at the back",
+    "engine screams at 200 and the car will not go any faster, what do i change",
+    "lego technic, small cog drives a big cog, slow but strong",
+    "one setting makes the car lazy but fast at the end, the other makes it scream",
+    "cog teeth top speed versus acceleration",
+    "my salad spinner turns faster than my hand, can i set that up on a car"
+  ],
+  "examples": [
+    {
+      "work": "Assetto Corsa",
+      "kind": "game",
+      "year": 2013,
+      "how": "Many cars allow changes to gears in their setup."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vehicles — physx 5.4.1 documentation",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.4.1/docs/Vehicles.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Gear ratio",
+      "url": "https://en.wikipedia.org/wiki/Gear_ratio",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Horsepower and Torque Explained Simply… By Riding a Bicycle",
+      "url": "https://www.paradigmshiftracing.com/racing-basics/horsepower-and-torque-explained-simply-by-riding-a-bicycle",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

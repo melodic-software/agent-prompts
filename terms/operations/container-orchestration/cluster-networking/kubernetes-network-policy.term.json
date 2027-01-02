@@ -1,0 +1,31 @@
+{
+  "term": "Kubernetes network policy",
+  "aka": ["NetworkPolicy", "network policy"],
+  "meaning": "Rules that say which running programs on a shared platform may talk to which others, and over which ports, chosen by their labels rather than by fixed addresses.",
+  "definition": "Pod firewall object listing allowed ingress and egress connections for selected pods.",
+  "phrases": [
+    "any app in our cluster can reach the database, want only the backend to",
+    "block traffic between two teams' programs on the same platform",
+    "firewall rules by pod label instead of IP address",
+    "the frontend pods should not be able to open port 5432 on the postgres pods",
+    "calico enforces these little yaml firewalls between namespaces",
+    "i write yaml with podselector, from and ports, then some connections stop",
+    "pod to pod firewall yaml",
+    "wedding list of who is allowed to chat with whom, going by family badge"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Network Policies",
+      "url": "https://kubernetes.io/docs/concepts/services-networking/network-policies/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tenant Isolation: Amazon EKS Best Practices",
+      "url": "https://docs.aws.amazon.com/eks/latest/best-practices/tenant-isolation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Save offer",
+  "aka": ["retention offer", "cancellation offer", "churn deflection offer"],
+  "meaning": "You click to cancel, and before it goes through the company proposes something to make you stay, such as half price for three months.",
+  "definition": "Discount, pause, downgrade or other concession presented during the cancellation flow.",
+  "phrases": [
+    "they suddenly gave me a discount when I tried to cancel",
+    "give people who are leaving a good reason to stay",
+    "phone company got cheaper once I said I was quitting",
+    "too many people hit the quit button, can we dangle something in the last second",
+    "audible offered me a few months at a lower price when i wanted out",
+    "pressed stop membership and a window said wait, take 50 percent off",
+    "last-second discount while cancelling",
+    "grandma brings out cake as soon as i put on my coat, how do shops do that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Retain subscribers with retention offers | Play Billing | Android Developers",
+      "url": "https://developer.android.com/google/play/billing/retention-offers",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Writing effective tools for agents (Anthropic)",
+      "url": "https://www.anthropic.com/engineering/writing-tools-for-agents",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

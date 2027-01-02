@@ -1,0 +1,38 @@
+{
+  "term": "Driver assists",
+  "aka": ["driving assists", "driving aids"],
+  "meaning": "Optional helpers that brake, steer or prevent sliding for you, so that a beginner can keep a fast car on the road.",
+  "definition": "Optional aids, such as traction control or steering assist, that make driving easier.",
+  "phrases": [
+    "racing game is too hard, can it help me brake and steer",
+    "settings that let beginners and experts race in the same game",
+    "which helpers should I switch off first in Gran Turismo",
+    "grandma keeps crashing, which help options should i turn on for her",
+    "forza pays more credits when you switch off abs, traction control and automatic gears",
+    "menu with lots of on and off switches for braking, gears and skidding",
+    "beginner help options abs traction automatic",
+    "training wheels for race cars, like on my first bike"
+  ],
+  "examples": [
+    {
+      "work": "Forza Motorsport",
+      "kind": "game",
+      "year": 2023,
+      "how": "Players choose how much help they get with braking, steering and grip."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Xbox Accessibility Guideline 108: Game difficulty options",
+      "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/108",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Helping Hand - Accessible Games",
+      "url": "https://accessible.games/accessible-player-experiences/challenge-patterns/helping-hand/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

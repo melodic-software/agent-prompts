@@ -1,0 +1,31 @@
+{
+  "term": "Atomics.notify",
+  "aka": [],
+  "meaning": "One background script has put data into shared memory and now wants to wake the others that are asleep waiting for exactly that spot.",
+  "definition": "Atomics method waking agents that wait on a given shared memory location.",
+  "phrases": [
+    "wake up a sleeping worker after I wrote the data",
+    "my worker waits on shared memory and never continues",
+    "tell only one of several waiting threads to carry on",
+    "my helper sleeps until there is work, how do i ring its bell",
+    "like the buzzer at a burger place when food is ready, for a dozing script",
+    "i changed the number in the shared array but the other script stays asleep",
+    "wake sleeping thread shared array",
+    "nap time is over only for the kids on mat three, how do scripts do it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "ECMAScript Language Specification: Structured Data",
+      "url": "https://tc39.es/ecma262/multipage/structured-data.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Atomics.notify() - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Atomics/notify",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

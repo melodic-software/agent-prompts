@@ -1,0 +1,37 @@
+{
+  "term": "Dead reckoning",
+  "aka": ["entity extrapolation", "extrapolation"],
+  "meaning": "When no news arrives about another player's car, the game lets it drive on with its last known speed and direction, and corrects it when news comes.",
+  "definition": "Extrapolation of a remote entity's current position from its last known position, velocity and heading.",
+  "phrases": [
+    "other cars keep driving straight when the connection drops, then jump",
+    "guess where another player is now from last speed and direction",
+    "enemy plane flies on through the wall during lag",
+    "opponent's car stands still between messages, it should just roll on meanwhile",
+    "world of warcraft, a friend lost connection and ran on straight into the sea",
+    "the other plane flies straight for two seconds and then hops somewhere else",
+    "continue last speed until update",
+    "sailor without gps, we took speed and heading and drew where we must be, games too?"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Photon Fusion 2 | Forecast Physics",
+      "url": "https://doc.photonengine.com/fusion/v2/manual/physics/physics-forecast",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Entity Interpolation (Gabriel Gambetta)",
+      "url": "https://www.gabrielgambetta.com/entity-interpolation.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Snapshot Interpolation - Gaffer On Games",
+      "url": "https://gafferongames.com/post/snapshot_interpolation/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

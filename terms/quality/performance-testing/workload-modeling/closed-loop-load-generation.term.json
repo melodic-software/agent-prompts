@@ -1,0 +1,31 @@
+{
+  "term": "Closed-loop load generation",
+  "aka": ["closed workload model", "closed model", "closed-loop load testing"],
+  "meaning": "A traffic test with a fixed group of pretend users who each wait for an answer before asking again, so a slow server automatically gets fewer requests.",
+  "definition": "Closed workload model where fixed virtual users issue each request only after the previous one completes.",
+  "phrases": [
+    "test tool sends fewer requests as soon as the server gets slow",
+    "simulate 100 users who each wait for the reply before clicking again",
+    "imitate a call center with a fixed number of staff using one system",
+    "i want ten test users who only click once their page has come back",
+    "plain jmeter thread group, each thread waits its turn before asking again",
+    "number of fake users never changes, each finishes one call and then starts the next",
+    "fixed users wait then ask again",
+    "three kids on one slide, nobody climbs up again before sliding down, test like that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Open and closed models, Grafana k6 documentation",
+      "url": "https://grafana.com/docs/k6/latest/using-k6/scenarios/concepts/open-vs-closed/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "On Coordinated Omission",
+      "url": "https://www.scylladb.com/2021/04/22/on-coordinated-omission/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Pacejka tire model",
+  "aka": ["Magic Formula", "Pacejka Magic Formula", "Pacejka"],
+  "meaning": "Simulators calculate how hard each wheel's rubber grips as it slips, using one famous curve fitted to measurements, with a handful of letters to adjust its shape.",
+  "definition": "Empirical tire model fitting force against slip and load with a few coefficients.",
+  "phrases": [
+    "equation for how much a tire grips when it slips",
+    "make the tires in my driving game behave realistically",
+    "B, C, D and E numbers in the tire file of a racing sim",
+    "i have test rig data for rubber and need one equation with few numbers to fit it",
+    "the dutch professor from delft whose wheel equation nearly every racing simulator uses",
+    "i change one letter in the file and the car suddenly drives like on ice",
+    "sine arctangent grip slip fitted curve",
+    "something like pajama or pachinko, an equation for how wheels hold the road"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Tire-Road Interaction (Magic Formula) - MathWorks",
+      "url": "https://www.mathworks.com/help/sdl/ref/tireroadinteractionmagicformula.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hans B. Pacejka",
+      "url": "https://en.wikipedia.org/wiki/Hans_B._Pacejka",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

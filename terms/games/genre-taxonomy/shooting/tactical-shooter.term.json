@@ -1,0 +1,50 @@
+{
+  "term": "Tactical shooter",
+  "aka": ["tac shooter"],
+  "meaning": "A gun game where one or two hits kill you and you stay out until the next round, so teams creep, listen, plan and cover corners instead of charging.",
+  "definition": "Shooter emphasizing realism, low time-to-kill, tactics and teamwork over constant firing.",
+  "phrases": [
+    "gun game where you die almost instantly and have to sit out",
+    "I want realistic team gunfights where planning beats fast reactions",
+    "what kind of game is Rainbow Six",
+    "charging in gets dull, i want quiet rounds where talking to my team matters",
+    "counter-strike, when i'm dead in ten seconds and watch my friends defuse the bomb",
+    "i hear footsteps, hold the corner, one shot and i'm out for the round",
+    "one life rounds squad careful fps",
+    "police team work: listen at the door, count to three, go in"
+  ],
+  "examples": [
+    {
+      "work": "Valorant",
+      "kind": "game",
+      "year": 2020,
+      "how": "Rounds without respawn, where sound, angles and abilities decide fights."
+    },
+    {
+      "work": "Tom Clancy's Rainbow Six Siege",
+      "kind": "game",
+      "year": 2015,
+      "how": "Attackers scout with drones before entering a fortified building."
+    },
+    {
+      "work": "Tom Clancy's Rainbow Six",
+      "kind": "game",
+      "year": 1998,
+      "how": "Players plan routes for their squads before storming a building."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tactical shooter",
+      "url": "https://en.wikipedia.org/wiki/Tactical_shooter",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Peeking into VALORANT's Netcode, Riot Games Technology",
+      "url": "https://technology.riotgames.com/news/peeking-valorants-netcode",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

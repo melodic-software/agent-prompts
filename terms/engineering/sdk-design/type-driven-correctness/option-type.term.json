@@ -1,0 +1,50 @@
+{
+  "term": "Option type",
+  "aka": ["Maybe type", "Optional type"],
+  "meaning": "Mark openly that a value may be missing, so the program makes you deal with the empty case before you can use what is inside.",
+  "definition": "Sum type holding either one value or nothing, making absence explicit.",
+  "phrases": [
+    "my app keeps crashing because something was null",
+    "force everyone to handle the case where nothing was found",
+    "what are Some and None in Rust",
+    "the search finds no customer and three lines later everything explodes",
+    "swift's question mark after a type, and the if let before i may use it",
+    "i can't just print the name, it says i must first look if there is one",
+    "value or nothing, must check first",
+    "a gift box that may be empty, so you have to peek before you play"
+  ],
+  "examples": [
+    {
+      "work": "Haskell",
+      "kind": "software",
+      "year": null,
+      "how": "Maybe has the cases Just and Nothing."
+    },
+    {
+      "work": "Rust",
+      "kind": "software",
+      "year": null,
+      "how": "Option has the cases Some and None, and replaces null."
+    },
+    {
+      "work": "Swift",
+      "kind": "software",
+      "year": null,
+      "how": "A question mark after a type marks a value that may be absent."
+    }
+  ],
+  "sources": [
+    {
+      "title": "std::option, Rust documentation",
+      "url": "https://doc.rust-lang.org/std/option/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Option type",
+      "url": "https://en.wikipedia.org/wiki/Option_type",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Prefill",
+  "aka": ["prefill phase", "prompt processing"],
+  "meaning": "The first stage of an AI's reply, when it reads your whole question at once before the first word of the answer appears.",
+  "definition": "First inference phase, processing all prompt tokens in parallel and filling the KV cache.",
+  "phrases": [
+    "long wait before the answer starts when I paste a long document",
+    "what does the AI do before it writes the first word",
+    "local AI shows it is working through my text before answering",
+    "the gpu is at full power for three seconds and not one word is on screen yet",
+    "lm studio counts up a percentage for my prompt before it writes",
+    "i paste ten pages, a bar runs from 0 to 100, then the writing starts",
+    "prompt reading phase before writing",
+    "the musician looks over the entire sheet once before playing, what is that for ai"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "LoRA developer guide (Hugging Face PEFT)",
+      "url": "https://huggingface.co/docs/peft/developer_guides/lora",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FlexQuant: A Flexible and Efficient Dynamic Precision Switching Framework for LLM Quantization",
+      "url": "https://arxiv.org/html/2506.12024v3",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mastering LLM Techniques: Inference Optimization (NVIDIA)",
+      "url": "https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Levenshtein distance",
+  "aka": [],
+  "meaning": "The smallest number of letters I must add, remove or replace to turn one word into another.",
+  "definition": "Edit distance counting single-character insertions, deletions and substitutions.",
+  "phrases": [
+    "measure how different two spellings are as a single number",
+    "how many letter changes lie between \"kitten\" and \"sitting\"",
+    "spell checker should suggest the word that needs the fewest changes",
+    "i want to sort suggestions by how few typos separate them from what was typed",
+    "php has a function named after a russian that counts letter changes",
+    "i fill a table with both words along the edges and read the answer in the corner",
+    "insert delete replace letters minimum count",
+    "how many letters do i rub out or write new until house says mouse"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Levenshtein distance",
+      "url": "https://xlinux.nist.gov/dads/HTML/Levenshtein.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Levenshtein distance",
+      "url": "https://en.wikipedia.org/wiki/Levenshtein_distance",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

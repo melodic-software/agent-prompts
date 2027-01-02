@@ -1,0 +1,37 @@
+{
+  "term": "Dead code",
+  "aka": [],
+  "meaning": "Part of a program that never runs, or whose result nobody uses, yet it still sits there and everybody has to read around it.",
+  "definition": "Code that is unreachable, or that executes but produces a result that is never used.",
+  "phrases": [
+    "find functions in my project that nothing calls anymore",
+    "is it safe to delete this if it can never run",
+    "editor grays out lines after the return statement",
+    "this repo has hundreds of methods that probably have no callers, how do i find them",
+    "what tree shaking in webpack throws out, or vulture finds in python",
+    "vs code shows this function pale and says it is never used",
+    "unused unreachable functions remove",
+    "a light switch in the hallway that isn't connected to anything"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Tiny Compiler: Back End",
+      "url": "https://cs.wellesley.edu/~cs301/s19/project/tiny/tiny-back.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "A formally verified compiler back-end",
+      "url": "https://arxiv.org/pdf/0902.2137v1",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Dead code",
+      "url": "https://en.wikipedia.org/wiki/Dead_code",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

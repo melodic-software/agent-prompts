@@ -1,0 +1,31 @@
+{
+  "term": "Definition of done",
+  "aka": ["DoD"],
+  "meaning": "A checklist the whole team shares that every piece of work must pass before anyone may call it finished.",
+  "definition": "Team's shared quality criteria that every work item must meet to count as complete.",
+  "phrases": [
+    "he says it is finished but nobody tested it",
+    "one shared checklist before any piece of work counts as finished",
+    "kitchen staff argue about when a station is really closed for the night",
+    "tickets get closed and come back a week later because tests were missing",
+    "the commitment in the scrum guide that belongs to the increment",
+    "poster by our board says reviewed, tested, documented, then move the card right",
+    "team checklist before closing tickets",
+    "mom says my room only counts as tidy when floor, bed and desk are okay"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Scrum Guide",
+      "url": "https://scrumguides.org/scrum-guide.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Definition of done",
+      "url": "https://agilealliance.org/glossary/definition-of-done/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

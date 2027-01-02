@@ -1,0 +1,37 @@
+{
+  "term": "Dedicated server",
+  "aka": ["dedicated game server", "DGS"],
+  "meaning": "A computer that only runs the online match, without anyone playing on it, so the game continues no matter which player leaves.",
+  "definition": "Headless server process or machine that hosts a multiplayer match without a local player or rendering.",
+  "phrases": [
+    "run a game world that stays online when I log off",
+    "no player should have an advantage from hosting the match",
+    "rent a machine so friends can join our survival world anytime",
+    "the world is only there when i'm online, my friends want to build while i'm at work",
+    "old pc in the cellar that does nothing but run our minecraft",
+    "black window with text runs all night, no game picture, and people join it",
+    "computer only hosting nobody playing",
+    "we rent a hall so the party isn't in anyone's living room, what's the hall for games"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Using the Replay System in Unreal Engine - Epic Games",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/using-the-replay-system-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game server",
+      "url": "https://en.wikipedia.org/wiki/Game_server",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How netcode works, and what makes 'good' netcode | PC Gamer",
+      "url": "https://www.pcgamer.com/netcode-explained/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

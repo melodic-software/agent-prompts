@@ -1,0 +1,31 @@
+{
+  "term": "Elevation scale",
+  "aka": ["elevation system", "Elevation levels"],
+  "meaning": "A short fixed list of how high things may float above the screen, each step with its own shadow: page lowest, then cards, then menus, then pop-up windows on top.",
+  "definition": "Ordered set of elevation levels, each with fixed shadow or surface styling and intended uses.",
+  "phrases": [
+    "every pop-up in our app has a different, randomly chosen shadow",
+    "I want five fixed shadow steps from flat page to top window",
+    "menus always have a bigger shadow than cards in Google's apps",
+    "developers keep inventing new drop shadows, i want to give them a handful of approved ones",
+    "material design numbers its shadows from zero to five, can i copy that list",
+    "i choose shadow-sm, shadow-md or shadow-lg and the box looks higher up",
+    "numbered shadow levels small to large",
+    "page on the ground floor, menus upstairs, alerts on the roof, who numbers these floors"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Elevation",
+      "url": "https://atlassian.design/foundations/elevation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Elevation, Fluent 2 Design System",
+      "url": "https://fluent2.microsoft.design/elevation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

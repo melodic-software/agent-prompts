@@ -1,0 +1,38 @@
+{
+  "term": "Import map",
+  "aka": [],
+  "meaning": "A small table inside a web page tells the browser which file address each short library name stands for, with no build step needed.",
+  "definition": "JSON mapping in a page that resolves module specifiers to URLs.",
+  "phrases": [
+    "browser says it cannot resolve the short name of my library",
+    "use library names directly in the browser without a bundler",
+    "change a library's version in one place for all page scripts",
+    "no npm, no webpack, just tell chrome which address lodash stands for",
+    "three.js examples have a script block on top that lists where three lives",
+    "there's a script tag with curly brackets, names left and web addresses right",
+    "json names to library urls html",
+    "phone book for the browser, short name in, long address out, for js libraries"
+  ],
+  "examples": [
+    {
+      "work": "Ruby on Rails",
+      "kind": "software",
+      "year": null,
+      "how": "Uses it by default to load JavaScript without a bundler."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HTML Standard: Import maps",
+      "url": "https://html.spec.whatwg.org/multipage/webappapis.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MDN: script type=\"importmap\"",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/script/type/importmap",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

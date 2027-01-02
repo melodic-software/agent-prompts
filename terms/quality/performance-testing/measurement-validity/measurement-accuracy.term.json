@@ -1,0 +1,38 @@
+{
+  "term": "Measurement accuracy",
+  "aka": ["accuracy"],
+  "meaning": "How close a reading comes to the real value, like darts that land near the bullseye rather than merely near each other.",
+  "definition": "Closeness of agreement between a measured quantity value and the true value of the measurand.",
+  "phrases": [
+    "how close is my reading to the real value",
+    "my stopwatch results agree with each other but are all wrong",
+    "scale shows the same weight every time, but is it the right one",
+    "can this cheap thermometer be trusted to show the true fever",
+    "phone gps puts me in the river next to the road, how far off is it",
+    "the tape says 200 and the door really is 200",
+    "how near to the truth reading",
+    "does my watch tell the right time or only always the same wrong one"
+  ],
+  "examples": [
+    {
+      "work": "ISO 5725",
+      "kind": "standard",
+      "year": 1994,
+      "how": "Defines how close results are to the truth and each other."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Measurement accuracy, International Vocabulary of Metrology",
+      "url": "https://jcgm.bipm.org/vim/en/2.13.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Accuracy and precision",
+      "url": "https://en.wikipedia.org/wiki/Accuracy_and_precision",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

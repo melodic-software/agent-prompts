@@ -1,0 +1,31 @@
+{
+  "term": "OpenEXR",
+  "aka": ["EXR"],
+  "meaning": "The picture file that film effects studios pass around: it keeps lights far brighter than white, very fine steps, and many extra layers such as depth in one file.",
+  "definition": "High-dynamic-range image file format with floating-point, multi-channel data, widely used in film production.",
+  "phrases": [
+    "which file keeps the sun brighter than white for later editing",
+    "save depth, shadows and color layers of a 3D render in one file",
+    "effects studio asks for frames that can be brightened without breaking",
+    "the bright window in my saved render stays flat white when i darken it",
+    "the file type industrial light and magic made for its own movies",
+    "render opened far too bright, but i slid the exposure down and everything was there",
+    "high range multi layer render file",
+    "i shoot raw photos, is there something like that for 3d pictures"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "OpenEXR",
+      "url": "https://openexr.com/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OpenEXR",
+      "url": "https://en.wikipedia.org/wiki/OpenEXR",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

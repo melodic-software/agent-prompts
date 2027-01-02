@@ -1,0 +1,44 @@
+{
+  "term": "Data lakehouse",
+  "aka": ["Lakehouse"],
+  "meaning": "Cheap storage for files of every kind that also behaves like a well-ordered database for reports, so that the data is not kept in two separate systems.",
+  "definition": "Data platform combining data lake storage in open formats with data warehouse features such as ACID transactions.",
+  "phrases": [
+    "we copy everything from cheap file storage into a pricey reporting database",
+    "one store for both machine learning files and business reports",
+    "want reliable tables directly on top of our cloud files",
+    "we pay twice because the same data sits in s3 and again in the warehouse",
+    "databricks pitch where the big file dump and the tidy reporting system become one thing",
+    "i run sql and safe updates straight on files in the cheap bucket",
+    "file storage and warehouse in one",
+    "what do you call a messy storage pond with a proper house built on top"
+  ],
+  "examples": [
+    {
+      "work": "Databricks",
+      "kind": "software",
+      "year": null,
+      "how": "The company builds its platform on this architecture."
+    },
+    {
+      "work": "Microsoft Fabric",
+      "kind": "software",
+      "year": null,
+      "how": "People create one to keep files and tables together."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lakehouse: A New Generation of Open Platforms",
+      "url": "https://www.cidrdb.org/cidr2021/papers/cidr2021_paper17.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data lakehouse",
+      "url": "https://en.wikipedia.org/wiki/Data_lakehouse",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

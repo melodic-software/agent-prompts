@@ -1,0 +1,31 @@
+{
+  "term": "Three-point estimation",
+  "aka": ["three-point estimate"],
+  "meaning": "Instead of one guess for how long something takes, you give a best case, a worst case and the most likely case.",
+  "definition": "Estimating from optimistic, most likely and pessimistic values to get expected value and uncertainty.",
+  "phrases": [
+    "give a best, worst and likely guess for each task",
+    "one number for how long it takes always turns out wrong",
+    "turn my optimistic and pessimistic guesses into a range",
+    "customer wants a single date but it could go really well or really badly",
+    "formula from the navy's submarine missile project that counts the middle guess four times",
+    "i write down how long if all goes well, if normal, if everything goes wrong",
+    "lucky, normal and unlucky duration guesses",
+    "moving house takes four hours, maybe six, ten if the sofa gets stuck"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Project management Glossary | Terms used by project professional",
+      "url": "https://www.apm.org.uk/resources/glossary/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Three-point estimation",
+      "url": "https://en.wikipedia.org/wiki/Three-point_estimation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

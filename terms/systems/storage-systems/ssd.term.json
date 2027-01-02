@@ -1,0 +1,43 @@
+{
+  "term": "SSD",
+  "aka": ["solid-state drive"],
+  "meaning": "The fast, silent kind of computer storage with nothing spinning inside, which makes a machine start and load things quickly.",
+  "definition": "Storage drive keeping data in solid-state memory, usually NAND flash, with no moving parts.",
+  "phrases": [
+    "What makes new laptops boot so much faster?",
+    "Silent storage with no spinning parts",
+    "I want my old computer to load programs quickly",
+    "The chip-based replacement for a mechanical drive",
+    "Game says it needs the fast kind of storage to stream the world",
+    "upgrade part that makes a slow PC snappy",
+    "Is it a hard drive made of memory sticks?",
+    "Which disk should the database server use for quick lookups?"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "SSD Definition - What is an SSD?",
+      "url": "https://techterms.com/definition/ssd",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Drive writes per day",
+      "url": "https://en.wikipedia.org/wiki/Drive_writes_per_day",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SSD Definition & Meaning | Dictionary.com",
+      "url": "https://www.dictionary.com/browse/ssd",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "What is Virtual Memory? | IBM",
+      "url": "https://www.ibm.com/think/topics/virtual-memory",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

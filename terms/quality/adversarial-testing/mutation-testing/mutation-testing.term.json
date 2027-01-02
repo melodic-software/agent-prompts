@@ -1,0 +1,31 @@
+{
+  "term": "Mutation testing",
+  "aka": ["mutation analysis"],
+  "meaning": "Put small mistakes into the code on purpose, such as swapping plus and minus, and see whether the existing checks notice them.",
+  "definition": "Measure of test suite strength by injecting small faults, called mutants, and checking which tests kill.",
+  "phrases": [
+    "how do I know whether my checks would catch a real mistake",
+    "everything is green, but would it still be if I broke the code",
+    "our checks run all the code yet mistakes keep slipping through",
+    "we have 95 percent coverage and no trust, how do i test the tests",
+    "pitest tells me twelve of its planted mistakes survived",
+    "a tool breaks my code a little and grumbles when the tests stay green",
+    "sabotage code see if tests notice",
+    "put pretend thieves in my code and see if the guards notice"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "PIT Mutation Testing",
+      "url": "https://pitest.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mutation testing",
+      "url": "https://en.wikipedia.org/wiki/Mutation_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

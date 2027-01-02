@@ -1,0 +1,44 @@
+{
+  "term": "Single dispatch",
+  "aka": [],
+  "meaning": "When several versions of an operation exist, the running program picks one by the actual kind of just one object, ignoring the kinds of the other inputs.",
+  "definition": "Dynamic dispatch on the run-time type of one argument, usually the receiver.",
+  "phrases": [
+    "my method is chosen by the first object only, not by the argument",
+    "pick a function version at run time from one argument's kind",
+    "collide(asteroid, ship) in Java ignores what the second object really is",
+    "the visitor pattern is so clumsy, why doesn't java look at the argument's real class too",
+    "python functools, register a version for int and one for list, only the first argument counts",
+    "a cat stored as animal runs the animal version, only the thing before the dot counts",
+    "method choice by receiver alone",
+    "the receptionist looks only at who walks in, not at whom they bring along, same in code"
+  ],
+  "examples": [
+    {
+      "work": "Java",
+      "kind": "software",
+      "year": null,
+      "how": "The actual class of the receiving object selects the overridden method."
+    },
+    {
+      "work": "Python",
+      "kind": "software",
+      "year": null,
+      "how": "The functools module chooses a function version by its first argument."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Glossary - Python documentation",
+      "url": "https://docs.python.org/3/glossary.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dynamic dispatch",
+      "url": "https://en.wikipedia.org/wiki/Dynamic_dispatch",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

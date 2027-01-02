@@ -1,0 +1,38 @@
+{
+  "term": "3DoF tracking",
+  "aka": ["3DoF", "three-degrees-of-freedom tracking"],
+  "meaning": "The headset notices when I turn, nod or tilt my head, but when I lean or step sideways the whole world just comes along with me.",
+  "definition": "Rotation-only tracking of pitch, yaw and roll, without positional tracking.",
+  "phrases": [
+    "headset follows my head turning but not when I lean forward",
+    "cheap headset where I can only look around, not walk around",
+    "phone in a cardboard viewer, world moves with me when I step",
+    "turning works, but when i get up from my chair the scene sticks to me",
+    "samsung gear vr let me look in all directions but never get closer",
+    "i bend toward the virtual table and it moves away by the same amount",
+    "goggles sense rotation only, no position",
+    "camera on a tripod swivels every way but stays on its spot, vr glasses like that"
+  ],
+  "examples": [
+    {
+      "work": "Oculus Go",
+      "kind": "device",
+      "year": null,
+      "how": "The headset follows head rotation but not steps or leaning."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Degrees of freedom",
+      "url": "https://developers.google.com/vr/discover/degrees-of-freedom",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Six degrees of freedom",
+      "url": "https://en.wikipedia.org/wiki/Six_degrees_of_freedom",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

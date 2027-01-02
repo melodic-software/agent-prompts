@@ -1,0 +1,50 @@
+{
+  "term": "Navier-Stokes equations",
+  "aka": [],
+  "meaning": "The famous math rules for how water, air and smoke move, with pressure, thickness and outside pushes all included.",
+  "definition": "Equations of viscous fluid motion, applying momentum conservation under pressure, viscosity and external forces.",
+  "phrases": [
+    "what math describes how water and smoke move",
+    "formulas I need to write a smoke simulator from scratch",
+    "million dollar unsolved math problem about flowing water, in the film Gifted",
+    "where do i start if i want to code my own wind tunnel, which laws",
+    "formula with upside down triangles at the top of every smoke tutorial",
+    "on the board there is push, stickiness and gravity, and out comes the flow",
+    "laws of moving water and air",
+    "newton's law for soup and wind, named after a frenchman and an irishman"
+  ],
+  "examples": [
+    {
+      "work": "Gifted",
+      "kind": "film",
+      "year": 2017,
+      "how": "A mathematician's work on these equations is central to the plot."
+    },
+    {
+      "work": "Millennium Prize Problems",
+      "kind": "event",
+      "year": 2000,
+      "how": "One of the seven prize problems asks about their solutions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Simulating Ocean Water (Tessendorf)",
+      "url": "https://people.computing.clemson.edu/~jtessen/reports/papers_files/coursenotes2004.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Navier–Stokes equations",
+      "url": "https://en.wikipedia.org/wiki/Navier%E2%80%93Stokes_equations",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems, Chapter 38: Fast Fluid Dynamics Simulation on the GPU",
+      "url": "https://developer.nvidia.com/gpugems/gpugems/part-vi-beyond-triangles/chapter-38-fast-fluid-dynamics-simulation-gpu",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "DC offset",
+  "aka": [],
+  "meaning": "The drawn wave of a recording sits a little above or below the middle line all the way through, even in silence, and cuts click at the edges.",
+  "definition": "Constant displacement of a signal's mean value away from zero.",
+  "phrases": [
+    "My recording's wave sits above the center line even when nobody speaks",
+    "How do I move a recorded wave back onto the zero line?",
+    "Cheap sound card makes every cut in my podcast start with a click",
+    "my silence isn't flat at zero, the line is parked a little higher the whole time",
+    "everything from my old laptop's mic jack floats above the middle in audacity",
+    "i zoom into a pause and the line runs just below the center",
+    "silent line not at zero",
+    "the wiggly line is sitting too high on its page, even when nobody makes a sound"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Live Audio Effect Reference (Ableton Reference Manual)",
+      "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DC offset",
+      "url": "https://en.wikipedia.org/wiki/DC_offset",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

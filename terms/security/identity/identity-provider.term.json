@@ -1,0 +1,49 @@
+{
+  "term": "Identity provider",
+  "aka": ["IdP"],
+  "meaning": "The service that holds your account and vouches for you when other apps let you in.",
+  "definition": "Service that authenticates users and asserts their identity to relying parties.",
+  "phrases": [
+    "Sign in with Google, what is Google here",
+    "Okta or Entra plays what role",
+    "app asks for our company's login system in settings",
+    "who confirms the user is who they say",
+    "one account that other websites trust",
+    "configure SAML, which side holds the users",
+    "outsource login to another service",
+    "the party that vouches for my users"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "User account linking",
+      "url": "https://auth0.com/docs/manage-users/user-accounts/user-account-linking",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "NIST SP 800-63B",
+      "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Workload Identity Federation, Google Cloud",
+      "url": "https://cloud.google.com/iam/docs/workload-identity-federation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OpenID Connect",
+      "url": "https://en.wikipedia.org/wiki/OpenID_Connect",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Credential Management? | IBM",
+      "url": "https://www.ibm.com/topics/credential-management",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

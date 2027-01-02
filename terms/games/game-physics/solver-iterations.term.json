@@ -1,0 +1,49 @@
+{
+  "term": "Solver iterations",
+  "aka": ["iteration count"],
+  "meaning": "How many times per update the physics goes back over joints and contacts to make them behave, trading speed for firmness.",
+  "definition": "Number of passes a physics solver makes over constraints in each step to refine the result.",
+  "phrases": [
+    "stacked boxes wobble and sink into each other",
+    "my chain of joints stretches like rubber",
+    "physics setting for how accurately collisions get resolved",
+    "ragdoll limbs pull apart when hit hard",
+    "tower of crates jitters and then falls over by itself",
+    "rope is too stretchy, which number do I raise",
+    "make joints stiffer without slowing the game too much",
+    "how many times it rechecks the touching objects each frame"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "PhysX: Rigid Body Dynamics",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.4.1/docs/RigidBodyDynamics.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Photon Quantum 2 | Physics Performance & Optimization",
+      "url": "https://doc.photonengine.com/quantum/v2/manual/physics/physics-performance",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Physics-Based Simulation",
+      "url": "https://phys-sim-book.github.io/print.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Position Based Dynamics",
+      "url": "https://matthias-research.github.io/pages/publications/posBasedDyn.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Position Based Fluids",
+      "url": "https://mmacklin.com/pbf_sig_preprint.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

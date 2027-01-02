@@ -1,0 +1,37 @@
+{
+  "term": "Multiple scattering",
+  "aka": [],
+  "meaning": "Light that bounces again and again inside a cloud, milk or snow before it comes out, which makes the thing look bright white although it is thick.",
+  "definition": "Light scattering many times within a medium before it leaves or is absorbed.",
+  "phrases": [
+    "my rendered clouds are too dark and look like dirty smoke",
+    "thick clouds should look bright and fluffy, not gray inside",
+    "light bouncing around many times inside milk before it comes out",
+    "my milk renders like gray water, the light should wander around in there",
+    "why alpine snow is brilliant white though each crystal is clear",
+    "i shine a torch into a glass of milk and all of it lights up",
+    "light bounces repeatedly inside cloud",
+    "light is a pinball in there and hits a hundred bumpers before it gets out"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Scattering from Hair - Physically Based Rendering, 4th edition",
+      "url": "https://pbr-book.org/4ed/Reflection_Models/Scattering_from_Hair",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Multiple scattering",
+      "url": "https://en.wikipedia.org/wiki/Multiple_scattering",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Precomputed Atmospheric Scattering, Eric Bruneton",
+      "url": "https://ebruneton.github.io/precomputed_atmospheric_scattering/atmosphere/functions.glsl.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

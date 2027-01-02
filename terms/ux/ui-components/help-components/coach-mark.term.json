@@ -1,0 +1,32 @@
+{
+  "term": "Coach mark",
+  "aka": ["teaching tip", "feature spotlight", "spotlight"],
+  "meaning": "The first time I open an app, a small bubble points at one control and explains it, often while the rest of the screen goes dark.",
+  "definition": "Contextual overlay that points at one interface element and explains it, usually once.",
+  "phrases": [
+    "bubble with an arrow shows me a new feature, then \"Got it\"",
+    "point new users to one control and explain what it does",
+    "game darkens everything except the one thing I have to tap",
+    "nobody notices our new export function, hold a little balloon next to it once",
+    "google docs showed me a small blue balloon beside something they had just added",
+    "a speech balloon sticks to one icon and the rest of the screen is dim",
+    "one-time hint pointing at icon",
+    "like my driving teacher pointing at the handbrake once and then never again"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Instructional Overlays and Coach Marks for Mobile Apps, Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/mobile-instructional-overlay/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Why your user interface is awkward: you're ignoring the UI Stack, Scott Hurff",
+      "url": "https://www.scotthurff.com/posts/why-your-user-interface-is-awkward-youre-ignoring-the-ui-stack/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

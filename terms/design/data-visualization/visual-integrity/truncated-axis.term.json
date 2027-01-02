@@ -1,0 +1,38 @@
+{
+  "term": "Truncated axis",
+  "aka": [],
+  "meaning": "A chart whose scale starts well above zero, so that a tiny difference between the bars looks enormous.",
+  "definition": "Chart axis that starts above zero, which can exaggerate differences.",
+  "phrases": [
+    "graph starts at 90 instead of 0 and makes a small change look huge",
+    "is this bar chart lying, the difference is only two percent",
+    "TV news graph with exaggerated bars",
+    "the competitor's bar looks half as tall as ours but they are only 1 percent behind",
+    "Fox News tax graph that made 35 and 39.6 percent look worlds apart",
+    "the numbers at the side begin with 34 and not with nothing",
+    "scale doesn't begin at zero",
+    "photographing only the tips of two mountains so one seems much higher, but with bars"
+  ],
+  "examples": [
+    {
+      "work": "How to Lie with Statistics",
+      "kind": "book",
+      "year": 1954,
+      "how": "Darrell Huff's chapter on the gee-whiz graph shows the trick."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Truncated graph",
+      "url": "https://en.wikipedia.org/wiki/Truncated_graph",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Product Dashboards: Track Metrics That Drive Decisions | The Real Startup Book",
+      "url": "https://kromatic.com/real-startup-book/4-evaluative-product-experiments/dashboards/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

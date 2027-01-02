@@ -1,0 +1,49 @@
+{
+  "term": "Contact normal",
+  "aka": ["collision normal"],
+  "meaning": "The direction pointing straight out from the surface where two things touch, used to decide which way they bounce or separate.",
+  "definition": "Unit direction perpendicular to the surfaces at a contact, along which bodies are pushed apart.",
+  "phrases": [
+    "Which way should the ball bounce off this wall?",
+    "Direction straight out of the surface where two things hit",
+    "Tell whether the player landed on top or bumped the side",
+    "Objects get pushed sideways when they should go up",
+    "The collision event gives an arrow, what is it?",
+    "Reflect velocity correctly after hitting a slope",
+    "Is the thing I touched a floor or a wall?",
+    "Spark effect should fly outward from the impact"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Unity Manual: Physics Material",
+      "url": "https://docs.unity3d.com/Manual/class-PhysicsMaterial.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MuJoCo documentation: Computation",
+      "url": "https://mujoco.readthedocs.io/en/stable/computation/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Box2D: Ghost Collisions",
+      "url": "https://box2d.org/posts/2020/06/ghost-collisions/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Photon Quantum 3 | Simple Brawler Tutorial Part 6",
+      "url": "https://doc.photonengine.com/quantum/v3/video-tutorials/simple-brawler/part-6",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Spring Physics | Gaffer On Games",
+      "url": "https://gafferongames.com/post/spring_physics/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

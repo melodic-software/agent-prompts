@@ -1,0 +1,31 @@
+{
+  "term": "Conformed dimension",
+  "aka": ["Shared dimension"],
+  "meaning": "Sales and support should describe customers, products and dates with exactly the same shared list, so that their reports can be put side by side.",
+  "definition": "Dimension with identical keys, attributes and meanings across multiple fact tables.",
+  "phrases": [
+    "every department has its own product list and reports never match",
+    "one shared customer list that all our reports use the same way",
+    "compare warehouse stock and shop sales by the same product names",
+    "support knows clients by email, the shop by number, we can't line anything up",
+    "lego bricks fit across all sets, our product list should fit across all reports",
+    "i pick a customer in the filter and all charts on the page understand it",
+    "same customer list for all departments",
+    "both choirs need the same songbook, or else page twelve is a different song"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Conformed Dimensions – Kimball Group",
+      "url": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/conformed-dimension/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dimension (data warehouse)",
+      "url": "https://en.wikipedia.org/wiki/Dimension_(data_warehouse)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

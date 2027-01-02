@@ -1,0 +1,31 @@
+{
+  "term": "Reentrancy",
+  "aka": [],
+  "meaning": "Code can be interrupted halfway and started again from the top, even by itself, and both runs still finish correctly because nothing half-done is left in a common place.",
+  "definition": "Property of code that can safely be entered again before an earlier invocation has finished.",
+  "phrases": [
+    "function breaks when it gets interrupted and called again before finishing",
+    "write a function that can safely be started again while still running",
+    "signal handler calls the same function the main program was in the middle of",
+    "can my timer interrupt use the same helper as the main loop without a mess",
+    "strtok breaks when i use it inside another strtok loop, which quality does it lack",
+    "i took out the static variable and now it may call itself in the middle",
+    "safe to interrupt and call again",
+    "interrupted cook starts the same recipe for another table, both dishes come out right"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary - Python documentation",
+      "url": "https://docs.python.org/3/glossary.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reentrancy (computing)",
+      "url": "https://en.wikipedia.org/wiki/Reentrancy_(computing)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

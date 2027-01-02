@@ -1,0 +1,37 @@
+{
+  "term": "Compression artifact",
+  "aka": ["Coding artifact"],
+  "meaning": "Visible flaws such as little squares, smeared detail or flickering specks around edges, which appear when a picture or video was squeezed into too little data.",
+  "definition": "Perceptible distortion introduced by lossy compression, especially at insufficient bitrate.",
+  "phrases": [
+    "little squares appear in the video when there is rain or confetti",
+    "remove the smeared, blocky look from my exported video",
+    "why do dark scenes on streaming services look blotchy",
+    "uploaded our wedding film and the dance floor looks like lego",
+    "game of thrones battle at night, dark sky full of ugly steps and patches",
+    "the grass turns into porridge when the camera moves",
+    "blocky pixels, smudges, halos around letters",
+    "why is the cartoon made of minecraft when they run fast"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Compression artifact",
+      "url": "https://en.wikipedia.org/wiki/Compression_artifact",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Web video codec guide - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Video_codecs",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CRF Guide",
+      "url": "https://slhck.info/video/2017/02/24/crf-guide.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

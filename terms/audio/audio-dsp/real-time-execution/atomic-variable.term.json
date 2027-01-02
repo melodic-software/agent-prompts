@@ -1,0 +1,31 @@
+{
+  "term": "Atomic variable",
+  "aka": ["atomic", "atomic object"],
+  "meaning": "I want a single number or flag in memory that many parts of a program can read and change at once, without guarding it and without half-written values.",
+  "definition": "Variable whose loads, stores and read-modify-writes are atomic operations, safe to share between threads without locks.",
+  "phrases": [
+    "counter that several threads can increase safely without a lock",
+    "pass a slider value to the audio thread without locking",
+    "stop flag that another thread reliably sees",
+    "do i really need a lock just to share one yes or no between threads",
+    "that special java integer you can bump from any thread without synchronized",
+    "i press stop and the other thread never notices that my bool changed",
+    "thread safe integer flag no lock",
+    "a scoreboard number that every referee can change at once without messing it up"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "std::memory_order (cppreference)",
+      "url": "https://en.cppreference.com/w/cpp/atomic/memory_order",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Java concurrency",
+      "url": "https://en.wikipedia.org/wiki/Java_concurrency",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

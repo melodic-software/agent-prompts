@@ -1,0 +1,43 @@
+{
+  "term": "Sprint planning",
+  "aka": [],
+  "meaning": "The meeting at the start of a work cycle where the team picks what to do and why.",
+  "definition": "Scrum event that sets a sprint goal and selects the work for the sprint.",
+  "phrases": [
+    "meeting to choose work for the next two weeks",
+    "what do we commit to this iteration",
+    "start of cycle session with the backlog",
+    "agile meeting where we pull tickets in",
+    "how much should the team take on next",
+    "decide the goal before the two weeks begin",
+    "Monday planning in scrum",
+    "kickoff for each short work period"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Scrum Guide",
+      "url": "https://scrumguides.org/scrum-guide.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Agile Ceremonies - Engineering Fundamentals Playbook",
+      "url": "https://microsoft.github.io/code-with-engineering-playbook/agile-development/ceremonies/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Backlog Management | The GitLab Handbook",
+      "url": "https://handbook.gitlab.com/handbook/customer-success/professional-services-engineering/professional-services-delivery-methodology/backlog-management/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sprint | Glossary | ProductPlan",
+      "url": "https://www.productplan.com/glossary/sprint/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

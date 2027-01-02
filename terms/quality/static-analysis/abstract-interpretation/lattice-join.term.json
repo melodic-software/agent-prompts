@@ -1,0 +1,31 @@
+{
+  "term": "Lattice join",
+  "aka": ["Join", "Least upper bound", "Supremum"],
+  "meaning": "Where two branches of code come together again, merging what was known on each side into the most exact single statement that still covers both.",
+  "definition": "Least upper bound of two lattice elements, used to merge facts where control-flow paths meet.",
+  "phrases": [
+    "one branch sets 1, the other 5, what do we know after",
+    "merge facts after an if so that both cases are covered",
+    "cup symbol between two facts in a compiler lecture",
+    "writing a small analyzer and don't know what to store once if and else are finished",
+    "typescript says string or number after my if else, how does it put both together",
+    "teacher draws two lines going up from two dots to one dot above them",
+    "merge both branches' facts, smallest cover",
+    "two witnesses disagree, so i write the tightest sentence that is true for either one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Data flow analysis: an informal introduction (Clang documentation)",
+      "url": "https://clang.llvm.org/docs/DataFlowAnalysisIntro.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Join and meet",
+      "url": "https://en.wikipedia.org/wiki/Join_and_meet",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Observability",
+  "aka": ["o11y"],
+  "meaning": "I want to understand what is going on inside a running system just from the data it sends out, even for problems that nobody foresaw.",
+  "definition": "Ability to understand a system's internal state from its telemetry, such as metrics, logs and traces.",
+  "phrases": [
+    "understand why our system misbehaves without adding new code each time",
+    "find causes of problems that we never thought to check for",
+    "all our dashboards are green but customers still complain about the app",
+    "every outage is a new puzzle and we never have the data to solve it",
+    "charity majors of honeycomb talks about it, asking production new questions without new code",
+    "something is weird inside and i can only look at what it spits out",
+    "logs metrics traces umbrella word",
+    "doctor can't open the patient, only reads blood, pulse and scans, same for software"
+  ],
+  "examples": [
+    {
+      "work": "Grafana",
+      "kind": "software",
+      "year": null,
+      "how": "Brings metrics, logs and traces together on one screen."
+    },
+    {
+      "work": "OpenTelemetry",
+      "kind": "software",
+      "year": null,
+      "how": "An open framework for producing and collecting the data it needs."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Observability (software)",
+      "url": "https://en.wikipedia.org/wiki/Observability_(software)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Observability is a Many-Splendored Definition, charity.wtf",
+      "url": "https://charity.wtf/2020/03/03/observability-is-a-many-splendored-thing/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

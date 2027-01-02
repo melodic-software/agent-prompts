@@ -1,0 +1,44 @@
+{
+  "term": "Hand tracking",
+  "aka": [],
+  "meaning": "The device's cameras see my bare fingers and palms and copy every movement, so I need no controller.",
+  "definition": "Camera- or sensor-based tracking of hand and finger joint poses for controller-free input.",
+  "phrases": [
+    "Headset shows my fingers moving although I hold nothing",
+    "Control an app with bare fingers through the camera",
+    "Virtual piano app that follows each of my fingers",
+    "controllers are lost, can the goggles just watch my palms",
+    "leap motion box on the desk that sees me wave above it",
+    "i wiggle in front of the lens and a ghost palm on the screen does the same",
+    "palms instead of controller, camera",
+    "puppeteer wants a digital puppet to obey him without strings or gloves"
+  ],
+  "examples": [
+    {
+      "work": "Meta Quest",
+      "kind": "device",
+      "year": null,
+      "how": "Headset cameras follow bare hands for menus and apps."
+    }
+  ],
+  "sources": [
+    {
+      "title": "WebXR Hand Input Module",
+      "url": "https://www.w3.org/TR/webxr-hand-input-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "developers.meta.com",
+      "url": "https://developers.meta.com/horizon/design/hands",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Gesture recognition",
+      "url": "https://en.wikipedia.org/wiki/Gesture_recognition",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

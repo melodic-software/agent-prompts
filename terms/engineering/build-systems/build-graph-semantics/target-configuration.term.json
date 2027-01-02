@@ -1,0 +1,31 @@
+{
+  "term": "Target configuration",
+  "aka": [],
+  "meaning": "The build keeps a set of settings, such as processor type and optimization, for the product you will ship, apart from those for helper tools it runs itself.",
+  "definition": "Build configuration for the requested targets and their ordinary dependencies.",
+  "phrases": [
+    "which settings apply to the app itself and not to build tools",
+    "build for a phone while the code generator runs on my PC",
+    "Bazel builds the same library twice with different settings",
+    "debug flags for my app also slow down the code generator, i want them kept apart",
+    "bazel wants cfg = exec for tools, and what do my normal outputs get",
+    "i choose arm64 and release, and that should only count for the finished app",
+    "settings for the final product's platform",
+    "oven settings for the cake, not for the machine that made the baking tin"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Bazel: Rules",
+      "url": "https://bazel.build/extending/rules",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Build Script Examples: Code generation - The Cargo Book",
+      "url": "https://doc.rust-lang.org/cargo/reference/build-script-examples.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

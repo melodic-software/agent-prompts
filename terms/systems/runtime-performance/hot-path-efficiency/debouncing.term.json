@@ -1,0 +1,38 @@
+{
+  "term": "Debouncing",
+  "aka": ["debounce"],
+  "meaning": "The app waits until you have stopped typing for a moment and then searches once, instead of sending a request for every single letter.",
+  "definition": "Consolidation of a burst of calls into one, typically after a quiet period.",
+  "phrases": [
+    "search sends a request for every letter I type",
+    "run the function only after the user stops typing",
+    "results appear a moment after my last key press",
+    "our api bill explodes because each key press asks the server",
+    "vs code can save my file one second after i stop typing",
+    "i pause for half a second and only then the suggestions come",
+    "wait until typing stops then search",
+    "lift door starts its wait over whenever another person steps in, same for my search box"
+  ],
+  "examples": [
+    {
+      "work": "Lodash",
+      "kind": "software",
+      "year": null,
+      "how": "Offers a ready-made debounce function for JavaScript."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Debounce, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Debounce",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Debouncing and Throttling Explained Through Examples, CSS-Tricks",
+      "url": "https://css-tricks.com/debouncing-throttling-explained-examples/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

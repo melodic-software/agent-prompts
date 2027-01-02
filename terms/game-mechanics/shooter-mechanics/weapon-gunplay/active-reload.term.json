@@ -1,0 +1,45 @@
+{
+  "term": "Active reload",
+  "aka": [],
+  "meaning": "While putting fresh bullets in the gun, a second button press at just the right moment finishes it sooner; pressing at the wrong moment makes it take longer.",
+  "definition": "Timed-input reload: a well-timed second press speeds it or boosts damage; a miss slows it.",
+  "phrases": [
+    "bar with a moving marker appears when I refill my gun",
+    "make refilling a gun a small timing challenge",
+    "Gears of War gun gets stuck when I press the button too early",
+    "refilling my gun is dull waiting, i want the player to do something during it",
+    "returnal has a little bar while the gun recovers, tap in the right zone and shoot sooner",
+    "a line slides along, i press, it goes ding and the gun is ready right away",
+    "well-timed tap refills gun quicker",
+    "like jumping into the skipping rope at the right moment, but for loading a gun"
+  ],
+  "examples": [
+    {
+      "work": "Enter the Gungeon",
+      "kind": "game",
+      "year": 2016,
+      "how": "An item adds a timing test to reloading."
+    },
+    {
+      "work": "Gears of War",
+      "kind": "game",
+      "year": 2006,
+      "how": "A bar with a marked zone appears during every reload."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gears of War (video game)",
+      "url": "https://en.wikipedia.org/wiki/Gears_of_War_(video_game)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Unsung Secret of Great Games—and How Some Games Get It So Wrong - Kotaku",
+      "url": "https://kotaku.com/the-unsung-secret-of-great-games-and-how-some-games-get-5808033",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Delta method",
+  "aka": [],
+  "meaning": "A math shortcut for how uncertain a calculated number is, such as clicks divided by views, from the uncertainty of its parts: treat the curve as a straight line.",
+  "definition": "Variance approximation for a function of estimators, based on its first-order Taylor expansion.",
+  "phrases": [
+    "How do I get error bars for clicks per view?",
+    "Both the top and bottom of my fraction vary; what is its variance?",
+    "I know the uncertainty of x; how uncertain is log x?",
+    "i know the spread of two totals, but need it for one over the other",
+    "physics homework: the radius has an error, so how wrong is the circle's area",
+    "i take the slope at that point and multiply it by the wobble",
+    "error of a formula, straight-line approximation",
+    "zoom in on a hill and it looks flat, can that tell how unsure i am"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Delta method",
+      "url": "https://en.wikipedia.org/wiki/Delta_method",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Improving the Sensitivity of Online Controlled Experiments by Utilizing Pre-Experiment Data",
+      "url": "https://www.exp-platform.com/Documents/2013-02-CUPED-ImprovingSensitivityOfControlledExperiments.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

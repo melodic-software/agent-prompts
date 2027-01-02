@@ -1,0 +1,49 @@
+{
+  "term": "Loose coupling",
+  "aka": ["decoupling"],
+  "meaning": "Building a program so that changing one piece rarely forces changes in the others.",
+  "definition": "Design quality of low coupling between modules, letting each change with little effect on others.",
+  "phrases": [
+    "changing one file breaks five other things",
+    "make parts of my program independent of each other",
+    "how do I stop modules knowing too much about each other",
+    "game systems are tangled together like spaghetti",
+    "swap out one piece without rewriting the rest",
+    "the audio code should not need the player code",
+    "untangle dependencies between classes",
+    "separate things so they talk without knowing each other"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "REL04-BP02 Implement loosely coupled dependencies - AWS Well-Architected Framework",
+      "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/rel04-bp02.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Architecture strategies for optimizing scaling and partitioning - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/performance-efficiency/scale-partition",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Scene organization — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/best_practices/scene_organization.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game Programming Patterns",
+      "url": "https://gameprogrammingpatterns.com/sample.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Evolvability (arc42 Quality Model)",
+      "url": "https://quality.arc42.org/qualities/evolvability",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

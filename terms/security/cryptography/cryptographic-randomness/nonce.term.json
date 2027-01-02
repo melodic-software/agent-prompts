@@ -1,0 +1,38 @@
+{
+  "term": "Nonce",
+  "aka": [],
+  "meaning": "A throwaway number added to a message or login so that no two are ever alike and an old recorded copy is refused.",
+  "definition": "Value used only once under a given key or context, random or counter, usually non-secret.",
+  "phrases": [
+    "a value you may use one time only in encryption",
+    "stop someone from recording my request and sending it again",
+    "what is the one-time random value in a login request for",
+    "a recorded login should be worthless when someone plays it back later",
+    "bitcoin miners keep changing one number until the hash fits, what is that number",
+    "wordpress link has a short odd code at the end and stops working after a day",
+    "fresh random number per request",
+    "raffle ticket torn after use, so nobody gets in twice with it"
+  ],
+  "examples": [
+    {
+      "work": "Bitcoin",
+      "kind": "software",
+      "year": null,
+      "how": "Miners change this field until the block hash is low enough."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nonce, NIST CSRC Glossary",
+      "url": "https://csrc.nist.gov/glossary/term/nonce",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cryptographic nonce",
+      "url": "https://en.wikipedia.org/wiki/Cryptographic_nonce",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

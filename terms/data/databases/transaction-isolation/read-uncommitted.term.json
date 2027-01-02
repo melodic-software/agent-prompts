@@ -1,0 +1,31 @@
+{
+  "term": "Read uncommitted",
+  "aka": [],
+  "meaning": "The loosest setting for simultaneous work: you may see other people's changes before they are confirmed, even ones that are then cancelled.",
+  "definition": "Weakest SQL isolation level, permitting dirty reads of uncommitted data.",
+  "phrases": [
+    "setting that lets a report see unfinished changes of others",
+    "read without waiting, even if the numbers might be undone later",
+    "people add NOLOCK to make SQL Server reports stop waiting",
+    "rough number on the live dashboard is enough, just never wait for anybody",
+    "weakest of the four isolation levels in the sql standard",
+    "my count includes rows that the other window hasn't committed yet",
+    "lowest isolation, no waiting, unsafe",
+    "peeking over someone's shoulder while they are still scribbling and crossing out"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Microsoft Learn: Transaction locking and row versioning guide",
+      "url": "https://learn.microsoft.com/en-us/sql/relational-databases/sql-server-transaction-locking-and-row-versioning-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PostgreSQL documentation: Transaction Isolation",
+      "url": "https://www.postgresql.org/docs/current/transaction-iso.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Status message",
+  "aka": ["status text"],
+  "meaning": "A short note such as \"5 results found\" or \"Saved\" appears without moving me there, and blind users should hear it too.",
+  "definition": "Content change reporting results, waiting, progress or errors without a change of context or focus.",
+  "phrases": [
+    "Tell blind users that the form was saved without moving them",
+    "The page says 18 results found, but my reading software stays silent",
+    "Small note like added to cart that doesn't take over the page",
+    "the upload finishes and only people who can see notice the little line about it",
+    "gmail shows message sent in the corner, what if you can't see it",
+    "a small line says loading and then done, and i can just go on typing",
+    "saved confirmation must be spoken",
+    "like the beep when the washing machine is done, but for a web form"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Understanding Status Messages",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Accessible notifications with ARIA live regions",
+      "url": "https://www.sarasoueidan.com/blog/accessible-notifications-with-aria-live-regions-part-1/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

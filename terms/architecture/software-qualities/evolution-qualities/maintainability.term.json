@@ -1,0 +1,44 @@
+{
+  "term": "Maintainability",
+  "aka": [],
+  "meaning": "Years after release, the team should still be able to understand, fix and improve the software without great effort or fear of breaking it.",
+  "definition": "Quality attribute: effectiveness and efficiency with which maintainers can analyze, correct, improve and adapt software.",
+  "phrases": [
+    "every small fix in our old system takes weeks",
+    "nobody dares to touch the old code anymore",
+    "want software that stays easy to fix and improve for years",
+    "the only guy who understood the program left and now repairs cost a fortune",
+    "banks calling retired cobol programmers because nobody else can repair the old code",
+    "i opened my own code from four years ago and couldn't follow it anymore",
+    "long-term care, readable code, low upkeep",
+    "an old tractor that any farmer can mend himself, i want code like that"
+  ],
+  "examples": [
+    {
+      "work": "SonarQube",
+      "kind": "software",
+      "year": null,
+      "how": "Rates the maintainability of code from issues it finds"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cognitive Complexity: a new way of measuring understandability (Sonar)",
+      "url": "https://www.sonarsource.com/docs/CognitiveComplexity.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fairly Measuring And Improving Developer Productivity In 2025 | Octopus",
+      "url": "https://octopus.com/devops/developer-experience/developer-productivity/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Vibe Coding",
+      "url": "https://martinfowler.com/bliki/VibeCoding.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

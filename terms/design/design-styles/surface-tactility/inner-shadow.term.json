@@ -1,0 +1,37 @@
+{
+  "term": "Inner shadow",
+  "aka": ["Inset shadow"],
+  "meaning": "Darkness falls inside a shape along its edges, so it looks like a cutout or a hollow pressed into the page.",
+  "definition": "Shadow cast inside a shape's edges, making it look recessed or cut out.",
+  "phrases": [
+    "make a text box look sunken into the page",
+    "shade inside the shape instead of outside it",
+    "pressed button looks pushed in, dark along the inside edge",
+    "my search field looks stuck on top, i want it to look dug in",
+    "figma effect next to the normal shade that falls inward instead",
+    "the borders of the box are darker on the inside, so it looks like a hole",
+    "css inset shade in box",
+    "like a cookie cutter hole in dough, the rim throws shade inward"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Figma Help: Apply shadow or blur effects",
+      "url": "https://help.figma.com/hc/en-us/articles/360041488473-Apply-shadow-or-blur-effects",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design Tokens Format Module",
+      "url": "https://www.designtokens.org/tr/drafts/format/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS Borders and Box Decorations Module Level 4",
+      "url": "https://drafts.csswg.org/css-borders-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

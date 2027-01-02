@@ -1,0 +1,31 @@
+{
+  "term": "Status update cadence",
+  "aka": ["update cadence"],
+  "meaning": "How regularly news is sent out during an outage, for example every thirty minutes, even if there is nothing new to say.",
+  "definition": "Agreed interval between incident status updates, each announcing the next.",
+  "phrases": [
+    "how often should we tell customers what is happening during an outage",
+    "bosses keep interrupting the repair to ask for news",
+    "airline promises the next news about the delay in thirty minutes",
+    "nothing new to report, do we still write to customers every hour",
+    "radio news on the hour, we need that rhythm while our site is down",
+    "timer beeps, half an hour is over, i write the next message",
+    "how often outage news, fixed rhythm",
+    "the nurse came out to us every twenty minutes, even without news, that helped"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Develop an Incident Management Practice to Recover from Disruptions - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/design-guides/incident-management",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Incident communication, Atlassian",
+      "url": "https://www.atlassian.com/incident-management/incident-communication",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

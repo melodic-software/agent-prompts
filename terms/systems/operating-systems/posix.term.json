@@ -1,0 +1,43 @@
+{
+  "term": "POSIX",
+  "aka": [],
+  "meaning": "The shared rulebook that lets programs and shell scripts behave alike on Linux, macOS and other Unix-style systems.",
+  "definition": "IEEE family of standards defining a portable Unix-like operating system interface, shell and utilities.",
+  "phrases": [
+    "standard that makes scripts work on both Linux and Mac",
+    "what does portable shell actually conform to",
+    "Unix compatibility standard with an X at the end",
+    "script runs with bash but fails with sh",
+    "common interface across Unix like systems",
+    "what rules should command options follow on Unix",
+    "file operations behave the same on these systems, why",
+    "official specification of how Unix should act"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "select(2), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man2/select.2.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "POSIX Utility Conventions",
+      "url": "https://pubs.opengroup.org/onlinepubs/9699919799/basedefs/V1_chap12.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Other Functions and Variables — Ren'Py Documentation",
+      "url": "https://www.renpy.org/doc/html/other.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Symbolic link",
+      "url": "https://en.wikipedia.org/wiki/Symbolic_link",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

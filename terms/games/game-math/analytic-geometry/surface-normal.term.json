@@ -1,0 +1,44 @@
+{
+  "term": "Surface normal",
+  "aka": ["Normal vector", "Normal"],
+  "meaning": "An imaginary arrow that sticks straight out from a face or ground at a point and tells which way it faces, for example for lighting or bouncing.",
+  "definition": "Vector, usually of unit length, perpendicular to a surface at a point.",
+  "phrases": [
+    "which way is this bit of wall or ground facing",
+    "parts of my model are lit from the wrong side or look inside out",
+    "arrows sticking out of every face in a 3D modeling program",
+    "my character should lean with the hillside, how do i get the slope underfoot",
+    "portal throws me straight out of whichever wall it sits on, what is that direction",
+    "ball hits a slanted board, which way is straight away from the board",
+    "direction perpendicular to a surface",
+    "toothpick stuck straight into a potato, the way it points"
+  ],
+  "examples": [
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "It can draw these directions as short lines on a mesh."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Image forgery detection: a survey, Hany Farid",
+      "url": "https://farid.berkeley.edu/downloads/publications/spm09.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Light Sampling - Physically Based Rendering, 4th edition",
+      "url": "https://www.pbr-book.org/4ed/Light_Sources/Light_Sampling",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Surface normal",
+      "url": "https://en.wikipedia.org/wiki/Surface_normal",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

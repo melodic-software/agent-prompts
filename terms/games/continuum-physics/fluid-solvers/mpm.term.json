@@ -1,0 +1,44 @@
+{
+  "term": "MPM",
+  "aka": ["material point method"],
+  "meaning": "Simulate snow, mud or wet sand that packs, crumbles and flows, with tiny bits that carry the stuff and a helper grid that moves them.",
+  "definition": "Hybrid method for continua, with particles carrying material state and a background grid solving motion.",
+  "phrases": [
+    "how did they make the realistic snow in Frozen",
+    "simulate mud that both holds its shape and flows",
+    "snowball should pack, crack and crumble in my simulation",
+    "slush, mud and wet sand in one solver, meshes tangle and dots fall apart",
+    "famous 88 line taichi program with falling jelly and snow blocks",
+    "i throw a snowball at a wall on screen, part sticks, part crumbles",
+    "snow mud dots with helper raster",
+    "ski patrol: the slope cracks like a slab, then runs like water, can a computer do both"
+  ],
+  "examples": [
+    {
+      "work": "Frozen",
+      "kind": "film",
+      "year": 2013,
+      "how": "Snow that packs, breaks and clumps was simulated for key shots."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Overview",
+      "url": "https://www.sidefx.com/docs/houdini/mpm/overview.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Physics-Based Simulation",
+      "url": "https://phys-sim-book.github.io/print.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Material point method",
+      "url": "https://en.wikipedia.org/wiki/Material_point_method",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

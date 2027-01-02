@@ -1,0 +1,41 @@
+{
+  "term": "Linting",
+  "aka": ["Lint checking"],
+  "meaning": "Routinely letting a program go through your code for sloppy patterns and style slips, without running the code, before anyone else looks at it.",
+  "definition": "Static checking of source code with a linter, typically in the editor, before commit and in CI.",
+  "phrases": [
+    "reviewers waste time on unused variables and naming, can this be automatic",
+    "want every commit scanned for small mistakes and house rules",
+    "the step before the tests in a build that complains about style",
+    "our pull requests are full of comments on semicolons, can a robot do that step first",
+    "create react app prints style complaints in the terminal each time i save",
+    "i push my work and a check goes red because of spacing and leftover variables",
+    "automatic tidy check before code review",
+    "picking the fluff off the sweater before you go out, but with code",
+    "lint",
+    "linter",
+    "linting"
+  ],
+  "examples": [
+    {
+      "work": "ESLint",
+      "kind": "software",
+      "year": null,
+      "how": "Teams run it on JavaScript projects in editors and builds."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lint (software)",
+      "url": "https://en.wikipedia.org/wiki/Lint_(software)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pre-commit: Don’t git hooked! | Thoughtworks China",
+      "url": "https://www.thoughtworks.com/en-cn/insights/blog/pre-commit-don-t-git-hooked",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

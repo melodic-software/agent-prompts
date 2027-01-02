@@ -1,0 +1,31 @@
+{
+  "term": "Monotonic transformation",
+  "aka": ["Monotonic transform", "Monotone transformation"],
+  "meaning": "Squeeze or stretch the numbers in a column, for example so a few giant incomes no longer dwarf the rest, while everybody keeps the same place in line.",
+  "definition": "Order-preserving mapping applied to values, changing their spacing but not their ranking.",
+  "phrases": [
+    "a few huge values squash all the others in my chart",
+    "reshape lopsided numbers without changing who is bigger than whom",
+    "incomes from hundreds to millions in one column",
+    "most of my numbers are tiny and a handful gigantic, shrink them without mixing up the order",
+    "richter scale turns monstrous quakes into small numbers like 5 or 8, do that to my column",
+    "i took the square root of everything and the biggest is still the biggest",
+    "change values but keep order",
+    "tallest kid stays tallest even when measured with a rubber ruler, what is that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Preprocessing data, scikit-learn",
+      "url": "https://scikit-learn.org/stable/modules/preprocessing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Monotonic transformation",
+      "url": "https://en.wikipedia.org/wiki/Monotonic_transformation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

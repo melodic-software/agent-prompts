@@ -1,0 +1,32 @@
+{
+  "term": "Server browser",
+  "aka": ["Server list"],
+  "meaning": "You choose where to play from a long table of running games, showing the map, the number of players and the connection speed.",
+  "definition": "Screen listing running game servers, with map, players and ping, for manual selection.",
+  "phrases": [
+    "choose which running game to join from a table",
+    "I don't want automatic matching, I want to pick where I play",
+    "Counter-Strike screen with maps, player counts and ping to choose from",
+    "it keeps throwing me on maps i hate, let me look at what's open and decide",
+    "battlefield 4 page with filters for free slots and ping",
+    "i sort a big table by ping and double click the one with 24/32",
+    "list of open games ping slots",
+    "airport departure board, except every line is a game i can hop into"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Server browser",
+      "url": "https://en.wikipedia.org/wiki/Server_browser",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Challenges of Cooperative Game Design",
+      "url": "https://www.gamedeveloper.com/business/the-challenges-of-cooperative-game-design",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

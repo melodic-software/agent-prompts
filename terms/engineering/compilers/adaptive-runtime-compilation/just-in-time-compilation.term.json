@@ -1,0 +1,44 @@
+{
+  "term": "Just-in-time compilation",
+  "aka": ["JIT", "JIT compilation"],
+  "meaning": "A program is turned into processor commands while it is already running, piece by piece when needed, so it starts a bit slowly and then speeds up.",
+  "definition": "Compilation of code to machine code at run time, during program execution.",
+  "phrases": [
+    "my program is slow for the first seconds and then gets much faster",
+    "make a scripting language run almost as fast as native code",
+    "game console emulator stutters the first time something new happens",
+    "my python number crunching is too slow, can it become machine code on the fly",
+    "pypy runs my script much quicker after a short warm-up",
+    "the first call is slow, from then on it's instant",
+    "compile during execution, not before",
+    "sushi that is made while you sit there and not in the morning, for software"
+  ],
+  "examples": [
+    {
+      "work": "LuaJIT",
+      "kind": "software",
+      "year": null,
+      "how": "Compiles frequently run Lua code paths during execution."
+    },
+    {
+      "work": "V8",
+      "kind": "software",
+      "year": null,
+      "how": "Turns JavaScript into machine code while a web page runs."
+    }
+  ],
+  "sources": [
+    {
+      "title": "What is eBPF?",
+      "url": "https://ebpf.io/what-is-ebpf/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Just-in-time compilation",
+      "url": "https://en.wikipedia.org/wiki/Just-in-time_compilation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

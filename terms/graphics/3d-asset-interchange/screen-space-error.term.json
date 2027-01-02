@@ -1,0 +1,31 @@
+{
+  "term": "Screen-space error",
+  "aka": ["SSE"],
+  "meaning": "How many pixels off a simpler version of something looks from where you stand, used to decide when to swap.",
+  "definition": "Geometric deviation of a simplified model from the original, measured in projected screen pixels.",
+  "phrases": [
+    "decide when to switch to a simpler model by pixels",
+    "3D Tiles setting that controls map detail as I zoom",
+    "how visible is the difference of the low detail version",
+    "Cesium terrain loads too coarse, what number to change",
+    "detail selection based on how many pixels are wrong",
+    "farther objects can be rougher, how to measure that",
+    "maximum allowed pixel deviation for streamed models",
+    "level switching rule that accounts for camera distance and resolution"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "3D Tiles Specification, Open Geospatial Consortium",
+      "url": "https://docs.ogc.org/cs/22-025r4/22-025r4.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Improved Persistent Grid Mapping",
+      "url": "https://www.cg.tuwien.ac.at/research/publications/2020/houska-2020-IPGM/houska-2020-IPGM-thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    }
+  ]
+}

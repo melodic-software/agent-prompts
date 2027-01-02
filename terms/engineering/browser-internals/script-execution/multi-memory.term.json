@@ -1,0 +1,31 @@
+{
+  "term": "Multi-memory",
+  "aka": ["Multiple memories"],
+  "meaning": "One compiled program in the browser can use several separate blocks of bytes at once, for example one for its own data and one for exchanging data.",
+  "definition": "WebAssembly feature letting one module declare and access several linear memories.",
+  "phrases": [
+    "can one WebAssembly module have two separate blocks of bytes",
+    "keep a compiled program's private data apart from its exchange buffer",
+    "merging two compiled web modules that each bring their own data block",
+    "my plugin's bytes should sit apart from the host's, in one wasm file",
+    "game boy has video ram and work ram, two such blocks in one web module",
+    "i declare a second memory in my wat file and the tool refuses",
+    "wasm module several byte blocks",
+    "can a wasm program have two fridges, one private and one for deliveries"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Multi Memory Proposal for WebAssembly",
+      "url": "https://github.com/WebAssembly/multi-memory",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wasm 3.0 Completed",
+      "url": "https://webassembly.org/news/2025-09-17-wasm-3.0/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

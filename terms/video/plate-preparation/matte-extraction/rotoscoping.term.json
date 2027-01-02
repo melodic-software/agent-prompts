@@ -1,0 +1,50 @@
+{
+  "term": "Rotoscoping",
+  "aka": ["roto"],
+  "meaning": "Cut a moving person out of ordinary footage without any colored backdrop, by tracing their outline by hand picture after picture.",
+  "definition": "Frame-by-frame tracing of shapes in live-action footage to create mattes.",
+  "phrases": [
+    "cut out an actor when there was no colored backdrop",
+    "trace around a moving person through the whole clip",
+    "put titles behind a runner filmed on a normal street",
+    "only my dancer should stay in color while the subway around her goes gray",
+    "take on me video by a-ha where someone drew over film of real people",
+    "i set points around his arm, go one image forward, move the points, repeat",
+    "manual contour tracing, no studio wall",
+    "like tracing paper over a film, sheet after sheet"
+  ],
+  "examples": [
+    {
+      "work": "Star Wars",
+      "kind": "film",
+      "year": 1977,
+      "how": "The glow of the lightsabers was traced over the props by hand."
+    }
+  ],
+  "sources": [
+    {
+      "title": "What is Rotoscoping: Complete Guide | Boris FX",
+      "url": "https://borisfx.com/blog/what-is-rotoscoping-complete-guide/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rotoscoping",
+      "url": "https://en.wikipedia.org/wiki/Rotoscoping",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is Rotoscoping? | From Max Fleischer to A Scanner Darkly | FilmDaft",
+      "url": "https://filmdaft.com/what-is-rotoscope-animation-definition-history-modern-use/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Rotoscope Animation? The Process Explained",
+      "url": "https://www.studiobinder.com/blog/what-is-rotoscope-animation-definition/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

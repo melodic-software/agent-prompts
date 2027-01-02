@@ -1,0 +1,31 @@
+{
+  "term": "Time travel",
+  "aka": ["Time travel query"],
+  "meaning": "Ask a question of a dataset as it stood last Tuesday, before someone changed or deleted rows, without restoring a backup.",
+  "definition": "Querying or restoring a table as of an earlier timestamp or version within a retention period.",
+  "phrases": [
+    "see what the data looked like last Tuesday",
+    "someone deleted rows by mistake, can I still query the old state",
+    "rerun a report with exactly the data we had last month",
+    "i ran an update without a where, can i look at the rows from an hour ago",
+    "snowflake lets you select from a table at an earlier timestamp",
+    "i add a date to my query and get the table as it was back then",
+    "select rows as of earlier timestamp",
+    "the delorean from back to the future, but for visiting last week's customer table"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Snowflake: Understanding & using Time Travel",
+      "url": "https://docs.snowflake.com/en/user-guide/data-time-travel",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "BigQuery: Data retention with time travel and fail-safe",
+      "url": "https://cloud.google.com/bigquery/docs/time-travel",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

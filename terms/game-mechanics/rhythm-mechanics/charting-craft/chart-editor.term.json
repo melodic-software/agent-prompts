@@ -1,0 +1,50 @@
+{
+  "term": "Chart editor",
+  "aka": ["beatmap editor", "step editor"],
+  "meaning": "A tool where I load a song and place the notes that players will have to hit, then test and share the result.",
+  "definition": "Tool for placing notes on a song’s timeline to author and test charts.",
+  "phrases": [
+    "program to place the notes for my own song",
+    "I want to make my own level for a music game",
+    "where do people build custom songs for Clone Hero",
+    "want to put down the arrows for my band's song, what do i use for that",
+    "moonscraper, where i click colored gems onto a road for clone hero",
+    "song as a wave on one side, empty lanes on the other, i click things in",
+    "software to put notes on songs",
+    "paper strip where i punch holes for a music box, but on the computer for games"
+  ],
+  "examples": [
+    {
+      "work": "Beat Saber",
+      "kind": "game",
+      "year": 2018,
+      "how": "The PC version includes an editor for the player's own levels."
+    },
+    {
+      "work": "osu!",
+      "kind": "game",
+      "year": 2007,
+      "how": "Players build and share maps with the built-in editor."
+    },
+    {
+      "work": "StepMania",
+      "kind": "software",
+      "year": null,
+      "how": "An edit mode lets users write their own step charts."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Beatmap editor - osu! wiki",
+      "url": "https://osu.ppy.sh/wiki/en/Client/Beatmap_editor",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "StepMania",
+      "url": "https://en.wikipedia.org/wiki/StepMania",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

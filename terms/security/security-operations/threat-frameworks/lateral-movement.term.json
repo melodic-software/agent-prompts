@@ -1,0 +1,31 @@
+{
+  "term": "Lateral movement",
+  "aka": [],
+  "meaning": "An intruder who is already inside one computer hops from there to other machines on the same company network, looking for more valuable ones.",
+  "definition": "ATT&CK tactic of pivoting from a compromised system to others in the environment, often with stolen credentials.",
+  "phrases": [
+    "hacker started on one laptop and ended up on the main server",
+    "stop an attacker from spreading from computer to computer inside our network",
+    "one infected office PC and within hours the whole company was taken over",
+    "print server got hacked and now the payroll machine too, how did he get across",
+    "like the creature in alien crawling through the vents from room to room, but in our network",
+    "he had one stolen login and just remoted from one desk to the next",
+    "hacker hopping between internal computers",
+    "burglar who goes from flat to flat once he's past the front door of the building"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Lateral Movement, Tactic TA0008 (MITRE ATT&CK)",
+      "url": "https://attack.mitre.org/tactics/TA0008/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Lateral movement (cybersecurity)",
+      "url": "https://en.wikipedia.org/wiki/Lateral_movement_(cybersecurity)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Hub-and-spoke level design",
+  "aka": ["Hub-and-spoke structure", "hub-and-spoke layout", "hub and spoke"],
+  "meaning": "Several separate areas each branch off from one middle place, and after finishing one you come back to the middle to choose the next.",
+  "definition": "Level layout whose branching areas radiate from a central hub and lead back to it.",
+  "phrases": [
+    "every area starts from one middle room and leads back there",
+    "let players choose the order so they never get stuck",
+    "game where you finish a branch, return to the center, pick another",
+    "arrange five areas so that nobody has to cross one to reach another",
+    "disneyland, all the lands start at the castle and you walk back to it",
+    "i finish the left arm, come back to the middle, take the right arm",
+    "center with arms, always back",
+    "like a starfish, the game areas are its arms and you always pass the belly"
+  ],
+  "examples": [
+    {
+      "work": "Demon's Souls",
+      "kind": "game",
+      "year": 2009,
+      "how": "Separate worlds are entered from one central place."
+    },
+    {
+      "work": "Super Mario 64",
+      "kind": "game",
+      "year": 1996,
+      "how": "Courses are entered from a castle in the player's own order."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Methodyca: A Study of the Development Process of a Game about Research Methods",
+      "url": "https://dlg.tlu.ee/methodyca/docs/MethodycaDev.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Typology - The Level Design Book",
+      "url": "https://book.leveldesignbook.com/process/layout/typology",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

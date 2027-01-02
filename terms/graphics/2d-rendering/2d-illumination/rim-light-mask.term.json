@@ -1,0 +1,25 @@
+{
+  "term": "Rim light mask",
+  "aka": ["rim mask"],
+  "meaning": "A black-and-white picture that tells a game where the bright glow along a character's edge may appear, and where it must stay off.",
+  "definition": "Grayscale mask texture controlling where and how strongly rim lighting appears on a model or sprite.",
+  "phrases": [
+    "edge glow shows up in places where I do not want it",
+    "paint which parts of my character get the bright outline light",
+    "hair should catch light from behind but the inside of the mouth should not",
+    "the armpits and the inside of the hood light up too, how do i stop that",
+    "like masking tape when painting a window frame, but for the bright edge on my hero",
+    "i paint it black there, and the shine along the edge is gone in that spot",
+    "black white picture controls edge glow",
+    "i cut stencils, can one tell my game figure where to get its bright edge"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Rim Light Settings | Unity Toon Shader | 0.12.0-preview",
+      "url": "https://docs.unity3d.com/Packages/com.unity.toonshader@0.12/manual/Rimlight.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

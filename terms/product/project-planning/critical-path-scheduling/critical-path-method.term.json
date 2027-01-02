@@ -1,0 +1,38 @@
+{
+  "term": "Critical path method",
+  "aka": ["CPM", "critical path analysis"],
+  "meaning": "A calculation over all jobs, their lengths and their order that gives the earliest finish and shows which jobs can wait and which cannot.",
+  "definition": "Scheduling algorithm that derives the critical path and total float from activity durations and dependencies.",
+  "phrases": [
+    "calculate the earliest finish date from task lengths and their order",
+    "work out which tasks have slack and which have none",
+    "plan a factory shutdown with hundreds of jobs that depend on each other",
+    "i have a hundred tasks with arrows and need to compute which may start late",
+    "technique dupont came up with in the 1950s for its chemical plants",
+    "boxes with early start and late start, we calculate forwards and then backwards",
+    "forward pass backward pass network calculation",
+    "what sums do house builders do to know the very first day they could be ready"
+  ],
+  "examples": [
+    {
+      "work": "PMBOK Guide",
+      "kind": "standard",
+      "year": 1996,
+      "how": "Lists it among the techniques for developing a schedule."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Project management Glossary | Terms used by project professional",
+      "url": "https://www.apm.org.uk/resources/glossary/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Critical path method",
+      "url": "https://en.wikipedia.org/wiki/Critical_path_method",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

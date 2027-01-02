@@ -1,0 +1,31 @@
+{
+  "term": "Delimited continuation",
+  "aka": ["Composable continuation", "Partial continuation"],
+  "meaning": "Code can grab the remaining work only up to a marked boundary, keep it as a reusable piece, and run it later, several times or never.",
+  "definition": "Continuation captured only up to an enclosing prompt, reified as a composable function.",
+  "phrases": [
+    "capture the rest of the computation, but only up to a marker",
+    "save part of what is left to do and call it twice",
+    "what do shift and reset do in Scheme",
+    "call/cc grabs the whole rest of my program, i only want the rest of this block",
+    "racket prompts, where only the stack up to the mark is cut off and kept",
+    "i set a fence, cut out what is still to do up to there and get a function",
+    "reusable slice of remaining work",
+    "copy only the unread pages of this chapter, not of the book, and read them twice"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Continuations - The Racket Reference",
+      "url": "https://docs.racket-lang.org/reference/cont.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Delimited continuation",
+      "url": "https://en.wikipedia.org/wiki/Delimited_continuation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

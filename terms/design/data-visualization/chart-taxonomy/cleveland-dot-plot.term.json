@@ -1,0 +1,31 @@
+{
+  "term": "Cleveland dot plot",
+  "aka": ["dot plot", "dot chart"],
+  "meaning": "A list of names with one round mark on each row; how far right the mark sits shows that name's number, without any bars.",
+  "definition": "Dot chart with one row per category, placing each value on a common scale.",
+  "phrases": [
+    "graph with names down the side and a single dot on each line",
+    "compare 30 countries without thick bars and without starting at zero",
+    "plot with two dots per row for men and women, from a report",
+    "forty bars look like a fence, i want something lighter to compare all the towns",
+    "r's dotchart command, which makes those airy rows with one spot each",
+    "towns are listed on the left, and i follow the row across to one round spot",
+    "one marker per row, no bars",
+    "like an abacus with one bead per wire, pushed further right for more"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Dot plot (statistics)",
+      "url": "https://en.wikipedia.org/wiki/Dot_plot_(statistics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dot Chart | Data Viz Project",
+      "url": "https://datavizproject.com/data-type/dot-chart/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

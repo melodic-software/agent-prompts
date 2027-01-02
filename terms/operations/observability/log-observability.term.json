@@ -1,0 +1,37 @@
+{
+  "term": "Log (observability)",
+  "aka": [],
+  "meaning": "The running list of messages a program writes about what it did and what went wrong, with times.",
+  "definition": "Timestamped record of discrete events that software emits for diagnosis and audit.",
+  "phrases": [
+    "where does my program write what happened",
+    "text file full of timestamps and errors",
+    "server crashed, where can I see why",
+    "print messages saved for later",
+    "support asks me to send the app's history file",
+    "console output from last night's job",
+    "record of events a service keeps",
+    "scrolling lines of info and error in a terminal"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "About GKE logs | Google Kubernetes Engine (GKE) | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/kubernetes-engine/docs/concepts/about-logs",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Architecture strategies for monitoring and threat detection - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/security/monitor-threats",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tracing (software)",
+      "url": "https://en.wikipedia.org/wiki/Tracing_(software)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

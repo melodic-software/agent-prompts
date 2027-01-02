@@ -1,0 +1,31 @@
+{
+  "term": "Phantom read",
+  "aka": ["phantom"],
+  "meaning": "Within one piece of work, you search twice with the same condition, and the second time extra rows appear because somebody else added them in between.",
+  "definition": "Anomaly in which a repeated predicate query returns a different row set after another transaction commits.",
+  "phrases": [
+    "ran the same search twice in one transaction and new rows showed up",
+    "stop new matching rows from appearing halfway through my report",
+    "counted free rooms, then found another booking had slipped in",
+    "report header says 41 bookings, list below has 42, same transaction",
+    "the ghostly third one in the sql standard, after dirty and non repeatable",
+    "count gave me 5, i waited, count gave me 6, never left my transaction",
+    "same condition twice, extra rows",
+    "teacher counts the kids on the bus twice, and one more has climbed in meanwhile"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "PostgreSQL documentation: Transaction Isolation",
+      "url": "https://www.postgresql.org/docs/current/transaction-iso.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Isolation (database systems)",
+      "url": "https://en.wikipedia.org/wiki/Isolation_(database_systems)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

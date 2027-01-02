@@ -1,0 +1,31 @@
+{
+  "term": "HSM",
+  "aka": ["Hardware security module"],
+  "meaning": "A special tamper-proof box that creates and uses secret keys inside itself and never lets them out, not even for its administrators.",
+  "definition": "Tamper-resistant hardware device that generates, stores and uses cryptographic keys without exposing them.",
+  "phrases": [
+    "device that signs things but never gives out the key",
+    "keep our company's most important key where nobody can copy it",
+    "bank computer part that erases its keys when somebody opens it",
+    "our signing key lies on a normal server and any admin could copy it",
+    "like a yubikey, but as a big box in the server room for the whole bank",
+    "grey rack unit with a card reader that deletes everything when you drill into it",
+    "tamper proof key box data centre",
+    "a safe with a hand inside that stamps your papers but never gives out the stamp"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Hardware security module",
+      "url": "https://en.wikipedia.org/wiki/Hardware_security_module",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Password Storage Cheat Sheet, OWASP",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

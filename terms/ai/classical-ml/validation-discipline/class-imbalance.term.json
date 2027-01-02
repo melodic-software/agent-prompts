@@ -1,0 +1,37 @@
+{
+  "term": "Class imbalance",
+  "aka": ["Imbalanced data", "Imbalanced classification"],
+  "meaning": "Almost all my examples belong to one group and only a handful to the other, such as fraud, so a model that ignores the rare group still looks excellent.",
+  "definition": "Skew in a classification dataset where some classes vastly outnumber others.",
+  "phrases": [
+    "99 percent accurate but it never finds a single fraud case",
+    "only a few sick patients among thousands of healthy ones in training data",
+    "how to train when one category has hardly any examples",
+    "my program just says healthy to everyone and still gets a fantastic grade",
+    "the kaggle credit card file with 492 frauds among 284,807 payments",
+    "i count the labels and it is 9,950 no against 50 yes",
+    "lopsided training data, too few positives",
+    "looking for a needle, but my photos teach the computer nothing but hay"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Classification on imbalanced data, TensorFlow",
+      "url": "https://www.tensorflow.org/tutorials/structured_data/imbalanced_data",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A systematic study of the class imbalance problem in convolutional neural networks",
+      "url": "https://arxiv.org/abs/1710.05381",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data poisoning",
+      "url": "https://en.wikipedia.org/wiki/Data_poisoning",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

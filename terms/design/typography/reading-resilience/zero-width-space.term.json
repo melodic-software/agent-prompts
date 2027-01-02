@@ -1,0 +1,37 @@
+{
+  "term": "Zero-width space",
+  "aka": ["ZWSP"],
+  "meaning": "An invisible character that takes up no room but tells the computer that a long string, such as a web address, may continue on the next line here.",
+  "definition": "Invisible Unicode character, U+200B, marking a line break opportunity without a hyphen.",
+  "phrases": [
+    "let a long web address wrap without showing a hyphen",
+    "an invisible character in my copied text breaks the search",
+    "Thai or Khmer text needs hidden marks where lines may wrap",
+    "a long product code pushes my table off the page, let it break without a visible mark",
+    "irc bots slip an unseen sign into nicknames so nobody gets pinged",
+    "the counter says 6 letters but i can only see 5",
+    "hidden character to break long url",
+    "a ghost between two letters that takes no seat but lets the line split there"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Unicode Line Breaking Algorithm (UAX #14)",
+      "url": "https://www.unicode.org/reports/tr14/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Character Model for the World Wide Web: String Matching",
+      "url": "https://www.w3.org/TR/charmod-norm/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Zero-width space",
+      "url": "https://en.wikipedia.org/wiki/Zero-width_space",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

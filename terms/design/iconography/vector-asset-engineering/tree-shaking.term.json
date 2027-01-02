@@ -1,0 +1,44 @@
+{
+  "term": "Tree shaking",
+  "aka": [],
+  "meaning": "When a web app is packed for release, functions that are never imported anywhere are left out, so visitors download less.",
+  "definition": "Dead code elimination in JavaScript bundling that drops unused exports by tracing imports.",
+  "phrases": [
+    "I use one function but the whole library lands in my bundle",
+    "make the JavaScript download smaller by leaving out unused exports",
+    "why does Rollup produce smaller files than simply joining them",
+    "imported a single icon and my page grew by a megabyte",
+    "flutter build shrinks the icon font by 99 percent, how does it do that",
+    "function that i never call is missing from the finished .js file",
+    "remove unused javascript from bundle",
+    "pack only the clothes you will wear and leave the rest of the wardrobe home, for websites"
+  ],
+  "examples": [
+    {
+      "work": "esbuild",
+      "kind": "software",
+      "year": null,
+      "how": "Leaves out unused code when it bundles modules."
+    },
+    {
+      "work": "Rollup",
+      "kind": "software",
+      "year": null,
+      "how": "The bundler that made the technique popular for JavaScript."
+    }
+  ],
+  "sources": [
+    {
+      "title": "MDN: Tree shaking",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Tree_shaking",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tree shaking",
+      "url": "https://en.wikipedia.org/wiki/Tree_shaking",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

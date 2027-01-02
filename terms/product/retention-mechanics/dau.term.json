@@ -1,0 +1,43 @@
+{
+  "term": "DAU",
+  "aka": ["daily active users", "daily actives"],
+  "meaning": "How many different people use your app or game on a given day.",
+  "definition": "Count of unique users who engage with a product on one day.",
+  "phrases": [
+    "how many people play my game each day",
+    "count of different visitors who used it today",
+    "number that shows if the app is alive day to day",
+    "same person opening twice should count once per day",
+    "the chart investors ask about for daily usage",
+    "is our everyday audience shrinking",
+    "people who showed up today",
+    "measure of daily traffic of real users"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What Is DAU? Meaning and Stickiness Ratio",
+      "url": "https://unity.com/glossary/daily-active-users",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What are active users? | AppsFlyer mobile glossary",
+      "url": "https://www.appsflyer.com/glossary/active-users/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What are Active Users? Definition and Measurement",
+      "url": "https://adapty.io/glossary/active-users/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Statsig Glossary - Daily Active Users (DAU)",
+      "url": "https://www.statsig.com/glossary/dau",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

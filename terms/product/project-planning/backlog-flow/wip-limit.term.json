@@ -1,0 +1,37 @@
+{
+  "term": "WIP limit",
+  "aka": ["work-in-progress limit"],
+  "meaning": "A fixed maximum number of tasks that may be underway at once: when it is reached, finish something before you start anything new.",
+  "definition": "Cap on work in progress for a workflow step or the whole process.",
+  "phrases": [
+    "we start everything and finish nothing, how to stop that",
+    "only three tasks allowed in this column at a time",
+    "number at the top of a task board column turns red",
+    "everyone keeps grabbing new tickets while the old ones rot half done",
+    "like a parking garage that shows full until one car leaves, but for tasks",
+    "i am not allowed to drag another card in because the column is full",
+    "maximum open tasks per column",
+    "restaurant rule of six orders on the grill at most, but for office jobs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Push–pull strategy",
+      "url": "https://en.wikipedia.org/wiki/Push%E2%80%93pull_strategy",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Working with WIP limits for kanban, Atlassian",
+      "url": "https://www.atlassian.com/agile/kanban/wip-limits",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Official Guide to the Kanban Method",
+      "url": "https://kanban.university/kanban-guide/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

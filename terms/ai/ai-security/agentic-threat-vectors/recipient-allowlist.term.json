@@ -1,0 +1,25 @@
+{
+  "term": "Recipient allowlist",
+  "aka": ["Recipient allowlisting"],
+  "meaning": "Your AI assistant may send messages or files only to people on a list approved beforehand; any other address is refused.",
+  "definition": "Egress control restricting an agent's or program's messages and transfers to pre-approved recipients.",
+  "phrases": [
+    "my assistant almost mailed our files to an address nobody knew",
+    "let the AI send mail only to people I approved",
+    "office assistant refuses to forward a report to an outside address",
+    "the bot may mail me and my two colleagues and nobody else",
+    "iphone screen time lets kids text only saved contacts, can my ai have that",
+    "it wrote the mail, but sending stopped because aunt erna isn't on the list",
+    "approved contacts only for ai mail",
+    "the postman robot may ring at five houses in our street and nowhere else"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "# Restrict AI agent email recipients",
+      "url": "https://developer.nylas.com/docs/cookbook/agents/restrict-agent-recipients.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

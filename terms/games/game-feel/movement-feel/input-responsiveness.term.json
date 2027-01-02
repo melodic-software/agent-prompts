@@ -1,0 +1,33 @@
+{
+  "term": "Input responsiveness",
+  "aka": ["responsiveness"],
+  "meaning": "When I press a button, my character reacts at once and does exactly what I asked, so the controls feel tight instead of sluggish.",
+  "definition": "Speed and reliability with which the game visibly answers player input.",
+  "phrases": [
+    "controls feel sluggish, as if my character obeys late",
+    "I want my character to react the moment I press",
+    "why does moving in Celeste feel so tight and immediate",
+    "there's a lag between my thumb and the hero, how do i make it snappy",
+    "super meat boy does exactly what my thumbs say, no waiting",
+    "i push and it goes, right away, like it reads my mind",
+    "snappy controls without waiting",
+    "riding instructor: a good horse turns the moment i touch the reins, this hero doesn't",
+    "tight controls",
+    "responsiveness"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Designing Game Feel. A Survey",
+      "url": "https://arxiv.org/pdf/2011.09201",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Entity Interpolation (Gabriel Gambetta)",
+      "url": "https://www.gabrielgambetta.com/entity-interpolation.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

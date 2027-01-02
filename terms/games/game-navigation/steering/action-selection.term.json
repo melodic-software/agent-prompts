@@ -1,0 +1,46 @@
+{
+  "term": "Action selection",
+  "aka": [],
+  "meaning": "The moment when a computer-controlled character weighs everything it could do now, such as eating, fleeing or fighting, and settles on one thing to do next.",
+  "definition": "Decision-making step in which an agent chooses what to do next from available actions.",
+  "phrases": [
+    "guard keeps switching between running away and attacking, how does it choose",
+    "how to make my game character pick what to do next",
+    "in The Sims, how do people decide whether to eat or sleep",
+    "my villager has ten things he could do and just stands there",
+    "my creature in black and white chooses by itself between dancing and pooping",
+    "the wolf looks at me, then at the sheep, then walks off, why that",
+    "what should character do now",
+    "biologist, how does an animal settle between feeding and hiding, but as a program",
+    "decision making",
+    "decision-making"
+  ],
+  "examples": [
+    {
+      "work": "F.E.A.R.",
+      "kind": "game",
+      "year": 2005,
+      "how": "Soldiers choose between attacking, taking cover and repositioning as the fight changes."
+    },
+    {
+      "work": "The Sims",
+      "kind": "game",
+      "year": 2000,
+      "how": "Sims left alone choose activities according to their current needs."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Steering Behaviors For Autonomous Characters (Craig Reynolds)",
+      "url": "https://www.red3d.com/cwr/steer/gdc99/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Needs-Based AI - Robert Zubek",
+      "url": "https://robert.zubek.net/publications/Needs-based-AI-draft.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

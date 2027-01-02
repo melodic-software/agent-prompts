@@ -1,0 +1,31 @@
+{
+  "term": "Source directivity",
+  "aka": ["sound directivity", "directivity pattern"],
+  "meaning": "A voice or trumpet is loudest and brightest in front and duller behind, because it does not send its sound out equally in all directions.",
+  "definition": "Variation of a source's radiated level and spectrum with direction.",
+  "phrases": [
+    "why does a trumpet sound duller when I stand behind it",
+    "voice should lose its brightness when the speaker turns away",
+    "which way does an instrument send most of its sound",
+    "podcast guest turns her head and gets dull, where does a mouth send its voice",
+    "french horns in the orchestra point backward and come across so differently from trombones",
+    "i walk round my friend while she sings, behind her it's darker",
+    "instrument louder front than back",
+    "lamps come with a drawing of where the light goes, do violins have one too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Steam Audio: Steam Audio Source",
+      "url": "https://valvesoftware.github.io/steam-audio/doc/unity/source.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Resonance Audio: Fundamental Concepts",
+      "url": "https://resonance-audio.github.io/resonance-audio/discover/concepts.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

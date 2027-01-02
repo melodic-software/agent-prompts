@@ -1,0 +1,55 @@
+{
+  "term": "Boolean data type",
+  "aka": ["Boolean", "bool"],
+  "meaning": "A kind of value in code that can only be yes or no, like a light switch that is on or off.",
+  "definition": "Data type with exactly two values, true and false.",
+  "phrases": [
+    "variable that can only be true or false",
+    "store a yes or no answer in code",
+    "what type do I use for an on/off setting",
+    "i need a flag to remember whether the user is logged in",
+    "the checkbox in a settings form, what kind of value is behind it",
+    "my code prints True or False with a capital letter",
+    "true false variable kind",
+    "which thingy holds just a yes or a nope"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Intel Open Image Denoise Documentation",
+      "url": "https://www.openimagedenoise.org/documentation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The OpenGL Shading Language 4.60 Specification",
+      "url": "https://registry.khronos.org/OpenGL/specs/gl/GLSLangSpec.4.60.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Photon Fusion 2 | Simple KCC — 3D Character Controller",
+      "url": "https://doc.photonengine.com/fusion/v2/addons/simple-kcc",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "seaborn.violinplot - seaborn",
+      "url": "https://seaborn.pydata.org/generated/seaborn.violinplot.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GDScript reference — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_basics.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

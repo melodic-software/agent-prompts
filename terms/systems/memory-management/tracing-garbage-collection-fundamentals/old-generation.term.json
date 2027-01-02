@@ -1,0 +1,31 @@
+{
+  "term": "Old generation",
+  "aka": ["tenured generation"],
+  "meaning": "The big area of memory for things that have already stayed in use for a while; it is cleaned rarely, because little in it is expected to disappear.",
+  "definition": "Heap region for long-lived objects, collected less often than the young generation.",
+  "phrases": [
+    "area where long-lasting objects end up after surviving several cleanups",
+    "want to know why this one memory area slowly fills before a long freeze",
+    "Java server stops for seconds when the area for long-lived data is full",
+    "how large should the place for my long-lived cache objects be in java",
+    "minecraft server keeps loaded chunks in the large part of memory that is rarely cleaned",
+    "i watch the biggest box in my java monitor creep up and hardly ever empty",
+    "long lived objects big area java",
+    "retirement home for objects that have been around for a long time"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Garbage Collector Implementation (Java 17)",
+      "url": "https://docs.oracle.com/en/java/javase/17/gctuning/garbage-collector-implementation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Trash talk: the Orinoco garbage collector",
+      "url": "https://v8.dev/blog/trash-talk",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

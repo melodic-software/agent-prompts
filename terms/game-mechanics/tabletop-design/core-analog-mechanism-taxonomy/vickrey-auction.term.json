@@ -1,0 +1,31 @@
+{
+  "term": "Vickrey auction",
+  "aka": ["second-price sealed-bid auction"],
+  "meaning": "Everyone hands in one secret offer. The highest wins but pays only what the runner-up offered, so you can simply write down what it is worth to you.",
+  "definition": "Sealed-bid auction where the highest bidder wins but pays the second-highest bid.",
+  "phrases": [
+    "highest offer wins but pays the runner-up's price",
+    "how do I get people to write down their honest offer",
+    "secret offers in envelopes where the winner pays less than offered",
+    "selling my bike to friends, want everyone to name their real top price at once",
+    "stamp collectors' sale by letter, the winner pays what the next best letter said",
+    "i wrote 50, she wrote 40, so i got it for 40",
+    "closed envelopes winner pays second highest",
+    "i said five marbles and tom said three, so i only had to give three"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Efficient Job Allocation",
+      "url": "https://economics.sas.upenn.edu/sites/default/files/filevault/00-17.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Vickrey auction",
+      "url": "https://en.wikipedia.org/wiki/Vickrey_auction",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

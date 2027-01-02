@@ -1,0 +1,44 @@
+{
+  "term": "Translucency",
+  "aka": [],
+  "meaning": "Something lets light through but not a clear view, like frosted glass, a lampshade, or an ear glowing red against the sun.",
+  "definition": "Property of transmitting light with scattering, so shapes behind are not clearly seen.",
+  "phrases": [
+    "ear glows red when the sun is behind it",
+    "material that lets light in but you cannot see through it",
+    "stone walls that glow when the sun shines on the other side",
+    "curtain for the bathroom that keeps it bright but nobody can see me",
+    "paper lanterns at a festival glow but you can't make out the candle",
+    "leaf held against the sun lights up green and i only see the veins",
+    "glows from behind but not clear",
+    "is cloudy plastic half see-through or what do you call that"
+  ],
+  "examples": [
+    {
+      "work": "Beinecke Rare Book & Manuscript Library",
+      "kind": "building",
+      "year": 1963,
+      "how": "Thin marble panels let daylight glow into the hall"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Illustrated Glossary of Art Terms S - Z",
+      "url": "https://www.essentialvermeer.com/glossary/glossary_s_z.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems: Volume Rendering Techniques",
+      "url": "https://developer.nvidia.com/gpugems/gpugems/part-vi-beyond-triangles/chapter-39-volume-rendering-techniques",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Subsurface Scattering Explained: SSS for Realistic 3D Materials | RebusFarm",
+      "url": "https://rebusfarm.net/blog/what-is-subsurface-scattering",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

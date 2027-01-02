@@ -1,0 +1,44 @@
+{
+  "term": "Mission objective",
+  "aka": ["objective"],
+  "meaning": "The task you must complete to win a level, such as protecting a person, destroying a machine or holding out for ten turns.",
+  "definition": "Task the player must accomplish to complete or advance a mission.",
+  "phrases": [
+    "what do I actually have to do to win this level",
+    "I want levels with other tasks than killing everyone",
+    "the list of tasks in the corner of the screen during a battle",
+    "i killed everyone and the level still does not end, what else do they want",
+    "goldeneye on the n64, the list of jobs before each level",
+    "at the top it says protect the truck for eight turns",
+    "what must i do win level",
+    "like the shopping list from mum, i can't come home before it is all ticked off"
+  ],
+  "examples": [
+    {
+      "work": "Into the Breach",
+      "kind": "game",
+      "year": 2018,
+      "how": "Each battle lists bonus tasks, such as protecting a train."
+    },
+    {
+      "work": "XCOM 2",
+      "kind": "game",
+      "year": 2016,
+      "how": "Missions ask you to hack, rescue, destroy or protect something."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Helldivers 2",
+      "url": "https://en.wikipedia.org/wiki/Helldivers_2",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Incorporating level design in Melee combat systems.",
+      "url": "https://gamedeveloper.com/design/incorporating-level-design-in-melee-combat-systems-",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

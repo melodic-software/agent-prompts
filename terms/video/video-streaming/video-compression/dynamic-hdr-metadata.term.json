@@ -1,0 +1,38 @@
+{
+  "term": "Dynamic HDR metadata",
+  "aka": ["Dynamic metadata"],
+  "meaning": "Extra notes travel with a very bright, high-contrast film and tell the television, scene by scene, how to fit highlights and shadows to what its screen can show.",
+  "definition": "HDR metadata describing each scene or frame, guiding the display’s tone mapping.",
+  "phrases": [
+    "dark scenes look too dim because one bright scene sets everything",
+    "want the TV to adjust brightness separately for every scene",
+    "what does the Dolby Vision logo on my TV add",
+    "film has one blinding desert and lots of caves, my tv treats them all alike",
+    "hdr10+ on samsung tvs, what does the plus bring",
+    "the screen handles the candle differently from the sun a minute later",
+    "per scene brightness instructions for tv",
+    "a lighting cue sheet that the film hands to the television, one scene after another"
+  ],
+  "examples": [
+    {
+      "work": "Dolby Vision",
+      "kind": "standard",
+      "year": 2014,
+      "how": "Carries picture data that guides each display through the film."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HDR10+",
+      "url": "https://en.wikipedia.org/wiki/HDR10%2B",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Color Space | What It Is, Rec. 709 vs DCI-P3 vs Rec. 2020 | FilmDaft",
+      "url": "https://filmdaft.com/what-is-color-space-definition/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

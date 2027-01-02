@@ -1,0 +1,31 @@
+{
+  "term": "Mixed-precision training",
+  "aka": [],
+  "meaning": "Speed up AI training and save memory by doing most of the math with short, rough numbers and only the delicate parts with long, exact ones.",
+  "definition": "Training that computes mostly in FP16 or BF16, keeping FP32 where numerical precision matters.",
+  "phrases": [
+    "train my AI faster by using shorter numbers where it is safe",
+    "graphics card runs out of memory during training, use smaller numbers",
+    "use rough numbers for most math and exact ones where needed",
+    "training takes three days on my card, can i halve the bits safely",
+    "the autocast block in pytorch tutorials, what does it do",
+    "i set fp16 to true and everything runs nearly twice as fast, why",
+    "float16 and float32 together faster training",
+    "coarse saw for the boards, fine saw for the joints, but for computer sums"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Train With Mixed Precision - NVIDIA",
+      "url": "https://docs.nvidia.com/deeplearning/performance/mixed-precision-training/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mixed Precision Training",
+      "url": "https://arxiv.org/abs/1710.03740",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

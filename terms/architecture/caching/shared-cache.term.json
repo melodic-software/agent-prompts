@@ -1,0 +1,37 @@
+{
+  "term": "Shared cache",
+  "aka": [],
+  "meaning": "A saved copy kept somewhere in the middle that many different visitors get, not one kept only on your own device.",
+  "definition": "Cache that stores responses for reuse by more than one user.",
+  "phrases": [
+    "saved copy that many visitors receive",
+    "another user saw my private account page",
+    "stored response reused for everybody, not just me",
+    "difference between browser storage and middle server storage",
+    "company proxy hands the same file to all staff",
+    "caching that is not only on my own computer",
+    "how to stop personal pages being stored for others",
+    "one saved copy serving lots of people"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 9111: HTTP Caching",
+      "url": "https://www.rfc-editor.org/rfc/rfc9111.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTTP caching (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTTP Security Response Headers Cheat Sheet, OWASP",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Headers_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

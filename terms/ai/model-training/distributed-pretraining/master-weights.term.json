@@ -1,0 +1,31 @@
+{
+  "term": "Master weights",
+  "aka": [],
+  "meaning": "An AI calculates with short, rough numbers for speed but keeps an exact copy of what it has learned, so that tiny changes are not rounded away.",
+  "definition": "High-precision copy of the weights that receives optimizer updates while computation uses low precision.",
+  "phrases": [
+    "keep an exact copy while the AI trains with rough numbers",
+    "small changes get rounded away when training with short numbers",
+    "why does fast 16-bit training still store a full-size copy",
+    "updates are smaller than the gap between two half-precision numbers, so my model stands still",
+    "nvidia apex had an option to hold a float32 duplicate of the parameters",
+    "my checkpoint has every parameter twice, once in 16 and once in 32 bits",
+    "fp32 duplicate parameters for updates",
+    "photographer here, where does the ai keep its raw file while it edits small jpegs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "apex.amp - NVIDIA Apex documentation",
+      "url": "https://nvidia.github.io/apex/amp.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Zero Redundancy Optimizer, DeepSpeed",
+      "url": "https://www.deepspeed.ai/tutorials/zero/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Scroll-state query",
+  "aka": ["container scroll-state query"],
+  "meaning": "A style rule that changes how something looks only while it is stuck to the top, snapped into place, or still has more to scroll, without any script.",
+  "definition": "CSS container query testing whether a container is stuck, snapped, scrollable or scrolled.",
+  "phrases": [
+    "add a shadow to the header only once it sticks",
+    "style the card that is currently snapped in the middle without JavaScript",
+    "show an arrow only while the list still has more below",
+    "i use javascript only to notice that my menu is stuck, can css do that",
+    "android app bars change color once you scroll, i want that in pure css",
+    "the bar gets a shadow when it clings to the top and loses it again",
+    "css knows when header is stuck",
+    "can a web box feel that it is glued on and then change clothes"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Conditional Rules Module Level 5",
+      "url": "https://www.w3.org/TR/css-conditional-5/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using container scroll-state queries",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_conditional_rules/Container_scroll-state_queries",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

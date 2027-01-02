@@ -1,0 +1,31 @@
+{
+  "term": "Reciprocal rank fusion",
+  "aka": ["RRF"],
+  "meaning": "Merging several result lists by place only: each item gets one divided by its place plus a constant from every list, and the sums decide the order.",
+  "definition": "Rank fusion that sums, per document, the reciprocals of its rank plus a constant across lists.",
+  "phrases": [
+    "combine keyword and embedding results when their scores are not comparable",
+    "add up 1 divided by 60 plus the place in each list",
+    "simple way to merge two result lists without tuning or rescaling scores",
+    "two searches give points that don't compare, can i just use the places instead",
+    "azure ai search joins its keyword and vector lists by place, with a constant of 60",
+    "first gets 1/61, second 1/62, then i add up both columns",
+    "hybrid search merging using places only",
+    "like a sailing regatta where your finishing place in each race counts, not your time"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Elasticsearch: Reciprocal rank fusion",
+      "url": "https://www.elastic.co/guide/en/elasticsearch/reference/current/rrf.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reciprocal Rank Fusion outperforms Condorcet and individual Rank Learning Methods",
+      "url": "https://plg.uwaterloo.ca/~gvcormac/cormacksigir09-rrf.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

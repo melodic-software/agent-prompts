@@ -1,0 +1,43 @@
+{
+  "term": "Vision-language model",
+  "aka": ["VLM"],
+  "meaning": "You show an AI a picture and ask about it in your own words, and it answers in sentences.",
+  "definition": "Multimodal model that takes images and text as input and generates text.",
+  "phrases": [
+    "upload a photo and ask the AI what is wrong in it",
+    "need an AI that reads screenshots and explains them in text",
+    "chatbot that looks in my fridge photo and suggests dinner",
+    "our forms are scanned pictures and i want to ask questions about them",
+    "i drag a picture into the chat and it tells me what is on it",
+    "ai understands images and text",
+    "grandma wants the computer to look at her plant and talk about it"
+  ],
+  "examples": [
+    {
+      "work": "ChatGPT",
+      "kind": "software",
+      "year": null,
+      "how": "Answers questions about pictures that people upload."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vision Language Models (VLMs)",
+      "url": "https://docs.nvidia.com/nemo/automodel/nightly/model-coverage/vision-language-models/overview",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Vision-language model",
+      "url": "https://en.wikipedia.org/wiki/Vision-language_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The future of computing is now Watch the Think Keynote",
+      "url": "https://www.ibm.com/topics/vision-language-models",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

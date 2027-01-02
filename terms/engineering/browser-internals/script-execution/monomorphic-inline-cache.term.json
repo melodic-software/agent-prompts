@@ -1,0 +1,31 @@
+{
+  "term": "Monomorphic inline cache",
+  "aka": ["Monomorphic"],
+  "meaning": "The script engine remembers where to find a property, because one line of code always meets objects built the same way; that makes the lookup as fast as possible.",
+  "definition": "Inline cache that has seen one hidden class, giving the fastest property access.",
+  "phrases": [
+    "why is my loop faster when all objects are built alike",
+    "write object code so the JavaScript engine can take its fastest shortcut",
+    "particle simulation sped up after giving every particle the same fields in order",
+    "my hot function meets only one sort of object, does that really pay off",
+    "node's trace-ic output shows a 1 at my line, is that the good one",
+    "same line, same sort of point every time, and it gets really quick",
+    "one object layout fastest property read",
+    "barista knows my usual and does not ask, can a line of javascript learn so"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Inline caching",
+      "url": "https://en.wikipedia.org/wiki/Inline_caching",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What's up with monomorphism?",
+      "url": "https://mrale.ph/blog/2015/01/11/whats-up-with-monomorphism.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

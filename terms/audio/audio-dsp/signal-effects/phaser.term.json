@@ -1,0 +1,44 @@
+{
+  "term": "Phaser",
+  "aka": ["phaser effect", "phasing"],
+  "meaning": "A soft, slow, whooshing swirl over a guitar or electric piano, as if a few hollow spots keep sliding up and down through the sound.",
+  "definition": "Modulation effect mixing a signal with an all-pass filtered copy, sweeping notches across the spectrum.",
+  "phrases": [
+    "seventies electric piano with a soft, slow swirl",
+    "guitar pedal that swooshes gently but not like a jet plane",
+    "make my synth pad slowly swirl and sound slightly hollow",
+    "i want my rhodes to breathe slowly without that metallic tube sound",
+    "the little orange box van halen used for the soft swirl in eruption",
+    "hollow spots wander softly through my chord, the tuning doesn't wobble",
+    "soft slow swirl keyboard pedal",
+    "the guitar pedal that is called like the star trek gun and goes softly whoosh"
+  ],
+  "examples": [
+    {
+      "work": "MXR Phase 90",
+      "kind": "device",
+      "year": null,
+      "how": "A classic guitar pedal with a single speed knob."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Live Audio Effect Reference (Ableton Reference Manual)",
+      "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Phaser (effect)",
+      "url": "https://en.wikipedia.org/wiki/Phaser_(effect)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

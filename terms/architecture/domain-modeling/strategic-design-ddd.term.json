@@ -1,0 +1,37 @@
+{
+  "term": "Strategic design (DDD)",
+  "aka": ["strategic DDD", "strategic design"],
+  "meaning": "The big-picture step of deciding how a large system and its teams are divided into areas and how those areas relate.",
+  "definition": "Part of domain-driven design that shapes large structure: subdomains, bounded contexts and their relationships.",
+  "phrases": [
+    "how to split a big system between teams",
+    "big picture part of business driven software design",
+    "decide which business area deserves the most effort",
+    "draw boundaries and relationships before writing classes",
+    "where does one part of the company model end",
+    "high level planning in DDD, not the code",
+    "map teams and areas and how they depend",
+    "overall strategy for carving up a large application"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Use domain analysis to model microservices",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/microservices/model/domain-analysis",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bounded Context (Martin Fowler)",
+      "url": "https://martinfowler.com/bliki/BoundedContext.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Domain-Driven Design Reference",
+      "url": "https://www.domainlanguage.com/wp-content/uploads/2016/05/DDD_Reference_2015-03.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

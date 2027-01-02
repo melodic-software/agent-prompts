@@ -1,0 +1,31 @@
+{
+  "term": "Directory service",
+  "aka": [],
+  "meaning": "The central company address book of accounts and groups that systems check for logins and permissions.",
+  "definition": "Central, queryable store of an organization's users, groups, devices and other network resources.",
+  "phrases": [
+    "where does the company keep all user accounts",
+    "log in with my work account on every machine",
+    "Active Directory kind of thing, generic name",
+    "LDAP server holding people and groups",
+    "central list of employees for apps to look up",
+    "sync groups from HR into our tools",
+    "one place to disable someone who left",
+    "organization wide phone book for computer accounts"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Directory service",
+      "url": "https://en.wikipedia.org/wiki/Directory_service",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "directory service from FOLDOC",
+      "url": "https://foldoc.org/directory+service",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "term": "Object pooling",
+  "aka": ["Object pool", "object pool pattern"],
+  "meaning": "Bullets and sparks are not created and thrown away each time. A fixed stock is made in advance, lent out, hidden when finished and used again.",
+  "definition": "Reusing preallocated objects from a pool instead of repeatedly creating and destroying them.",
+  "phrases": [
+    "game stutters whenever hundreds of bullets appear and disappear",
+    "reuse old bullets instead of creating new ones every shot",
+    "short freeze in my shooter each time a big explosion throws sparks",
+    "my phone game jerks every few seconds because of all the coins that come and go",
+    "unity 2021 brought something ready-made for recycling bullets",
+    "i hide the dead bullet and bring it back for the next shot",
+    "recycle bullets, not spawn and destroy",
+    "bowling alley lends out shoes and takes them back, want that for my sparks",
+    "pooling",
+    "object pool"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Object pool pattern",
+      "url": "https://en.wikipedia.org/wiki/Object_pool_pattern",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Object Pool, Game Programming Patterns",
+      "url": "https://gameprogrammingpatterns.com/object-pool.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

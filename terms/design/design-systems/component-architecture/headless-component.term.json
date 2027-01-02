@@ -1,0 +1,31 @@
+{
+  "term": "Headless component",
+  "aka": ["headless UI", "unstyled component"],
+  "meaning": "A ready-made menu or pop-up for programmers that already handles clicks, keyboard and screen readers, but comes with no looks at all, so you add your own.",
+  "definition": "UI component supplying behavior, state and accessibility without visual styling.",
+  "phrases": [
+    "I installed a dropdown package and it appears completely plain and undecorated",
+    "I want a working dropdown but with entirely my own look",
+    "which ready-made tabs handle the arrow keys but leave colors to me",
+    "every dropdown library forces its own style on me and i fight it for days",
+    "the tailwind people made free menus and dialogs without any styling, what is that kind called",
+    "i added the tabs package and see only bare black text, yet the keyboard works",
+    "accessible behavior only, bring own css",
+    "a car with engine and steering but no body or paint, as a website menu"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Headless Component: a pattern for composing React UIs - Martin Fowler",
+      "url": "https://martinfowler.com/articles/headless-component.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to create a language selector with Tailwind CSS | SimpleLocalize",
+      "url": "https://simplelocalize.io/blog/posts/create-language-selector-with-nextjs-and-tailwind/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

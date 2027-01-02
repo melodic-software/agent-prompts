@@ -1,0 +1,31 @@
+{
+  "term": "Terminal velocity",
+  "aka": ["maximum fall speed"],
+  "meaning": "After falling for a while you stop getting faster: there is a top speed for falling, however deep the drop is.",
+  "definition": "Maximum falling speed, reached when drag balances gravity; games often impose it as a set limit.",
+  "phrases": [
+    "cap how fast my character drops so the jump stays controllable",
+    "does a skydiver keep getting faster all the way down",
+    "falling forever through two portals but not getting any faster",
+    "long drops in my platformer get so quick that nobody can steer any more",
+    "why does mario go down deep pits at one steady pace after a moment",
+    "he speeds up at first and then just keeps falling evenly",
+    "fastest possible falling, air drag",
+    "if an ant jumps off a skyscraper why doesn't it get quicker and quicker"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Designing Game Feel. A Survey",
+      "url": "https://arxiv.org/pdf/2011.09201",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Terminal velocity",
+      "url": "https://en.wikipedia.org/wiki/Terminal_velocity",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

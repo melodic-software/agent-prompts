@@ -1,0 +1,50 @@
+{
+  "term": "Server component",
+  "aka": ["React Server Component", "RSC"],
+  "meaning": "A building block of a page that runs only on the server: it can read the database directly, and its code is never sent to the visitor.",
+  "definition": "Component rendered ahead of time on a server, sending its output but no code.",
+  "phrases": [
+    "part of a React page that adds no JavaScript to the browser",
+    "read the database directly inside a piece of the interface",
+    "why can't I use useState in this Next.js file?",
+    "the markdown library is huge, use it for the page without sending it to visitors",
+    "next.js app folder: my file can await the database and console.log shows in the terminal",
+    "i add onclick to my page file and get an error that it isn't allowed here",
+    "react component without browser code",
+    "the cook stays in the kitchen, only the plate comes to the table"
+  ],
+  "examples": [
+    {
+      "work": "Next.js",
+      "kind": "software",
+      "year": null,
+      "how": "Pages and layouts in the App Router are server components by default."
+    },
+    {
+      "work": "React",
+      "kind": "software",
+      "year": null,
+      "how": "Defines the component type and how frameworks support it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Server Components, React",
+      "url": "https://react.dev/reference/rsc/server-components",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Server and Client Components, Next.js",
+      "url": "https://nextjs.org/docs/app/getting-started/server-and-client-components",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Partial Hydration, Gatsby",
+      "url": "https://www.gatsbyjs.com/docs/conceptual/partial-hydration/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

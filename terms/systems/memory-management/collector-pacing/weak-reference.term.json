@@ -1,0 +1,38 @@
+{
+  "term": "Weak reference",
+  "aka": [],
+  "meaning": "A link to something that does not keep it alive: once nobody else needs the thing, it disappears and the link simply comes up empty.",
+  "definition": "Reference that does not keep its object alive and reads as empty once it is reclaimed.",
+  "phrases": [
+    "remember an object without stopping it from being deleted",
+    "child should know its parent without keeping it in memory",
+    "JavaScript cache entry should vanish when nobody uses the object",
+    "my lookup table must not be the reason an object stays in memory",
+    "in iphone apps the delegate is marked so that it is not kept alive by the view",
+    "i ask for my object through the link and get none because it was cleaned up",
+    "link that does not keep alive",
+    "i know where my neighbor lives, but he can move away without asking me"
+  ],
+  "examples": [
+    {
+      "work": "Python",
+      "kind": "software",
+      "year": null,
+      "how": "The standard module weakref provides such links."
+    }
+  ],
+  "sources": [
+    {
+      "title": "weakref: Weak references (Python)",
+      "url": "https://docs.python.org/3/library/weakref.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Weak reference",
+      "url": "https://en.wikipedia.org/wiki/Weak_reference",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

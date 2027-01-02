@@ -1,0 +1,43 @@
+{
+  "term": "Rasterization",
+  "aka": ["scan conversion"],
+  "meaning": "Working out which dots on the screen each triangle or shape covers, so that they can be filled with color.",
+  "definition": "Conversion of geometric primitives into the fragments or pixels they cover.",
+  "phrases": [
+    "how does a triangle become colored dots on screen",
+    "the usual fast way games turn 3D shapes into a picture",
+    "turn shapes with exact edges into a grid of dots",
+    "i am writing a software renderer and need to fill a triangle",
+    "what a gpu does to shapes, as opposed to ray tracing, in most games",
+    "zooming in, my smooth diagonal edge turns into a staircase of squares",
+    "shapes to covered pixels filling",
+    "like colouring in the graph paper squares that fall inside a drawing"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "WebGPU Shading Language",
+      "url": "https://www.w3.org/TR/WGSL/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Vulkan specification: Shaders",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/shaders.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems: Volume Rendering Techniques",
+      "url": "https://developer.nvidia.com/gpugems/gpugems/part-vi-beyond-triangles/chapter-39-volume-rendering-techniques",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Catastrophic forgetting",
+  "aka": ["catastrophic interference"],
+  "meaning": "An AI learns something new and, in doing so, suddenly loses what it could do before, as if the new lesson had overwritten the old one.",
+  "definition": "Abrupt loss of previously learned behavior when a neural network's weights are updated on new data.",
+  "phrases": [
+    "after fine-tuning on my documents the model cannot do its old tasks",
+    "teach a model a new task without wiping out earlier skills",
+    "game-playing program learns a second game and can no longer play the first",
+    "taught it spanish support chats and now its english is ruined",
+    "deepmind paper slows changes to important weights so old atari games aren't lost, against what",
+    "score on the first task falls to zero while the second one goes up",
+    "new training wipes old knowledge",
+    "learned italian and now all my french is gone, does that happen to computers too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Overcoming catastrophic forgetting in neural networks",
+      "url": "https://arxiv.org/abs/1612.00796",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Catastrophic forgetting",
+      "url": "https://en.wikipedia.org/wiki/Catastrophic_forgetting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

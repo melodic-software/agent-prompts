@@ -1,0 +1,37 @@
+{
+  "term": "3D LUT",
+  "aka": ["Three-dimensional lookup table"],
+  "meaning": "A file that gives footage a complete color look at once: every mix of red, green and blue is replaced by another mix, stored in a cube of samples.",
+  "definition": "Lookup table on a cubic RGB grid that maps each input color to an output color, with interpolation between points.",
+  "phrases": [
+    "file that gives my video a movie color look",
+    "I want the same color grade on camera monitor and in editing",
+    "the .cube file I load to change colors in my game",
+    "bought a look pack, does one cube really work both in camera and on computer",
+    "those look files youtubers sell, you drop one on the clip in premiere",
+    "one click and skin, sky and grass all change at once in different ways",
+    "color look file cube table",
+    "a rubik's cube full of colors that tells my video which ones to swap"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "3D lookup table",
+      "url": "https://en.wikipedia.org/wiki/3D_lookup_table",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using Lookup Tables to Accelerate Color Transformations - GPU Gems 2, NVIDIA",
+      "url": "https://developer.nvidia.com/gpugems/gpugems2/part-iii-high-quality-rendering/chapter-24-using-lookup-tables-accelerate-color",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

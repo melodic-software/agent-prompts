@@ -1,0 +1,39 @@
+{
+  "term": "Seamless texture",
+  "aka": ["tileable texture", "tiling texture"],
+  "meaning": "A square picture of bricks or grass whose left and right, top and bottom edges match, so copies laid side by side show no joins.",
+  "definition": "Texture whose opposite edges match, so it repeats without visible borders.",
+  "phrases": [
+    "visible lines where my grass picture repeats",
+    "make a brick image that I can repeat without joins",
+    "small image to cover a huge wall in a game",
+    "there is a grid on my lawn because the picture's borders do not fit together",
+    "windows 95 desktop patterns, one little picture repeated and nobody saw where it ended",
+    "i shifted the picture by half and painted over the cross in the middle",
+    "endless tiles, borders fit together",
+    "i print fabric, the motif must meet itself on all four sides",
+    "seamless tile",
+    "tileable"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Physically-Based Materials in Twinmotion. | Twinmotion Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/twinmotion/physically-based-materials-in-twinmotion?lang=en-US",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Assemble an asset library | Documentation - Roblox Creator Hub",
+      "url": "https://create.roblox.com/docs/tutorials/curriculums/environmental-art/assemble-an-asset-library",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Feather",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/cop/feather.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

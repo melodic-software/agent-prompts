@@ -1,0 +1,31 @@
+{
+  "term": "Energy-preserving Oren-Nayar",
+  "aka": ["EON"],
+  "meaning": "A newer formula for dull, powdery surfaces like clay or plaster that stays flat and bright toward the rim, without the darkening that older ones showed when very rough.",
+  "definition": "Oren-Nayar diffuse BRDF variant that adds multiple-scattering compensation to preserve energy.",
+  "phrases": [
+    "clay shader gets too dark when I turn the roughness up",
+    "formula for chalky matte surfaces that loses no light",
+    "newer replacement for the nineties model of rough matte surfaces",
+    "plaster wall loses brightness at full roughness, is there a corrected dull formula",
+    "the corrected dusty base that openpbr uses instead of the nineties one",
+    "old chalk shader made dark rings at the border, the new one does not",
+    "fixed chalk math, borders stay light",
+    "raw lime wall goes gray the rougher i make it, real plaster stays white"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "OpenPBR Surface specification",
+      "url": "https://academysoftwarefoundation.github.io/OpenPBR/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "EON: A practical energy-preserving rough diffuse BRDF (arXiv)",
+      "url": "https://arxiv.org/abs/2410.18026",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "IEEE 754",
+  "aka": ["IEEE Standard for Floating-Point Arithmetic"],
+  "meaning": "The worldwide rulebook for how computers store numbers with a decimal point, round them, and handle infinity or impossible results.",
+  "definition": "Standard for floating-point formats, rounding, operations and special values such as infinity and NaN.",
+  "phrases": [
+    "why does 0.1 plus 0.2 give 0.30000000000000004",
+    "official rules for how computers store and round decimals",
+    "where do NaN and infinity in my spreadsheet code come from",
+    "why does my float turn 16777217 into 16777216",
+    "excel shows a tiny leftover instead of zero when i subtract prices",
+    "i divide by zero and get infinity instead of an error, and minus zero exists too",
+    "float sign exponent mantissa bits",
+    "is there a law for how computers must write down comma numbers"
+  ],
+  "examples": [
+    {
+      "work": "IEEE 754-1985",
+      "kind": "standard",
+      "year": 1985,
+      "how": "The first edition defined the common binary formats and rounding."
+    },
+    {
+      "work": "JavaScript",
+      "kind": "software",
+      "year": null,
+      "how": "Its ordinary numbers are stored in the standard's 64-bit format."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The OpenGL Shading Language 4.60 Specification",
+      "url": "https://registry.khronos.org/OpenGL/specs/gl/GLSLangSpec.4.60.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Go Programming Language Specification",
+      "url": "https://go.dev/ref/spec",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "IEEE 754",
+      "url": "https://en.wikipedia.org/wiki/IEEE_754",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

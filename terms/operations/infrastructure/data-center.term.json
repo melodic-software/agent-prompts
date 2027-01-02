@@ -1,0 +1,55 @@
+{
+  "term": "Data center",
+  "aka": [],
+  "meaning": "A building full of computers, with strong power supply and cooling, that runs websites and online services.",
+  "definition": "Facility housing servers, storage and network equipment, with supporting power and cooling.",
+  "phrases": [
+    "huge building full of computers that run the internet",
+    "where are my online photos physically stored",
+    "warehouse with rows of humming machines and cooling",
+    "our website is on a server somewhere, what place is that",
+    "the place in silicon valley full of blinking black cabinets",
+    "long aisles of tall racks with little lights and loud fans",
+    "building rows of servers backup power",
+    "grandpa asking which house the cloud actually lives in"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 7365: Framework for Data Center (DC) Network Virtualization | RFC Editor",
+      "url": "https://www.rfc-editor.org/rfc/rfc7365",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PCI SSC Glossary",
+      "url": "https://www.pcisecuritystandards.org/glossary/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Architecting disaster recovery for cloud infrastructure outages | Cloud Architecture Center | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/architecture/disaster-recovery",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dynamo: Amazon's Highly Available Key-value Store",
+      "url": "https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Minimizing correlated failures in distributed systems | AWS Builder Center",
+      "url": "https://builder.aws.com/content/3Ev2H7t3l2eZa9xBXiZcAjz12JK/minimizing-correlated-failures-in-distributed-systems",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

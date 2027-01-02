@@ -1,0 +1,37 @@
+{
+  "term": "Preconnect",
+  "aka": ["rel=preconnect"],
+  "meaning": "The page tells the browser to look up and shake hands with another server early, without fetching anything yet, so that later files from there start sooner.",
+  "definition": "Resource hint that opens a connection to another origin early (DNS, TCP, TLS) without fetching.",
+  "phrases": [
+    "open the link to the font server before the fonts are needed",
+    "save the handshake time for files from another domain",
+    "what is the extra line in the Google Fonts embed code for",
+    "first request to our api domain always loses 200 ms on the secure handshake",
+    "pagespeed insights wants me to shake hands early with the origins i need",
+    "i know the pictures come from another domain, can the browser greet it already",
+    "early dns tcp tls link tag",
+    "dial the pizza place now so someone is on the line when we have decided"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Efficiently load third-party JavaScript - web.dev",
+      "url": "https://web.dev/articles/efficiently-load-third-party-javascript",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Resource Hints - W3C",
+      "url": "https://www.w3.org/TR/resource-hints/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "rel=\"preconnect\" - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/rel/preconnect",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

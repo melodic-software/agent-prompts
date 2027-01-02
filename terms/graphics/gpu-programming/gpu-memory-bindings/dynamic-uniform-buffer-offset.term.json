@@ -1,0 +1,31 @@
+{
+  "term": "Dynamic uniform buffer offset",
+  "aka": ["dynamic offset"],
+  "meaning": "All objects' settings lie in one big block of memory, and a start position given at draw time picks each object's slice, so nothing has to be attached anew.",
+  "definition": "Byte offset supplied when binding a descriptor set, selecting a slice of a large uniform buffer.",
+  "phrases": [
+    "one big buffer with settings for all objects, pick a slice per draw",
+    "avoid creating a separate resource group for every object I draw",
+    "all my objects appear at the same place because they read the same numbers",
+    "i have 500 crates and don't want 500 separate attachments for their positions",
+    "sascha willems' vulkan example where lots of spinning cubes share one big block of matrices",
+    "same bundle attached each time, i only pass a different number of bytes to jump ahead",
+    "one shared block start position per object",
+    "one long scroll with everybody's measurements, and i just tell the tailor which line to start at"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "WebGPU",
+      "url": "https://www.w3.org/TR/webgpu/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Vulkan Specification: Resource Descriptors",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/descriptorsets.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

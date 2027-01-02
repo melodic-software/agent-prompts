@@ -1,0 +1,31 @@
+{
+  "term": "Direct alignment algorithm",
+  "aka": ["DAA"],
+  "meaning": "The family of methods that teach a chatbot what people like straight from their choices between answers, without first building a separate AI judge that hands out scores.",
+  "definition": "Preference alignment method that optimizes the policy directly, without a separate reward model or reinforcement learning.",
+  "phrases": [
+    "teach a chatbot our taste without building a separate scoring AI first",
+    "name for the whole group of methods like DPO, IPO and SLiC",
+    "learning from human feedback is too complicated, is there a simpler family",
+    "reward model plus ppo is too heavy for our small team, what shortcuts exist",
+    "hugging face trl has dpo, kto and orpo trainers, what are they all together called",
+    "all these recipes need only preference files, none of them has a judge network",
+    "preference tuning approaches without reward model",
+    "one name for all cooking schools where guests pick plates and no jury is hired"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Scaling Laws for Reward Model Overoptimization in Direct Alignment Algorithms",
+      "url": "https://arxiv.org/abs/2406.02900",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reinforcement learning from human feedback",
+      "url": "https://en.wikipedia.org/wiki/Reinforcement_learning_from_human_feedback",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

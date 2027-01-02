@@ -1,0 +1,31 @@
+{
+  "term": "Controlled natural language",
+  "aka": ["Controlled language", "CNL"],
+  "meaning": "A deliberately restricted version of English, German or the like, with a limited word list and fixed grammar rules, so texts cannot be misunderstood.",
+  "definition": "Subset of a natural language with restricted vocabulary and grammar to reduce ambiguity and complexity.",
+  "phrases": [
+    "restricted English with only approved words for manuals",
+    "foreign mechanics misread our instructions, need simpler fixed wording",
+    "aircraft manuals where every word has only one allowed meaning",
+    "want to limit which words and sentence forms our writers may use",
+    "ogden's english with only 850 words, is there something like that for instructions",
+    "it reads like english but only a few kinds of sentence are allowed",
+    "cut-down language with strict grammar",
+    "the way pilots and towers talk, fixed phrases only, but for written rules"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "ASD-STE100 Simplified Technical English",
+      "url": "https://www.asd-ste100.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Controlled natural language",
+      "url": "https://en.wikipedia.org/wiki/Controlled_natural_language",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "8-way movement",
+  "aka": ["Eight-way movement", "eight-directional movement"],
+  "meaning": "The character can go up, down, left, right and along the four diagonals, but at no angles in between.",
+  "definition": "Movement restricted to eight directions: the four cardinals and four diagonals.",
+  "phrases": [
+    "pressing up and right together makes my guy run diagonally",
+    "let my top-down hero walk diagonally with the arrow keys",
+    "old arcade shooter where you run in diagonals too",
+    "only straight walking feels stiff, let the hero go slantwise as well, still on keys",
+    "link in a link to the past can go slantwise too, not like the first game",
+    "if i hold two arrows he goes into the corner of the screen",
+    "arrow keys including diagonals",
+    "can my knight move like the chess queen, straight and slanted"
+  ],
+  "examples": [
+    {
+      "work": "Gauntlet",
+      "kind": "game",
+      "year": 1985,
+      "how": "Heroes walk and shoot in eight directions through dungeons."
+    },
+    {
+      "work": "Robotron: 2084",
+      "kind": "game",
+      "year": 1982,
+      "how": "Two joysticks move and shoot in eight directions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "2D movement overview, Godot Engine",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/2d/2d_movement.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Joystick",
+      "url": "https://en.wikipedia.org/wiki/Joystick",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

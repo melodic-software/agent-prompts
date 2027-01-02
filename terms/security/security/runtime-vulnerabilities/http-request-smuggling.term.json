@@ -1,0 +1,31 @@
+{
+  "term": "HTTP request smuggling",
+  "aka": ["request smuggling", "HTTP desync attack"],
+  "meaning": "Two servers in a row disagree where one web message ends, so an attacker hides a second message in the first and it sticks to the next visitor's.",
+  "definition": "Attack exploiting front-end and back-end disagreement over request boundaries to slip a hidden request through.",
+  "phrases": [
+    "visitors get answers meant for somebody else behind our proxy",
+    "front and back server read the length of a message differently",
+    "hidden second message slips past our web firewall",
+    "our load balancer and the app count the body length differently and strangers' requests get mixed",
+    "the 2019 hacker talk that broke paypal's login page with a wrongly split message",
+    "i send one normal request and get the answer to something i never asked for",
+    "content-length transfer-encoding mismatch two servers",
+    "two postmen cut the letter at different places, the rest sticks to the next letter"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "HTTP request smuggling",
+      "url": "https://en.wikipedia.org/wiki/HTTP_request_smuggling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTTP request smuggling, PortSwigger",
+      "url": "https://portswigger.net/web-security/request-smuggling",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

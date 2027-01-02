@@ -1,0 +1,31 @@
+{
+  "term": "UI pattern",
+  "aka": ["pattern", "user interface design pattern"],
+  "meaning": "A proven, repeatable way to arrange screen elements for a common user task, such as logging in, searching or filling in an address.",
+  "definition": "Reusable solution to a recurring interface design problem, often combining several UI components.",
+  "phrases": [
+    "is there a standard way to design a login screen",
+    "proven screen layout for asking people their address",
+    "why do so many shops handle checkout in the same way",
+    "how do other sites solve long forms, i don't want to reinvent it",
+    "pull down to refresh began in a twitter app, now everyone does it, what's that called",
+    "every shop has the cart at the top right and three steps to pay",
+    "usual screen arrangement for common task",
+    "chess has known openings, do screen designers have something like that for logins and searches"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Patterns - GOV.UK Design System",
+      "url": "https://design-system.service.gov.uk/patterns/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "User Interface Design patterns",
+      "url": "https://ui-patterns.com/patterns",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

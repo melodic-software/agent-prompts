@@ -1,0 +1,31 @@
+{
+  "term": "CUDA Graphs",
+  "aka": [],
+  "meaning": "The graphics card keeps waiting for the main processor to hand it thousands of tiny jobs, so the whole job list is recorded once and replayed with a single call.",
+  "definition": "NVIDIA CUDA feature that captures GPU operations and dependencies as a graph, replayed with one launch.",
+  "phrases": [
+    "NVIDIA card sits idle between many tiny jobs sent by the processor",
+    "record all graphics card work once and replay it",
+    "server start takes longer because it records runs for several batch sizes",
+    "profiler says the cpu is the bottleneck, it launches little kernels one by one",
+    "vllm startup log shows a progress bar that says capturing, for many batch sizes",
+    "with enforce eager my model starts quicker but writes slower, what did i turn off",
+    "nvidia prerecorded gpu work single launch",
+    "instead of shouting each order, the cook gets the whole list once and repeats it on a nod"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "PyTorch: Accelerating PyTorch with CUDA Graphs",
+      "url": "https://pytorch.org/blog/accelerating-pytorch-with-cuda-graphs/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "NVIDIA: Getting Started with CUDA Graphs",
+      "url": "https://developer.nvidia.com/blog/cuda-graphs/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Data integrity",
+  "aka": [],
+  "meaning": "Stored information stays correct, complete and free of contradictions over its whole life: nothing is garbled, half missing or changed by accident, whoever touches it.",
+  "definition": "Accuracy, completeness and consistency of data over its life cycle, and their assurance.",
+  "phrases": [
+    "some customer records are garbled or contradict each other",
+    "make sure stored records stay correct and complete for years",
+    "after a crash our shop's order totals no longer add up",
+    "how do i know nobody silently altered or cut off our patient files",
+    "missingno in pokemon red scrambled my hall of fame, what is the opposite called",
+    "some names have question marks in them, some totals are off, can i trust this list",
+    "accurate, complete, uncorrupted records",
+    "accountant here, word for books where nothing is absent, doubled or tampered with"
+  ],
+  "examples": [
+    {
+      "work": "PostgreSQL",
+      "kind": "software",
+      "year": null,
+      "how": "Rejects rows that break the declared constraints."
+    },
+    {
+      "work": "ZFS",
+      "kind": "software",
+      "year": null,
+      "how": "Checks stored blocks against checksums to find silent damage."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Merge What You Can, Fork What You Can’t: Managing Data Integrity in Local-First Software",
+      "url": "https://par.nsf.gov/servlets/purl/10353997",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data integrity",
+      "url": "https://en.wikipedia.org/wiki/Data_integrity",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data quality dimensions - IBM",
+      "url": "https://www.ibm.com/think/topics/data-quality-dimensions",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

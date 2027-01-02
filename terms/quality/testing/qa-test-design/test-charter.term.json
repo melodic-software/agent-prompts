@@ -1,0 +1,31 @@
+{
+  "term": "Test charter",
+  "aka": ["exploratory charter"],
+  "meaning": "A short written mission for a free bug hunt: where to look, with what means, and what kind of trouble to look for, without listing steps.",
+  "definition": "Mission statement setting the goal and scope of an exploratory testing session.",
+  "phrases": [
+    "give testers a goal without telling them every step",
+    "one-sentence mission for an hour of bug hunting",
+    "what is the note called that says explore uploads with odd files",
+    "my testers get lost poking around, give them a small note with a target",
+    "like the taped briefing in mission impossible, but for a bug hunter",
+    "card says look at the shopping basket, use old phones, find lost items",
+    "bug hunt goal note area risks",
+    "treasure hunt note for testers, which forest and what to look for"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Exploratory testing - Service Manual - GOV.UK",
+      "url": "https://www.gov.uk/service-manual/technology/exploratory-testing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is a Charter?",
+      "url": "https://club.ministryoftesting.com/t/what-is-a-charter/40983",
+      "kind": "community",
+      "checked": "2027-01-02"
+    }
+  ]
+}

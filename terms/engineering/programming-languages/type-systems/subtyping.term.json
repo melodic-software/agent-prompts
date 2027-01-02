@@ -1,0 +1,44 @@
+{
+  "term": "Subtyping",
+  "aka": ["Subtype polymorphism", "Inclusion polymorphism"],
+  "meaning": "Wherever code asks for a general kind of thing, a more specific kind may be used instead, such as a cat where any animal is accepted.",
+  "definition": "Type relation letting a subtype's value be used safely wherever its supertype is expected.",
+  "phrases": [
+    "pass a cat to a function that was written for any animal",
+    "one list holding circles and squares, treated simply as shapes",
+    "rule for when a more specific thing may replace a general one",
+    "my save function should take every sort of vehicle, not only cars",
+    "in java a string can go wherever an object is wanted",
+    "i handed over a whole number where it wanted a decimal one and nobody complained",
+    "is-a relationship between data kinds",
+    "every nurse is an employee, so the employee form works for nurses too"
+  ],
+  "examples": [
+    {
+      "work": "Java",
+      "kind": "software",
+      "year": null,
+      "how": "An object of a class can be used where its superclass is expected."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Type system concepts, Python typing specification",
+      "url": "https://typing.python.org/en/latest/spec/concepts.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Well-typed programs can't be blamed",
+      "url": "https://homepages.inf.ed.ac.uk/wadler/papers/blame/blame.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Subtyping",
+      "url": "https://en.wikipedia.org/wiki/Subtyping",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

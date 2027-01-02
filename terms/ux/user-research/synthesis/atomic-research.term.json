@@ -1,0 +1,37 @@
+{
+  "term": "Atomic research",
+  "aka": ["atomic UX research"],
+  "meaning": "You want every research finding broken into small, tagged pieces, each linked to its evidence, so that pieces from old studies can be searched and recombined for new questions.",
+  "definition": "Research repository model that breaks findings into linked, reusable nuggets of experiments, facts, insights and recommendations.",
+  "phrases": [
+    "findings are buried in old reports and nobody can reuse them",
+    "trace a design recommendation back to the exact user quote behind it",
+    "store study results as tiny linked facts instead of long slide decks",
+    "we study the same question every year because no one finds the old answers",
+    "a wikipedia of what we know about users, where every small claim has its source attached",
+    "each card holds one fact, a few tags and a link to the video clip",
+    "small reusable insights, tagged and linked",
+    "librarian: instead of shelving whole reports, i want to catalog every single finding"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Research Repositories for Tracking UX Research and Growing Your ResearchOps - Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/research-repositories/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Atomic research explained: Applications for modern UX teams",
+      "url": "https://maze.co/collections/user-research/atomic-research/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Atomic Research Nuggets",
+      "url": "https://www.userinterviews.com/ux-research-field-guide-chapter/atomic-research-nuggets",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

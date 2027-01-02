@@ -1,0 +1,49 @@
+{
+  "term": "postMessage",
+  "aka": [],
+  "meaning": "The browser call that lets a page pass data to an embedded frame, a popup or a background script and back.",
+  "definition": "Browser method that sends a copied message between windows, frames or workers, even across origins.",
+  "phrases": [
+    "talk between my page and an embedded iframe",
+    "send data from a popup back to the opener",
+    "how does the page give work to a background script",
+    "cross site widget needs to tell the parent its height",
+    "safe way for two windows on different sites to chat",
+    "embedded player should notify the surrounding page",
+    "pass an object to another tab I opened",
+    "browser function for handing messages between frames"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "HTML Standard: Import maps",
+      "url": "https://html.spec.whatwg.org/multipage/webappapis.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RFC 9700: Best Current Practice for OAuth 2.0 Security",
+      "url": "https://www.rfc-editor.org/rfc/rfc9700",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Site Isolation",
+      "url": "https://www.chromium.org/Home/chromium-security/site-isolation/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using Web Workers (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API/Using_web_workers",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Web worker",
+      "url": "https://en.wikipedia.org/wiki/Web_worker",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

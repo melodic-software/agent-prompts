@@ -1,0 +1,37 @@
+{
+  "term": "Green screen",
+  "aka": [],
+  "meaning": "People are filmed in front of a bright, grass-colored wall or cloth, which a computer later replaces with any place you like.",
+  "definition": "Evenly lit green backing behind a subject, removed by keying and replaced with another image.",
+  "phrases": [
+    "how does the weather presenter stand in front of a moving map",
+    "bright colored cloth behind a streamer that turns into the game",
+    "film in my garage but make it look like the moon",
+    "i want to record a lesson at home but show mountains behind me",
+    "gandalf's actor got sad on the hobbit set, alone with nothing but a bright wall",
+    "there is a lime sheet behind the man and on tv it's a beach",
+    "lime wall film swap background",
+    "mom, the wall like a lawn where you can pretend to be in space"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Alpha transparency in Chrome video",
+      "url": "https://developer.chrome.com/blog/alpha-transparency-in-chrome-video",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "IBKGizmo (Foundry Nuke reference)",
+      "url": "https://learn.foundry.com/nuke/content/reference_guide/keyer_nodes/ibkgizmo.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Chroma key",
+      "url": "https://en.wikipedia.org/wiki/Chroma_key",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

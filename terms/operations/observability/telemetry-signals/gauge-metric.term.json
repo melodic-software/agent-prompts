@@ -1,0 +1,44 @@
+{
+  "term": "Gauge metric",
+  "aka": ["gauge"],
+  "meaning": "A measured number that can go up and down and shows how things are right now, such as memory in use or the current temperature.",
+  "definition": "Metric type holding a current value that can rise or fall.",
+  "phrases": [
+    "which metric type for a value that rises and falls",
+    "track how much memory is in use at this moment",
+    "room temperature sensor on my dashboard, what kind of measurement is that",
+    "i want to report the battery level of my devices, and it drops too",
+    "like the fuel needle in the car, shows what is in there at the moment",
+    "the line wanders up and down and i just want the latest value",
+    "current value metric, not a total",
+    "beekeeper: weight of the hive on my dashboard changes both ways, which type do i pick"
+  ],
+  "examples": [
+    {
+      "work": "Prometheus",
+      "kind": "software",
+      "year": null,
+      "how": "One of its basic metric types, next to counter, histogram and summary."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Metric types | Prometheus",
+      "url": "https://prometheus.io/docs/concepts/metric_types/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Metrics Data Model, OpenTelemetry",
+      "url": "https://opentelemetry.io/docs/specs/otel/metrics/data-model/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Adaptive concurrency (Envoy documentation)",
+      "url": "https://www.envoyproxy.io/docs/envoy/latest/configuration/http/http_filters/adaptive_concurrency_filter",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

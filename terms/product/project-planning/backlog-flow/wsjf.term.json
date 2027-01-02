@@ -1,0 +1,31 @@
+{
+  "term": "WSJF",
+  "aka": ["weighted shortest job first", "CD3"],
+  "meaning": "Ranking tasks by dividing what waiting would cost by how long each takes, so small urgent things go before big, less urgent ones.",
+  "definition": "Sequencing rule that ranks work by cost of delay divided by duration, highest first.",
+  "phrases": [
+    "which task first, the small urgent one or the big valuable one",
+    "formula to rank features by value and how long they take",
+    "our planning sheet divides the loss from waiting by job size",
+    "long list of ideas, want to do those first that bleed money while they wait",
+    "scaled agile course where we divided importance points by size points to sort the list",
+    "i divide one number by the other and the highest result goes on top",
+    "urgency divided by duration ranking",
+    "like a waiting room, quick serious cases go before long harmless ones, for features"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "WSJF, Scaled Agile Framework",
+      "url": "https://framework.scaledagile.com/wsjf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cost of delay",
+      "url": "https://en.wikipedia.org/wiki/Cost_of_delay",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Pi type",
+  "aka": ["Dependent function type", "Dependent product type", "Π-type"],
+  "meaning": "Describe a function whose kind of answer depends on the actual input: given the number 3, it must return a list of exactly three items.",
+  "definition": "Dependent type of functions whose result type varies with the argument value.",
+  "phrases": [
+    "the kind of result should change with the value I pass in",
+    "state that a function given n returns a list of length n",
+    "for all in a proof assistant written like a function arrow",
+    "my function makes a list of n zeros and its declared answer should mention that n",
+    "agda writes (n : nat) → vec a n, the name comes back after the arrow",
+    "coq shows forall n, and what stands behind it has n in it again",
+    "declared return kind mentions argument value",
+    "the number i press on the machine decides which kind of thing falls out, as a function"
+  ],
+  "examples": [
+    {
+      "work": "Agda",
+      "kind": "software",
+      "year": null,
+      "how": "Function types can name their argument and use it in the result."
+    },
+    {
+      "work": "Lean",
+      "kind": "software",
+      "year": null,
+      "how": "Universal statements and ordinary functions share the same dependent function type."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Well-typed programs can't be blamed",
+      "url": "https://homepages.inf.ed.ac.uk/wadler/papers/blame/blame.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dependent type",
+      "url": "https://en.wikipedia.org/wiki/Dependent_type",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

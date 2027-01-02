@@ -1,0 +1,38 @@
+{
+  "term": "Box plot",
+  "aka": ["box-and-whisker plot"],
+  "meaning": "A rectangle with a line inside and a thin arm at each end that sums up many values: where the middle half lies and how far the rest reaches.",
+  "definition": "Distribution chart showing quartiles as a box with median line, plus whiskers and outliers.",
+  "phrases": [
+    "rectangle with a line in it and arms sticking out both sides",
+    "compare the spread of test scores of several classes",
+    "science graph with small boxes, thin lines and a few lone dots",
+    "two groups have equal averages but one is far more scattered, how to show that",
+    "ti-84 calculator draws a flat rectangle with a stroke inside from my list",
+    "a rectangle with a stroke through it, a stick on each end and some stray dots",
+    "median, middle half, sticks, stray dots",
+    "looks like a syringe lying down, our lab uses it for blood values"
+  ],
+  "examples": [
+    {
+      "work": "Exploratory Data Analysis",
+      "kind": "book",
+      "year": 1977,
+      "how": "John Tukey explains the chart as a quick way to summarize data."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Reference Lines, Bands, Distributions, and Boxes, Tableau",
+      "url": "https://help.tableau.com/current/pro/desktop/en-us/reference_lines.htm",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Box plot",
+      "url": "https://en.wikipedia.org/wiki/Box_plot",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

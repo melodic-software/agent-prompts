@@ -1,0 +1,38 @@
+{
+  "term": "Spatial UI",
+  "aka": ["Spatial interface"],
+  "meaning": "Signs, outlines or floating text appear at places within the game's scenery to guide you, although the characters themselves cannot see them.",
+  "definition": "Interface placed in the game's 3D space but outside its fiction, unseen by characters.",
+  "phrases": [
+    "mission text that looks projected on the walls in Splinter Cell Conviction",
+    "put hints into the scene itself instead of the corners of the screen",
+    "glowing trail on the ground that only the player notices",
+    "hints in the corners get overlooked, put them right at the door in the scene",
+    "the colored driving line on the road in forza",
+    "there's writing floating over the bridge but my hero never looks at it",
+    "floating hints inside 3d scene",
+    "like the yellow line on tv football that the players on the field can't see"
+  ],
+  "examples": [
+    {
+      "work": "Tom Clancy's Splinter Cell: Conviction",
+      "kind": "game",
+      "year": 2010,
+      "how": "Mission goals appear as large text projected onto walls and buildings."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Video Game UI Basics: How Menus, HUDs, and Feedback Help Players",
+      "url": "https://unity.com/blog/video-game-ui-ux-basics",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "User interface design in video games",
+      "url": "https://www.gamedeveloper.com/design/user-interface-design-in-video-games",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

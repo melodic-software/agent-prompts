@@ -1,0 +1,31 @@
+{
+  "term": "Post-filtering",
+  "aka": [],
+  "meaning": "The search first picks its best matches and only then throws out those that break a condition such as price or language, so sometimes too few are left.",
+  "definition": "Filtering applied after search has selected its top results, which can leave too few.",
+  "phrases": [
+    "asked for ten results in my price range and got only two",
+    "apply the category condition after the similarity search, not before",
+    "vector database returns almost nothing when I add a strict condition",
+    "user picks 'vegan only' and the recipe finder shows two dishes though we have hundreds",
+    "pgvector with a where clause gave me three rows although i asked for twenty",
+    "it grabs the closest ten, then crosses out the wrong ones and leaves gaps",
+    "remove unsuitable hits after searching",
+    "like casting ten actors and only then asking who can ride a horse"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Azure AI Search: Filters in vector queries",
+      "url": "https://learn.microsoft.com/en-us/azure/search/vector-search-filters",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Complete Guide to Filtering in Vector Search",
+      "url": "https://qdrant.tech/articles/vector-search-filtering/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

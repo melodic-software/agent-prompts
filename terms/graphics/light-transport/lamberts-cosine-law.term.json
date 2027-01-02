@@ -1,0 +1,37 @@
+{
+  "term": "Lambert's cosine law",
+  "aka": ["cosine law"],
+  "meaning": "Surfaces get dimmer the more they turn away from the light, following a simple angle rule.",
+  "definition": "Law that a diffuse surface's radiant intensity, like any surface's irradiance, varies with the angle's cosine.",
+  "phrases": [
+    "surface gets darker as it tilts away from the lamp",
+    "basic shading rule for matte objects",
+    "why is the side of a ball dimmer than the front",
+    "dot product of normal and light direction meaning",
+    "angle rule for how much light lands",
+    "first lighting formula in every shader tutorial",
+    "sunlight is weaker at a slant, what is the rule",
+    "my matte sphere shading math"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Cartoon Style Rendering",
+      "url": "https://cg.tuwien.ac.at/courses/Seminar/WS2007/comicstyle.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Nathan Jarvis Final Thesis Jan 2014",
+      "url": "https://eprints.hud.ac.uk/id/eprint/19756/1/Nathan_Jarvis_-_Final_Thesis_-_Jan_2014.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Radiant intensity",
+      "url": "https://en.wikipedia.org/wiki/Radiant_intensity",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

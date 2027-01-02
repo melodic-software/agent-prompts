@@ -1,0 +1,37 @@
+{
+  "term": "Timecode",
+  "aka": ["SMPTE timecode"],
+  "meaning": "A running number in hours, minutes, seconds and frames that gives every single picture of a recording its own address, so that everyone can point to the same one.",
+  "definition": "Address in hours, minutes, seconds and frames uniquely labeling each frame of a recording.",
+  "phrases": [
+    "what are the four pairs of numbers running on raw film footage",
+    "how do I tell my editor exactly which picture I mean",
+    "several cameras and a sound recorder need matching clock numbers",
+    "director writes the bit where she laughs and i can't find it, we need exact addresses",
+    "deleted scenes on dvds have a strip of ticking digits at the bottom",
+    "the last two digits race up to 24 and start again",
+    "hours minutes seconds frames numbers",
+    "every spot on a map has coordinates, what has every picture in a film"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Elements Catalog",
+      "url": "https://developer.apple.com/library/archive/documentation/AppleApplications/Reference/FinalCutPro_XML/Elements/Elements.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SMPTE timecode",
+      "url": "https://en.wikipedia.org/wiki/SMPTE_timecode",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "export.rs - source",
+      "url": "https://docs.rs/oximedia-edit/0.1.8/src/oximedia_edit/export.rs.html",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

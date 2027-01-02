@@ -1,0 +1,31 @@
+{
+  "term": "Allowed downtime",
+  "aka": ["downtime budget"],
+  "meaning": "The promise of being up 99.9 percent of the time, turned into the hours or minutes per month or year that the service may be unavailable.",
+  "definition": "Downtime per period that an availability target permits.",
+  "phrases": [
+    "how many minutes a month may we be offline at 99.9 percent",
+    "want to turn our uptime percentage into hours per year",
+    "hosting contract says 99.95 percent, what does that mean in minutes",
+    "boss promised customers three nines, how long may we really be off",
+    "that uptime.is website where i type a percentage and get minutes",
+    "i calculate 0.1 percent of 30 days and get about 43 minutes",
+    "minutes offline per month permitted",
+    "how long can the shop's computer sleep each year before we break our word"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "5 nines",
+      "url": "https://en.wikipedia.org/wiki/5_nines",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is an error budget—and why does it matter? | Atlassian | Atlassian",
+      "url": "https://www.atlassian.com/incident-management/kpis/error-budget",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

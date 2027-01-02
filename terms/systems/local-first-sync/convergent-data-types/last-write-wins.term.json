@@ -1,0 +1,44 @@
+{
+  "term": "Last-write-wins",
+  "aka": ["LWW", "Last-writer-wins"],
+  "meaning": "When two devices changed the same thing, the newer change is simply kept and the older one silently disappears.",
+  "definition": "Conflict resolution rule that keeps the value with the latest timestamp and discards concurrent others.",
+  "phrases": [
+    "newest change is kept and the other one silently vanishes",
+    "simplest rule to decide between two clashing edits",
+    "changed a contact on phone and laptop, one edit disappeared",
+    "i lost an hour of edits because my phone saved after my laptop",
+    "cassandra database keeps whichever value has the latest timestamp",
+    "the older text is just gone and the app never asked me",
+    "latest timestamp beats earlier change",
+    "two kids paint over the same wall and only the top coat shows"
+  ],
+  "examples": [
+    {
+      "work": "Apache Cassandra",
+      "kind": "software",
+      "year": null,
+      "how": "Keeps the cell value with the newest timestamp."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Eventual consistency",
+      "url": "https://en.wikipedia.org/wiki/Eventual_consistency",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Architecture Of Local-First Web Development — Smashing Magazine",
+      "url": "https://smashingmagazine.com/2026/05/architecture-local-first-web-development/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

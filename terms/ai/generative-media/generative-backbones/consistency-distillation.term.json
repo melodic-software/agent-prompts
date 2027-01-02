@@ -1,0 +1,31 @@
+{
+  "term": "Consistency distillation",
+  "aka": [],
+  "meaning": "A slow picture-making AI teaches a fast copy to jump from any stage of the noise straight to the same finished picture, in one or a few steps.",
+  "definition": "Diffusion distillation training a student to map any point on a teacher's probability flow ODE trajectory to its endpoint.",
+  "phrases": [
+    "train a copy that skips most steps of image generation",
+    "get a usable picture in four steps instead of fifty",
+    "add-on that made Stable Diffusion almost instant on my computer",
+    "my laptop is too slow for fifty rounds, i want a student model that leaps to the end",
+    "how was the lcm add-on for stable diffusion trained",
+    "no matter how grainy it still is, one leap gives the same end picture",
+    "jump from any noise to result",
+    "pupil who can finish the master's half-done drawing from any point in one stroke"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Consistency Models",
+      "url": "https://ar5iv.labs.arxiv.org/html/2303.01469",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The paradox of diffusion distillation",
+      "url": "https://sander.ai/2024/02/28/paradox.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

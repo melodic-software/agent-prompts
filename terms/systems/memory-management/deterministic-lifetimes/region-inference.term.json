@@ -1,0 +1,38 @@
+{
+  "term": "Region inference",
+  "aka": [],
+  "meaning": "The compiler itself works out into which group of memory each value goes, and when a whole group can be thrown away at once.",
+  "definition": "Static analysis assigning allocations to memory regions and deciding when each region is freed.",
+  "phrases": [
+    "free memory in batches without writing any cleanup code",
+    "have the compiler decide when whole groups of memory can go",
+    "how did the ML Kit run without a garbage collector",
+    "no garbage collector pauses and no free calls, the compiler should plan all the memory",
+    "tofte and talpin's stack of memory areas for standard ml",
+    "i wrote no cleanup at all, yet the output has letregion around my code",
+    "compiler groups allocations, frees groups together",
+    "the waiter works out which glasses belong to which party and clears each table in one go"
+  ],
+  "examples": [
+    {
+      "work": "ML Kit",
+      "kind": "software",
+      "year": null,
+      "how": "A Standard ML compiler that manages memory with inferred regions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Region inference",
+      "url": "https://en.wikipedia.org/wiki/Region_inference",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memory Management Reference: Glossary R",
+      "url": "https://www.memorymanagement.org/glossary/r.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Filming location",
+  "aka": ["location", "shooting location"],
+  "meaning": "A real place, such as a street, castle or beach, where a movie scene is shot instead of on a set built in a studio.",
+  "definition": "Real-world place away from the studio where scenes are shot, playing itself or doubling elsewhere.",
+  "phrases": [
+    "where was this movie scene shot in real life",
+    "I want to shoot my scene in a real house, not a studio",
+    "which real city stands in for King's Landing in Game of Thrones",
+    "renting a studio is too expensive, can we just shoot at my aunt's farm",
+    "the stairs from the joker movie in the bronx where people go to dance",
+    "i stood on that bridge and recognized it from the movie",
+    "real place used in film",
+    "travel customers keep asking for the beach from mamma mia, is it real"
+  ],
+  "examples": [
+    {
+      "work": "Game of Thrones",
+      "kind": "series",
+      "year": 2011,
+      "how": "Dubrovnik's old town in Croatia stands in for King's Landing."
+    },
+    {
+      "work": "The Lord of the Rings: The Fellowship of the Ring",
+      "kind": "film",
+      "year": 2001,
+      "how": "Landscapes across New Zealand stand in for Middle-earth."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Filming location",
+      "url": "https://en.wikipedia.org/wiki/Filming_location",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Production Design Explained: Research to VFX | StudioBinder",
+      "url": "https://www.studiobinder.com/videos/production-design-explained/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

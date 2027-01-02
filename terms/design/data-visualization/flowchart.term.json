@@ -1,0 +1,49 @@
+{
+  "term": "Flowchart",
+  "aka": [],
+  "meaning": "A drawing of boxes, diamonds and arrows showing what happens first, what comes next and where choices split the path.",
+  "definition": "Diagram of a process or algorithm as steps and decisions connected by arrows.",
+  "phrases": [
+    "boxes and arrows showing steps",
+    "draw yes or no decisions of a process",
+    "diagram with diamonds and rectangles",
+    "I want to map out how my program logic goes",
+    "picture of what happens next depending on answers",
+    "visual instructions with branching arrows",
+    "chart for a troubleshooting procedure",
+    "workflow drawing for a manual"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "- Resource library",
+      "url": "https://www.figma.com/resource-library/what-is-a-swimlane-diagram/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "An introduction to process mapping",
+      "url": "https://www.oracle.com/ce-help/playbook/ar03-an-introduction-to-process-mapping",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Flowchart",
+      "url": "https://en.wikipedia.org/wiki/Flowchart",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Flow Chart | Data Viz Project",
+      "url": "https://datavizproject.com/data-type/flow-chart/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Transform teamwork with Confluence. See why Confluence is the content collaboration hub for all teams.Get it free",
+      "url": "https://www.atlassian.com/work-management/project-management/process-mapping",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

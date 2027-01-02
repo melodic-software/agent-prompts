@@ -1,0 +1,37 @@
+{
+  "term": "Feature store",
+  "aka": [],
+  "meaning": "One shared place where a company keeps the ready-computed inputs for its prediction programs, so that training and live use get exactly the same values.",
+  "definition": "Central repository that manages and serves features consistently for training and inference.",
+  "phrases": [
+    "every team computes average customer spending again and gets different numbers",
+    "training and the live service should use the same calculated inputs",
+    "fraud check needs a customer's last-hour totals within milliseconds",
+    "in training the average covered 30 days, in the live app 28, and nobody noticed",
+    "uber's michelangelo had a shared shelf of ready inputs for all its teams",
+    "i look up customer 4711 and get all her precalculated numbers at once",
+    "shared shelf for model inputs",
+    "one central kitchen preps the ingredients for all our restaurants, i want that for predictions"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Feast documentation",
+      "url": "https://docs.feast.dev/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Apache Hudi: Table & Query Types",
+      "url": "https://hudi.apache.org/docs/table_types",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Feature store",
+      "url": "https://en.wikipedia.org/wiki/Feature_store",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

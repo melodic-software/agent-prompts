@@ -1,0 +1,37 @@
+{
+  "term": "Dead code elimination",
+  "aka": ["DCE", "Dead-code removal"],
+  "meaning": "The compiler leaves out calculations whose results nobody uses, so the finished program is smaller and does no pointless work.",
+  "definition": "Optimization removing code whose results cannot affect program output, such as unused computations.",
+  "phrases": [
+    "compiler deleted my calculation because I never used the result",
+    "my speed test shows zero time because the work disappeared",
+    "make the finished app smaller by leaving out unused stuff",
+    "i left an old calculation in, does it still cost time in the shipped app",
+    "google benchmark has donotoptimize so that my test isn't thrown away",
+    "i add up a billion numbers, never print them, and the program ends instantly",
+    "remove useless instructions automatically",
+    "marie kondo for programs, whatever nobody needs goes out"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Options That Control Optimization (GCC)",
+      "url": "https://gcc.gnu.org/onlinedocs/gcc/Optimize-Options.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MLIR Glossary",
+      "url": "https://mlir.llvm.org/getting_started/Glossary/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dead-code elimination",
+      "url": "https://en.wikipedia.org/wiki/Dead-code_elimination",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

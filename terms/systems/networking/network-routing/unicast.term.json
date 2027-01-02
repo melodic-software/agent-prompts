@@ -1,0 +1,31 @@
+{
+  "term": "Unicast",
+  "aka": ["IP unicast"],
+  "meaning": "Sending from one computer to exactly one other computer, the normal case on the internet. A thousand viewers then need a thousand separate copies.",
+  "definition": "One-to-one delivery from a single sender to a single receiver identified by its address.",
+  "phrases": [
+    "each viewer gets their own copy of the live stream",
+    "send to just one device instead of everyone on the network",
+    "bandwidth grows with every viewer because each copy is sent separately",
+    "company town hall video to 800 desks kills our line, everyone pulls their own",
+    "plex at home sends a separate stream to every tv",
+    "only my pc receives this message, the others in the room see nothing",
+    "one sender one receiver address type",
+    "whispering to one pupil instead of talking to the class, computer word for it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 4291: IP Version 6 Addressing Architecture",
+      "url": "https://www.rfc-editor.org/rfc/rfc4291.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unicast",
+      "url": "https://en.wikipedia.org/wiki/Unicast",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

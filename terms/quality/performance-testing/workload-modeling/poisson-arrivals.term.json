@@ -1,0 +1,31 @@
+{
+  "term": "Poisson arrivals",
+  "aka": ["Poisson arrival process"],
+  "meaning": "Test requests come in like customers at a shop door: each independent of the others, sometimes three at once, then none for a while, yet with a steady average.",
+  "definition": "Arrival process with independent arrivals at a constant mean rate and exponentially distributed interarrival times.",
+  "phrases": [
+    "real visitors come in clumps, my test sends them like a metronome",
+    "make test requests come at random moments with a fixed average",
+    "phone calls reaching a call center at irregular moments",
+    "evenly spaced test traffic hides the queues, i want natural clumps and gaps",
+    "you wait ages for a bus and then three come at once, test requests like that",
+    "sometimes four in a blink, then nothing for a second, still 50 a second overall",
+    "random clumpy requests steady average",
+    "raindrops on a tin roof have no beat, can my fake visitors come like that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Open Versus Closed: A Cautionary Tale (paper)",
+      "url": "https://www.usenix.org/legacy/event/nsdi06/tech/full_papers/schroeder/schroeder.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Arrival theorem",
+      "url": "https://en.wikipedia.org/wiki/Arrival_theorem",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

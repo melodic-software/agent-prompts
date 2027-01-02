@@ -1,0 +1,44 @@
+{
+  "term": "SAST",
+  "aka": ["Static application security testing"],
+  "meaning": "Scanning your own program's code for weaknesses that attackers could exploit, without starting the program.",
+  "definition": "Security testing that analyzes source code, bytecode or binaries for vulnerabilities without running the application.",
+  "phrases": [
+    "find places hackers could abuse in my code before it goes live",
+    "want every pull request scanned for injection holes and hardcoded passwords",
+    "auditors ask whether we scan our code for weaknesses",
+    "customer wants proof that we look for security holes in our source before release",
+    "semgrep and sonarqube complain about sql strings in my code, what kind of tool is that",
+    "a bot commented on my pull request that my password handling is unsafe",
+    "source code security scan tools",
+    "building inspector who reads the blueprints for weak doors, but for apps and burglars"
+  ],
+  "examples": [
+    {
+      "work": "Semgrep",
+      "kind": "software",
+      "year": null,
+      "how": "Matches code against rules, many of them about security."
+    },
+    {
+      "work": "SonarQube",
+      "kind": "software",
+      "year": null,
+      "how": "Reports security problems along with other findings in code."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Static application security testing",
+      "url": "https://en.wikipedia.org/wiki/Static_application_security_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Source Code Analysis Tools, OWASP",
+      "url": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

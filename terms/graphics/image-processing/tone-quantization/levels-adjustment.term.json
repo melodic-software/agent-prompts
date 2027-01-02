@@ -1,0 +1,31 @@
+{
+  "term": "Levels adjustment",
+  "aka": ["Levels"],
+  "meaning": "Three sliders under a small brightness chart set what counts as black, what counts as white and where the middle gray lies.",
+  "definition": "Tonal adjustment that remaps an image through black point, white point and midtone settings.",
+  "phrases": [
+    "my scan looks gray and flat, want real black and real white",
+    "drag three little triangles under the brightness graph",
+    "make the paper pure white and the ink pure black",
+    "pencil drawing scan is gray on gray, the paper should be white",
+    "photoshop ctrl l window with the mountain and three arrows",
+    "i push the black arrow to where the hill starts and the picture gets deeper",
+    "black point white point middle sliders",
+    "photo like washed out laundry, tell it what real black is and what real white is"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Levels - GIMP documentation",
+      "url": "https://docs.gimp.org/2.10/en/gimp-tool-levels.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "darktable user manual: tone curve",
+      "url": "https://docs.darktable.org/usermanual/4.0/en/module-reference/processing-modules/tone-curve/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

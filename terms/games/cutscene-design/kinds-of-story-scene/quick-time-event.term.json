@@ -1,0 +1,62 @@
+{
+  "term": "Quick-time event",
+  "aka": ["QTE"],
+  "meaning": "During a dramatic film-like scene a button symbol suddenly flashes up, and you must press it within a moment or your character gets hurt or dies.",
+  "definition": "Context-sensitive prompt demanding a timed input, typically during a cinematic action sequence.",
+  "phrases": [
+    "button suddenly pops up during a cutscene and I die if I miss",
+    "I want players to press buttons during a movie-like action scene",
+    "boulder chase in Resident Evil 4 where you mash a button",
+    "my fight scenes are films that people watch with their hands in their lap",
+    "shenmue, hit the right button now or ryo gets punched in the face",
+    "big x on the screen, i was too late, and he fell off the cliff",
+    "press button prompt during cutscene",
+    "simon says in the middle of the movie, and if i am slow the hero is toast"
+  ],
+  "examples": [
+    {
+      "work": "Resident Evil 4",
+      "kind": "game",
+      "year": 2005,
+      "how": "Prompts during cutscenes and attacks must be answered to avoid death."
+    },
+    {
+      "work": "Until Dawn",
+      "kind": "game",
+      "year": 2015,
+      "how": "Timed button presses help decide whether characters survive."
+    },
+    {
+      "work": "Heavy Rain",
+      "kind": "game",
+      "year": 2010,
+      "how": "Most action scenes are played through timed prompts."
+    },
+    {
+      "work": "Shenmue",
+      "kind": "game",
+      "year": 1999,
+      "how": "Chases and fights contain sudden button prompts."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Xbox Accessibility Guideline 107: Input",
+      "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/107",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Quick time event",
+      "url": "https://en.wikipedia.org/wiki/Quick_time_event",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Action Command (Super Mario Wiki)",
+      "url": "https://www.mariowiki.com/Action_Command",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

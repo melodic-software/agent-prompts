@@ -1,0 +1,38 @@
+{
+  "term": "Gulf of evaluation",
+  "aka": [],
+  "meaning": "You did something with a device, but you cannot tell whether it worked or what state the thing is in now.",
+  "definition": "Gap between the system state as presented and the user's ability to perceive and interpret it.",
+  "phrases": [
+    "pressed the button and cannot tell if it worked",
+    "make it obvious what the machine is doing now",
+    "is the washing machine running or still waiting",
+    "customers pay twice because they can't see whether the first time went through",
+    "the hotel thermostat where i turn the dial and never learn if it does anything",
+    "i pushed something, it beeped, and now i have no clue what it's doing",
+    "unclear device status after action",
+    "is the oven hot yet, granny opens the door and sticks her hand in"
+  ],
+  "examples": [
+    {
+      "work": "The Design of Everyday Things",
+      "kind": "book",
+      "year": 1988,
+      "how": "Don Norman explains it as one of two gaps between people and devices."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gulf of evaluation",
+      "url": "https://en.wikipedia.org/wiki/Gulf_of_evaluation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Two UX Gulfs: Evaluation and Execution (Nielsen Norman Group)",
+      "url": "https://www.nngroup.com/articles/two-ux-gulfs-evaluation-execution/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

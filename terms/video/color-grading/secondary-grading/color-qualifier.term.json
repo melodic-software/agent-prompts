@@ -1,0 +1,43 @@
+{
+  "term": "Color qualifier",
+  "aka": ["qualifier", "secondary key"],
+  "meaning": "Selecting only the parts of a shot that have a certain color or brightness, such as a blue sky, to change them and leave everything else alone.",
+  "definition": "Keying tool that isolates pixels by hue, saturation or luminance range for secondary color correction.",
+  "phrases": [
+    "make only the red dress brighter and leave everything else alone",
+    "select all the sky in my video by its color",
+    "edges flicker when I change just one color in a clip",
+    "the grass is too yellow but when i fix it the faces change too",
+    "davinci resolve eyedropper, everything except the color i clicked turns gray",
+    "i click on the blue sky and can darken just that",
+    "pick one color in clip",
+    "pull only the yellow weeds out of the picture and leave the rest standing"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Boris FX Post-Production Blog",
+      "url": "https://borisfx.com/blog/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Color Grading | Meaning and How It Differs From Correction | FilmDaft",
+      "url": "https://filmdaft.com/color-grading/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Color Grading vs. Color Correction Process for Video",
+      "url": "https://www.studiobinder.com/blog/color-grading-vs-color-correction-process/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

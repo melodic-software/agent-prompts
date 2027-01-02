@@ -1,0 +1,50 @@
+{
+  "term": "IMAX 1.43:1",
+  "aka": ["1.43:1"],
+  "meaning": "The tallest, almost square picture of a famous giant-screen cinema brand, filling the whole wall from floor to ceiling in only a few theaters.",
+  "definition": "Tallest IMAX aspect ratio, used by 15/70 film and some dual-laser theaters.",
+  "phrases": [
+    "giant movie screen almost as tall as it is wide",
+    "find a theater that shows the full height of Oppenheimer",
+    "picture suddenly filled the wall from floor to ceiling",
+    "where do i have to travel to see the whole towering image nolan shot",
+    "sinners had scenes that went all the way up on the very biggest screens",
+    "i had to lift my head, the wall was high as a house and nearly square",
+    "tallest giant screen squarish film",
+    "our class saw a whale film on a wall like a gigantic square"
+  ],
+  "examples": [
+    {
+      "work": "Sinners",
+      "kind": "film",
+      "year": 2025,
+      "how": "Some scenes grow to the full height in theaters equipped for it."
+    },
+    {
+      "work": "Dune: Part Two",
+      "kind": "film",
+      "year": 2024,
+      "how": "Shown in the tallest shape in a small number of theaters."
+    }
+  ],
+  "sources": [
+    {
+      "title": "IMAX",
+      "url": "https://en.wikipedia.org/wiki/IMAX",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is IMAX? | Formats, Screen Sizes and IMAX vs Regular | FilmDaft",
+      "url": "https://filmdaft.com/what-is-imax/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Widescreen.org",
+      "url": "https://www.widescreen.org/aspect_ratios.shtml",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

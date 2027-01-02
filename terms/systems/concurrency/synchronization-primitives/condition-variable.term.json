@@ -1,0 +1,37 @@
+{
+  "term": "Condition variable",
+  "aka": ["Condvar"],
+  "meaning": "I want a part of my program to sleep until something it needs becomes true, and another part to wake it, instead of checking over and over.",
+  "definition": "Synchronization primitive on which threads atomically release a mutex and block until signaled to recheck a condition.",
+  "phrases": [
+    "let a thread sleep until the queue has something in it",
+    "my loop that checks for work eats the whole processor",
+    "wait and notify in Java, what is that mechanism called",
+    "my consumer runs circles around an empty list, how can it nap until i ring",
+    "python threading has a thing with wait and notify_all next to lock, what for",
+    "my thread wakes up though nothing happened, so i must check again in a while loop",
+    "thread sleep until signalled",
+    "the cook rings a bell and the waiter comes, until then he dozes, in code"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "C++ Core Guidelines",
+      "url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Monitor Object - Douglas C. Schmidt",
+      "url": "https://www.dre.vanderbilt.edu/~schmidt/PDF/monitor.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Condition variable",
+      "url": "https://en.wikipedia.org/wiki/Condition_variable",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

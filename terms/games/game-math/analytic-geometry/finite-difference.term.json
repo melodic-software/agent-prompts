@@ -1,0 +1,37 @@
+{
+  "term": "Finite difference",
+  "aka": [],
+  "meaning": "Estimating how steeply something changes at a spot by reading its value a tiny step away and comparing the two readings.",
+  "definition": "Difference of function values at nearby points, divided by their spacing to approximate a derivative.",
+  "phrases": [
+    "estimate a slope when I can only read values, not the formula",
+    "find which way a surface faces by sampling heights right beside it",
+    "get speed from two positions measured a moment apart",
+    "my wave function is too messy for calculus, i just need its steepness here",
+    "those highway cameras that work out your speed from two photos some way apart",
+    "i read the height here and one step further and divide by the step",
+    "slope from two nearby samples",
+    "hiker, i check my height every ten paces to tell how steep it is"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Spherical Hermite Maps",
+      "url": "https://arxiv.org/pdf/2602.20063",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Finite difference",
+      "url": "https://en.wikipedia.org/wiki/Finite_difference",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sponsored Feature: Fluid Simulation for Video Games (Part 2)",
+      "url": "https://www.gamedeveloper.com/game-platforms/sponsored-feature-fluid-simulation-for-video-games-part-2-",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Central differential privacy",
+  "aka": ["Global differential privacy"],
+  "meaning": "One trusted organization collects everyone's true answers and adds random noise only to the published totals, so no single person's answer shows.",
+  "definition": "Differential privacy model where a trusted curator holds raw data and adds noise to released results.",
+  "phrases": [
+    "add noise to published statistics after collecting the real answers",
+    "one trusted party holds raw data but only releases blurred results",
+    "census office slightly changes published counts to protect residents",
+    "institute may see the real salaries, but printed averages must not reveal anyone",
+    "wikipedia's visits per country are published slightly wrong on purpose",
+    "i give the office my honest answer, and they scramble only the final number",
+    "trusted collector adds randomness to totals",
+    "teacher knows every grade and tells parents only a slightly fudged average"
+  ],
+  "examples": [
+    {
+      "work": "2020 United States census",
+      "kind": "event",
+      "year": 2020,
+      "how": "Noise was added centrally to published population tables."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Local differential privacy",
+      "url": "https://en.wikipedia.org/wiki/Local_differential_privacy",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Local vs. central differential privacy",
+      "url": "https://desfontain.es/blog/local-global-differential-privacy.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

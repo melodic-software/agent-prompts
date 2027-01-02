@@ -1,0 +1,44 @@
+{
+  "term": "OCSP stapling",
+  "aka": ["TLS certificate status request extension"],
+  "meaning": "The website itself brings a fresh signed note from its ID issuer saying the ID is not cancelled, so visitors need not ask the issuer.",
+  "definition": "TLS extension in which the server sends a signed OCSP response with its certificate.",
+  "phrases": [
+    "server sends proof itself that its certificate has not been revoked",
+    "avoid the extra lookup to the certificate issuer on each first visit",
+    "nginx setting that attaches the issuer's status answer to the handshake",
+    "browsers tell the certificate office which sites people open, can my server spare them that",
+    "caddy does it by itself, keeps a fresh not-revoked note ready for visitors",
+    "test tool says the server sent no status response along with its certificate",
+    "server attaches proof certificate not revoked",
+    "bring a fresh doctor's note yourself, so the school needn't phone the doctor"
+  ],
+  "examples": [
+    {
+      "work": "Apache HTTP Server",
+      "kind": "software",
+      "year": null,
+      "how": "Its TLS module can cache and send the issuer's answer."
+    },
+    {
+      "work": "NGINX",
+      "kind": "software",
+      "year": null,
+      "how": "Can fetch the status answer and attach it to TLS connections."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 6961: The TLS Multiple Certificate Status Request Extension",
+      "url": "https://www.rfc-editor.org/rfc/rfc6961.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OCSP stapling",
+      "url": "https://en.wikipedia.org/wiki/OCSP_stapling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

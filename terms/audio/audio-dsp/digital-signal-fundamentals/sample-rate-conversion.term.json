@@ -1,0 +1,31 @@
+{
+  "term": "Sample rate conversion",
+  "aka": ["SRC", "audio resampling", "resampling"],
+  "meaning": "Changing a recording from 48,000 stored measurements per second to 44,100, or the other way, so that it fits another device without changing speed or pitch.",
+  "definition": "Conversion of a digital signal to another sample rate without changing its speed or pitch.",
+  "phrases": [
+    "turn a 48 kHz file into 44.1 kHz without changing its pitch",
+    "imported audio runs slightly slow because the project uses another kHz setting",
+    "get video sound ready for a music CD",
+    "my phone recording and my project have different khz, how do i make them match",
+    "windows turns all my music into 48000 before it reaches the speakers, what is that step",
+    "i export a 48000 file as 44100 and it sounds the same and lasts as long",
+    "change khz, keep speed and tune",
+    "knit the same scarf with fewer stitches but the same length, only it is a recording"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Enhanced Audio foundations • Audio • 6000.7 • Unity Editor",
+      "url": "https://docs.unity.com/en-us/engine/6000.7/manual/audio/foundations",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sample-rate conversion",
+      "url": "https://en.wikipedia.org/wiki/Sample-rate_conversion",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

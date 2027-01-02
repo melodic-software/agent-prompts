@@ -1,0 +1,38 @@
+{
+  "term": "Error message",
+  "aka": [],
+  "meaning": "The text that a program shows when something has gone wrong, such as \"File not found\" or \"No connection\".",
+  "definition": "System message reporting a failed operation or rejected input.",
+  "phrases": [
+    "a box popped up saying that the file could not be opened",
+    "what should the app say when the payment fails",
+    "the blue screen that Windows shows when it crashes",
+    "when the upload fails nothing appears, we should tell people",
+    "that '404 not found' page when a website address is dead",
+    "a red line appeared under the field saying the number is not valid",
+    "text when something breaks",
+    "the computer is complaining again and i don't get what it wants"
+  ],
+  "examples": [
+    {
+      "work": "Google Chrome",
+      "kind": "software",
+      "year": null,
+      "how": "Shows a page that explains why a website cannot be reached."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Error message",
+      "url": "https://en.wikipedia.org/wiki/Error_message",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Error-Message Guidelines - Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/error-message-guidelines/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

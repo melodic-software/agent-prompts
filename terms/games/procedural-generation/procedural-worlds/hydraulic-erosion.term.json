@@ -1,0 +1,31 @@
+{
+  "term": "Hydraulic erosion",
+  "aka": ["Water erosion"],
+  "meaning": "Simulated rain runs down a computer-made mountain, carves gullies into the slopes and drops the loosened soil in the valleys, so the land looks old and natural.",
+  "definition": "Terrain erosion simulation in which flowing water dissolves, transports and deposits sediment.",
+  "phrases": [
+    "my generated mountains look like lumpy noise, not like real weathered ones",
+    "simulate rain carving valleys into terrain",
+    "little gullies and fans of soil at the foot of digital mountains",
+    "mountains from my program look like egg cartons, they need washed out gullies",
+    "sebastian lague video with thousands of droplets running down a mountain",
+    "i let it rain for a while and the slope gets grooves",
+    "water wears down terrain simulation",
+    "sandcastle after a shower, that is how my hills should look"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Realtime Procedural Terrain Generation",
+      "url": "https://web.mit.edu/cesium/Public/terrain.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Procedural Hydrology: Dynamic Lake and River Simulation",
+      "url": "https://nickmcd.me/2020/04/15/procedural-hydrology/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

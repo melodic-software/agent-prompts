@@ -1,0 +1,31 @@
+{
+  "term": "Abuse case",
+  "aka": [],
+  "meaning": "Before building a feature, you write a short story of how someone with bad intentions would use it to cause harm, next to the stories of normal use.",
+  "definition": "Specification scenario, modeled on a use case, in which an actor uses the system to cause harm.",
+  "phrases": [
+    "our feature descriptions only cover honest users, never someone trying to do harm",
+    "I want to write down how a criminal would use our new feature",
+    "planning meeting where we describe a scammer's steps through our refund form",
+    "team only plans for nice customers, how do we get the nasty ones into our planning",
+    "apple airtag, did nobody write down beforehand how a stalker would use it",
+    "on the card i wrote, as a thief i want to reset someone else's password",
+    "user story from attacker's view",
+    "grandma always asks what a crook could do with it, is there a written form for that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Abuse case",
+      "url": "https://en.wikipedia.org/wiki/Abuse_case",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OWASP Abuse Case Cheat Sheet",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Abuse_Case_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Internal developer platform",
+  "aka": ["IDP"],
+  "meaning": "The company's own combined set of tools and services with which its programmers can set up, release and run their software themselves, without asking the infrastructure specialists each time.",
+  "definition": "Integrated self-service tooling through which an organization's developers build, deploy and operate software.",
+  "phrases": [
+    "developers wait days for infrastructure people to set things up",
+    "one in-house system to deploy, get databases and see logs",
+    "what the infrastructure group builds so programmers can help themselves",
+    "every release goes through two ops guys who are drowning, give coders their own tools",
+    "like having our own private heroku inside the firm",
+    "at my new job i ship code and create queues all by myself with company tools",
+    "in-house toolbox, coders serve themselves",
+    "like a well equipped shared workshop where every carpenter helps himself, for coders"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "People and process | Validated Designs | HashiCorp Developer",
+      "url": "https://developer.hashicorp.com/validated-designs/boundary-operating-guides-adoption/people-and-process",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is an Internal Developer Platform?",
+      "url": "https://internaldeveloperplatform.org/what-is-an-internal-developer-platform/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Red Hat: What is a Golden Path for software development?",
+      "url": "https://www.redhat.com/en/topics/devops/golden-paths",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

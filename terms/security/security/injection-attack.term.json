@@ -1,0 +1,31 @@
+{
+  "term": "Injection attack",
+  "aka": ["injection"],
+  "meaning": "Text typed by a stranger gets treated as instructions by the program, which then does what the stranger wants.",
+  "definition": "Attack in which untrusted input is interpreted as part of a command or query.",
+  "phrases": [
+    "Someone typed code into a form and the database obeyed",
+    "user input ends up being run as a command",
+    "What is the family name for SQL and command hacks?",
+    "a quote mark in the search box breaks the site",
+    "hackers sneak instructions into a text field",
+    "input mixed into a query string is dangerous, why?",
+    "the famous joke about a student named Drop Table",
+    "stop typed text from being executed"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "SQL injection",
+      "url": "https://en.wikipedia.org/wiki/SQL_injection",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SQL Injection",
+      "url": "https://owasp.org/www-community/attacks/SQL_Injection",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

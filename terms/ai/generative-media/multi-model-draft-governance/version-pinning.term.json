@@ -1,0 +1,44 @@
+{
+  "term": "Version pinning",
+  "aka": ["Dependency pinning", "Pinning"],
+  "meaning": "You write down the exact release of each tool or package to use, so nothing newer slips in until you change that number yourself.",
+  "definition": "Requiring one exact dependency or tool version instead of a range or the latest.",
+  "phrases": [
+    "build broke overnight because a package released an update",
+    "always install exactly the same release of a package",
+    "should I write == or >= in requirements.txt",
+    "want updates only when i decide, not whenever some author publishes",
+    "docker's latest tag changed under us one morning, how do we stay on one edition",
+    "removed the little ^ before the number in package.json, is that good",
+    "fix dependency at one exact number",
+    "always order the same paint batch, never just white, and do so with software too"
+  ],
+  "examples": [
+    {
+      "work": "pip",
+      "kind": "software",
+      "year": null,
+      "how": "Requirements files can name exact versions with two equals signs."
+    }
+  ],
+  "sources": [
+    {
+      "title": "pip: Repeatable Installs",
+      "url": "https://pip.pypa.io/en/stable/topics/repeatable-installs/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Docker - Renovate documentation",
+      "url": "https://docs.renovatebot.com/docker/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SLSA: Threats and mitigations",
+      "url": "https://slsa.dev/spec/v1.0/threats",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

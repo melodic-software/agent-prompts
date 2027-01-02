@@ -1,0 +1,44 @@
+{
+  "term": "Test set",
+  "aka": ["Holdout set", "held-out set", "holdout data"],
+  "meaning": "Examples locked away from the start and used only once at the end, to see how the finished model does on cases it never met.",
+  "definition": "Data held out from training and tuning, used only for final model evaluation.",
+  "phrases": [
+    "keep some data hidden from the model for a final exam",
+    "model is perfect on its own examples, how do I check honestly",
+    "competition ranks entries on answers that nobody can see",
+    "i tried a hundred versions and need rows that none of them has influenced",
+    "sealed sat questions, i want some rows that i open only on the last day",
+    "i put 200 rows in a folder and do not look at them until i am done",
+    "untouched examples for last check",
+    "baker lets a stranger who never saw the kitchen judge the cake, once, before selling"
+  ],
+  "examples": [
+    {
+      "work": "Kaggle",
+      "kind": "website",
+      "year": null,
+      "how": "Competitions score entries on data whose answers stay hidden."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Evaluation concepts (LangSmith documentation)",
+      "url": "https://docs.langchain.com/langsmith/evaluation-concepts",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Training, validation, and test data sets",
+      "url": "https://en.wikipedia.org/wiki/Training,_validation,_and_test_data_sets",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LLM Evals: Everything You Need to Know (Hamel Husain and Shreya Shankar)",
+      "url": "https://hamel.dev/blog/posts/evals-faq/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

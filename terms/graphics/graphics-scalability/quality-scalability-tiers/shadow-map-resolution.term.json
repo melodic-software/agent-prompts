@@ -1,0 +1,37 @@
+{
+  "term": "Shadow map resolution",
+  "aka": ["shadow resolution"],
+  "meaning": "How many tiny squares the game has for drawing the dark shapes that things cast: with few, their edges look like stairs; with many, they are crisp.",
+  "definition": "Texel dimensions of a shadow map, limiting the fineness of shadow edges.",
+  "phrases": [
+    "shadow edges look like blocky stairs in my game",
+    "which graphics setting makes tree shadows crisper",
+    "shadows on the ground look pixelated up close",
+    "i have spare graphics memory and the tree shade still looks like chunky blocks",
+    "the skyrim ini number people raise from 2048 to 4096",
+    "going from low to ultra, the fence shadow turns from blobs into single bars",
+    "shadow sharpness setting 1024 2048 4096",
+    "too few stitches for the pattern, so the shadow of the leaf comes out square"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Common Techniques to Improve Shadow Depth Maps",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/dxtecharts/common-techniques-to-improve-shadow-depth-maps",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Virtual Shadow Maps in Unreal Engine",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/virtual-shadow-maps-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "3D lights and shadows - Godot documentation",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/lights_and_shadows.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

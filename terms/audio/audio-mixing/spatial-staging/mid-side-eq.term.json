@@ -1,0 +1,37 @@
+{
+  "term": "Mid-side EQ",
+  "aka": ["M/S EQ"],
+  "meaning": "Changing the tone of what sits in the middle of a stereo recording separately from what is at its edges, such as brighter edges but an unchanged singer.",
+  "definition": "Equalization that processes the mid and side signals of a stereo signal separately.",
+  "phrases": [
+    "brighten the edges of my finished song but leave the singer alone",
+    "remove bass from the sides and keep it in the middle",
+    "change the tone of only the center in a finished stereo file",
+    "cymbals at the sides are dull but if i add treble the singer gets sharp",
+    "ozone equalizer button that lets me bend a curve just for the outside",
+    "i have two curves, one for the center and one for the edges",
+    "treble for edges, not center",
+    "baker salts only the crust, i want treble on the outside of my song, not the middle"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "How to master a song from start to finish with Ozone",
+      "url": "https://izotope.com/community/blog/how-to-master-a-song-from-start-to-finish",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Equalization in Mastering: Find Perfect Tonal Balance",
+      "url": "https://www.masteringbox.com/learn/mastering-eq-guide",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "6 Strategies for Taming Midrange in a Busy Mix — Pro Audio Files",
+      "url": "https://theproaudiofiles.com/midrange-in-a-busy-mix/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

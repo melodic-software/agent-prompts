@@ -1,0 +1,57 @@
+{
+  "term": "Friends list",
+  "aka": ["Buddy list"],
+  "meaning": "One place that shows all the people I have added, who is on right now and what they are playing, so that I can join them.",
+  "definition": "Personal list of added users, usually showing online presence with message, invite and join options.",
+  "phrases": [
+    "see who is on right now and join their game",
+    "keep people I met online so we can play again",
+    "the panel with names and green dots in Steam",
+    "i met a great teammate yesterday, where do i save him so we meet again",
+    "pressing the xbox guide button to check which of my pals is playing what",
+    "a column of names, some bright, some gray, and i click one to hop in",
+    "see added people and status",
+    "a phone book that also tells me who is home and what they are up to"
+  ],
+  "examples": [
+    {
+      "work": "AOL Instant Messenger",
+      "kind": "software",
+      "year": null,
+      "how": "Its buddy list showed which contacts were signed in."
+    },
+    {
+      "work": "Steam",
+      "kind": "software",
+      "year": null,
+      "how": "Shows which friends are online and which game they are playing."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Photon Fusion 2 | Nakama Integration",
+      "url": "https://doc.photonengine.com/fusion/v2/manual/connection-and-matchmaking/authentication/nakama-integration",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cross-platform play",
+      "url": "https://en.wikipedia.org/wiki/Cross-platform_play",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Nintendo 3DS - Super Mario Wiki, the Mario encyclopedia",
+      "url": "https://www.mariowiki.com/Nintendo_3DS",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Trading - Official TF2 Wiki | Official Team Fortress Wiki",
+      "url": "https://wiki.teamfortress.com/wiki/Trading",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

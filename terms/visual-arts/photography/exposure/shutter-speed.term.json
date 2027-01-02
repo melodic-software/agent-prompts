@@ -1,0 +1,50 @@
+{
+  "term": "Shutter speed",
+  "aka": ["exposure time"],
+  "meaning": "How long the camera lets light in for one picture, which decides whether a running dog is frozen sharp or becomes a streak.",
+  "definition": "Duration for which the film or sensor is exposed, usually in fractions of a second.",
+  "phrases": [
+    "how do I freeze a jumping dog without blur",
+    "which setting makes waterfalls look silky",
+    "numbers like 1/250 on my camera dial",
+    "my son's football pictures are always smudged when he kicks",
+    "why the dirt hangs so crisp in the air in saving private ryan",
+    "the click sounds long and slow in the evening, short in the sun",
+    "freeze movement camera time setting",
+    "how long the camera keeps its eye open before it blinks"
+  ],
+  "examples": [
+    {
+      "work": "Saving Private Ryan",
+      "kind": "film",
+      "year": 1998,
+      "how": "Short times per frame make the beach battle look harsh and jerky."
+    },
+    {
+      "work": "The Horse in Motion",
+      "kind": "photo",
+      "year": 1878,
+      "how": "Eadweard Muybridge's very short times froze a galloping horse."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Physically Based Rendering in Filament",
+      "url": "https://google.github.io/filament/Filament.md.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Auto Exposure in Unreal Engine | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/auto-exposure-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Shutter speed",
+      "url": "https://en.wikipedia.org/wiki/Shutter_speed",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

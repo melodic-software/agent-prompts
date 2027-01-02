@@ -1,0 +1,31 @@
+{
+  "term": "Tokenizer",
+  "aka": [],
+  "meaning": "Before a chat model reads your text, something cuts it into small pieces, often parts of words, and gives each piece a number.",
+  "definition": "Component that encodes text into token IDs and decodes them back to text.",
+  "phrases": [
+    "why does the chatbot struggle to count letters in a word",
+    "turn my text into the numbers that a language model reads",
+    "what splits my prompt into the pieces that I pay for",
+    "i need to know how long my text is for the model before sending",
+    "the openai page where my words show up in colored chunks",
+    "strawberry becomes str, aw, berry before the ai sees it, who does that",
+    "text to ids word pieces program",
+    "who chops up my sentence before the computer eats it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Hugging Face Tokenizers",
+      "url": "https://huggingface.co/docs/tokenizers/index",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Lexical analysis",
+      "url": "https://en.wikipedia.org/wiki/Lexical_analysis",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

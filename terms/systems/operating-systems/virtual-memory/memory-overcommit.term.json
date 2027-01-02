@@ -1,0 +1,38 @@
+{
+  "term": "Memory overcommit",
+  "aka": ["Memory overcommitment", "Overcommit"],
+  "meaning": "The computer promises programs more working space in total than it really has, betting that they will never all use everything they asked for.",
+  "definition": "Kernel policy of granting more virtual memory than RAM and swap space can back.",
+  "phrases": [
+    "My programs reserved more RAM than the machine has, and nothing complained",
+    "Make the system refuse RAM requests that it cannot really back",
+    "Redis warned about a Linux RAM setting when it started",
+    "malloc never returns null on linux, my program gets shot later instead",
+    "vmware host with 64 gb runs machines that add up to 100",
+    "i asked for 500 gb on my 16 gb laptop and it just said fine",
+    "promised more ram than installed",
+    "airline worker: do computers also sell more ram seats than they have"
+  ],
+  "examples": [
+    {
+      "work": "Linux",
+      "kind": "software",
+      "year": null,
+      "how": "The kernel has a setting that chooses how generous it is."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Overcommit Accounting - The Linux Kernel documentation",
+      "url": "https://www.kernel.org/doc/html/latest/mm/overcommit-accounting.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memory overcommitment",
+      "url": "https://en.wikipedia.org/wiki/Memory_overcommitment",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

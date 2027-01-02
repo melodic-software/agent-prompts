@@ -1,0 +1,31 @@
+{
+  "term": "Camera-relative rendering",
+  "aka": ["Relative-to-eye rendering"],
+  "meaning": "In a huge world, things far from the center start to shake; here all positions are measured from your viewpoint before drawing, so nearby things stay steady.",
+  "definition": "Rendering with positions expressed relative to the camera, preserving floating-point precision in large worlds.",
+  "phrases": [
+    "objects tremble when I travel very far from the map's center",
+    "draw a whole planet without nearby objects shaking",
+    "spaceship cockpit jitters far away from the starting point",
+    "my space game breaks a hundred kilometers from the origin, everything wobbles",
+    "unity's hdrp subtracts the viewer's position before drawing, what is that for",
+    "my hands and gun tremble more the further i walk from where i started",
+    "subtract eye position before drawing, jitter",
+    "as a surveyor i measure from where i stand, not from a far-off landmark"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Camera-relative rendering (Unity HDRP)",
+      "url": "https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@14.0/manual/Camera-Relative-Rendering.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fog Plane Shader Breakdown | Cyanilux Shader Tutorials",
+      "url": "https://www.cyanilux.com/tutorials/fog-plane-shader-breakdown/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

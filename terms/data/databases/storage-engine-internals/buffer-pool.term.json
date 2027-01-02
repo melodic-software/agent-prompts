@@ -1,0 +1,38 @@
+{
+  "term": "Buffer pool",
+  "aka": ["buffer cache"],
+  "meaning": "The system keeps recently used pieces of its files in working memory, so most requests never have to touch the slow disk.",
+  "definition": "Main-memory cache of disk pages, where reads and writes happen before dirty pages are flushed.",
+  "phrases": [
+    "the same query is slow first and fast the second time",
+    "how much memory should I give MySQL so it reads disk less",
+    "everything is slow after a restart until it has warmed up",
+    "server has 64 gb of ram but the database still fetches everything from the ssd",
+    "why sql server eats nearly all the ram in task manager and never gives it back",
+    "database monitor shows a hit ratio of 99 percent, hit of what",
+    "database ram cache for table blocks",
+    "cook here, database version of keeping the most used spices on the counter"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft SQL Server",
+      "kind": "software",
+      "year": null,
+      "how": "Reads and changes data pages in this memory area."
+    }
+  ],
+  "sources": [
+    {
+      "title": "MySQL: InnoDB Buffer Pool",
+      "url": "https://dev.mysql.com/doc/refman/8.4/en/innodb-buffer-pool.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mmap",
+      "url": "https://en.wikipedia.org/wiki/Mmap",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

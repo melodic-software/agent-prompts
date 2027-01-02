@@ -1,0 +1,31 @@
+{
+  "term": "Type scale",
+  "aka": ["typographic scale", "type ramp"],
+  "meaning": "A fixed, limited ladder of text sizes, from tiny captions to huge headlines, that everybody on a product picks from instead of inventing a new size each time.",
+  "definition": "Ordered set of font sizes, often paired with leading and weight, for a design's text.",
+  "phrases": [
+    "our app has nineteen random font sizes and looks messy",
+    "a set list of text sizes for headings, body and captions",
+    "the chart of text sizes in a design system's guidelines",
+    "every developer picks another text size, we need a short list everyone has to use",
+    "material design has display, headline, title, body and label in large, medium and small",
+    "style guide page with the same word from tiny to gigantic, each with a name",
+    "fixed list of font sizes",
+    "like spanners in a toolbox: 10, 13, 17 and nothing in between, but for text"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Font size tokens, U.S. Web Design System",
+      "url": "https://designsystem.digital.gov/design-tokens/typesetting/font-size/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Typography overview, Carbon Design System",
+      "url": "https://carbondesignsystem.com/elements/typography/overview/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

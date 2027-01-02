@@ -1,0 +1,31 @@
+{
+  "term": "No-Vary-Search",
+  "aka": ["No-Vary-Search header"],
+  "meaning": "The server states which extras after the question mark in a web address do not matter, so the browser can reuse a page it already has stored.",
+  "definition": "HTTP response header declaring which query parameter differences still match the same cached response.",
+  "phrases": [
+    "same page is downloaded again just because the tracking code in the link differs",
+    "ignore utm tags when reusing a saved copy of a page",
+    "page fetched in advance is not used because the link has extra parameters",
+    "our ad links end in gclid codes and the browser treats each as a new page",
+    "google results add extra bits to the address, yet the early loaded page still works",
+    "only the part after the ? is different and still it loads from scratch",
+    "response header ignore url parameters cache",
+    "the mail carrier should ignore the scribble behind the address, it is still the same house"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Prerender pages in Chrome - Chrome for Developers",
+      "url": "https://developer.chrome.com/docs/web-platform/prerender-pages",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "No-Vary-Search header - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/No-Vary-Search",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

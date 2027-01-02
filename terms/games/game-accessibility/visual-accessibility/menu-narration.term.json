@@ -1,0 +1,39 @@
+{
+  "term": "Menu narration",
+  "aka": ["UI narration", "Narrated menus"],
+  "meaning": "As I move through the options and start screen, a computer voice speaks each button and setting, so I can get around without seeing.",
+  "definition": "Feature that reads menu text, controls and settings aloud, usually with text-to-speech.",
+  "phrases": [
+    "a voice reads every button when I move through the options",
+    "let blind players change settings without sighted help",
+    "robot voice speaking on the start screen of The Last of Us Part II",
+    "i'm blind and can't even get past the first page of a new game alone",
+    "minecraft starts talking and says each button my mouse touches",
+    "a voice said 'new game, button one of five' when i pressed down",
+    "spoken options screen for blind people",
+    "our elevator announces every floor, can the game settings do that"
+  ],
+  "examples": [
+    {
+      "work": "The Last of Us Part II",
+      "kind": "game",
+      "year": 2020,
+      "how": "Menus and on-screen text can be spoken aloud."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Xbox Accessibility Guideline 106: Screen narration",
+      "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/106",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game accessibility",
+      "url": "https://en.wikipedia.org/wiki/Game_accessibility",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

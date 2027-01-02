@@ -1,0 +1,38 @@
+{
+  "term": "Instrument calibration",
+  "aka": ["Calibration"],
+  "meaning": "Checking a measuring device against something whose true value is known, then noting or removing the error, so that its readings can be trusted.",
+  "definition": "Comparison of instrument readings with a reference standard of known value, establishing measurement error for correction.",
+  "phrases": [
+    "my scale always shows two grams too much, how is that put right",
+    "make sure a thermometer shows the true temperature",
+    "lab device needs a yearly check with a certificate",
+    "two kitchen scales disagree, i own a one kilo weight, how to set them right",
+    "putting the thermometer in ice water to see if it says zero",
+    "i press a button with the reference weight on top and the display fixes itself",
+    "adjust gauge with reference weight",
+    "my bathroom scale lies, how do i teach it the truth"
+  ],
+  "examples": [
+    {
+      "work": "ISO/IEC 17025",
+      "kind": "standard",
+      "year": 1999,
+      "how": "Sets requirements for laboratories that test and calibrate."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Calibration, International Vocabulary of Metrology",
+      "url": "https://jcgm.bipm.org/vim/en/2.39.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Calibration",
+      "url": "https://en.wikipedia.org/wiki/Calibration",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

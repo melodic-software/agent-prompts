@@ -1,0 +1,38 @@
+{
+  "term": "Weighted round robin",
+  "aka": ["WRR"],
+  "meaning": "Handing out requests to servers in turn, but the stronger server gets, say, three turns for each single turn of the weaker one.",
+  "definition": "Round-robin scheduling in which each server or queue gets turns in proportion to its weight.",
+  "phrases": [
+    "new server is twice as strong and should get twice the requests",
+    "send only a small share of visitors to one machine, in a fixed rotation",
+    "take turns between servers of different size",
+    "old box handles 100 users, new box 300, how do i hand them out",
+    "nginx weight=3 behind one of my upstream servers",
+    "log shows server a, a, a, b, a, a, a, b",
+    "uneven turns stronger server more",
+    "dad gets three scoops, then me one, then dad again three, for computers"
+  ],
+  "examples": [
+    {
+      "work": "Linux Virtual Server",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it as one of its scheduling methods."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Weighted round robin",
+      "url": "https://en.wikipedia.org/wiki/Weighted_round_robin",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Google SRE - Boost Efficacy with Network Load Balancer",
+      "url": "https://sre.google/sre-book/load-balancing-datacenter",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

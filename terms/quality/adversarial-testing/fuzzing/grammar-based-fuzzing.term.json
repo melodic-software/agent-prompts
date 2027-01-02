@@ -1,0 +1,31 @@
+{
+  "term": "Grammar-based fuzzing",
+  "aka": ["grammar fuzzing"],
+  "meaning": "My program rejects random junk at once. I want random inputs built from the writing rules of its language, so they look correct but are still wild.",
+  "definition": "Fuzzing that generates inputs from a formal grammar, so they are syntactically valid yet unusual.",
+  "phrases": [
+    "random input gets rejected as a syntax error every time",
+    "generate random but correctly written programs to crash a compiler",
+    "break a JavaScript engine with strange scripts that are still valid code",
+    "my junk never gets past the spelling check of my own little programming language",
+    "domato from google builds bizarre but proper web pages to crash browsers",
+    "i describe how sentences are built and endless silly ones try to crash it",
+    "crash test with random valid code",
+    "like mad libs, always proper sentences but total nonsense, used to break software"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Fuzzing with Grammars - The Fuzzing Book",
+      "url": "https://www.fuzzingbook.org/html/Grammars.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Program Analysis",
+      "url": "https://cmu-program-analysis.github.io/2024/resources/program-analysis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

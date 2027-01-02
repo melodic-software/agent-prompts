@@ -1,0 +1,31 @@
+{
+  "term": "Test stub",
+  "aka": ["stub"],
+  "meaning": "A stand-in that always gives the same prepared answer, so that a check can steer the code into a certain situation, such as \"the card was declined\".",
+  "definition": "Test double that returns canned answers to calls.",
+  "phrases": [
+    "make the weather service always answer rain during my check",
+    "check what happens when the server reports an error, without breaking it",
+    "need a fake reply with fixed data for one function call",
+    "the bank must say no money every time while i try my error page",
+    "like stripe's special card number that is always declined, for my own helper",
+    "whatever i ask it, it says 21 degrees, and i want it so",
+    "canned reply pretend service test",
+    "i want a parrot that always gives my code the same answer"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Test stub",
+      "url": "https://en.wikipedia.org/wiki/Test_stub",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mocks Aren't Stubs",
+      "url": "https://martinfowler.com/articles/mocksArentStubs.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

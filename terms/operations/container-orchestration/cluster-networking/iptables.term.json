@@ -1,0 +1,31 @@
+{
+  "term": "Iptables",
+  "aka": [],
+  "meaning": "The classic command on a Linux machine for writing an ordered list of rules that decide which network traffic gets in, gets out, is redirected or is thrown away.",
+  "definition": "Userspace command-line utility for configuring the Linux kernel's netfilter packet filtering and NAT rules.",
+  "phrases": [
+    "block one address from reaching my Linux server",
+    "command with chains that accept or drop incoming traffic",
+    "locked myself out of my server after changing a traffic rule",
+    "only my own home address should be allowed to log in to my rented linux box",
+    "ufw on ubuntu is just a friendlier face for which older command",
+    "tutorial tells me to type -a input -p tcp --dport 22 -j accept",
+    "linux firewall rules command line",
+    "bouncer with a numbered guest list on my raspberry pi, top line counts first"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The netfilter.org iptables project",
+      "url": "https://www.netfilter.org/projects/iptables/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Iptables",
+      "url": "https://en.wikipedia.org/wiki/Iptables",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "CSS fragmentation",
+  "aka": ["fragmentation"],
+  "meaning": "Web content that is too long for one page or column is split and carries on in the next, for example when you print a website.",
+  "definition": "CSS model for breaking content across pages, columns or regions, controlling where breaks occur.",
+  "phrases": [
+    "What happens to a web page when it is cut into printed pages?",
+    "I want control over where content splits between pages and columns",
+    "A box starts in one column and carries on in the next",
+    "i make printed reports from html, who decides where one sheet ends",
+    "apple books turns one long html chapter into pages i can flip",
+    "i open print preview and my long website becomes eleven sheets",
+    "long content flows across pages columns",
+    "one long roll of dough cut into pieces, each goes on where the last one stopped"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Fragmentation Module Level 3 (W3C)",
+      "url": "https://www.w3.org/TR/css-break-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS fragmentation (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_fragmentation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

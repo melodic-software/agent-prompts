@@ -1,0 +1,44 @@
+{
+  "term": "Ring modulation",
+  "aka": ["ring mod", "RM"],
+  "meaning": "A voice or instrument is multiplied with a steady tone, so the original pitches vanish and clanging, metallic robot sounds remain.",
+  "definition": "Effect multiplying two signals, outputting their sum and difference frequencies instead of the originals.",
+  "phrases": [
+    "make my voice sound like a Dalek from Doctor Who",
+    "harsh metallic robot voice effect from a normal recording",
+    "guitar effect that makes notes clang like out-of-tune bells",
+    "my alien talks too much like a human, i want him clanky and cold",
+    "the solo in paranoid from black sabbath, guitar sounds like broken bells",
+    "i play a song and there is no tune left, only clanking like pipes",
+    "clangy robot effect, tune destroyed",
+    "sounds as if the singer was beaten on my anvil"
+  ],
+  "examples": [
+    {
+      "work": "Mantra",
+      "kind": "music",
+      "year": 1970,
+      "how": "Stockhausen's two pianos are transformed by ring modulators."
+    },
+    {
+      "work": "Doctor Who",
+      "kind": "series",
+      "year": 1963,
+      "how": "Gives the Daleks their harsh, grating voices."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Live Audio Effect Reference (Ableton Reference Manual)",
+      "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ring modulation",
+      "url": "https://en.wikipedia.org/wiki/Ring_modulation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

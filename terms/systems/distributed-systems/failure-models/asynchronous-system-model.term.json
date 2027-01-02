@@ -1,0 +1,31 @@
+{
+  "term": "Asynchronous system model",
+  "aka": ["Asynchronous network model", "Asynchronous model"],
+  "meaning": "Reasoning about machines that exchange messages while assuming nothing about time: a message or a step may take arbitrarily long, so silence never proves that another machine is dead.",
+  "definition": "System model assuming unbounded message delays and processing times, with no reliable clocks.",
+  "phrases": [
+    "cannot tell whether the other server is dead or just slow",
+    "proving a protocol correct without assuming any limit on message delay",
+    "the theory paper that assumes messages can take forever",
+    "i cannot promise any maximum delay on this network, what may my proof still assume",
+    "paxos made simple lets machines run at any speed and messages take as long as they like",
+    "our professor forbids clocks and timeouts in the exercise, messages just arrive someday",
+    "no timing assumptions message passing",
+    "pen friends by ship mail: no letter does not mean he is gone, same with computers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Decentralized Thoughts: Synchrony, Asynchrony and Partial synchrony",
+      "url": "https://decentralizedthoughts.github.io/2019-06-01-2019-5-31-models/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

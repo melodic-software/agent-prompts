@@ -1,0 +1,25 @@
+{
+  "term": "Coordinate precision",
+  "aka": ["path precision", "decimal precision"],
+  "meaning": "How many digits after the point are kept in the numbers that describe a drawing's outline: fewer makes a smaller file, too few makes it wobbly.",
+  "definition": "Number of decimal places stored for vector path coordinates, often rounded to shrink files.",
+  "phrases": [
+    "my drawing file is full of numbers with endless digits",
+    "make a web drawing file smaller without changing how it looks",
+    "curves turned wobbly after I shrank the drawing file",
+    "my logo code has 12.3456789 everywhere, can i round that off safely",
+    "the slider in svgomg that makes my file smaller until the picture gets lumpy",
+    "i cut the long numbers short and now the circle looks like a potato",
+    "round numbers in drawing file",
+    "machinist asks whether a hundredth is enough or the outline gets rough"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Understand GeoJSON Coordinate Precision",
+      "url": "https://docs.mapbox.com/help/dive-deeper/geojson-coordinate-precision/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

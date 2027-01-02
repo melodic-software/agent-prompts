@@ -1,0 +1,31 @@
+{
+  "term": "OAuth",
+  "aka": ["Open Authorization", "OAuth 2.0"],
+  "meaning": "An app asks to use your data on another service, you approve on that service's own page, and the app never sees your password.",
+  "definition": "Open delegated-authorization framework giving third-party clients limited access without the user's password.",
+  "phrases": [
+    "An app wants to access my calendar and shows an Allow button",
+    "Let another app read my users' data without giving it their password",
+    "Connected a music app to a fitness app by clicking Agree",
+    "my app must read people's google drive, i don't want to handle their passwords",
+    "canva wants to connect to my google drive and google asks me if that's okay",
+    "i get bounced to google, click continue and land back with a code",
+    "connect two apps, permission screen",
+    "that oath thing an app has to swear before it gets my data"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 6749: The OAuth 2.0 Authorization Framework",
+      "url": "https://www.rfc-editor.org/rfc/rfc6749.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OAuth",
+      "url": "https://en.wikipedia.org/wiki/OAuth",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

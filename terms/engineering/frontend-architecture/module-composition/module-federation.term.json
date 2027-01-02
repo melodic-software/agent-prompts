@@ -1,0 +1,31 @@
+{
+  "term": "Module Federation",
+  "aka": [],
+  "meaning": "Separately built and released web apps load pieces of each other's code while running in the browser, and share common libraries instead of downloading them twice.",
+  "definition": "Bundler feature letting separately built applications load each other's modules at runtime.",
+  "phrases": [
+    "load a component from another team's deployed app without reinstalling a package",
+    "two web apps on one page each download their own React",
+    "webpack setting with remotes, exposes and shared",
+    "design team updates the header and all our live apps should pick it up without a redeploy",
+    "found a file called remoteentry.js in our company portal, what is it for",
+    "i start app a on port 3001 and its widget shows up inside app b on port 3002",
+    "import code from another running build",
+    "neighbors lend each other the drill over the fence instead of each buying one, for web apps"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Module Federation documentation",
+      "url": "https://module-federation.io/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Module Federation, webpack",
+      "url": "https://webpack.js.org/concepts/module-federation/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

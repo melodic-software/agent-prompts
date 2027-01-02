@@ -1,0 +1,31 @@
+{
+  "term": "NotRestoredReasons API",
+  "aka": ["notRestoredReasons"],
+  "meaning": "Going back to a page loaded it anew instead of showing it instantly. This lets the site's own code ask the browser why.",
+  "definition": "API reporting why a page could not be restored from the bfcache.",
+  "phrases": [
+    "pressing back reloads my page slowly, how do I learn why",
+    "collect from real visitors what blocked instant back navigation",
+    "shop's product list reloads whenever customers return from an item",
+    "going back is instant for me but not for customers, get the cause from them",
+    "chrome's developer tools say why going back was slow, i want that from visitors",
+    "my script reads words like websocket or unload-listener after someone comes back",
+    "script asks why back was slow",
+    "bouncer did not keep my page for people going back, who tells it the reason"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Deprecating the unload event",
+      "url": "https://developer.chrome.com/docs/web-platform/deprecating-unload",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Monitoring bfcache blocking reasons - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Performance_API/Monitoring_bfcache_blocking_reasons",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

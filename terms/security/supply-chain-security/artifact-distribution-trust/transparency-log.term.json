@@ -1,0 +1,31 @@
+{
+  "term": "Transparency log",
+  "aka": [],
+  "meaning": "We want a public record book of everything that was ever signed, to which entries can only be added, so that secret or altered signatures would be noticed.",
+  "definition": "Publicly auditable, append-only, tamper-evident log of signatures or certificates.",
+  "phrases": [
+    "find out if somebody signed software in our name without us knowing",
+    "a public list of signatures that nobody can quietly edit",
+    "see all certificates ever issued for my website",
+    "a thief used our key at night and we only learned of it months later",
+    "crt.sh shows every certificate for my domain, is there something like it for software",
+    "a public website lists each signing with time and number, and nothing can be deleted",
+    "public signature list, never erased",
+    "land registry clerk: everybody may look, no page can be torn out, for software seals"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Sigstore Docs: Rekor overview",
+      "url": "https://docs.sigstore.dev/logging/overview/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Taming the Wild West of ML: Practical Model Signing with Sigstore",
+      "url": "https://security.googleblog.com/2025/04/taming-wild-west-of-ml-practical-model.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

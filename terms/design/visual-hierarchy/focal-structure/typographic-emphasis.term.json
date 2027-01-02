@@ -1,0 +1,44 @@
+{
+  "term": "Typographic emphasis",
+  "aka": ["Emphasis"],
+  "meaning": "Making certain words stand out from the sentence around them, by slanting them, thickening them, underlining them or giving them a different look.",
+  "definition": "Visual differentiation of words or passages from surrounding text to mark importance or distinction.",
+  "phrases": [
+    "how do I make one important word stand out in a sentence",
+    "what are the ways to stress words in print",
+    "everything on this flyer is bold, so nothing stands out",
+    "readers keep missing the word \"not\" in my instructions",
+    "comic books print the shouted words fatter inside the speech bubbles",
+    "one word leans over and i hear it louder in my head",
+    "bold or italic for key words",
+    "how do i show on paper which word the actor should lean on"
+  ],
+  "examples": [
+    {
+      "work": "House of Leaves",
+      "kind": "book",
+      "year": 2000,
+      "how": "The word \"house\" appears in blue throughout the color editions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Requirements for Japanese Text Layout",
+      "url": "https://www.w3.org/TR/jlreq/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fountain syntax",
+      "url": "https://fountain.io/syntax",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Emphasis (typography)",
+      "url": "https://en.wikipedia.org/wiki/Emphasis_(typography)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

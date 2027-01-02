@@ -1,0 +1,37 @@
+{
+  "term": "Retention rate",
+  "aka": [],
+  "meaning": "The percentage of customers or users from the start of a period who are still there at the end of it.",
+  "definition": "Percentage of a cohort of users or customers still active or paying after a set time.",
+  "phrases": [
+    "what percent of last month's customers are still with us",
+    "measure how many people stay after trying a new feature",
+    "number that says 30 of 100 sign-ups still use the app",
+    "boss wants one figure for how good we are at keeping our customers",
+    "mobile game reports with day 1, day 7 and day 30 percent",
+    "100 started in may, 40 are left in june, is that good",
+    "share of customers who stay",
+    "how many of last season's football kids signed up this season, in percent"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Retention report",
+      "url": "https://docs.mixpanel.com/docs/reports/retention",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Retention Marketing: What It Is, Why It Matters, and How To Get Started",
+      "url": "https://www.braze.com/resources/articles/retention-marketing-mastery.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Retention rate",
+      "url": "https://en.wikipedia.org/wiki/Retention_rate",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Downmixing",
+  "aka": ["downmix"],
+  "meaning": "Folding a film's six or more speaker tracks into two, so that you still hear everything on a laptop, ideally without losing the voices.",
+  "definition": "Combining a multichannel mix into fewer channels.",
+  "phrases": [
+    "play a 5.1 film on two speakers without losing any sounds",
+    "dialogue too quiet when a surround film plays on my laptop",
+    "turn eight tracks of surround into ordinary left and right",
+    "box sends six channels to my old tv and the talking is missing",
+    "plex plays my blu-ray on a plain tv and the talking almost vanishes",
+    "i choose stereo on export and the rear noises end up left and right",
+    "surround to stereo keep speech",
+    "pour six glasses into two without spilling any, with the sound of a film"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Spatial Audio | Android media | Android Developers",
+      "url": "https://developer.android.com/media/grow/spatial-audio?hl=en",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FFmpeg Codecs Documentation",
+      "url": "https://ffmpeg.org/ffmpeg-codecs.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Downmixing",
+      "url": "https://en.wikipedia.org/wiki/Downmixing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Binaural rendering",
+  "aka": ["binaural synthesis", "binauralization"],
+  "meaning": "Processing a dry sound by computer for ordinary headphones so that it seems to come from a point outside your head, such as behind or above you.",
+  "definition": "Synthesis of a two-ear headphone signal from positioned sources by applying HRTFs or BRIRs.",
+  "phrases": [
+    "make sounds seem to come from behind me with normal headphones",
+    "convert a surround film mix so headphones sound like a cinema",
+    "8D songs seem to circle around my head, how is that computed",
+    "i have dry recordings and want a bee to circle behind whoever wears the earbuds",
+    "playstation 5 with plain earphones, how do they make rain fall from above",
+    "normal earbuds in and somebody seems to stand behind my chair",
+    "computed 3d effect for headphones",
+    "3d glasses for the ears without buying special gear"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Steam Audio C API: Programmer's Guide",
+      "url": "https://valvesoftware.github.io/steam-audio/doc/capi/guide.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Spatial Audio | Android media | Android Developers",
+      "url": "https://developer.android.com/media/grow/spatial-audio?hl=en",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

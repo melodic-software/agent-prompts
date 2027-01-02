@@ -1,0 +1,44 @@
+{
+  "term": "Object resurrection",
+  "aka": ["resurrection"],
+  "meaning": "Something already judged dead comes back to life, because its own last-minute farewell code stores a link to itself, so the automatic cleanup may not remove it after all.",
+  "definition": "Unreachable object becoming reachable again because its finalizer stores a reference to it.",
+  "phrases": [
+    "object comes back to life while its own cleanup code is running",
+    "want to know why a discarded object is still there after its farewell code",
+    "dead object saves itself into a global list during its last call",
+    "object should be dead, but its last method put it into a list again",
+    "like jon snow in game of thrones, dead and then back again, only with objects",
+    "in __del__ i stored self in a global variable and it still works afterward",
+    "dead object usable again after finalize",
+    "can something in the bin climb out by itself before the garbage truck comes"
+  ],
+  "examples": [
+    {
+      "work": ".NET",
+      "kind": "software",
+      "year": null,
+      "how": "A finalizer can store its object and register it for finalization again."
+    },
+    {
+      "work": "Python",
+      "kind": "software",
+      "year": null,
+      "how": "Its documentation warns that a __del__ method can bring back its object."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Object resurrection",
+      "url": "https://en.wikipedia.org/wiki/Object_resurrection",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memory Management Reference: Glossary R",
+      "url": "https://www.memorymanagement.org/glossary/r.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

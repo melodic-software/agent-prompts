@@ -1,0 +1,31 @@
+{
+  "term": "Parser-blocking script",
+  "aka": [],
+  "meaning": "A code file in the middle of a page makes the browser stop reading the rest until that file has been downloaded and run.",
+  "definition": "Script that halts HTML parsing until fetched and executed: a classic script without async or defer.",
+  "phrases": [
+    "everything below my script tag appears late",
+    "stop a code file from holding up the rest of the page",
+    "old analytics snippet in the page head delays the whole site",
+    "a widget's script tag in the body halts everything under it until it has downloaded",
+    "jquery line in my old wordpress theme, the text below only comes once it has run",
+    "the top half of my page is there, the bottom half waits for some js file",
+    "script tag without async or defer",
+    "reading a story aloud and having to stop mid sentence until somebody fetches the dictionary"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Optimize resource loading",
+      "url": "https://web.dev/learn/performance/optimize-resource-loading",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The cost of JavaScript in 2019 - V8",
+      "url": "https://v8.dev/blog/cost-of-javascript-2019",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

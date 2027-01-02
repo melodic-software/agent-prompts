@@ -1,0 +1,31 @@
+{
+  "term": "Data asset",
+  "aka": [],
+  "meaning": "Each weapon or enemy gets its own small file in the editor holding only its numbers and settings, so two designers can edit different ones at once.",
+  "definition": "Engine asset holding only data and settings, without behavior of its own.",
+  "phrases": [
+    "store each weapon's stats in its own file instead of in code",
+    "two designers keep overwriting each other in the big item sheet",
+    "make a new enemy in Unreal by filling in a settings file",
+    "we fight over one giant list in git, every gun should be separate",
+    "unity create menu gives me a little file where i type in the sword's damage",
+    "i double-click the goblin and see only boxes for health, speed and loot",
+    "one settings file per weapon editor",
+    "monsters as trading cards, each with its own numbers, in the editor"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Data Assets in Unreal Engine",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/data-assets-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Study and Implementation of Turn-Based Combat Systems in Role-Playing Games",
+      "url": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/9eb57411-982e-4e64-ad57-377a5eb78f19/content",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

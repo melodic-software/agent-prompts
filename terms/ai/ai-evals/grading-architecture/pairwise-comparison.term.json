@@ -1,0 +1,44 @@
+{
+  "term": "Pairwise comparison",
+  "aka": ["pairwise evaluation", "pairwise grading"],
+  "meaning": "Showing two answers side by side and asking only which one is better, instead of giving each a mark of its own.",
+  "definition": "Evaluation in which a judge picks the better of two outputs for one input, or ties.",
+  "phrases": [
+    "easier to say which of two answers is better than to give a score",
+    "compare the old and new version of my AI answer by answer",
+    "website where you vote for the better of two anonymous chatbots",
+    "can't put a number on two slogans but i know at once which one i prefer",
+    "the pepsi challenge, two cups, which one tastes better",
+    "answer a on the left, answer b on the right, i click one",
+    "two replies head to head winner",
+    "optician flips the lens: clearer now or before? i want that for chatbot replies"
+  ],
+  "examples": [
+    {
+      "work": "Chatbot Arena",
+      "kind": "website",
+      "year": null,
+      "how": "Visitors vote for the better of two anonymous model answers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Evaluation concepts (LangSmith documentation)",
+      "url": "https://docs.langchain.com/langsmith/evaluation-concepts",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+      "url": "https://ar5iv.labs.arxiv.org/html/2306.05685",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ontologically Faithful Generation of Non-Player Character Dialogues",
+      "url": "https://aclanthology.org/2024.emnlp-main.520.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

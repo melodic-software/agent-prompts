@@ -1,0 +1,49 @@
+{
+  "term": "Pull request",
+  "aka": ["PR", "merge request", "MR"],
+  "meaning": "A request asking others to look over your code changes and then add them to the shared project.",
+  "definition": "Proposal to merge one branch into another, reviewed and discussed before acceptance.",
+  "phrases": [
+    "How do I ask for my code changes to be added to a project?",
+    "the page on GitHub where people comment before combining code",
+    "I want the agent to submit its work for my review",
+    "contribute a fix to an open source project",
+    "GitLab calls it something else, asking to combine my branch",
+    "button that says open request to add my commits",
+    "pool request to send my code",
+    "Put these changes up so the team can approve them"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Default branch, GitLab documentation",
+      "url": "https://docs.gitlab.com/user/project/repository/branches/default/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Approving a pull request with required reviews, GitHub Docs",
+      "url": "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/approving-a-pull-request-with-required-reviews",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Towards verifiable web-based code review systems",
+      "url": "https://par.nsf.gov/servlets/purl/10539256",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Short-Lived Feature Branches (Trunk Based Development)",
+      "url": "https://trunkbaseddevelopment.com/short-lived-feature-branches/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ship / Show / Ask",
+      "url": "https://martinfowler.com/articles/ship-show-ask.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

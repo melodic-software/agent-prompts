@@ -1,0 +1,38 @@
+{
+  "term": "6DoF tracking",
+  "aka": ["6DoF", "six-degrees-of-freedom tracking"],
+  "meaning": "I can lean around a corner, crouch or step closer in the virtual world, because the headset knows both where I am and which way I face.",
+  "definition": "Tracking of both rotation and translation of a head, hand or controller in 3D space.",
+  "phrases": [
+    "headset that lets me really walk around and duck behind things",
+    "I want the game to notice when I lean in closer",
+    "virtual sword game where reaching forward and stepping aside both count",
+    "i want to peek under a virtual table by getting on my knees",
+    "in half-life: alyx i can duck behind a crate and look over the top",
+    "i took a step toward the virtual statue and it really got bigger",
+    "goggles sense position plus rotation",
+    "drone pilot here: up, down, sideways, forward plus all the tilting, can vr glasses do that"
+  ],
+  "examples": [
+    {
+      "work": "Meta Quest",
+      "kind": "device",
+      "year": null,
+      "how": "Cameras on the headset follow its movement through the room."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Degrees of freedom",
+      "url": "https://developers.google.com/vr/discover/degrees-of-freedom",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Six degrees of freedom",
+      "url": "https://en.wikipedia.org/wiki/Six_degrees_of_freedom",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

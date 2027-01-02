@@ -1,0 +1,25 @@
+{
+  "term": "Isolated group",
+  "aka": ["Group isolation", "Isolated blending group"],
+  "meaning": "Several picture layers mix their colors only with each other, as if on a separate clear sheet, and ignore whatever lies underneath.",
+  "definition": "Compositing group blended on its own transparent buffer, so internal blend modes ignore the backdrop.",
+  "phrases": [
+    "my multiply layer also darkens the page behind it",
+    "keep the color mixing of these layers inside their own folder",
+    "text that inverts colors over a photo also reacts to the website background",
+    "my glow should affect only the hero's layers, not the scenery under him",
+    "photoshop folder switched from pass through to normal and the glow looks different",
+    "i put the layers in a folder and now they stop coloring the photo below",
+    "blend only among these layers",
+    "mix the sauce in its own bowl before it meets the plate, with picture layers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Compositing and Blending Level 1",
+      "url": "https://www.w3.org/TR/compositing-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

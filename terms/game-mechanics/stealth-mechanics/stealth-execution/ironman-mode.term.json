@@ -1,0 +1,50 @@
+{
+  "term": "Ironman mode",
+  "aka": ["iron man mode"],
+  "meaning": "A setting where the game keeps only one automatically updated save, so you cannot reload an earlier moment and must live with every mistake.",
+  "definition": "Game mode with a single autosaved file, making every decision and loss permanent.",
+  "phrases": [
+    "strategy game won't let me reload after losing a soldier",
+    "I want an option that stops me from undoing bad decisions",
+    "XCOM option with a single save that overwrites itself",
+    "i always cheat by loading an old save, the game should forbid me that",
+    "europa universalis 4 keeps overwriting my one save, and i need that for achievements",
+    "i made a silly move, wanted to go back, and there was no load button",
+    "one save only, no reloading",
+    "a setting named after the marvel guy in the metal suit where you can't reload"
+  ],
+  "examples": [
+    {
+      "work": "XCOM 2",
+      "kind": "game",
+      "year": 2016,
+      "how": "An option limits the campaign to one save that is constantly overwritten."
+    },
+    {
+      "work": "Europa Universalis IV",
+      "kind": "game",
+      "year": 2013,
+      "how": "Campaigns can be played with one automatic save and no reloading."
+    },
+    {
+      "work": "XCOM: Enemy Unknown",
+      "kind": "game",
+      "year": 2012,
+      "how": "An option makes soldier deaths and failed missions impossible to reload."
+    }
+  ],
+  "sources": [
+    {
+      "title": "XCOM 2",
+      "url": "https://en.wikipedia.org/wiki/XCOM_2",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Opinion: Quicksaves Versus Sense Of Urgency",
+      "url": "https://www.gamedeveloper.com/game-platforms/opinion-quicksaves-versus-sense-of-urgency",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

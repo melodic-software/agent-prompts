@@ -1,0 +1,38 @@
+{
+  "term": "SCD Type 3",
+  "aka": ["Type 3 SCD", "Type 3 add new attribute"],
+  "meaning": "After a reorganization, each salesperson's entry shows both the present region and the one before it side by side, so results can be compared either way.",
+  "definition": "Slowly changing dimension method that adds a column keeping the prior value, preserving limited history.",
+  "phrases": [
+    "compare sales by the new regions and by the previous regions",
+    "keep just the previous value next to the present one",
+    "products were regrouped, and managers want both groupings for a while",
+    "sales areas were redrawn and half the managers still want the numbers in last year's areas",
+    "sale tag with was 50 and now 30, but showing a product's department before and after",
+    "there is one column for the current team and one column for the last team",
+    "current and previous value two columns",
+    "new surname in the form, maiden name in the box beside it, nothing older"
+  ],
+  "examples": [
+    {
+      "work": "The Data Warehouse Toolkit",
+      "kind": "book",
+      "year": 1996,
+      "how": "Describes an extra column for the previous value."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Type 3: Add New Attribute - Kimball Group",
+      "url": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/type-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Slowly changing dimension",
+      "url": "https://en.wikipedia.org/wiki/Slowly_changing_dimension",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

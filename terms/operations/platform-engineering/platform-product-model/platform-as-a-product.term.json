@@ -1,0 +1,37 @@
+{
+  "term": "Platform as a product",
+  "aka": [],
+  "meaning": "Treating the company's in-house tools for programmers like something you sell: ask the users what they need, plan, support and improve it, and earn their choice.",
+  "definition": "Managing an internal platform as a product, with developers as customers whose needs shape it.",
+  "phrases": [
+    "treat our own developers like customers of our internal tools",
+    "infrastructure group builds things that no programmer asked for",
+    "who should decide what our internal tooling builds next",
+    "the tools group ships what it finds cool and never asks us what we struggle with",
+    "run our in-house tooling like a startup, with interviews, a roadmap and release notes",
+    "they send surveys, publish a feature list and fix our complaints, and we are just colleagues",
+    "in-house tooling with a product manager",
+    "a canteen cook asks what tastes good because staff could eat elsewhere, tools should too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CNCF Platforms White Paper",
+      "url": "https://tag-app-delivery.cncf.io/whitepapers/platforms/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is an Internal Developer Platform?",
+      "url": "https://internaldeveloperplatform.org/what-is-an-internal-developer-platform/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Why platform engineering fails to scale: Product and adoption design in practice",
+      "url": "https://www.redhat.com/de/blog/why-platform-engineering-fails-scale-product-and-adoption-design-practice",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

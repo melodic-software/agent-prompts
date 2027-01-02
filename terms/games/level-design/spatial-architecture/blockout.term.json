@@ -1,0 +1,43 @@
+{
+  "term": "Blockout",
+  "aka": ["whitebox", "blockmesh"],
+  "meaning": "The level consists only of plain gray boxes, but you can already walk, jump and fight in it. This shows whether the space is fun before anyone decorates it.",
+  "definition": "Playable rough level of primitive shapes that tests layout, scale and flow before art production.",
+  "phrases": [
+    "Test a level with plain gray boxes before making the art",
+    "Why does this unfinished level consist only of cubes?",
+    "Find out early whether rooms and jumps have the right size",
+    "we threw away finished rooms because they were no fun, test them earlier",
+    "early half-life 2 maps made from plain orange and gray blocks",
+    "i run around between cubes without color and can already fight there",
+    "playable rough level without art",
+    "using moving boxes instead of furniture to see if the room works, for games",
+    "greybox",
+    "blockout",
+    "graybox",
+    "whitebox",
+    "greybox pass",
+    "blockout pass"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Designer 01 Project Setup and Level Blockout in Unreal Engine | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/designer-01-project-setup-and-level-blockout-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Blockout (The Level Design Book)",
+      "url": "https://book.leveldesignbook.com/process/blockout",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Three-Level Short Story - The Level Design of Die Young: Prologue",
+      "url": "https://gamedeveloper.com/design/a-three-level-short-story---the-level-design-of-die-young-prologue",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

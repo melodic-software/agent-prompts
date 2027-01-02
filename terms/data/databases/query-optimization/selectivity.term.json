@@ -1,0 +1,31 @@
+{
+  "term": "Selectivity",
+  "aka": ["predicate selectivity"],
+  "meaning": "What share of all rows a search condition lets through: \"lives in this street\" keeps very few, \"is an adult\" keeps nearly all.",
+  "definition": "Fraction of rows that satisfy a predicate; highly selective predicates keep few.",
+  "phrases": [
+    "why does the database ignore my index on a yes or no column",
+    "how much does this filter narrow down the rows",
+    "is it worth indexing a field where most rows have the same value",
+    "query still crawls through the whole table even though i filter by status",
+    "like guess who, a question that rules out almost nobody is useless, but for tables",
+    "my search for active customers gives back almost every row there is",
+    "percent of rows matching a filter",
+    "librarian: which catalog question narrows the shelf down the most"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "PostgreSQL documentation: Row Estimation Examples",
+      "url": "https://www.postgresql.org/docs/current/row-estimation-examples.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Azure AI Search: Filters in vector queries",
+      "url": "https://learn.microsoft.com/en-us/azure/search/vector-search-filters",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

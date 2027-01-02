@@ -1,0 +1,31 @@
+{
+  "term": "Pointer Lock API",
+  "aka": ["Pointer lock", "Mouse lock"],
+  "meaning": "In a browser game the cursor disappears and I can keep turning in any direction without the mouse ever hitting the edge of the screen, until I press Escape.",
+  "definition": "API that hides the cursor, locks the mouse to an element and reports relative movement.",
+  "phrases": [
+    "cursor leaves the window when I look around in my web shooter",
+    "hide the cursor and turn the camera endlessly in a browser",
+    "browser says press Escape to show your cursor after clicking a 3D game",
+    "my camera stops turning when the mouse reaches the side of the monitor",
+    "krunker.io grabs my mouse so i can spin round and round",
+    "i only get how far the mouse moved, and the arrow is gone",
+    "first person mouse look browser",
+    "my mouse should run on a treadmill and never hit the wall in a web game"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Pointer Lock 2.0",
+      "url": "https://www.w3.org/TR/pointerlock-2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pointer Lock API",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Pointer_Lock_API",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

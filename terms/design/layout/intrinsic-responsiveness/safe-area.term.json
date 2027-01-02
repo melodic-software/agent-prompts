@@ -1,0 +1,31 @@
+{
+  "term": "Safe area",
+  "aka": ["Safe zone"],
+  "meaning": "The part of a screen where nothing gets hidden or cut off by rounded corners, a camera hole, system bars or the edges of a television.",
+  "definition": "Screen region where content is not clipped or obscured by edges, cutouts or system UI.",
+  "phrases": [
+    "health bar is hidden behind the camera hole of my phone",
+    "keep buttons and titles away from corners and edges that cut them off",
+    "console game asks me to adjust the picture until the edges are visible",
+    "my logo got chopped off on some televisions, where will everybody see it",
+    "iphone games keep the score away from the notch, what is that free region called",
+    "the middle of the screen where i can be sure nothing is covered",
+    "screen region that is never covered",
+    "like the part of a photo you still see after putting it in a frame"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "env() CSS function",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/env",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Safe area (television)",
+      "url": "https://en.wikipedia.org/wiki/Safe_area_(television)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Top layer",
+  "aka": ["CSS top layer", "browser top layer"],
+  "meaning": "A pop-up window on a web page always appears above everything else, no matter how the other parts are stacked or cut off at their edges.",
+  "definition": "Layer above the whole document holding modal dialogs, open popovers and fullscreen elements.",
+  "phrases": [
+    "my menu is cut off by its parent box even with huge z-index",
+    "show a dialog above everything without fighting over stacking numbers",
+    "fullscreen video covers the whole page regardless of where it sits",
+    "another script's cookie banner covers my dialog, how do i get above everything",
+    "dialog opened with showmodal ignores overflow hidden of its parent, where does it live",
+    "i used popover and it floats over everything although i set no number",
+    "popover dialog above all without z-index",
+    "sticker on the outside of the aquarium: no fish can swim in front, for html"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Positioned Layout Module Level 4",
+      "url": "https://www.w3.org/TR/css-position-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Top layer",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Top_layer",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

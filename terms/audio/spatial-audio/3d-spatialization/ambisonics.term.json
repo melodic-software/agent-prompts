@@ -1,0 +1,44 @@
+{
+  "term": "Ambisonics",
+  "aka": [],
+  "meaning": "Recording or storing everything heard around one point, above and below too, as a full sphere that can later be played on any speaker setup or turned around.",
+  "definition": "Full-sphere surround format encoding the sound field at a point, independent of speaker layout.",
+  "phrases": [
+    "capture sound from every direction at once for a 360 video",
+    "one surround recording that works on headphones and any number of speakers",
+    "sound in a 360 video turns with me when I look around",
+    "need one recording for both headset and speaker dome, don't know yet how people will play it",
+    "what kind of sound file do youtube 360 videos need so it comes from all sides",
+    "a mic with four little heads in a pyramid that hears up, down and all around",
+    "full sphere recording four channels",
+    "a globe made of noise with me sitting in the middle"
+  ],
+  "examples": [
+    {
+      "work": "YouTube",
+      "kind": "website",
+      "year": null,
+      "how": "Supports this format as the sound of 360-degree videos."
+    }
+  ],
+  "sources": [
+    {
+      "title": "User’s Guide — Steam Audio Unity Integration documentation",
+      "url": "https://valvesoftware.github.io/steam-audio/doc/unity/guide.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RFC 9639: Free Lossless Audio Codec (FLAC)",
+      "url": "https://www.rfc-editor.org/rfc/rfc9639.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ambisonics",
+      "url": "https://en.wikipedia.org/wiki/Ambisonics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

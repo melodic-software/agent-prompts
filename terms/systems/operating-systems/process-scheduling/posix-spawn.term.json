@@ -1,0 +1,31 @@
+{
+  "term": "posix_spawn",
+  "aka": [],
+  "meaning": "A single standard Unix call starts another program directly, so a large program need not first make a copy of itself.",
+  "definition": "POSIX function that starts a program in a new child process, replacing separate fork and exec.",
+  "phrases": [
+    "Starting a small tool from my huge server process takes far too long",
+    "Launch another program in one step, with its input and output redirected",
+    "Python's subprocess starts programs faster on some systems: which call is used?",
+    "my 30 gb server calls a tiny tool and stalls while it clones itself first",
+    "python subprocess gets quicker with close_fds=false, which unix call is behind that",
+    "one call with path, arguments and redirections, and the tool runs",
+    "start program in one unix call",
+    "boss: hire a new program directly instead of cloning myself and retraining the clone"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "posix_spawn(3) - Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man3/posix_spawn.3.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "posix_spawn - The Open Group Base Specifications",
+      "url": "https://pubs.opengroup.org/onlinepubs/9799919799/functions/posix_spawn.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

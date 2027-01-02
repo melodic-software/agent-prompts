@@ -1,0 +1,31 @@
+{
+  "term": "Hyrum's law",
+  "aka": ["Law of implicit interfaces"],
+  "meaning": "We changed a tiny detail that was never promised, and someone's program broke. With enough users, somebody depends on every quirk, even the bugs.",
+  "definition": "Observation that, with enough users, every observable behavior of an interface is depended on, regardless of contract.",
+  "phrases": [
+    "fixed a bug and customers complained because they relied on it",
+    "users depend on undocumented behavior of our API",
+    "comic where a user's setup relied on the computer overheating",
+    "we made the function faster and a client's timing trick stopped working",
+    "windows 95 had to keep an old memory quirk alive because simcity relied on it",
+    "i only changed the text of an error message and someone's script crashed",
+    "accidental behavior, users rely on it",
+    "everybody takes the shortcut over the lawn, now you can't fence it, but for an api"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Hyrum's law",
+      "url": "https://en.wikipedia.org/wiki/Hyrum's_law",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hyrum's Law",
+      "url": "https://www.hyrumslaw.com/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

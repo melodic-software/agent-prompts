@@ -1,0 +1,38 @@
+{
+  "term": "Multipoint gesture",
+  "aka": ["multi-touch gesture", "multitouch gesture"],
+  "meaning": "An action on a touch screen that needs two or more fingers at once, such as pinching to zoom, which people with one usable finger cannot do.",
+  "definition": "Touch gesture requiring two or more simultaneous contact points, such as a pinch.",
+  "phrases": [
+    "zooming the map needs two fingers and I can only use one",
+    "add plus and minus buttons for people who cannot pinch",
+    "turning a photo with two fingers on my phone",
+    "i lost fingers in an accident and can't spread two on the screen",
+    "google maps tilts when i drag with two fingers, but i only have one free",
+    "i put thumb and finger on the photo and pull them apart",
+    "several fingertips together on touchscreen",
+    "my little brother says the tablet wants more fingers than he can control"
+  ],
+  "examples": [
+    {
+      "work": "iPhone",
+      "kind": "device",
+      "year": null,
+      "how": "Pinching with two fingers zooms photos and pages."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Understanding Success Criterion 2.5.1: Pointer Gestures - W3C",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/pointer-gestures",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Multi-touch",
+      "url": "https://en.wikipedia.org/wiki/Multi-touch",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

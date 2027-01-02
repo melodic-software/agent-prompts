@@ -1,0 +1,37 @@
+{
+  "term": "Focus restoration",
+  "aka": ["focus return", "return focus", "Focus restore"],
+  "meaning": "When you close a pop-up window or menu, the keyboard is back on the button that opened it, not at the top of the page.",
+  "definition": "Return of focus to the previously focused element after a dialog, menu or screen closes.",
+  "phrases": [
+    "after closing the pop-up I start at the top again",
+    "put the keyboard back where it was when the menu closes",
+    "game menu forgets which item I was on after I go back",
+    "blind users close our photo viewer and must find their place all over again",
+    "closing a settings window in word puts me back where i was typing",
+    "i press escape and the button from before is marked again",
+    "keyboard back to opening button",
+    "bookmark for after a phone call, read on where i stopped, but for pop-ups"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Menu and Menubar Pattern, ARIA Authoring Practices Guide",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/menubar/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Focus Management",
+      "url": "https://accessibility.arizona.edu/web-apps/focus-management",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "How to Restore Focus After Modal Dialogs",
+      "url": "https://www.uxpin.com/studio/blog/restore-focus-after-modal-dialogs/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Runtime virtual texturing",
+  "aka": ["RVT"],
+  "meaning": "The ground mixes many layers of grass, mud and roads; the finished mix is painted into tiles while playing and reused, instead of being mixed again every frame.",
+  "definition": "Virtual texturing whose pages the GPU renders on demand and caches at run time.",
+  "phrases": [
+    "landscape with many ground layers is too slow to draw",
+    "blend rocks into the ground color of the terrain",
+    "save the mixed terrain surface and reuse it in the next frames",
+    "mud, moss, road and snow on one hill, and mixing them eats the whole frame",
+    "far cry 4 mixes its mud and road layers into tiles on the fly and keeps them",
+    "road decals sink into the ground as if painted on, and it even got faster",
+    "cache blended terrain layers in tiles",
+    "mix the salad once in a big bowl and serve from it, not per guest"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Runtime Virtual Texturing in Unreal Engine",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/runtime-virtual-texturing-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Creating a Dreamy Game-Ready Landscape in UE4 & Substance Designer",
+      "url": "https://80.lv/articles/creating-a-dreamy-game-ready-landscape-in-ue4-substance-designer",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

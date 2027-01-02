@@ -1,0 +1,38 @@
+{
+  "term": "Conceptual integrity",
+  "aka": [],
+  "meaning": "The whole thing feels as if one mind had designed it: the same few ideas everywhere, and nothing that seems to come from another product.",
+  "definition": "System quality of following one coherent set of design ideas, as if from a single mind.",
+  "phrases": [
+    "our app feels like ten teams designed ten different products",
+    "how do I keep one clear idea throughout a big design",
+    "book on software projects says one mind should control the design",
+    "every new feature has its own style and users say it feels stitched together",
+    "first iphone felt like one person had decided everything, same gestures everywhere",
+    "once i learned one screen i could guess how all the others work",
+    "one consistent idea across whole design",
+    "too many cooks, the soup tastes of everything, what is the opposite called in design"
+  ],
+  "examples": [
+    {
+      "work": "The Mythical Man-Month",
+      "kind": "book",
+      "year": 1975,
+      "how": "Calls it the most important consideration in system design."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Mythical Man-Month",
+      "url": "https://en.wikipedia.org/wiki/The_Mythical_Man-Month",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bliki",
+      "url": "https://martinfowler.com/bliki/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

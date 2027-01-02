@@ -1,0 +1,31 @@
+{
+  "term": "Interleaved gradient noise",
+  "aka": ["IGN"],
+  "meaning": "A one-line formula gives each screen dot a fixed, evenly spread random-looking value, in fine diagonal patterns, to hide stripes in shadows and smooth shades without a stored picture.",
+  "definition": "Screen-space noise computed from pixel coordinates, with well-distributed values in every small neighborhood.",
+  "phrases": [
+    "short shader formula for grain with a fine diagonal look",
+    "cheap per-pixel randomness that smooths out easily over several frames",
+    "soft shadows show fine regular grain instead of stripes",
+    "my shadow samples need a noise that temporal smoothing can eat, without a texture lookup",
+    "call of duty advanced warfare slides had a one line noise with 52.98 in it",
+    "soft shadows have a thin woven slanted pattern when i zoom in",
+    "one line shader noise 52.9829189",
+    "cheap sprinkle recipe, each screen dot gets its own number and close ones stay balanced"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Interleaved Gradient Noise: A Different Kind of Low Discrepancy Sequence",
+      "url": "https://blog.demofox.org/2022/01/01/interleaved-gradient-noise-a-different-kind-of-low-discrepancy-sequence/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Next Generation Post Processing in Call of Duty: Advanced Warfare",
+      "url": "https://www.iryoku.com/next-generation-post-processing-in-call-of-duty-advanced-warfare/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Defect escape rate",
+  "aka": ["escaped defect rate"],
+  "meaning": "You want one number that shows what share of all bugs was missed before release and found only afterward by customers.",
+  "definition": "Quality metric: share of all known defects found only after release.",
+  "phrases": [
+    "what share of our bugs do customers find before we do",
+    "measure how well our checks catch bugs before we ship",
+    "after every app update users report problems that our team missed",
+    "management asks whether our testing got better, what single figure do i show",
+    "players found loads of faults after the cyberpunk launch, how is that measured",
+    "we found 90, the customers found 10, so that's ten percent",
+    "percentage of faults reaching customers",
+    "goalkeeper counts how many shots got past him, we should do that with faults"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Metrics for functional testing - DevOps Guidance",
+      "url": "https://docs.aws.amazon.com/wellarchitected/latest/devops-guidance/metrics-for-functional-testing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Build confidence in Azure workloads with effective testing practices - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/design-guides/testing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

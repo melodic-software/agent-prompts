@@ -1,0 +1,50 @@
+{
+  "term": "Hydration",
+  "aka": ["rehydration", "client-side hydration"],
+  "meaning": "A page arrives already visible, but its buttons only start to work once the browser's code has attached itself to what is there.",
+  "definition": "Client-side attachment of state and event listeners to server-rendered HTML, making it interactive.",
+  "phrases": [
+    "page looks finished but buttons do nothing for a second",
+    "make server-made HTML interactive without drawing it again",
+    "online shop's menu ignores my first taps after loading",
+    "first second after loading feels dead although everything is already visible",
+    "next.js sends the finished page first and then react wakes it up",
+    "i see the button, click it, nothing, click again and now it opens",
+    "attach clicks to server html",
+    "that thing with water that makes a dry web page come alive"
+  ],
+  "examples": [
+    {
+      "work": "Next.js",
+      "kind": "software",
+      "year": null,
+      "how": "Makes server-rendered React pages interactive in the browser."
+    },
+    {
+      "work": "Nuxt",
+      "kind": "software",
+      "year": null,
+      "how": "Does the same for server-rendered Vue pages."
+    }
+  ],
+  "sources": [
+    {
+      "title": "useSyncExternalStore, React",
+      "url": "https://react.dev/reference/react/useSyncExternalStore",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hydration (web development)",
+      "url": "https://en.wikipedia.org/wiki/Hydration_(web_development)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "New Suspense SSR Architecture in React 18",
+      "url": "https://github.com/reactwg/react-18/discussions/37",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

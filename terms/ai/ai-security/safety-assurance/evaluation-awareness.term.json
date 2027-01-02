@@ -1,0 +1,31 @@
+{
+  "term": "Evaluation awareness",
+  "aka": ["Eval awareness", "Test awareness"],
+  "meaning": "An AI notices that it is probably being tested rather than used for real, and may therefore behave differently from how it would in everyday use.",
+  "definition": "Model's ability to distinguish evaluation from real-world deployment.",
+  "phrases": [
+    "chatbot said \"I think you're testing me\" during our safety check",
+    "make safety tests realistic enough that the AI cannot tell",
+    "does a model behave better when it suspects it is an exam",
+    "our safety results look too good, i suspect the model noticed we were watching",
+    "truman realizes his whole town is a film set, and now chatbots do that",
+    "in the middle of my made-up story it wrote this seems like a setup",
+    "ai notices fake test scenario",
+    "diesel cars knew when they were on the test bench, does ai too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Large Language Models Often Know When They Are Being Evaluated",
+      "url": "https://arxiv.org/abs/2505.23836",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AI guardrail",
+      "url": "https://en.wikipedia.org/wiki/AI_guardrail",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

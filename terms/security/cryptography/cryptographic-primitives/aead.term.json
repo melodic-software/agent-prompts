@@ -1,0 +1,38 @@
+{
+  "term": "AEAD",
+  "aka": ["Authenticated encryption with associated data"],
+  "meaning": "One locking step that hides a message and also exposes any tampering, both with the hidden part and with the address label that must stay readable.",
+  "definition": "Symmetric encryption providing confidentiality and integrity for plaintext, plus integrity for unencrypted associated data.",
+  "phrases": [
+    "my decryption rejects the whole message after I changed only the readable header",
+    "scramble data and detect tampering in a single step, including the unencrypted header",
+    "what kind of ciphers does TLS 1.3 insist on, hiding and checking together",
+    "someone flipped a bit in my encrypted data and i never noticed",
+    "wireguard uses chacha20 with poly1305, what is that kind of combo called",
+    "the encrypt function wants a nonce, a key and extra data that isn't hidden",
+    "encrypt plus tamper check, readable header",
+    "sealed envelope, address still readable, and the postman would see if either was touched"
+  ],
+  "examples": [
+    {
+      "work": "WireGuard",
+      "kind": "software",
+      "year": null,
+      "how": "Protects its network packets with ChaCha20-Poly1305."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 5116: An Interface and Algorithms for Authenticated Encryption",
+      "url": "https://www.rfc-editor.org/rfc/rfc5116",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Authenticated encryption",
+      "url": "https://en.wikipedia.org/wiki/Authenticated_encryption",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

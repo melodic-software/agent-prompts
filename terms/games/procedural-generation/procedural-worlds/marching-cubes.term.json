@@ -1,0 +1,37 @@
+{
+  "term": "Marching cubes",
+  "aka": [],
+  "meaning": "Look at 3D data one small box at a time, check which of its eight corners are inside, and look up ready-made triangles to build a smooth surface.",
+  "definition": "Isosurface extraction algorithm that triangulates each grid cube of a scalar field using a lookup table.",
+  "phrases": [
+    "table with 256 cases that turns corner values into triangles",
+    "smooth diggable terrain instead of blocky Minecraft-like blocks",
+    "method that made the first smooth 3D models from hospital scans",
+    "go box by box through my volume and tell me which triangles belong there",
+    "patented 1987 paper by two general electric men about boxes and triangles",
+    "eight corners, each in or out, and the picture shows 15 cases",
+    "voxel corners lookup table triangles",
+    "an army of dice walks through the cloud and leaves a skin behind"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Marching cubes",
+      "url": "https://en.wikipedia.org/wiki/Marching_cubes",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Smooth Voxel Terrain (Part 2)",
+      "url": "https://0fps.net/2012/07/12/smooth-voxel-terrain-part-2/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "splashsurf: surface reconstruction for particle data",
+      "url": "https://github.com/InteractiveComputerGraphics/splashsurf",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

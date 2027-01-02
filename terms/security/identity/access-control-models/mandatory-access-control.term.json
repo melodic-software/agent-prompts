@@ -1,0 +1,50 @@
+{
+  "term": "Mandatory access control",
+  "aka": ["MAC"],
+  "meaning": "The system itself enforces central secrecy or safety labels on files and programs, and even a file's owner cannot decide to share it against those rules.",
+  "definition": "Access control model enforcing central, label-based policy that users and resource owners cannot override.",
+  "phrases": [
+    "I own the file, yet the system forbids me to share it",
+    "Confine a hacked server program even if it runs as administrator",
+    "Secret documents that a user with lower clearance can never open",
+    "staff keep passing on classified files, the computer must say no whatever they want",
+    "selinux blocks my web server from its own folder even after chmod 777",
+    "i'm root and it still says permission denied, something about labels and contexts",
+    "secrecy labels even owners can't override",
+    "army archive: the top secret stamp beats the author, even he can't hand it out"
+  ],
+  "examples": [
+    {
+      "work": "Trusted Computer System Evaluation Criteria",
+      "kind": "standard",
+      "year": 1983,
+      "how": "The 'Orange Book' required label-based control for its higher classes."
+    },
+    {
+      "work": "SELinux",
+      "kind": "software",
+      "year": null,
+      "how": "Confines Linux programs by labels and a central policy."
+    },
+    {
+      "work": "Windows Vista",
+      "kind": "software",
+      "year": null,
+      "how": "Introduced integrity levels that limit what less trusted programs can change."
+    }
+  ],
+  "sources": [
+    {
+      "title": "NIST glossary: mandatory access control",
+      "url": "https://csrc.nist.gov/glossary/term/mandatory_access_control",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mandatory access control",
+      "url": "https://en.wikipedia.org/wiki/Mandatory_access_control",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

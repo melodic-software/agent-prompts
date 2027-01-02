@@ -1,0 +1,31 @@
+{
+  "term": "Diagonal fractions",
+  "aka": ["true fractions"],
+  "meaning": "Typing 1/2 should show a small one and a small two with a slanted stroke between them, like in a printed cookbook.",
+  "definition": "Fractions with raised numerator and lowered denominator separated by a slanted bar.",
+  "phrases": [
+    "turn 1/2 into a proper small half sign for any numbers",
+    "recipe amounts like 3/4 look too big and clumsy",
+    "cookbook where amounts have tiny numbers with a slanted line",
+    "typing up grandma's recipes and 2/3 cup looks like a date",
+    "word turns 1/2 into a neat little sign but leaves 5/8 alone",
+    "one number sits up high, one down low, and a leaning line splits them",
+    "small numbers either side of slash",
+    "carpenter here, 7/16 inch on my plans should look neat and compact"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "OpenType registered features, f to j",
+      "url": "https://learn.microsoft.com/en-us/typography/opentype/spec/features_fj",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS Fonts Module Level 4 (W3C)",
+      "url": "https://www.w3.org/TR/css-fonts-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

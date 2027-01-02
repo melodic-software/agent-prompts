@@ -1,0 +1,40 @@
+{
+  "term": "Query rewriting",
+  "aka": ["query reformulation"],
+  "meaning": "The system changes what someone typed into a better search before running it: fixing typos, swapping words or turning a chat question into a complete one.",
+  "definition": "Automatic transformation of a user's query into one that better expresses the same information need.",
+  "phrases": [
+    "turn a messy user question into a better search before running it",
+    "follow-up question \"and in winter?\" finds nothing without the earlier chat",
+    "shop search silently changed my words to something that gives results",
+    "people type 'cheap thing for cutting grass' and our shop needs to look for 'lawn mower'",
+    "perplexity turns my rambling question into a few short searches on its own",
+    "asked the bot 'how much is it there?' and it looked up hotels in rome",
+    "reword search text before lookup",
+    "like an interpreter who tells the clerk what grandpa really wants",
+    "query transformation",
+    "query translation"
+  ],
+  "examples": [
+    {
+      "work": "Google Search",
+      "kind": "website",
+      "year": null,
+      "how": "May show results for a corrected version of a misspelled query."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Azure AI Search: Rewrite queries with semantic ranker",
+      "url": "https://learn.microsoft.com/en-us/azure/search/semantic-how-to-query-rewrite",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Searching for Best Practices in Retrieval-Augmented Generation",
+      "url": "https://arxiv.org/html/2407.01219v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

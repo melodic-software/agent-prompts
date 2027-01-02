@@ -1,0 +1,31 @@
+{
+  "term": "k-anonymity",
+  "aka": [],
+  "meaning": "Making sure that in a shared table every person looks the same as a minimum number of others, judged by details like age and postcode.",
+  "definition": "Anonymity property: each record shares quasi-identifier values with at least k-1 others.",
+  "phrases": [
+    "every row should look like at least four other rows",
+    "nobody in our shared table may be unique by age and postcode",
+    "check a leaked password without revealing which one I mean",
+    "only 35 year old woman from her village stands out, i want ten alike",
+    "massachusetts governor found in hospital files by postcode and birthday, how to prevent that",
+    "i sort the table and always find five people with the same age and town",
+    "minimum group size lookalike rows",
+    "a lion cannot pick out one zebra when enough of them look alike"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "De-Identification of Personal Information",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ir/2015/NIST.IR.8053.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "K-anonymity",
+      "url": "https://en.wikipedia.org/wiki/K-anonymity",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "term": "Victory condition",
+  "aka": ["win condition"],
+  "meaning": "The rule that says what you must achieve for the game to be over in your favor, such as capturing the king or reaching ten points first.",
+  "definition": "Rule defining the state that wins the game, such as points, capture or elimination.",
+  "phrases": [
+    "what do I have to do to actually win this game",
+    "several different ways to win, like conquest or science",
+    "Catan ends when someone reaches ten points",
+    "my board game just sort of stops, how do i decide when somebody has won",
+    "risk wants the whole world, scrabble just the most points, what is that rule called",
+    "it says you win but i do not know what i did right",
+    "rule that decides the winner",
+    "referee asks at what moment he may blow the whistle and say you have beaten them"
+  ],
+  "examples": [
+    {
+      "work": "Civilization VI",
+      "kind": "game",
+      "year": 2016,
+      "how": "Players can win through science, culture, domination or religion."
+    },
+    {
+      "work": "7 Wonders Duel",
+      "kind": "game",
+      "year": 2015,
+      "how": "Military or scientific supremacy can end the game before points are counted."
+    },
+    {
+      "work": "Catan",
+      "kind": "game",
+      "year": 1995,
+      "how": "The first player to reach ten points on their turn wins."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Victory condition",
+      "url": "https://en.wikipedia.org/wiki/Victory_condition",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Level 7: Advancement, Progression and Pacing (Game Balance Concepts)",
+      "url": "https://gamebalanceconcepts.wordpress.com/2010/08/18/level-7-advancement-progression-and-pacing/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Victory Conditions in Board Games Other than Victory Points",
+      "url": "https://gamedeveloper.com/game-platforms/victory-conditions-in-board-games-other-than-victory-points",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

@@ -1,0 +1,46 @@
+{
+  "term": "Startup frames",
+  "aka": ["Startup", "windup"],
+  "meaning": "The brief moment between pressing the button and the blow being able to hurt anyone, while the fighter is still drawing back the arm.",
+  "definition": "Frames from a move's input until its first active frame.",
+  "phrases": [
+    "my punch comes out too slowly after I press the button",
+    "how long before a punch can actually hit someone",
+    "want big attacks to have a visible delay before they land",
+    "my strong kick always loses to his jab because it begins so slowly",
+    "ganondorf's big punch in smash takes forever until it hits",
+    "i press the button, my guy pulls his arm back first, then hits",
+    "delay between button and hit",
+    "like the pitcher's arm going back before the ball flies",
+    "startup frames",
+    "startup",
+    "wind-up"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Combat System Design for Action Games: Key Concepts and Styles",
+      "url": "https://dl.digra.org/index.php/dl/article/download/2805/2789/2848",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "glossary.infil.net",
+      "url": "https://glossary.infil.net/json/glossary.json",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary - SuperCombo Wiki",
+      "url": "https://wiki.supercombo.gg/w/Glossary",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ending lag - SmashWiki",
+      "url": "https://www.ssbwiki.com/Ending_lag",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

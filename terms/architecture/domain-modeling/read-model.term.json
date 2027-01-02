@@ -1,0 +1,31 @@
+{
+  "term": "Read model",
+  "aka": ["query model"],
+  "meaning": "A separate, ready-made copy of information arranged just for showing and searching, not for making changes.",
+  "definition": "Data model shaped for queries and screens, kept separate from the write model.",
+  "phrases": [
+    "separate copy of data just for screens",
+    "report page is slow joining many tables",
+    "prebuilt view of data for the dashboard",
+    "the query side when reading and writing are split",
+    "flattened records made only for display",
+    "different shape of data for viewing than saving",
+    "what do the events get turned into for queries",
+    "a model only for looking things up"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CQRS pattern - Azure Architecture Center",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/cqrs",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Marten: Projections",
+      "url": "https://martendb.io/events/projections/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

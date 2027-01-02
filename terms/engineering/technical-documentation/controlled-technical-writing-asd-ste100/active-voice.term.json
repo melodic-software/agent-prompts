@@ -1,0 +1,44 @@
+{
+  "term": "Active voice",
+  "aka": [],
+  "meaning": "Sentences that name who or what does the action first, then the action, so readers never wonder who is responsible for doing it.",
+  "definition": "Grammatical voice in which the subject performs the action of the verb.",
+  "phrases": [
+    "nobody can tell from our manual who has to do what",
+    "how to write sentences where the doer comes first",
+    "report says mistakes were made but not by whom",
+    "my boss says my report hides who is responsible, how do i rewrite it",
+    "hemingway app wants me to put the person doing it first",
+    "is 'the dog bit the man' better than 'the man was bitten'",
+    "doer first, then verb",
+    "contract clauses should start with the party who has the duty, what's that style"
+  ],
+  "examples": [
+    {
+      "work": "ASD-STE100 Simplified Technical English",
+      "kind": "standard",
+      "year": 2005,
+      "how": "Its writing rules ask for this form in maintenance instructions."
+    },
+    {
+      "work": "The Elements of Style",
+      "kind": "book",
+      "year": 1918,
+      "how": "One of its best-known rules tells writers to use it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Active voice, Google Technical Writing",
+      "url": "https://developers.google.com/tech-writing/one/active-voice",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Active voice",
+      "url": "https://en.wikipedia.org/wiki/Active_voice",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

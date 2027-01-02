@@ -1,0 +1,31 @@
+{
+  "term": "Snowflake server",
+  "aka": ["snowflake"],
+  "meaning": "One old machine has been fixed by hand for years; nobody knows exactly how it is set up, and nobody could build a second one like it.",
+  "definition": "Server made unique and hard to reproduce by accumulated manual configuration changes.",
+  "phrases": [
+    "nobody dares to touch this one old server",
+    "we cannot rebuild the server because all changes were made by hand",
+    "two machines should be identical but only one runs the app",
+    "the admin who set up that machine has retired and left no notes",
+    "that office joke about the computer under the desk with a do not switch off sign",
+    "i followed the setup guide but the new machine behaves differently from the old one",
+    "hand patched machine, undocumented, impossible to copy",
+    "grandma's soup nobody can cook again because she never wrote it down, but as a computer"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Martin Fowler: SnowflakeServer",
+      "url": "https://martinfowler.com/bliki/SnowflakeServer.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DevOps: The Complete Guide To Culture, Technology, And Tools | Octopus",
+      "url": "https://octopus.com/devops/devops-approach/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

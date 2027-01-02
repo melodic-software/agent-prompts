@@ -1,0 +1,37 @@
+{
+  "term": "Code sample",
+  "aka": ["Code example", "Code snippet"],
+  "meaning": "A small bit of example program in the instructions that readers can copy to see how something is done.",
+  "definition": "Short piece of source code in documentation that shows how to use a feature.",
+  "phrases": [
+    "show people a bit of code they can copy",
+    "the grey box in docs with a copy button",
+    "examples in the manual do not run anymore",
+    "add a short demonstration of calling this function",
+    "I learn by pasting examples, the docs have none",
+    "small piece of program to illustrate a feature",
+    "make documentation examples tested automatically",
+    "sample lines for each programming language on an API page"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Low Latency Audio - Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/windows-hardware/drivers/audio/low-latency-audio",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Partial failure (Google Ads API)",
+      "url": "https://developers.google.com/google-ads/api/docs/best-practices/partial-failures",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fortnite Glossary | Fortnite Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/fortnite/fortnite-glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

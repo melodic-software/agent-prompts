@@ -1,0 +1,38 @@
+{
+  "term": "Data-driven design",
+  "aka": [],
+  "meaning": "Building a game so that items, enemies and numbers live in files or tables that designers edit, and new ones appear without anyone changing the program.",
+  "definition": "Design in which external data defines content and tuning, interpreted by generic code.",
+  "phrases": [
+    "want designers to add weapons without asking a programmer",
+    "how to keep all enemy stats in a spreadsheet",
+    "mods for this game just edit text files, how is that built",
+    "every time we tweak a sword's damage a programmer has to rebuild the game",
+    "factorio defines all its items and recipes in lua tables, even the original ones",
+    "i changed a number in a text file and the monster got stronger without compiling",
+    "game content in files, not code",
+    "the menu card changes but the kitchen stays, can a game work like that"
+  ],
+  "examples": [
+    {
+      "work": "Civilization IV",
+      "kind": "game",
+      "year": 2005,
+      "how": "Units, buildings and rules are described in editable XML files."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Data-Driven Design",
+      "url": "https://www.cs.cornell.edu/courses/cs3152/2025sp/lectures/lecture11/slides-11.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design-Driven Requirements for Computationally Co-Creative Game AI Design Tools",
+      "url": "https://arxiv.org/pdf/2107.13738v1.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

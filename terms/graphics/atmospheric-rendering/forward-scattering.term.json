@@ -1,0 +1,43 @@
+{
+  "term": "Forward scattering",
+  "aka": [],
+  "meaning": "Looking toward the light through mist, cloud or dust, you see a bright glow around it.",
+  "definition": "Scattering concentrated near the light’s original direction of travel, typical of droplets and large particles.",
+  "phrases": [
+    "bright halo around the sun through mist",
+    "cloud edges glow when the sun is behind them",
+    "headlights in fog make a big glow toward me",
+    "dust lights up when looking into the light",
+    "silver lining effect in my cloud shader",
+    "haze is brighter facing the lamp than with my back to it",
+    "positive g value does what",
+    "backlit smoke shines strongly"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Underwater Spectral Recovery via Multi-View Hyperspectral Imaging",
+      "url": "https://arxiv.org/pdf/2611.27822",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Physically Based Rendering: Phase Functions",
+      "url": "https://www.pbr-book.org/3ed-2018/Volume_Scattering/Phase_Functions",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Real-Time Underwater Spectral Rendering",
+      "url": "https://graphics.unizar.es/papers/Monzon2024underwater.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Subsurface Scattering Explained: SSS for Realistic 3D Materials | RebusFarm",
+      "url": "https://rebusfarm.net/blog/what-is-subsurface-scattering",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

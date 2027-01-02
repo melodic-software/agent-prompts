@@ -1,0 +1,37 @@
+{
+  "term": "Context propagation",
+  "aka": ["distributed context propagation"],
+  "meaning": "Each program hands a request's ID on to the next program with its message, so that all their separate records can later be joined into one journey.",
+  "definition": "Passing trace identifiers and other context across service boundaries, typically in headers, to correlate telemetry.",
+  "phrases": [
+    "the recorded journey of a request breaks off at the next service",
+    "pass the request ID along from service to service automatically",
+    "steps after the message queue show up as a separate, unconnected record",
+    "every service starts a fresh recording instead of continuing the one from its caller",
+    "in jaeger my one click appears as three separate short entries instead of one long one",
+    "i have to copy some header into every outgoing call or the chain gets cut",
+    "carry request id across threads and calls",
+    "relay runners hand over the baton, our programs drop it and the story splits in two"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Context propagation (OpenTelemetry documentation)",
+      "url": "https://opentelemetry.io/docs/concepts/context-propagation/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Trace Context | W3C",
+      "url": "https://www.w3.org/TR/trace-context/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "tag-observability/whitepaper.md at main · cncf/tag-observability · GitHub",
+      "url": "https://github.com/cncf/tag-observability/blob/main/whitepaper.md",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

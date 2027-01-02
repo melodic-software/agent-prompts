@@ -1,0 +1,37 @@
+{
+  "term": "Conjunct",
+  "aka": ["conjunct consonant"],
+  "meaning": "In Hindi and related scripts, two or more consonants without a vowel between them merge into one new combined shape.",
+  "definition": "Combined form in Indic scripts of consonants with no intervening vowel, often shaped unlike its parts.",
+  "phrases": [
+    "two Hindi letters should merge but a small slash appears below one",
+    "show merged letter shapes in Hindi or Bengali correctly",
+    "what is that combined sign in the word namaste in Hindi",
+    "i type k and sh in hindi and want them melted into one sign",
+    "the ksh in the name lakshmi is written as a single sign",
+    "half a letter is glued to the next one in my hindi schoolbook",
+    "hindi consonants fused into one",
+    "two nepali letters got married and now share one body"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "OpenType registered features, a to e",
+      "url": "https://learn.microsoft.com/en-us/typography/opentype/spec/features_ae",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "UAX #29: Unicode Text Segmentation",
+      "url": "https://www.unicode.org/reports/tr29/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Conjunct consonant",
+      "url": "https://en.wikipedia.org/wiki/Conjunct_consonant",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

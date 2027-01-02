@@ -1,0 +1,31 @@
+{
+  "term": "Mobile-first design",
+  "aka": ["mobile first"],
+  "meaning": "Planning a website for the small phone screen at the start, with only the essentials, and then adding more for larger screens.",
+  "definition": "Design strategy that starts with the smallest screen, then progressively enhances for larger ones.",
+  "phrases": [
+    "start with the phone version and add more for big screens",
+    "should I design the small screen or the large one at the start",
+    "shop website squeezed from a computer page onto my phone",
+    "most visitors come by phone but we always draw the desktop page at the beginning",
+    "instagram was made for the phone and the computer version came later",
+    "i draw the tiny screen, keep only what matters, then add stuff for the laptop",
+    "plan for phones before computers",
+    "pack the small suitcase before the big one, but for websites"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Mobile First (MDN Glossary)",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Mobile_First",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Better Form Design: One Thing Per Page (Smashing Magazine)",
+      "url": "https://www.smashingmagazine.com/2017/05/better-form-design-one-thing-per-page/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "term": "Gamma encoding",
+  "aka": ["Gamma compression"],
+  "meaning": "Storing brightness so that dark shades get more of the available numbers than bright ones, because the eye sees small differences better in the dark.",
+  "definition": "Nonlinear power-like encoding of linear light that allocates more code values to dark tones, matching visual sensitivity.",
+  "phrases": [
+    "why is half brightness stored as 188 and not 128 in pictures",
+    "I want smooth dark shades without visible stripes in an 8-bit picture",
+    "blurring or blending colors in code gives dark, dirty edges",
+    "going from 16 to 8 bit leaves steps in my night sky unless i bend the values first",
+    "minutephysics video saying computer color is broken, something about square roots",
+    "i typed half into the gray slider but the screen gives only a fifth of its light",
+    "extra number steps for dark tones",
+    "like piano loudness, quiet notes need finer steps, but for saving pictures",
+    "gamma",
+    "display gamma",
+    "midtones",
+    "transfer function"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Color Module Level 4",
+      "url": "https://www.w3.org/TR/css-color-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Gamma correction",
+      "url": "https://en.wikipedia.org/wiki/Gamma_correction",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

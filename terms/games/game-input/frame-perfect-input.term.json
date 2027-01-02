@@ -1,0 +1,43 @@
+{
+  "term": "Frame-perfect input",
+  "aka": ["frame-perfect"],
+  "meaning": "A button press that works only in one tiny instant, a sixtieth of a second, and fails if slightly early or late.",
+  "definition": "Input that succeeds only if made on one exact frame.",
+  "phrases": [
+    "trick only works if I press at the exact instant",
+    "jump that fails unless timed within a sixtieth of a second",
+    "speedrunners pressing at precisely the right moment in Super Mario Bros.",
+    "i keep missing it by a hair and the move never comes out",
+    "that one skip in celeste where you get no leeway at all",
+    "i tap jump and the game only counts it at one exact moment",
+    "tiny timing window single instant button press",
+    "my kid says you have to hit it on the very blink or nothing"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "We Call This Controller Skip: AI for Speedrunning",
+      "url": "https://ceur-ws.org/Vol-4090/paper1.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of video game terms",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Platformer Game Design (Definition, Fundamentals, Mechanics)",
+      "url": "https://gamedesignskills.com/game-design/platformer/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Buffer - SmashWiki, the Super Smash Bros. wiki",
+      "url": "https://www.ssbwiki.com/Buffer",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

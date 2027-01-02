@@ -1,0 +1,50 @@
+{
+  "term": "Separation of privilege",
+  "aka": ["principle of separation of privilege"],
+  "meaning": "A sensitive action goes ahead only when two or more independent conditions are met, like a vault that needs two keys held by different people.",
+  "definition": "Security design principle: require more than one independent condition before granting access.",
+  "phrases": [
+    "two officers must turn their keys together to launch the missile",
+    "one stolen password should never be enough to delete everything",
+    "bank safe that one employee cannot open alone",
+    "one admin went rogue and wiped the backups alone, it should have taken two people",
+    "goldeneye, two keys turned at the same moment to fire the satellite",
+    "i approve the payment, but it only goes out after my colleague confirms too",
+    "two independent approvals before dangerous action",
+    "mum and dad both have to say yes before i get the tattoo"
+  ],
+  "examples": [
+    {
+      "work": "WarGames",
+      "kind": "film",
+      "year": 1983,
+      "how": "Two officers must each turn a key to launch a missile."
+    },
+    {
+      "work": "The Protection of Information in Computer Systems",
+      "kind": "paper",
+      "year": 1975,
+      "how": "Names it among the design principles for protecting computer systems."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Protection of Information in Computer Systems",
+      "url": "https://web.mit.edu/Saltzer/www/publications/protection/Basic.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Center for Education and Research in Information Assurance and Security (CERIAS)",
+      "url": "https://www.cerias.purdue.edu/site/blog/post/confusion-of-separation-of-privilege-and-least-privilege",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "(part 4 of my series of articles on security principles in Microsoft SQL Servers & Databases)",
+      "url": "https://techcommunity.microsoft.com/blog/azuresqlblog/security-separation-of-privilege/2393637",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

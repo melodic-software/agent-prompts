@@ -1,0 +1,49 @@
+{
+  "term": "Frame time",
+  "aka": [],
+  "meaning": "How long the computer takes to make each single picture of a moving game or animation.",
+  "definition": "Time taken to produce one frame, usually measured in milliseconds.",
+  "phrases": [
+    "milliseconds number in the performance display",
+    "game says 60 fps but still feels uneven, what should I measure",
+    "how long each picture takes to draw",
+    "graph with spikes when the game hitches",
+    "better way than frames per second to measure speed",
+    "CPU ms and GPU ms in the stats overlay",
+    "my effect costs 3 milliseconds, of what",
+    "beginner: time for one picture in a game"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Profiler — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/debug/the_profiler.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Spatial Profiler in Unreal Editor for Fortnite | Fortnite Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/fortnite/spatial-profiler-in-unreal-editor-for-fortnite",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Best practices for profiling game performance, Unity",
+      "url": "https://unity.com/how-to/best-practices-for-profiling-game-performance",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tiled Shading",
+      "url": "https://www.cse.chalmers.se/~uffe/tiled_shading_preprint.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Real-time rendering of underwater scenes based on data and an approximation to multiple scattering",
+      "url": "https://zaguan.unizar.es/record/128657/files/TAZ-TFM-2022-1369.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

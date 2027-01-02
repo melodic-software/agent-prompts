@@ -1,0 +1,31 @@
+{
+  "term": "Page cache",
+  "aka": [],
+  "meaning": "The system keeps recently used file contents in spare memory, so that opening the same file a second time is much faster.",
+  "definition": "RAM cache of file contents that spares later reads and writes from waiting for storage.",
+  "phrases": [
+    "Linux shows almost no free RAM although nothing big is running",
+    "Why is the second read of a large file so much faster?",
+    "The free command shows gigabytes under buff/cache",
+    "disk test gives 8 gb per second from an old hard drive, something answers from ram",
+    "the website linuxatemyram says do not panic, what is that borrowed memory",
+    "game level loads in 20 seconds, but in 3 when i open it again",
+    "recent file contents stay in ram",
+    "does a computer leave the cookbook open on the counter for next time"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Concepts overview - The Linux Kernel documentation",
+      "url": "https://docs.kernel.org/admin-guide/mm/concepts.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Page cache",
+      "url": "https://en.wikipedia.org/wiki/Page_cache",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Hybrid key exchange",
+  "aka": ["Post-quantum hybrid key exchange", "PQ/T hybrid key exchange"],
+  "meaning": "Two computers agree on a secret using an old proven method and a new quantum-proof one at once, so it stays safe if either fails.",
+  "definition": "Key exchange combining several algorithms, usually classical and post-quantum, secure while any one holds.",
+  "phrases": [
+    "protect today's traffic from future quantum computers without trusting only new math",
+    "combine the old and the new method when setting up a connection",
+    "browser connection details show X25519 together with ML-KEM",
+    "boss fears the new quantum math has a hole, can we run both when connecting",
+    "chrome's first hello got much bigger since kyber was added next to the usual method",
+    "ssh -v shows sntrup761x25519, why are two names glued together",
+    "classic plus quantum safe connection setup",
+    "belt and braces when two computers shake hands"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Hybrid key exchange in TLS 1.3",
+      "url": "https://datatracker.ietf.org/doc/draft-ietf-tls-hybrid-design/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Architecture strategies for encryption - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/security/encryption",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

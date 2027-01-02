@@ -1,0 +1,31 @@
+{
+  "term": "Data race",
+  "aka": [],
+  "meaning": "Two parts of a program touch the same spot in memory at the same moment, at least one of them writing, and nothing coordinates them.",
+  "definition": "Concurrent, unsynchronized accesses to one memory location by different threads, at least one of them a write.",
+  "phrases": [
+    "two threads write the same variable with no lock at all",
+    "find places where threads touch the same memory without protection",
+    "Go tool warns about unsynchronized access to a variable",
+    "is it a bug if one thread reads while the other writes the same int",
+    "swift 6 refuses to compile because two tasks could touch my variable",
+    "i run thread sanitizer and get a warning with two stack traces for one variable",
+    "simultaneous read write no lock",
+    "two people scribbling on the same spot of the whiteboard at once, in memory"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Data Race Detector - Go",
+      "url": "https://go.dev/doc/articles/race_detector",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Race condition",
+      "url": "https://en.wikipedia.org/wiki/Race_condition",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Transformation function (operational transformation)",
+  "aka": ["transform function", "transformation function"],
+  "meaning": "The piece of code that shifts one person’s edit position so it still lands correctly after someone else’s simultaneous edit.",
+  "definition": "Function in operational transformation that adjusts one operation to account for a concurrent one.",
+  "phrases": [
+    "after another user types, my insert lands in the wrong place",
+    "adjust the position of an edit made at the same time",
+    "core function inside a Google Docs style editor",
+    "rewrite a delete so it still removes the right letter",
+    "transform(op1, op2) in collaborative editing code",
+    "offset my change by what the other person added",
+    "how to fix indexes between concurrent edits",
+    "operation shifting math"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Operational transformation",
+      "url": "https://en.wikipedia.org/wiki/Operational_transformation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

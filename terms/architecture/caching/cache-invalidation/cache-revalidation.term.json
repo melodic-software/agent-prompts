@@ -1,0 +1,37 @@
+{
+  "term": "Cache revalidation",
+  "aka": ["revalidation", "HTTP revalidation", "Conditional revalidation"],
+  "meaning": "Before using an old saved copy, the browser asks the website whether it is still current, and downloads the file again only if it is different.",
+  "definition": "Checking with the origin server, usually by conditional request, whether a stored response is still valid.",
+  "phrases": [
+    "check if my stored copy is still current before showing it",
+    "use the old file unless the server has a newer one",
+    "news page should always be up to date without downloading everything each time",
+    "my copy is past its date but maybe still fine, must i really download it all again",
+    "normal reload in firefox asks for each picture whether it is still okay, shift reload does not",
+    "browser makes a quick call first and then shows the picture it already had",
+    "check stale copy with server",
+    "phone the shop to ask if last week's price list still counts before i use it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Keeping things fresh with stale-while-revalidate, web.dev",
+      "url": "https://web.dev/articles/stale-while-revalidate",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTTP caching (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTTP Security Response Headers Cheat Sheet, OWASP",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Headers_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

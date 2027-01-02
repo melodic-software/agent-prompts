@@ -1,0 +1,61 @@
+{
+  "term": "Goodput",
+  "aka": ["request goodput", "SLO goodput"],
+  "meaning": "The server looks busy and produces masses of text, yet many users wait too long; this counts only the requests that were answered within the promised time.",
+  "definition": "Rate of requests completed within latency service level objectives, such as for time to first token.",
+  "phrases": [
+    "server numbers look great but users complain about slow answers",
+    "count only the answers that arrived within the promised time",
+    "how many users per second can we serve without breaking our promise",
+    "benchmark says 5000 tokens a second, still half my customers wait ten seconds",
+    "like the old domino's thirty minute promise, only pizzas that arrive in time count",
+    "one line rises with the load, the other suddenly drops when answers come too late",
+    "requests per second meeting deadline",
+    "postman asks: letters delivered on time, not letters carried around, what is that for servers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Using load shedding to avoid overload | AWS Builder Center",
+      "url": "https://aws.amazon.com/builders-library/using-load-shedding-to-avoid-overload",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Why goodput matters more than throughput for LLM serving",
+      "url": "https://www.cncf.io/blog/2026/07/20/why-goodput-matters-more-than-throughput-for-llm-serving/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Benchmark goodput with ai perf",
+      "url": "https://docs.nvidia.com/aiperf/latest/tutorials/metrics-analysis/benchmark-goodput-with-ai-perf.md",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "[2410.14257v1] Revisiting SLO and Goodput Metrics in LLM Serving",
+      "url": "https://arxiv.org/abs/2410.14257v1",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Key metrics for LLM inference",
+      "url": "https://handbook.modular.com/llm-inference-basics/llm-inference-metrics/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "What Is LLM Throughput?",
+      "url": "https://arize.com/glossary/llm-throughput/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Dec 9, 2025",
+      "url": "https://clova.ai/en/tech-blog/inside-llm-serving-2-the-journey-of-a-token",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

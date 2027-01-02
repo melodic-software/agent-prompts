@@ -1,0 +1,31 @@
+{
+  "term": "Web cache poisoning",
+  "aka": [],
+  "meaning": "An attacker sends one specially crafted request so that a website's saved copy of a page becomes harmful, and everyone who visits afterwards receives that copy.",
+  "definition": "Attack that gets a harmful response stored in a web cache and served to other users.",
+  "phrases": [
+    "every visitor gets a tampered page although our server is clean",
+    "prevent one strange request from spoiling the page our CDN saves",
+    "cleared the CDN and the malicious script on the homepage disappeared",
+    "after one odd request all visitors got a foreign script until the copy expired",
+    "the 2018 black hat talk where one header spoiled red hat's stored home page",
+    "i send a strange header once, then open the site normally and still see my text",
+    "spoiled saved copy served to all",
+    "somebody spat in the big soup pot and now each bowl served from it is bad"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Cache poisoning",
+      "url": "https://en.wikipedia.org/wiki/Cache_poisoning",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Web cache poisoning",
+      "url": "https://portswigger.net/web-security/web-cache-poisoning",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

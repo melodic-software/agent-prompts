@@ -1,0 +1,37 @@
+{
+  "term": "Exception (programming)",
+  "aka": [],
+  "meaning": "When something goes wrong while code runs, the language breaks off what it was doing and passes the problem upward to be dealt with.",
+  "definition": "Event or object signaling an abnormal condition that interrupts normal control flow until handled.",
+  "phrases": [
+    "My program stops with a red error object; what is that?",
+    "What gets thrown and caught in code?",
+    "The app died saying unhandled error; what was not handled?",
+    "How should a function signal that something failed badly?",
+    "Make my library report failures instead of returning nothing",
+    "The thing inside a try and catch block",
+    "crash message that the code can grab before it crashes",
+    "Opening a missing file blows up my script, why?"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Working with typed errors, Arrow",
+      "url": "https://arrow-kt.io/learn/typed-errors/working-with-typed-errors/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "unittest — Unit testing framework — Python 3.15.3 documentation",
+      "url": "https://docs.python.org/3/library/unittest.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Introduction to Debugging, The Debugging Book",
+      "url": "https://www.debuggingbook.org/html/Intro_Debugging.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

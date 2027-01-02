@@ -1,0 +1,31 @@
+{
+  "term": "Data processing agreement",
+  "aka": ["DPA", "data processing addendum"],
+  "meaning": "A contract saying how a supplier may handle the personal data you give it.",
+  "definition": "Contract governing how a processor handles personal data on a controller's behalf.",
+  "phrases": [
+    "contract to sign before a vendor touches customer data",
+    "enterprise client asks for a GDPR addendum",
+    "what our SaaS must offer customers about their data",
+    "agreement between controller and processor",
+    "do I need paperwork with my email service provider",
+    "the Article 28 contract",
+    "legal terms for a subcontractor handling user info",
+    "vendor onboarding asks for data handling terms"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Design Guidelines for Onboarding Experience in Narrative-rich Games",
+      "url": "https://odr.chalmers.se/server/api/core/bitstreams/c779f57d-f683-456d-bf63-62e812abb2d2/content",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is the GDPR? | IBM",
+      "url": "https://www.ibm.com/think/topics/gdpr",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

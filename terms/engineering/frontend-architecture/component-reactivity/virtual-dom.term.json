@@ -1,0 +1,44 @@
+{
+  "term": "Virtual DOM",
+  "aka": ["VDOM"],
+  "meaning": "The app keeps a lightweight copy of the page in memory, compares the new copy with the old, and changes only what differs on the real page.",
+  "definition": "In-memory representation of the DOM that a library diffs to find required updates.",
+  "phrases": [
+    "how does React know which bits of the page to change",
+    "describe the whole screen each time but touch only what is different",
+    "only the changed number flashes in the browser inspector, not the whole list",
+    "touching the page directly for each change is slow and messy, work on a draft first",
+    "react's famous trick from 2013 with the pretend page in memory",
+    "console prints plain objects with type div and children, not real page elements",
+    "in-memory page copy compared then patched",
+    "architect changes the paper plan first, then the builders only move the wall that differs"
+  ],
+  "examples": [
+    {
+      "work": "React",
+      "kind": "software",
+      "year": null,
+      "how": "Made this approach widely known."
+    },
+    {
+      "work": "Vue.js",
+      "kind": "software",
+      "year": null,
+      "how": "Uses it to update the page."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Virtual DOM and Internals, React",
+      "url": "https://legacy.reactjs.org/docs/faq-internals.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Virtual DOM",
+      "url": "https://en.wikipedia.org/wiki/Virtual_DOM",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

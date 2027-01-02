@@ -1,0 +1,31 @@
+{
+  "term": "Clear command",
+  "aka": ["clear", "clear action"],
+  "meaning": "The little x in a search box, or a button, that wipes out everything you typed or picked and leaves the field blank.",
+  "definition": "Command that empties a field, selection or applied filters.",
+  "phrases": [
+    "one tap to empty the search box instead of holding backspace",
+    "how to let people take off all filters at once",
+    "the C key on a calculator that wipes the number",
+    "visitors get no results because their old words are still sitting in the field",
+    "the button should work like shaking an etch a sketch, and everything you drew is gone",
+    "i typed the wrong name and one press made the box empty",
+    "empty the input field quickly",
+    "teacher: i want a sponge for the form, like for my blackboard"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Filtering, Carbon Design System",
+      "url": "https://carbondesignsystem.com/patterns/filtering/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mixxx User Manual: Library",
+      "url": "https://manual.mixxx.org/2.4/en/chapters/library.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

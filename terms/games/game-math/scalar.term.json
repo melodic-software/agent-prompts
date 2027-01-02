@@ -1,0 +1,43 @@
+{
+  "term": "Scalar",
+  "aka": [],
+  "meaning": "A plain single number, such as a speed or a temperature, as opposed to a set of numbers that has a direction.",
+  "definition": "Single numeric quantity with magnitude and no direction, as opposed to a vector.",
+  "phrases": [
+    "A plain single number, not an arrow with direction",
+    "What do I multiply a direction by to make it longer?",
+    "Speed versus velocity, what kind of value is speed?",
+    "Shader docs distinguish one value from several packed values",
+    "Just one float, what is the math name?",
+    "Quantity with size but no heading",
+    "I add a number to a vector and get a type error",
+    "Uniform stretch factor applied to all three axes"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Gas Pressure | Glenn Research Center | NASA",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/gas-pressure/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Vectors - 3D Math Primer for Graphics and Game Development",
+      "url": "https://gamemath.com/book/vectors.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Improving the Realism of Real-Time Simulation of Fluids in Computer Games",
+      "url": "https://projekter.aau.dk/projekter/files/76946426/Thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "S : Sound and Vibration Terms and Definitions",
+      "url": "https://www.acoustic-glossary.co.uk/definitions-s.htm",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

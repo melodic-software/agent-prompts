@@ -1,0 +1,50 @@
+{
+  "term": "Read committed",
+  "aka": [],
+  "meaning": "A setting under which you only ever see other people's finished, confirmed changes, though a value may have changed if you look at it again.",
+  "definition": "Isolation level that reads only committed data but permits non-repeatable reads and phantom reads.",
+  "phrases": [
+    "never show half-finished changes, but always the latest confirmed data",
+    "which setting hides unfinished edits but lets values change between two looks",
+    "default level in PostgreSQL where each query sees fresh data",
+    "numbers may shift between my two queries, just no half-done stuff please",
+    "what oracle and sql server do if i never touch the isolation setting",
+    "my second window sees the change only after i type commit in the first",
+    "default isolation level, no dirty reads",
+    "newspaper rule, print only verified news, even if tomorrow's edition says something different"
+  ],
+  "examples": [
+    {
+      "work": "Oracle Database",
+      "kind": "software",
+      "year": null,
+      "how": "Its default isolation level."
+    },
+    {
+      "work": "PostgreSQL",
+      "kind": "software",
+      "year": null,
+      "how": "Its default isolation level."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PostgreSQL documentation: Transaction Isolation",
+      "url": "https://www.postgresql.org/docs/current/transaction-iso.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Microsoft Learn: Transaction locking and row versioning guide",
+      "url": "https://learn.microsoft.com/en-us/sql/relational-databases/sql-server-transaction-locking-and-row-versioning-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Transaction Layer",
+      "url": "https://www.cockroachlabs.com/docs/stable/architecture/transaction-layer",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

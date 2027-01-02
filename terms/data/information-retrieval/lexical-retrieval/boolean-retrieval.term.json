@@ -1,0 +1,38 @@
+{
+  "term": "Boolean retrieval",
+  "aka": ["Boolean search", "Boolean model"],
+  "meaning": "Searching with strict conditions joined by AND, OR and NOT: a document either meets them or is left out, and none counts as a better match than another.",
+  "definition": "Retrieval model in which queries are Boolean expressions and results are exactly the documents that satisfy them.",
+  "phrases": [
+    "find papers that mention both words but not a third one",
+    "combine search words with AND, OR, NOT and brackets",
+    "library database shows only records meeting my exact conditions, newest first",
+    "i need all court rulings with lease and mold but without commercial, nothing else",
+    "westlaw, where lawyers type words with and, or, and not between them",
+    "i write and in capitals between two words and the list gets shorter",
+    "and or not operators strict match",
+    "document search like a bouncer, you meet the rules or stay outside, no favorites"
+  ],
+  "examples": [
+    {
+      "work": "PubMed",
+      "kind": "website",
+      "year": null,
+      "how": "Medical literature search accepts AND, OR and NOT between terms."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Boolean model of information retrieval",
+      "url": "https://en.wikipedia.org/wiki/Boolean_model_of_information_retrieval",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

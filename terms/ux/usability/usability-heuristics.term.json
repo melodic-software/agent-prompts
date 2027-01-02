@@ -1,0 +1,43 @@
+{
+  "term": "Usability heuristics",
+  "aka": [],
+  "meaning": "A short list of common-sense rules experts use to spot problems in an interface without testing with users.",
+  "definition": "Broad rules of thumb for evaluating and designing user interfaces.",
+  "phrases": [
+    "ten rules for good interface design",
+    "checklist to review my app for obvious problems",
+    "that famous list by Nielsen",
+    "rules of thumb experts use to critique a screen",
+    "how can I judge my design without users",
+    "principles like show status and prevent errors",
+    "design commandments for easy software",
+    "what should an expert review be based on"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Empty states (Carbon Design System)",
+      "url": "https://carbondesignsystem.com/patterns/empty-states-pattern/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Designing Engaging Experiences with Location-Based Augmented Reality Games for Urban Tourism Environments",
+      "url": "https://eprints.bournemouth.ac.uk/27176/1/WEBER%2C%20Jessika_Ph.D._2016.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Heuristic evaluation",
+      "url": "https://en.wikipedia.org/wiki/Heuristic_evaluation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "10 Usability Heuristics for User Interface Design - Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/ten-usability-heuristics/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "EXIF",
+  "aka": ["Exchangeable image file format"],
+  "meaning": "Hidden notes that a camera saves inside each photo file: date, camera model, shutter speed and sometimes the exact place.",
+  "definition": "Metadata standard for camera information in image files, such as capture time, exposure and location.",
+  "phrases": [
+    "find out when and with which camera a photo was taken",
+    "can people see where I live from a photo I send",
+    "photo app shows shutter speed and a map, where is that stored",
+    "forgot which shutter speed i used for this shot, is it saved somewhere",
+    "vice posted a picture of john mcafee and the file gave away his location",
+    "right click, properties, details, and there is the f number and the date",
+    "photo file hidden date camera gps",
+    "is there a label inside a picture like in a sweater, with when and where it was made"
+  ],
+  "examples": [
+    {
+      "work": "ExifTool",
+      "kind": "software",
+      "year": null,
+      "how": "Reads and edits the tags inside image files."
+    }
+  ],
+  "sources": [
+    {
+      "title": "W3C: Portable Network Graphics (PNG) Specification",
+      "url": "https://www.w3.org/TR/png-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "glTF 2.0 Specification",
+      "url": "https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Exif",
+      "url": "https://en.wikipedia.org/wiki/Exif",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

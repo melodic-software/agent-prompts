@@ -1,0 +1,43 @@
+{
+  "term": "Froxel grid",
+  "aka": ["froxel volume"],
+  "meaning": "The camera’s view chopped into a 3D set of cells, so fog and light are worked out once per cell.",
+  "definition": "Camera frustum-aligned 3D grid of froxels used to store and integrate volumetric lighting.",
+  "phrases": [
+    "3D texture shaped like the camera view for fog",
+    "how engines do volumetric fog with lights cheaply",
+    "split the view into depth slices and tiles for mist",
+    "grid of little truncated pyramids in front of camera",
+    "low resolution volume that follows the camera",
+    "light beams in fog look blocky, what structure is it",
+    "compute shader fills cells along the view for haze",
+    "voxels that get bigger with distance from viewer"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Fog shaders — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/shader_reference/fog_shader.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Qt Quick 3D - Volumetric Fog Extension Example | Qt Quick 3D | Qt 6.12.1",
+      "url": "https://doc.qt.io/qt-6/qtquick3d-extensions-volumetricfog-example.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Efficient Rendering of Participating Media for Multiple Viewpoints",
+      "url": "https://diglib7.eg.org/bitstream/handle/10.2312/hpg20231136/055-064.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "S2020 pbs hillaire slides",
+      "url": "https://blog.selfshadow.com/publications/s2020-shading-course/hillaire/s2020_pbs_hillaire_slides.pdf",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

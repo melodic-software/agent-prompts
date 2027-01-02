@@ -1,0 +1,31 @@
+{
+  "term": "Asynchronous messaging",
+  "aka": ["messaging"],
+  "meaning": "Programs talk by leaving notes for each other through a go-between, so the sender carries on at once and the receiver may read them later, even after being switched off.",
+  "definition": "Integration style in which programs exchange messages through channels without waiting for each other.",
+  "phrases": [
+    "my program freezes while it waits for another program to answer",
+    "let two systems talk even when one of them is offline",
+    "web shop should confirm the order now and tell the warehouse later",
+    "our shop hangs whenever the invoice system is slow, they should not wait for each other",
+    "like whatsapp, i send it, put the phone away, and you read it whenever",
+    "my program sends a request and goes on right away, the answer may come tomorrow",
+    "programs exchange notes without waiting",
+    "putting a letter in the mailbox instead of phoning, but between computers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Publisher-Subscriber pattern - Azure Architecture Center",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/publisher-subscriber",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Messaging (Enterprise Integration Patterns)",
+      "url": "https://www.enterpriseintegrationpatterns.com/patterns/messaging/Messaging.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

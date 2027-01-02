@@ -1,0 +1,37 @@
+{
+  "term": "Spawn region",
+  "aka": ["spawn zone"],
+  "meaning": "You want enemies, items or players to appear somewhere inside a marked part of the map, at varying positions, instead of always on the same exact spot.",
+  "definition": "Marked level area within which players, enemies or items appear at positions chosen at runtime.",
+  "phrases": [
+    "make enemies appear at random places inside a marked part of my map",
+    "players learn exactly where each monster shows up, how to vary it",
+    "mark the part of a multiplayer map where a team starts",
+    "my zombies all pop up on one single dot, scatter them over the yard",
+    "in minecraft new players start at slightly different places around the same middle",
+    "the slimes are always in the same swamp but standing elsewhere each time",
+    "random starting positions within zone",
+    "i toss seeds somewhere into the flower bed, now do that with monsters"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Spawn camping",
+      "url": "https://en.wikipedia.org/wiki/Spawn_camping",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Featured Blog | Designing maps that complement game mechanics",
+      "url": "https://gamedeveloper.com/design/designing-maps-that-complement-game-mechanics",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Layout, The Level Design Book",
+      "url": "https://book.leveldesignbook.com/process/layout",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

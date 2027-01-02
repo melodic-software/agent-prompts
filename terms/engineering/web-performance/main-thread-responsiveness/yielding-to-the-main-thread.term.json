@@ -1,0 +1,33 @@
+{
+  "term": "Yielding to the main thread",
+  "aka": ["Main-thread yielding"],
+  "meaning": "Long-running page code regularly steps aside for a moment, so the browser can answer clicks and redraw the screen before the code carries on.",
+  "definition": "Returning control to the main thread between pieces of long work so urgent tasks can run.",
+  "phrases": [
+    "clicks are ignored until my long script has finished",
+    "split a big job so the page can react in between",
+    "spinner in my web app freezes while the list is processed",
+    "progress bar never moves because my loop does not let the browser draw",
+    "google's advice for laggy buttons is to break work into pieces with settimeout",
+    "my code stops for a tiny moment after every hundred rows and the page feels alive",
+    "chunk javascript work, breathe in between",
+    "my talkative uncle should stop for breath now and then so others can say something",
+    "yielding",
+    "yield to the main thread"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Optimize long tasks - web.dev",
+      "url": "https://web.dev/articles/optimize-long-tasks",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Scheduler: yield() method - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Scheduler/yield",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

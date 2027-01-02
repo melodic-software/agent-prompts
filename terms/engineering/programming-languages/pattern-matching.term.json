@@ -1,0 +1,37 @@
+{
+  "term": "Pattern matching",
+  "aka": [],
+  "meaning": "Choosing what to do by the shape of a value, while pulling out the pieces inside it at the same time.",
+  "definition": "Language construct that tests a value against patterns and binds its parts to names in the matching branch.",
+  "phrases": [
+    "nicer switch that looks inside the object",
+    "match statement in Python or Rust, what is it",
+    "unpack a value and branch on its shape at once",
+    "too many nested ifs checking what kind of thing arrived",
+    "case of syntax in Haskell that takes lists apart",
+    "handle each variant of a message separately",
+    "like regex but for data structures in code",
+    "pick a branch depending on how the data looks"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Reading 27: Little Languages II",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/27-little-languages-2/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Intrinsically typed compilation with nameless labels",
+      "url": "https://repository.tudelft.nl/file/File_8e03cd01-9d9b-43f0-90d4-20a551e914fc",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Algebraic data type",
+      "url": "https://en.wikipedia.org/wiki/Algebraic_data_type",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

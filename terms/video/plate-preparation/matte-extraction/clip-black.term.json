@@ -1,0 +1,31 @@
+{
+  "term": "Clip black",
+  "aka": ["black clip"],
+  "meaning": "The colored backdrop is mostly gone, but a faint gray haze remains around the subject. I want a setting that forces nearly see-through areas to be completely see-through.",
+  "definition": "Keyer threshold below which matte values become pure black, fully transparent.",
+  "phrases": [
+    "faint dirty haze left where the backdrop should be gone",
+    "which slider makes the almost invisible leftovers fully invisible",
+    "my new background looks slightly foggy after removing the studio wall",
+    "there is still grainy film all over my new scene after i took the green away",
+    "keylight black and white view, the outside should be pitch dark but is speckled",
+    "the empty part shows gray dots and i turn a knob until it is totally dark",
+    "remove gray veil empty area slider",
+    "like wiping chalk dust off the board around my drawing, but around a cut-out man"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Keying Node (Blender Manual)",
+      "url": "https://docs.blender.org/manual/en/4.2/compositing/types/keying/keying.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Keylight (Foundry Nuke reference)",
+      "url": "https://learn.foundry.com/nuke/content/reference_guide/keyer_nodes/keylight.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "term": "Rubber-band AI",
+  "aka": ["Rubber banding", "Rubberbanding", "catch-up AI", "catch-up logic"],
+  "meaning": "However well or badly you drive, computer opponents stay near you: they secretly speed up when behind and slow down when ahead.",
+  "definition": "Dynamic difficulty adjustment scaling AI racers’ speed by their distance to the player.",
+  "phrases": [
+    "computer cars always catch me no matter how perfectly I drive",
+    "keep races close for both beginners and experts",
+    "why computer racers in Mario Kart 64 never fall far behind",
+    "i lead by ten seconds, make no errors, and two corners later they are on my bumper",
+    "need for speed underground 2, rivals fly up behind me although i was miles ahead",
+    "i crawl, and they crawl too, i race, and they race too",
+    "cheating opponents catch up game difficulty",
+    "dad always lets me almost win and then almost lose, the computer does that too"
+  ],
+  "examples": [
+    {
+      "work": "Mario Kart 64",
+      "kind": "game",
+      "year": 1996,
+      "how": "Computer racers return soon after being left far behind."
+    }
+  ],
+  "sources": [
+    {
+      "title": "2016 Tutorial 10 AI in Games Development",
+      "url": "https://research.ncl.ac.uk/game/mastersdegree/gametechnologies/previousinformation/artificialintelligence3aiingamesdevelopment/2016 Tutorial 10 - AI in Games Development.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Level 7: Advancement, Progression and Pacing (Game Balance Concepts)",
+      "url": "https://gamebalanceconcepts.wordpress.com/2010/08/18/level-7-advancement-progression-and-pacing/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mario Kart 64 - Super Mario Wiki, the Mario encyclopedia",
+      "url": "https://www.mariowiki.com/Mario_Kart_64",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

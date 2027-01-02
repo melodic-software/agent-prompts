@@ -1,0 +1,37 @@
+{
+  "term": "Barycentric coordinates",
+  "aka": [],
+  "meaning": "Describe a spot in a triangle by three shares, one for each corner, that add up to one and show how strongly each corner counts there.",
+  "definition": "Triangle coordinates: three vertex weights summing to one that locate a point as a blend of the corners.",
+  "phrases": [
+    "describe a point in a triangle by how near it is to each corner",
+    "check whether a spot is inside a triangle using three weights",
+    "three numbers that add to one for a spot on a 3D model",
+    "i clicked on a model and need to say where exactly inside that triangle",
+    "the garden soil chart, a triangle with shares of sand, silt and clay",
+    "right at one corner i read 1, 0, 0 and in the middle all are a third",
+    "three corner weights in a triangle",
+    "three friends hold a cloth by its corners, how much does each carry if i sit here"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Interaktives Gras Rendering in Echtzeit unter Verwendung moderner OpenGL Methoden",
+      "url": "https://www.cg.tuwien.ac.at/research/publications/2016/JAHRMANN-2016-IGR/JAHRMANN-2016-IGR-thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Barycentric coordinate system",
+      "url": "https://en.wikipedia.org/wiki/Barycentric_coordinate_system",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Scratchapixel: Möller-Trumbore algorithm",
+      "url": "https://www.scratchapixel.com/lessons/3d-basic-rendering/ray-tracing-rendering-a-triangle/moller-trumbore-ray-triangle-intersection.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

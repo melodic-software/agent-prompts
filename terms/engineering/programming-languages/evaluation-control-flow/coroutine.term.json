@@ -1,0 +1,50 @@
+{
+  "term": "Coroutine",
+  "aka": [],
+  "meaning": "A piece of code can stop in the middle, let other code run, and later carry on from the same spot with everything remembered.",
+  "definition": "Routine that can suspend, preserve its local state and later resume where it left off.",
+  "phrases": [
+    "pause a function for two seconds and continue where it stopped",
+    "spread a fade over many frames without freezing the game",
+    "how does Unity let a script wait in the middle",
+    "my boss enemy should talk, wait, jump and wait again, all in one simple script",
+    "roblox task.wait pauses my script but the rest of the game keeps running",
+    "the door opens a bit, other things happen, then it opens further from there",
+    "pausable code that resumes later",
+    "put in a bookmark, cook dinner, read on at the same page, can code do that"
+  ],
+  "examples": [
+    {
+      "work": "Kotlin",
+      "kind": "software",
+      "year": null,
+      "how": "Its main tool for asynchronous code."
+    },
+    {
+      "work": "Lua",
+      "kind": "software",
+      "year": null,
+      "how": "Scripts can create, yield and resume them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "C++ Core Guidelines",
+      "url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Democratizing Scalable Cloud Applications: Transactional Stateful Functions on Streaming Dataflows",
+      "url": "https://arxiv.org/pdf/2512.17429",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Coroutine",
+      "url": "https://en.wikipedia.org/wiki/Coroutine",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

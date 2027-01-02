@@ -1,0 +1,43 @@
+{
+  "term": "Spatialization",
+  "aka": ["3D positioning"],
+  "meaning": "Making a sound seem to come from a certain direction and place, so you can tell where it is.",
+  "definition": "Processing that makes a sound appear to come from a particular position around the listener.",
+  "phrases": [
+    "make the noise come from where the monster is",
+    "turning my head should move where the voice seems",
+    "pan and filter sounds by their place in the world",
+    "setting to give a clip a location in my game",
+    "tell where footsteps are coming from with headphones",
+    "place speakers virtually around the player",
+    "convert a flat sound into one with direction",
+    "voice chat should come from the other character"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Locale en gb",
+      "url": "https://developers.meta.com/vr/design/immersive_sound/?locale=en_GB",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fortnite Glossary | Fortnite Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/fortnite/fortnite-glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "User’s Guide — Steam Audio Unity Integration documentation",
+      "url": "https://valvesoftware.github.io/steam-audio/doc/unity/guide.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Web Audio API (W3C)",
+      "url": "https://www.w3.org/TR/webaudio/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

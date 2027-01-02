@@ -1,0 +1,38 @@
+{
+  "term": "Breadcrumb navigation",
+  "aka": ["breadcrumbs", "breadcrumb trail"],
+  "meaning": "A small row of links near the top of a page, such as Home > Garden > Tools, shows where the page belongs and lets you climb back up.",
+  "definition": "Secondary navigation: trail of links tracing the current page's location or path.",
+  "phrases": [
+    "little links with arrows at the top, like Home > Garden > Tools",
+    "show visitors where they are and let them go up a level",
+    "path of folders at the top of a file window that I can click",
+    "visitors land deep in my site from google and don't know where they are",
+    "hansel and gretel finding the way home, but with links on top",
+    "at the top it says shop, then kitchen, then knives, and i click on kitchen",
+    "where am i, link path, parent pages",
+    "country, city, street like on a letter, only that i can click each part"
+  ],
+  "examples": [
+    {
+      "work": "Windows File Explorer",
+      "kind": "software",
+      "year": null,
+      "how": "The address bar shows the folder path as separately clickable parts."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Breadcrumb navigation",
+      "url": "https://en.wikipedia.org/wiki/Breadcrumb_navigation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Breadcrumbs: 11 Design Guidelines for Desktop and Mobile, Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/breadcrumbs/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

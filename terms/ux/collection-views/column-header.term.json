@@ -1,0 +1,49 @@
+{
+  "term": "Column header",
+  "aka": [],
+  "meaning": "The label at the top of each vertical list in a table, telling what the values below mean.",
+  "definition": "Table cell at the top of a column that names its data, often holding sort and filter controls.",
+  "phrases": [
+    "the title above each list of values in a table",
+    "click the top of a column to sort it",
+    "names like Date and Amount across the top of the grid",
+    "screen reader does not say what a number in the table means",
+    "the top cells of a spreadsheet style view",
+    "add a filter icon to the heading of every field",
+    "the bold words on the first line of the table",
+    "where the column names go"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Data table: usage, Carbon Design System",
+      "url": "https://carbondesignsystem.com/components/data-table/usage/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Table, U.S. Web Design System",
+      "url": "https://designsystem.digital.gov/components/table/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "React Table component, Material UI",
+      "url": "https://mui.com/material-ui/react-table/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Accessible Rich Internet Applications (WAI-ARIA) 1.2",
+      "url": "https://www.w3.org/TR/wai-aria-1.2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Drag-and-Drop: How to Design for Ease of Use, Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/drag-drop/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

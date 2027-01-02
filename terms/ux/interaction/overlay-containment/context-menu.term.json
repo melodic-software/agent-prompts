@@ -1,0 +1,50 @@
+{
+  "term": "Context menu",
+  "aka": ["Contextual menu", "Shortcut menu", "Right-click menu"],
+  "meaning": "Clicking something with the other mouse key, or holding a finger on it, opens a small list of things to do with exactly that item.",
+  "definition": "Menu of commands for the clicked item, opened by right-click or long press.",
+  "phrases": [
+    "list that pops up at the pointer with copy, paste and delete",
+    "offer rename and delete when someone holds a finger on a file",
+    "holding a file's name on the Windows desktop shows rename and delete",
+    "no room for buttons on every row, the actions should show when i right-click one",
+    "in chrome i right-click a picture and get \"save image as\"",
+    "i pressed the wrong side of the mouse and a gray list showed up",
+    "right mouse click options list",
+    "the secret list that only comes when grandpa uses the other finger on the mouse"
+  ],
+  "examples": [
+    {
+      "work": "macOS",
+      "kind": "software",
+      "year": null,
+      "how": "A Control-click on a file lists what can be done with it."
+    },
+    {
+      "work": "Windows",
+      "kind": "software",
+      "year": null,
+      "how": "A right-click on a file lists what can be done with it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pointer Events",
+      "url": "https://www.w3.org/TR/pointerevents/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Menus - Windows design guidelines, Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/uxguide/cmd-menus",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Context menu",
+      "url": "https://en.wikipedia.org/wiki/Context_menu",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Visually hidden text",
+  "aka": ["screen-reader-only text", "sr-only"],
+  "meaning": "Words that nobody sees on the page, put there on purpose so that software reading the page aloud to blind people still says them.",
+  "definition": "Text hidden visually with CSS but still exposed to assistive technology.",
+  "phrases": [
+    "say something only to blind visitors without showing it on the page",
+    "magnifying glass button is announced as just button",
+    "ten links all say read more, blind users need extra words",
+    "our icon bar looks clean without words, but blind people still need them",
+    "bootstrap has a class for words that don't show but are still spoken",
+    "the voice says opens in new window but i can't find that on the screen",
+    "css invisible but still spoken",
+    "like a whisper that only the blind guest hears, written into a page"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS in Action: Invisible Content Just for Screen Reader Users",
+      "url": "https://webaim.org/techniques/css/invisiblecontent/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hide content",
+      "url": "https://www.a11yproject.com/posts/how-to-hide-content/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

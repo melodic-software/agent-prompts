@@ -1,0 +1,31 @@
+{
+  "term": "Primitive token",
+  "aka": ["global token", "reference token", "base token", "core token"],
+  "meaning": "The bottom layer of named style values: each name just says what the value is, like \"blue 500\", and nothing about where to use it.",
+  "definition": "Design token holding a raw value under a context-agnostic name.",
+  "phrases": [
+    "names like blue-500 that only say the color, not its purpose",
+    "give every raw color and size a name before assigning jobs",
+    "the long list of gray-100 to gray-900 names in a palette file",
+    "before we decide what buttons get, we want to name all the plain colors we own",
+    "tailwind's sky-300 and slate-700 tell me nothing about where they belong",
+    "i see space-4 and red-600 in the file and no hint what they are for",
+    "raw palette names without a purpose",
+    "painter: the tube says ochre, not 'for the roof', are there color settings like that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Design tokens - Adobe Spectrum",
+      "url": "https://spectrum.adobe.com/page/design-tokens/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design tokens - Fluent 2",
+      "url": "https://fluent2.microsoft.design/design-tokens",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

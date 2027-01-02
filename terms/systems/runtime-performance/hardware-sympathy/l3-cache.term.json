@@ -1,0 +1,31 @@
+{
+  "term": "L3 cache",
+  "aka": ["level 3 cache"],
+  "meaning": "The last and largest pool of quick storage on a computer chip, shared by all its workers, checked just before the slow trip out to the main memory.",
+  "definition": "Third, usually last-level CPU cache, larger and slower, typically shared among cores.",
+  "phrases": [
+    "biggest shared fast memory on a processor before it goes to RAM",
+    "why does a gaming processor with extra stacked memory get more frames",
+    "processor cores slow each other down by pushing out each other's stored data",
+    "which processor for strategy games, they say the big shared memory on the chip matters",
+    "the 96 megabytes on the ryzen 7800x3d that gamers rave about",
+    "on the shop page it says 32 mb for all cores together",
+    "largest shared on-chip memory megabytes",
+    "shared office fridge before somebody has to walk to the supermarket, but in a chip"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Mmap Advise | DOCA SDK Documentation | DOCA",
+      "url": "https://docs.nvidia.com/doca/archive/3-2-0/mmap-advise/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cache hierarchy",
+      "url": "https://en.wikipedia.org/wiki/Cache_hierarchy",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

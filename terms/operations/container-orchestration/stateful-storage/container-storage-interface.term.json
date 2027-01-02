@@ -1,0 +1,44 @@
+{
+  "term": "Container Storage Interface",
+  "aka": ["CSI"],
+  "meaning": "A common plug standard lets any maker of disks or file storage connect its product to the system that runs our isolated apps.",
+  "definition": "Standard interface through which orchestrators have storage drivers provision, attach and mount volumes.",
+  "phrases": [
+    "connect our storage vendor's disks to the platform that runs our apps",
+    "what kind of driver does the app platform need to attach cloud disks",
+    "storage add-on should work with different app platforms without special code",
+    "we sell storage boxes and want kubernetes users to be able to mount them",
+    "the amazon ebs driver for kubernetes follows some spec, which one",
+    "i install a driver pod on all nodes and then my cloud disk can be mounted",
+    "storage driver plugin spec kubernetes",
+    "same plug shape for all brands of hard drive, so the cluster can use any"
+  ],
+  "examples": [
+    {
+      "work": "Kubernetes",
+      "kind": "software",
+      "year": null,
+      "how": "Uses drivers of this standard to attach outside storage."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kubernetes CSI Developer Documentation",
+      "url": "https://kubernetes-csi.github.io/docs/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Supercharging Kubernetes Storage with CSI - Tanzu",
+      "url": "https://blogs.vmware.com/tanzu/supercharging-kubernetes-storage-with-csi/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Zum Hauptinhalt springen",
+      "url": "https://www.netapp.com/de/learn/cvo-blg-container-storage-interface-the-foundation-of-k8s-storage/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

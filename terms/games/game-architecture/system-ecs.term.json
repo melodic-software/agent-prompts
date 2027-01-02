@@ -1,0 +1,31 @@
+{
+  "term": "System (ECS)",
+  "aka": [],
+  "meaning": "A piece of code that does one job for all things that carry the right pieces of data.",
+  "definition": "Logic in an entity component system that processes every entity having a required set of components.",
+  "phrases": [
+    "code that moves everything with a position and speed",
+    "in data-oriented games, where does the logic go",
+    "one function that updates all matching objects",
+    "the behavior part, separate from the data pieces",
+    "process every enemy that has health at once",
+    "components hold data but what acts on them",
+    "the S in that three-letter game architecture",
+    "loop over all things with certain parts attached"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Photon Quantum 3 | Getting Started in Unity",
+      "url": "https://doc.photonengine.com/quantum/v3/video-tutorials/beginner-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Entity component system",
+      "url": "https://en.wikipedia.org/wiki/Entity_component_system",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

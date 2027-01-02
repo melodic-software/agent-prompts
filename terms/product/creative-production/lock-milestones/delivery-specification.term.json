@@ -1,0 +1,31 @@
+{
+  "term": "Delivery specification",
+  "aka": ["delivery spec", "delivery requirements"],
+  "meaning": "A broadcaster's or streaming service's technical rules for the finished video file, such as picture size, frame rate, color, loudness and file type; files that break them are rejected.",
+  "definition": "Broadcaster's, streamer's or distributor's technical requirements for delivered picture, sound and subtitle files.",
+  "phrases": [
+    "the streaming service rejected our film file because of loudness and frame rate",
+    "I need the technical rules our finished video must meet for TV",
+    "where do channels say which file type and loudness they accept",
+    "our video was sent back because the sound was too loud for broadcast",
+    "netflix wants an imf file with exact loudness, where is that written",
+    "i export the film and must know size, frames per second and sound level",
+    "file format rules for broadcasters",
+    "printers tell you bleed and resolution, what does a tv channel give you"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Timed Text Style Guide: General Requirements",
+      "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/215758617-Timed-Text-Style-Guide-General-Requirements",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Mini-dimension",
+  "aka": [],
+  "meaning": "The few customer details that change all the time, such as age band or income band, are moved into a small separate list of possible combinations.",
+  "definition": "Small dimension of frequently changing or heavily used attributes split from a very large dimension.",
+  "phrases": [
+    "customer list explodes because income and score change every month",
+    "keep often-changing customer details out of the huge customer list",
+    "bank tracks score bands for millions of account holders",
+    "our shopper file is gigantic only because the age group and salary group keep shifting",
+    "airline status silver, gold, platinum plus age group kept in one tiny side list",
+    "i made a little sheet with every mix of age group and salary group",
+    "small table age income combinations",
+    "insurance clerk here, risk class flips constantly, can i park the few classes in a short extra list"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Kimball Dimensional Modeling Techniques - Kimball Group",
+      "url": "https://www.kimballgroup.com/wp-content/uploads/2013/08/2013.09-Kimball-Dimensional-Modeling-Techniques11.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Slowly changing dimension",
+      "url": "https://en.wikipedia.org/wiki/Slowly_changing_dimension",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

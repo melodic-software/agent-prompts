@@ -1,0 +1,31 @@
+{
+  "term": "Replay attack",
+  "aka": ["Playback attack"],
+  "meaning": "Somebody records a genuine message or signal, such as a car key's unlock signal, and sends the same recording again later to get the same effect, without understanding its content.",
+  "definition": "Attack that captures a valid message and retransmits it so that the receiver accepts it again.",
+  "phrases": [
+    "thief recorded my car key signal and opened the car later",
+    "the same payment message arrived twice and was accepted both times",
+    "film scene where a recorded voice opens a voice-controlled door",
+    "our garage opens when someone plays back what the remote sent yesterday",
+    "flipper zero copying the gate remote and sending it again",
+    "i sent the same captured request twice and got the money twice",
+    "record signal, send again later",
+    "the parrot heard the password at the door and repeats it without knowing what it means"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Replay attack (NIST glossary)",
+      "url": "https://csrc.nist.gov/glossary/term/replay_attack",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Replay attack",
+      "url": "https://en.wikipedia.org/wiki/Replay_attack",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

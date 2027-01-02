@@ -1,0 +1,37 @@
+{
+  "term": "Spherical harmonics lighting",
+  "aka": ["SH lighting"],
+  "meaning": "Soft light arriving from all directions is squeezed into a handful of numbers, enough for gentle shading on moving characters but too blurry for mirror images.",
+  "definition": "Low-frequency incident lighting encoded as spherical harmonic coefficients.",
+  "phrases": [
+    "store the light around a spot in only a few numbers",
+    "cheap soft room light on moving characters in a game",
+    "compress a blurry surrounding picture for lighting matte objects",
+    "saving a surround picture at each spot eats too much memory, soft light is enough",
+    "halo 3 way of keeping soft light from all around in a few values",
+    "nine colors per spot and my matte statue looks right from any side",
+    "nine numbers soft surrounding light",
+    "keep only the lowest notes of the light around me and drop the fine high ones"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "True to Tone? Quantifying Skin Tone Fidelity and Bias in Photographic-to-Virtual Human Pipelines",
+      "url": "https://arxiv.org/pdf/2604.02055",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Highlight Removal of Multi-View Facial Images - PMC",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9460410/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Spherical harmonic lighting",
+      "url": "https://en.wikipedia.org/wiki/Spherical_harmonic_lighting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

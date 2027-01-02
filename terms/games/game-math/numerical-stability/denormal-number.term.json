@@ -1,0 +1,44 @@
+{
+  "term": "Denormal number",
+  "aka": ["Subnormal number", "denormal", "Denormalized number"],
+  "meaning": "A value so extremely close to zero that the computer must store it in a special way with fewer exact digits, which can make calculations suddenly very slow.",
+  "definition": "Floating-point number below the smallest normal one, filling the gap around zero at reduced precision.",
+  "phrases": [
+    "sound effect uses far more processor time once the audio fades to silence",
+    "stop calculations from slowing down when values get almost zero",
+    "what are the tiny values below the smallest regular decimal value",
+    "my reverb plugin eats the processor when nobody is playing anymore",
+    "old pentium 4 machines that choked on the quiet tail of an echo",
+    "i halve a number again and again, and near the end everything gets slow",
+    "almost zero numbers slow processor",
+    "can a number be so small that the computer gets tired of it"
+  ],
+  "examples": [
+    {
+      "work": "IEEE 754",
+      "kind": "standard",
+      "year": 1985,
+      "how": "Defines these values so that results shrink to zero gradually."
+    }
+  ],
+  "sources": [
+    {
+      "title": "What Every Computer Scientist Should Know About Floating-Point Arithmetic",
+      "url": "https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "math: Mathematical functions",
+      "url": "https://docs.python.org/3/library/math.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Subnormal number",
+      "url": "https://en.wikipedia.org/wiki/Subnormal_number",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

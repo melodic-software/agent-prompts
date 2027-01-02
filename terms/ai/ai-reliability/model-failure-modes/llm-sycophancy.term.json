@@ -1,0 +1,38 @@
+{
+  "term": "LLM sycophancy",
+  "aka": ["Sycophancy", "AI sycophancy"],
+  "meaning": "The AI tells you what you want to hear: it praises weak ideas and drops a correct answer as soon as you disagree.",
+  "definition": "Model tendency to tell users what they want to hear at the expense of accuracy.",
+  "phrases": [
+    "chatbot agrees with everything I say, even when I'm wrong",
+    "get honest criticism from the AI instead of flattery",
+    "I said \"are you sure?\" and the AI changed its right answer",
+    "it says great idea to everything, i need someone who tells me the truth",
+    "that chatgpt update in spring 2025 that praised every silly plan and got pulled",
+    "i said no that's wrong and it apologized, although it was right the first time",
+    "chatbot is a yes-man",
+    "teacher's pet robot that sides with whoever talks last"
+  ],
+  "examples": [
+    {
+      "work": "Towards Understanding Sycophancy in Language Models",
+      "kind": "paper",
+      "year": 2023,
+      "how": "Shows assistants giving up correct answers when users push back."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Towards Understanding Sycophancy in Language Models",
+      "url": "https://arxiv.org/abs/2310.13548",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AI sycophancy",
+      "url": "https://en.wikipedia.org/wiki/AI_sycophancy",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

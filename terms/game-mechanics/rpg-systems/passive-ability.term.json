@@ -1,0 +1,31 @@
+{
+  "term": "Passive ability",
+  "aka": ["passive", "passive skill"],
+  "meaning": "A power that is always working on its own, with no button to press.",
+  "definition": "Ability whose effect applies automatically, without being activated.",
+  "phrases": [
+    "skill that is always on without pressing anything",
+    "bonus the hero just has all the time",
+    "the opposite of a power you have to cast",
+    "character perk that triggers by itself",
+    "icon on the skill bar you cannot click",
+    "give each class an automatic built-in effect",
+    "heals slowly on its own as a trait",
+    "abilities with no cooldown or key that just work"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RavenGuard: The Design and Evaluation of Combining Disparate Gameplay Systems",
+      "url": "https://digital.wpi.edu/downloads/jd473172q?locale=de",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The best multiplayer no one played",
+      "url": "https://www.gamedeveloper.com/business/the-best-multiplayer-no-one-played",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

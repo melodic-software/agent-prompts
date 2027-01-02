@@ -1,0 +1,31 @@
+{
+  "term": "Negative testing",
+  "aka": ["negative test"],
+  "meaning": "Deliberately enter wrong or forbidden things, such as letters in a phone number field, and check that the program refuses them properly.",
+  "definition": "Testing with invalid input or forbidden actions to confirm graceful rejection.",
+  "phrases": [
+    "what happens if somebody types letters into the age field",
+    "make sure the program refuses bad input with a clear message",
+    "the shop accepted an order for minus three shirts",
+    "people type nonsense into our form and it gets saved, try that out beforehand",
+    "like paying with monopoly money to see if the cashier says no",
+    "i write abc where the price goes and look for an error message",
+    "try invalid input expect rejection",
+    "bouncer for a form, do the wrong guests really get turned away"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Automating safe, hands-off deployments",
+      "url": "https://aws.amazon.com/builders-library/automating-safe-hands-off-deployments/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Negative testing",
+      "url": "https://en.wikipedia.org/wiki/Negative_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

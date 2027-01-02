@@ -1,0 +1,32 @@
+{
+  "term": "Listen server",
+  "aka": [],
+  "meaning": "One player's own computer runs the online match for everyone while that person also plays on it, so that player has no delay and the match ends when they quit.",
+  "definition": "Server hosted inside one player's game client, which also plays in the match.",
+  "phrases": [
+    "my friend who started the match never lags but the rest of us do",
+    "let a player run the match on their own PC while playing",
+    "everyone got kicked from our co-op evening when one person quit",
+    "one of us has zero ping and wins every duel because it's running at his place",
+    "left 4 dead, i pick local and my friends come in straight on my pc",
+    "i click host, play normally, and my fan roars because the others are on here too",
+    "player computer hosts while playing",
+    "party is at my house and when i go to bed everybody has to go home",
+    "host"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Listen server",
+      "url": "https://en.wikipedia.org/wiki/Listen_server",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How netcode works, and what makes 'good' netcode | PC Gamer",
+      "url": "https://www.pcgamer.com/netcode-explained/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

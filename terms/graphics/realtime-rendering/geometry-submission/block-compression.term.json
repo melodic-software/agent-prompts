@@ -1,0 +1,34 @@
+{
+  "term": "Block compression",
+  "aka": ["block texture compression"],
+  "meaning": "Pictures in games are shrunk in little squares, each always the same number of bytes, so the graphics card can read any spot without unpacking the whole picture.",
+  "definition": "Lossy texture compression of fixed-size texel blocks that the GPU decodes independently during sampling.",
+  "phrases": [
+    "my textures fill the graphics memory although the files are small",
+    "shrink textures so that they stay small even while being drawn",
+    "tiny square artifacts in game textures when I zoom in",
+    "jpg can't be read straight by the graphics card, what do games use instead",
+    "why do skyrim mods ship dds pictures instead of png",
+    "when i look really close, the picture is made of little four by four tiles",
+    "fixed size texture compression for gpu",
+    "like an archive where all boxes are the same size, so you know which shelf to open",
+    "GPU texture compression",
+    "BCn",
+    "block compression"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Block Compression (Direct3D 10)",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/direct3d10/d3d10-graphics-programming-guide-resources-block-compression",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "KTX File Format Specification 2.0",
+      "url": "https://registry.khronos.org/KTX/specs/2.0/ktxspec.v2.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

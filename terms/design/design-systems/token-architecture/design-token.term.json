@@ -1,0 +1,37 @@
+{
+  "term": "Design token",
+  "aka": ["token"],
+  "meaning": "Giving a color, gap or letter size a shared name that designers and programmers both use, so that changing it in one place changes it in every app and website.",
+  "definition": "Named design decision stored as platform-agnostic data, shared across tools and codebases.",
+  "phrases": [
+    "our brand blue is typed in hundreds of places and I must change it",
+    "one named list of colors and sizes for website, phone app and drawings",
+    "in the code it says a color's purpose where I expected a color code",
+    "android, ios and web each have their own blue, i want to edit it just once",
+    "salesforce started giving colors and spacings names that web and phone apps share",
+    "i open a json file and it's just words with hex codes, pixels and milliseconds",
+    "named color variable shared across platforms",
+    "like paint numbers at the shop: everyone says number 12, we can swap what's in the can"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Design Tokens Format Module",
+      "url": "https://www.designtokens.org/tr/drafts/format/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design tokens - Adobe Spectrum",
+      "url": "https://spectrum.adobe.com/page/design-tokens/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design Systems 101 - Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/design-systems-101/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

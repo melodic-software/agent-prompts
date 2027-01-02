@@ -1,0 +1,31 @@
+{
+  "term": "Business requirements document",
+  "aka": ["BRD"],
+  "meaning": "A formal write-up of why the business wants a project and what it must achieve, approved before anyone designs a solution.",
+  "definition": "Document stating a project's business goals, needs, scope and constraints, before solution design.",
+  "phrases": [
+    "formal document saying what the business needs from a project",
+    "paper stakeholders sign before the project starts",
+    "write down why we are building this for management",
+    "analyst asked me for a business needs write up",
+    "corporate spec of goals, not technical details",
+    "what comes before the technical specification",
+    "template listing objectives, scope and stakeholders",
+    "difference from the product spec, the company side one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Business requirements",
+      "url": "https://en.wikipedia.org/wiki/Business_requirements",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Product Requirements Document (PRD): A Complete Guide",
+      "url": "https://www.jamasoftware.com/requirements-management-guide/writing-requirements/product-requirements-document/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

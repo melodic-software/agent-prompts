@@ -1,0 +1,37 @@
+{
+  "term": "DOM-based XSS",
+  "aka": ["DOM XSS", "Type 0 XSS"],
+  "meaning": "A web page's own code takes text from the address bar and writes it into the page, so a crafted link runs an attacker's code without the server seeing it.",
+  "definition": "XSS in which client-side code passes untrusted data to a dangerous sink, without server involvement.",
+  "phrases": [
+    "part after the hash sign in the link runs as code on my page",
+    "server logs show nothing but a crafted link still ran a script",
+    "page script writes the address into the page, is that dangerous",
+    "our server filter is fine but the javascript in the page puts link text into innerhtml",
+    "burp's browser helper that plants a marker in the address and finds where scripts write it",
+    "i changed the words after the # and a popup came without the page reloading",
+    "javascript writes address text into page",
+    "the waiter reads the note on the link aloud, the kitchen never hears it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Trusted Types",
+      "url": "https://www.w3.org/TR/trusted-types/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Trusted Types API",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Trusted_Types_API",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DOM Based XSS, OWASP",
+      "url": "https://owasp.org/www-community/attacks/DOM_Based_XSS",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

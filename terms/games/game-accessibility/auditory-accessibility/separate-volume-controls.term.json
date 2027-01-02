@@ -1,0 +1,37 @@
+{
+  "term": "Separate volume controls",
+  "aka": ["Independent volume controls", "Volume sliders"],
+  "meaning": "The music drowns out the voices. I want to turn down the music alone and leave the talking and the effects as they are.",
+  "definition": "Independent loudness sliders for sound categories such as music, dialogue and effects.",
+  "phrases": [
+    "music is too loud and I cannot hear the talking",
+    "turn down explosions but keep the voices",
+    "options screen with one slider each for music, voices and effects",
+    "i can't follow the plot because the orchestra plays over the actors",
+    "skyrim lets me kill the songs but keep footsteps and speech",
+    "i made the tv louder for the talking and then the guns woke the baby",
+    "mute songs, keep speech and effects",
+    "sound guy asking for a small mixing desk in the options of a game"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Xbox Accessibility Guideline 105: Audio customization",
+      "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/105",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Video Game UI Basics: How Menus, HUDs, and Feedback Help Players",
+      "url": "https://unity.com/blog/video-game-ui-ux-basics",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game accessibility guidelines: full list",
+      "url": "https://gameaccessibilityguidelines.com/full-list/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

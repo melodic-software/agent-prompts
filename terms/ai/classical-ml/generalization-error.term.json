@@ -1,0 +1,31 @@
+{
+  "term": "Generalization error",
+  "aka": ["out-of-sample error"],
+  "meaning": "How wrong a model will typically be on new cases of the same kind, not on the ones it learned from.",
+  "definition": "Expected model error on unseen data from the same distribution.",
+  "phrases": [
+    "how wrong will my model be on customers it never saw",
+    "perfect on training examples, but what about new ones",
+    "estimate the real-life mistakes before I launch the model",
+    "i need to promise a client how accurate this will be in production",
+    "a kaggle private leaderboard score coming out worse than my own",
+    "training score is near perfect but fresh data gets many wrong",
+    "expected mistakes on unseen data",
+    "how badly a student does on exam questions never practised, for models"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Cross-validation, scikit-learn",
+      "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

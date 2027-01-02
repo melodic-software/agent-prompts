@@ -1,0 +1,31 @@
+{
+  "term": "Repartitioning",
+  "aka": ["shuffle", "data shuffle"],
+  "meaning": "Reshuffling data between machines so that items that belong together end up in the same place, which is costly.",
+  "definition": "Redistribution of records across parallel partitions, usually by a new key, over the network.",
+  "phrases": [
+    "Regroup data across workers by a different field",
+    "Job spends most time sending data between machines",
+    "Change which ID the stream is divided by",
+    "Join needs matching records on the same machine",
+    "move records between parallel tasks",
+    "Extra internal topic appeared in Kafka after changing the key",
+    "Is it formatting the disk partitions again?",
+    "One step in my big data job is very network heavy"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "A Deep-Dive into Flink's Network Stack",
+      "url": "https://flink.apache.org/2019/06/05/a-deep-dive-into-flinks-network-stack/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "State Management in Apache Flink (VLDB 2017)",
+      "url": "https://www.vldb.org/pvldb/vol10/p1718-carbone.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

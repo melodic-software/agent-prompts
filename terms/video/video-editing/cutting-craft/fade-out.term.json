@@ -1,0 +1,33 @@
+{
+  "term": "Fade-out",
+  "aka": [],
+  "meaning": "At the end of a scene the whole picture gradually turns darker until only black is left.",
+  "definition": "Transition in which the picture gradually disappears into a solid color, usually black.",
+  "phrases": [
+    "the picture slowly goes black at the end of the scene",
+    "end my video softly instead of stopping suddenly",
+    "Six Feet Under turns slowly to white after somebody dies",
+    "my wedding film ends like somebody pulled the plug",
+    "the sopranos ending is sudden, i want the opposite, little by little into darkness",
+    "she waves, it gets darker and darker, then nothing",
+    "picture dims to nothing",
+    "like falling asleep, the film closes its eyes slowly",
+    "go to black",
+    "fade to black"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dissolve (filmmaking)",
+      "url": "https://en.wikipedia.org/wiki/Dissolve_(filmmaking)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

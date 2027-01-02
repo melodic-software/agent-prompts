@@ -1,0 +1,44 @@
+{
+  "term": "Preselection",
+  "aka": ["bad defaults"],
+  "meaning": "A box is already ticked or an option already chosen for you, and it suits the company more than you.",
+  "definition": "Deceptive pattern setting provider-favoring defaults, relying on users not noticing or changing them.",
+  "phrases": [
+    "newsletter box was already checked when I opened the form",
+    "leave every optional checkbox empty until the user decides",
+    "donation page had monthly giving ticked before I touched it",
+    "i ended up with a protection plan i never chose, it was just set",
+    "adobe flash download page with the mcafee box filled in before you did anything",
+    "there's a check mark in the square and i haven't touched the page yet",
+    "option chosen for me in advance",
+    "like a voting paper where someone already made the cross for you"
+  ],
+  "examples": [
+    {
+      "work": "WinRed",
+      "kind": "website",
+      "year": null,
+      "how": "Donation pages used boxes ticked in advance for repeating gifts."
+    }
+  ],
+  "sources": [
+    {
+      "title": "An Ontology of Dark Patterns Knowledge (Gray et al.)",
+      "url": "https://arxiv.org/pdf/2309.09640",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tales from the Dark Side: Privacy Dark Strategies and Privacy Dark Patterns",
+      "url": "https://petsymposium.org/popets/2016/popets-2016-0038.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deceptive Patterns: Preselection",
+      "url": "https://www.deceptive.design/types/preselection",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

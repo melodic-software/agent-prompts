@@ -1,0 +1,31 @@
+{
+  "term": "Backtesting",
+  "aka": ["backtest"],
+  "meaning": "A forecasting method or trading plan is tried on old records, as if the past were still unknown, and its answers are compared with what really happened.",
+  "definition": "Validation of a predictive model or strategy against historical data with known outcomes.",
+  "phrases": [
+    "would my trading rule have made money over the last ten years",
+    "try a sales forecast on last year's data before trusting it",
+    "stock strategy looked brilliant on old prices, then lost real money",
+    "before i bet my savings on this idea, how would it have done since 2010",
+    "tradingview has a tab that shows how my strategy would have done",
+    "i cover up last year, let the program guess it, then uncover",
+    "try strategy on historical prices",
+    "would our new weather model have seen the 2005 hurricane coming"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Evaluating Predictor Accuracy, Amazon Forecast",
+      "url": "https://docs.aws.amazon.com/forecast/latest/dg/metrics.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Backtesting",
+      "url": "https://en.wikipedia.org/wiki/Backtesting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

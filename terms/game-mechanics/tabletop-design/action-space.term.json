@@ -1,0 +1,51 @@
+{
+  "term": "Action space",
+  "aka": [],
+  "meaning": "A marked spot on a board where you put one of your little figures to get what is printed there, such as wood or a new card.",
+  "definition": "Board location where placing a worker claims the action or reward printed there.",
+  "phrases": [
+    "what are the spots called where you put your little people",
+    "I need a name for the boxes on my board that do something",
+    "farm board game where you put a family member somewhere to get wood",
+    "rulebook question: what are the printed fields called where a figure goes to do something",
+    "the buildings in lords of waterdeep where my little agent goes to get cubes",
+    "i set my wooden person on a picture of a tree and get two logs",
+    "board field where worker goes",
+    "town hall counter, stand there and get what the sign says, but on cardboard"
+  ],
+  "examples": [
+    {
+      "work": "Dune: Imperium",
+      "kind": "game",
+      "year": 2020,
+      "how": "Agents go to board spaces that give resources, troops or influence."
+    },
+    {
+      "work": "Lords of Waterdeep",
+      "kind": "game",
+      "year": 2012,
+      "how": "Agents visit buildings in the city to recruit adventurers."
+    },
+    {
+      "work": "Agricola",
+      "kind": "game",
+      "year": 2007,
+      "how": "Family members go to spaces to gather, plow or build."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Agricola (board game)",
+      "url": "https://en.wikipedia.org/wiki/Agricola_(board_game)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Charging your social battery in A Place for All My Books",
+      "url": "https://www.skeletoncodemachine.com/p/all-my-books",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

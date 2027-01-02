@@ -1,0 +1,31 @@
+{
+  "term": "Token naming convention",
+  "aka": ["token taxonomy", "token nomenclature"],
+  "meaning": "An agreed word order for naming shared style values, like category, then use, then state, so everyone can read and guess the names.",
+  "definition": "Rules defining the segments, vocabulary and order that make up design token names.",
+  "phrases": [
+    "our color variables are named randomly and nobody finds the right one",
+    "agree on a word order like color-background-button-hover",
+    "how big companies decide what to call their style variables",
+    "one person writes btnblue, another blue_button, a third primary2, i want rules",
+    "adobe's spectrum has names like accent-background-color-hover, who decides that order",
+    "i guessed color-text-error and it really existed because they're all built the same",
+    "word order rules for color variables",
+    "librarian wanting a shelf-mark system for names of colors and spacings"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Design tokens - Adobe Spectrum",
+      "url": "https://spectrum.adobe.com/page/design-tokens/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Best Practices For Naming Design Tokens, Components And Variables",
+      "url": "https://www.smashingmagazine.com/2024/05/naming-best-practices/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Software requirements specification",
+  "aka": ["SRS"],
+  "meaning": "A written document that lists everything a program must do and the limits it must respect, agreed before building.",
+  "definition": "Document stating the functional and non-functional requirements that a software system must meet.",
+  "phrases": [
+    "document that lists everything the program must do",
+    "what to give a contractor so they build the right app",
+    "formal paper that customer and developers sign before coding",
+    "i need one agreed written list so the vendor cannot argue later",
+    "the thick requirements binder waterfall projects sign off before coding",
+    "pages of numbered statements saying the system shall do this",
+    "document of system must-haves",
+    "the recipe book of everything the computer thing has to do"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "SWE-052 - Bidirectional Traceability, NASA Software Engineering Handbook",
+      "url": "https://swehb.nasa.gov/display/SWEHBVC/SWE-052+-+Bidirectional+Traceability",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

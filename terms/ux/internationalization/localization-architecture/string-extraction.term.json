@@ -1,0 +1,38 @@
+{
+  "term": "String extraction",
+  "aka": ["message extraction"],
+  "meaning": "A tool scans the program code, collects every sentence marked for translation and puts them into one file for the translators.",
+  "definition": "Automated collection of translatable strings, with comments and locations, from source code into a translation file.",
+  "phrases": [
+    "collect all translatable sentences from our code automatically",
+    "new button text never reached the translators",
+    "what creates the .pot file in this open source project",
+    "do i really have to copy every sentence from the code by hand for the translators",
+    "django makemessages command that gathers all the marked sentences",
+    "i put _( ) around my sentences and then a command picks them all up",
+    "scan code gather marked sentences",
+    "a harvester that drives through the program and brings in every sentence"
+  ],
+  "examples": [
+    {
+      "work": "GNU gettext",
+      "kind": "software",
+      "year": null,
+      "how": "Its xgettext tool collects marked texts from source files."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Message Extraction (FormatJS)",
+      "url": "https://formatjs.github.io/docs/getting-started/message-extraction",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Working with Message Catalogs (Babel documentation)",
+      "url": "https://babel.pocoo.org/en/latest/messages.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

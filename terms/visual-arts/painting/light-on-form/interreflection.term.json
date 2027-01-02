@@ -1,0 +1,31 @@
+{
+  "term": "Interreflection",
+  "aka": ["Mutual illumination"],
+  "meaning": "Surfaces facing each other pass light back and forth, so a fold, corner or bowl glows brighter inside than one flat surface alone would.",
+  "definition": "Light reflected back and forth between surfaces, so that they illuminate one another.",
+  "phrases": [
+    "inside of a white bowl looks brighter than its outside",
+    "paint the glow where two white walls light each other",
+    "shadow side of a cheek glowing from a white collar",
+    "the folds of my digital curtain look dead, real ones glow warmer deep inside",
+    "the little test room with one red and one green wall that stain the white boxes",
+    "i open a book in the sun and the gap between the pages gets extra bright",
+    "two facing walls brighten each other",
+    "why is my yellow cup more yellow on the inside"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Analyzing and Improving the Skin Tone Consistency and Bias in Implicit 3D Relightable Face Generators",
+      "url": "https://arxiv.org/pdf/2411.12002",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Photon mapping",
+      "url": "https://en.wikipedia.org/wiki/Photon_mapping",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

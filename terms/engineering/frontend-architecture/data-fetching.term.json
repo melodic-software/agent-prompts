@@ -1,0 +1,43 @@
+{
+  "term": "Data fetching",
+  "aka": [],
+  "meaning": "Getting information from a server so a screen can show it, including what appears while waiting or if it fails.",
+  "definition": "Loading remote data into an interface, including when requests start and how waiting and errors are handled.",
+  "phrases": [
+    "my page is empty until the information arrives from the server",
+    "how should my app get stuff from an API",
+    "spinner forever when loading the list of products",
+    "where in my components should I ask the server",
+    "show something while waiting for results to come in",
+    "it downloads the same information again and again",
+    "bring in database content to show on a web page",
+    "getting data into the screen, beginner best way"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Performance, SWR",
+      "url": "https://swr.vercel.app/docs/advanced/performance",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Suspense for Data Fetching, React 17",
+      "url": "https://17.reactjs.org/docs/concurrent-mode-suspense.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fetching Data, Next.js",
+      "url": "https://nextjs.org/docs/app/getting-started/fetching-data",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Headless Component: a pattern for composing React UIs - Martin Fowler",
+      "url": "https://martinfowler.com/articles/headless-component.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

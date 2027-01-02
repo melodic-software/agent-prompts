@@ -1,0 +1,51 @@
+{
+  "term": "Social deduction game",
+  "aka": ["Social deduction"],
+  "meaning": "A few people in the group secretly work against the rest; everyone talks, accuses and votes to find out who is lying.",
+  "definition": "Group game of hidden roles, where players unmask a deceiving minority through discussion and voting.",
+  "phrases": [
+    "party game where somebody is secretly the traitor",
+    "I want a group game about lying and finding the liar",
+    "crewmates on a spaceship vote out the suspected impostor",
+    "ten people are coming and i want the best actor to win",
+    "the traitors on tv, sitting at the round table accusing each other",
+    "everyone closes their eyes, then we argue about who did it",
+    "hidden roles accuse vote bluff",
+    "teacher needs a circle game where one kid is the secret baddie"
+  ],
+  "examples": [
+    {
+      "work": "The Traitors",
+      "kind": "show",
+      "year": 2022,
+      "how": "Contestants in a castle try to unmask the secret traitors among them."
+    },
+    {
+      "work": "Among Us",
+      "kind": "game",
+      "year": 2018,
+      "how": "Impostors sabotage a crew that meets to vote on suspects."
+    },
+    {
+      "work": "The Resistance",
+      "kind": "game",
+      "year": 2009,
+      "how": "Spies hide in a group that sends teams on missions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "SocialGym: Evaluating LLM Social Intelligence through Verifiable Multi-Agent Games",
+      "url": "https://arxiv.org/pdf/2608.09128",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Social deduction game",
+      "url": "https://en.wikipedia.org/wiki/Social_deduction_game",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

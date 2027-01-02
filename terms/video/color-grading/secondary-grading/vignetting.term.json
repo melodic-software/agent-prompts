@@ -1,0 +1,50 @@
+{
+  "term": "Vignetting",
+  "aka": ["Vignette", "Light falloff", "edge falloff"],
+  "meaning": "The corners of a picture are darker than its middle, sometimes by accident and sometimes added to draw the eye inward.",
+  "definition": "Darkening of image corners relative to the center, from optics or added deliberately.",
+  "phrases": [
+    "why are the corners of my pictures darker than the middle",
+    "darken the edges so people look at the face",
+    "screen edges go dark when my game character is hurt",
+    "since i screwed two filters on my lens the corners are black",
+    "old instagram filters that made the picture dim all around",
+    "as if i were looking through a tube, bright center, gloomy rim",
+    "dark corners photo frame",
+    "like a pizza with a burnt rim, my picture is darker all around"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Lightroom Classic",
+      "kind": "software",
+      "year": null,
+      "how": "Can remove dark corners or add them as an effect."
+    },
+    {
+      "work": "Holga",
+      "kind": "device",
+      "year": null,
+      "how": "The cheap plastic camera is loved for its dark corners."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Modern effects | Premiere",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-video-effects/types-of-effects/effects.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Vignetting",
+      "url": "https://en.wikipedia.org/wiki/Vignetting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Vignetting in Photography — And Why It's Used",
+      "url": "https://www.studiobinder.com/blog/what-is-vignetting-in-photography/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

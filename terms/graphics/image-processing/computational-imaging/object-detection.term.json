@@ -1,0 +1,31 @@
+{
+  "term": "Object detection",
+  "aka": [],
+  "meaning": "Have the computer find each thing in a photo, draw a rectangle around it and say what it is, such as car, dog or person.",
+  "definition": "Computer vision task locating each instance of given classes with a bounding box, label and confidence.",
+  "phrases": [
+    "software that draws labeled boxes around cars and people",
+    "count the animals in my trail camera pictures automatically",
+    "camera at the door should tell where a parcel is",
+    "how many bottles are left on the shelf, can the shop camera tell",
+    "how does a tesla recognize trucks, cones and walkers around the car",
+    "program puts a frame on my cat and writes cat 97 percent beside it",
+    "find and count items in pictures",
+    "i spy with my little eye, but the computer points at everything in there"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Understanding Trade-offs When Conditioning Synthetic Data",
+      "url": "https://arxiv.org/pdf/2507.02217",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Object detection",
+      "url": "https://en.wikipedia.org/wiki/Object_detection",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

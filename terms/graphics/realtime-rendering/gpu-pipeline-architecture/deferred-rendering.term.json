@@ -1,0 +1,44 @@
+{
+  "term": "Deferred rendering",
+  "aka": ["deferred shading"],
+  "meaning": "The computer first stores what each screen dot shows, such as color, direction and gloss, and only then calculates all lamps, once for each visible dot.",
+  "definition": "Rendering path that first writes surface attributes to a G-buffer, then shades visible pixels.",
+  "phrases": [
+    "many lamps without redrawing every object for each of them",
+    "first save color and surface direction per pixel, then add light",
+    "why does this engine draw glass separately from everything else",
+    "fifty torches in my dungeon make every object get drawn fifty times",
+    "killzone 2 put tons of small lamps on the ps3, how",
+    "first i see plain colors, then directions, and the light comes at the very end",
+    "store surface data first, light later",
+    "like writing the numbers on the whole picture first and only then painting in the light"
+  ],
+  "examples": [
+    {
+      "work": "Killzone 2",
+      "kind": "game",
+      "year": 2009,
+      "how": "Dark scenes with many small lights, calculated after the surfaces"
+    },
+    {
+      "work": "S.T.A.L.K.E.R.: Shadow of Chernobyl",
+      "kind": "game",
+      "year": 2007,
+      "how": "Early well-known game that lights stored surface data"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Deferred shading",
+      "url": "https://en.wikipedia.org/wiki/Deferred_shading",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LearnOpenGL: Deferred shading",
+      "url": "https://learnopengl.com/Advanced-Lighting/Deferred-Shading",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

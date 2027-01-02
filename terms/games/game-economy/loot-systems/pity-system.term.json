@@ -1,0 +1,39 @@
+{
+  "term": "Pity system",
+  "aka": ["Pity timer", "bad luck protection", "pity"],
+  "meaning": "After a set number of unlucky random draws in a row, the game hands you the top prize for certain, so bad luck has a limit.",
+  "definition": "Mechanic that guarantees a rare drop after a set number of unsuccessful random draws.",
+  "phrases": [
+    "how many pulls until the game has to give me a five star",
+    "guarantee a top prize after many failed random draws",
+    "Genshin Impact counts my wishes until a sure rare character",
+    "ninety tries and nothing, my players leave in anger, bad luck needs an end",
+    "honkai star rail counts up to 90 and then the golden one has to come",
+    "the counter under the summon button says 12 more until it's certain",
+    "sure win after many failed pulls",
+    "the claw machine at the fair has to grab properly after the twentieth coin, right?"
+  ],
+  "examples": [
+    {
+      "work": "Genshin Impact",
+      "kind": "game",
+      "year": 2020,
+      "how": "A five-star result is guaranteed after a fixed number of wishes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gacha game",
+      "url": "https://en.wikipedia.org/wiki/Gacha_game",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What does it mean when players complaining about \"low drop rate\"?",
+      "url": "https://gamedeveloper.com/blogs/what-does-it-mean-when-players-complaining-about-low-drop-rate-",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

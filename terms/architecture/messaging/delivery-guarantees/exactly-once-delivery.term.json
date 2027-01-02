@@ -1,0 +1,33 @@
+{
+  "term": "Exactly-once delivery",
+  "aka": [],
+  "meaning": "The promise that every message reaches its receiver one single time, never lost and never repeated, which is impossible to guarantee across an unreliable network.",
+  "definition": "Delivery guarantee that each message arrives exactly once, offered by products only within stated limits.",
+  "phrases": [
+    "can a system promise no lost and no repeated messages at all",
+    "each message should reach my program one time, never zero or two",
+    "seller claims messages never arrive twice, even when the network fails",
+    "sending again risks doubles, not sending again risks gaps, i want neither, guaranteed",
+    "like the two generals who send messengers through enemy land and can never be sure",
+    "i sent it, no answer came, did it arrive or should i send it again",
+    "no loss no duplicates guarantee network",
+    "can the post swear that each letter comes one time, not zero, not two",
+    "exactly-once",
+    "effectively-once"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Exactly-once delivery (Google Cloud Pub/Sub)",
+      "url": "https://cloud.google.com/pubsub/docs/exactly-once-delivery",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "You Cannot Have Exactly-Once Delivery (Brave New Geek)",
+      "url": "https://bravenewgeek.com/you-cannot-have-exactly-once-delivery/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

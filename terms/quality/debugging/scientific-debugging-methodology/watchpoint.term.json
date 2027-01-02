@@ -1,0 +1,38 @@
+{
+  "term": "Watchpoint",
+  "aka": ["data breakpoint"],
+  "meaning": "Make the program pause at the exact moment when a certain value in memory changes, wherever in the code that happens.",
+  "definition": "Breakpoint on data that suspends execution when a watched variable or address is accessed or changes.",
+  "phrases": [
+    "something overwrites my variable and I don't know which code does it",
+    "pause the program as soon as this number changes",
+    "player's health drops to zero in the game and no code seems responsible",
+    "some other code keeps resetting my score and i can't find who",
+    "cheat engine has 'find out what writes to this address'",
+    "i right-clicked the variable, chose break when value changes, and it halted",
+    "stop when variable is modified",
+    "alarm on the cookie jar the moment anyone takes one, but for a variable"
+  ],
+  "examples": [
+    {
+      "work": "GDB",
+      "kind": "software",
+      "year": null,
+      "how": "Its watch command stops the program when an expression changes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Setting Watchpoints, GDB manual",
+      "url": "https://sourceware.org/gdb/current/onlinedocs/gdb.html/Set-Watchpoints.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Breakpoint",
+      "url": "https://en.wikipedia.org/wiki/Breakpoint",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

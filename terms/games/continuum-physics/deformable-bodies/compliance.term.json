@@ -1,0 +1,31 @@
+{
+  "term": "Compliance",
+  "aka": ["inverse stiffness"],
+  "meaning": "A number for how much a simulated link or cloth gives when pulled: zero means it does not stretch at all, higher values make it softer and stretchier.",
+  "definition": "Inverse of stiffness: deformation per unit force, used in solvers to set how soft a constraint is.",
+  "phrases": [
+    "My simulated cloth gets stiffer when I raise the number of solver passes",
+    "I want to set how stretchy a rope is, with zero meaning rigid",
+    "Which setting makes a soft body in a physics demo squishier",
+    "my rope's give changes with the frame rate, i want a softness value that stays put",
+    "obi rope in unity has a slider, zero is steel, more is rubber",
+    "i turn the number up and the cable becomes a rubber band",
+    "softness value for cloth link",
+    "tailor asking which setting says how much a fabric yields when you tug it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Stiffness",
+      "url": "https://en.wikipedia.org/wiki/Stiffness",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "XPBD: Position-Based Simulation of Compliant Constrained Dynamics",
+      "url": "https://matthias-research.github.io/pages/publications/XPBD.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

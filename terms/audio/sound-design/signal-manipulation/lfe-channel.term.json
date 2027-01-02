@@ -1,0 +1,31 @@
+{
+  "term": "LFE channel",
+  "aka": ["LFE", "low-frequency effects channel", ".1 channel"],
+  "meaning": "The separate track in cinema and home theater sound that carries only deep rumble, such as explosions and giant footsteps, for the big bass speaker.",
+  "definition": "Band-limited surround channel for low-frequency effects, reproduced with 10 dB of extra in-band gain.",
+  "phrases": [
+    "what does the point one in 5.1 mean",
+    "movie explosions should shake the seats, where does that rumble go",
+    "separate track only for deep booms in a cinema mix",
+    "my subwoofer hardly moves with music but shakes the house during films, what feeds it",
+    "which track are the jurassic park footsteps on that shake my sofa",
+    "one of the six tracks only goes boom, otherwise it is empty",
+    "boom only track surround sound",
+    "my kid asks why one speaker in the cinema only gets the thunder"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Low-frequency effects",
+      "url": "https://en.wikipedia.org/wiki/Low-frequency_effects",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

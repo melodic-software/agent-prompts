@@ -1,0 +1,37 @@
+{
+  "term": "Early reflections",
+  "aka": ["ER"],
+  "meaning": "The first few separate bounces off nearby walls, just after the original sound and before the long wash of echo, which reveal how big a room is.",
+  "definition": "First discrete reflections from nearby surfaces, arriving within about 80 milliseconds after the direct sound.",
+  "phrases": [
+    "what makes a small room sound small right after a clap",
+    "first bounces off walls before the echo turns into a blur",
+    "a voice sounds pasted on, not standing in the room",
+    "the long echo is fine but nobody can tell if it's a closet or a hall",
+    "wwise reflect, the add-on just for the quick slaps off the walls",
+    "i clap and hear two or three quick slaps before it blurs",
+    "quick separate slaps before long echo",
+    "squash ball hits the front wall first and only then flies everywhere, what's that for a shout"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Live Audio Effect Reference (Ableton Reference Manual)",
+      "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Resonance Audio: Fundamental Concepts",
+      "url": "https://resonance-audio.github.io/resonance-audio/discover/concepts.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Physical Audio Signal Processing: Early Reflections (CCRMA, Stanford)",
+      "url": "https://ccrma.stanford.edu/~jos/pasp/Early_Reflections.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

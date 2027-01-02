@@ -1,0 +1,31 @@
+{
+  "term": "Ray-traced reflections",
+  "aka": ["RT reflections"],
+  "meaning": "Game mirrors, puddles and windows show what is really around them, even things behind you or outside the picture, because the computer follows the bounced line of sight.",
+  "definition": "Reflections computed by tracing rays into the scene, including off-screen geometry.",
+  "phrases": [
+    "windows in Spider-Man: Miles Morales show the street behind me",
+    "puddle should mirror buildings that are not in the picture",
+    "what graphics option makes mirrors correct but halves my frame rate",
+    "my shop window shows nothing behind the player, it should show him and the street",
+    "glass offices in control where you see jesse and the hall behind her",
+    "i look down at a puddle and still see the tower above me",
+    "true mirrors in games rtx",
+    "the mirror in this game really works, i can see the monster behind me"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Unity HDRP: Ray-Traced Reflections",
+      "url": "https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@14.0/manual/Ray-Traced-Reflections.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "In-Camera VFX Best Practices in Unreal Engine | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/incamera-vfx-best-practices-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "term": "DNS record",
+  "aka": ["resource record", "RR"],
+  "meaning": "A line in the internet’s address book for a domain that says where it points or where its mail goes.",
+  "definition": "Typed entry in a DNS zone associating a domain name with data such as an address.",
+  "phrases": [
+    "what do I add so my domain points to my server",
+    "registrar asks for type, host, value and TTL",
+    "set up email for my own domain name",
+    "the A, CNAME, MX and TXT things",
+    "verify I own a site by pasting text at my provider",
+    "domain goes to the old host after moving",
+    "entry that maps a web name to a number",
+    "domain setting line thing"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 1035: Domain names, implementation and specification",
+      "url": "https://www.rfc-editor.org/rfc/rfc1035.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "BOD 20-01: Develop and Publish a Vulnerability Disclosure Policy (CISA)",
+      "url": "https://www.cisa.gov/news-events/directives/bod-20-01-develop-and-publish-vulnerability-disclosure-policy",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DNS Record Definition - What is a DNS record?",
+      "url": "https://techterms.com/definition/dns_record",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Domain Name System",
+      "url": "https://en.wikipedia.org/wiki/Domain_Name_System",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

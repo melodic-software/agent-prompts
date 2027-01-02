@@ -1,0 +1,37 @@
+{
+  "term": "Status page",
+  "aka": [],
+  "meaning": "A public website where a company says whether its service is working right now, and posts news about current and past outages.",
+  "definition": "Website publishing service health and reports on ongoing and past incidents.",
+  "phrases": [
+    "is the service down for everyone or just me",
+    "where can customers see whether our service is working",
+    "website with green bars showing the health of each service",
+    "can't log in, is it me or them, where do they post that",
+    "github has a separate site that lists which of its services work",
+    "green ticks next to login, payments and chat, one is orange",
+    "service up or down, public site",
+    "ski lift board says which slopes are open, where's that for my bank app"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Incident communication, Atlassian",
+      "url": "https://www.atlassian.com/incident-management/incident-communication",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PagerDuty Outage Notifications | PagerDuty Docs",
+      "url": "https://docs.pagerduty.com/get-started/pagerduty-outage-notifications",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Server downtime - EVE University Wiki",
+      "url": "https://wiki.eveuniversity.org/Server_downtime",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

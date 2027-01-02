@@ -1,0 +1,37 @@
+{
+  "term": "UV island",
+  "aka": ["UV shell", "UV chart"],
+  "meaning": "After a model is cut and laid flat, one connected piece of it, such as a sleeve or the face, lying separately on the flat image.",
+  "definition": "Connected group of faces in a UV layout, separated from others by seams.",
+  "phrases": [
+    "separate flat pieces of my model on the picture, what are they",
+    "select one whole connected flat piece and move it",
+    "character skin file looks like a cut-up animal hide with loose patches",
+    "move just the glove in the flat view without dragging everything else along",
+    "each separate block on a minecraft skin template, like the arm or the head",
+    "i clicked one patch in the 2d window and only the sleeve lit up",
+    "one connected flat patch of model",
+    "a single cut-out pattern piece, like a sleeve, but for game clothes"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Blender Manual: UV Editing",
+      "url": "https://docs.blender.org/manual/en/latest/modeling/meshes/uv/editing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Attribute Transfer geometry node",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/attribtransfer.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Marmoset: Toolbag Baking Tutorial",
+      "url": "https://marmoset.co/posts/toolbag-baking-tutorial/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

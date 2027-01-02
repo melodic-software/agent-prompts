@@ -1,0 +1,38 @@
+{
+  "term": "Average shot length",
+  "aka": ["ASL"],
+  "meaning": "One number tells how quickly a whole film changes pictures: its running time divided by how many separate shots it contains.",
+  "definition": "Measure of editing pace: running time of a film or sequence divided by its shot count.",
+  "phrases": [
+    "how many seconds does a movie stay on one picture typically",
+    "compare how fast old and modern movies switch between pictures",
+    "statistic for film studies: running time divided by number of shots",
+    "for class i must show with a figure that hitchcock is slower than michael bay",
+    "bourne ultimatum about two seconds per view, tarkovsky over a minute",
+    "i counted nine hundred views in a ninety minute film and divided",
+    "mean seconds per view whole film",
+    "film minutes split by the number of pieces, my statistics homework"
+  ],
+  "examples": [
+    {
+      "work": "Russian Ark",
+      "kind": "film",
+      "year": 2002,
+      "how": "One unbroken shot makes the figure equal the running time."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Edit Blindness: The Relationship Between Attention and Global Change Blindness in Dynamic Scenes",
+      "url": "https://doi.org/10.16910/jemr.2.2.6",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Average shot length",
+      "url": "https://en.wikipedia.org/wiki/Average_shot_length",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

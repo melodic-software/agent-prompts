@@ -1,0 +1,44 @@
+{
+  "term": "OLAP",
+  "aka": ["online analytical processing"],
+  "meaning": "Work that asks big questions of a mountain of past records, such as sales by region and month, and reads millions of rows to return a few totals.",
+  "definition": "Analytical workload of complex queries that aggregate large data volumes, typically across multiple dimensions.",
+  "phrases": [
+    "compare sales by region, product and month over ten years",
+    "big reports slow down the shop when run on the same database",
+    "what kind of database sits behind a business dashboard",
+    "boss wants to slice revenue by quarter, branch and product group, then drill down",
+    "excel pivot table hooked up to a cube on the company server",
+    "i drag country to the rows and year to the columns and get sums",
+    "drill down, slice, dice, cube",
+    "not ringing up sales, but studying a decade of receipts to spot patterns"
+  ],
+  "examples": [
+    {
+      "work": "ClickHouse",
+      "kind": "software",
+      "year": null,
+      "how": "A column-oriented database built for analytical queries."
+    },
+    {
+      "work": "DuckDB",
+      "kind": "software",
+      "year": null,
+      "how": "An analytical database that runs inside another program."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Why DuckDB",
+      "url": "https://duckdb.org/why_duckdb",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Online analytical processing",
+      "url": "https://en.wikipedia.org/wiki/Online_analytical_processing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

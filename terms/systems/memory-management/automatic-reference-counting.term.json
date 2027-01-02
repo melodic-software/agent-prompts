@@ -1,0 +1,31 @@
+{
+  "term": "Automatic reference counting",
+  "aka": ["ARC"],
+  "meaning": "While the program is built, code is added that tallies each thing’s users and frees unused ones.",
+  "definition": "Reference counting in which the compiler inserts the retain and release operations.",
+  "phrases": [
+    "how does Swift free objects without a garbage collector",
+    "iPhone app leaks because two objects hold each other",
+    "Objective-C stopped needing manual retain and release",
+    "compiler adds the counting for me",
+    "deinit runs the moment the last user lets go",
+    "Xcode shows retain and release calls I never wrote",
+    "memory cleanup by counting owners done automatically",
+    "auto ref count thing on Apple"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Chromium Docs - Automatic Reference Counting",
+      "url": "https://chromium.googlesource.com/chromium/src/+/da170c2267b2201954efe1c8fa5d2d89ab09f7bf/docs/mac/arc.md",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Reference counting",
+      "url": "https://en.wikipedia.org/wiki/Reference_counting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

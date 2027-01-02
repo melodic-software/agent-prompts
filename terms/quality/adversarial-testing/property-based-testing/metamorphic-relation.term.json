@@ -1,0 +1,31 @@
+{
+  "term": "Metamorphic relation",
+  "aka": ["MR"],
+  "meaning": "You cannot say what the right answer is, but you know how the answer must change, or stay the same, when you alter the input in a certain way.",
+  "definition": "Necessary relation among inputs and expected outputs across multiple executions of a program.",
+  "phrases": [
+    "I can't check the result, but doubling the input should double the output",
+    "I want a rule linking the outputs of two related runs",
+    "search with an extra filter returned more results, which rule does that break",
+    "i can't say if the route is right, but the way back should match",
+    "adding a stop in google maps should never shorten the trip, what rule is that",
+    "i turn the photo upside down and the number of faces should stay",
+    "how output should follow input change",
+    "as a cook i know twice the guests need twice the flour, recipe or not"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Machine Learning Testing: Survey, Landscapes and Horizons",
+      "url": "https://arxiv.org/pdf/1906.10742",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Metamorphic testing",
+      "url": "https://en.wikipedia.org/wiki/Metamorphic_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

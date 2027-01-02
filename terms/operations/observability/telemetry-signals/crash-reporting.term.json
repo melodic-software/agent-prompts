@@ -1,0 +1,45 @@
+{
+  "term": "Crash reporting",
+  "aka": [],
+  "meaning": "When a program suddenly closes, details of what it was doing are saved and sent to its makers so that they can fix the fault.",
+  "definition": "Automatic collection of diagnostic data from crashes and its submission to developers.",
+  "phrases": [
+    "window asks to send a problem report after the program closed",
+    "how do I learn why my app closes on customers' phones",
+    "the game quit by itself and offered to send details to the developer",
+    "customers only write 'it closed', i need the technical details sent to me automatically",
+    "firefox shows a window saying sorry and asks whether to tell mozilla what happened",
+    "everything vanished, then came a box with a send and a don't send button",
+    "automatic send stack trace after app closes",
+    "like an accident form the car fills in by itself and mails to the factory",
+    "crash reporter"
+  ],
+  "examples": [
+    {
+      "work": "Mozilla Firefox",
+      "kind": "software",
+      "year": null,
+      "how": "Opens a window after a crash that offers to send a report."
+    },
+    {
+      "work": "Windows Error Reporting",
+      "kind": "software",
+      "year": null,
+      "how": "Collects details when a program crashes and can send them to Microsoft."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fuzzing in the Large - The Fuzzing Book",
+      "url": "https://www.fuzzingbook.org/html/FuzzingInTheLarge.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Crash reporting",
+      "url": "https://en.wikipedia.org/wiki/Crash_reporting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

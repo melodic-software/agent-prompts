@@ -1,0 +1,43 @@
+{
+  "term": "Command buffer",
+  "aka": ["command list"],
+  "meaning": "A prepared to-do list of drawing jobs that the program hands to the graphics chip in one go.",
+  "definition": "Recorded list of GPU commands submitted to a queue for execution.",
+  "phrases": [
+    "prepare drawing jobs first and send them all at once",
+    "list of work handed to the graphics chip",
+    "record draw calls on several threads in Vulkan",
+    "the cpu spends too long telling the graphics chip things one by one",
+    "that object you begin, record into, end and submit in vulkan or directx 12",
+    "in renderdoc i see a long queue of draw calls sent off together",
+    "recorded gpu instructions submitted later",
+    "like a waiter writing the whole table's order before going to the kitchen"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "WebGPU",
+      "url": "https://www.w3.org/TR/webgpu/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Vulkan Specification: Synchronization and Cache Control",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/synchronization.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Yet another blog explaining Vulkan synchronization",
+      "url": "https://themaister.net/blog/2019/08/14/yet-another-blog-explaining-vulkan-synchronization/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

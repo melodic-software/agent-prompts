@@ -1,0 +1,31 @@
+{
+  "term": "Alpha blending",
+  "aka": ["alpha transparency"],
+  "meaning": "Something partly see-through, like tinted glass or smoke, is drawn so that its color mixes smoothly with whatever is behind it, according to how solid it is.",
+  "definition": "Compositing of source color over destination color, weighted by the source alpha value.",
+  "phrases": [
+    "window glass should tint what is behind it instead of hiding it",
+    "fade a ghost smoothly from solid to invisible",
+    "smoke puffs in my game show the wrong one in front",
+    "my water surface hides the fish completely, they should shimmer through",
+    "windows vista had glassy window frames that let the desktop show through",
+    "i set the slider to fifty percent and now i see half wall, half picture",
+    "semi transparent color mix opacity",
+    "like painting a thin wash of watercolor over a finished drawing"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Alpha compositing",
+      "url": "https://en.wikipedia.org/wiki/Alpha_compositing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Physically Plausible, Simplified Water Shading",
+      "url": "https://arycama.github.io/2021/02/13/physically-plausible-simplified-water-shading.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

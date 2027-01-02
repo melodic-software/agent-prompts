@@ -1,0 +1,31 @@
+{
+  "term": "Paired data",
+  "aka": ["paired training data"],
+  "meaning": "Examples for teaching a computer in which every input comes with its exact matching result, such as the same street drawn as a sketch and shown as a photo.",
+  "definition": "Training data of aligned input-output pairs, each target corresponding to its specific input.",
+  "phrases": [
+    "every sketch in the collection has the matching finished photo next to it",
+    "need before-and-after examples to teach an AI to restore old photos",
+    "thousands of sentences, each side by side with its translation",
+    "teach my model to remove rain, so i need every scene both wet and dry",
+    "pix2pix turned building outlines into facades, what kind of examples did it need",
+    "folder a and folder b have files with the same names that belong together",
+    "matching input and target dataset",
+    "flash cards for a computer, question on the front, solution on the back"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Unpaired Image-to-Image Translation using Cycle-Consistent Adversarial Networks",
+      "url": "https://arxiv.org/abs/1703.10593",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The paradox of diffusion distillation",
+      "url": "https://sander.ai/2024/02/28/paradox.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Float quantization",
+  "aka": ["floating-point quantization", "quantization"],
+  "meaning": "Sending positions with less exactness, such as to the nearest millimeter within the map's limits, because nobody sees the difference and the messages get smaller.",
+  "definition": "Quantization of a bounded floating-point value to a fixed number of steps, reducing its bits.",
+  "phrases": [
+    "send player positions with fewer digits to save data",
+    "how exact must a position be in an online game",
+    "round angles and coordinates before sending them over the network",
+    "my coordinates have ten digits after the point and eat up the connection",
+    "the first quake sent places only in steps of an eighth",
+    "instead of 12.3456789 i send 12.35 and nobody notices",
+    "round coordinates smaller messages",
+    "carpenter here, a fence gets measured in centimeters, not hairs, how coarse may a game be"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Hugging Face: Quantization concepts",
+      "url": "https://huggingface.co/docs/transformers/quantization/concept_guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "State Synchronization - Gaffer On Games",
+      "url": "https://gafferongames.com/post/state_synchronization/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

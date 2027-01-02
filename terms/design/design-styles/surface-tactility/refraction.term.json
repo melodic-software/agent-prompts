@@ -1,0 +1,37 @@
+{
+  "term": "Refraction",
+  "aka": [],
+  "meaning": "A straw in a glass of water looks broken, and the view through a glass ball is bent, because light changes direction when it enters clear material.",
+  "definition": "Bending of light as it crosses between media with different indices of refraction.",
+  "phrases": [
+    "straw looks snapped where it enters the water",
+    "make glass in my render bend the background instead of only being see-through",
+    "a pool looks shallower than it is, why",
+    "my glass ball shows what is behind it straight, it should be upside down",
+    "background warps around the invisible hunter in predator",
+    "my legs look short and crooked when i stand in the pool",
+    "light bends entering water or glass",
+    "when i spear fish they are never where i see them, i must aim lower"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Improving the Realism of Real-Time Simulation of Fluids in Computer Games",
+      "url": "https://projekter.aau.dk/projekter/files/76946426/Thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Refraction",
+      "url": "https://en.wikipedia.org/wiki/Refraction",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cubemaps (LearnOpenGL)",
+      "url": "https://learnopengl.com/Advanced-OpenGL/Cubemaps",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "term": "Benchmark",
+  "aka": [],
+  "meaning": "A fixed task that you run the same way on different machines or versions to see which one is faster.",
+  "definition": "Standard, repeatable workload used to measure and compare performance.",
+  "phrases": [
+    "fair way to compare how fast two computers are",
+    "same test scene run on every graphics card to get a score",
+    "did my change make the program faster or slower, measured properly",
+    "two phones on sale, which one is actually quicker",
+    "that cinebench thing reviewers run on new processors",
+    "a little car race scene plays and then a number appears",
+    "performance score compare hardware same test",
+    "like timing every runner over the same hundred metres, but for laptops"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "JEP 333: ZGC: A Scalable Low-Latency Garbage Collector",
+      "url": "https://openjdk.org/jeps/333",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is a GPU? How It Works, Types & Uses",
+      "url": "https://unity.com/glossary/graphics-processing-unit-gpu",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Magazines and Vmem: Extending the Slab Allocator to Many CPUs and Arbitrary Resources",
+      "url": "https://www.usenix.org/legacy/publications/library/proceedings/usenix01/full_papers/bonwick/bonwick_html/index.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Better Benchmarks Through Graphs - Marc's Blog",
+      "url": "https://brooker.co.za/blog/2024/02/12/parameters.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

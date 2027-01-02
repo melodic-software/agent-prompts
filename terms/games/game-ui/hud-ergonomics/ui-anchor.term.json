@@ -1,0 +1,31 @@
+{
+  "term": "UI anchor",
+  "aka": ["Anchor", "Anchor point"],
+  "meaning": "Each display on the screen is tied to a corner, an edge or the center, so it keeps its proper place on a wide monitor or a phone.",
+  "definition": "Reference point on the screen or parent element from which a UI element is positioned.",
+  "phrases": [
+    "my health display ends up in the wrong place on a wide monitor",
+    "keep the button in the corner on every screen size",
+    "game menu looks fine in the editor but slides off on a phone",
+    "which point do i tie my pause button to so it survives other screen shapes",
+    "unity, that little square where i choose top left, center or stretch",
+    "i turn my phone sideways and the button flies to the middle",
+    "attach button to screen edge",
+    "like a boat tied to the dock, the button shouldn't drift when the screen grows"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Size and anchors - Godot documentation",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/ui/size_and_anchors.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Basic Layout - Unity UI",
+      "url": "https://docs.unity3d.com/Packages/com.unity.ugui@2.0/manual/UIBasicLayout.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

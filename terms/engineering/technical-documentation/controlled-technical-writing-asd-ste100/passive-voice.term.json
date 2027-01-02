@@ -1,0 +1,31 @@
+{
+  "term": "Passive voice",
+  "aka": [],
+  "meaning": "A sentence says what was done to something but may never say who did it, as in \"mistakes were made\" or \"the file was deleted\".",
+  "definition": "Grammatical voice in which the subject receives the action and the actor may be omitted.",
+  "phrases": [
+    "sentence hides who did it, like 'mistakes were made'",
+    "instructions say 'the valve is closed', but do I close it",
+    "error message should not blame the user for what happened",
+    "complaint answer says 'your order was lost' and nobody takes the blame",
+    "add 'by zombies' at the end, if it makes sense it's that kind of sentence",
+    "'the cake was eaten', yes, but by whom",
+    "was done, doer left out",
+    "officer wrote 'the window was broken', that tells me nothing about the culprit"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Active voice - Google developer documentation style guide",
+      "url": "https://developers.google.com/style/voice",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Passive voice",
+      "url": "https://en.wikipedia.org/wiki/Passive_voice",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

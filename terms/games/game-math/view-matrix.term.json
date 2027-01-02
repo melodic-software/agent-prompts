@@ -1,0 +1,61 @@
+{
+  "term": "View matrix",
+  "aka": ["world-to-camera matrix"],
+  "meaning": "The table of numbers that shifts and turns the whole scene so that everything is measured from where the camera stands.",
+  "definition": "Transformation matrix that converts world space coordinates into camera-relative view space.",
+  "phrases": [
+    "numbers that turn the whole world around the camera",
+    "my scene moves the wrong way when I move the camera",
+    "convert a position in the scene to one relative to the camera",
+    "writing my own renderer and objects ignore where the camera looks",
+    "the lookat thing you build in opengl tutorials",
+    "when the camera goes left the shader shoves everything right",
+    "world to camera transform grid",
+    "film maker asking for the maths that treats the lens as the centre"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "glTF 2.0 Specification",
+      "url": "https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is the Graphics Transformation Pipeline? How It Works",
+      "url": "https://unity.com/glossary/graphics-transformation-pipeline",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Spatial shaders — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/shader_reference/spatial_shader.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Coordinate Systems",
+      "url": "https://learnopengl.com/Getting-started/Coordinate-Systems",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mouse Picking with Ray Casting",
+      "url": "https://antongerdelan.net/opengl/raycasting.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Writing Shader Code in Universal RP (v2) | Cyanilux Shader Tutorials",
+      "url": "https://www.cyanilux.com/tutorials/urp-shader-code/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

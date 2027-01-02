@@ -1,0 +1,31 @@
+{
+  "term": "Periodic snapshot fact table",
+  "aka": ["Periodic snapshot"],
+  "meaning": "At the end of every day or month, one row per account or product is saved with its current level, even when nothing happened.",
+  "definition": "Fact table with one row per entity per regular period, capturing state or totals.",
+  "phrases": [
+    "save the stock level of every product at each month end",
+    "see how account balances developed from month to month",
+    "history shows only movements, but I need the level per day",
+    "i only know what came in and went out, but not how much we had on june 30",
+    "monthly bank statement, one balance line per account, even if i paid nothing",
+    "every evening i write down how many of each item are on the shelf",
+    "month end balance every account",
+    "we count the cows every first of the month, even if none was born or sold"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Periodic Snapshot Fact Tables - Kimball Group",
+      "url": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/periodic-snapshot-fact-table/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fact table",
+      "url": "https://en.wikipedia.org/wiki/Fact_table",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

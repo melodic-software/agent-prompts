@@ -1,0 +1,31 @@
+{
+  "term": "Curriculum learning",
+  "aka": [],
+  "meaning": "Teaching an AI the way a school does: easy examples first, then harder ones, in a planned order instead of all mixed at random.",
+  "definition": "Training strategy that presents examples in a meaningful order, typically easy to hard.",
+  "phrases": [
+    "model learns nothing when I start with the hardest examples",
+    "show easy examples first and raise the difficulty step by step",
+    "robot learns to walk on flat ground before it gets stairs",
+    "long puzzles confuse my network from day one, what if it starts with short ones",
+    "duolingo starts me with hello and cat before grammar, do that when training a network",
+    "sorted the examples from simple to tricky and the loss goes down much faster",
+    "training examples ordered by difficulty",
+    "piano teacher gives scales before chopin, should a computer pupil get that too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Self-Improvement Can Self-Regress: The Rise-and-Collapse Failure Mode of LLM Self-Training",
+      "url": "https://arxiv.org/pdf/2606.21090",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Curriculum learning",
+      "url": "https://en.wikipedia.org/wiki/Curriculum_learning",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

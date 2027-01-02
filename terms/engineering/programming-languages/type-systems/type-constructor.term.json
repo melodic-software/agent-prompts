@@ -1,0 +1,38 @@
+{
+  "term": "Type constructor",
+  "aka": [],
+  "meaning": "Something like \"list of\" that is not yet a complete kind of data; it needs another kind, such as numbers, to become one.",
+  "definition": "Type-level operator that takes zero or more types and forms a new type.",
+  "phrases": [
+    "compiler says List needs an argument before I can use it",
+    "what do I call List without saying what is in it",
+    "the thing that turns number into list of numbers",
+    "i want one map function for lists, options and trees, so what are those bare names",
+    "haskell's Maybe on its own, without saying maybe what",
+    "i wrote Vec without angle brackets and rust said missing generics",
+    "generic type without its argument",
+    "box of is not a thing yet, box of apples is"
+  ],
+  "examples": [
+    {
+      "work": "Haskell",
+      "kind": "software",
+      "year": null,
+      "how": "Maybe takes one type and gives the type of optional values."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dafny Reference Manual",
+      "url": "https://dafny.org/latest/DafnyRef/DafnyRef",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Type constructor",
+      "url": "https://en.wikipedia.org/wiki/Type_constructor",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

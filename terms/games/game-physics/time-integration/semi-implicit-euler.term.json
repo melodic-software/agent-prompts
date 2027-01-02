@@ -1,0 +1,31 @@
+{
+  "term": "Semi-implicit Euler",
+  "aka": ["symplectic Euler", "semi-implicit Euler integration"],
+  "meaning": "Moving things forward in small time slices: first update the speed from the forces, then use that new speed for the position, so orbits and springs do not blow up.",
+  "definition": "First-order symplectic integrator that updates velocity first, then position using the new velocity.",
+  "phrases": [
+    "should I update speed before position in my game loop",
+    "my simulated spring gains energy and explodes, need a simple fix",
+    "planet in my orbit simulation slowly spirals outward",
+    "swapping two lines in my update made the spring stop exploding, why",
+    "box2d moves things this way, fresh speed first, then place",
+    "first i change how fast it goes, then i move it with the fresh value",
+    "velocity first then position update",
+    "bookkeeper: book the income, then count with the new balance, same trick for moving objects"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Semi-implicit Euler",
+      "url": "https://en.wikipedia.org/wiki/Semi-implicit_Euler",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Integration Basics (Gaffer On Games)",
+      "url": "https://gafferongames.com/post/integration_basics/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

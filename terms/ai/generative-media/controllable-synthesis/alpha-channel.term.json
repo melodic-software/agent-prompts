@@ -1,0 +1,44 @@
+{
+  "term": "Alpha channel",
+  "aka": ["Alpha"],
+  "meaning": "Besides its colors, a picture file carries an extra value for each pixel that says how see-through it is, so a cut-out logo has no box around it.",
+  "definition": "Image channel beside red, green and blue storing per-pixel opacity or coverage.",
+  "phrases": [
+    "my logo has a white box around it on a colored page",
+    "save a picture with a see-through background",
+    "gray and white squares behind a cut-out in an image editor",
+    "saved as jpg and the empty background turned white, what does that file type lack",
+    "twitch overlays where you can see the game through the empty middle",
+    "there is a fourth value after red, green and blue and i don't know what it does",
+    "rgba fourth value transparency",
+    "glazier asking, how does a picture store which parts are glass and which are solid"
+  ],
+  "examples": [
+    {
+      "work": "PNG",
+      "kind": "standard",
+      "year": 1996,
+      "how": "The image format can store transparency for every pixel."
+    },
+    {
+      "work": "Photoshop",
+      "kind": "software",
+      "year": null,
+      "how": "Saved selections appear as extra grayscale channels."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Alpha channels, masks, and mattes, Adobe After Effects",
+      "url": "https://helpx.adobe.com/after-effects/using/alpha-channels-masks-mattes.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Alpha compositing",
+      "url": "https://en.wikipedia.org/wiki/Alpha_compositing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

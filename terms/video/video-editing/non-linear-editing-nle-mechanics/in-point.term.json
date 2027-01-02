@@ -1,0 +1,43 @@
+{
+  "term": "In point",
+  "aka": ["mark in"],
+  "meaning": "The mark that says where the piece you want to use begins, so everything recorded before it is left out.",
+  "definition": "Marked first frame of a selected range in a clip or timeline.",
+  "phrases": [
+    "tell the program where the useful part of my clip begins",
+    "skip the shaky first seconds of a recording before using it",
+    "little bracket at the left of the selected piece of video",
+    "he clears his throat for ten seconds, i only want it once he speaks",
+    "premiere, i press the letter i when the good bit starts",
+    "i stop where she opens her mouth and set a little flag there",
+    "mark beginning of usable section",
+    "a bookmark so dad knows where to start reading aloud, but in a video"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Time-stretching and time-remapping",
+      "url": "https://helpx.adobe.com/after-effects/using/time-stretching-time-remapping.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mocha(R) 2026.5 User Guide | Boris FX",
+      "url": "https://borisfx.com/documentation/mocha/2026.5.0/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FFmpeg formats documentation",
+      "url": "https://ffmpeg.org/ffmpeg-formats.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sync Audio in Premiere Pro | Automatic and Without Plug-Ins | FilmDaft",
+      "url": "https://filmdaft.com/how-to-synchronize-clips-and-audio-in-premiere-pro-automatically-without-plug-ins/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Splash screen",
+  "aka": [],
+  "meaning": "A picture or company logo fills your whole display for a few seconds right after you start a program, before you can do anything.",
+  "definition": "Brief image, usually a logo or artwork, shown while an application or game launches.",
+  "phrases": [
+    "logo that shows for seconds when a program starts",
+    "what to show while my game is still starting up",
+    "picture Photoshop shows while it opens",
+    "users think my app is dead during its first seconds, show them something",
+    "the blue picture word shows before my document opens",
+    "i double-click, then just a picture with a name and i can't click anything",
+    "startup logo while program loads",
+    "the poster my tablet holds up before the game lets me in"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Unity - Manual: Splash Screen Player settings",
+      "url": "https://docs.unity3d.com/Manual/class-PlayerSettingsSplashScreen.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Splash screen",
+      "url": "https://en.wikipedia.org/wiki/Splash_screen",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

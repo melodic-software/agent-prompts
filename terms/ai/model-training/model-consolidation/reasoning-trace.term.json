@@ -1,0 +1,31 @@
+{
+  "term": "Reasoning trace",
+  "aka": ["Thinking trace", "chain-of-thought trace"],
+  "meaning": "The written-out intermediate thoughts of an AI before its final answer, often in a gray, fold-out section above the reply.",
+  "definition": "Intermediate reasoning text a model generates before or alongside its final answer.",
+  "phrases": [
+    "the gray text where the chatbot talks to itself before it replies",
+    "see how the AI arrived at its answer",
+    "fold-out section named thoughts above the answer",
+    "check where the ai took a wrong turn, not just read the result",
+    "the thought for 12 seconds line in chatgpt that i can open",
+    "there is text between think tags before the real reply",
+    "ai thinking text before reply",
+    "can i read what the robot mumbles in its head"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "s1: Simple test-time scaling",
+      "url": "https://arxiv.org/abs/2501.19393",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LLM Powered Autonomous Agents (Lilian Weng)",
+      "url": "https://lilianweng.github.io/posts/2023-06-23-agent/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

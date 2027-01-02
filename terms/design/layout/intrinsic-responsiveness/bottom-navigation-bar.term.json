@@ -1,0 +1,31 @@
+{
+  "term": "Bottom navigation bar",
+  "aka": ["Tab bar", "bottom navigation"],
+  "meaning": "A row of three to five icons fixed along the lower edge of a phone screen that switches between the main parts of the app.",
+  "definition": "Bottom-edge bar switching among an app's three to five top-level destinations on mobile.",
+  "phrases": [
+    "row of icons at the lower edge of the phone for home, search, profile",
+    "put the main sections of my phone app within reach of the thumb",
+    "Instagram has a strip of icons below for home, search and profile",
+    "people with big phones can't reach the menu on top, move the main pages down",
+    "tiktok's strip with home, inbox and profile down by my thumb",
+    "five little pictures at the foot of the app, the one i'm on is colored",
+    "main pages switcher phone bottom",
+    "grandma asks which of the little pictures down there brings her back to the start"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Bottom Navigation, Material UI",
+      "url": "https://mui.com/material-ui/react-bottom-navigation/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Browser and GUI Chrome",
+      "url": "https://www.nngroup.com/articles/browser-and-gui-chrome/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

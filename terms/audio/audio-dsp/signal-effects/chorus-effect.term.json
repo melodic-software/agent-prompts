@@ -1,0 +1,38 @@
+{
+  "term": "Chorus effect",
+  "aka": ["chorus"],
+  "meaning": "Makes one guitar, synthesizer or voice sound like several playing together, slightly out of tune with one another, wide and gently shimmering.",
+  "definition": "Modulation effect mixing a signal with modulated delayed copies to suggest several players in unison.",
+  "phrases": [
+    "make one guitar sound like several playing at once",
+    "that watery shimmering clean guitar sound of the eighties",
+    "thicken a thin synth pad so it sounds wide",
+    "my single vocal take feels lonely, want it to sound like a small group sang along",
+    "the watery guitar riff at the start of nirvana's come as you are",
+    "i step on the pedal and my guitar sounds doubled and sweetly wobbly",
+    "doubled dreamy wobbly guitar pedal",
+    "like one person copied five times and every copy sings a tiny bit wrong"
+  ],
+  "examples": [
+    {
+      "work": "Boss CE-2",
+      "kind": "device",
+      "year": null,
+      "how": "Classic guitar pedal dedicated to this effect."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Live Audio Effect Reference (Ableton Reference Manual)",
+      "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Chorus (audio effect)",
+      "url": "https://en.wikipedia.org/wiki/Chorus_(audio_effect)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

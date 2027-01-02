@@ -1,0 +1,31 @@
+{
+  "term": "In-page navigation",
+  "aka": ["on-page navigation"],
+  "meaning": "A short list beside or above a long page that names its parts, and a click takes you straight to that part of the same page.",
+  "definition": "List of anchor links to the sections of the current page.",
+  "phrases": [
+    "\"on this page\" list beside a long article",
+    "help readers jump to the right part of a very long page",
+    "the contents box of a Wikipedia article that jumps to a chapter",
+    "our policy text is twenty screens long and people scroll forever to find one part",
+    "microsoft's help pages have \"in this article\" at the side",
+    "the list at the side lights up the part i'm reading right now",
+    "chapter list beside long article",
+    "like the floor plan at the mall entrance, for one very long page"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "In-page navigation, U.S. Web Design System",
+      "url": "https://designsystem.digital.gov/components/in-page-navigation/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "In-Page Links for Content Navigation, Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/in-page-links-content-navigation/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "term": "Consumer group rebalancing",
+  "aka": ["consumer rebalance", "rebalancing"],
+  "meaning": "When a copy of a program joins, leaves or crashes, the shares of the incoming stream are dealt out again among the copies, often with a short pause.",
+  "definition": "Reassignment of partitions among consumer group members when membership or partitions change.",
+  "phrases": [
+    "processing pauses for seconds every time I start another copy",
+    "one reader crashed, and the others should take over its share",
+    "all stream readers stop briefly during each new software rollout",
+    "a slow reader gets thrown out and then all the shares are dealt anew",
+    "kafka log says partitions revoked and then assigned again, over and over",
+    "i close one of my two readers and after a pause the other gets all records",
+    "redistribute partitions when reader joins",
+    "a card player leaves the table, so the cards are collected and dealt again",
+    "rebalance",
+    "consumer rebalancing"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Kafka Consumer Design (Confluent)",
+      "url": "https://docs.confluent.io/kafka/design/consumer-design.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "KIP-429: Kafka Consumer Incremental Rebalance Protocol",
+      "url": "https://cwiki.apache.org/confluence/display/KAFKA/KIP-429%3A+Kafka+Consumer+Incremental+Rebalance+Protocol",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Features and terminology in Azure Event Hubs",
+      "url": "https://learn.microsoft.com/en-us/azure/event-hubs/event-hubs-features",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

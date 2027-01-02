@@ -1,0 +1,31 @@
+{
+  "term": "Accumulating snapshot fact table",
+  "aka": ["Accumulating snapshot"],
+  "meaning": "One row per order that gets updated as the order moves along, with a separate date column for each stage, so I can see how long every stage took.",
+  "definition": "Fact table with one row per process instance, updated as it passes each milestone.",
+  "phrases": [
+    "table where each order row gets new dates filled in as it progresses",
+    "measure how many days pass between ordering, shipping and delivery",
+    "loan applications with one row each and a date for every stage",
+    "we can't see where orders get stuck between payment, packing and the van",
+    "domino's pizza tracker has a time for every step, give me one line per order",
+    "the row is there from the start and the empty date boxes fill up",
+    "order progress, one line, many dates",
+    "patient sheet with arrived, examined, operated, sent home, all on one line"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Accumulating Snapshot Fact Tables – Kimball Group",
+      "url": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/accumulating-snapshot-fact-table/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fact table",
+      "url": "https://en.wikipedia.org/wiki/Fact_table",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

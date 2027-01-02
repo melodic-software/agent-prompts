@@ -1,0 +1,31 @@
+{
+  "term": "Paint",
+  "aka": ["Repaint", "Painting"],
+  "meaning": "The step in which the browser fills in the actual colors, text, borders and shadows of a page, after it has worked out where everything goes.",
+  "definition": "Rendering step recording draw commands and filling pixels for text, colors, images, borders and shadows.",
+  "phrases": [
+    "big blurred shadows make my page slow while scrolling",
+    "find which areas of my page the browser keeps redrawing",
+    "green flashing rectangles in browser developer tools, what do they mean",
+    "soft shadow on my button costs ten milliseconds each time, though nothing moves",
+    "chrome's timeline has green bars that get long when i use big gradients",
+    "i only change the background color and the browser still has to work",
+    "browser fills pixels with color",
+    "the outlines are there, who colors them in when the coloring book is a website"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Simplify paint complexity and reduce paint areas",
+      "url": "https://web.dev/articles/simplify-paint-complexity-and-reduce-paint-areas",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS Inline Layout Module Level 3",
+      "url": "https://www.w3.org/TR/css-inline-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

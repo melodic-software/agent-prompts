@@ -1,0 +1,44 @@
+{
+  "term": "Camera shake",
+  "aka": ["shake"],
+  "meaning": "The whole picture trembles or jolts because the camera itself is being knocked, as in an explosion, an earthquake or unsteady hands.",
+  "definition": "Rapid, irregular camera movement that jolts the frame, whether accidental or deliberate.",
+  "phrases": [
+    "whole picture trembles when the bomb goes off",
+    "make an explosion feel stronger by jolting the view",
+    "why are my zoomed-in videos so wobbly",
+    "my monster's steps look weightless, the view should jump at each one",
+    "the enterprise gets hit in old star trek and everything on the screen jerks around",
+    "when the giant stamps, my whole game screen bounces",
+    "screen rumbles when something explodes",
+    "somebody bumped the table while i was filming and it looked like an earthquake"
+  ],
+  "examples": [
+    {
+      "work": "Saving Private Ryan",
+      "kind": "film",
+      "year": 1998,
+      "how": "The view trembles with explosions during the beach landing."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tracking and stabilizing motion, Adobe After Effects",
+      "url": "https://helpx.adobe.com/after-effects/using/tracking-stabilizing-motion-cs5.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Designing Game Feel. A Survey",
+      "url": "https://arxiv.org/pdf/2011.09201",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Camera shake",
+      "url": "https://en.wikipedia.org/wiki/Camera_shake",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Inverse probability weighting",
+  "aka": ["IPW", "Inverse propensity weighting"],
+  "meaning": "People who got a treatment differ from those who did not, so I want to count unlikely cases more heavily until both groups look comparable.",
+  "definition": "Causal or sampling correction weighting each case by the inverse of its treatment or selection probability.",
+  "phrases": [
+    "compare treated and untreated patients when the sicker ones got the drug",
+    "count underrepresented people more to correct an unfair comparison",
+    "some people were far more likely to get the offer, how do I adjust",
+    "healthy people joined the gym program more often, how do i still compare fairly",
+    "opinion polls where one hard-to-reach young voter speaks for five others",
+    "she had a one in five chance of getting the drug, so she counts five times",
+    "reweight unlikely treated people",
+    "few shy kids got the new book, so their marks must speak for all shy kids"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of Common Terms and API Elements — scikit-learn 1.10.0 documentation",
+      "url": "https://scikit-learn.org/stable/glossary.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Inverse probability weighting",
+      "url": "https://en.wikipedia.org/wiki/Inverse_probability_weighting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

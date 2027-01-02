@@ -1,0 +1,31 @@
+{
+  "term": "Taint source",
+  "aka": ["Source"],
+  "meaning": "The place in the code where data that an attacker could control first comes in, such as a form field or web address.",
+  "definition": "Program point where untrusted data enters, such as a request parameter or uploaded file.",
+  "phrases": [
+    "where does untrusted data first enter my program",
+    "want to tell the scanner that our message queue delivers untrusted data",
+    "first step of the path in a scanner's injection report",
+    "scanner finds nothing because it doesn't know our uploaded csv files come from strangers",
+    "request.args in flask, the scanner begins its trail there",
+    "first box in the warning is where i read the url parameter",
+    "entry points of attacker controlled data",
+    "doctor asks where the infection got into the body, same for bad input in a program"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Pysa: Overview, Pyre",
+      "url": "https://pyre-check.org/docs/pysa-basics/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Static analysis and rule-writing glossary - Semgrep",
+      "url": "https://docs.semgrep.dev/writing-rules/glossary",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

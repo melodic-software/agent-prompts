@@ -1,0 +1,31 @@
+{
+  "term": "Heisenbug",
+  "aka": [],
+  "meaning": "A fault that vanishes or changes as soon as you try to look at it, for example when you add a message or run it step by step.",
+  "definition": "Bug that disappears or changes behavior when one attempts to study it, punning on Werner Heisenberg.",
+  "phrases": [
+    "error disappears as soon as I add a print line",
+    "fails normally but never when I step through it slowly",
+    "crash only in the released game, never with the developer tools attached",
+    "whenever i try to watch the fault, the program behaves perfectly",
+    "like the weeping angels in doctor who, my error only moves when i'm not looking",
+    "i open the developer tools and suddenly everything works",
+    "fault vanishes when observed",
+    "toothache that's gone the second i sit in the dentist's chair, only in my code"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Reading 21: Concurrency",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/21-concurrency/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Heisenbug",
+      "url": "https://en.wikipedia.org/wiki/Heisenbug",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

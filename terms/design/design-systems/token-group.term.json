@@ -1,0 +1,31 @@
+{
+  "term": "Token group",
+  "aka": ["group"],
+  "meaning": "A folder-like bundle of saved style values that belong together, such as all the shades of blue.",
+  "definition": "Named, nestable set of related design tokens in a token file, able to share a token type.",
+  "phrases": [
+    "nest all my color variables under one heading",
+    "folder for related style values in the json file",
+    "all blue shades bundled under one name",
+    "set the kind once for many saved design values",
+    "how to organize design variables hierarchically",
+    "dot path like color brand primary, what is the middle part",
+    "category level in a design variables file",
+    "collection of spacing values kept together"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Design Tokens Glossary | Design Tokens Community Group",
+      "url": "https://www.designtokens.org/glossary/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Token Sets - Tokens Studio",
+      "url": "https://docs.tokens.studio/manage-tokens/token-sets",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

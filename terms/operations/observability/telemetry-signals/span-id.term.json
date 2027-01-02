@@ -1,0 +1,37 @@
+{
+  "term": "Span ID",
+  "aka": ["span identifier"],
+  "meaning": "The unique number of one single step within a recorded request, which lets the steps be put together into a tree of who called whom.",
+  "definition": "Identifier of one span within a trace, referenced by child spans as their parent.",
+  "phrases": [
+    "how does the tool know which step called which",
+    "number that identifies one operation inside a request",
+    "log line has two long hex codes, what is the shorter one",
+    "i have to rebuild the tree of calls myself, what tells the single pieces apart",
+    "zipkin shows id and parentId with sixteen hex characters on every entry",
+    "sixteen letters and digits that change at every hop while the long one stays",
+    "unique code per step, parent reference",
+    "each page of a travel diary has its own number and says which page came before"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Traces | OpenTelemetry",
+      "url": "https://opentelemetry.io/docs/concepts/signals/traces/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Link traces to profiles with span profiles | Grafana Pyroscope",
+      "url": "https://grafana.com/docs/pyroscope/latest/configure-client/trace-span-profiles/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Trace Context | W3C",
+      "url": "https://www.w3.org/TR/trace-context/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

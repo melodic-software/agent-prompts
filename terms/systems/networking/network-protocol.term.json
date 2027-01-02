@@ -1,0 +1,43 @@
+{
+  "term": "Network protocol",
+  "aka": ["communication protocol"],
+  "meaning": "The shared rules that say what messages look like and who says what when, so two machines understand each other.",
+  "definition": "Set of rules governing the format, order and handling of messages between communicating devices.",
+  "phrases": [
+    "what rules let different computers understand each other",
+    "I need to design how my game client talks to server",
+    "TCP, UDP and FTP are all what",
+    "define message format between two devices",
+    "packets arrive but the other side cannot read them",
+    "agreed language between machines",
+    "spec for messages sent over a serial or network link",
+    "internet talking rules"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Trace Context | W3C",
+      "url": "https://www.w3.org/TR/trace-context/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "2025 Fall G8 SD2 Design Doc",
+      "url": "https://creol.ucf.edu/wp-content/uploads/sites/2/2025/12/2025_Fall_G8_SD2_Design_Doc.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Communication protocol",
+      "url": "https://en.wikipedia.org/wiki/Communication_protocol",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "protocol layer from FOLDOC",
+      "url": "https://foldoc.org/layer",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

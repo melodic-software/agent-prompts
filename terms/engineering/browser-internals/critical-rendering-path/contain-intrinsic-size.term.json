@@ -1,0 +1,31 @@
+{
+  "term": "contain-intrinsic-size",
+  "aka": [],
+  "meaning": "The scroll bar jumps while I scroll, because page parts not drawn yet count as having no height. I want to give them an estimated size.",
+  "definition": "CSS property giving a size-contained element a placeholder size for layout.",
+  "phrases": [
+    "scroll bar keeps jumping while I scroll down a long page",
+    "give sections that are not drawn yet a placeholder height",
+    "page length changes as new parts come into view",
+    "since the browser skips the lower parts, my scroll bar handle keeps changing size",
+    "facebook's grey boxes hold the space until a post arrives, how in css",
+    "i drag the bar to the middle and land elsewhere because the page grew",
+    "guess height for skipped sections",
+    "i roughly guess the space a later text will need, like keeping a parking spot"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Box Sizing Module Level 4",
+      "url": "https://drafts.csswg.org/css-sizing-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "contain-intrinsic-size - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/contain-intrinsic-size",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

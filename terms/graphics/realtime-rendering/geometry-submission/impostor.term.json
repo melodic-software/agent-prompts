@@ -1,0 +1,43 @@
+{
+  "term": "Impostor",
+  "aka": ["Billboard impostor", "imposter"],
+  "meaning": "Distant trees are really flat pictures of the full model, taken from several sides, with the fitting picture chosen as I walk around.",
+  "definition": "Billboard showing a pre-rendered or cached image of a distant 3D object from the view direction.",
+  "phrases": [
+    "distant trees are flat pictures that change when I circle them",
+    "replace far models by pictures taken from many angles",
+    "forest on the far hills of a game turns into cardboard",
+    "ten million trees, far ones as pictures but still right from every angle",
+    "fortnite trees seen from the sky turn out to be flat pictures",
+    "far trees flick to another picture when i walk a bit sideways",
+    "prerendered views atlas distant object",
+    "like a cardboard cutout that swaps its photo depending on where i stand"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What Is an Impostor? Billboards for Distant Objects",
+      "url": "https://unity.com/glossary/impostor-billboard",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Optimizing 3D performance — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/performance/optimizing_3d_performance.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Joost van Dongen: Interior Mapping (paper)",
+      "url": "https://www.proun-game.com/Oogst3D/CODING/InteriorMapping/InteriorMapping.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Render Hell 2.0 | Simonschreibt.",
+      "url": "https://simonschreibt.de/gat/renderhell/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Digital surface model",
+  "aka": ["DSM"],
+  "meaning": "Measured heights of the top of everything seen from above, so treetops and roofs count as part of the land's shape.",
+  "definition": "Digital elevation model of the uppermost surface, including buildings, vegetation and other objects.",
+  "phrases": [
+    "height data of a city that includes roofs and trees",
+    "my real world landscape has strange bumps where forests and houses stand",
+    "which height data shows whether a building blocks the view or sun",
+    "planning solar panels, i need the heights of all the roofs in the street",
+    "like google earth in 3d, where trees are melted lumps on the land",
+    "the forest looks like a raised plateau in my height file",
+    "laser scan heights including trees roofs",
+    "throw a blanket over the town and measure the blanket"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Digital surface model",
+      "url": "https://en.wikipedia.org/wiki/Digital_surface_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Digital Surface Model Definition | GIS Dictionary",
+      "url": "https://support.esri.com/en-us/gis-dictionary/digital-surface-model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

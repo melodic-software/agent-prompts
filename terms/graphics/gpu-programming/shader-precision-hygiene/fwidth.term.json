@@ -1,0 +1,37 @@
+{
+  "term": "Fwidth",
+  "aka": [],
+  "meaning": "A ready-made one-word command that tells how much a value changes from one pixel to the next, used to keep drawn lines equally crisp at any zoom.",
+  "definition": "Shader function summing a value's absolute screen-space derivatives in x and y.",
+  "phrases": [
+    "keep the edge of a computed circle one pixel soft at any zoom",
+    "built-in command for how much a value changes between neighboring pixels",
+    "my drawn grid lines get jagged far away and blurry up close",
+    "the edge of my drawn ring should be equally soft whether it is big or small",
+    "the word people put inside smoothstep on shadertoy so that circles get clean edges",
+    "i type one short word with f in front and the jagged line turns smooth",
+    "shader word change to next pixel",
+    "fwith or fwitdh or something, the one that makes lines nice when zooming"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "OpenGL reference: fwidth",
+      "url": "https://registry.khronos.org/OpenGL-Refpages/gl4/html/fwidth.xhtml",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WebGPU Shading Language",
+      "url": "https://www.w3.org/TR/WGSL/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Analytical Anti-Aliasing",
+      "url": "https://blog.frost.kiwi/analytical-anti-aliasing/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

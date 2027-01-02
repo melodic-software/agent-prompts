@@ -1,0 +1,49 @@
+{
+  "term": "Limiter",
+  "aka": ["audio limiter", "peak limiter"],
+  "meaning": "An automatic guard that holds sound under a maximum level, turning down sudden loud moments so they never go over.",
+  "definition": "Dynamics processor with a very high ratio that keeps signal level from exceeding a set ceiling.",
+  "phrases": [
+    "stop my audio from ever going over a maximum",
+    "prevent distortion when many explosions play at once",
+    "put a ceiling on the volume of my stream",
+    "tool that catches sudden shouts before they crackle",
+    "make the final track louder without harsh crackling",
+    "hard stop for loud peaks in a podcast",
+    "my game mix clips when everything happens together",
+    "last plugin on the master that caps the level"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Audio dynamics 101: compressors, limiters, expanders, and gates",
+      "url": "https://izotope.com/community/blog/audio-dynamics-101-compressors-limiters-expanders-and-gates",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Apply audio effects in Premiere | Premiere",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-audio-effects/apply-audio-effects/audio-effects-library.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Live Audio Effect Reference (Ableton Reference Manual)",
+      "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is a Limiter in Audio? When & How to use in Mastering",
+      "url": "https://www.masteringbox.com/learn/audio-limiter",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Limiter | Teach Me Audio",
+      "url": "https://www.teachmeaudio.com/mixing/equipment/dynamic-processors/limiter",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

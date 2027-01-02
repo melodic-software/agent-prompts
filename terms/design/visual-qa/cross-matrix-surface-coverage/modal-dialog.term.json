@@ -1,0 +1,31 @@
+{
+  "term": "Modal dialog",
+  "aka": ["modal"],
+  "meaning": "A box opens on top of the page, and nothing behind it reacts until you answer or close it.",
+  "definition": "Dialog that renders content outside it inert until closed.",
+  "phrases": [
+    "a window pops up and I cannot click anything behind it",
+    "force people to answer a question before they can go on",
+    "the save changes box that blocks my document when I close it",
+    "they must accept the new terms before they can touch anything else in the app",
+    "windows goes ding when i click the program, because a small window wants an answer first",
+    "i can't scroll or click, first i have to press ok or the x",
+    "popup that blocks the page",
+    "like a bouncer at the door, no way past until i've answered him"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Dialog (Modal) Pattern, W3C ARIA Authoring Practices Guide",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Modal & Nonmodal Dialogs (Nielsen Norman Group)",
+      "url": "https://www.nngroup.com/articles/modal-nonmodal-dialog/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

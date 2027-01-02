@@ -1,0 +1,37 @@
+{
+  "term": "Laplacian",
+  "aka": ["Laplace operator"],
+  "meaning": "A number for each spot that tells how much its value differs from the average of its surroundings, as with a hot point among cooler neighbors.",
+  "definition": "Differential operator, the divergence of the gradient, measuring how a value differs from its surroundings.",
+  "phrases": [
+    "compare each grid cell with the average of its neighbors",
+    "make heat or ink spread evenly across a tile map",
+    "math behind edge finding filters that react to sudden brightness changes",
+    "my lava should cool where it is hotter than what lies around it",
+    "those leopard spot simulations where each cell compares itself with its surroundings",
+    "i add up the four tiles around and take away four times the middle",
+    "how different from the neighborhood average",
+    "is my house dearer than the ones around it, one number per house please"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Improving the Realism of Real-Time Simulation of Fluids in Computer Games",
+      "url": "https://projekter.aau.dk/projekter/files/76946426/Thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Laplace operator",
+      "url": "https://en.wikipedia.org/wiki/Laplace_operator",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems, Chapter 38: Fast Fluid Dynamics Simulation on the GPU",
+      "url": "https://developer.nvidia.com/gpugems/gpugems/part-vi-beyond-triangles/chapter-38-fast-fluid-dynamics-simulation-gpu",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Vertical blanking interval",
+  "aka": ["VBI", "vblank"],
+  "meaning": "The tiny pause after a screen finishes drawing one picture and before it starts the next at the top.",
+  "definition": "Interval between displayed frames in which no visible lines are sent to the display.",
+  "phrases": [
+    "short pause before the screen starts drawing the next picture",
+    "when could old consoles safely change graphics memory",
+    "swap the picture without a visible tear",
+    "my sprites tear in half because i update them while the screen draws",
+    "the nmi moment on the nes when you are allowed to write graphics",
+    "the beam jumps back from bottom to top and nothing shows for a blink",
+    "gap between screen refreshes safe update",
+    "the telly takes a tiny breath before painting the next picture"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Optimizing VR Graphics with Late Latching, Meta",
+      "url": "https://developers.meta.com/horizon/blog/optimizing-vr-graphics-with-late-latching/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary • Unity 6.7 User Manual • 6000.7 • Unity Editor",
+      "url": "https://docs.unity.com/en-us/engine/6000.7/manual/glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "NESdev Wiki: PPU palettes",
+      "url": "https://www.nesdev.org/wiki/PPU_palettes",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Pushbox",
+  "aka": ["collision box"],
+  "meaning": "The invisible shape that makes fighters solid, so they bump and shove each other instead of walking through one another.",
+  "definition": "Collision box for a fighter's body that keeps characters from overlapping.",
+  "phrases": [
+    "my two fighters walk straight through each other",
+    "keep characters from standing inside one another",
+    "why can I not walk past someone in Street Fighter",
+    "the players in my game overlap and end up inside each other",
+    "mortal kombat fighters bump chests instead of passing through each other",
+    "i walk forward and my guy shoves the other one along the floor",
+    "body shape that stops fighters overlapping",
+    "like bumper cars, two of them cannot be in the same spot"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Combat System Design for Action Games: Key Concepts and Styles",
+      "url": "https://dl.digra.org/index.php/dl/article/download/2805/2789/2848",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "glossary.infil.net",
+      "url": "https://glossary.infil.net/json/glossary.json",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hitbox vs. Hurtbox in Games: Meaning, Difference",
+      "url": "https://gamedesignskills.com/?p=33184",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

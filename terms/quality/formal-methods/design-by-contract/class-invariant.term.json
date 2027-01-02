@@ -1,0 +1,44 @@
+{
+  "term": "Class invariant",
+  "aka": ["object invariant"],
+  "meaning": "A rule about one kind of thing in my program that must be true whenever nobody is in the middle of changing it, such as a balance never below zero.",
+  "definition": "Invariant on an object's state, established at construction and preserved across every public operation.",
+  "phrases": [
+    "account balance must never be negative before or after any method call",
+    "stop my objects from ending up in a half-broken state",
+    "rule that the constructor sets up and every public method must keep",
+    "sometimes my date object has month thirteen and i never know which method did it",
+    "eiffel has a section at the bottom of each class for things that always hold",
+    "i wrote a private check and call it at the end of every public function",
+    "object always valid between method calls",
+    "every shaker in my bar is clean whenever nobody is using it, same wish for objects"
+  ],
+  "examples": [
+    {
+      "work": "Eiffel",
+      "kind": "software",
+      "year": null,
+      "how": "Programming language with a built-in clause for it in every class."
+    }
+  ],
+  "sources": [
+    {
+      "title": "C++ Core Guidelines",
+      "url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design by Contract and Assertions",
+      "url": "https://www.eiffel.org/doc/solutions/Design_by_Contract_and_Assertions",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Class invariant",
+      "url": "https://en.wikipedia.org/wiki/Class_invariant",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

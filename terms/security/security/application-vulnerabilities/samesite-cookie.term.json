@@ -1,0 +1,44 @@
+{
+  "term": "SameSite cookie",
+  "aka": ["SameSite", "SameSite attribute"],
+  "meaning": "A small login note that a website stores in your browser carries a setting that says whether it may travel along when another website sends the request.",
+  "definition": "Cookie attribute controlling whether browsers send the cookie with cross-site requests.",
+  "phrases": [
+    "users are logged out when they return from the payment page",
+    "stop other websites from using my visitors' login behind their backs",
+    "login inside an embedded frame stopped working in the browser",
+    "how do i keep my login note from travelling with requests that other pages start",
+    "chrome 80 in 2020 changed something and our embedded widget lost its login",
+    "coming from a link in an email i seem logged out, after reloading i am in",
+    "lax strict none login setting",
+    "a wristband that only counts if you come in through our own door, not the neighbour's"
+  ],
+  "examples": [
+    {
+      "work": "Google Chrome",
+      "kind": "software",
+      "year": null,
+      "how": "Treats cookies without the attribute as Lax by default."
+    }
+  ],
+  "sources": [
+    {
+      "title": "SameSite cookies explained (web.dev)",
+      "url": "https://web.dev/articles/samesite-cookies-explained",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Set-Cookie header (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTTP cookie",
+      "url": "https://en.wikipedia.org/wiki/HTTP_cookie",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

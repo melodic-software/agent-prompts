@@ -1,0 +1,50 @@
+{
+  "term": "Thesaurus",
+  "aka": [],
+  "meaning": "A managed word list for labeling and searching a collection: each entry has a preferred word, its equivalents, and links to wider, narrower and related ones.",
+  "definition": "Controlled vocabulary with preferred terms and equivalence, hierarchical and associative relationships.",
+  "phrases": [
+    "which word should catalogers use, and what are its wider and narrower ones",
+    "connect every subject word to its equivalents and neighbors for better searching",
+    "medical article database that turns my word into its official heading",
+    "one colleague files it under cars, another under automobiles, we need one agreed word and pointers",
+    "the getty list of art words, where each entry shows broader and narrower ones",
+    "i looked up a word and it said use the other one instead",
+    "approved keywords with see also links",
+    "the book for finding a nicer word, but for librarians and with rules"
+  ],
+  "examples": [
+    {
+      "work": "ISO 25964-1",
+      "kind": "standard",
+      "year": 2011,
+      "how": "Gives rules for building such vocabularies for information retrieval."
+    },
+    {
+      "work": "Art & Architecture Thesaurus",
+      "kind": "website",
+      "year": null,
+      "how": "Getty publishes terms for art with broader, narrower and related concepts."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Thesaurus (information retrieval)",
+      "url": "https://en.wikipedia.org/wiki/Thesaurus_(information_retrieval)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Taxonomy 101: Definition, Best Practices, and How It Complements Other IA Work",
+      "url": "https://www.nngroup.com/articles/taxonomy-101/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

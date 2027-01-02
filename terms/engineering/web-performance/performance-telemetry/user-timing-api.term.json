@@ -1,0 +1,31 @@
+{
+  "term": "User Timing API",
+  "aka": ["User Timing"],
+  "meaning": "A browser feature with which developers place their own named stopwatch points in code and measure between two of them, such as from search click to shown results.",
+  "definition": "Browser API for recording named timestamps in code and measuring durations between them.",
+  "phrases": [
+    "put my own stopwatch points in page code",
+    "measure the time between two moments that I choose",
+    "how long do search results take to show in my app",
+    "how long does my checkout step take in customers' browsers, between two lines of my code",
+    "colored bars with my own labels in chrome's performance recording",
+    "i write mark start, mark end and get the milliseconds in between",
+    "custom named stopwatch in javascript",
+    "press the lap button on a stopwatch, but inside my code"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "User Timing - W3C",
+      "url": "https://www.w3.org/TR/user-timing/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "User timing - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Performance_API/User_timing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

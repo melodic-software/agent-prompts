@@ -1,0 +1,31 @@
+{
+  "term": "Dynamic branching",
+  "aka": ["dynamic branch"],
+  "meaning": "An if-decision in a graphics program that is made while it runs, from values that can differ per pixel, so neighboring pixels may take different paths.",
+  "definition": "Shader control flow decided at run time, where differing threads may force both paths to execute.",
+  "phrases": [
+    "does an if in my shader really skip the expensive part",
+    "choose between two effects per pixel while the program runs",
+    "too many compiled versions of one shader, can it decide while running",
+    "only some pixels need the costly shadow code, let the others skip it on the fly",
+    "unity keyword option that makes no extra shader versions and checks while drawing instead",
+    "i put an if in my pixel code and it tests a value that is different everywhere",
+    "if inside shader decided at runtime",
+    "a fork in the road where each dot chooses left or right when it gets there"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Shader variants (Unity Manual)",
+      "url": "https://docs.unity3d.com/Manual/shader-variants.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems 2, Chapter 17: Efficient Soft-Edged Shadows Using Pixel Shader Branching",
+      "url": "https://developer.nvidia.com/gpugems/gpugems2/part-ii-shading-lighting-and-shadows/chapter-17-efficient-soft-edged-shadows-using",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

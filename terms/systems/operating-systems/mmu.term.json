@@ -1,0 +1,49 @@
+{
+  "term": "MMU",
+  "aka": ["memory management unit"],
+  "meaning": "The chip circuitry that converts the addresses a program uses into real memory locations and blocks forbidden access.",
+  "definition": "Processor hardware that translates virtual addresses to physical addresses and enforces memory permissions.",
+  "phrases": [
+    "what hardware turns pretend addresses into real ones",
+    "why does a wild pointer cause a segfault",
+    "microcontroller cannot run normal Linux, what is it missing",
+    "chip part that protects one program memory from another",
+    "looks up page tables on every access",
+    "old computers crashed entirely when one program misbehaved",
+    "operating system course hardware for address translation",
+    "memory manager chip"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Page Tables - The Linux Kernel documentation",
+      "url": "https://docs.kernel.org/mm/page_tables.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memory Management Unit from FOLDOC",
+      "url": "https://foldoc.org/mmu",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "CPU cache",
+      "url": "https://en.wikipedia.org/wiki/CPU_cache",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memory Management Reference: glossary",
+      "url": "https://www.memorymanagement.org/glossary/m.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Virtual Memory? | IBM",
+      "url": "https://www.ibm.com/think/topics/virtual-memory",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

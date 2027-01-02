@@ -1,0 +1,31 @@
+{
+  "term": "Suspend save",
+  "aka": ["save and quit"],
+  "meaning": "You can stop in the middle and continue later exactly there, but only once: the stored point disappears as soon as you go on.",
+  "definition": "Save made on quitting, deleted upon resuming, to prevent save scumming.",
+  "phrases": [
+    "stop in the middle of a run and continue tomorrow",
+    "let players take a break without letting them undo mistakes",
+    "my stored game was gone after I loaded it",
+    "my bus arrives in the middle of a dungeon and i have to switch off",
+    "pokémon mystery dungeon let me stop inside the dungeon but pick it up only once",
+    "i pressed pause and leave, went on next day, and then that file was gone",
+    "pause mid run, continue once",
+    "a bookmark that falls out as soon as you open the book, but for games"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "How do I implement a \"suspend save\" feature?",
+      "url": "https://rpg.hamsterrepublic.com/ohrrpgce/How_do_I_implement_a_%22suspend_save%22_feature%3F",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Saved game",
+      "url": "https://en.wikipedia.org/wiki/Saved_game",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

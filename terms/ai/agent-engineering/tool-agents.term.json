@@ -1,0 +1,31 @@
+{
+  "term": "Tool (agents)",
+  "aka": ["function", "agent tool"],
+  "meaning": "A specific ability you give an AI, such as searching the web or sending mail, that it can choose to use.",
+  "definition": "Function or service, described by name and inputs, that a model invokes through a tool call.",
+  "phrases": [
+    "give the AI the ability to search the web",
+    "let the model run my own code",
+    "an action the assistant can choose to perform",
+    "how does the chatbot check live weather",
+    "add a calculator the bot can use",
+    "things an agent is able to do beyond talking",
+    "plug my own command into the language model",
+    "the buttons the robot is allowed to press"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Tools (Model Context Protocol specification)",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/server/tools",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AI Agents Are Here. So Are the Threats.",
+      "url": "https://unit42.paloaltonetworks.com/agentic-ai-threats/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

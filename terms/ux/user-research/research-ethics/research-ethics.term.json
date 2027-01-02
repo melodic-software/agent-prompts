@@ -1,0 +1,50 @@
+{
+  "term": "Research ethics",
+  "aka": ["human subjects research ethics"],
+  "meaning": "The rules for treating people fairly and safely when you study them: tell them what happens, let them choose freely, protect their data and do no harm.",
+  "definition": "Principles protecting research participants, including respect, harm avoidance, privacy and fair selection.",
+  "phrases": [
+    "what am I allowed to do with people who take part in my study",
+    "make sure nobody is harmed or tricked when we test with them",
+    "old experiments where people were lied to, which rules forbid that now",
+    "can i secretly record people for my study or will i get into trouble",
+    "the stanford prison experiment went way too far, what would stop it today",
+    "i have to hand in a form promising that i treat my volunteers well",
+    "fair safe treatment of test participants",
+    "doctors swear to do no harm, do people who run experiments have something similar"
+  ],
+  "examples": [
+    {
+      "work": "Miss Evers' Boys",
+      "kind": "film",
+      "year": 1997,
+      "how": "Tells of the Tuskegee study, in which Black men were denied treatment."
+    },
+    {
+      "work": "Belmont Report",
+      "kind": "standard",
+      "year": 1979,
+      "how": "Names three principles: respect for persons, beneficence and justice."
+    },
+    {
+      "work": "Declaration of Helsinki",
+      "kind": "standard",
+      "year": 1964,
+      "how": "Sets principles for medical research that involves people."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Involving Users in Web Projects for Better, Easier Accessibility",
+      "url": "https://www.w3.org/WAI/planning/involving-users/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Research ethics",
+      "url": "https://en.wikipedia.org/wiki/Research_ethics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

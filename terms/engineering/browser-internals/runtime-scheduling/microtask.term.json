@@ -1,0 +1,31 @@
+{
+  "term": "Microtask",
+  "aka": [],
+  "meaning": "A small piece of follow-up code that runs right after the current code finishes, before the browser handles the next click or timer or redraws the page.",
+  "definition": "Short job, such as a promise reaction, run at the next microtask checkpoint.",
+  "phrases": [
+    "why does my promise callback run before setTimeout with zero delay",
+    "run a bit of code right after this, before the screen updates",
+    "JavaScript quiz about the order of promise and timer messages",
+    "something must run after my function is through but before anything is shown",
+    "node has process.nexttick for a tiny job right after, what has the browser",
+    "the line in my then prints before the one in the timer",
+    "tiny job before next repaint",
+    "how do i tell javascript to wash the spoon before it serves the next guest"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "HTML Standard: Import maps",
+      "url": "https://html.spec.whatwg.org/multipage/webappapis.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using microtasks in JavaScript with queueMicrotask() - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/HTML_DOM_API/Microtask_guide",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

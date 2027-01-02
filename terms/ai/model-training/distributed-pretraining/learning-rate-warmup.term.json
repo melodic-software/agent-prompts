@@ -1,0 +1,38 @@
+{
+  "term": "Learning-rate warmup",
+  "aka": ["LR warmup", "warmup"],
+  "meaning": "Start training an AI with tiny learning steps and make them bigger little by little, because full-size steps at the very beginning can wreck it.",
+  "definition": "Initial training phase that ramps the learning rate from near zero to its peak value.",
+  "phrases": [
+    "training blows up in the first few hundred steps",
+    "start with tiny learning steps and slowly make them bigger",
+    "my new AI goes haywire right after training begins",
+    "first hundred batches wreck my pretrained weights if i go full speed at once",
+    "bert recipe lets the rate climb for the first ten percent of steps, why",
+    "the rate line climbs from zero like a ramp before it reaches the top",
+    "ramp learning rate from zero",
+    "you don't floor a cold engine, you let it get going gently, same for ai"
+  ],
+  "examples": [
+    {
+      "work": "Attention Is All You Need",
+      "kind": "paper",
+      "year": 2017,
+      "how": "The learning rate rises linearly during the first training steps."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CosineDecay - Keras documentation",
+      "url": "https://keras.io/api/optimizers/learning_rate_schedules/cosine_decay/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Learning Rate Scheduling - Dive into Deep Learning",
+      "url": "https://d2l.ai/chapter_optimization/lr-scheduler.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

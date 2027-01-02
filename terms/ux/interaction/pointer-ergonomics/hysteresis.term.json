@@ -1,0 +1,44 @@
+{
+  "term": "Hysteresis",
+  "aka": [],
+  "meaning": "Something near its limit keeps flipping on and off. You want it to switch on at one value, but off only at a clearly lower one.",
+  "definition": "History dependence of a state: the switch-on threshold differs from the switch-off threshold.",
+  "phrases": [
+    "setting keeps jumping back and forth right at the limit",
+    "use different values for switching on and switching off",
+    "why a room heater does not click on and off constantly",
+    "our sidebar flickers between small and big when the window is just at 800 pixels",
+    "street lamp at dusk that shouldn't blink with every little cloud",
+    "it goes on, off, on, off when i hold the slider exactly at the line",
+    "separate on and off limits",
+    "fridge repairman here: it starts at seven degrees and stops only at four"
+  ],
+  "examples": [
+    {
+      "work": "Thermostat",
+      "kind": "device",
+      "year": null,
+      "how": "Heating starts below one temperature and stops above a slightly higher one."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The OpenXR Specification",
+      "url": "https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Live Audio Effect Reference (Ableton Reference Manual)",
+      "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hysteresis",
+      "url": "https://en.wikipedia.org/wiki/Hysteresis",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

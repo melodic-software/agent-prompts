@@ -1,0 +1,38 @@
+{
+  "term": "Project postmortem",
+  "aka": ["postmortem"],
+  "meaning": "After the work is finished, the team sits down once to write what went well, what went badly and why, so that the next one goes better.",
+  "definition": "Review after a project ends or is canceled, recording successes, failures and lessons learned.",
+  "phrases": [
+    "article where game developers tell what went right and wrong",
+    "how to write up lessons after a launch is over",
+    "meeting after everything is finished to learn from our mistakes",
+    "the launch was a mess, how do we talk it over once without shouting",
+    "gamasutra articles with five things that went right and five that went wrong",
+    "game shipped last week and now we fill in a report about the whole year",
+    "end of project lessons report",
+    "what the coroner does in crime shows, only for a job that is over"
+  ],
+  "examples": [
+    {
+      "work": "Game Developer",
+      "kind": "website",
+      "year": null,
+      "how": "Publishes game makers' accounts of what went right and wrong."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Postmortem documentation",
+      "url": "https://en.wikipedia.org/wiki/Postmortem_documentation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Theatrecrafts - Glossary of Terms - Scenic Design",
+      "url": "https://theatrecrafts.com/pages/home/topics/scenic-stage-design/glossary/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Dot product",
+  "aka": ["Scalar product"],
+  "meaning": "One number made from two arrows that tells how much they point the same way: positive for similar, zero at a right angle, negative for opposite.",
+  "definition": "Product of two vectors giving a scalar: the sum of their multiplied components.",
+  "phrases": [
+    "check if an enemy is in front of or behind the player",
+    "one number that says whether two directions agree",
+    "how do I find how directly the light hits a surface",
+    "my solar panel should tell me how squarely it faces the sun",
+    "team fortress backstab, does the spy look the same way as his victim",
+    "i multiply the matching numbers of two arrows and add them all up",
+    "how similar two directions are",
+    "i pull the sled by a slanted rope, how much of it helps forward"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Dot product",
+      "url": "https://en.wikipedia.org/wiki/Dot_product",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dwight house digipen master of science in computer science thesis non photorealistic real time edge rendering using non duplicate parallel detection and capping",
+      "url": "https://www.digipen.edu/sites/default/files/public/docs/theses/dwight-house-digipen-master-of-science-in-computer-science-thesis-non-photorealistic-real-time-edge-rendering-using-non-duplicate-parallel-detection-and-capping.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LearnOpenGL: Frustum Culling",
+      "url": "https://learnopengl.com/Guest-Articles/2021/Scene/Frustum-Culling",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Bug reproduction",
+  "aka": ["repro", "reproduction"],
+  "meaning": "Making a reported fault happen again on purpose, on your own machine, before you try to fix it.",
+  "definition": "Deliberate triggering of a reported failure by recreating its steps, inputs and environment.",
+  "phrases": [
+    "make the error happen again so I can study it",
+    "developer says it never happens on his computer",
+    "player reports a glitch, but our team cannot get it to appear",
+    "can't repair it as long as i can't get it to fail in front of me",
+    "speedrunners work out how to trigger a glitch on command, we need that for a fault",
+    "i follow the customer's clicks and wait for the same error to pop up",
+    "trigger reported error again on purpose",
+    "the car only rattles for the customer, the mechanic wants to hear it himself first"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Bugs and Bug Reporting",
+      "url": "https://ocw.mit.edu/courses/cms-611j-creating-video-games-fall-2014/77735532cada1b978e3545dbe5b57da0_MITCMS_611JF14_BugReportng.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bug Advocacy",
+      "url": "https://kaner.com/pdfs/bugadvoc.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

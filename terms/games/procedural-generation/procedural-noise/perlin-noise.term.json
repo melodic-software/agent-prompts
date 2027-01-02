@@ -1,0 +1,44 @@
+{
+  "term": "Perlin noise",
+  "aka": [],
+  "meaning": "Smooth, cloudy, random-looking gray pattern from a famous 1980s formula that sets random slopes on a square grid and blends between them, for clouds, marble and hills.",
+  "definition": "Gradient noise by Ken Perlin, interpolating random gradients on a square or cubic lattice.",
+  "phrases": [
+    "which classic formula makes soft random blotches for clouds and marble",
+    "random numbers look like TV static; I want soft rolling hills instead",
+    "the smooth random pattern that a film effects programmer invented in the eighties",
+    "i want random hills that roll gently, not spikes everywhere",
+    "a man invented it after working on tron because computer pictures looked too clean",
+    "a wavy random line that never jumps, in my first processing sketch",
+    "classic smooth random formula clouds terrain",
+    "the math that won an oscar for making marble and smoke"
+  ],
+  "examples": [
+    {
+      "work": "An Image Synthesizer",
+      "kind": "paper",
+      "year": 1985,
+      "how": "Ken Perlin's paper presents the idea for computer-made textures."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Camera Shakes in Unreal Engine",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/camera-shakes-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Perlin noise",
+      "url": "https://en.wikipedia.org/wiki/Perlin_noise",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "World generation - Minecraft Wiki",
+      "url": "https://minecraft.wiki/w/World_generation",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

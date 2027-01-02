@@ -1,0 +1,37 @@
+{
+  "term": "Sliding window",
+  "aka": ["rolling window"],
+  "meaning": "A figure always covers the last ten minutes and is refreshed every minute, so neighboring time spans overlap and one event counts in several of them.",
+  "definition": "Fixed-size window advancing by a slide shorter than its size, so consecutive windows overlap.",
+  "phrases": [
+    "show the average of the last 10 minutes, updated every minute",
+    "live chart that always covers the most recent stretch of time",
+    "alert when there are over 100 errors in any five minutes",
+    "notice when somebody types the wrong password more than five times within any ten minutes",
+    "the graph in windows task manager always shows the last 60 seconds and moves along",
+    "old events fall out on the left while new ones come in on the right",
+    "rolling average over recent minutes",
+    "looking out of a moving train, i always see the same length of landscape, just a bit further"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Windows (Apache Flink)",
+      "url": "https://nightlies.apache.org/flink/flink-docs-release-1.20/docs/dev/datastream/operators/windows/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Dataflow Model (VLDB 2015)",
+      "url": "https://www.vldb.org/pvldb/vol8/p1792-Akidau.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Streaming 101: The world beyond batch",
+      "url": "https://www.oreilly.com/radar/the-world-beyond-batch-streaming-101/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "FOUT",
+  "aka": ["Flash of unstyled text"],
+  "meaning": "When a page opens, its words first show in plain ordinary lettering and a moment later visibly flip to the intended typeface.",
+  "definition": "Brief display of text in a fallback font before the web font loads and replaces it.",
+  "phrases": [
+    "website text briefly looks like Times and then changes its look",
+    "avoid the ugly flicker of plain letters before my typeface appears",
+    "restaurant site: menu text flips to another typeface while loading",
+    "customers say our brand page blinks in an ugly standard typeface first",
+    "early typekit sites all started in arial or georgia and then flipped",
+    "for half a second the letters look like a word document, then they're pretty",
+    "wrong typeface visible briefly while loading",
+    "the letters open the door in pajamas and then quickly change clothes"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Ensure text remains visible during webfont load - Chrome for Developers",
+      "url": "https://developer.chrome.com/docs/lighthouse/performance/font-display",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A font-display setting for slow connections - Web Performance Calendar",
+      "url": "https://calendar.perfplanet.com/?p=2462",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

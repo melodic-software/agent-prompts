@@ -1,0 +1,31 @@
+{
+  "term": "Span event",
+  "aka": [],
+  "meaning": "A note with an exact time, pinned to one recorded step of a request, such as the moment when an error was thrown during that step.",
+  "definition": "Timestamped annotation on a span marking a single moment during its operation.",
+  "phrases": [
+    "mark the exact moment something happened inside a traced operation",
+    "attach an exception to one step of a request",
+    "little dots on a bar in the request timeline",
+    "i want to note 'cache missed here' inside a step without starting a new step",
+    "in jaeger when i open a bar there's a logs section with times in it",
+    "i call addEvent and a tiny mark shows up within the bar",
+    "timestamped note inside one trace step",
+    "like writing 'rain started 14:10' next to one leg of the hiking diary"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Traces | OpenTelemetry",
+      "url": "https://opentelemetry.io/docs/concepts/signals/traces/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary | Grafana Tempo documentation",
+      "url": "https://grafana.com/docs/tempo/latest/introduction/glossary/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

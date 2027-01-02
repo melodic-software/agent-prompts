@@ -1,0 +1,44 @@
+{
+  "term": "Color palette",
+  "aka": ["palette"],
+  "meaning": "The chosen set of colors that a picture, brand, film or app sticks to, often shown as a row of small squares.",
+  "definition": "Selected set of colors used consistently across a work, brand or product.",
+  "phrases": [
+    "the set of colors a brand uses everywhere",
+    "I want to choose a fixed set of colors for my game",
+    "film about a hotel where everything is pink and purple",
+    "every page of my website uses other colors, i need to settle on a few",
+    "those posts with a movie still and five little color strips taken from it",
+    "a row of small color squares i can click to paint with",
+    "brand colors list hex codes",
+    "the five icing colors i allow myself for this wedding cake"
+  ],
+  "examples": [
+    {
+      "work": "The Grand Budapest Hotel",
+      "kind": "film",
+      "year": 2014,
+      "how": "Pinks, purples and reds shape the look of the hotel."
+    },
+    {
+      "work": "PICO-8",
+      "kind": "software",
+      "year": null,
+      "how": "Games made with it draw from a small fixed set of colors."
+    }
+  ],
+  "sources": [
+    {
+      "title": "USWDS: Using color",
+      "url": "https://designsystem.digital.gov/design-tokens/color/overview/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Color scheme",
+      "url": "https://en.wikipedia.org/wiki/Color_scheme",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

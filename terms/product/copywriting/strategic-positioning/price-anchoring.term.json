@@ -1,0 +1,38 @@
+{
+  "term": "Price anchoring",
+  "aka": ["anchor pricing"],
+  "meaning": "Showing a high amount first, such as a crossed-out original cost, so that what the customer really has to pay seems cheap.",
+  "definition": "Pricing technique in which an initial, usually higher, price becomes the reference for judging the actual price.",
+  "phrases": [
+    "the shop shows a crossed-out higher amount next to the sale tag",
+    "make my offer look cheaper without lowering it",
+    "why does a 50-dollar shirt seem cheap beside a 300-dollar one",
+    "which plan should i list on top so the middle one looks like a bargain",
+    "steve jobs put 999 on the screen for the ipad and then it became 499",
+    "the label says was 199, now 79, so i grabbed it",
+    "expensive number before the real one",
+    "grandpa at the flea market asks 100 so that 40 sounds friendly"
+  ],
+  "examples": [
+    {
+      "work": "Predictably Irrational",
+      "kind": "book",
+      "year": 2008,
+      "how": "Dan Ariely shows how first prices shape what people will pay."
+    }
+  ],
+  "sources": [
+    {
+      "title": "What is A/B Testing? | IxDF",
+      "url": "https://ixdf.org/literature/topics/a-b-testing",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Anchoring Bias - The Decision Lab",
+      "url": "https://thedecisionlab.com/biases/anchoring-bias",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

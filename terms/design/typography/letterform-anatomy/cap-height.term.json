@@ -1,0 +1,31 @@
+{
+  "term": "Cap height",
+  "aka": ["capital height"],
+  "meaning": "How tall the big letters such as H are, measured from the line they stand on to their flat top.",
+  "definition": "Vertical metric from the baseline to the top of a flat capital letter.",
+  "phrases": [
+    "how do I measure how tall the big letters are",
+    "make my icon exactly as tall as the letter H",
+    "two fonts at the same size, but one has taller big letters",
+    "our sign must have letters ten centimeters tall, which part do i measure",
+    "highway sign rules say how many inches tall the big letters have to be",
+    "i put a ruler from the foot to the top of the big E",
+    "size of big letters font measurement",
+    "how tall is the letter E if you leave off the little hat on top"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Inline Layout Module Level 3",
+      "url": "https://www.w3.org/TR/css-inline-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cap height",
+      "url": "https://en.wikipedia.org/wiki/Cap_height",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

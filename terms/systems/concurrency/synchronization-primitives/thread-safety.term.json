@@ -1,0 +1,37 @@
+{
+  "term": "Thread safety",
+  "aka": [],
+  "meaning": "This code can be used by many workers at the same time and still always gives correct results, without the callers having to take any special care.",
+  "definition": "Property of code that behaves correctly under concurrent use without extra synchronization by callers.",
+  "phrases": [
+    "can I call this from several threads at once without breaking it",
+    "make my class work correctly when many threads use it",
+    "shared list gets corrupted when two threads add items together",
+    "my counter ends up at 9873 instead of 10000 when ten threads add to it",
+    "java hashtable versus hashmap, one is okay to share between threads and the other not",
+    "i share one object between threads and sometimes the numbers come out wrong",
+    "class okay to share across threads",
+    "is this okay for many hands at once, or do two cooks salt the same soup"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "C++ Core Guidelines",
+      "url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PEP 703 - Making the Global Interpreter Lock Optional in CPython",
+      "url": "https://peps.python.org/pep-0703/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Thread safety",
+      "url": "https://en.wikipedia.org/wiki/Thread_safety",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

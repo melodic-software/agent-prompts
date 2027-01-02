@@ -1,0 +1,31 @@
+{
+  "term": "Scroll chaining",
+  "aka": [],
+  "meaning": "You reach the end of a small list inside a page, keep turning the wheel, and suddenly the whole page behind it starts to move instead.",
+  "definition": "Propagation of scrolling to an ancestor scroll container once the inner one reaches its boundary.",
+  "phrases": [
+    "page behind the popup moves when I reach the end of its list",
+    "stop the background from moving when an inner panel hits its bottom",
+    "chat box on a website drags the whole page along at its end",
+    "reading the terms in the small box, one more turn and i lost my place outside",
+    "signup form, the country list runs out and then the form slides off",
+    "first the little window moved, then all of a sudden the big one",
+    "inner scroll passes on to parent",
+    "railway wagon hits the end and starts pushing the one behind it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Overscroll Behavior Module Level 1",
+      "url": "https://www.w3.org/TR/css-overscroll-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "overscroll-behavior",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/overscroll-behavior",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

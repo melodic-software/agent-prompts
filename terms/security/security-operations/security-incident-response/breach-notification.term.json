@@ -1,0 +1,38 @@
+{
+  "term": "Breach notification",
+  "aka": ["Data breach notification"],
+  "meaning": "After personal records leak or are stolen, the company must tell the authorities and the affected people within a set time.",
+  "definition": "Legal duty to inform regulators, and often data subjects, of a personal data breach.",
+  "phrases": [
+    "got a letter saying my details were stolen from a company",
+    "hackers took our customer list, whom must we tell and by when",
+    "my hospital wrote that someone had accessed patient files",
+    "employee lost a laptop full of client files, must we report it in three days",
+    "equifax hack in 2017, how all those people had to be told",
+    "the mail says sorry, strangers may have seen your password and address",
+    "report leaked records deadline",
+    "someone stole my folder with the tenants' papers, must i tell them"
+  ],
+  "examples": [
+    {
+      "work": "General Data Protection Regulation",
+      "kind": "standard",
+      "year": 2016,
+      "how": "Generally requires telling the regulator within 72 hours of becoming aware."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Computer Security Incident Handling Guide (NIST SP 800-61 Rev. 2)",
+      "url": "https://nvlpubs.nist.gov/nistpubs/specialpublications/nist.sp.800-61r2.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Breach notification",
+      "url": "https://en.wikipedia.org/wiki/Breach_notification",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Camera-controlled video generation",
+  "aka": ["Camera control", "Camera trajectory conditioning"],
+  "meaning": "You decide how the viewpoint moves through an AI-made clip, such as a slow circle or a push forward, instead of leaving it to chance.",
+  "definition": "Video generation conditioned on a specified virtual camera trajectory or named camera moves.",
+  "phrases": [
+    "make my generated clip circle slowly around the statue",
+    "the view in my AI video wanders, I want to steer it",
+    "repeat one exact dolly move in several generated film shots",
+    "i type slow zoom in and the clip still pans left, need real steering",
+    "runway sliders for pan, tilt and zoom on a generated clip",
+    "i draw an arrow and the view flies that way past the castle",
+    "steer viewpoint in ai clip",
+    "drone pilot wants to fly through the made-up valley along his own route"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What Is Hybrid Production? How Live Action and AI Video Work Together | Luma",
+      "url": "https://lumalabs.ai/news/hybrid-production",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CameraCtrl: Enabling Camera Control for Text-to-Video Generation",
+      "url": "https://arxiv.org/abs/2404.02101",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

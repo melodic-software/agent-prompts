@@ -1,0 +1,38 @@
+{
+  "term": "Adaptive bitrate streaming",
+  "aka": ["ABR", "Adaptive streaming", "ABR streaming"],
+  "meaning": "An online video that turns blurrier when the connection gets slow and sharper again when it recovers, instead of stopping, because several quality versions are ready to switch between.",
+  "definition": "Streaming over multiple bitrate renditions, segmented so the player switches between them as network conditions change.",
+  "phrases": [
+    "my show goes blurry for a moment and then gets sharp again",
+    "let viewers with slow internet watch without the video stopping",
+    "what does the Auto quality setting on YouTube do",
+    "customers in the countryside complain that our course videos stop all the time",
+    "netflix gets mushy when my sister starts downloading but it never freezes",
+    "picture turns to mush in the tunnel and clears up when we come out",
+    "video quality follows internet speed",
+    "grandma says internet tv takes its glasses off whenever the wifi is weak"
+  ],
+  "examples": [
+    {
+      "work": "Netflix",
+      "kind": "website",
+      "year": null,
+      "how": "Picture quality adjusts to the available internet speed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FFmpeg formats documentation",
+      "url": "https://ffmpeg.org/ffmpeg-formats.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Adaptive bitrate streaming",
+      "url": "https://en.wikipedia.org/wiki/Adaptive_bitrate_streaming",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

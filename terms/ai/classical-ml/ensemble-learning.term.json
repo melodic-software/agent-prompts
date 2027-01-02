@@ -1,0 +1,39 @@
+{
+  "term": "Ensemble learning",
+  "aka": ["ensemble method", "model ensembling"],
+  "meaning": "Asking several different prediction programs and combining their answers, because the group is usually right more often than one.",
+  "definition": "Machine learning that combines several models to predict better than any one of them.",
+  "phrases": [
+    "let several models vote on the answer",
+    "average the predictions of five models for better accuracy",
+    "contest winners always seem to combine many models",
+    "one model keeps making odd mistakes and i want a steadier combined one",
+    "random forests or the netflix prize blend, what is that approach",
+    "i train several models and take the majority answer",
+    "combine many models for accuracy",
+    "asking a panel of doctors rather than one, for computer predictions",
+    "ensemble",
+    "ensembling"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Ensembles: gradient boosting, random forests, bagging, voting, stacking",
+      "url": "https://scikit-learn.org/stable/modules/ensemble.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Operator Boosting Produces Pareto-Efficient PDE Surrogates",
+      "url": "https://arxiv.org/pdf/2606.17460",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "HDR rendering",
+  "aka": ["High-dynamic-range rendering", "HDRR"],
+  "meaning": "I want a game to calculate light far brighter than screen white, so that sun and lamps keep their strength through glow, blur and darkening until the end.",
+  "definition": "Rendering that computes lighting in high dynamic range and tone maps only for display.",
+  "phrases": [
+    "flames turn gray when I darken the picture, and lamps look dull when blurred",
+    "keep very bright light values until the final picture is made",
+    "game where leaving a dark tunnel dazzles you, then your eyes adjust",
+    "my sun and my white paper end up equally bright, how do i keep them apart",
+    "half-life 2: lost coast was made to show this off with its blinding church windows",
+    "i step out of the cave and all is white for a second before it settles",
+    "floating point light values tone mapping",
+    "photographer: keep detail in sky and shade until i develop the shot, but in a game"
+  ],
+  "examples": [
+    {
+      "work": "Half-Life 2: Lost Coast",
+      "kind": "game",
+      "year": 2005,
+      "how": "A playable showcase with glaring sun, bright water and adapting exposure."
+    }
+  ],
+  "sources": [
+    {
+      "title": "High-dynamic-range rendering",
+      "url": "https://en.wikipedia.org/wiki/High-dynamic-range_rendering",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HDR, LearnOpenGL",
+      "url": "https://learnopengl.com/Advanced-Lighting/HDR",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

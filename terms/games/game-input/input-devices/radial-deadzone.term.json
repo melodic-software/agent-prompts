@@ -1,0 +1,37 @@
+{
+  "term": "Radial deadzone",
+  "aka": ["circular deadzone"],
+  "meaning": "Tiny thumbstick movements within a small circle around the middle are ignored, equally in every direction, so the view does not creep by itself.",
+  "definition": "Stick dead zone based on deflection magnitude, ignoring input inside a circle around center.",
+  "phrases": [
+    "ignore small stick wobbles equally in all directions",
+    "my stick snaps to straight lines when I aim diagonally",
+    "view creeps although my thumb is off the controller",
+    "my square cut-off makes diagonal aiming stick to the axes, what shape is better",
+    "microsoft's xinput sample measures how far the stick is from the middle, why",
+    "the test picture has a round grey spot in the middle where nothing counts",
+    "ignore stick inside round middle area",
+    "like the bull's eye on a dartboard: anything inside counts as not moved"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Gamepad and vibration - UWP applications | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/windows/uwp/gaming/gamepad-and-vibration",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Doing Thumbstick Dead Zones Right",
+      "url": "https://www.gamedeveloper.com/disciplines/doing-thumbstick-dead-zones-right",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Thumbstick deadzones",
+      "url": "https://github.com/Minimuino/thumbstick-deadzones",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

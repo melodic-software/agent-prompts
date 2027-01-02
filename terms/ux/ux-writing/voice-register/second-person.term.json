@@ -1,0 +1,38 @@
+{
+  "term": "Second person",
+  "aka": ["second-person address"],
+  "meaning": "The text speaks straight to the reader as \"you\" and \"your\", instead of \"the customer\" or \"I\".",
+  "definition": "Grammatical person that addresses the reader or listener directly, \"you\" in English.",
+  "phrases": [
+    "should the app say your files or my files",
+    "make the instructions talk directly to the reader",
+    "story where the reader is the hero, addressed as you",
+    "our guide says 'the user should' and feels cold, how do we get closer",
+    "the uncle sam poster that points and says 'i want you'",
+    "the text says 'you open the door', so it means me",
+    "addressing people with you",
+    "preacher: talk to the folks in the pew, not about them"
+  ],
+  "examples": [
+    {
+      "work": "If on a winter's night a traveler",
+      "kind": "book",
+      "year": 1979,
+      "how": "Opens by addressing the reader as \"you\"."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Second person and first person - Google developer documentation style guide",
+      "url": "https://developers.google.com/style/person",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Second person",
+      "url": "https://en.wikipedia.org/wiki/Second_person",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

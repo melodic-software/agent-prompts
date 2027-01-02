@@ -1,0 +1,50 @@
+{
+  "term": "Hard-surface modeling",
+  "aka": ["hard surface"],
+  "meaning": "Building manufactured, rigid things in 3D, such as robots, vehicles and weapons, with crisp edges, panel lines and clean flat or curved surfaces.",
+  "definition": "3D modeling of rigid, mostly manufactured objects with precise edges, panels and controlled curvature.",
+  "phrases": [
+    "how do artists build robots and vehicles in 3D",
+    "make a sci-fi gun with crisp panels and bolts",
+    "spaceship with panel lines and machined corners like in Star Citizen",
+    "i can do animals, but my helicopter always looks like melted plastic",
+    "want to learn to build mechs like the ones in titanfall",
+    "i keep cutting grooves, vents and bolts into a metal box until it looks like a machine",
+    "making vehicles and weapons in 3d",
+    "i am a mechanic, can i build engines and gearboxes on screen for a film"
+  ],
+  "examples": [
+    {
+      "work": "Transformers",
+      "kind": "film",
+      "year": 2007,
+      "how": "Robots made of many rigid metal and car parts."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Modeling",
+      "url": "https://studio.blender.org/tools/artist-guide/asset-creation/modeling",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Digital sculpting",
+      "url": "https://en.wikipedia.org/wiki/Digital_sculpting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Crafting 19th-Century Unique Gun With Blender & Substance 3D",
+      "url": "https://80.lv/articles/hard-surface-modeling-tips-tricks-for-creating-a-vintage-quirky-looking-gun",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Hard Surface Modeling in Blender: Workflow, Tips & Techniques",
+      "url": "https://garagefarm.net/blog/hard-surface-modeling-in-blender",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

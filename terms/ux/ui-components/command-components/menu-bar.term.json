@@ -1,0 +1,38 @@
+{
+  "term": "Menu bar",
+  "aka": [],
+  "meaning": "The row of words at the top of a desktop program, such as File, Edit, View, each opening a list of commands.",
+  "definition": "Persistent, usually horizontal bar of menus holding an application's commands.",
+  "phrases": [
+    "the File, Edit, View row at the top of a program",
+    "give a desktop app one place that lists every command",
+    "the words next to the apple at the top of a Mac screen",
+    "my mac program needs a place for print, undo and preferences that people expect",
+    "old word before the big icons, with file, edit, insert, format written out",
+    "words at the very top of the window, i click one and a long list drops",
+    "file edit view help row",
+    "dad calls it the word strip, file at the left, help at the end"
+  ],
+  "examples": [
+    {
+      "work": "macOS",
+      "kind": "software",
+      "year": null,
+      "how": "The menus of the active app stand along the top of the screen."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Menu and Menubar Pattern, ARIA Authoring Practices Guide",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/menubar/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Menu bar",
+      "url": "https://en.wikipedia.org/wiki/Menu_bar",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

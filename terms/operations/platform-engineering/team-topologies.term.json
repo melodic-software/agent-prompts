@@ -1,0 +1,43 @@
+{
+  "term": "Team Topologies",
+  "aka": [],
+  "meaning": "A method for deciding what kinds of software teams to have and how they should work with each other.",
+  "definition": "Organizational design approach with four team types and three interaction modes for fast flow of work.",
+  "phrases": [
+    "how should we organize engineering teams to ship faster",
+    "teams block each other constantly, need a better structure",
+    "book about four kinds of software teams",
+    "split of product teams and a team serving them",
+    "define how two teams should cooperate and for how long",
+    "reorganize so each group can work on its own",
+    "model of team types and ways of interacting",
+    "limit how much one team has to hold in their heads"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Data mesh",
+      "url": "https://en.wikipedia.org/wiki/Data_mesh",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Key concepts",
+      "url": "https://teamtopologies.com/key-concepts",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Team cognitive load",
+      "url": "https://www.thoughtworks.com/en-br/radar/techniques/team-cognitive-load",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Team Topologies",
+      "url": "https://martinfowler.com/bliki/TeamTopologies.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

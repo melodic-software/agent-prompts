@@ -1,0 +1,37 @@
+{
+  "term": "Denormalization",
+  "aka": [],
+  "meaning": "Deliberately keeping the same fact in several places, such as the customer's name on every order, so that pages load without piecing many tables together.",
+  "definition": "Deliberate addition of redundant data to a normalized schema to speed reads, typically by avoiding joins.",
+  "phrases": [
+    "reading one page needs seven tables, can I store copies instead",
+    "put the customer name right on each order to load faster",
+    "our sales report is slow because it combines so many tables",
+    "okay to save the product title in the order line as well, joins are killing me",
+    "firebase guide told me to copy the user name into every chat message",
+    "changed my nickname, but old comments still show the previous one because it was saved there too",
+    "duplicate data on purpose, faster reads",
+    "writing grandma's phone number on every page of my diary so i never look it up"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Understand star schema and the importance for Power BI - Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/power-bi/guidance/star-schema",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Denormalization",
+      "url": "https://en.wikipedia.org/wiki/Denormalization",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Building a medallion architecture with clickhouse",
+      "url": "https://clickhouse.com/blog/building-a-medallion-architecture-with-clickhouse.md",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

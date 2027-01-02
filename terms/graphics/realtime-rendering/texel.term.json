@@ -1,0 +1,37 @@
+{
+  "term": "Texel",
+  "aka": ["texture element", "texture pixel"],
+  "meaning": "One tiny square of the picture that is wrapped around a 3D object, not one dot of the screen.",
+  "definition": "Single element of a texture, addressed by texture coordinates.",
+  "phrases": [
+    "one little square of the image wrapped on a 3D wall",
+    "wall picture turns into big squares when I stand close",
+    "single dot of a surface image, not of the screen",
+    "the painted sign in my game shows fat squares up close",
+    "the chunky squares on a minecraft block face",
+    "up close each wall is made of little coloured blocks of the picture",
+    "smallest square of wrapped image",
+    "is it a pixel but on the dinosaur's skin instead of the screen"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "File dfc0dc14 d586 4c25 add6 a2a0fb36fb13",
+      "url": "https://repository.tudelft.nl/file/File_dfc0dc14-d586-4c25-add6-a2a0fb36fb13",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems: Volume Rendering Techniques",
+      "url": "https://developer.nvidia.com/gpugems/gpugems/part-vi-beyond-triangles/chapter-39-volume-rendering-techniques",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

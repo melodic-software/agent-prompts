@@ -1,0 +1,37 @@
+{
+  "term": "Off-by-one error",
+  "aka": ["OBOE", "Off-by-one bug", "fencepost error"],
+  "meaning": "A count or loop goes one too far or stops one too early, so the first or last item is missed or handled twice.",
+  "definition": "Boundary error in which a count, index or loop bound is wrong by one.",
+  "phrases": [
+    "my loop skips the last item in the list",
+    "ten posts with a gap between each, why only nine gaps",
+    "page two of the results repeats the last entry of page one",
+    "booked monday to friday and the system charges four days instead of five",
+    "joke about the two hard things in programming that ends up listing three",
+    "i wanted one to ten and it prints one to nine",
+    "loop runs one time too many",
+    "grandpa plans ten meters of fence and always buys one post too few"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Reading 3: Testing",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/03-testing/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Off-by-one error",
+      "url": "https://en.wikipedia.org/wiki/Off-by-one_error",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "off-by-one error from FOLDOC",
+      "url": "https://foldoc.org/off+by+one+error",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

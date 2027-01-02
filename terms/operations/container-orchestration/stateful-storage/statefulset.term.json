@@ -1,0 +1,44 @@
+{
+  "term": "StatefulSet",
+  "aka": ["stateful set"],
+  "meaning": "A way to run numbered copies of a program, such as a database, where each keeps its own name and its own storage and they start one after another.",
+  "definition": "Workload object for non-interchangeable pods with stable ordinals, names and storage.",
+  "phrases": [
+    "Run a database in several copies that each keep their own disk",
+    "Copies should start in order: first number 0, then 1, then 2",
+    "After a restart, my database copy got the wrong data disk",
+    "with a deployment all my mongo pods fight over one volume",
+    "kubernetes thing that names pods mysql-0, mysql-1, mysql-2",
+    "i scale up and pods come one by one, each with a claim of its own",
+    "ordered pods with own volumes",
+    "numbered lockers for the swim team, 3 is always tim's, even after the holidays"
+  ],
+  "examples": [
+    {
+      "work": "Kubernetes",
+      "kind": "software",
+      "year": null,
+      "how": "One of its built-in workload types, often used for databases."
+    }
+  ],
+  "sources": [
+    {
+      "title": "StatefulSets",
+      "url": "https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cluster Formation and Peer Discovery",
+      "url": "https://www.rabbitmq.com/docs/cluster-formation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "autoscaler/cluster-autoscaler/FAQ.md at master · kubernetes/autoscaler · GitHub",
+      "url": "https://github.com/kubernetes/autoscaler/blob/master/cluster-autoscaler/FAQ.md",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "I/O barrier",
+  "aka": [],
+  "meaning": "A dividing line between save requests: everything sent before it must be permanently stored before anything sent after it, even if the disk would prefer another order.",
+  "definition": "Ordering constraint ensuring earlier writes reach durable storage before any later ones.",
+  "phrases": [
+    "disk reorders my writes and the file system breaks after power loss",
+    "make sure step one is on disk before step two",
+    "mount option that is safer but makes saving slower",
+    "the 'finished' mark got saved before the actual contents did, how do I forbid that",
+    "that ext4 setting people switch off for speed and regret after a blackout",
+    "I save A, then B, but after a crash only B is there",
+    "force strict save sequence on disk",
+    "like a stop line on a conveyor belt: nothing behind may overtake what is in front"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Crash Consistency: FSCK and Journaling",
+      "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-journaling.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Write barrier",
+      "url": "https://en.wikipedia.org/wiki/Write_barrier",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

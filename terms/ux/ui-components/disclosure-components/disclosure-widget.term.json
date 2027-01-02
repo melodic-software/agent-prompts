@@ -1,0 +1,33 @@
+{
+  "term": "Disclosure widget",
+  "aka": ["Disclosure", "expander", "show/hide widget"],
+  "meaning": "A small triangle or \"show more\" button that unfolds one hidden piece of text right where it stands, and folds it away again.",
+  "definition": "Button that expands or collapses one section of content in place.",
+  "phrases": [
+    "little triangle I click to reveal extra text underneath",
+    "hide optional details on my page until someone wants them",
+    "the small arrow beside a folder in the Mac Finder list",
+    "the shipping fine print scares buyers, tuck it under a \"more\" they can open",
+    "\"...more\" under a youtube video that opens the full description",
+    "the tiny arrow turns downward and a sentence appears that wasn't there",
+    "show more show less toggle",
+    "peekaboo for text, press and it comes out, press and it hides",
+    "collapsible panel",
+    "accordion"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Disclosure Pattern (W3C ARIA Authoring Practices Guide)",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Disclosure widget",
+      "url": "https://en.wikipedia.org/wiki/Disclosure_widget",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "term": "Account takeover",
+  "aka": ["ATO"],
+  "meaning": "A stranger has got into my profile, changed the password and email, and now uses it as if they were me.",
+  "definition": "Identity fraud in which an attacker gains control of a legitimate user's existing account.",
+  "phrases": [
+    "someone changed my email and password and posts as me",
+    "stop criminals from getting into our customers' profiles",
+    "my game profile was stolen and the items were sold",
+    "friends get strange messages from me that i never wrote and my password stopped working",
+    "twitter in 2020, when obama's and musk's profiles suddenly begged for bitcoin",
+    "i can't log in and there's somebody else's photo on my page",
+    "stranger controls my profile",
+    "somebody moved into my house and changed the locks, but it's my facebook"
+  ],
+  "examples": [
+    {
+      "work": "2020 Twitter account hijacking",
+      "kind": "event",
+      "year": 2020,
+      "how": "Attackers seized well-known accounts and posted a bitcoin scam."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Account takeover",
+      "url": "https://en.wikipedia.org/wiki/Account_takeover",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is account takeover? An overview",
+      "url": "https://legal.thomsonreuters.com/blog/what-is-account-takeover-an-overview/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Solving the Fraud Problem: What is Account Takeover Fraud?",
+      "url": "https://www.experian.com/blogs/insights/2021/02/solving-fraud-problem-account-takeover-fraud/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Account takeover fraud: How it works and how to stop it",
+      "url": "https://plaid.com/en-eu/resources/fraud/account-takeover-fraud/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Account Takeover Fraud: Definition and Defenses",
+      "url": "https://www.okta.com/en-in/identity-101/account-takeover-fraud/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

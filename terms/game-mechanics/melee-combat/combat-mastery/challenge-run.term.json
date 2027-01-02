@@ -1,0 +1,51 @@
+{
+  "term": "Challenge run",
+  "aka": ["Self-imposed challenge"],
+  "meaning": "Playing through a game under a strict limit you chose yourself, such as never getting hit, never leveling up or using only the weakest weapon.",
+  "definition": "Playthrough with self-imposed restrictions that the game does not require.",
+  "phrases": [
+    "people finishing a game without ever getting hit, what is that called",
+    "I want to replay my favorite game with my own strict rules",
+    "video of someone beating Dark Souls with only the starting weapon",
+    "i know the game by heart, so this time i'm not allowed to heal",
+    "pokemon players release every creature that faints, they made that rule up themselves",
+    "he plays the entire game without upgrading once, just because he wants to",
+    "beat game with self made rules",
+    "grandpa climbs without a rope because he feels like it, my son does that with games"
+  ],
+  "examples": [
+    {
+      "work": "Undertale",
+      "kind": "game",
+      "year": 2015,
+      "how": "Players can finish without killing anyone, and the story reacts."
+    },
+    {
+      "work": "NetHack",
+      "kind": "game",
+      "year": 1987,
+      "how": "It records voluntary restrictions, such as never eating meat."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Challenge run",
+      "url": "https://en.wikipedia.org/wiki/Challenge_run",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game Difficulty",
+      "url": "https://gamedeveloper.com/design/game-difficulty",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Making your game speedrunner-friendly",
+      "url": "https://kb.speeddemosarchive.com/Making_your_game_speedrunner-friendly",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

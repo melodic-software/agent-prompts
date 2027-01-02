@@ -1,0 +1,31 @@
+{
+  "term": ":user-invalid",
+  "aka": [":user-invalid pseudo-class"],
+  "meaning": "With styling alone and no script, I want a wrong box to turn red only after the person has filled it in and moved on, not when the page opens.",
+  "definition": "CSS pseudo-class matching an invalid field only after user interaction or attempted submission.",
+  "phrases": [
+    "empty required boxes are red as soon as the page opens",
+    "turn wrong boxes red only after someone used them, without a script",
+    "browser marks my email red only after I leave the box",
+    "the :invalid style nags too early, is there a politer one",
+    "firefox used to put a red glow around bad boxes after i left them",
+    "i write half an email, click away, red frame, and the page has no script",
+    "css red border after wrong entry",
+    "paint the box red by stylesheet, but only once the guest has had his turn"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Selectors Level 4",
+      "url": "https://www.w3.org/TR/selectors-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": ":user-invalid (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/:user-invalid",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

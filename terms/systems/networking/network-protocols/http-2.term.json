@@ -1,0 +1,44 @@
+{
+  "term": "HTTP/2",
+  "aka": ["h2"],
+  "meaning": "The 2015 version of the rules for fetching web pages: many files travel at once over a single connection, in a compact form that people cannot read directly.",
+  "definition": "Second major HTTP version: binary framing, HPACK header compression and multiplexed streams over one TCP connection.",
+  "phrases": [
+    "load a hundred small page files over one connection at the same time",
+    "upgrade my web server so pages with many files load faster",
+    "successor of Google's SPDY for faster web pages",
+    "browser only grabs six files at a time from my site, which newer web version fixes that",
+    "grpc refuses to work until my web server speaks this newer protocol version",
+    "protocol column in my browser no longer says http/1.1, what came after it",
+    "web protocol after 1.1 from 2015",
+    "postman asks: one van for all parcels instead of a trip each, but for websites"
+  ],
+  "examples": [
+    {
+      "work": "RFC 7540",
+      "kind": "standard",
+      "year": 2015,
+      "how": "The first specification, replaced by RFC 9113 in 2022."
+    },
+    {
+      "work": "gRPC",
+      "kind": "software",
+      "year": null,
+      "how": "Carries its remote calls over this protocol."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 9113: HTTP/2",
+      "url": "https://www.rfc-editor.org/rfc/rfc9113.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTTP/2",
+      "url": "https://en.wikipedia.org/wiki/HTTP%2F2",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

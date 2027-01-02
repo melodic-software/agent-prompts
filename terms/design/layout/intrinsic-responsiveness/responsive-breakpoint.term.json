@@ -1,0 +1,37 @@
+{
+  "term": "Responsive breakpoint",
+  "aka": ["Breakpoint", "layout breakpoint"],
+  "meaning": "The exact window width at which a page switches its arrangement, for example from one column to three, or from a menu button to a full menu.",
+  "definition": "Viewport or container width at which a responsive layout changes.",
+  "phrases": [
+    "at what window width does the page change to the phone version",
+    "make my site switch from one to three columns on wider screens",
+    "menu turns into a button when I make the browser window narrow",
+    "between tablet and laptop my page looks broken, where should the change happen",
+    "bootstrap has numbers like 768 and 992 pixels where the columns change",
+    "i drag the window smaller and suddenly everything jumps into a new order",
+    "screen width where columns change",
+    "tipping point in pixels when a site goes from big look to small look"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Use window size classes",
+      "url": "https://developer.android.com/develop/ui/compose/layouts/adaptive/use-window-size-classes",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Responsive web design",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Responsive_Design",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using Grids in Interface Designs",
+      "url": "https://www.nngroup.com/articles/using-grids-in-interface-designs/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

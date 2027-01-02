@@ -1,0 +1,31 @@
+{
+  "term": "Blend tree",
+  "aka": [],
+  "meaning": "A branching diagram in a game's movement setup: recorded motions sit at the ends, and each junction mixes what comes in until a single pose comes out.",
+  "definition": "Node hierarchy that combines animation clips through parameter-driven blends into one pose.",
+  "phrases": [
+    "combine several movement clips through branching steps into one pose",
+    "organize walking, turning and leaning clips so they mix by speed",
+    "game engine diagram where motion clips flow together into one",
+    "i have a mix of mixes now, walk with limp, then with lean, and lose the overview",
+    "unity box i double-click and inside is a fan of clips joined by lines",
+    "clips on one side, lines run together, one pose comes out at the end",
+    "clips joined through branching mixers",
+    "brooks flow into streams and streams into one river, draw that for movements"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Blend Trees, Unity Manual",
+      "url": "https://docs.unity3d.com/Manual/class-BlendTree.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Photon Fusion 2 | Sync Idle, Run & Attack Animations in Fusion 2",
+      "url": "https://doc.photonengine.com/fusion/v2/video-tutorials/sync-animations",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

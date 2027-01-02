@@ -1,0 +1,49 @@
+{
+  "term": "Lisp",
+  "aka": [],
+  "meaning": "An old but still used family of coding languages whose programs are full of nested round brackets.",
+  "definition": "Family of programming languages with parenthesized prefix notation, in which code is represented as lists.",
+  "phrases": [
+    "coding language with all the parentheses",
+    "old language used for early artificial intelligence research",
+    "language where programs can rewrite their own code as lists",
+    "i want to learn the language that emacs is customised with",
+    "the xkcd joke about a language of endless closing parentheses",
+    "the code looks like (+ 1 2) with the plus first",
+    "old bracket heavy language family",
+    "the one that sounds like someone talking with a speech problem"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Short sentences | Technical Writing | Google for Developers",
+      "url": "https://developers.google.com/tech-writing/one/short-sentences?authuser=8",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Short sentences | Technical Writing | Google for Developers",
+      "url": "https://developers.google.cn/tech-writing/one/short-sentences",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reading 17: Recursive Data Types",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/17-recursive-data-types/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Lambda",
+      "url": "https://martinfowler.com/bliki/Lambda.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Buffering",
+  "aka": ["Buffering state"],
+  "meaning": "The player collects some seconds of video in advance before it plays or goes on, often while a spinning circle is shown over the picture.",
+  "definition": "Accumulation of media data ahead of the playback position; also the playback stall while awaiting it.",
+  "phrases": [
+    "spinning circle in the middle of the video while it loads",
+    "load enough of the video ahead so it plays smoothly",
+    "show viewers that the film is loading and not broken",
+    "film halts every two minutes and i have to wait, what is it doing",
+    "youtube's grey bar running ahead of the red one",
+    "little wheel goes round and round and nothing plays",
+    "video paused, loading circle",
+    "my son says the cartoon is thinking again when the ring turns"
+  ],
+  "examples": [
+    {
+      "work": "Netflix",
+      "kind": "website",
+      "year": null,
+      "how": "A loading indicator appears before playback begins or resumes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Selectors Level 4",
+      "url": "https://www.w3.org/TR/selectors-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Media buffering, seeking, and time ranges",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Audio_and_video_delivery/buffering_seeking_time_ranges",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Fréchet video distance",
+  "aka": ["FVD"],
+  "meaning": "One number for how closely a batch of computer-made clips resembles real footage, judging both the look and the movement; lower is better.",
+  "definition": "Distributional metric comparing generated and real video features from an action-recognition network; lower is better.",
+  "phrases": [
+    "measure whether my AI clips move like real footage",
+    "score for clip generators that also counts movement",
+    "papers on AI clips list a score that should be low",
+    "each single frame looks great but the walking is odd, which score notices that",
+    "video papers test on ucf-101 and report one small-is-good number",
+    "i compare a folder of real clips with mine and get 310",
+    "real versus generated clips, motion included",
+    "dance judge who grades a whole troupe by how natural it looks and moves"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What is Image-to-Video?",
+      "url": "https://huggingface.co/tasks/image-to-video",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Towards Accurate Generative Models of Video: A New Metric & Challenges",
+      "url": "https://arxiv.org/abs/1812.01717",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fréchet inception distance",
+      "url": "https://en.wikipedia.org/wiki/Fr%C3%A9chet_inception_distance",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

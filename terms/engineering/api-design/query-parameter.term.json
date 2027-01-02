@@ -1,0 +1,43 @@
+{
+  "term": "Query parameter",
+  "aka": ["query param"],
+  "meaning": "The settings tacked onto a web address after a question mark, used to search, sort or narrow what comes back.",
+  "definition": "Name-value pair in the query string of a URI that modifies a request.",
+  "phrases": [
+    "stuff after the question mark in a web address",
+    "?page=2&sort=name, what is each piece called",
+    "pass a search term through the link",
+    "make a filtered view shareable by copying the link",
+    "optional settings added to the end of an API call",
+    "tracking bits with equals signs at the end of links",
+    "how do I read values from the address bar",
+    "send options in a GET without a body"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "HTTP Live Streaming 2nd Edition (IETF draft)",
+      "url": "https://datatracker.ietf.org/doc/html/draft-pantos-hls-rfc8216bis",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Kubernetes API Concepts",
+      "url": "https://kubernetes.io/docs/reference/using-api/api-concepts/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reading 25: Networking",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/25-networking/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PagerDuty API Reference",
+      "url": "https://docs.pagerduty.com/llms-api-full.txt",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

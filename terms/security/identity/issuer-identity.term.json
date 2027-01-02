@@ -1,0 +1,49 @@
+{
+  "term": "Issuer (identity)",
+  "aka": ["token issuer"],
+  "meaning": "Who made and signed a login token, which the receiver checks before trusting it.",
+  "definition": "Party that creates and signs a token or credential, named in a JWT's iss claim.",
+  "phrases": [
+    "invalid iss error in my token check",
+    "which server created this token",
+    "URL in the JWT saying where it came from",
+    "only accept tokens from our own login server",
+    "the authority setting in auth middleware",
+    "two tenants, token from the wrong one is rejected",
+    "who signed this sign-in proof",
+    "the iss value does not match"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "JSON web token (JWT) validation",
+      "url": "https://techdocs.akamai.com/api-gateway/docs/json-web-token-jwt-val",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Continuous Identity Verification at the Application Layer | Pomerium",
+      "url": "https://www.pomerium.com/docs/guides/verify-jwt",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OpenID Connect Core 1.0",
+      "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design Patterns for Blockchain-based Self-Sovereign Identity",
+      "url": "https://arxiv.org/pdf/2005.12112",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "What Is Ephemeral Credential Issuance for Autonomous Workloads?",
+      "url": "https://jumpcloud.com/?p=158748",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

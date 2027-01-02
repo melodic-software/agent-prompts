@@ -1,0 +1,38 @@
+{
+  "term": "Double free",
+  "aka": [],
+  "meaning": "The program hands the same piece of memory back twice, so the bookkeeping breaks and it may crash or let an attacker in.",
+  "definition": "Memory safety error in which a program frees the same allocation twice.",
+  "phrases": [
+    "program aborts because the same memory was released two times",
+    "stop two parts of my code from both cleaning up one buffer",
+    "crash in C cleanup code after an error path already released the pointer",
+    "two of my objects own the same buffer and both delete it at the end",
+    "whatsapp hole from 2019 where a gif made the app release the same memory again",
+    "i called free again on the same variable and the program stopped with abort",
+    "buffer released second time crash",
+    "i returned the same library book twice and now their catalog is a mess"
+  ],
+  "examples": [
+    {
+      "work": "WhatsApp",
+      "kind": "software",
+      "year": null,
+      "how": "A flaw of this kind in its GIF handling was disclosed in 2019."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CWE-415: Double Free",
+      "url": "https://cwe.mitre.org/data/definitions/415.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Double free",
+      "url": "https://en.wikipedia.org/wiki/Double_free",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

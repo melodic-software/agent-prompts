@@ -1,0 +1,31 @@
+{
+  "term": "Data processing (privacy)",
+  "aka": ["processing"],
+  "meaning": "Anything at all done with information about people: gathering it, keeping it, looking at it, passing it on or wiping it.",
+  "definition": "Any operation on personal data, including collection, storage, use, sharing and erasure.",
+  "phrases": [
+    "Does just storing emails count as doing something with them?",
+    "What is the legal word for handling people's details?",
+    "We only look at customer info, are privacy rules involved?",
+    "The privacy policy keeps saying how they handle my information",
+    "everything a company does with my details, one word",
+    "register of all the things we do with personal records",
+    "is collecting and saving user info covered by privacy law",
+    "contract talks about what the vendor may do with our data"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "GDPR Article 17: Right to erasure",
+      "url": "https://gdpr-info.eu/art-17-gdpr/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is the GDPR? | IBM",
+      "url": "https://www.ibm.com/think/topics/gdpr",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

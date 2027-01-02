@@ -1,0 +1,31 @@
+{
+  "term": "Broker topology",
+  "aka": ["event broker topology"],
+  "meaning": "Parts of a system react to news and announce their own in turn, like a relay, with no central part steering the whole process.",
+  "definition": "Event-driven architecture topology: event processors react to and publish events through a broker, without a central mediator.",
+  "phrases": [
+    "services trigger each other through messages and nobody directs the flow",
+    "fast, loosely connected event processing without a central coordinator",
+    "nobody can tell whether an order has finished all its steps",
+    "too slow when one boss program directs everything, can the parts just react on their own",
+    "domino rally, one falls and sets off the next, nobody directing, but for an online shop",
+    "one service shouts done, the next hears it and shouts its own news",
+    "message chain without a conductor",
+    "like gossip in a village, each one hears something and tells something new, for computer systems"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Event-driven architecture style - Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/event-driven",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Event-driven architecture",
+      "url": "https://en.wikipedia.org/wiki/Event-driven_architecture",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

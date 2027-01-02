@@ -1,0 +1,31 @@
+{
+  "term": "Video startup time",
+  "aka": ["Startup latency", "Startup delay", "Join time"],
+  "meaning": "How long you wait between pressing play and seeing the first picture of an online film.",
+  "definition": "Streaming quality metric: time from the viewer's play request to the first displayed frame.",
+  "phrases": [
+    "it takes ages until the film begins after I press play",
+    "make our web videos begin at once after the click",
+    "waiting for the first picture when I open a show on Netflix",
+    "visitors leave because nothing happens for three seconds after they click play",
+    "tiktok clips begin the instant i swipe, how do i measure that for my app",
+    "i click, black screen, i count to four, then it begins",
+    "delay between play click and picture",
+    "online cinema where the curtain takes ages to open"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Startup Time",
+      "url": "https://docs.mux.com/guides/data-startup-time-metric",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Akamai acquires LayerX, delivering end-to-end security and real-time AI usage control to any browser. Get details",
+      "url": "https://www.akamai.com/blog/performance/enhancing-video-streaming-quality-for-exoplayer-part-2-exoplayers-buffering-strategy-how-to-lower",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

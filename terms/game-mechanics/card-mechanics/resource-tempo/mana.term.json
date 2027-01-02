@@ -1,0 +1,50 @@
+{
+  "term": "Mana",
+  "aka": [],
+  "meaning": "The magical energy you spend to play cards: each one has a price, and you only have so much of it per turn.",
+  "definition": "Resource spent to cast spells and play cards in many fantasy games.",
+  "phrases": [
+    "what is the blue number in the corner of the card",
+    "I can't play this card because I don't have enough energy",
+    "the crystals in Hearthstone that fill up every turn",
+    "what stops players from dropping their strongest card on the very first turn",
+    "magic lands you turn sideways for power to pay for spells",
+    "each card has a number, and i have five blue drops to spend",
+    "magic power needed for spells",
+    "fuel for wizard cards, when the tank is empty i can't cast"
+  ],
+  "examples": [
+    {
+      "work": "Legends of Runeterra",
+      "kind": "game",
+      "year": 2020,
+      "how": "The supply for playing cards grows by one each round."
+    },
+    {
+      "work": "Hearthstone",
+      "kind": "game",
+      "year": 2014,
+      "how": "Crystals that grow in number each turn pay for cards."
+    },
+    {
+      "work": "Magic: The Gathering",
+      "kind": "game",
+      "year": 1993,
+      "how": "Lands produce it in five colors to pay for spells."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Emergent Storytelling in Roguelike Games: From Digital Systems to Physical Play",
+      "url": "https://webthesis.biblio.polito.it/secure/38944/1/tesi.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Magic (game terminology)",
+      "url": "https://en.wikipedia.org/wiki/Magic_(game_terminology)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

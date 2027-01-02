@@ -1,0 +1,37 @@
+{
+  "term": "Rolling deployment",
+  "aka": ["Rolling update", "rolling deploy", "rolling upgrade"],
+  "meaning": "The servers are updated one after another or a few at a time, so that the others keep serving visitors and the service never closes.",
+  "definition": "Deployment strategy that replaces running instances in batches while the rest keep serving traffic.",
+  "phrases": [
+    "update our ten servers without taking the website offline",
+    "replace old copies with new ones a few at a time",
+    "during the update some visitors see the old page, others the new",
+    "we have eight servers and can't close, how do we get the new version on all",
+    "kubernetes replaces my pods one after the other when i change the image",
+    "server one goes out, comes back new, then server two goes out, and so on",
+    "replace servers one by one",
+    "changing the tires while the bus keeps driving, one wheel at a time"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Rolling deployments",
+      "url": "https://docs.aws.amazon.com/whitepapers/latest/overview-deployment-options/rolling-deployments.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "StatefulSets",
+      "url": "https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to update your game without impacting player experience (or revenue)",
+      "url": "https://gamedeveloper.com/business/how-to-update-your-game-without-impacting-player-experience-or-revenue",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

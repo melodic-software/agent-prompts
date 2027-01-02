@@ -1,0 +1,47 @@
+{
+  "term": "Environment mapping",
+  "aka": ["Reflection mapping"],
+  "meaning": "A shiny object seems to mirror its surroundings, but really shows a stored all-around picture of the place, looked up by the direction in which the view bounces off.",
+  "definition": "Reflection approximation that looks up a precomputed image of distant surroundings by reflected direction.",
+  "phrases": [
+    "make chrome look shiny without tracing any rays",
+    "car paint mirrors a city that is not really there",
+    "metal in my 3D scene looks almost black",
+    "my bumper must look shiny on a weak phone, real mirrors are too slow",
+    "the liquid metal man in terminator 2 with the room wrapped around him",
+    "i see clouds in the car's hood that are nowhere in the game",
+    "fake mirror from surroundings picture",
+    "photo of the street glued on a christmas ball so it seems to mirror",
+    "environment map",
+    "HDRI",
+    "IBL map"
+  ],
+  "examples": [
+    {
+      "work": "Flight of the Navigator",
+      "kind": "film",
+      "year": 1986,
+      "how": "The chrome spaceship mirrors the landscape."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Reflection mapping",
+      "url": "https://en.wikipedia.org/wiki/Reflection_mapping",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cubemaps (LearnOpenGL)",
+      "url": "https://learnopengl.com/Advanced-OpenGL/Cubemaps",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems, Chapter 1: Effective Water Simulation from Physical Models",
+      "url": "https://developer.nvidia.com/gpugems/gpugems/part-i-natural-effects/chapter-1-effective-water-simulation-physical-models",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

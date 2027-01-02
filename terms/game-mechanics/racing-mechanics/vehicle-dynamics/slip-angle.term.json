@@ -1,0 +1,43 @@
+{
+  "term": "Slip angle",
+  "aka": ["tire slip angle"],
+  "meaning": "In a corner the wheels do not roll exactly where they point; the small difference in degrees decides how strongly the car is held in the turn.",
+  "definition": "Angle between a wheel’s heading and its actual direction of travel.",
+  "phrases": [
+    "my wheels point one way but the car moves slightly another",
+    "calculate the sideways grip of each wheel in a driving simulation",
+    "angle between where a tire points and where it actually travels",
+    "i need the cornering force per wheel, which angle do i feed into the formula",
+    "car physics video, from above the rubber footprint is twisted against the wheel",
+    "i steer ten degrees, but the tread creeps only about seven that way",
+    "tire heading versus travel direction degrees",
+    "crossing a slope my shoes point one way but i drift a little downhill, like tires"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "FLIGHT MODEL PHYSICS",
+      "url": "https://docs.flightsimulator.com/html/Samples_And_Tutorials/Primers/Flight_Model_Physics.htm",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Absolute Drift: Zen Edition slides onto PS4 from 16th August – PlayStation.Blog",
+      "url": "https://blog.eu.playstation.com/2016/08/04/absolute-drift-zen-edition-slides-onto-ps4-from-16th-august/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Slip angle",
+      "url": "https://en.wikipedia.org/wiki/Slip_angle",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Racing and Motorsports Terms Glossary",
+      "url": "https://www.paradigmshiftracing.com/racing-basics/racing-and-motorsports-terms-glossary",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

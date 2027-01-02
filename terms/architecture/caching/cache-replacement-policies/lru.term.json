@@ -1,0 +1,44 @@
+{
+  "term": "LRU",
+  "aka": ["least recently used", "LRU eviction"],
+  "meaning": "When the store of quick copies is full, the item that nobody has touched for the longest time gets thrown out first.",
+  "definition": "Cache replacement policy that evicts the least recently used entry.",
+  "phrases": [
+    "throw out whatever has gone untouched the longest when memory is full",
+    "keep what people opened a moment ago and drop forgotten items",
+    "interview question: fixed-size store that forgets the longest untouched entry",
+    "my image viewer should forget the pictures nobody has scrolled back to in a while",
+    "android closes the apps i have not opened in ages when memory is short",
+    "i read an entry and it jumps to the front, the one at the very back drops out",
+    "hash map plus linked list eviction",
+    "clearing out the wardrobe, what i have not worn since forever goes first"
+  ],
+  "examples": [
+    {
+      "work": "Memcached",
+      "kind": "software",
+      "year": null,
+      "how": "Removes items by this principle when its memory is full."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Redis: Cache invalidation",
+      "url": "https://redis.io/glossary/cache-invalidation/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Caching with Rails (Rails Guides)",
+      "url": "https://guides.rubyonrails.org/caching_with_rails.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cache replacement policies",
+      "url": "https://en.wikipedia.org/wiki/Cache_replacement_policies",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

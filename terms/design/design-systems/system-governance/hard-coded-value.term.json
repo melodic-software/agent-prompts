@@ -1,0 +1,31 @@
+{
+  "term": "Hard-coded value",
+  "aka": ["raw value"],
+  "meaning": "A color code or exact size typed straight into one spot of a screen's code, instead of pointing to the shared named setting, so later changes pass it by.",
+  "definition": "Literal value written directly into code or design instead of referencing a design token.",
+  "phrases": [
+    "I changed our main color and some buttons are still the old blue",
+    "find every place where someone typed a color code directly",
+    "dark mode works except one box that stays bright white",
+    "rebranding took weeks because the old red was written into hundreds of places",
+    "figma shows a bare hex number on this layer instead of our brand color's name",
+    "i wrote 16px and #ff0000 right into the line and my teacher marked it",
+    "hex number written directly in stylesheet",
+    "shopkeeper painted the price on the wall instead of hanging a sign, same in web code"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Token Sets - Tokens Studio",
+      "url": "https://docs.tokens.studio/manage-tokens/token-sets",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hard-coded value",
+      "url": "https://en.wikipedia.org/wiki/Hard-coded_value",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

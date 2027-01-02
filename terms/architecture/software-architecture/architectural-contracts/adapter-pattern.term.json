@@ -1,0 +1,38 @@
+{
+  "term": "Adapter pattern",
+  "aka": ["adapter"],
+  "meaning": "Two pieces of code should work together but expect different calls, so a small go-between translates one's requests into the form the other understands.",
+  "definition": "Structural design pattern that wraps a class to expose the interface its clients expect.",
+  "phrases": [
+    "the library has different function names than my code expects",
+    "want to use an old class without changing it or my code",
+    "make a new payment provider fit the interface my shop already uses",
+    "the supplier's code wants its data in another order and i cannot touch either side",
+    "the travel plug for british sockets, but between two bits of code",
+    "i write a little class that takes my call and passes it on under another name",
+    "make two mismatched classes fit",
+    "i am a court interpreter, can something do my job between two programs"
+  ],
+  "examples": [
+    {
+      "work": "Design Patterns: Elements of Reusable Object-Oriented Software",
+      "kind": "book",
+      "year": 1994,
+      "how": "Describes it among the structural patterns."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Adapter pattern",
+      "url": "https://en.wikipedia.org/wiki/Adapter_pattern",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Adapter",
+      "url": "https://refactoring.guru/design-patterns/adapter",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

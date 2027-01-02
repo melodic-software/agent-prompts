@@ -1,0 +1,31 @@
+{
+  "term": "Taints and tolerations",
+  "aka": ["node taints and tolerations"],
+  "meaning": "Special machines carry a 'keep out' mark, and only programs with a matching pass may be placed there, so expensive hardware stays free for the work that needs it.",
+  "definition": "Scheduling mechanism in which node taints repel pods lacking matching tolerations.",
+  "phrases": [
+    "Ordinary programs fill up our expensive graphics machines",
+    "Keep everything off this machine except programs with explicit permission",
+    "My program is refused because the machine carries a mark it does not accept",
+    "random web pods sit on the gpu node and the training job finds no room",
+    "kubernetes control plane node takes no normal pods, what keeps them off",
+    "event says the node has something with noschedule that my pod does not tolerate",
+    "noschedule on node, exception on pod",
+    "staff only sign on the door, and only people with the badge may walk in"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Taints and Tolerations",
+      "url": "https://kubernetes.io/docs/concepts/scheduling-eviction/taint-and-toleration/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tenant Isolation: Amazon EKS Best Practices",
+      "url": "https://docs.aws.amazon.com/eks/latest/best-practices/tenant-isolation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

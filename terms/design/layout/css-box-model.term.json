@@ -1,0 +1,43 @@
+{
+  "term": "CSS box model",
+  "aka": ["box model"],
+  "meaning": "Every element on a web page takes up space made of its inside, a cushion around it, an edge line and outer spacing.",
+  "definition": "CSS model in which each element is a box of content, padding, border and margin.",
+  "phrases": [
+    "why is my element wider than the width I set",
+    "difference between space inside and outside the border",
+    "what adds up to the total size of a div",
+    "padding pushes my box out of the row",
+    "diagram with nested rectangles in browser developer tools",
+    "how spacing and borders work around web page items",
+    "beginner css sizes never add up",
+    "the colored layers shown when I inspect an element"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Behind the scenes of modern web browsers",
+      "url": "https://web.dev/articles/howbrowserswork.md.txt",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Intrinsic size, MDN Glossary",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Intrinsic_Size",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "8-Point Grid (Spec)",
+      "url": "https://spec.fm/specifics/8-pt-grid",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Aspect Ratio Boxes (CSS-Tricks)",
+      "url": "https://css-tricks.com/aspect-ratio-boxes/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

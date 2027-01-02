@@ -1,0 +1,38 @@
+{
+  "term": "Transaction script",
+  "aka": [],
+  "meaning": "Each user request is handled by one plain procedure that runs from top to bottom: check the input, read the database, calculate, save, answer.",
+  "definition": "Domain logic pattern organizing each request as a single procedure.",
+  "phrases": [
+    "simplest way to write business logic for a small application",
+    "one function per request that does everything from input to saving",
+    "our booking function reads data, calculates and saves in one go",
+    "i want the code for a button click written straight down, no fancy classes",
+    "old php pages where one file checked the form, ran sql, printed the result",
+    "my function is a long list of steps, first this, then that, then save",
+    "one procedure per user action",
+    "one recipe card per dish, start at the top, stop at the bottom, as code"
+  ],
+  "examples": [
+    {
+      "work": "Patterns of Enterprise Application Architecture",
+      "kind": "book",
+      "year": 2002,
+      "how": "Presents it as the simplest way to organize business logic."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Anemic domain model",
+      "url": "https://en.wikipedia.org/wiki/Anemic_domain_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Transaction Script (Catalog of Patterns of Enterprise Application Architecture)",
+      "url": "https://martinfowler.com/eaaCatalog/transactionScript.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

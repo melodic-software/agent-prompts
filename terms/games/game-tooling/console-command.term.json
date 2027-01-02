@@ -1,0 +1,37 @@
+{
+  "term": "Console command",
+  "aka": [],
+  "meaning": "A typed instruction entered while a game runs to make items appear or switch features.",
+  "definition": "Text command typed into a game’s developer console to inspect or change the running game.",
+  "phrases": [
+    "press the tilde key and type something to cheat",
+    "typed words that give me all weapons",
+    "how to teleport or spawn an enemy while testing",
+    "type a line in game to show frame numbers",
+    "add my own typed instruction for testers",
+    "the text box in the game accepts orders like godmode",
+    "developers change things live by typing",
+    "what are these slash style codes in the debug window"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Console Variables in C++ - Unreal Engine documentation",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/console-variables-cplusplus-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Advanced Topics for the AWS Metrics Gem - Open 3D Engine",
+      "url": "https://docs.o3de.org/docs/user-guide/gems/reference/aws/aws-metrics/advanced-topics/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game Design Document: Definition, Template, Example",
+      "url": "https://gamedesignskills.com/game-design/document/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

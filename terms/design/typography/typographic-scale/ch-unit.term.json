@@ -1,0 +1,31 @@
+{
+  "term": "Ch unit",
+  "aka": ["ch"],
+  "meaning": "In web page code, I want a text column about 65 letters wide that adapts itself to the font.",
+  "definition": "CSS font-relative length equal to the advance measure of the font's zero (0) glyph.",
+  "phrases": [
+    "set the paragraph width to about 65 letters in CSS",
+    "make an input box wide enough for exactly six digits",
+    "blog text runs too wide on a big monitor",
+    "readers get lost in my long lines, can css limit them by letter count",
+    "like an old terminal with 80 letters per line, but on a web page",
+    "i set the box to 300 pixels and with another font the digits no longer fit",
+    "css width counted in zeros",
+    "my typewriter fitted sixty strokes on a line, can a web page do so too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Values and Units Module Level 4 (W3C)",
+      "url": "https://www.w3.org/TR/css-values-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "length - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/length",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Exposure value",
+  "aka": ["EV"],
+  "meaning": "One number that stands for every pairing of lens opening and shutter time that lets in the same amount of light.",
+  "definition": "Logarithmic number for all f-number and shutter speed combinations giving the same exposure.",
+  "phrases": [
+    "single number for lens opening and time together",
+    "different camera settings that give the same brightness share one number",
+    "old light meter shows one figure, then many matching settings",
+    "i want to change the lens opening and quickly find the time that matches it",
+    "old hasselblad lens where the two rings are locked together and show one figure",
+    "1/125 with 8 and 1/250 with 5.6 come out equally bright, what do they share",
+    "one figure many time opening pairs",
+    "maths teacher asking for the logarithm that joins a camera's opening and time"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Physical Light Units - Unity HDRP",
+      "url": "https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@14.0/manual/Physical-Light-Units.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Exposure value",
+      "url": "https://en.wikipedia.org/wiki/Exposure_value",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

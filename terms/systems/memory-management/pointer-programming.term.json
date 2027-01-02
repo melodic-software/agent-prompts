@@ -1,0 +1,55 @@
+{
+  "term": "Pointer (programming)",
+  "aka": ["pointer"],
+  "meaning": "A stored value that does not hold the thing itself but tells where in the computer's memory the thing is.",
+  "definition": "Variable whose value is a memory address, usually that of another object.",
+  "phrases": [
+    "what does the star in front of a C variable mean",
+    "variable that holds an address instead of a value",
+    "program crashes with a segmentation fault",
+    "i want two parts of my code to change the very same data",
+    "the little arrows between boxes in a python tutor drawing",
+    "i print a variable and get a weird number like 0x7ffd",
+    "variable storing a memory address",
+    "like writing down the house number instead of carrying the house"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Effective Go",
+      "url": "https://go.dev/doc/effective_go",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SPIR-V Specification",
+      "url": "https://registry.khronos.org/SPIR-V/specs/unified1/SPIRV.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Program Analysis",
+      "url": "https://cmu-program-analysis.github.io/2024/resources/program-analysis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mathematical Topics",
+      "url": "https://gamemath.com/book/graphics.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tutorial on Static Inference of Numeric Invariants by Abstract Interpretation",
+      "url": "https://hal.science/hal-01657536/document",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

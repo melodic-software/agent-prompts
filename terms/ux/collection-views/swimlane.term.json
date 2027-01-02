@@ -1,0 +1,37 @@
+{
+  "term": "Swimlane",
+  "aka": ["swim lane"],
+  "meaning": "A long stripe across a board or chart that keeps one person's or one kind of items together.",
+  "definition": "Lane, usually horizontal, that groups cards on a board, or steps in a diagram, by owner or category.",
+  "phrases": [
+    "horizontal stripes on my task board, one per person",
+    "split the kanban board into rows for each team",
+    "the bands in a flow chart showing who does each step",
+    "group cards so urgent ones sit in their own strip",
+    "like pool lanes across a project board",
+    "separate rows on the board for each customer",
+    "the lane thing in process diagrams for departments",
+    "board needs columns for status and rows for owners"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Swimlane",
+      "url": "https://en.wikipedia.org/wiki/Swimlane",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Swimlane Flow Chart | Data Viz Project",
+      "url": "https://datavizproject.com/data-type/swimlane-flow-chart/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Understanding swimlane diagrams & what they’re used for",
+      "url": "https://www.atlassian.com/work-management/project-management/project-planning/swimlane-diagram",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

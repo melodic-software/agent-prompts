@@ -1,0 +1,43 @@
+{
+  "term": "Over-engineering",
+  "aka": [],
+  "meaning": "The solution is far more complicated than the problem needs: layers, options and machinery for a job that something simple would have done.",
+  "definition": "Designing a solution with more complexity, features or capacity than the requirements justify.",
+  "phrases": [
+    "a simple contact form built with ten services and a message queue",
+    "how do I keep my solution as simple as the task",
+    "five layers of code just to print hello",
+    "my coworker put kubernetes under a blog with ten readers",
+    "the fizzbuzz enterprise edition joke on github",
+    "i wanted to add two numbers and now i have a factory and an interface",
+    "too complex for simple need",
+    "a crane to hang up one picture frame"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Overengineering",
+      "url": "https://en.wikipedia.org/wiki/Overengineering",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to Avoid Over-Engineering",
+      "url": "https://www.wearedevelopers.com/magazine/546-how-to-avoid-over-engineering",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Keeping code simple: moving fast by avoiding over-engineering",
+      "url": "https://graphite.com/blog/keeping-code-simple",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "What Is Overengineering? » Code Simplicity",
+      "url": "https://www.codesimplicity.com/post/what-is-overengineering/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

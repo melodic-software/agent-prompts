@@ -1,0 +1,57 @@
+{
+  "term": "Destructible environment",
+  "aka": ["environmental destruction"],
+  "meaning": "Buildings, walls and objects in a game can be smashed during play, so cover disappears, new ways open and the place looks different after a fight.",
+  "definition": "Game environment whose structures and objects players can damage or destroy, often changing cover and routes.",
+  "phrases": [
+    "Game where you can blow up walls and whole buildings",
+    "I want players to break through walls to make new ways in",
+    "What is it called in Rainbow Six Siege when walls can be shot open",
+    "players camp behind the same brick corner all match, i want cover that does not last",
+    "battlefield bad company 2 where you bring down the house a sniper hides in",
+    "i shoot the wall, there is a hole, i walk through it",
+    "shooter with smashable map",
+    "my son wants a game where he may wreck the whole town"
+  ],
+  "examples": [
+    {
+      "work": "The Finals",
+      "kind": "game",
+      "year": 2023,
+      "how": "Teams bring down walls, floors and whole buildings during matches."
+    },
+    {
+      "work": "Teardown",
+      "kind": "game",
+      "year": 2020,
+      "how": "Players smash buildings to clear a route for heists."
+    },
+    {
+      "work": "Tom Clancy's Rainbow Six Siege",
+      "kind": "game",
+      "year": 2015,
+      "how": "Attackers breach walls and floors while defenders reinforce them."
+    },
+    {
+      "work": "Battlefield: Bad Company",
+      "kind": "game",
+      "year": 2008,
+      "how": "Explosives tear the walls off houses that soldiers use as cover."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Destructible environment",
+      "url": "https://en.wikipedia.org/wiki/Destructible_environment",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to Use Tile Bitmasking to Auto-Tile Your Level Layouts",
+      "url": "https://code.tutsplus.com/how-to-use-tile-bitmasking-to-auto-tile-your-level-layouts--cms-25673t",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

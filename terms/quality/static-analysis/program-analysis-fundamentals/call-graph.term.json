@@ -1,0 +1,44 @@
+{
+  "term": "Call graph",
+  "aka": [],
+  "meaning": "A map of a program that draws every function as a dot and an arrow from each one to those it uses, so you see who triggers whom.",
+  "definition": "Directed graph of functions, with an edge wherever one function may call another.",
+  "phrases": [
+    "see which functions use this one before I change it",
+    "draw a picture of which function runs which other functions",
+    "profiler showed boxes with arrows between functions",
+    "took over a huge project and want to see who starts what",
+    "doxygen pages with little boxes and arrows under every function",
+    "i click a function and lines go out to everything it runs",
+    "function arrows map",
+    "who rings whom in the office, drawn on a big sheet, only with pieces of code"
+  ],
+  "examples": [
+    {
+      "work": "KCachegrind",
+      "kind": "software",
+      "year": null,
+      "how": "Shows measured calls between functions as a graph."
+    }
+  ],
+  "sources": [
+    {
+      "title": "LLVM's Analysis and Transform Passes",
+      "url": "https://llvm.org/docs/Passes.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Greybox Fuzzing - The Fuzzing Book",
+      "url": "https://www.fuzzingbook.org/html/GreyboxFuzzer.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Call graph",
+      "url": "https://en.wikipedia.org/wiki/Call_graph",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

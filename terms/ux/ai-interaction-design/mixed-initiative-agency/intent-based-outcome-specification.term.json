@@ -1,0 +1,33 @@
+{
+  "term": "Intent-based outcome specification",
+  "aka": [],
+  "meaning": "I tell the computer what result I want, and it works out the steps itself, instead of me clicking through every command.",
+  "definition": "Interaction paradigm, named by Nielsen, in which users state the desired outcome, not the commands.",
+  "phrases": [
+    "I just want to say the result, not click through menus",
+    "describe the finished picture and let the computer work out how",
+    "asking a chatbot for a finished travel plan in one sentence",
+    "i have no idea which buttons to press, i only know what should come out",
+    "like the star trek computer, you say what you need and it sorts it out",
+    "i typed make me a birthday invitation and didn't have to choose a single tool",
+    "say goal, computer finds the way",
+    "like giving the taxi driver the address and not every turn",
+    "intent-based interaction",
+    "intent-based outcome specification"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "AI: First New UI Paradigm in 60 Years",
+      "url": "https://www.nngroup.com/articles/ai-paradigm/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Articulation Barrier: Prompt-Driven AI UX Hurts Usability",
+      "url": "https://www.uxtigers.com/post/ai-articulation-barrier",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

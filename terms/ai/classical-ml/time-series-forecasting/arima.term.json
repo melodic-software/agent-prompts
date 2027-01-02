@@ -1,0 +1,38 @@
+{
+  "term": "ARIMA",
+  "aka": ["Autoregressive integrated moving average"],
+  "meaning": "I want to forecast one series from its own past values and its own past forecast errors, after subtracting neighboring values to remove the drift.",
+  "definition": "Time series forecasting model combining autoregression, differencing and moving-average error terms, with orders p, d and q.",
+  "phrases": [
+    "classic forecasting model with three settings p, d and q",
+    "predict next month from only the past values of the same series",
+    "which forecasting method do statistics courses teach for monthly passenger numbers",
+    "only one column of old sales, the forecast should also learn from its recent misses",
+    "the r package that answers with three numbers in brackets like (1,1,2)",
+    "i look at two spiky bar charts and then pick three small whole numbers",
+    "forecast from own past plus misses",
+    "can yesterday's sales and yesterday's wrong guess predict tomorrow's bread, asks a baker"
+  ],
+  "examples": [
+    {
+      "work": "statsmodels",
+      "kind": "software",
+      "year": null,
+      "how": "Provides an ARIMA class for fitting and forecasting time series."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ARIMA models, Forecasting: Principles and Practice",
+      "url": "https://otexts.com/fpp3/arima.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Autoregressive integrated moving average",
+      "url": "https://en.wikipedia.org/wiki/Autoregressive_integrated_moving_average",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

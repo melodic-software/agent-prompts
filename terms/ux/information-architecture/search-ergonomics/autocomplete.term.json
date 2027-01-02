@@ -1,0 +1,44 @@
+{
+  "term": "Autocomplete",
+  "aka": ["Typeahead", "Autocompletion", "Autosuggest"],
+  "meaning": "While I am still typing the first letters, the program guesses the rest and offers whole words or phrases that I can accept.",
+  "definition": "Input assistance that predicts and offers completions while the user types.",
+  "phrases": [
+    "it guesses the rest of my word after I type a few letters",
+    "offer matching city names as soon as someone starts typing",
+    "Google shows possible searches under the box while I type",
+    "customers misspell street names, the form should suggest the right one meanwhile",
+    "gmail finishes my sentence in gray and i press tab to take it",
+    "i enter \"new y\" and it already offers new york",
+    "suggestions while typing",
+    "my computer finishes my sentences like my wife does"
+  ],
+  "examples": [
+    {
+      "work": "Google Search",
+      "kind": "website",
+      "year": null,
+      "how": "Suggests complete searches below the box during typing."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Subagents (Claude Code documentation)",
+      "url": "https://code.claude.com/docs/en/sub-agents",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Combobox Pattern, ARIA Authoring Practices Guide",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/combobox/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Autocomplete",
+      "url": "https://en.wikipedia.org/wiki/Autocomplete",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "term": "Q factor",
+  "aka": ["Q", "quality factor"],
+  "meaning": "A knob that decides whether a tone adjustment touches a very narrow slice of pitches or a wide, gentle region around the chosen one.",
+  "definition": "Filter parameter giving center frequency divided by bandwidth; higher values mean a narrower, sharper band.",
+  "phrases": [
+    "how do I make my tone boost narrower",
+    "knob next to frequency and gain on a sound filter",
+    "cut just one ringing note without changing the rest",
+    "what controls how sharp the bump on the curve is",
+    "my boost affects too many pitches around it",
+    "setting for width of a band in a tone control",
+    "the higher the number the thinner the spike, what is it",
+    "is it the volume or the width knob on the equalizer"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Numbers in audio",
+      "url": "https://www.dpamicrophones.com/mic-university/background-knowledge/numbers-in-audio/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Band-pass filter",
+      "url": "https://en.wikipedia.org/wiki/Band-pass_filter",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Parametric EQ? How to Use it and Why",
+      "url": "https://www.masteringbox.com/learn/parametric-eq",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

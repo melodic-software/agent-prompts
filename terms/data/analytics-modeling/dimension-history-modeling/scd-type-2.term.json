@@ -1,0 +1,40 @@
+{
+  "term": "SCD Type 2",
+  "aka": ["Type 2 SCD", "Type 2 add new row"],
+  "meaning": "When a customer moves, the old entry is kept and a new one is added with start and end dates, so old sales stay with the old address.",
+  "definition": "Slowly changing dimension method that adds a new row for each change, preserving full history.",
+  "phrases": [
+    "keep old sales under the address the customer had then",
+    "same customer appears several times with different start and end dates",
+    "see which sales region an employee belonged to last year",
+    "she moved from berlin to munich and all her earlier purchases jumped to munich, stop that",
+    "on linkedin earlier jobs stay listed with start and end month, want that for customer addresses",
+    "i see three lines for one person, and just the last has no end date",
+    "new line per change with dates",
+    "never erase the former tenant, write a fresh line with move-in and move-out days",
+    "Type 2",
+    "SCD2"
+  ],
+  "examples": [
+    {
+      "work": "The Data Warehouse Toolkit",
+      "kind": "book",
+      "year": 1996,
+      "how": "Describes adding a row as the main way to keep history."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Understand star schema and the importance for Power BI - Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/power-bi/guidance/star-schema",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Slowly changing dimension",
+      "url": "https://en.wikipedia.org/wiki/Slowly_changing_dimension",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

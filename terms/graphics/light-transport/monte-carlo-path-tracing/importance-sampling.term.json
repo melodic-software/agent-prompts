@@ -1,0 +1,31 @@
+{
+  "term": "Importance sampling",
+  "aka": [],
+  "meaning": "Aim random tries mostly where they matter, such as toward bright light, and weight each one to keep the average fair, so fewer tries give a clean result.",
+  "definition": "Monte Carlo variance reduction drawing samples in proportion to contribution, weighted by inverse probability.",
+  "phrases": [
+    "random rays mostly hit nothing useful and my picture stays grainy",
+    "send more random samples to bright areas without skewing the average",
+    "estimate a very rare event without running millions of simulations",
+    "most of my random tests land where nothing happens and waste time",
+    "pollsters who ask extra people in rare groups and then count each of them less",
+    "i throw more dots where it is bright and then divide so it stays fair",
+    "aim random tries, weight by chance",
+    "cast the net more often where the fish are, then correct the count for the lake"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Improving Efficiency, Physically Based Rendering",
+      "url": "https://pbr-book.org/4ed/Monte_Carlo_Integration/Improving_Efficiency",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Importance sampling",
+      "url": "https://en.wikipedia.org/wiki/Importance_sampling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "SNI",
+  "aka": ["Server Name Indication"],
+  "meaning": "At the start of a secure connection the browser says which website it wants, so one address can serve many sites, each with the right certificate.",
+  "definition": "TLS extension in which the client names the target hostname, letting the server choose the certificate.",
+  "phrases": [
+    "host several https sites on one address, each with its own certificate",
+    "old device gets the wrong certificate from a shared web host",
+    "provider can see which site I visit although the page is encrypted",
+    "can our firewall block one https site without decrypting anything",
+    "south korea blocked https sites in 2019 by reading this one readable field",
+    "opened https with the bare number and got a certificate for somebody else's shop",
+    "hostname in client hello unencrypted",
+    "ring at a house with ten doctors and say which one before they show a licence"
+  ],
+  "examples": [
+    {
+      "work": "RFC 6066",
+      "kind": "standard",
+      "year": 2011,
+      "how": "Defines the extension for current TLS."
+    },
+    {
+      "work": "NGINX",
+      "kind": "software",
+      "year": null,
+      "how": "Uses the name to choose the certificate for each site."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 6066: Transport Layer Security (TLS) Extensions",
+      "url": "https://www.rfc-editor.org/rfc/rfc6066.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Server Name Indication",
+      "url": "https://en.wikipedia.org/wiki/Server_Name_Indication",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

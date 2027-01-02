@@ -1,0 +1,31 @@
+{
+  "term": "BOLA",
+  "aka": ["IDOR", "Broken object level authorization", "Insecure direct object reference"],
+  "meaning": "You change the number of your order in the web address and see a stranger's order, because the site never checks whether that item is yours.",
+  "definition": "Authorization flaw in which a server serves or changes any object by ID without checking the caller's access.",
+  "phrases": [
+    "changing the number in the link shows someone else's invoice",
+    "make sure users can only open their own records",
+    "app let me load another customer's booking by editing its number",
+    "our api gives any logged-in user any document if they guess the id",
+    "parler posts were numbered in order, so someone just counted up and saved everything",
+    "i typed 1002 instead of 1001 and there was somebody else's address",
+    "access other user's record by id",
+    "hotel where my room card opens every other room too, but for an online shop"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Insecure direct object reference",
+      "url": "https://en.wikipedia.org/wiki/Insecure_direct_object_reference",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "API1:2023 Broken Object Level Authorization, OWASP",
+      "url": "https://owasp.org/API-Security/editions/2023/en/0xa1-broken-object-level-authorization/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

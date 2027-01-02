@@ -1,0 +1,50 @@
+{
+  "term": "NPC",
+  "aka": ["non-player character"],
+  "meaning": "A shopkeeper, villager or quest giver in a game who belongs to its world and is not controlled by any person playing.",
+  "definition": "Character controlled by the computer or game master rather than a player.",
+  "phrases": [
+    "what do you call the shopkeepers and villagers in a game",
+    "people in the game town who only repeat their lines",
+    "fill my game village with inhabitants nobody controls",
+    "i need a word for all the people in my game that aren't players",
+    "the guy in skyrim who took an arrow in the knee",
+    "i talk to the old man and he always says the same thing",
+    "townsfolk run by the computer",
+    "in our pen and paper round, everyone the game master speaks for"
+  ],
+  "examples": [
+    {
+      "work": "Free Guy",
+      "kind": "film",
+      "year": 2021,
+      "how": "A bank teller discovers that he is a background character in a video game."
+    },
+    {
+      "work": "Dungeons & Dragons",
+      "kind": "game",
+      "year": 1974,
+      "how": "The Dungeon Master plays everyone the party meets."
+    },
+    {
+      "work": "The Elder Scrolls V: Skyrim",
+      "kind": "game",
+      "year": 2011,
+      "how": "Townspeople trade, talk and hand out quests."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ontologically Faithful Generation of Non-Player Character Dialogues",
+      "url": "https://aclanthology.org/2024.emnlp-main.520.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Non-player character",
+      "url": "https://en.wikipedia.org/wiki/Non-player_character",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

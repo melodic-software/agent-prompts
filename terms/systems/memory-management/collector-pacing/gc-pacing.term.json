@@ -1,0 +1,25 @@
+{
+  "term": "GC pacing",
+  "aka": ["GC pacer", "garbage collector pacing"],
+  "meaning": "The system constantly adjusts when to start its automatic memory cleanup and how hard to work, so that it finishes just before memory reaches the planned limit.",
+  "definition": "Garbage collector control logic deciding when concurrent collection starts and how hard it works.",
+  "phrases": [
+    "who decides how early Go starts its background memory cleanup",
+    "keep the cleanup from falling behind when my server creates objects fast",
+    "cleanup uses too much processor time or finishes too late under load",
+    "cleanup in my service begins too soon and eats processor, what steers that",
+    "go has something that plans the cleanup so it ends right at the memory goal",
+    "i see cleanup speed up and slow down by itself when traffic changes",
+    "plan cleanup start and effort automatically",
+    "runner who chooses his speed to arrive just before the gate closes, for memory cleaning"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "A Guide to the Go Garbage Collector",
+      "url": "https://go.dev/doc/gc-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

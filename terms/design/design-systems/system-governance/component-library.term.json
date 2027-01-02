@@ -1,0 +1,31 @@
+{
+  "term": "Component library",
+  "aka": ["UI library", "UI component library"],
+  "meaning": "A package of ready-made, coded buttons, forms and menus that programmers install and reuse instead of building each one again.",
+  "definition": "Collection of reusable, tested UI components that developers install and use in their projects.",
+  "phrases": [
+    "every project builds its own buttons and forms from scratch again",
+    "ready-made buttons, menus and dialogs to install for my React app",
+    "what kind of thing are Material UI and Bootstrap",
+    "i don't want to code yet another date picker, someone must have made one",
+    "chakra, ant design or mantine, what do you call things like that",
+    "i type npm install and then i have fifty finished screen pieces",
+    "npm package ready ui parts",
+    "like a hardware store for app makers, with doors and handles off the shelf"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Introduction - Radix Primitives",
+      "url": "https://www.radix-ui.com/primitives/docs/overview/introduction",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design Systems 101 - Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/design-systems-101/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

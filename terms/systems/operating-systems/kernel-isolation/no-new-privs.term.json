@@ -1,0 +1,25 @@
+{
+  "term": "no_new_privs",
+  "aka": ["No new privileges", "PR_SET_NO_NEW_PRIVS"],
+  "meaning": "A one-way switch by which a program gives up, for itself and everything it starts, any chance of gaining more rights through launching special programs.",
+  "definition": "Irreversible Linux process flag preventing execve from granting new privileges, as through set-user-ID files.",
+  "phrases": [
+    "sudo suddenly refuses to work inside my container",
+    "Make sure a program and its children can never become administrator",
+    "Kubernetes setting that forbids privilege escalation: what does it do in Linux?",
+    "plugin that my service launches must not gain root through some setuid file",
+    "the bit a normal linux user must set before seccomp accepts his rules",
+    "sudo says a flag is set which prevents it from running as root",
+    "block setuid gain for children forever",
+    "can a linux program swear that it and its kids never get to be boss"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "No New Privileges Flag - The Linux Kernel documentation",
+      "url": "https://docs.kernel.org/userspace-api/no_new_privs.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

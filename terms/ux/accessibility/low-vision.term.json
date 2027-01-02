@@ -1,0 +1,49 @@
+{
+  "term": "Low vision",
+  "aka": [],
+  "meaning": "People who can see somewhat but poorly even with glasses, and may need things much bigger or stronger in contrast.",
+  "definition": "Visual impairment that glasses, lenses or surgery cannot fully correct, short of total blindness.",
+  "phrases": [
+    "my grandma zooms everything and still struggles to read",
+    "design for people who see badly but are not blind",
+    "users who need huge text and high contrast",
+    "blurry or tunnel sight, how should my app cope",
+    "person holds the phone very close to their face",
+    "glasses do not fix it but they can still see",
+    "interface breaks when text is enlarged a lot",
+    "partially sighted players cannot read the tiny HUD"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Understanding Success Criterion 1.4.11: Non-text Contrast - W3C",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "XBOX Accessibility Guideline 102 - Microsoft Game Dev | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/102",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Video Game Accessibility Basics: How to Make Your Game More Accessible",
+      "url": "https://unity.com/blog/video-game-accessibility-basics",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Understanding How We Make Accessible Games: Perspectives from The Games Industry and Players with Disabilities",
+      "url": "https://etheses.whiterose.ac.uk/id/eprint/36768/1/Kulik_206052439_Thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dark Mode vs. Light Mode: Which Is Better?",
+      "url": "https://www.nngroup.com/articles/dark-mode/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

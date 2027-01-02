@@ -1,0 +1,31 @@
+{
+  "term": "Chain replication",
+  "aka": [],
+  "meaning": "Copies of data stand in a line: every change enters at the first server, is passed from one to the next, and only the last confirms it and answers reads.",
+  "definition": "Data replication along a line of replicas: writes enter at the head, the tail serves reads.",
+  "phrases": [
+    "servers in a row, each passing the write to the next",
+    "every read should see the latest write, with high write throughput",
+    "storage where the first server takes writes and the last serves reads",
+    "my main server sends every change to all copies itself and its network is full",
+    "the van renesse and schneider paper with a head and a tail server",
+    "a tells b, b tells c, and only c tells me it is saved",
+    "head middle tail storage servers",
+    "a bucket line at a fire, and only the last person shouts done"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Chain Replication for Supporting High Throughput and Availability (van Renesse and Schneider)",
+      "url": "https://www.cs.cornell.edu/home/rvr/papers/OSDI04.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Replication (computing)",
+      "url": "https://en.wikipedia.org/wiki/Replication_(computing)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "term": "Garbage in, garbage out",
+  "aka": ["GIGO"],
+  "meaning": "If you feed a computer wrong or messy information, the answer will be wrong too, no matter how clever the program.",
+  "definition": "Principle that flawed input data yields flawed output, however sound the processing.",
+  "phrases": [
+    "wrong numbers entered so the report is useless",
+    "saying that bad input gives bad results",
+    "smart program gives nonsense because its information was wrong",
+    "my forecast is nonsense because staff typed guesses into the form",
+    "computer science joke about rubbish going in and rubbish coming out",
+    "i entered my height in the wrong unit and the calculator said something silly",
+    "bad input bad output principle",
+    "cook saying rotten ingredients make rotten soup even with a great recipe"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Introduction to Data-Centric AI - MIT",
+      "url": "https://dcai.csail.mit.edu/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AI in Product Development: What It Is, Use Cases, and Best Practices (2026)",
+      "url": "https://www.jamasoftware.com/requirements-management-guide/artificial-intelligence-in-product-development/ai-in-product-development/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Player Space Gyro and Alternatives Explained",
+      "url": "https://gyrowiki.jibbsmart.com/blog:player-space-gyro-and-alternatives-explained",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

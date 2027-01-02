@@ -1,0 +1,25 @@
+{
+  "term": "Renewal reminder",
+  "aka": ["renewal notice", "auto-renewal notice", "subscription renewal reminder"],
+  "meaning": "An email arrives some days before your yearly subscription is charged again and tells you the date, the amount and how to cancel.",
+  "definition": "Notice before a subscription auto-renews, stating date, price and how to cancel.",
+  "phrases": [
+    "charged for another year because nobody warned me beforehand",
+    "tell customers before the yearly charge so nobody is surprised",
+    "email saying my subscription will be charged again next week",
+    "customers want refunds because the yearly payment caught them off guard",
+    "godaddy mails me weeks before my web address is billed once more",
+    "got a mail: on march 3 we will take 59 dollars, click here to stop",
+    "heads-up email before annual charge",
+    "the letter from my insurance that it goes on another year, but for apps"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Customer emails",
+      "url": "https://docs.stripe.com/billing/revenue-recovery/customer-emails",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

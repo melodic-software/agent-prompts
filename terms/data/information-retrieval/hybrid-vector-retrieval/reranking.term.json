@@ -1,0 +1,33 @@
+{
+  "term": "Reranking",
+  "aka": [],
+  "meaning": "A quick search first grabs a rough short list; then a slower, smarter check puts only those few results into a better order.",
+  "definition": "Later ranking stage that rescores retrieved candidates with a more accurate, costlier model.",
+  "phrases": [
+    "the right answer is in the top 50 but not near the top",
+    "use a slow accurate model on only the first hundred results",
+    "second step after document search, before the chatbot reads the passages",
+    "our chatbot fetches the right paragraph at place 30 and then reads only five",
+    "cohere sells a model that takes my hits and puts them in a better order",
+    "first it grabs a hundred in a flash, then it thinks hard and shuffles them",
+    "second pass sorts shortlist carefully",
+    "like job applications: skim all the resumes, then interview the last ten properly",
+    "reranker",
+    "re-ranker"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Introducing Contextual Retrieval (Anthropic)",
+      "url": "https://www.anthropic.com/news/contextual-retrieval",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rerankers and Two-Stage Retrieval - Pinecone",
+      "url": "https://www.pinecone.io/learn/series/rag/rerankers/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

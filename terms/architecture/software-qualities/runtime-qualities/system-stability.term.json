@@ -1,0 +1,37 @@
+{
+  "term": "System stability",
+  "aka": ["Stability"],
+  "meaning": "It runs for weeks under everyday load and bursts without crashing, freezing, slowing down more and more, or needing a restart.",
+  "definition": "Ability to operate over long periods under load and disturbances without crashing or degrading.",
+  "phrases": [
+    "program crashes every few hours and I have to restart it",
+    "want a server that runs for months without freezing",
+    "game freezes after long sessions although it starts fine",
+    "our shop server has to be rebooted every monday or it crawls",
+    "cyberpunk 2077 on the old playstation kept closing itself, how do we avoid that",
+    "the longer i leave it open the slower it gets and then it hangs",
+    "no crashes, no freezes, runs nonstop",
+    "my tablet game always falls over, can you make it stand up better"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Stress testing",
+      "url": "https://grafana.com/docs/k6/v2.3.x/testing-guides/test-types/stress-testing.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Chapter 1 – Fundamentals of Web Application Performance Testing | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/previous-versions/msp-n-p/bb924356(v=pandp.10)",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Resource Management in Aurora Serverless - Marc's Blog",
+      "url": "https://brooker.co.za/blog/2024/07/29/aurora-serverless.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

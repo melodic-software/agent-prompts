@@ -1,0 +1,31 @@
+{
+  "term": "Boring technology",
+  "aka": ["boring tech"],
+  "meaning": "Picking old, widely used tools whose weaknesses everyone already knows, instead of the exciting new one nobody has run for years.",
+  "definition": "Mature, widely used technology with well-known failure modes, deliberately chosen as the default.",
+  "phrases": [
+    "why do senior engineers prefer the old database over the exciting new one",
+    "pick tools that will not surprise us at three in the morning",
+    "small web shop wants dependable software that many people already know",
+    "our last trendy framework died after a year, i want something that just lasts",
+    "essay by a former etsy engineer about sticking with mysql and php",
+    "every problem i have with this database was answered online back in 2009",
+    "proven unexciting software stack",
+    "grandpa's tractor still starts every morning, give me programs like that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Choose Boring Technology",
+      "url": "https://mcfunley.com/choose-boring-technology",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Choose Boring Technology (talk)",
+      "url": "https://boringtechnology.club/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

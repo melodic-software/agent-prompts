@@ -1,0 +1,31 @@
+{
+  "term": "International address format",
+  "aka": ["address format"],
+  "meaning": "Where street, town and postcode go on a letter differs by country, so a form must not demand a state or ZIP code from everyone.",
+  "definition": "Country-specific components and ordering of a postal address, such as street, locality, region and postal code.",
+  "phrases": [
+    "checkout demands a state, but my country has none",
+    "order form that works for customers in Japan, Ireland and Brazil",
+    "house number belongs after the street name in Germany",
+    "parcels to japan come back because our label has the lines in the wrong order",
+    "amazon changes the delivery boxes when i choose another country",
+    "the form says my postcode is missing, but we have none in hong kong",
+    "street town postcode order per country",
+    "i sort letters, and in hungary the town comes before the street"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Addresses (GOV.UK Design System)",
+      "url": "https://design-system.service.gov.uk/patterns/addresses/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Address format",
+      "url": "https://en.wikipedia.org/wiki/Address_format",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

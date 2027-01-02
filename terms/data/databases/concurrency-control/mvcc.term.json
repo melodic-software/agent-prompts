@@ -1,0 +1,44 @@
+{
+  "term": "MVCC",
+  "aka": ["multiversion concurrency control"],
+  "meaning": "Readers and writers do not block each other, because a change adds a new copy of the record. Anyone already reading goes on seeing the older copy.",
+  "definition": "Concurrency control that keeps multiple row versions so each transaction reads a consistent snapshot.",
+  "phrases": [
+    "long reports freeze everyone who wants to save something",
+    "let people read steadily while others are changing the same rows",
+    "why PostgreSQL keeps old copies of rows after every update",
+    "can the accounting report run for an hour without stopping the cashiers",
+    "hidden xmin and xmax values on every postgres row, what are they part of",
+    "i changed a row in one window, the other still shows the old text, no waiting",
+    "old row versions, readers never wait",
+    "publisher prints a new edition, but people with the previous one may finish their book"
+  ],
+  "examples": [
+    {
+      "work": "Oracle Database",
+      "kind": "software",
+      "year": null,
+      "how": "Rebuilds older versions for readers from its undo data."
+    },
+    {
+      "work": "PostgreSQL",
+      "kind": "software",
+      "year": null,
+      "how": "Keeps old row versions in the table until they are cleaned up."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Introduction to MVCC, PostgreSQL documentation",
+      "url": "https://www.postgresql.org/docs/current/mvcc-intro.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Multiversion concurrency control",
+      "url": "https://en.wikipedia.org/wiki/Multiversion_concurrency_control",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

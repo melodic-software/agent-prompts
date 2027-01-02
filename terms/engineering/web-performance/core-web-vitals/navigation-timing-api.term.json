@@ -1,0 +1,31 @@
+{
+  "term": "Navigation Timing API",
+  "aka": ["Navigation Timing"],
+  "meaning": "A browser feature that gives your code exact times for each step of opening the page: address lookup, connecting, server answer, reading the page, finished loading.",
+  "definition": "Browser API giving timestamps for each stage of loading the current document.",
+  "phrases": [
+    "read how long connecting and server answer took for this visit",
+    "measure the steps of opening a page from my own code",
+    "our page opens slowly abroad, is it the connection or the server",
+    "need numbers for dns, connect and first answer of each visit in my own log",
+    "the figures chrome shows for the html document in the network tab, but read by javascript",
+    "my script should say how many milliseconds it took until the page was all there",
+    "javascript page load milliseconds breakdown",
+    "like a train log, departure, border, arrival, but for opening a web page"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Navigation Timing Level 2",
+      "url": "https://www.w3.org/TR/navigation-timing-2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Navigation timing - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Performance_API/Navigation_timing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

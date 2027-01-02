@@ -1,0 +1,37 @@
+{
+  "term": "Subtractive color mixing",
+  "aka": ["subtractive color", "subtractive mixing"],
+  "meaning": "Why paints, inks or stacked colored filters get darker when combined: each one swallows part of the light, as when yellow and blue paint make green.",
+  "definition": "Color mixing by inks, pigments or filters, each absorbing part of the spectrum.",
+  "phrases": [
+    "mixing all my paints gives a dark muddy brown",
+    "make overlapping colors darken like ink on paper",
+    "why do printers use cyan, magenta and yellow",
+    "every extra layer of ink makes my poster darker, how do i plan that",
+    "rebelle app gives green from blue and yellow, my other app gives gray",
+    "i drop blue food coloring into yellow water and get green",
+    "paint ink filter mixing darker",
+    "i wear my red and my green sunglasses together and see almost nothing"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Media Queries Level 5, W3C",
+      "url": "https://www.w3.org/TR/mediaqueries-5/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Time-Varying BRDFs",
+      "url": "https://cseweb.ucsd.edu/%7Eravir/tvcg.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Subtractive color",
+      "url": "https://en.wikipedia.org/wiki/Subtractive_color",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

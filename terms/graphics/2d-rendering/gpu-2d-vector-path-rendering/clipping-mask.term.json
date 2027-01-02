@@ -1,0 +1,31 @@
+{
+  "term": "Clipping mask",
+  "aka": ["clip mask"],
+  "meaning": "One shape limits where another picture is visible: pupils show only inside the eye white, a pattern only inside a letter, and everything outside is hidden.",
+  "definition": "Shape or layer whose area limits where other layers are visible.",
+  "phrases": [
+    "pupil sticks out of the eye when my flat character looks sideways",
+    "show a photo only inside the shape of a letter",
+    "animated online avatar whose irises vanish behind the eyelids",
+    "stripes should only be on the shirt, not spill onto the background",
+    "procreate layer with a little arrow that paints only on the layer below",
+    "i paint all over but color shows up only where my cat is",
+    "picture visible only inside shape",
+    "star cookie cutter on dough with a printed picture, only the star part stays"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Clipping - Spine User Guide",
+      "url": "https://esotericsoftware.com/spine-clipping",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Clipping Mask - Live2D Manual",
+      "url": "https://docs.live2d.com/en/cubism-editor-manual/clipping-mask/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

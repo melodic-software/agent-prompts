@@ -1,0 +1,31 @@
+{
+  "term": "Origin shield",
+  "aka": ["origin shielding"],
+  "meaning": "All the worldwide delivery locations send their missing-file requests through one chosen middle location, so that our own server is asked only once instead of by each of them.",
+  "definition": "Extra centralized CDN caching layer through which all cache misses pass to the origin server.",
+  "phrases": [
+    "every delivery location worldwide asks my server for the same new file",
+    "put one extra collecting point between the delivery network and my server",
+    "live stream: too many delivery locations hit our video server at once",
+    "new game patch, and two hundred cdn cities each pull it from my one small server",
+    "cloudfront offers an extra layer and says to pick the region nearest to my server",
+    "my server log shows requests from one delivery city only, not from everywhere",
+    "single cdn hub before my server",
+    "all branch shops order through one central warehouse so the farmer gets a single call"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Amazon CloudFront: Origin Shield",
+      "url": "https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/origin-shield.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Content delivery network",
+      "url": "https://en.wikipedia.org/wiki/Content_delivery_network",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

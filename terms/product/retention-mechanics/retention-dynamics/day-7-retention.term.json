@@ -1,0 +1,37 @@
+{
+  "term": "Day-7 retention",
+  "aka": ["D7 retention"],
+  "meaning": "Of all the people who first opened an app on the same date, the share who are using it again one week later.",
+  "definition": "N-day retention for day 7: common indicator of early habit formation.",
+  "phrases": [
+    "how many new people come back one week after installing",
+    "check whether newcomers start a habit in their first week",
+    "mobile game numbers for players still around after a week",
+    "people try it over the weekend, who is there again the next weekend",
+    "publisher rejected our game because too few testers were left after seven days",
+    "100 installed on monday, 18 played again the following monday",
+    "still there seven days later, percentage",
+    "kid got a toy last sunday, does he pick it up this sunday"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Retention | Documentation - Roblox Creator Hub",
+      "url": "https://create.roblox.com/docs/production/analytics/retention",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary • Unity 6.7 User Manual • 6000.7 • Unity Editor",
+      "url": "https://docs.unity.com/en-us/engine/6000.7/manual/glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to Add Gamification to Your App: The Complete Guide",
+      "url": "https://trophy.so/blog/how-to-add-gamification-to-your-app",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

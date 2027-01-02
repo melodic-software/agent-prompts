@@ -1,0 +1,37 @@
+{
+  "term": "Basis Universal",
+  "aka": ["BasisU"],
+  "meaning": "A way to shrink surface images for 3D models into one small file, which each phone or computer quickly turns into the packed form its own graphics chip reads.",
+  "definition": "Open texture compression system whose files are transcoded on each device to a GPU-supported format.",
+  "phrases": [
+    "one compressed image file that works on every phone's graphics chip",
+    "3D web page needs separate picture files for iPhone, Android and desktop",
+    "shrink model surface images without filling up graphics memory",
+    "android and iphone want different packed pictures, i want to ship only one",
+    "google and binomial gave away a picture squeezer for 3d on the web",
+    "the file gets unpacked on the phone into whatever that phone likes best",
+    "one compressed texture, every gpu",
+    "travel plug adapter, but for picture files on graphics cards"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "KTX File Format Specification 2.0",
+      "url": "https://registry.khronos.org/KTX/specs/2.0/ktxspec.v2.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Texture settings - TexturePacker",
+      "url": "https://www.codeandweb.com/texturepacker/documentation/texture-settings",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Basis Universal repository",
+      "url": "https://github.com/BinomialLLC/basis_universal",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

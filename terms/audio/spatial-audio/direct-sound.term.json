@@ -1,0 +1,49 @@
+{
+  "term": "Direct sound",
+  "aka": [],
+  "meaning": "The first arrival of a sound that comes straight to you without bouncing off anything.",
+  "definition": "Sound travelling straight from source to listener, before any reflection.",
+  "phrases": [
+    "the part you hear before any echoes",
+    "sound going straight from source to ear",
+    "separate the clean voice from the room bounces",
+    "what gets blocked when a wall is between us",
+    "first arrival in a room recording",
+    "dry straight line part of a game sound",
+    "first spike in an impulse measurement",
+    "why close microphones sound clear with little room"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Spatial audio",
+      "url": "https://developers.meta.com/horizon/design/spatial_audio/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "5 Physiological acoustics, psychoacoustics and perception",
+      "url": "https://www.tonmeister.ca/main/textbook/intro_to_sound_recordingch6.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Acoustics Chapter One: Reverb",
+      "url": "https://cmtext.com/acoustics/chapter1_reverb.php",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sound localization",
+      "url": "https://en.wikipedia.org/wiki/Sound_localization",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sound Fields, Terms and Definitions",
+      "url": "https://www.acoustic-glossary.co.uk/sound-fields.htm",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

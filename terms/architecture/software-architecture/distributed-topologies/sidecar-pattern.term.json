@@ -1,0 +1,31 @@
+{
+  "term": "Sidecar pattern",
+  "aka": ["sidecar"],
+  "meaning": "Next to each running program, a second helper program starts and stops with it and takes care of side jobs such as logging or encryption.",
+  "definition": "Deployment pattern: helper container or process sharing the main application's life cycle to provide supporting features.",
+  "phrases": [
+    "add encryption and logging to a service without changing its code",
+    "a helper container runs beside every one of our app containers",
+    "same monitoring for services written in different programming languages",
+    "ten teams each write their own retry and certificate code, can something sit beside the app instead",
+    "istio puts an envoy proxy next to each app, what is that trick called",
+    "kubernetes shows two containers in my pod and i only wrote one",
+    "extra container alongside app, same pod",
+    "motorcycle with a little passenger seat bolted to it, but for server programs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Sidecar pattern",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/sidecar",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sidecar Containers",
+      "url": "https://kubernetes.io/docs/concepts/workloads/pods/sidecar-containers/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

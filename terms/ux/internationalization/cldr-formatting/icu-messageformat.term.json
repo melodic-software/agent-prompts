@@ -1,0 +1,34 @@
+{
+  "term": "ICU MessageFormat",
+  "aka": ["ICU message syntax"],
+  "meaning": "A widely used way to write one translatable sentence with curly-brace slots and alternatives inside, so \"1 file\" and \"5 files\" both come out right.",
+  "definition": "ICU syntax for translatable messages with placeholders and variants selected by plural, gender or other values.",
+  "phrases": [
+    "translation file is full of curly braces with plural, one, other",
+    "one sentence that says \"1 message\" or \"3 messages\" in every language",
+    "translators need to choose wording by number or by he and she",
+    "we glue sentences from pieces, but translators want one sentence with all the cases in it",
+    "react-intl lines like {count, plural, one {# item}}, what is that writing called",
+    "weird text with curly brackets inside curly brackets and the word select",
+    "curly bracket sentence with number cases",
+    "a fill-in-the-blanks sentence that picks its own ending",
+    "MessageFormat",
+    "ICU MessageFormat",
+    "MF1"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Formatting Messages, ICU User Guide",
+      "url": "https://unicode-org.github.io/icu/userguide/format_parse/messages/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to handle pluralization across languages | SimpleLocalize",
+      "url": "https://simplelocalize.io/blog/posts/pluralization-guide/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

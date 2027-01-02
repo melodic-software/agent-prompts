@@ -1,0 +1,31 @@
+{
+  "term": "Hard multi-tenancy",
+  "aka": [],
+  "meaning": "Customers who may be hostile share one computing platform, so each is walled off as if on separate hardware, and even a successful break-in cannot reach the others.",
+  "definition": "Multi-tenancy assuming mutually hostile tenants, enforced by strong isolation boundaries.",
+  "phrases": [
+    "strangers run their own code on our servers, how do we fully isolate them",
+    "one customer could hack another through our shared platform, want the strongest separation",
+    "our hosting service runs untrusted customer programs side by side",
+    "clients do not trust each other and all run on our one kubernetes, is a namespace enough",
+    "aws lambda runs code of total strangers on the same servers, how is that kept apart",
+    "i rent out computing time to unknown people and some of them will try to attack",
+    "untrusted tenants, virtual machine level separation",
+    "prison cells, not office cubicles, for the people who rent space on our servers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Tenant Isolation: Amazon EKS Best Practices",
+      "url": "https://docs.aws.amazon.com/eks/latest/best-practices/tenant-isolation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Multi-tenancy",
+      "url": "https://kubernetes.io/docs/concepts/security/multi-tenancy/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

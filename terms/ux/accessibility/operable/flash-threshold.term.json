@@ -1,0 +1,31 @@
+{
+  "term": "Flash threshold",
+  "aka": ["general flash and red flash thresholds"],
+  "meaning": "The limit on how often, how large and how strongly a picture, including bright red, may blink before it risks causing seizures in sensitive viewers.",
+  "definition": "Combined general and red flash limits on luminance change, frequency and area, below which flashing is considered safe.",
+  "phrases": [
+    "how much blinking is allowed before a video becomes dangerous",
+    "make sure our game trailer does not trigger seizures",
+    "Pokémon episode that sent children to hospital, what limit did it break",
+    "our club video has strobe lights, is it safe for people with epilepsy",
+    "cinemas put up a warning for incredibles 2, how much flicker is too much",
+    "the screen went white and black very fast and my friend started shaking",
+    "three blinks per second seizure limit",
+    "how fast may my stage strobe go in a video before it gets dangerous"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Understanding Success Criterion 2.3.1: Three Flashes or Below Threshold",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Web accessibility for seizures and physical reactions - Accessibility | MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/Guides/Seizure_disorders",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

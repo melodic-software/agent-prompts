@@ -1,0 +1,37 @@
+{
+  "term": "Tiled shading",
+  "aka": ["Tiled lighting"],
+  "meaning": "Light is calculated in small screen squares: all dots in one square share a single short list of lamps, instead of each lamp being drawn separately.",
+  "definition": "Shading technique that lights each screen tile's pixels using only that tile's light list.",
+  "phrases": [
+    "color whole blocks of pixels using one shared list of lamps",
+    "many overlapping lamps are slow because each is drawn on its own",
+    "how can a battlefield game show so many explosions lighting the ground",
+    "drawing one glowing ball per lamp kills me, do the light sum block by block instead",
+    "battlefield 3 on ps3 lit the picture in 64 by 64 blocks",
+    "i see faint squares in the light when too many lamps sit in one place",
+    "light the screen block by block",
+    "paint the wall square by square, each square with just the paints it needs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Filament - Filament",
+      "url": "https://google.github.io/filament/main/filament.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tiled Shading",
+      "url": "https://www.cse.chalmers.se/~uffe/tiled_shading_preprint.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Primer On Efficient Rendering Algorithms & Clustered Shading",
+      "url": "https://www.aortiz.me/2018/12/21/CG.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

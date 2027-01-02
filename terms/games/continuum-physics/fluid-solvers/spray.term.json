@@ -1,0 +1,37 @@
+{
+  "term": "Spray",
+  "aka": [],
+  "meaning": "The fine drops that fly through the air when waves crash, a boat hits the water or a waterfall lands.",
+  "definition": "Liquid droplets thrown airborne; in effects, whitewater particles above the surface.",
+  "phrases": [
+    "tiny drops flying off the top of a breaking wave",
+    "my ocean looks flat and lacks flying drops where waves hit rocks",
+    "storm scene at sea with a mist of drops blown off the waves",
+    "my speedboat cuts through waves but nothing flies up at the front",
+    "maid of the mist boat at niagara, everybody gets wet without touching the river",
+    "my glasses get wet when i only stand near the waterfall",
+    "little water droplets in air waves",
+    "the salty wet dust that comes off the ocean when it is windy"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Liquid Particles - Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/physics/fluid/type/domain/liquid/particles.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Improving the Realism of Real-Time Simulation of Fluids in Computer Games",
+      "url": "https://projekter.aau.dk/projekter/files/76946426/Thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GodotOceanWaves (open source project)",
+      "url": "https://github.com/2Retr0/GodotOceanWaves",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

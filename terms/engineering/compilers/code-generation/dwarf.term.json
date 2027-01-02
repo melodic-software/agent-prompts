@@ -1,0 +1,31 @@
+{
+  "term": "DWARF",
+  "aka": [],
+  "meaning": "The widespread open standard for notes inside a finished program that tell a debugger which source line and variable each machine instruction and memory place belongs to.",
+  "definition": "Standard debugging information format mapping machine code to source lines, variables, types and stack frames.",
+  "phrases": [
+    "how does the debugger know which source line is running",
+    "debugger shows only addresses, no line numbers or variable names",
+    "which format does compiling with -g put into Linux programs",
+    "my crash report has only hex numbers, i want file and line back",
+    "gdb needs it to print my local variables by name",
+    "after strip the file is much smaller and gdb knows nothing anymore",
+    "debug information format elf files",
+    "programmer thing named after snow white's little friends, goes together with elf"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DWARF Debugging Information Format",
+      "url": "https://dwarfstd.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DWARF",
+      "url": "https://en.wikipedia.org/wiki/DWARF",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Linking",
+  "aka": ["link editing"],
+  "meaning": "Each source file was translated separately into machine code. Now the pieces are joined into one program that can run, with every call between them connected to the right place.",
+  "definition": "Build step combining object files and libraries into an executable or library.",
+  "phrases": [
+    "Every file compiles fine, but then I get an unresolved external symbol error",
+    "Turn several .o files into one program that runs",
+    "The step after compiling in C that makes the exe",
+    "main.c calls a function in other.c and gcc says undefined reference",
+    "visual studio shows lnk2019, which step is failing there",
+    "i have main.o and math.o now, and neither of them can be started",
+    "join object files into executable",
+    "sleeves, collar and back are cut, now sew them into a shirt, but for programs"
+  ],
+  "examples": [
+    {
+      "work": "GNU ld",
+      "kind": "software",
+      "year": null,
+      "how": "Joins object files and libraries into programs on many Unix-like systems."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Options (LD)",
+      "url": "https://sourceware.org/binutils/docs/ld/Options.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Linker (computing)",
+      "url": "https://en.wikipedia.org/wiki/Linker_(computing)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "mold: A Modern Linker",
+      "url": "https://github.com/rui314/mold",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

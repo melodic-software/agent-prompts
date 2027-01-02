@@ -1,0 +1,31 @@
+{
+  "term": "WasmGC",
+  "aka": ["WebAssembly garbage collection"],
+  "meaning": "Programs from languages that clean up memory automatically run in the browser as compact compiled code, using the browser's own cleaner instead of bringing one along.",
+  "definition": "WebAssembly extension adding garbage-collected struct and array types for managed languages.",
+  "phrases": [
+    "compile Kotlin or Dart for the browser without shipping a memory manager",
+    "my compiled Java web program is huge because it includes its runtime",
+    "let the browser free objects made by compiled code",
+    "our kotlin web app ships its own memory cleaner, can we drop that",
+    "google sheets calculates faster since its java code runs compiled in the browser",
+    "flutter web build has a --wasm switch that needs a newer browser, why",
+    "managed languages compiled for browser smaller",
+    "tenant uses the building's cleaning crew instead of hiring his own, for compiled web apps"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "WebAssembly Garbage Collection (WasmGC) now enabled by default in Chrome",
+      "url": "https://developer.chrome.com/blog/wasmgc",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A new way to bring garbage collected programming languages efficiently to WebAssembly",
+      "url": "https://v8.dev/blog/wasm-gc-porting",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

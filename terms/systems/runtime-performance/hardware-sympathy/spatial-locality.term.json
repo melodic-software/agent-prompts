@@ -1,0 +1,31 @@
+{
+  "term": "Spatial locality",
+  "aka": [],
+  "meaning": "The tendency of a program that has just used one piece of data to need its direct neighbors in memory next, so keeping related things side by side helps.",
+  "definition": "Locality of reference in which addresses near a recent access are likely accessed soon.",
+  "phrases": [
+    "going through a grid row by row is faster than column by column",
+    "arrange data so that things used together sit next to each other",
+    "why is walking a linked list slower than walking an array",
+    "i swapped the two for loops over my image and it became five times faster",
+    "the rows before columns example from every c programming course",
+    "i read one number and the fifteen beside it come along for free",
+    "neighbors in memory used next",
+    "i fetch one egg and take the whole carton because the next one is beside it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Locality of reference",
+      "url": "https://en.wikipedia.org/wiki/Locality_of_reference",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Row Major vs Column Major Vector",
+      "url": "https://www.scratchapixel.com/lessons/mathematics-physics-for-computer-graphics/geometry/row-major-vs-column-major-vector.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

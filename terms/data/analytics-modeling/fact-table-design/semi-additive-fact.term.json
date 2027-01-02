@@ -1,0 +1,31 @@
+{
+  "term": "Semi-additive fact",
+  "aka": ["Semi-additive measure"],
+  "meaning": "Account balances or stock levels may be added up over all branches, but adding Monday's level to Tuesday's gives a meaningless figure.",
+  "definition": "Fact that can be summed across some dimensions but not all, typically not time.",
+  "phrases": [
+    "monthly stock total is thirty times too high",
+    "account balances are added over days, but should not be",
+    "add up inventory over warehouses, but not over weeks",
+    "report says we own 3000 bikes in june, but it just summed 100 bikes for 30 days",
+    "my banking app shows 500 every day this week, that doesn't mean i have 3500",
+    "adding the shops together works, adding the days together gives rubbish",
+    "stock sum over days wrong",
+    "twenty hotel guests tonight and the same twenty tomorrow are not forty guests"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Additive, Semi-Additive, and Non-Additive Facts - Kimball Group",
+      "url": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/additive-semi-additive-non-additive-fact/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fact table",
+      "url": "https://en.wikipedia.org/wiki/Fact_table",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

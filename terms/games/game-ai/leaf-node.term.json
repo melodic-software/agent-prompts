@@ -1,0 +1,49 @@
+{
+  "term": "Leaf node",
+  "aka": ["leaf"],
+  "meaning": "The end box in a branching decision chart, where the character actually does or checks something.",
+  "definition": "Behavior tree node without children that performs an action or checks a condition.",
+  "phrases": [
+    "the bottom boxes in the character decision tree",
+    "node that actually does the walking or attacking",
+    "the end of a branch with no children",
+    "where do the real actions go in the tree",
+    "in my AI diagram, the final boxes that act",
+    "the part that returns success or failure after doing work",
+    "tasks at the tips of the enemy logic chart",
+    "condition checks at the very ends of branches"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Photon Quantum 3 | Bot SDK Behaviour Tree",
+      "url": "https://doc.photonengine.com/quantum/v3/addons/bot-sdk/bt",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Behavior Trees in Robotics and AI: An Introduction",
+      "url": "https://arxiv.org/pdf/1709.00084",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Decision-making AI in digital games",
+      "url": "https://www.diva-portal.org/smash/get/diva2%3A1673140/FULLTEXT01.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Behavior trees for AI: How they work",
+      "url": "https://www.gamedeveloper.com/programming/behavior-trees-for-ai-how-they-work",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Behavior Tree Starter Kit - Game AI Pro",
+      "url": "https://www.gameaipro.com/GameAIPro/GameAIPro_Chapter06_The_Behavior_Tree_Starter_Kit.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

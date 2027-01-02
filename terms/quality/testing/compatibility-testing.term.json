@@ -1,0 +1,37 @@
+{
+  "term": "Compatibility testing",
+  "aka": [],
+  "meaning": "Checking that a program works on many different devices and setups, not only yours.",
+  "definition": "Testing that software works across different hardware, operating systems, drivers, browsers or versions.",
+  "phrases": [
+    "game runs on my PC but crashes on others",
+    "check the app on many different phones",
+    "test with various graphics cards and drivers",
+    "which devices and system versions do we need to try",
+    "lab full of old and new machines for testing",
+    "does it work with this controller and that headset",
+    "players with a certain chip get a black screen",
+    "make sure an update still works on older systems"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "How to Create and Design an App in 5 Steps | Figma",
+      "url": "https://www.figma.com/resource-library/how-to-design-an-app/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Compatibility testing",
+      "url": "https://en.wikipedia.org/wiki/Compatibility_testing",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Game development stages shown through 3D environment design software",
+      "url": "https://game-ace.com/blog/game-development-stages/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

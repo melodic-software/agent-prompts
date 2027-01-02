@@ -1,0 +1,37 @@
+{
+  "term": "Sequential impulses",
+  "aka": ["SI", "sequential impulse solver", "projected Gauss-Seidel", "PGS"],
+  "meaning": "Calming a pile of touching objects by fixing one contact at a time with a tiny push, going around all of them again and again until everything nearly agrees.",
+  "definition": "Iterative constraint solver that applies corrective impulses to contacts and joints one at a time, over repeated iterations.",
+  "phrases": [
+    "how do physics engines work out a whole stack of touching boxes",
+    "want a simple way to resolve many contacts and joints together",
+    "stack gets steadier when I raise the number of solver iterations",
+    "my engine handles one bump fine but a pile of twenty goes mad",
+    "erin catto's box2d lite talk, looping over touching points with small kicks",
+    "fix one touch, that spoils the next, fix that, go round again until it is calm",
+    "repeated small corrections per contact",
+    "like straightening a row of pictures, each nudge shifts the next, so you do several rounds"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Solver2D (Box2D blog)",
+      "url": "https://box2d.org/posts/2024/02/solver2d/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PhysX: Rigid Body Dynamics",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.4.1/docs/RigidBodyDynamics.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Allen Chou: Game Physics: Stability - Warm Starting",
+      "url": "https://allenchou.net/2014/01/game-physics-stability-warm-starting/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

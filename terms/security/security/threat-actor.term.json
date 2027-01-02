@@ -1,0 +1,43 @@
+{
+  "term": "Threat actor",
+  "aka": ["adversary", "attacker"],
+  "meaning": "The person or group behind an attack or planning one: criminals, spies, insiders or troublemakers.",
+  "definition": "Individual or group that carries out, or intends, harmful action against systems or data.",
+  "phrases": [
+    "What do security people call the bad guys?",
+    "report names a hacker group behind the attack",
+    "list who might want to break into our system",
+    "is an angry employee counted like a hacker",
+    "profile of a criminal gang targeting hospitals",
+    "the one doing the hacking, formal word",
+    "state spies trying to get into networks",
+    "my threat model needs who we are defending against"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 4046: Multicast Security (MSEC) Group Key Management Architecture",
+      "url": "https://www.rfc-editor.org/rfc/rfc4046",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "STAC: When Innocent Tools Form Dangerous Chains to Jailbreak LLM Agents",
+      "url": "https://arxiv.org/pdf/2509.25624v2",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Privilege escalation",
+      "url": "https://en.wikipedia.org/wiki/Privilege_escalation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AI Agents Are Here. So Are the Threats.",
+      "url": "https://unit42.paloaltonetworks.com/agentic-ai-threats/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

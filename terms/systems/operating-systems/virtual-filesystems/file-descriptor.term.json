@@ -1,0 +1,44 @@
+{
+  "term": "File descriptor",
+  "aka": ["fd"],
+  "meaning": "The small number a program gets when it opens something on disk or a connection, and then uses to say which one it wants to read, write or close.",
+  "definition": "Small per-process integer that refers to an open file, socket or pipe.",
+  "phrases": [
+    "what do the numbers 0, 1 and 2 mean in shell redirection",
+    "what number does a program get back when it opens something",
+    "2>&1 in a shell script, what are those numbers",
+    "my c program reads two files at once, how does it say which one it means",
+    "fs.open in node.js hands me an integer that i need later for reading and closing",
+    "i printed what open gave back and it just says 3",
+    "integer you get after opening a file",
+    "cloakroom attendant: a program hands in a number and gets its own file back"
+  ],
+  "examples": [
+    {
+      "work": "Linux",
+      "kind": "software",
+      "year": null,
+      "how": "Shows the open ones of every process as numbered links."
+    }
+  ],
+  "sources": [
+    {
+      "title": "select(2), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man2/select.2.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Static Analyzer Options, GCC manual",
+      "url": "https://gcc.gnu.org/onlinedocs/gcc/Static-Analyzer-Options.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "File descriptor",
+      "url": "https://en.wikipedia.org/wiki/File_descriptor",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

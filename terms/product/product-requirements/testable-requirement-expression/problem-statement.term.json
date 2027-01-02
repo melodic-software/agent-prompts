@@ -1,0 +1,31 @@
+{
+  "term": "Problem statement",
+  "aka": [],
+  "meaning": "A short written description of what is wrong, for whom and why it matters, agreed on before work starts and without naming a fix.",
+  "definition": "Concise description of an issue: the gap between current and desired state, who is affected, why.",
+  "phrases": [
+    "everybody on the project has a different idea of what we are fixing",
+    "how to write down the trouble without already naming the answer",
+    "the first paragraph of my thesis should say what is wrong and why",
+    "we need two sentences that everyone signs before anyone starts working",
+    "school project form: who has the trouble, what is it, why does it matter",
+    "i write who suffers, from what and since when, and leave out my idea",
+    "short text saying what is wrong",
+    "like a police report about the trouble, only facts, no cure"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Problem statement",
+      "url": "https://en.wikipedia.org/wiki/Problem_statement",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Why platform engineering fails to scale: Product and adoption design in practice",
+      "url": "https://www.redhat.com/de/blog/why-platform-engineering-fails-scale-product-and-adoption-design-practice",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

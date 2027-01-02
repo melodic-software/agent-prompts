@@ -1,0 +1,31 @@
+{
+  "term": "Model synthesis",
+  "aka": [],
+  "meaning": "Give the computer one small 3D example, and it builds a much bigger, different structure in which every neighboring piece fits as it did in the example.",
+  "definition": "Merrell's constraint-solving algorithm building large models whose local neighborhoods all match an example model.",
+  "phrases": [
+    "build a whole castle from one small example model",
+    "older method by Paul Merrell that came before the tile-collapse trick",
+    "3D pieces should only touch in ways found in my sample",
+    "i built one little house corner in 3d and want a whole town like it",
+    "2009 thesis from north carolina, small shape in, enormous castle out",
+    "i give it three blocks stuck together and get back a giant weird tower",
+    "bigger 3d structure from small example",
+    "lego robot looks at my small wall and goes on building in the same manner"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Model synthesis",
+      "url": "https://en.wikipedia.org/wiki/Model_synthesis",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Model Synthesis (Paul Merrell)",
+      "url": "https://paulmerrell.org/model-synthesis/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

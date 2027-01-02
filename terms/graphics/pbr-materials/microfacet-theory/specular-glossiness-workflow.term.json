@@ -1,0 +1,31 @@
+{
+  "term": "Specular-glossiness workflow",
+  "aka": ["spec/gloss workflow", "specular workflow"],
+  "meaning": "The older way to describe computer-made materials with two pictures: one for the color and strength of the shine, one where white means smooth.",
+  "definition": "PBR texturing workflow that authors surfaces with diffuse, specular color and glossiness maps.",
+  "phrases": [
+    "my old model has a shine color picture and a smoothness picture",
+    "convert shine color and smoothness images for a newer game engine",
+    "set the reflection color of nonmetals by hand for each spot",
+    "downloaded an old asset with a gloss image but no metal image, what now",
+    "unity's other standard material where you pick a shine color instead of a metal slider",
+    "one picture is colorful on black, the other is white where it's slick",
+    "shine color plus gloss, no metalness",
+    "miniature painter confused, one image for gloss and another for its tint"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Unity Manual: Metallic mode",
+      "url": "https://docs.unity3d.com/Manual/StandardShaderMaterialParameterMetallic.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Marmoset: PBR Texture Conversion",
+      "url": "https://marmoset.co/posts/pbr-texture-conversion/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

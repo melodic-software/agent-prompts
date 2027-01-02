@@ -1,0 +1,31 @@
+{
+  "term": "Hoare triple",
+  "aka": [],
+  "meaning": "One compact statement with three parts: what is true before, the piece of code, and what will be true after it has run.",
+  "definition": "Assertion {P} C {Q}: if precondition P holds and command C terminates, postcondition Q holds.",
+  "phrases": [
+    "what do curly braces before and after a command mean in a proof",
+    "write before condition, code and after condition on one line",
+    "notation {P} C {Q} in a lecture on program proofs",
+    "how do i write in one short line what a command needs and what it achieves",
+    "software foundations chapter with double curly braces left and right of a command",
+    "three things in a row, x is 1, then add one, then x is 2",
+    "before, code, after, single formula",
+    "sandwich with code as the ham and two claims as the bread"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Hoare triple",
+      "url": "https://en.wikipedia.org/wiki/Hoare_triple",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Propositional Dynamic Logic (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/logic-dynamic/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

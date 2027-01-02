@@ -1,0 +1,69 @@
+{
+  "term": "Parry",
+  "aka": ["parrying"],
+  "meaning": "Pressing defend at the exact moment a blow arrives knocks the weapon aside and leaves the attacker wide open.",
+  "definition": "Timed defense that deflects an attack, usually opening the attacker to a counterattack.",
+  "phrases": [
+    "tap the shield just before the hit and the enemy stumbles",
+    "I want defending to be a risky timing move with a big payoff",
+    "swatting away a knight's sword in Dark Souls and then stabbing him",
+    "holding my shield is dull, i want a gutsy way to turn his swing against him",
+    "metal gear rising, push the stick toward the attacker and hit, raiden knocks it away",
+    "i flick my shield, his sword goes flying sideways and he is stunned",
+    "swat attack away, enemy left open",
+    "my fencing coach says beat his blade off the line at the right instant"
+  ],
+  "examples": [
+    {
+      "work": "Clair Obscur: Expedition 33",
+      "kind": "game",
+      "year": 2025,
+      "how": "Timed defense works even in turn-based fights and allows counters."
+    },
+    {
+      "work": "Dark Souls",
+      "kind": "game",
+      "year": 2011,
+      "how": "A shield swat opens the enemy to a deadly stab."
+    },
+    {
+      "work": "Street Fighter III: 3rd Strike",
+      "kind": "game",
+      "year": 1999,
+      "how": "Tapping toward an attack at impact cancels its damage."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ELDEN RING Introduction Part 4 - Combat Guide",
+      "url": "https://www.bandainamcoent.com/pt_br/news/elden-ring-introduction-part-4-combat-guide",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Combat System Design for Action Games: Key Concepts and Styles",
+      "url": "https://dl.digra.org/index.php/dl/article/download/2805/2789/2848",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "glossary.infil.net",
+      "url": "https://glossary.infil.net/json/glossary.json",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Onimusha: Way of the Sword proves the parry formula is far from stale, you just need to get freaky with it | PC Gamer",
+      "url": "https://www.pcgamer.com/au/games/action/onimusha-way-of-the-sword-proves-the-parry-formula-is-far-from-stale-you-just-need-to-get-freaky-with-it/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Jump to content",
+      "url": "https://en.wiktionary.org/wiki/Appendix:Glossary_of_fighting_games",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

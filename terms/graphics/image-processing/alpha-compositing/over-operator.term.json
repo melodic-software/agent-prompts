@@ -1,0 +1,34 @@
+{
+  "term": "Over operator",
+  "aka": ["Source-over", "over", "A over B", "over merge"],
+  "meaning": "Lay a partly see-through picture on top of another: solid parts hide what is behind, clear parts show it, and soft edges mix the two.",
+  "definition": "Porter-Duff operator that places the source over the destination according to source alpha.",
+  "phrases": [
+    "put a cut-out person in front of a new background with soft edges",
+    "formula for a half see-through layer on top of another",
+    "dark smoke should cover the background instead of brightening it",
+    "my logo with its soft shadow has to blend nicely onto any photo",
+    "what does the normal mode in photoshop's layer list do with half-clear pixels",
+    "foggy window on top of the street picture, i still see the street through it",
+    "top layer hides bottom by opacity",
+    "tinted glass laid on a drawing: the thicker it is, the less shows below",
+    "merge",
+    "over",
+    "over operation"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Compositing and Blending Level 1",
+      "url": "https://www.w3.org/TR/compositing-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Alpha compositing",
+      "url": "https://en.wikipedia.org/wiki/Alpha_compositing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

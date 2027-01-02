@@ -1,0 +1,31 @@
+{
+  "term": "Message replay",
+  "aka": ["Event replay", "Log replay"],
+  "meaning": "Old messages that were kept are sent through again from a chosen point, for example to repair results after a bug was fixed.",
+  "definition": "Reprocessing of retained messages from an earlier point, for recovery, rebuilding or new consumers.",
+  "phrases": [
+    "bug is fixed, now run last week's messages through again",
+    "new program should process everything that happened before it existed",
+    "customer server was down, resend all the missed webhook calls",
+    "our totals were calculated wrong since monday, feed the same events in from then",
+    "stripe lets me click resend on old events, want that for my own system",
+    "i rewind the stream to yesterday and everything gets processed a second time",
+    "rewind stream reprocess old events",
+    "play the tape from tuesday once more so the new clerk hears every order"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Archiving and replaying events (Amazon EventBridge)",
+      "url": "https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-archive.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Democratizing Scalable Cloud Applications: Transactional Stateful Functions on Streaming Dataflows",
+      "url": "https://arxiv.org/pdf/2512.17429",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

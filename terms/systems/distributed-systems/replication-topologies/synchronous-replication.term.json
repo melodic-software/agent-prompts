@@ -1,0 +1,38 @@
+{
+  "term": "Synchronous replication",
+  "aka": [],
+  "meaning": "A change counts as saved only after the other machines have stored it too, so nothing confirmed is lost, but every save takes longer.",
+  "definition": "Data replication that acknowledges a write only after the required replicas have stored it.",
+  "phrases": [
+    "no confirmed payment may be lost if the main server burns down",
+    "saving got slow since we added the second data center",
+    "wait until the other copy has it before saying saved",
+    "boss says zero lost bookings even if the building floods",
+    "postgres hangs on every save when its only named standby is switched off",
+    "i press save and it waits until both servers have written it down",
+    "every copy confirms before done",
+    "notary only stamps once both copies of the contract are signed and filed"
+  ],
+  "examples": [
+    {
+      "work": "PostgreSQL",
+      "kind": "software",
+      "year": null,
+      "how": "Can make commits wait for confirmation from standby servers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PostgreSQL documentation: Log-Shipping Standby Servers",
+      "url": "https://www.postgresql.org/docs/current/warm-standby.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Replication (computing)",
+      "url": "https://en.wikipedia.org/wiki/Replication_(computing)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

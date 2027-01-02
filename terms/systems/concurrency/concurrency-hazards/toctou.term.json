@@ -1,0 +1,31 @@
+{
+  "term": "TOCTOU",
+  "aka": ["Time-of-check to time-of-use", "TOCTOU race"],
+  "meaning": "The program first checks that something is allowed or exists, then acts on it, but in the short gap between, someone changes it, and the answer is no longer true.",
+  "definition": "Race condition in which state changes between a check and the action that relies on it.",
+  "phrases": [
+    "file was there when I checked but gone when I opened it",
+    "attacker swaps the file between the permission check and opening it",
+    "two people both saw the last seat as free and both booked it",
+    "security review says calling access and then open is a hole, why is that",
+    "hackers won a tesla at pwn2own with some check first, use later trick",
+    "balance said 50, i withdraw 50, but another withdrawal slipped in just before mine",
+    "gap between test and action exploited",
+    "mum looked, the cookie jar was full, she turned round and it was empty"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CWE-367: Time-of-check Time-of-use (TOCTOU) Race Condition",
+      "url": "https://cwe.mitre.org/data/definitions/367.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "TOCTOU",
+      "url": "https://en.wikipedia.org/wiki/TOCTOU",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

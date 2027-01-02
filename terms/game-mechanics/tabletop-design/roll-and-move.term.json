@@ -1,0 +1,51 @@
+{
+  "term": "Roll-and-move",
+  "aka": ["roll / spin and move"],
+  "meaning": "You throw dice, go that many spaces along a track, and then do whatever it says where you stop. There is hardly any choice.",
+  "definition": "Movement mechanism where a die or spinner sets distance and the landing space sets effects.",
+  "phrases": [
+    "kids' board game where the dice decide how far your pawn goes",
+    "why does my board game feel like pure luck and no decisions",
+    "Monopoly: throw two dice, walk around the board, pay rent",
+    "i'm tired of games where i just go where the dice send me",
+    "the game of life: spin the wheel, drive that many spaces, read the square",
+    "four, one two three four, oh no, back to the start",
+    "dice walk spaces follow square",
+    "grandma's goose board, you throw, you walk and maybe you land in the well"
+  ],
+  "examples": [
+    {
+      "work": "Mario Party",
+      "kind": "game",
+      "year": 1998,
+      "how": "Players hit a dice block to travel around a board between minigames"
+    },
+    {
+      "work": "The Game of Life",
+      "kind": "game",
+      "year": 1960,
+      "how": "A spinner decides how far each car drives"
+    },
+    {
+      "work": "Cluedo",
+      "kind": "game",
+      "year": 1949,
+      "how": "Dice decide how far suspects walk between rooms"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Board game",
+      "url": "https://en.wikipedia.org/wiki/Board_game",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Outdated game mechanisms - Skeleton Code Machine",
+      "url": "https://www.skeletoncodemachine.com/p/outdated-game-mechanisms",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

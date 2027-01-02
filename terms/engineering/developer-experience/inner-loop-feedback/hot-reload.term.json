@@ -1,0 +1,55 @@
+{
+  "term": "Hot reload",
+  "aka": ["Hot reloading"],
+  "meaning": "I change a file while the program is running, and the change appears in it at once, without restarting or losing where I was.",
+  "definition": "Injecting changed code or assets into a running program, usually preserving its state.",
+  "phrases": [
+    "my change shows up in the running app without a restart",
+    "stop losing my place in the app every time I edit code",
+    "swap a texture on disk and see it change in the running game",
+    "after each change i have to log in again and click back to the same screen",
+    "flutter shows my new color at once and the counter keeps its number",
+    "i save the file and the button in the open app turns red, nothing closes",
+    "update running program, keep its state",
+    "changing the tire while the car keeps driving, is that possible with code",
+    "live coding",
+    "live edit",
+    "hot module replacement",
+    "HMR",
+    "hot reloading"
+  ],
+  "examples": [
+    {
+      "work": "Flutter",
+      "kind": "software",
+      "year": null,
+      "how": "Injects changed code into a running app and keeps its state."
+    },
+    {
+      "work": "Vite",
+      "kind": "software",
+      "year": null,
+      "how": "Replaces changed modules in the browser during development."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hot reload, Flutter documentation",
+      "url": "https://docs.flutter.dev/tools/hot-reload",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "bevy_asset documentation",
+      "url": "https://docs.rs/bevy_asset/latest/bevy_asset/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "esbuild: API",
+      "url": "https://esbuild.github.io/api/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

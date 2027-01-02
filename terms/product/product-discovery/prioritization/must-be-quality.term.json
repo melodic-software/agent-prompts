@@ -1,0 +1,31 @@
+{
+  "term": "Must-be quality",
+  "aka": ["basic need", "basic expectation", "must-have"],
+  "meaning": "A feature that customers take for granted: nobody praises it when it is there, but everyone is angry when it is missing.",
+  "definition": "Kano model category customers take for granted: absence causes strong dissatisfaction, presence goes unnoticed.",
+  "phrases": [
+    "nobody mentions hot water in a hotel until there is none",
+    "which features will people only notice when they are gone",
+    "guests complained about dirty sheets but never praised clean ones",
+    "we added fancy extras, but customers leave because the simplest things are broken",
+    "nobody picks an airline because it lands safely, they just expect it",
+    "my phone makes calls, i never said thanks for that, but otherwise i'd return it",
+    "basic feature everybody simply expects",
+    "toilet paper in a restaurant, no one claps for it, but forget it once"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Kano model",
+      "url": "https://en.wikipedia.org/wiki/Kano_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Requirements Prioritization Techniques: 7 Methods",
+      "url": "https://www.jamasoftware.com/requirements-management-guide/requirements-gathering-and-management-processes/requirements-prioritization-techniques/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "term": "Software build",
+  "aka": ["build"],
+  "meaning": "One packaged, runnable version of a program or game made at a certain moment, usually with a number.",
+  "definition": "Runnable version of a program produced from a particular state of its source and assets.",
+  "phrases": [
+    "the testers ask which version of the game they got",
+    "file we send to QA to install and play",
+    "turn my project into something people can run",
+    "each night we get a new numbered version",
+    "it works in the editor but not in the packaged one",
+    "what do you call one compiled copy of the app",
+    "bug appears only in version 452 of the game",
+    "make me an executable I can hand to a friend"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Shader variants (Unity Manual)",
+      "url": "https://docs.unity3d.com/Manual/shader-variants.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Build Definition",
+      "url": "https://techterms.com/definition/build",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "BUILD Definition & Meaning | Dictionary.com",
+      "url": "https://www.dictionary.com/browse/build",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Monkey Island 2: LeChuck's Revenge",
+      "url": "https://en.wikipedia.org/wiki/Monkey_Island_2:_LeChuck's_Revenge",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "What Is CI/CD? | IBM",
+      "url": "https://www.ibm.com/think/topics/ci-cd",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

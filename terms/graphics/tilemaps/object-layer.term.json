@@ -1,0 +1,31 @@
+{
+  "term": "Object layer",
+  "aka": ["object group"],
+  "meaning": "A separate sheet in a map editor where you drop things like doors, enemies and start spots anywhere, not locked to squares.",
+  "definition": "Tilemap layer holding freely placed objects rather than tiles in grid cells.",
+  "phrases": [
+    "where do I put spawn points in my tile map editor",
+    "place items on a map without snapping to the squares",
+    "Tiled has a layer for rectangles and points, what is it",
+    "mark trigger areas on top of my level art",
+    "store enemy positions with extra properties in the map file",
+    "layer that is not tiles but things with names",
+    "my game should read door locations from the level file",
+    "draw an invisible box on the map that the code finds"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Working with Objects - Tiled Documentation",
+      "url": "https://doc.mapeditor.org/en/stable/manual/objects/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Phaser.Tilemaps.ObjectLayer - Phaser v4.3.0 | Phaser",
+      "url": "https://docs.phaser.io/api-documentation/class/tilemaps-objectlayer",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Beacon API",
+  "aka": ["sendBeacon", "navigator.sendBeacon"],
+  "meaning": "A built-in browser function that hands over a small last message for the site's computer, which still gets delivered after the visitor closes the page.",
+  "definition": "Browser API that queues a small asynchronous POST with sendBeacon(), deliverable even as the page unloads.",
+  "phrases": [
+    "Last bit of usage data is lost when people close the tab",
+    "Send a small message home without delaying the next page",
+    "Record how long someone read an article when they leave",
+    "my request is cancelled when visitors leave, so the reading time never arrives",
+    "google analytics still counts me when i close the tab, how",
+    "i close the page and one last tiny message still goes out",
+    "javascript send data on page close",
+    "throw the postcard into the box while already running for the train, in javascript"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Beacon - W3C",
+      "url": "https://www.w3.org/TR/beacon/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Beacon API - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Beacon_API",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Web beacon",
+      "url": "https://en.wikipedia.org/wiki/Web_beacon",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

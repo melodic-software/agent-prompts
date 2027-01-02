@@ -1,0 +1,46 @@
+{
+  "term": "Aspect ratio",
+  "aka": ["Picture aspect ratio", "Frame aspect ratio"],
+  "meaning": "How wide a picture is compared with how high it is, whatever its size: boxy, wide or upright.",
+  "definition": "Ratio of picture width to height, written as two numbers such as 16:9 or 2.39:1.",
+  "phrases": [
+    "how wide a picture is compared to its height",
+    "two numbers with a colon that describe a picture shape",
+    "why does The Grand Budapest Hotel keep changing its picture shape",
+    "my print got cropped because the paper had other proportions than the photo",
+    "instagram makes me pick square, portrait or landscape before posting",
+    "when i drag only one side of the photo everybody gets fat",
+    "width to height relation",
+    "i build frames, what is long side versus short side called on a screen",
+    "format",
+    "aspect ratio"
+  ],
+  "examples": [
+    {
+      "work": "Mommy",
+      "kind": "film",
+      "year": 2014,
+      "how": "Its unusual square picture is part of the story."
+    },
+    {
+      "work": "The Grand Budapest Hotel",
+      "kind": "film",
+      "year": 2014,
+      "how": "Different time periods have differently shaped pictures."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Technical Note TN2162: Uncompressed Y'CbCr Video in QuickTime Files",
+      "url": "https://developer.apple.com/library/archive/technotes/tn2162/_index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Aspect ratio (image)",
+      "url": "https://en.wikipedia.org/wiki/Aspect_ratio_(image)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "SQL injection",
+  "aka": ["SQLi"],
+  "meaning": "Someone types a piece of database command into a login or search box, and the website runs it, revealing, changing or deleting stored records.",
+  "definition": "Injection attack in which user input alters a SQL statement, executing the attacker's commands on the database.",
+  "phrases": [
+    "typing ' OR 1=1 into the login box let me in",
+    "stop a search field from letting strangers read our customer tables",
+    "comic about a boy called Bobby Tables whose name deletes student records",
+    "our customer table was emptied through the product search, how did they do that",
+    "how teenagers got talktalk's customer data in 2015 through an old web page",
+    "i typed a single quote in the search box and got a database error",
+    "database commands typed into form",
+    "i wrote 'and cross out all other names' on the list and the archive clerk obeyed"
+  ],
+  "examples": [
+    {
+      "work": "OWASP Top 10",
+      "kind": "standard",
+      "year": 2003,
+      "how": "Lists injection flaws among the major risks of web applications."
+    }
+  ],
+  "sources": [
+    {
+      "title": "SQL injection",
+      "url": "https://en.wikipedia.org/wiki/SQL_injection",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SQL Injection",
+      "url": "https://owasp.org/www-community/attacks/SQL_Injection",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

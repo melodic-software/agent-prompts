@@ -1,0 +1,38 @@
+{
+  "term": "Minidump",
+  "aka": ["minidump file"],
+  "meaning": "A small file that a Windows program leaves behind when it dies, with just enough of its state to send to the makers for study.",
+  "definition": "Compact Windows crash dump holding a selected subset of process state, such as threads, stacks and modules.",
+  "phrases": [
+    "game died on Windows and left a small .dmp file, what is it",
+    "want crash details from customers without sending gigabytes of memory",
+    "blue screen saved a little file, can someone read the cause",
+    "our program dies on customers' pcs, i need a small file they can email",
+    "the windows blue screen files that bluescreenview opens",
+    "i double-click the .dmp file and visual studio shows where it stopped",
+    "small windows failure file with stacks",
+    "just the last page of the diary, not the entire book, from a dead windows program"
+  ],
+  "examples": [
+    {
+      "work": "Windows",
+      "kind": "software",
+      "year": null,
+      "how": "Can save a small memory dump after a system crash."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Minidump Files, Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/debug/minidump-files",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Core dump",
+      "url": "https://en.wikipedia.org/wiki/Core_dump",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

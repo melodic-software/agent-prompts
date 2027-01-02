@@ -1,0 +1,31 @@
+{
+  "term": "LINDDUN",
+  "aka": [],
+  "meaning": "You want a named checklist method for finding how a planned system could harm people's private lives, with seven kinds of trouble spelled out by the letters of its name.",
+  "definition": "KU Leuven privacy threat modeling framework named for its seven threat categories.",
+  "phrases": [
+    "checklist like STRIDE but for harm to people's private information",
+    "method with seven letters for finding data risks in a system design",
+    "workshop cards to spot how our app could expose or track users",
+    "need a step by step method to catch snooping risks before we build the app",
+    "belgian university card deck with threats like linking, identifying and detecting",
+    "our teacher had us go through seven letters and look for data dangers in a diagram",
+    "seven letter acronym data protection threats",
+    "sounds a bit like lindt chocolate, a letter code for snooping risks in software"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "LINDDUN privacy threat modeling",
+      "url": "https://linddun.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Threat Modeling Cheat Sheet",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

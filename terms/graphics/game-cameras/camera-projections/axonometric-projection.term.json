@@ -1,0 +1,31 @@
+{
+  "term": "Axonometric projection",
+  "aka": ["axonometry"],
+  "meaning": "An object is drawn turned so that several sides show at once; parallel edges stay parallel and distant parts do not shrink, whatever the exact angle.",
+  "definition": "Orthographic projection of a rotated object showing several sides, covering isometric, dimetric and trimetric projection.",
+  "phrases": [
+    "drawing of a building from above at an angle where nothing shrinks",
+    "show three sides of an object and still measure its edges",
+    "architecture drawings where far walls are as big as near ones",
+    "teacher says the lines running away must never meet, what kind of drawing is that",
+    "lego instructions show the model from an angle, far edge as long as the near one",
+    "i see top, front and side at once and all the lines run side by side",
+    "angled drawing without vanishing point",
+    "tilted house as if photographed from miles away, far corner no smaller than the near one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Axonometric projection",
+      "url": "https://en.wikipedia.org/wiki/Axonometric_projection",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Layman’s Guide To Projection in Videogames – Significant Bits",
+      "url": "https://significant-bits.com/a-laymans-guide-to-projection-in-videogames/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

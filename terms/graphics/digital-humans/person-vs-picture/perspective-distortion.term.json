@@ -1,0 +1,31 @@
+{
+  "term": "Perspective distortion",
+  "aka": [],
+  "meaning": "Sizes and depth in a picture look unnatural because of how near or far the camera stood, such as a huge nose in a close selfie.",
+  "definition": "Unnatural rendering of relative size and depth, caused by camera distance and viewing conditions.",
+  "phrases": [
+    "why does my nose look so big in selfies",
+    "how far away should I stand so a face looks natural",
+    "mountains look much closer to the town in the picture than in reality",
+    "in my phone portrait i look like a different person, my ears are gone",
+    "selfie stick pictures where the hand holding the stick is gigantic",
+    "my feet look enormous because the camera was right in front of them",
+    "too close camera big nose face",
+    "i sculpt heads from photos and the proportions never match the real person"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "View, Android API reference",
+      "url": "https://developer.android.com/reference/android/view/View",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Perspective distortion",
+      "url": "https://en.wikipedia.org/wiki/Perspective_distortion",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

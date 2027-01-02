@@ -1,0 +1,31 @@
+{
+  "term": "Polite live region",
+  "aka": ["aria-live polite"],
+  "meaning": "The voice that reads the page to blind users mentions a small update only after it finishes its current sentence, instead of cutting in.",
+  "definition": "Live region whose updates screen readers announce at the next pause, without interrupting.",
+  "phrases": [
+    "Announce search result count to blind users without interrupting them",
+    "My spoken page updates keep cutting off the sentence being read",
+    "Cart says item added, but blind shoppers should hear it calmly",
+    "every little update talks over the article and my blind users are annoyed",
+    "twitter shows new posts waiting, the voice should mention that only when it is done",
+    "the voice reads my line to the end and then says three new mails",
+    "spoken update waits its turn",
+    "like a well-behaved child who waits until the grown-ups stop talking, for page messages"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "ARIA live regions",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Guides/Live_regions",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Accessible notifications with ARIA live regions",
+      "url": "https://www.sarasoueidan.com/blog/accessible-notifications-with-aria-live-regions-part-1/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

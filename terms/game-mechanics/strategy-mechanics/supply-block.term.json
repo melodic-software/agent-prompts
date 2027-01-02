@@ -1,0 +1,31 @@
+{
+  "term": "Supply block",
+  "aka": ["supply blocked", "housed"],
+  "meaning": "You cannot make more troops because you forgot to build enough houses or depots, so production sits idle.",
+  "definition": "State of being unable to produce units because the population cap is reached.",
+  "phrases": [
+    "game will not let me train more soldiers",
+    "says I need more houses and my barracks stop",
+    "my production froze because I hit the limit",
+    "forgot to build depots and everything stalled",
+    "not enough room for new units mid battle",
+    "why is my army not growing even with money",
+    "beginner mistake of running out of space for troops",
+    "additional pylons required, what is this problem called"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Designing Spectator Interfaces for Competitive Video Games",
+      "url": "https://publications.lib.chalmers.se/records/fulltext/224247/224247.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A 'Nod' to the Construction Yard",
+      "url": "https://gamedeveloper.com/design/a-nod-to-the-construction-yard",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

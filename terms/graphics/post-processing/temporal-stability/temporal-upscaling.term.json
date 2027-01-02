@@ -1,0 +1,37 @@
+{
+  "term": "Temporal upscaling",
+  "aka": ["temporal upscaler", "temporal upsampling", "temporal super resolution"],
+  "meaning": "The game draws fewer pixels than the screen has, then combines several slightly shifted frames into a sharp full-size picture, so it runs faster.",
+  "definition": "Reconstruction of high-resolution frames from jittered low-resolution frames, reprojected using motion vectors.",
+  "phrases": [
+    "game runs faster but still looks almost like full 4K",
+    "build a sharp big picture from several smaller frames",
+    "which graphics option gives more frames without a blocky image",
+    "laptop manages only 30 fps at full size, and the smaller size looks mushy",
+    "the dlss switch in cyberpunk that gives me more fps",
+    "i set it to balanced, the game runs smoother and looks nearly the same",
+    "low resolution frames combined into 4k",
+    "laying several shaky phone snaps over each other to read a sign, but live"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Temporal Super Resolution, Unreal Engine documentation",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/temporal-super-resolution-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Temporal Upscaling",
+      "url": "https://documentation.beamng.com/support/troubleshooting/antialiasing_upscaling/temporal_upscaling/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Survey of Temporal Antialiasing Techniques",
+      "url": "https://diglib.eg.org/server/api/core/bitstreams/53732e70-b64d-46f4-bbae-865eb7673a35/content",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

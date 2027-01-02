@@ -1,0 +1,55 @@
+{
+  "term": "BM25",
+  "aka": ["Okapi BM25"],
+  "meaning": "The standard formula that puts keyword results in order: rare words count more, repeating a word helps less and less, and long texts get no unfair advantage.",
+  "definition": "Ranking function scoring documents by inverse document frequency, saturating term frequency and document length normalization.",
+  "phrases": [
+    "default formula that decides which keyword match comes first",
+    "score pages by words without rewarding someone repeating a word 100 times",
+    "what does Elasticsearch use to sort text matches by default",
+    "our site search puts pages first that just repeat the keyword, what do real engines use",
+    "lucene switched from tf-idf to this as its standard scoring",
+    "there are two knobs, k1 and b, and i do not know what to set",
+    "standard keyword ranking formula rare words",
+    "sounds like a bus number, two letters and a number, sorts search hits by words"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Introducing Contextual Retrieval (Anthropic)",
+      "url": "https://www.anthropic.com/news/contextual-retrieval",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Shape search results - Azure AI Search",
+      "url": "https://learn.microsoft.com/en-us/azure/search/search-pagination-page-layout",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Faster retrieval of top hits in Elasticsearch with block-max WAND - Elastic",
+      "url": "https://www.elastic.co/blog/faster-retrieval-of-top-hits-in-elasticsearch-with-block-max-wand",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Comprehensive Survey on Automatic Text Summarization with Exploration of LLM-Based Methods",
+      "url": "https://arxiv.org/pdf/2403.02901",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Okapi BM25",
+      "url": "https://en.wikipedia.org/wiki/Okapi_BM25",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

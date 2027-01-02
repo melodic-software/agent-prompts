@@ -1,0 +1,31 @@
+{
+  "term": "Playback state",
+  "aka": ["Media playback state", "Player state"],
+  "meaning": "Whether a video or song is currently running, stopped for a moment, jumping to another spot or waiting for more data, as its buttons show.",
+  "definition": "Current condition of a media player, such as playing, paused, seeking or buffering.",
+  "phrases": [
+    "button should switch between the triangle and the two bars",
+    "show whether the song is running or stopped",
+    "video controls do not match what the video is doing",
+    "my player's icon says it is going although the sound stopped long ago",
+    "spotify on my laptop shows that the song is paused on my phone",
+    "the film stands still, then it runs, then it hangs a moment to load",
+    "video running paused buffering sign",
+    "what is the tape deck doing right now, spinning, stopped or winding"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Selectors Level 4",
+      "url": "https://www.w3.org/TR/selectors-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MediaSession: playbackState property, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/MediaSession/playbackState",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

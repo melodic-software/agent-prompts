@@ -1,0 +1,37 @@
+{
+  "term": "Redundancy",
+  "aka": [],
+  "meaning": "Having extra copies or backups ready, so one thing breaking does not stop everything.",
+  "definition": "Duplication of components or data so that a spare can take over when one fails.",
+  "phrases": [
+    "have a spare ready if one server dies",
+    "no single thing should take us down",
+    "run two of everything just in case",
+    "backup power supply and second network link",
+    "extra copies so failure does not matter",
+    "website stayed up when a machine crashed",
+    "duplicate parts for safety",
+    "doubling up components, engineering word"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Single point of failure",
+      "url": "https://en.wikipedia.org/wiki/Single_point_of_failure",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "REDUNDANCY Definition & Meaning | Dictionary.com",
+      "url": "https://www.dictionary.com/browse/n+1-redundancy",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "What Is Network Attached Storage (NAS)? | IBM",
+      "url": "https://www.ibm.com/think/topics/network-attached-storage",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

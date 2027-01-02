@@ -1,0 +1,44 @@
+{
+  "term": "Tombstone",
+  "aka": ["Deletion marker", "tombstoning", "delete marker"],
+  "meaning": "Something removed is not erased right away but replaced by a note that says \"this is gone\", so that other copies do not bring it back.",
+  "definition": "Marker recording a deletion until all replicas have learned of it.",
+  "phrases": [
+    "deleted items come back after an offline device syncs again",
+    "tell all copies that a record was removed",
+    "disk does not shrink after deleting millions of rows from Cassandra",
+    "i deleted a contact and a week later my old tablet brought it back",
+    "cassandra waits ten days before deleted rows are really gone",
+    "i delete a line, but the file still holds a mark that it once was there",
+    "marked as deleted, not erased",
+    "a cross on a grave, but for rows in a database"
+  ],
+  "examples": [
+    {
+      "work": "Apache Cassandra",
+      "kind": "software",
+      "year": null,
+      "how": "Writes such markers for deletions and removes them during compaction."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tombstones, Apache Cassandra Documentation",
+      "url": "https://cassandra.apache.org/doc/latest/cassandra/managing/operating/compaction/tombstones.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Kafka Log Compaction",
+      "url": "https://docs.confluent.io/kafka/design/log_compaction.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tombstone (data store)",
+      "url": "https://en.wikipedia.org/wiki/Tombstone_(data_store)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

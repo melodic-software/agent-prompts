@@ -1,0 +1,31 @@
+{
+  "term": "Shared dependency",
+  "aka": ["shared module"],
+  "meaning": "Separately built parts of one website all need the same helper code, so they agree to use one common download instead of each bringing its own.",
+  "definition": "Library that separately built applications declare as shared, reusing one loaded copy.",
+  "phrases": [
+    "each part of our site downloads the same library again",
+    "let separately released page sections reuse one copy of common code",
+    "several teams build one web shop and all ship the same framework",
+    "four team bundles, each with its own lodash, and the page weighs 3 mb",
+    "single-spa guide puts react into one import map so that all apps use that file",
+    "network tab shows react-dom four times under different file names",
+    "one common library for all bundles",
+    "camping group agrees on one stove instead of everyone packing their own"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Module Federation, webpack",
+      "url": "https://webpack.js.org/concepts/module-federation/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "shared, Module Federation",
+      "url": "https://module-federation.io/configure/shared.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

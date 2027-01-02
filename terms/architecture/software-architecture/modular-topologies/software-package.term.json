@@ -1,0 +1,50 @@
+{
+  "term": "Software package",
+  "aka": ["package"],
+  "meaning": "Someone else's finished code comes as one bundle with a name and a version number, ready to be downloaded and installed with a single command.",
+  "definition": "Named, versioned distribution of files with dependency metadata, installed as one unit.",
+  "phrases": [
+    "what do I download when I run npm install",
+    "how to bundle my code so that others can install it",
+    "Linux says some bundles can be updated, what are they",
+    "i wrote a handy tool and friends should get it with one install line",
+    "the things pip fetches from pypi, like numpy or requests",
+    "i typed apt install and it pulled in a bunch of stuff with version numbers",
+    "installable code bundle, name plus version",
+    "a parcel with a label that the computer unpacks by itself, somebody's program is inside"
+  ],
+  "examples": [
+    {
+      "work": "Debian",
+      "kind": "software",
+      "year": null,
+      "how": "Programs are installed and updated as packages."
+    },
+    {
+      "work": "npm",
+      "kind": "software",
+      "year": null,
+      "how": "Developers install and publish JavaScript packages with it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dependency Resolution - pip documentation",
+      "url": "https://pip.pypa.io/en/stable/topics/dependency-resolution/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Motivation - pnpm",
+      "url": "https://pnpm.io/motivation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Package manager",
+      "url": "https://en.wikipedia.org/wiki/Package_manager",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

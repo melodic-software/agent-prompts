@@ -1,0 +1,31 @@
+{
+  "term": "Comb filtering",
+  "aka": ["comb-filter effect"],
+  "meaning": "A hollow, thin, tube-like tone that appears when a sound mixes with a copy of itself arriving a tiny moment later.",
+  "definition": "Frequency-response pattern of regular peaks and notches, caused by summing a signal with a delayed copy.",
+  "phrases": [
+    "my voice sounds hollow and tube-like near a wall",
+    "two microphones on one guitar sound thin together",
+    "why does sound change when I move near a hard surface",
+    "my desk bounces my voice back and now i sound like i'm talking in a pipe",
+    "swooshing when two phones play the same song almost together",
+    "hiss from the tv changes color when i move my head near the wall",
+    "hollow tone from slightly late copy",
+    "hairbrush effect or so, the curve on the screen has teeth and the voice sounds thin"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Live Audio Effect Reference (Ableton Reference Manual)",
+      "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Comb filter",
+      "url": "https://en.wikipedia.org/wiki/Comb_filter",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

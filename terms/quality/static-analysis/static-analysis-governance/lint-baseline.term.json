@@ -1,0 +1,31 @@
+{
+  "term": "Lint baseline",
+  "aka": ["Baseline", "Baseline file"],
+  "meaning": "A saved list of all complaints an automatic code checker already has about old code, so that from now on it reports only new ones.",
+  "definition": "Recorded set of existing lint findings that later runs ignore, so only new findings are reported.",
+  "phrases": [
+    "turned on a code checker and got 4000 old complaints at once",
+    "want the checker to ignore existing problems and fail only on new ones",
+    "adding a style checker to a ten year old project without fixing everything",
+    "boss wants the new checker on today but nobody has time to clean up the old mess",
+    "phpstan wrote a file full of errors that it will now skip",
+    "there is a long generated file in the repo listing warnings we already had",
+    "skip old warnings, report new only",
+    "photographing the scratches on a rental car before driving off, so only new ones count"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Baseline, PHPStan",
+      "url": "https://phpstan.org/user-guide/baseline",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Improve your code with lint checks, Android Developers",
+      "url": "https://developer.android.com/studio/write/lint",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

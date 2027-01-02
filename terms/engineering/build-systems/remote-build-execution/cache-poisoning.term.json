@@ -1,0 +1,37 @@
+{
+  "term": "Cache poisoning",
+  "aka": [],
+  "meaning": "Someone slips a false answer into the store of remembered answers, so everyone who asks later gets the fake from the store instead of the real one.",
+  "definition": "Attack that plants false or malicious entries in a cache, which then serves them as genuine.",
+  "phrases": [
+    "visitors keep getting a fake page although our server is clean",
+    "stop one attacker from planting a stored copy that everybody else receives",
+    "correct web address led to a fake site because a wrong answer was saved",
+    "our cdn served a hacked version of the home page to everyone for an hour",
+    "dan kaminsky's 2008 discovery about fooling name servers",
+    "typed my bank's address right and still landed on a copy, others with my provider too",
+    "wrong stored reply served to everyone",
+    "someone wrote a wrong number in the office phone list and we all called the crook"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 9111: HTTP Caching",
+      "url": "https://www.rfc-editor.org/rfc/rfc9111.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cache poisoning",
+      "url": "https://en.wikipedia.org/wiki/Cache_poisoning",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Web cache poisoning",
+      "url": "https://portswigger.net/web-security/web-cache-poisoning",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

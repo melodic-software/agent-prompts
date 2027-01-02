@@ -1,0 +1,51 @@
+{
+  "term": "Adaptive music",
+  "aka": ["dynamic music", "interactive music"],
+  "meaning": "The background score in a game responds to what is happening: calm while I explore, tense when enemies appear, calm again once they are gone.",
+  "definition": "Game music that changes in real time in response to gameplay state and player actions.",
+  "phrases": [
+    "why does the background score get intense whenever enemies spot me",
+    "I want the soundtrack to follow danger and calm by itself",
+    "the score in Doom gets heavier when a fight starts",
+    "the same cheerful tune plays while my hero is being chased, that feels wrong",
+    "red dead redemption, the guitar gets going once i ride off and shoot",
+    "the violins got nervous, so i knew somebody was near",
+    "soundtrack follows game situation",
+    "pianist in a silent film cinema who watches and plays along, but for games"
+  ],
+  "examples": [
+    {
+      "work": "Monkey Island 2: LeChuck's Revenge",
+      "kind": "game",
+      "year": 1991,
+      "how": "Themes flow into each other as the player walks between places."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fortnite Creative Glossary | Fortnite Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/fortnite/fortnite-creative-glossary?lang=en-US",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Adaptive music",
+      "url": "https://en.wikipedia.org/wiki/Adaptive_music",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Arrangement for Vertical Layers Pt. 3: A Game Composer's Guide – Composer Winifred Phillips",
+      "url": "https://winifredphillips.wpcomstaging.com/2015/10/13/arrangement-for-vertical-layers-pt-3-a-game-composers-guide/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design With Music In Mind: A Guide to Adaptive Audio for Game Designers",
+      "url": "https://www.gamedeveloper.com/audio/design-with-music-in-mind-a-guide-to-adaptive-audio-for-game-designers",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

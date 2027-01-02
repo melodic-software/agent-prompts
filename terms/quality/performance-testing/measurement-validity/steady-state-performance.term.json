@@ -1,0 +1,37 @@
+{
+  "term": "Steady-state performance",
+  "aka": ["steady state"],
+  "meaning": "How fast a program runs once the slow start is over and its timings no longer drift, as opposed to its first seconds.",
+  "definition": "Performance level sustained after warm-up, when measurements no longer trend over time.",
+  "phrases": [
+    "how fast is it once it has been running for a while",
+    "measure normal speed, not the slow first seconds",
+    "solid state drive is fast at first, then drops to a constant speed",
+    "server runs for weeks, i only care how quick it is on a normal afternoon",
+    "gaming laptop is fast for two minutes, then hot and slower for good, which counts",
+    "numbers settle at 12 milliseconds and stay there, that's the value i want",
+    "long run speed after startup",
+    "marathon pace at kilometer 20, not the first sprint, how do i get that for code"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Virtual Machine Warmup Blows Hot and Cold",
+      "url": "https://arxiv.org/abs/1602.00602",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Towards effective assessment of steady state performance in Java software",
+      "url": "https://link.springer.com/article/10.1007/s10664-022-10247-x",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Addressing Cascading Failures (Google SRE Book)",
+      "url": "https://sre.google/sre-book/addressing-cascading-failures/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

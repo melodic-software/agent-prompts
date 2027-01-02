@@ -1,0 +1,41 @@
+{
+  "term": "Workspace layout",
+  "aka": ["saved window layout", "window layout", "custom workspace", "perspective"],
+  "meaning": "A stored arrangement of a program's tool areas under a name, so you can switch between, say, one setup for drawing and another for animating.",
+  "definition": "Named arrangement of application panels and windows that users save, restore and switch between.",
+  "phrases": [
+    "save where all my tool boxes are and get them back later",
+    "I want one screen setup for writing code and another for testing",
+    "the tabs in 3D software that rearrange the whole screen",
+    "every time i switch from cutting to coloring i have to move all the boxes again",
+    "premiere pro has editing, color and audio buttons on top that rearrange everything",
+    "i closed the brush box by accident, how do i get my usual setup back",
+    "save panel arrangement under name",
+    "like a carpenter laying out different tools for sawing days and painting days",
+    "saved layout",
+    "layout preset",
+    "workspace preset"
+  ],
+  "examples": [
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Workspace tabs rearrange the editors for modeling, sculpting or animation."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Customize window layouts in Visual Studio",
+      "url": "https://learn.microsoft.com/en-us/visualstudio/ide/customizing-window-layouts-in-visual-studio",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Workspaces - Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/interface/window_system/workspaces.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

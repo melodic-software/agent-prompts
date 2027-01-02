@@ -1,0 +1,31 @@
+{
+  "term": "Simulation island",
+  "aka": ["island"],
+  "meaning": "Objects that touch or are joined, directly or through others, are treated as one separate bunch, which can be worked out, or put to rest, apart from all others.",
+  "definition": "Group of bodies connected by contacts or joints, solved and put to sleep independently of other groups.",
+  "phrases": [
+    "group touching objects so each pile is calculated separately",
+    "want to spread physics work over several processor cores by pile",
+    "poking one crate wakes the entire heap it belongs to",
+    "two stacks at opposite ends of my level should not wait for each other in the solver",
+    "box2d walks through a graph of touching things and solves each clump alone",
+    "these five crates lean on one another, those three do not touch them, so two heaps",
+    "connected clumps solved alone",
+    "like households in quarantine: whoever touches whom counts as one bunch"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Box2D documentation: Simulation",
+      "url": "https://box2d.org/documentation/md_simulation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MuJoCo documentation: Computation",
+      "url": "https://mujoco.readthedocs.io/en/stable/computation/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

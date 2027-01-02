@@ -1,0 +1,39 @@
+{
+  "term": "Shift-queuing",
+  "aka": ["command queue", "order queue", "queued orders"],
+  "meaning": "I hold a key while clicking, so my soldiers do several things one after another without waiting for me to click again.",
+  "definition": "Command queuing by holding the Shift key while issuing successive orders.",
+  "phrases": [
+    "make a unit go here, then there, then build, all at once",
+    "let players give a list of orders that are carried out in turn",
+    "in StarCraft my worker builds three things without further clicks",
+    "i can't babysit my builder, how do i tell him the next three jobs in advance",
+    "age of empires 2 definitive edition, villager builds house after house, then chops wood by himself",
+    "i press a key, click five places and a dotted path appears on the ground",
+    "chain several orders by holding key",
+    "like handing a courier his whole list of stops instead of calling after each one"
+  ],
+  "examples": [
+    {
+      "work": "Supreme Commander",
+      "kind": "game",
+      "year": 2007,
+      "how": "Long chains of orders are shown as lines on the map"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Supreme Commander (video game)",
+      "url": "https://en.wikipedia.org/wiki/Supreme_Commander_(video_game)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Old World Reference",
+      "url": "https://alcaras.github.io/owreference/concepts",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

@@ -1,0 +1,43 @@
+{
+  "term": "Test data",
+  "aka": [],
+  "meaning": "The made-up or copied records and inputs fed to software to check that it behaves.",
+  "definition": "Data created or selected to drive tests, including inputs and preexisting records.",
+  "phrases": [
+    "I need fake customers to try the app with",
+    "where do the example values for testing come from",
+    "fill the database with pretend records",
+    "realistic inputs without using real people's details",
+    "sample files to check the importer works",
+    "the demo screen looks empty, give it believable content",
+    "what should I feed the function to try it",
+    "dummy orders and users for checking things"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Test-data generation - AWS Prescriptive Guidance",
+      "url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/performance-engineering-aws/test-data-generation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Automated black-box boundary value detection - PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10702978",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Test data generation",
+      "url": "https://en.wikipedia.org/wiki/Test_data_generation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Software Engineering at Google",
+      "url": "https://abseil.io/resources/swe-book/html/ch14.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

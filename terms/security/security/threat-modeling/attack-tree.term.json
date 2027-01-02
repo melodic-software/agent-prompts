@@ -1,0 +1,31 @@
+{
+  "term": "Attack tree",
+  "aka": [],
+  "meaning": "A branching chart with an intruder's goal at the top, such as opening the safe, and below it every way to get there, split into smaller and smaller steps.",
+  "definition": "Threat modeling diagram that decomposes an attacker's goal into AND/OR subgoals, down to leaf actions.",
+  "phrases": [
+    "chart that breaks a break-in down into all possible ways",
+    "compare which way of robbing us would be cheapest for a thief",
+    "security book drawing with open safe at top and pick lock below",
+    "want to draw how someone could get at our customer data and see the weakest path",
+    "bruce schneier's diagram from dr dobb's magazine, goal first, then ways below",
+    "looks like a family chart, but with burglar tricks instead of grandparents",
+    "hacker goal split into steps diagram",
+    "like planning a bank robbery on the wall with strings, only we are the bank"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Attack tree",
+      "url": "https://en.wikipedia.org/wiki/Attack_tree",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Attack Trees, Bruce Schneier",
+      "url": "https://www.schneier.com/academic/archives/1999/12/attack_trees.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

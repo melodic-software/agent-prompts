@@ -1,0 +1,36 @@
+{
+  "term": "Select menu",
+  "aka": ["Select", "Drop-down list", "select box"],
+  "meaning": "A closed form field with a small arrow: clicking it unfolds a list, you pick one entry such as your country, and the field then shows it.",
+  "definition": "Form control showing its current value and opening a listbox of options to pick from.",
+  "phrases": [
+    "form field with a down arrow that opens a list of countries",
+    "save space when people must pick one of twenty options",
+    "picking my birth month from a list on a signup form",
+    "people misspell their country on my form, i want them to choose from given ones",
+    "car insurance website where i look for the year of my car in a long fold-out",
+    "i click the box, lots of names fall down, i choose germany and it closes again",
+    "form box fold out choose one",
+    "the drawer on the town hall form, you pull it open and take out one word",
+    "dropdown",
+    "drop-down",
+    "drop-down menu",
+    "dropdown list",
+    "select"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Reference Lines, Bands, Distributions, and Boxes, Tableau",
+      "url": "https://help.tableau.com/current/pro/desktop/en-us/reference_lines.htm",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Drop-down list",
+      "url": "https://en.wikipedia.org/wiki/Drop-down_list",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

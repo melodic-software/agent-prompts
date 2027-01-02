@@ -1,0 +1,44 @@
+{
+  "term": "Terrain movement cost",
+  "aka": ["movement cost", "terrain cost"],
+  "meaning": "Some squares use up more of a unit's steps than others: a road is cheap, while a forest or hill eats up two or three.",
+  "definition": "Movement points a unit spends to enter a tile, set by terrain and often unit type.",
+  "phrases": [
+    "my knights get only two squares through the forest but far on roads",
+    "I want swamps to slow units down and roads to speed them up",
+    "why cavalry crawls over mountains in Battle for Wesnoth",
+    "army takes forever over the hills, is the long way by road quicker",
+    "in civilization my warrior enters a wooded hill and his whole move is gone",
+    "i have five steps but the swamp takes three of them at once",
+    "forest eats more steps than road",
+    "i'm a hiker, uphill kilometers should count double on a game map too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Civilization III",
+      "url": "https://en.wikipedia.org/wiki/Civilization_III",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Developing Multitile Creatures in Roguelikes - Cogmind/Grid Sage Games",
+      "url": "https://www.gridsagegames.com/blog/2020/04/developing-multitile-creatures-roguelikes/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Flyweight · Design Patterns Revisited · Game Programming Patterns",
+      "url": "https://gameprogrammingpatterns.com/flyweight.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Terrain",
+      "url": "https://fireemblemwiki.org/wiki/Terrain",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

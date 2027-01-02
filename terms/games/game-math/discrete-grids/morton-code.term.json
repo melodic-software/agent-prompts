@@ -1,0 +1,37 @@
+{
+  "term": "Morton code",
+  "aka": ["Z-order curve", "Morton number", "Morton order", "Morton curve", "Lebesgue curve"],
+  "meaning": "Mixing the binary digits of a tile's column and row into one number, so that tiles close together on the map mostly get close numbers too.",
+  "definition": "Integer interleaving the bits of several coordinates, ordering cells along a Z-shaped space-filling curve.",
+  "phrases": [
+    "store a 2D map in one list so neighbors stay near",
+    "interleave the bits of x and y into one number",
+    "sort objects by position in space to speed up ray tracing",
+    "reading neighboring tiles is slow because they lie far apart in memory",
+    "how bing maps names its map squares by weaving column and row digits",
+    "the order goes in little z shapes, then in bigger z shapes",
+    "weave two numbers into one",
+    "librarian, one shelf number per map square, so nearby places stand side by side"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Physically Based Rendering: Bounding Volume Hierarchies",
+      "url": "https://www.pbr-book.org/3ed-2018/Primitives_and_Intersection_Acceleration/Bounding_Volume_Hierarchies",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Z-order curve",
+      "url": "https://en.wikipedia.org/wiki/Z-order_curve",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Thinking Parallel, Part III: Tree Construction on the GPU",
+      "url": "https://developer.nvidia.com/blog/thinking-parallel-part-iii-tree-construction-gpu/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

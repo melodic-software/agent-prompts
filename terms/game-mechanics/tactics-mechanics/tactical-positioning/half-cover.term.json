@@ -1,0 +1,38 @@
+{
+  "term": "Half cover",
+  "aka": ["low cover"],
+  "meaning": "A fighter crouches behind something waist-high, such as a low wall or crate. It protects a little, but less than a tall wall would.",
+  "definition": "Lesser cover grade from waist-high obstacles, partially lowering the chance to be hit.",
+  "phrases": [
+    "hiding behind a low wall only helps a bit against shots",
+    "I want crates to protect soldiers less than tall walls",
+    "shield icon that is only partly filled in XCOM",
+    "my man kneels behind a crate and still gets shot a lot, why",
+    "dungeons and dragons, plus two to armor because i duck behind a table",
+    "only my head sticks out over the little wall",
+    "waist high wall some protection",
+    "like ducking behind the sofa in a pillow fight, some still get me"
+  ],
+  "examples": [
+    {
+      "work": "XCOM: Enemy Unknown",
+      "kind": "game",
+      "year": 2012,
+      "how": "A half-filled shield marks positions behind low objects."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Map balance (The Level Design Book)",
+      "url": "https://book.leveldesignbook.com/process/combat/balance",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using Your Combat AI Accuracy to Balance Difficulty",
+      "url": "https://www.gameaipro.com/GameAIPro3/GameAIPro3_Chapter33_Using_Your_Combat_AI_Accuracy_to_Balance_Difficulty.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

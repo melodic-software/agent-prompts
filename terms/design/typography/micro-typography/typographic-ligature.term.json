@@ -1,0 +1,38 @@
+{
+  "term": "Typographic ligature",
+  "aka": ["ligature"],
+  "meaning": "Two or more letters joined into a single combined shape, as when an f and an i merge so that the f's hook does not bump into the dot.",
+  "definition": "Single glyph replacing two or more adjacent characters.",
+  "phrases": [
+    "the f and i in this book are melted into one letter",
+    "stop the hook of the f from hitting the dot",
+    "code editor that turns a hyphen and arrow bracket into one arrow",
+    "f and l crash into each other in the word flower on my invitation",
+    "old book where c and t are tied together by a little bow on top",
+    "i can't select just the f, it's glued to the letter after it",
+    "two letters merged into one shape",
+    "are these letters holding hands on purpose, my daughter asks"
+  ],
+  "examples": [
+    {
+      "work": "Gutenberg Bible",
+      "kind": "book",
+      "year": 1455,
+      "how": "Uses many joined letters to fill its lines evenly."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Arabic and Persian Layout Requirements",
+      "url": "https://www.w3.org/TR/alreq/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Typographic ligature",
+      "url": "https://en.wikipedia.org/wiki/Typographic_ligature",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

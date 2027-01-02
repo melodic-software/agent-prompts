@@ -1,0 +1,31 @@
+{
+  "term": "Monk Skin Tone Scale",
+  "aka": ["MST scale", "Monk scale"],
+  "meaning": "Ten color swatches from very light to very dark, made so that cameras and software treat people of every complexion fairly.",
+  "definition": "Ten-shade skin tone scale by Ellis Monk with Google, for inclusive technology and machine learning.",
+  "phrases": [
+    "ten swatches from light to dark for labeling people in photos",
+    "test if my camera app works for dark and light faces",
+    "Google's palette for showing people of every complexion",
+    "need a fairer chart than the doctors' one with six steps to sort our photos",
+    "row of circles in google image search to narrow makeup pictures by complexion",
+    "there are little squares numbered 01 to 10 and i'm about 04",
+    "ten shades chart, fair ai testing",
+    "professor made color cards for people, his name sounds like someone in a monastery"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Colorimetric skin tone scale for improved accuracy and reduced perceptual bias of human skin tone annotations",
+      "url": "https://arxiv.org/pdf/2410.21005v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Monk Skin Tone Scale",
+      "url": "https://en.wikipedia.org/wiki/Monk_Skin_Tone_Scale",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

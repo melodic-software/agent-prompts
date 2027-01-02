@@ -1,0 +1,61 @@
+{
+  "term": "Generative AI",
+  "aka": ["GenAI"],
+  "meaning": "Computer programs that make new things on request, such as essays, pictures, songs or code, instead of only sorting or predicting.",
+  "definition": "AI that creates new text, images, audio or other content from learned patterns.",
+  "phrases": [
+    "programs that write essays, paint pictures and compose songs",
+    "computer makes new content instead of only analyzing it",
+    "company rules for using tools that write and draw for you",
+    "i want the computer to write my cover letter and draw a logo",
+    "chatgpt and midjourney, what is the whole family of tools like that called",
+    "you type a request and it produces a brand new paragraph or picture",
+    "machines that create new content",
+    "the robot brain that makes up stories and drawings when i ask"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "In-product word list",
+      "url": "https://spectrum.adobe.com/page/in-product-word-list",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "C2PA Technical Specification",
+      "url": "https://spec.c2pa.org/specifications/specifications/2.1/specs/C2PA_Specification.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fortnite Glossary | Fortnite Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/fortnite/fortnite-glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Experimentation in Generative AI: C++ Team’s Practices for Continuous Improvement",
+      "url": "https://www.microsoft.com/en-us/research/articles/experimentation-in-genai-c-teams-practices-for-continuous-improvement/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Comprehensive Survey of AI-Generated Content (AIGC)",
+      "url": "https://arxiv.org/abs/2303.04226",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Document retrieval (IEKO)",
+      "url": "https://www.isko.org/cyclo/document_retrieval.htm",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

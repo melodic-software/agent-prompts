@@ -1,0 +1,37 @@
+{
+  "term": "Dry run",
+  "aka": ["no-op mode", "dry-run mode"],
+  "meaning": "You let a command go through all its motions and report what it would do, but nothing is really changed.",
+  "definition": "Run that reports the actions a program would take without performing them.",
+  "phrases": [
+    "see which files would be deleted without actually deleting them",
+    "test a risky command safely before I do it for real",
+    "copying folders with rsync, want to check first what it will copy",
+    "i am scared of my own rename script, can it just tell me what it would do",
+    "git clean with -n only lists the junk it would throw away",
+    "it printed would remove 12 files, but all 12 are still there",
+    "pretend mode without real changes",
+    "fire drill for a command, everybody walks through it and nothing burns"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "git-clean documentation",
+      "url": "https://git-scm.com/docs/git-clean",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "npm-dedupe",
+      "url": "https://docs.npmjs.com/cli/v10/commands/npm-dedupe",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Command Line Interface Guidelines",
+      "url": "https://clig.dev/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

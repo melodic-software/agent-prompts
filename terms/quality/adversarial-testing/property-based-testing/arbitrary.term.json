@@ -1,0 +1,31 @@
+{
+  "term": "Arbitrary",
+  "aka": ["Arbitrary instance"],
+  "meaning": "I need one reusable recipe that tells my testing tool how to make random values of my own data type and how to cut a failing one down.",
+  "definition": "Type's random value generator, usually paired with its shrinker, in property-based testing.",
+  "phrases": [
+    "tell the test tool how to make random users or orders",
+    "random test values for my own type, and simpler ones after a failure",
+    "my Haskell test says it has no way to generate my type",
+    "i copy the same fake data maker into each test, can i define it once",
+    "fast-check has building blocks that invent integers and strings, how do i make my own",
+    "the test asks how to invent a pet, so i write down name, age and kind",
+    "quickcheck setup for my own class",
+    "like a cookie cutter for pretend customers that can also cut smaller ones"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Arbitraries | fast-check",
+      "url": "https://fast-check.dev/docs/core-blocks/arbitraries/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Test.QuickCheck.Arbitrary",
+      "url": "https://hackage.haskell.org/package/QuickCheck/docs/Test-QuickCheck-Arbitrary.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

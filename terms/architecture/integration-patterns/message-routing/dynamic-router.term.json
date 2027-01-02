@@ -1,0 +1,31 @@
+{
+  "term": "Dynamic router",
+  "aka": ["dynamic router pattern"],
+  "meaning": "The sorting point for messages is not reprogrammed when a new receiver joins; receivers tell it themselves, while it runs, which messages they want.",
+  "definition": "Message router whose rules are updated at runtime by destinations announcing themselves over a control channel.",
+  "phrases": [
+    "every new receiver means changing the message distribution code again",
+    "let destinations sign up with their own rules while everything runs",
+    "choose where a message goes next without fixed rules in code",
+    "new branches open every week and i don't want to redeploy the distributor each time",
+    "apache camel step that asks a function after every stop where the message goes next",
+    "a receiver starts up, says i take the red ones, and from then on gets them",
+    "receivers announce their rules at runtime",
+    "the new postman tells the sorting office himself which streets he does from today"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Dynamic Router - Apache Camel",
+      "url": "https://camel.apache.org/components/latest/eips/dynamicRouter-eip.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dynamic Router - Enterprise Integration Patterns",
+      "url": "https://www.enterpriseintegrationpatterns.com/patterns/messaging/DynamicRouter.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

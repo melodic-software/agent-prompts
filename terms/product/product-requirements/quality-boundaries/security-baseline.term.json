@@ -1,0 +1,31 @@
+{
+  "term": "Security baseline",
+  "aka": [],
+  "meaning": "An agreed minimum list of protective settings and measures that every computer or system in an organization must meet before anyone adds stricter ones.",
+  "definition": "Documented minimum set of security settings and controls that every system of a type must meet.",
+  "phrases": [
+    "minimum protective settings every company laptop must have",
+    "how do I check that all our servers meet the same minimum",
+    "IT applied a standard bundle of Windows settings to my work computer",
+    "every branch office sets up its pcs differently, we need a floor nobody goes below",
+    "microsoft's compliance toolkit with ready-made policy settings for windows 11",
+    "i cannot turn off the screen lock, it says my organisation manages this setting",
+    "minimum settings for all company computers",
+    "like the rule that each rental flat needs at least a smoke alarm and a lock"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Security baselines guide",
+      "url": "https://learn.microsoft.com/en-us/windows/security/operating-system-security/device-management/windows-security-configuration-framework/windows-security-baselines",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DFARS Compliance: A Guide for Defense Contractors",
+      "url": "https://www.jamasoftware.com/requirements-management-guide/meeting-regulatory-compliance-and-industry-standards/dfars-compliance/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

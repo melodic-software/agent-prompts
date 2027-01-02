@@ -1,0 +1,43 @@
+{
+  "term": "Deserialization",
+  "aka": ["Unmarshalling"],
+  "meaning": "Rebuilding the things a program works with from the flat text or file it saved or received.",
+  "definition": "Reconstruction of in-memory objects from serialized bytes or text.",
+  "phrases": [
+    "turn a JSON string back into an object",
+    "server sends text, I need real fields in my code",
+    "loading a saved file crashes because a field is missing",
+    "read bytes from the network into my data structures",
+    "opposite of saving an object to a string",
+    "parse the response into classes automatically",
+    "old save files will not load after I changed the code",
+    "convert message back into something my program can use"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Serialization — physx 5.4.1 documentation",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.4.1/docs/Serialization.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Resource Hints - W3C",
+      "url": "https://www.w3.org/TR/resource-hints/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DirectX Raytracing (DXR) Functional Spec",
+      "url": "https://microsoft.github.io/DirectX-Specs/d3d/Raytracing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Marshalling (computer science)",
+      "url": "https://en.wikipedia.org/wiki/Marshalling_(computer_science)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

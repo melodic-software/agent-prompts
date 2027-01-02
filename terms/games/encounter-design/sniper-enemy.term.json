@@ -1,0 +1,31 @@
+{
+  "term": "Sniper (enemy)",
+  "aka": ["sniper"],
+  "meaning": "A far-off foe that takes careful aim, often with a warning beam, then hits very hard.",
+  "definition": "Enemy archetype that telegraphs a heavy-damage shot from long range.",
+  "phrases": [
+    "enemy with a red laser pointing at me",
+    "far away shooter that nearly kills me in one hit",
+    "foe that forces you to stay behind walls",
+    "the guy on the tower who aims slowly",
+    "I see a glint and then lose half my health",
+    "enemy that controls open areas from a distance",
+    "add a long-range threat with a warning before firing",
+    "patient marksman opponent in an action game"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Level Design Book: Enemy design",
+      "url": "https://book.leveldesignbook.com/process/combat/enemy",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Fundamental Pillars of a Combat System",
+      "url": "https://gamedeveloper.com/design/the-fundamental-pillars-of-a-combat-system",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

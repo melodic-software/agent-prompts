@@ -1,0 +1,31 @@
+{
+  "term": "Backface culling",
+  "aka": [],
+  "meaning": "The sides of a solid shape that face away from you are skipped; if the camera slips inside a character's head, you look straight out through it.",
+  "definition": "Visibility culling that discards triangles facing away from the camera, determined by winding order.",
+  "phrases": [
+    "when the camera enters a wall, I can see right through it",
+    "my imported model has missing faces and looks inside out",
+    "plane is visible from above but invisible from below",
+    "my hero's cape is visible from the front, but from behind it is gone",
+    "blender checkbox that makes the wrong side of my faces invisible",
+    "i fell under the floor and could look up through it as if it wasn't there",
+    "hide inner side of polygons",
+    "like a mask that you only see from the front and look through from behind"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Back-face culling",
+      "url": "https://en.wikipedia.org/wiki/Back-face_culling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dwight house digipen master of science in computer science thesis non photorealistic real time edge rendering using non duplicate parallel detection and capping",
+      "url": "https://www.digipen.edu/sites/default/files/public/docs/theses/dwight-house-digipen-master-of-science-in-computer-science-thesis-non-photorealistic-real-time-edge-rendering-using-non-duplicate-parallel-detection-and-capping.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

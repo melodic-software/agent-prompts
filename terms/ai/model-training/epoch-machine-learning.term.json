@@ -1,0 +1,37 @@
+{
+  "term": "Epoch (machine learning)",
+  "aka": ["Epoch", "training epoch"],
+  "meaning": "One full round in which the learning program has seen every example once; usually many such rounds are needed.",
+  "definition": "One complete pass of training over the entire training dataset.",
+  "phrases": [
+    "how many times should the model see all my examples",
+    "progress bar says 3 of 10 while my network trains",
+    "one full round through all the training pictures",
+    "how long should i keep training before i stop",
+    "the number you set for how many times fit goes through the data",
+    "the log prints a new loss line each time it finishes all the pictures",
+    "one full pass over training data",
+    "like reading the whole flashcard deck once, what is one round called"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Fidelity-Diversity Metrics for Text",
+      "url": "https://arxiv.org/pdf/2607.04563",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Medusa: Simple framework for accelerating LLM generation, Together AI",
+      "url": "https://www.together.ai/blog/medusa",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

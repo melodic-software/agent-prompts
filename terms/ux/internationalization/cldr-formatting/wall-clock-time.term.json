@@ -1,0 +1,38 @@
+{
+  "term": "Wall-clock time",
+  "aka": ["local time"],
+  "meaning": "The hour that people in a place read on their own clock; an alarm for 7:00 should ring at 7:00 even after the summer clock change.",
+  "definition": "Date and time as shown on local clocks, identifying no exact instant without a time zone.",
+  "phrases": [
+    "weekly meeting moved by an hour after the clocks changed",
+    "alarm should stay at seven in the morning wherever I travel",
+    "store opening hours so the summer clock change does not shift them",
+    "pill reminder came at eight instead of seven after the last sunday in march",
+    "pokemon go community day starts at two in the afternoon in every country",
+    "i write 9:00 and mean nine on the kitchen clock, whatever the season",
+    "local hour stays despite summer change",
+    "bread at five is bread at five, says the baker, the computer must not shift it in spring"
+  ],
+  "examples": [
+    {
+      "work": "Animal Crossing: New Horizons",
+      "kind": "game",
+      "year": 2020,
+      "how": "Island day and night follow the date and hour set on the console."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Working with Time and Timezones (W3C)",
+      "url": "https://www.w3.org/TR/timezone/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Local time",
+      "url": "https://en.wikipedia.org/wiki/Local_time",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

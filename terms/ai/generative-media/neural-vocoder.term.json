@@ -1,0 +1,43 @@
+{
+  "term": "Neural vocoder",
+  "aka": ["Vocoder"],
+  "meaning": "The last stage of a talking or singing AI, which turns its sound sketch into audio you can actually hear.",
+  "definition": "Neural network that synthesizes an audio waveform from acoustic features such as mel spectrograms.",
+  "phrases": [
+    "the part that turns spectrograms into sound",
+    "generated voice sounds metallic and buzzy",
+    "final step in a speech synthesis pipeline",
+    "HiFi-GAN, what kind of thing is that",
+    "convert the audio picture back to a wave",
+    "my TTS words are right but quality is harsh",
+    "robot voice box model",
+    "swap the sound renderer in a voice cloner"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "VocBench: A Neural Vocoder Benchmark for Speech Synthesis",
+      "url": "https://arxiv.org/pdf/2112.03099v1",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "BigVGAN: A Universal Neural Vocoder with Large-Scale Training",
+      "url": "https://ICLR.cc/media/iclr-2023/Slides/11440_9fXT2Eo.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "BigVGAN: A Universal Neural Vocoder with Large-Scale Training - NVIDIA ADLR",
+      "url": "https://research.nvidia.com/labs/adlr/projects/bigvgan/",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Speech synthesis",
+      "url": "https://en.wikipedia.org/wiki/Speech_synthesis",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

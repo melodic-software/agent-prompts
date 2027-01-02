@@ -1,0 +1,37 @@
+{
+  "term": "Instruction-level parallelism",
+  "aka": ["ILP"],
+  "meaning": "A single processor core works on several steps of one ordinary program at the same time, as long as those steps do not need each other's results.",
+  "definition": "Degree to which one thread's independent instructions can execute simultaneously.",
+  "phrases": [
+    "how one core finishes several commands in a single tick",
+    "rewriting a sum with four separate totals made my loop much faster",
+    "why a chain of steps that each need the last result runs slowly",
+    "why does my loop get quicker when i break up the long chain of additions",
+    "the first pentium could do two commands at once without a second core",
+    "just one thread, but the chip seems to do several of my lines together",
+    "independent steps overlap inside one core",
+    "while the water boils the same cook already chops onions, but in a processor"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Auto-Vectorization in LLVM",
+      "url": "https://llvm.org/docs/Vectorizers.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memory-Efficient Object-Oriented Programming on GPUs",
+      "url": "https://arxiv.org/pdf/1908.05845",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Instruction-level parallelism",
+      "url": "https://en.wikipedia.org/wiki/Instruction-level_parallelism",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Leaderless replication",
+  "aka": ["Dynamo-style replication"],
+  "meaning": "Data is kept in several copies and no copy is the boss: you write to several at once, read from several, and trust the newest answer.",
+  "definition": "Data replication in which any replica accepts writes and clients or coordinators contact several replicas.",
+  "phrases": [
+    "database without a main server, where any machine accepts changes",
+    "writing should continue without a switchover when any one machine dies",
+    "write to three copies and be content when two confirm",
+    "switching to another main machine costs us orders, can all be equal instead",
+    "the amazon dynamo paper, where any node can take the shopping cart",
+    "there is no primary in the list, all six machines have the same role",
+    "no primary all nodes accept writes",
+    "an orchestra without a conductor, where every musician has the full score"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Computer System Trail: Selected Works in System Design",
+      "url": "https://arxiv.org/pdf/2603.28777",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Asynchronous replication",
+      "url": "https://en.wikipedia.org/wiki/Asynchronous_replication",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

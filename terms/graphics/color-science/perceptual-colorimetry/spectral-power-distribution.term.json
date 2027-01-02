@@ -1,0 +1,31 @@
+{
+  "term": "Spectral power distribution",
+  "aka": ["SPD"],
+  "meaning": "A graph of how much energy a lamp or screen gives off at each wavelength, from violet to red; two lamps that look equally white can differ strongly.",
+  "definition": "Power of a light source at each wavelength, usually plotted as a curve.",
+  "phrases": [
+    "clothes change color under a shop's lamps although the light looks white",
+    "see which rainbow parts a lamp contains and how strong each is",
+    "the wavy graph on the box of a grow light or LED",
+    "led light makes skin look sick, i want to see what the lamp lacks",
+    "the f.lux people have a site with rainbow-colored hills for bulbs and phones",
+    "one lamp gives a smooth hill, the other only three sharp spikes",
+    "lamp output by wavelength chart",
+    "aquarium keeper, how much blue and red does this tube really give my corals"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Physically Based Rendering: Radiometry",
+      "url": "https://pbr-book.org/4ed/Radiometry,_Spectra,_and_Color/Radiometry",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Spectral power distribution",
+      "url": "https://en.wikipedia.org/wiki/Spectral_power_distribution",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

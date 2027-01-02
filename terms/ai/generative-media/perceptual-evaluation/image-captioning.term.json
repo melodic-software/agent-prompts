@@ -1,0 +1,38 @@
+{
+  "term": "Image captioning",
+  "aka": [],
+  "meaning": "A computer looks at a picture and writes a sentence that says what can be seen in it, such as a dog catching a ball on a beach.",
+  "definition": "Task of generating a natural-language description of an image.",
+  "phrases": [
+    "automatically write a description for every photo on my website",
+    "app that tells a blind person what a photo shows",
+    "thousands of pictures without text, need a sentence for each one",
+    "ten thousand product photos need alt text and i can't write them by hand",
+    "powerpoint writes alt text by itself when i drop in a photo, how",
+    "i upload a photo and get back a man riding a brown horse",
+    "picture to sentence ai",
+    "computer that tells grandma over the phone what's on the holiday photo"
+  ],
+  "examples": [
+    {
+      "work": "Seeing AI",
+      "kind": "software",
+      "year": null,
+      "how": "Describes photos aloud for blind and low-vision people."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Image captioning (Hugging Face Transformers)",
+      "url": "https://huggingface.co/docs/transformers/tasks/image_captioning",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Machine Learning Basics - Deep Learning",
+      "url": "https://www.deeplearningbook.org/contents/ml.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

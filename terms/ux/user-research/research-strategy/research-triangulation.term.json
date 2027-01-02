@@ -1,0 +1,31 @@
+{
+  "term": "Research triangulation",
+  "aka": ["Triangulation"],
+  "meaning": "Checking a finding by looking at the same question in several different ways, such as interviews, usage logs and a survey, and trusting it more when they agree.",
+  "definition": "Combining multiple methods, data sources, researchers or theories to cross-check findings about one phenomenon.",
+  "phrases": [
+    "interviews say one thing and the usage numbers another, how to combine them",
+    "make sure a finding is real by checking it from different angles",
+    "can I trust this result if it comes from only one kind of study",
+    "i don't trust the survey alone, what else should i hold it against",
+    "my phone needs several satellites before it believes where i am, i want that for study results",
+    "i ask people, watch people and check the logs, then see if all three tell the same story",
+    "several methods, one question, same answer",
+    "a journalist wants three independent sources, do scientists do that too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Triangulation (social science)",
+      "url": "https://en.wikipedia.org/wiki/Triangulation_(social_science)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Confirmation Bias in UX (Nielsen Norman Group)",
+      "url": "https://www.nngroup.com/articles/confirmation-bias-ux/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Bullet time",
+  "aka": ["time slice", "time-slice photography"],
+  "meaning": "A moment freezes or nearly stops, such as a person in midair, while the view still swings around it at normal speed.",
+  "definition": "Effect of a viewpoint moving around action that is frozen or in extreme slow motion.",
+  "phrases": [
+    "everything freezes in midair but the camera keeps moving around",
+    "I want to circle a splash that stands still",
+    "dodging shots in slow motion on the roof in The Matrix",
+    "i want my skateboard jump to hang in the air while viewers see it from all sides",
+    "max payne slows everything down while i can still look around and aim",
+    "drops of water stand still in the air and i fly past them",
+    "frozen jump seen from all sides",
+    "ring of a hundred photo cameras all clicking at once around a jumping man, what is it for"
+  ],
+  "examples": [
+    {
+      "work": "Max Payne",
+      "kind": "game",
+      "year": 2001,
+      "how": "The player slows time to aim and dodge during gunfights."
+    },
+    {
+      "work": "The Matrix",
+      "kind": "film",
+      "year": 1999,
+      "how": "The view sweeps around Neo as he bends away from bullets."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Designing Game Feel. A Survey",
+      "url": "https://arxiv.org/pdf/2011.09201",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bullet time",
+      "url": "https://en.wikipedia.org/wiki/Bullet_time",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

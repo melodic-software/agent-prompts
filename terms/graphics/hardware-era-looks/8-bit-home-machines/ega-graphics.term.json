@@ -1,0 +1,44 @@
+{
+  "term": "EGA graphics",
+  "aka": ["EGA", "Enhanced Graphics Adapter"],
+  "meaning": "Late-1980s office computer games that nearly all share the same sixteen strong colors, such as pure blue, bright red and brown, with dot patterns for tones between.",
+  "definition": "Look of IBM's 1984 Enhanced Graphics Adapter: 16 simultaneous colors, usually the default palette, often dithered.",
+  "phrases": [
+    "old computer adventure game with the same sixteen harsh colors everywhere",
+    "limit my picture to the sixteen colors of late eighties computers",
+    "the color style of the first Commander Keen game",
+    "bright blue, brown and light red like 1988 pc games, my colors are too tasteful",
+    "the first floppy version of monkey island, before they repainted it with more colors",
+    "faces are a pink and red checkerboard because there's no skin tone to pick",
+    "sixteen color dos game look",
+    "as if office computers came with sixteen crayons, none of them skin colored"
+  ],
+  "examples": [
+    {
+      "work": "Loom",
+      "kind": "game",
+      "year": 1990,
+      "how": "The original PC version shapes its scenes with dot patterns"
+    },
+    {
+      "work": "The Secret of Monkey Island",
+      "kind": "game",
+      "year": 1990,
+      "how": "The first PC version paints night scenes with sixteen colors"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Enhanced Graphics Adapter",
+      "url": "https://en.wikipedia.org/wiki/Enhanced_Graphics_Adapter",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The missing middle in game development – How To Market A Game",
+      "url": "https://howtomarketagame.com/2023/09/28/the-missing-middle-in-game-development/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

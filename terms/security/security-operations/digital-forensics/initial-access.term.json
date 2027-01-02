@@ -1,0 +1,37 @@
+{
+  "term": "Initial access",
+  "aka": [],
+  "meaning": "The very first foothold an intruder gains inside a company's computers, for example through a fake email, a stolen password or an unprotected public server.",
+  "definition": "ATT&CK tactic by which an adversary first gains a foothold in a target's network or accounts.",
+  "phrases": [
+    "how did the hackers get in at the very beginning",
+    "close the doors attackers use to get their first foot inside",
+    "breach report says it all started with one employee opening an email attachment",
+    "leak is closed but we still don't know which door the thief used at the start",
+    "in mr. robot they drop usb sticks in a parking lot so someone plugs one in",
+    "i clicked one link in a mail and that's how they got onto our network",
+    "hacker's way in, first step",
+    "the window a burglar climbs through, what do you call that with computers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Initial Access, Tactic TA0001 (MITRE ATT&CK)",
+      "url": "https://attack.mitre.org/tactics/TA0001/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ATT&CK",
+      "url": "https://en.wikipedia.org/wiki/ATT%26CK",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is Privilege Escalation? | IBM",
+      "url": "https://www.ibm.com/think/topics/privilege-escalation",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

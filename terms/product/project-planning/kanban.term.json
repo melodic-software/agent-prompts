@@ -1,0 +1,43 @@
+{
+  "term": "Kanban",
+  "aka": [],
+  "meaning": "Running work as cards moving across columns, with a cap on how many can be in progress at once.",
+  "definition": "Pull-based method that visualizes work on a board and limits work in progress.",
+  "phrases": [
+    "Sticky notes moving from to do to done",
+    "Board where we only start new work when a slot frees",
+    "Manage tasks without fixed two-week cycles",
+    "Too many things half finished, how to organize the team?",
+    "Method from Japanese factories for controlling work flow",
+    "Set up columns with limits for my project tasks",
+    "Is that card wall the same as working in sprints?",
+    "Visual pipeline for art requests coming in all the time"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What is Kanban? - Azure DevOps | Microsoft Learn",
+      "url": "https://learn.microsoft.com/devops/plan/what-is-kanban",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Kanban (development)",
+      "url": "https://en.wikipedia.org/wiki/Kanban_(development)",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "The Official Guide to the Kanban Method",
+      "url": "https://kanban.university/kanban-guide/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Kanban in Project Management?",
+      "url": "https://www.atlassian.com/agile/kanban",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

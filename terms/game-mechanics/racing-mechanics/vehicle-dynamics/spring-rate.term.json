@@ -1,0 +1,31 @@
+{
+  "term": "Spring rate",
+  "aka": ["spring stiffness"],
+  "meaning": "How hard it is to squash the coils that hold up a car: a high value makes it firm and jittery, a low one soft and wallowing.",
+  "definition": "Spring stiffness: force required per unit of compression, such as newtons per millimeter.",
+  "phrases": [
+    "my car bounces over bumps because the coils are too hard",
+    "choose how much force it takes to compress each corner",
+    "car leans and dives too much because its coils are soft",
+    "the car scrapes the ground when it lands, do i need stiffer coils",
+    "mountain bike shop asked for my weight to pick the right coil",
+    "i push down on the fender, one car gives way, the other feels like stone",
+    "newtons per millimeter coil stiffness",
+    "i sell mattresses, firm or plush, how do they measure that for cars"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Memory-Efficient Object-Oriented Programming on GPUs",
+      "url": "https://arxiv.org/pdf/1908.05845",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Spring rate",
+      "url": "https://en.wikipedia.org/wiki/Spring_rate",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

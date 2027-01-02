@@ -1,0 +1,31 @@
+{
+  "term": "Percentage-closer soft shadows",
+  "aka": ["PCSS"],
+  "meaning": "Game shadows that are crisp where an object touches the ground and blurrier farther away, by measuring how far off the blocking object is before choosing the blur.",
+  "definition": "Percentage-closer filtering with kernel size set by blocker distance, varying penumbra width.",
+  "phrases": [
+    "shadow sharp at the base of a lamppost and blurry at its tip",
+    "make game shadows soften with distance without tracing rays",
+    "PC graphics option that makes tree shadows softer farther from the trunk",
+    "a fence shadow should be sharp at the post and melt away at the far end, cheaply",
+    "soft shadow choice for nvidia cards in grand theft auto v",
+    "where the box touches the floor it is crisp, further out the game smears it more",
+    "shadow blur grows with blocker distance",
+    "shadow theatre puppet near the screen sharp, back by the lamp blurry, without rays in my game"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Percentage-Closer Soft Shadows - NVIDIA",
+      "url": "https://developer.download.nvidia.com/shaderlibrary/docs/shadow_PCSS.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "3D lights and shadows - Godot documentation",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/lights_and_shadows.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

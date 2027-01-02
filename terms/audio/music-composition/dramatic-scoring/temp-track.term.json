@@ -1,0 +1,50 @@
+{
+  "term": "Temp track",
+  "aka": ["Temp score", "temp music", "temporary score"],
+  "meaning": "While a film is being edited, existing songs or music from other movies are placed under it to show the mood, until the real music is written.",
+  "definition": "Existing music laid under an unfinished edit to guide pacing and mood until scoring.",
+  "phrases": [
+    "borrowed music in a rough cut before the composer starts",
+    "director fell in love with the placeholder music and wants a copy",
+    "I need something under my unfinished scene to test the pacing",
+    "my editor cut the scene to a hans zimmer piece that we can never afford",
+    "the classical pieces kubrick laid under 2001 while cutting and then simply kept",
+    "i drop a song from another movie into my timeline to try the scene",
+    "stand-in movie music while editing",
+    "borrowed songs as a cardboard model until the real ones are built for my movie"
+  ],
+  "examples": [
+    {
+      "work": "2001: A Space Odyssey",
+      "kind": "film",
+      "year": 1968,
+      "how": "Kubrick kept his guide pieces and dropped the commissioned score."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Adobe Premiere Generate Music FAQ | Premiere",
+      "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/edit-with-generative-ai/generate-music-faq.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Temp track",
+      "url": "https://en.wikipedia.org/wiki/Temp_track",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Film Scoring 101 | Types, Techniques, the Composer's Process | FilmDaft",
+      "url": "https://filmdaft.com/film-scoring-101-meaning-types-techniques-and-examples/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How Trailer Editors Edit Dialogue to Music — Derek Lieu Creative - Game Trailer Editor",
+      "url": "https://www.derek-lieu.com/blog/2022/3/14/how-trailer-editors-edit-dialogue-to-music",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

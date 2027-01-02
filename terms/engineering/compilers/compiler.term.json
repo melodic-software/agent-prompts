@@ -1,0 +1,61 @@
+{
+  "term": "Compiler",
+  "aka": [],
+  "meaning": "A program that turns the code people write into a form the computer can run, and reports mistakes before it runs.",
+  "definition": "Program that translates source code into another language, usually lower-level, such as object code.",
+  "phrases": [
+    "what turns my code into something the computer can run",
+    "tool that lists errors before my program even starts",
+    "how does a C file become a program",
+    "i need to turn my program into an exe others can run",
+    "when you install from source with gcc and wait ages",
+    "i press build, wait, and a list of errors appears",
+    "translate code into machine code",
+    "a translator that changes the whole book of code into computer talk"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Wasm 3.0 Completed",
+      "url": "https://webassembly.org/news/2025-09-17-wasm-3.0/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fortnite Glossary | Fortnite Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/fortnite/fortnite-glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Generating Instruction Selectors For Large Pattern Sets",
+      "url": "https://i44vm2.informatik.kit.edu/uploads/publikationen/schlegel18masterarbeit.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Computer Science > Programming Languages",
+      "url": "https://arxiv.org/abs/2202.04153",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Program Analysis",
+      "url": "https://cmu-program-analysis.github.io/2024/resources/program-analysis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bytecode - Game Programming Patterns",
+      "url": "https://gameprogrammingpatterns.com/bytecode.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "term": "Curl",
+  "aka": [],
+  "meaning": "A measure of how strongly a flow of wind or water spins around each spot, as if a tiny paddle wheel were placed there.",
+  "definition": "Vector operator giving the local rotation of a vector field: axis and strength of its swirl.",
+  "phrases": [
+    "how do I measure how much the water swirls at each spot",
+    "I want smoke that swirls instead of just drifting",
+    "which number tells how fast a leaf would spin in a stream",
+    "i need to find the spots in my wind map where things get turned round",
+    "the red blobs on hurricane weather maps that show how much the air rotates",
+    "i drop a cork in the river and it turns on the spot",
+    "local spin of a flow",
+    "bath water goes round and round by the hole, how much, what is that number"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Curl",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/cop/curl.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bridson et al.: Curl-Noise for Procedural Fluid Flow",
+      "url": "https://www.cs.ubc.ca/~rbridson/docs/bridson-siggraph2007-curlnoise.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Curl (mathematics)",
+      "url": "https://en.wikipedia.org/wiki/Curl_(mathematics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Divergence -- from Wolfram MathWorld",
+      "url": "https://mathworld.wolfram.com/Divergence.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

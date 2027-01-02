@@ -1,0 +1,31 @@
+{
+  "term": "Expectation-maximization algorithm",
+  "aka": ["EM algorithm", "Expectation-maximization"],
+  "meaning": "When part of the information is hidden, guess it, adjust the description to fit that guess, then guess again, and repeat until nothing changes any more.",
+  "definition": "Iterative maximum likelihood estimation for latent variable models, alternating expectation and maximization steps.",
+  "phrases": [
+    "fit two overlapping groups when nobody noted who belongs to which",
+    "estimate the settings although part of the records is missing",
+    "heights of men and women mixed in one list, find both averages",
+    "some survey answers are missing and i want to guess them and the averages together",
+    "coin a and coin b from that nature biotechnology primer, guess who was thrown, update",
+    "guess the memberships, redo the averages, round and round until it settles",
+    "guess hidden labels, refit, repeat",
+    "chicken and egg: groups need the averages and the averages need the groups"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Gaussian mixture models",
+      "url": "https://scikit-learn.org/stable/modules/mixture.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Expectation-maximization algorithm",
+      "url": "https://en.wikipedia.org/wiki/Expectation-maximization_algorithm",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Software composition analysis",
+  "aka": ["SCA"],
+  "meaning": "We want a tool that finds all the outside code our program uses, including parts pulled in by other parts, and warns about known holes and license problems.",
+  "definition": "Analysis of an application's open source components for vulnerabilities, license issues and outdated versions.",
+  "phrases": [
+    "which of the libraries we use have known security holes",
+    "check the licenses of all third-party code in our product",
+    "a hidden library deep inside our app turned out to be unsafe",
+    "which licenses are hiding in our app and which bought-in parts are leaky",
+    "something like snyk or black duck that lists borrowed code and its problems",
+    "the scan shows a tree of parts inside parts with red marks and license names",
+    "scanner for third-party code risks",
+    "x-ray for a ready meal that shows every bought-in ingredient and recall, for apps"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Software composition analysis",
+      "url": "https://en.wikipedia.org/wiki/Software_composition_analysis",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OWASP: Component Analysis",
+      "url": "https://owasp.org/www-community/Component_Analysis",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

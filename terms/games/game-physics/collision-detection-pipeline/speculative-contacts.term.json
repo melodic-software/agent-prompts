@@ -1,0 +1,37 @@
+{
+  "term": "Speculative contacts",
+  "aka": ["speculative CCD"],
+  "meaning": "To stop fast things from passing through walls, the game handles a touch before it happens: it slows them just enough to arrive at the wall, not beyond it.",
+  "definition": "Contacts generated before bodies touch, limiting approach speed to the remaining gap within the time step.",
+  "phrases": [
+    "stop fast objects at the wall without calculating the exact moment of the hit",
+    "fast ball bounces off something it never quite touched",
+    "cheap way to keep quick objects from going through thin floors",
+    "exact time of impact is too costly for my pucks, just brake them before the wall",
+    "the last option in unity's rigidbody detection list, good for fast spinning things",
+    "the ball gets slower just ahead of the wall and lands exactly on it",
+    "predict touch, limit approach speed",
+    "train driver brakes ahead of the buffer, not after, can an engine do that with a puck"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Speculative CCD (Unity Manual)",
+      "url": "https://docs.unity3d.com/Manual/speculative-ccd.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Erin Catto: Continuous Collision (GDC 2013)",
+      "url": "https://box2d.org/files/ErinCatto_ContinuousCollision_GDC2013.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MuJoCo documentation: Computation",
+      "url": "https://mujoco.readthedocs.io/en/stable/computation/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

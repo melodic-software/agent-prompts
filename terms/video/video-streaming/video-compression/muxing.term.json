@@ -1,0 +1,50 @@
+{
+  "term": "Muxing",
+  "aka": ["Multiplexing"],
+  "meaning": "Joining separately made picture, sound and subtitle tracks into one playable file, without compressing them again.",
+  "definition": "Interleaving of elementary streams with timing information into one container.",
+  "phrases": [
+    "Put my separate sound file and video together without quality loss",
+    "Combine picture, audio and subtitles in one MKV",
+    "Downloaded clip came as two files, one silent and one only audio",
+    "camera video and better microphone recording are two files, i want one without exporting again",
+    "what mkvtoolnix does when it packs a film and its subtitles together",
+    "i put sound and picture in the same file and it took two seconds",
+    "pack audio, video, subtitles together",
+    "zip the singing and the pictures up so grandpa only clicks one thing"
+  ],
+  "examples": [
+    {
+      "work": "FFmpeg",
+      "kind": "software",
+      "year": null,
+      "how": "Packs separate streams into one file without compressing them again."
+    },
+    {
+      "work": "MKVToolNix",
+      "kind": "software",
+      "year": null,
+      "how": "Joins video, audio and subtitle tracks into a Matroska file."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FFmpeg formats documentation",
+      "url": "https://ffmpeg.org/ffmpeg-formats.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Export settings reference in Premiere | Premiere",
+      "url": "https://helpx.adobe.com/premiere/desktop/render-and-export/export-files/overview-of-export-settings.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Multiplexing / Muxing | Video Glossary | Mux",
+      "url": "https://www.mux.com/video-glossary/multiplexing-muxing",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

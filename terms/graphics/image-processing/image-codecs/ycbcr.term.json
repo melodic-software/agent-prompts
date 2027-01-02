@@ -1,0 +1,50 @@
+{
+  "term": "YCbCr",
+  "aka": ["YUV"],
+  "meaning": "Stores pictures as one brightness part and two color parts, instead of red, green and blue, so the color can be kept coarser without anyone noticing.",
+  "definition": "Color encoding with one luma channel and two chroma difference channels, blue and red.",
+  "phrases": [
+    "why video stores brightness apart from color",
+    "video looks washed out or greenish after converting its colors",
+    "split a picture into a gray version and two color parts",
+    "find skin in a photo by its color alone, however bright the room is",
+    "how old black and white televisions could still show color broadcasts",
+    "file splits into one gray picture and two strange faded ones",
+    "one light channel two color channels",
+    "green, blue and red plugs on my dvd player, what does each carry"
+  ],
+  "examples": [
+    {
+      "work": "DVD-Video",
+      "kind": "standard",
+      "year": 1996,
+      "how": "Stores its pictures as brightness plus two coarser color channels."
+    },
+    {
+      "work": "JPEG",
+      "kind": "standard",
+      "year": 1992,
+      "how": "Most such photos are converted to brightness and color channels first."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary - Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/glossary/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "YCbCr",
+      "url": "https://en.wikipedia.org/wiki/YCbCr",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

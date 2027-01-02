@@ -1,0 +1,31 @@
+{
+  "term": "Ephemeral environment",
+  "aka": ["on-demand environment"],
+  "meaning": "A complete, working copy of the software's surroundings that is created when someone needs it, used for a short task such as testing, and then deleted automatically.",
+  "definition": "Short-lived, isolated environment created on demand and removed after use.",
+  "phrases": [
+    "temporary copy of our whole system just for one test",
+    "stop teams from fighting over the one shared test server",
+    "test setup that deletes itself when the work is finished",
+    "test servers stay on for weeks and cost a fortune, they should vanish after use",
+    "like testcontainers but for our entire system, start it, test it, throw it away",
+    "i press start, get my own copy of everything, play around, tomorrow it's gone",
+    "throwaway short lived test servers",
+    "like a pop-up shop that is built, used for a day and taken down, for software"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Build confidence in Azure workloads with effective testing practices - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/design-guides/testing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Developer Platforms: Core Components And 7 Solutions To Know In 2026 | Octopus",
+      "url": "https://octopus.com/devops/developer-experience/developer-platforms/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

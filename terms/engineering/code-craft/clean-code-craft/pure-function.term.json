@@ -1,0 +1,40 @@
+{
+  "term": "Pure function",
+  "aka": [],
+  "meaning": "A piece of code that always gives the same answer for the same input and changes nothing else anywhere.",
+  "definition": "Function whose result depends only on its arguments and that has no side effects.",
+  "phrases": [
+    "same input gives a different answer each time I call it",
+    "write code that is easy to test and touches nothing outside",
+    "React says my component must not change anything while rendering",
+    "my tests fail on some days because the code looks at the clock and a global setting",
+    "excel's sum, same cells in, same number out, and nothing else on the sheet moves",
+    "i call it a hundred times with 3, always get 9, and nothing is printed or saved",
+    "only input to output, nothing else",
+    "a school formula doesn't remember yesterday and never touches my pencil case, code like that",
+    "purity",
+    "pure function"
+  ],
+  "examples": [
+    {
+      "work": "Haskell",
+      "kind": "software",
+      "year": null,
+      "how": "Ordinary functions are pure; effects are marked in the type."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Keeping Components Pure, React",
+      "url": "https://react.dev/learn/keeping-components-pure",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pure function",
+      "url": "https://en.wikipedia.org/wiki/Pure_function",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

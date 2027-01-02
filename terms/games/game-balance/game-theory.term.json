@@ -1,0 +1,43 @@
+{
+  "term": "Game theory",
+  "aka": [],
+  "meaning": "The math of choosing well when your result also depends on what others decide.",
+  "definition": "Mathematical study of strategic decisions whose outcomes depend on the choices of several players.",
+  "phrases": [
+    "math for decisions that depend on what others choose",
+    "should I cooperate or betray when the other may too",
+    "calculate the best choice against a clever opponent",
+    "i need to predict rivals when my payoff depends on their move",
+    "the prisoner's dilemma from a beautiful mind type of maths",
+    "two people each pick stay quiet or tell, and i fill in a table",
+    "mathematics strategic choices between players",
+    "an economist's kid asking about the science of outguessing people"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Tools for Mathematical Ludology",
+      "url": "https://arxiv.org/pdf/1912.03295",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Motivating Engineering Mathematics Education with Game Analysis Metrics",
+      "url": "https://peer.asee.org/53728.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary – The Economy 1.0",
+      "url": "https://books.core-econ.org/the-economy-v1/book/text/50-02-glossary.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Emergent Mechanic Design for Video Games with Procedural Content",
+      "url": "https://www.gamedeveloper.com/design/emergent-mechanic-design-for-video-games-with-procedural-content",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

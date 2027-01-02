@@ -1,0 +1,31 @@
+{
+  "term": "Atomics.wait",
+  "aka": [],
+  "meaning": "I want a background script to fall fully asleep, using no processor time, until another script changes a value in the memory they share.",
+  "definition": "Atomics method blocking a thread on a shared memory location until notified or timed out.",
+  "phrases": [
+    "pause a worker until another one has finished writing",
+    "my worker burns processor time checking a shared value in a loop",
+    "error that the main page is not allowed to block here",
+    "my background helper keeps asking is it ready yet and the fan gets loud",
+    "python has sleep, but my javascript helper should go on when a number changes",
+    "second script should stand still on this line until the zero becomes a one",
+    "put worker to sleep shared memory",
+    "night guard dozes in his chair until the lamp changes, can a browser helper"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "ECMAScript Language Specification: Structured Data",
+      "url": "https://tc39.es/ecma262/multipage/structured-data.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Atomics.wait() - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Atomics/wait",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

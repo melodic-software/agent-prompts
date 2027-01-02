@@ -1,0 +1,37 @@
+{
+  "term": "PBKDF2",
+  "aka": ["Password-Based Key Derivation Function 2"],
+  "meaning": "An older standard that makes a key from a password by hashing it very many times.",
+  "definition": "Password-based KDF that iterates a pseudorandom function, usually HMAC, over a password and salt.",
+  "phrases": [
+    "turn a passphrase into an encryption key",
+    "hash a password thousands of times to slow guessing",
+    "FIPS approved way to store passwords",
+    "the iterations setting in my password manager",
+    "stretch a weak password into a strong key",
+    "what web crypto offers for password based keys",
+    "salt plus lots of repeated hashing",
+    "older alternative to bcrypt and friends"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 7914: The scrypt Password-Based Key Derivation Function",
+      "url": "https://www.rfc-editor.org/rfc/rfc7914.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Scrypt",
+      "url": "https://en.wikipedia.org/wiki/Scrypt",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Password Storage Cheat Sheet, OWASP",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

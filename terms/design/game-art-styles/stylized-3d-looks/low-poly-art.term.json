@@ -1,0 +1,44 @@
+{
+  "term": "Low-poly art",
+  "aka": ["Low-poly", "Low-poly style", "Low-polygon"],
+  "meaning": "Everything seems folded from paper or cut from gems: few large flat facets with visible edges, mostly one plain color each, and no fine detail.",
+  "definition": "3D art style deliberately showing few, large polygon faces, usually in flat colors.",
+  "phrases": [
+    "trees and animals look like folded paper with flat angled faces",
+    "I want a simple 3D world made of few big facets",
+    "game where mountains look cut like a gemstone, on purpose",
+    "i can't model fine details, is there a nice look with just a few flat faces",
+    "the planets in astroneer look as if made of simple flat pieces",
+    "the tree is a green cone with edges and the rock has seven sides",
+    "few triangles flat shaded look",
+    "origami world where nothing is round"
+  ],
+  "examples": [
+    {
+      "work": "Superhot",
+      "kind": "game",
+      "year": 2016,
+      "how": "Faceted red figures shatter like glass in plain white rooms."
+    },
+    {
+      "work": "Grow Home",
+      "kind": "game",
+      "year": 2015,
+      "how": "A small robot climbs plants and islands made of visible facets."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Importing images — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/importing_images.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Low poly",
+      "url": "https://en.wikipedia.org/wiki/Low_poly",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

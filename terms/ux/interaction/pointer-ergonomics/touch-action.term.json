@@ -1,0 +1,31 @@
+{
+  "term": "Touch-action",
+  "aka": ["CSS touch-action"],
+  "meaning": "A style setting that tells the browser which finger gestures on an area, such as scrolling or zooming, it handles itself and which it leaves to my code.",
+  "definition": "CSS property declaring which touch gestures the browser handles on an element.",
+  "phrases": [
+    "dragging my slider with a finger scrolls the page instead",
+    "stop double-tap zoom on a button without blocking normal scrolling",
+    "drawing area on a phone moves the page while I sketch",
+    "my picture viewer should take the pinch, but the whole page gets bigger instead",
+    "google maps inside a page asks for two fingers so that the page can still scroll",
+    "i swipe my gallery sideways on the phone and the page wobbles up and down",
+    "css stop browser pan and zoom",
+    "who gets the finger swipe, the browser or my drawing program"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Pointer Events",
+      "url": "https://www.w3.org/TR/pointerevents/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "touch-action, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/touch-action",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

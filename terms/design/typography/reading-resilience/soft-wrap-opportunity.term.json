@@ -1,0 +1,31 @@
+{
+  "term": "Soft wrap opportunity",
+  "aka": ["line break opportunity", "word break opportunity"],
+  "meaning": "A place in writing, such as after a space or a dash, where the computer may continue on the next line if room runs out.",
+  "definition": "Position where a line may break if content does not fit.",
+  "phrases": [
+    "places where a sentence may continue on the next line",
+    "long web address sticks out because it cannot split anywhere",
+    "how does a browser decide where a line may end",
+    "my file path should be allowed to go down a line after each slash",
+    "html tag wbr, what exactly does it add to my text",
+    "the row always ends after a space or a dash, never between other letters",
+    "allowed spot to split row",
+    "rest stops on the motorway: where may a sentence pull over"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Text Module Level 3",
+      "url": "https://www.w3.org/TR/css-text-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unicode Line Breaking Algorithm (UAX #14)",
+      "url": "https://www.unicode.org/reports/tr14/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

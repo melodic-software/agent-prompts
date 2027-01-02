@@ -1,0 +1,37 @@
+{
+  "term": "Vorticity confinement",
+  "aka": [],
+  "meaning": "An added force that puts small swirls back into simulated smoke or water after the calculation has smoothed them away.",
+  "definition": "Added force that restores vorticity lost to numerical dissipation.",
+  "phrases": [
+    "my smoke simulation looks too smooth and has no curls",
+    "bring back small swirls without a finer grid",
+    "game smoke needs more curling detail at low cost",
+    "my chimney smoke looks like cotton wool, i want curls without more cells",
+    "the slider in blender's smoke settings that makes it curlier, what does it do",
+    "little whirls show up first and turn to mush after a few frames",
+    "put curls back into blurry smoke",
+    "like sharpening a blurry photo, but for the eddies in smoke"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Vorticity confinement",
+      "url": "https://en.wikipedia.org/wiki/Vorticity_confinement",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Position Based Fluids",
+      "url": "https://mmacklin.com/pbf_sig_preprint.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems, Chapter 38: Fast Fluid Dynamics Simulation on the GPU",
+      "url": "https://developer.nvidia.com/gpugems/gpugems/part-vi-beyond-triangles/chapter-38-fast-fluid-dynamics-simulation-gpu",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

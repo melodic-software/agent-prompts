@@ -1,0 +1,31 @@
+{
+  "term": "Audio listener",
+  "aka": ["listener"],
+  "meaning": "The invisible pair of ears in a game world: the spot and facing from which all noise is heard, often fixed to the camera or the hero.",
+  "definition": "Virtual position and orientation in a scene from which all sound is spatialized.",
+  "phrases": [
+    "where in the game world are the ears that hear everything",
+    "sounds seem left when they should be right, ears attached to wrong object",
+    "should the game hear from the camera or from the character",
+    "top-down game sounds far away because the hearing point hangs up at the camera",
+    "unity warns that there are two of those ears in my scene, which one do i delete",
+    "i move the camera off and the radio gets quiet though my hero stands beside it",
+    "hearing point on camera or player",
+    "where did they hide the microphone that my game figure hears with"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Unity Manual: Audio Listener",
+      "url": "https://docs.unity3d.com/Manual/class-AudioListener.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MDN: AudioListener",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/AudioListener",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

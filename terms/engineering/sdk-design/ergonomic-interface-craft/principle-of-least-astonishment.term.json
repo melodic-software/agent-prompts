@@ -1,0 +1,37 @@
+{
+  "term": "Principle of least astonishment",
+  "aka": ["Principle of least surprise", "POLA", "POLS", "Rule of least surprise"],
+  "meaning": "A button, command or function should do what people already expect from its name and looks, so that nobody is caught off guard by what it does.",
+  "definition": "Design principle that components should behave as most users expect.",
+  "phrases": [
+    "function called getUser also deletes old users, nobody expected that",
+    "design rule that things should behave the way users expect",
+    "pressing Ctrl+S in the editor did something other than save",
+    "customers press the x and lose their text, they thought it only closes the window",
+    "ruby's inventor said he designed the language so that it would not startle him",
+    "i removed the photo from an album and it vanished from my phone too",
+    "function does what name promises",
+    "door has a handle but you must push it, which rule does that break"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Rails Doctrine",
+      "url": "https://rubyonrails.org/doctrine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Principle of least astonishment",
+      "url": "https://en.wikipedia.org/wiki/Principle_of_least_astonishment",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "File: cli-guideline.md | Debian Sources",
+      "url": "https://sources.debian.org/src/nix/2.26.3%2Bdfsg-1/doc/manual/source/development/cli-guideline.md",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

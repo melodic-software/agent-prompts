@@ -1,0 +1,31 @@
+{
+  "term": "Unsigned normalized integer",
+  "aka": ["UNORM"],
+  "meaning": "A way to store a fraction between zero and one as a whole number: 0 means none, the largest value (such as 255) means full, and nothing beyond fits.",
+  "definition": "Integer format whose range from zero to maximum maps evenly to 0.0 through 1.0.",
+  "phrases": [
+    "why does 255 in my picture become 1.0 in the shader",
+    "store colors between zero and one in a single byte each",
+    "bright values above one are cut off in my image",
+    "my file says 128 but the shader reads about 0.5",
+    "Photoshop shows red as 0 to 255, my graphics card says 0 to 1",
+    "i write 1.7 into my picture and get 1.0 back",
+    "byte read as zero to one",
+    "a measuring cup with 255 lines, never below empty, never over the rim"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Data Conversion Rules (Direct3D)",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/direct3d10/d3d10-graphics-programming-guide-resources-data-conversion",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WebGPU",
+      "url": "https://www.w3.org/TR/webgpu/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

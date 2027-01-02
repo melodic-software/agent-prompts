@@ -1,0 +1,31 @@
+{
+  "term": "Two-way coupling",
+  "aka": [],
+  "meaning": "Two simulated things affect each other: the crate dents the cushion and the cushion pushes the crate back, instead of only one reacting.",
+  "definition": "Coupling in which two simulations each influence the other.",
+  "phrases": [
+    "the ball splashes the water but the water never moves the ball",
+    "make cloth and the object on it push each other",
+    "a box should sink into a mattress and bounce back",
+    "boat makes waves but the waves never rock the boat, i need both",
+    "lifeboat in life of pi shoves the sea around and the sea shoves it",
+    "ball lands on the blanket, blanket moves, ball rolls on as if nothing was there",
+    "both objects react to each other",
+    "two kids on a trampoline, when one lands the other gets thrown up"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Overview",
+      "url": "https://www.sidefx.com/docs/houdini/mpm/overview.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Combining Active and Passive Simulations for Secondary Motion",
+      "url": "https://arxiv.org/pdf/2303.10551",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

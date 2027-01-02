@@ -1,0 +1,31 @@
+{
+  "term": "Operation-based CRDT",
+  "aka": ["CmRDT", "Op-based CRDT", "Commutative replicated data type"],
+  "meaning": "Shared information where devices send each other the actions themselves, such as 'add one', and the actions give the same result in whatever order simultaneous ones are carried out.",
+  "definition": "CRDT whose replicas broadcast operations; concurrent operations commute.",
+  "phrases": [
+    "send 'add one' instead of the whole list to other devices",
+    "actions from several people should give one result in any order",
+    "shared like counter where simultaneous clicks must all count",
+    "broadcast each step i take, not my entire data, and order should not matter",
+    "battleship players just call out a square, nobody sends over the whole board",
+    "my tablet receives messages like 'insert milk' and does the same step itself",
+    "share the actions, any order works",
+    "tell me each deposit, adding them in any sequence gives the same balance"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Pure Operation-Based Replicated Data Types",
+      "url": "https://arxiv.org/pdf/1710.04469",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Conflict-free replicated data type",
+      "url": "https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

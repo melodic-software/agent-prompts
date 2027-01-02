@@ -1,0 +1,31 @@
+{
+  "term": "Feature complete",
+  "aka": [],
+  "meaning": "Everything the game or program is supposed to be able to do has been built and works, though levels, pictures or sounds may be missing and faults remain.",
+  "definition": "State in which all planned features are implemented, though bugs, tuning and content may remain open.",
+  "phrases": [
+    "all functions are built but art and bug fixing are not done",
+    "when do we stop programming new abilities and only improve",
+    "status where every planned system works, even if it looks rough",
+    "programmers are done with the last ability, artists are not, what do i report",
+    "every knob in the car already works although seats and paint are missing",
+    "jumping, trading, fishing and online all work, half of the rooms are still empty",
+    "all mechanics implemented, assets missing",
+    "program can do everything on the wish list but still makes mistakes"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Software release life cycle",
+      "url": "https://en.wikipedia.org/wiki/Software_release_life_cycle",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game development stages shown through 3D environment design software",
+      "url": "https://game-ace.com/blog/game-development-stages/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

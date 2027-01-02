@@ -1,0 +1,37 @@
+{
+  "term": "Free trial",
+  "aka": ["time-limited trial", "time-boxed trial"],
+  "meaning": "You can use a paid product in full at no cost for a couple of weeks, and then you must pay or lose access.",
+  "definition": "Time-limited free use of a paid product, after which the user pays or loses access.",
+  "phrases": [
+    "use it for two weeks without paying, then decide",
+    "let customers test the whole product before they buy",
+    "streaming service costs nothing in the first month, then charges",
+    "not paying before i know whether the program can do what i need",
+    "amazon prime for 30 days and only after that it takes my money",
+    "it says 14 days left at the top of the screen",
+    "full version, no charge, limited time",
+    "test drive a car for a weekend, but with software"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Subscriptions, Google Play Billing",
+      "url": "https://developer.android.com/google/play/billing/subscriptions",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "App Review Guidelines",
+      "url": "https://developer.apple.com/app-store/review/guidelines/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Free trial",
+      "url": "https://en.wikipedia.org/wiki/Free_trial",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

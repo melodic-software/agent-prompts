@@ -1,0 +1,38 @@
+{
+  "term": "Clustered index",
+  "aka": ["clustering index"],
+  "meaning": "The table's rows are themselves stored in the order of one chosen key, so neighbors by that key lie next to each other on disk.",
+  "definition": "Index whose key order determines the physical storage of table rows, limiting each table to one.",
+  "phrases": [
+    "fetching all orders of one week should read one continuous stretch of disk",
+    "why can a table have only one of these sorted orders",
+    "inserting random identifiers in MySQL is slow and scatters my rows",
+    "reading one customer's whole history jumps all over the disk, want those rows side by side",
+    "why does every innodb table sort itself by primary key",
+    "sql server made one automatically for my primary key and refuses to add a second",
+    "physical row order by primary key",
+    "a dictionary, where the words themselves are the list, not a register at the back"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft SQL Server",
+      "kind": "software",
+      "year": null,
+      "how": "Allows one per table, by default on the primary key."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Clustered and nonclustered indexes",
+      "url": "https://learn.microsoft.com/en-us/sql/relational-databases/indexes/clustered-and-nonclustered-indexes-described",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MySQL Reference Manual: Clustered and Secondary Indexes",
+      "url": "https://dev.mysql.com/doc/refman/8.0/en/innodb-index-types.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Refinement type",
+  "aka": [],
+  "meaning": "Narrow an existing kind of value by a condition, such as only whole numbers above zero, and have the compiler prove that it always holds.",
+  "definition": "Type restricted by a logical predicate that all its values must satisfy.",
+  "phrases": [
+    "compiler should reject a divisor that could be zero",
+    "say that a number must be between 1 and 100 in its type",
+    "prove an array index is in bounds before the program runs",
+    "an empty list went into my average function and it divided by zero, catch that earlier",
+    "liquid haskell lets me write v > 0 next to int",
+    "i write a percent that must be 0 to 100 and 120 is refused before the start",
+    "base type plus provable condition",
+    "not just any water, only water above 60 degrees, and an inspector proves it, for numbers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Verified Causal Broadcast with Liquid Haskell (arXiv)",
+      "url": "https://arxiv.org/abs/2206.14767",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Refinement type",
+      "url": "https://en.wikipedia.org/wiki/Refinement_type",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

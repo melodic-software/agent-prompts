@@ -1,0 +1,56 @@
+{
+  "term": "Turn-based",
+  "aka": ["turn-based gameplay"],
+  "meaning": "Everyone acts one after the other, as in chess: the game waits while you think, and nothing moves until you have made your move.",
+  "definition": "Time structure in which players or sides act in discrete turns while the game awaits input.",
+  "phrases": [
+    "game waits until I decide, like chess",
+    "I want players to have all the time they need to think",
+    "fights in Baldur's Gate 3 where everyone acts one after another",
+    "real fights are too fast for my hands, i want to ponder as long as i like",
+    "pokémon battles wait for me even if i go and make a sandwich",
+    "my go, your go, my go, your go",
+    "players act one at a time",
+    "a polite conversation where nobody interrupts, only with swords"
+  ],
+  "examples": [
+    {
+      "work": "Baldur's Gate 3",
+      "kind": "game",
+      "year": 2020,
+      "how": "Fights run in an order of initiative."
+    },
+    {
+      "work": "Into the Breach",
+      "kind": "game",
+      "year": 2018,
+      "how": "The player plans each move after seeing the enemies' intentions."
+    },
+    {
+      "work": "XCOM: Enemy Unknown",
+      "kind": "game",
+      "year": 2012,
+      "how": "The squad and the aliens act alternately."
+    },
+    {
+      "work": "Civilization",
+      "kind": "game",
+      "year": 1991,
+      "how": "Each civilization acts in its turn through history."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Aalborg University Copenhagen",
+      "url": "https://projekter.aau.dk/projekter/files/260122451/Adaptive_Tutorials_for_Complex_Mechanics_in_Video_Games.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Turn-based",
+      "url": "https://en.wikipedia.org/wiki/Turn-based",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

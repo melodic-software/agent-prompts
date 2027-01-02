@@ -1,0 +1,31 @@
+{
+  "term": "PAGER environment variable",
+  "aka": ["PAGER"],
+  "meaning": "One personal setting tells all command-line tools which program should show their long text screen by screen, so you need not configure each tool.",
+  "definition": "Environment variable naming the terminal pager that other programs launch for long text.",
+  "phrases": [
+    "choose which program shows long text for every command",
+    "stop git from opening long results in less",
+    "manual pages open in a viewer that I dislike",
+    "i want bat instead of less everywhere, without changing ten configs",
+    "git, man and psql all obey one line in my bashrc for scrolling",
+    "i put export something=less in a file and now everything scrolls differently",
+    "default scroll viewer for all commands",
+    "one master switch for how every program turns its pages"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "git-var documentation",
+      "url": "https://git-scm.com/docs/git-var",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "man, POSIX utility",
+      "url": "https://pubs.opengroup.org/onlinepubs/9699919799/utilities/man.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

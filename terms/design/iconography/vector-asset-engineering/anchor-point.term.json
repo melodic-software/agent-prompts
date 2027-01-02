@@ -1,0 +1,38 @@
+{
+  "term": "Anchor point",
+  "aka": ["path point", "node"],
+  "meaning": "The small dots on a drawn line in a drawing program that you click and drag to move corners and change where the line goes.",
+  "definition": "Point on a vector path that joins segments and defines the path's shape.",
+  "phrases": [
+    "what are the little squares along a line I drew on the computer",
+    "too many dots on my traced shape, want a smoother outline",
+    "dots that appear when I click with the pen in a drawing program",
+    "i want to pull one corner of my drawn shape without moving the rest",
+    "illustrator shows tiny blue squares on my line when i click it",
+    "i clicked on the shape and lots of tiny dots showed up around it",
+    "dots on a line to drag",
+    "like the nails a string is stretched between, but in a drawing program"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Illustrator",
+      "kind": "software",
+      "year": null,
+      "how": "The pen tool places these points to build every path."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Inkscape tutorial: Advanced",
+      "url": "https://inkscape.org/doc/tutorials/advanced/tutorial-advanced.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MorphSVG plugin, GSAP documentation",
+      "url": "https://gsap.com/docs/v3/Plugins/MorphSVGPlugin/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

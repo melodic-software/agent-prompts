@@ -1,0 +1,37 @@
+{
+  "term": "Incident",
+  "aka": [],
+  "meaning": "Something has broken or gone badly wrong in a running service and people must act now.",
+  "definition": "Unplanned disruption or degradation of a service that requires an urgent, coordinated response.",
+  "phrases": [
+    "our site is down and everyone is scrambling",
+    "what do we call a serious production problem",
+    "we need a ticket type for urgent breakages",
+    "something went wrong live and needs a team now",
+    "how to handle emergencies in our software",
+    "record of the night everything stopped",
+    "when does a bug become a big emergency",
+    "the red alert event in operations"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Architecture strategies for designing an incident management (IcM) process - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/operational-excellence/incident-response",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is an Incident? | PagerDuty Docs",
+      "url": "https://docs.pagerduty.com/ops-guides/incident-response-guide/what-is-an-incident",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Incident Response, The Site Reliability Workbook",
+      "url": "https://sre.google/workbook/incident-response/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

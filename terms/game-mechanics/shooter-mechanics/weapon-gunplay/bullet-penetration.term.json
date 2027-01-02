@@ -1,0 +1,51 @@
+{
+  "term": "Bullet penetration",
+  "aka": ["surface penetration", "Penetration"],
+  "meaning": "Thin walls, doors or even a first enemy do not stop a shot; it goes on and still hurts whoever is behind, only less.",
+  "definition": "Ballistics rule letting shots pass through materials or bodies, with damage reduced by material and thickness.",
+  "phrases": [
+    "my shots go straight through the wooden door and still hurt",
+    "I want thin walls to stop less damage than thick ones",
+    "can one shot hit two enemies standing in a line",
+    "he killed me from behind a wall, is that allowed or cheating",
+    "rainbow six siege, shooting through the plaster at the footsteps",
+    "i shoot the crate and the guy behind it falls over",
+    "shoot through walls reduced damage",
+    "carpenter: a nail goes right through a thin board and sticks in a beam, do game shots too"
+  ],
+  "examples": [
+    {
+      "work": "Tom Clancy's Rainbow Six Siege",
+      "kind": "game",
+      "year": 2015,
+      "how": "Players shoot through soft walls, floors and barricades."
+    },
+    {
+      "work": "Call of Duty 4: Modern Warfare",
+      "kind": "game",
+      "year": 2007,
+      "how": "Bullets go through light materials and hit people behind them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Photon Fusion 2 | Weapons & Shooting",
+      "url": "https://doc.photonengine.com/fusion/v2/game-samples/br200/weapons",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Map balance (The Level Design Book)",
+      "url": "https://book.leveldesignbook.com/process/combat/balance",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Best way to make a Tank Armor System?",
+      "url": "https://forums.unrealengine.com/t/best-way-to-make-a-tank-armor-system/2688191",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

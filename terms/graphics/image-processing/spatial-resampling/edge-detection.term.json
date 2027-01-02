@@ -1,0 +1,37 @@
+{
+  "term": "Edge detection",
+  "aka": [],
+  "meaning": "Having the computer find the places in a picture where brightness jumps suddenly, and draw them as lines, as if tracing the outlines.",
+  "definition": "Identification of pixels where intensity or color changes sharply, typically marking object boundaries.",
+  "phrases": [
+    "turn a photo into white outlines on black",
+    "find where the road ends in a camera picture",
+    "photo effect that leaves only the lines, like a pencil sketch",
+    "my little robot should follow the line on the floor, how does it see the border",
+    "photoshop stylize menu turned my cat into thin outlines on white",
+    "everything went black except thin white lines around things",
+    "automatic outlines from brightness jumps",
+    "can the computer make a coloring page out of my holiday picture"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Sketch 2 Graybox: A Tool for Rapid 3D Video Game Level Prototyping",
+      "url": "https://web.stanford.edu/class/cs231a/prev_projects_2022/Sketch_2_Graybox_Final_Paper.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Edge detection",
+      "url": "https://en.wikipedia.org/wiki/Edge_detection",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cel Shading | Simonschreibt.",
+      "url": "https://simonschreibt.de/gat/cell-shading/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Contextual help",
+  "aka": ["Context-sensitive help", "in-context help"],
+  "meaning": "Explanations appear right where I am stuck and fit the exact field or screen in front of me, so I need not search a manual.",
+  "definition": "Online help specific to the user's current screen, field or state, accessed at that point.",
+  "phrases": [
+    "little question mark beside a form field that explains just that field",
+    "show instructions for the current screen instead of a whole manual",
+    "spreadsheet shows me what to type while I'm writing the formula",
+    "our manual has 300 pages and nobody opens it, people need the answer on the spot",
+    "clippy popping up in word saying it looks like you're writing a letter",
+    "i'm in the tax number box and beside it says where to find that number",
+    "explanation right where needed",
+    "the teacher comes to my desk instead of giving me the whole schoolbook"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Understanding a Bug (Bugzilla)",
+      "url": "https://bugzilla.readthedocs.io/en/latest/using/understanding.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Context-sensitive help",
+      "url": "https://en.wikipedia.org/wiki/Context-sensitive_help",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Collision layer",
+  "aka": [],
+  "meaning": "A named group you put an object in, such as players, enemies or walls, so that the game can decide which groups bump into each other.",
+  "definition": "Category assigned to a collider or body, used in collision filtering to decide which groups interact.",
+  "phrases": [
+    "My bullets hit the player who fired them, how do I sort objects",
+    "I want to label things as enemy or wall and switch off bumping",
+    "In Godot, which numbered group does my object belong to",
+    "i need to put all bats and wolves in one bucket so that my rays only look there",
+    "the 32 slots at the top right in unity, like default and water",
+    "i pick number three for coins and number two for monsters",
+    "assign object to bump group",
+    "gym teacher: each kid gets a colored bib so i know the team, same for game things"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Godot Docs: Physics introduction",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/physics/physics_introduction.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Photon Fusion 2 | Handling Projectiles in Fusion 2 Shared Mode",
+      "url": "https://doc.photonengine.com/fusion/v2/video-tutorials/handling-projectiles",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

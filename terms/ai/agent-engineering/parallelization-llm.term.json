@@ -1,0 +1,31 @@
+{
+  "term": "Parallelization (LLM)",
+  "aka": [],
+  "meaning": "Asking the AI several things at the same time, either different pieces or the same question repeatedly, then combining the answers.",
+  "definition": "Agentic workflow that runs several model calls at once, by sectioning or voting, then aggregates results.",
+  "phrases": [
+    "run several AI requests at the same time and merge",
+    "make my agent pipeline faster by not waiting in line",
+    "ask the model the same thing five times and vote",
+    "split a big review into pieces handled side by side",
+    "one check per concern, all running together",
+    "several bots look at different files simultaneously",
+    "fire off many prompts then combine what comes back",
+    "doing the AI steps all at once instead of one by one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Building effective agents (Anthropic)",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Workflow for parallelization - AWS Prescriptive Guidance",
+      "url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/agentic-ai-patterns/workflow-for-parallelization.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

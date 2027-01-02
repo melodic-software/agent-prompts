@@ -1,0 +1,31 @@
+{
+  "term": "Proportional figures",
+  "aka": ["proportional numerals", "proportional numbers"],
+  "meaning": "Digits that each take only as much width as their shape needs, so a 1 is narrower than an 8 and numbers look evenly spaced in sentences.",
+  "definition": "Figures whose advance widths vary with their shapes.",
+  "phrases": [
+    "the 1 has too much space around it in my heading",
+    "digits where the 1 is narrower than the 8",
+    "year 2011 looks full of gaps on my poster",
+    "the phone number in my logo has ugly holes around every 1",
+    "11:11 on my party poster looks like four lonely fence posts",
+    "the 1 is skinny, the 0 is fat, and both sit close to their neighbors",
+    "digits with natural varying widths",
+    "on the bus a thin person needs less seat than a broad one, same for numbers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Alternate figures (Butterick's Practical Typography)",
+      "url": "https://practicaltypography.com/alternate-figures.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Web Typography: Designing Tables to be Read, Not Looked At",
+      "url": "https://alistapart.com/article/web-typography-tables/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Reversed-Z",
+  "aka": ["Reverse Z", "Reversed depth buffer"],
+  "meaning": "Faraway surfaces flicker through each other in huge landscapes; storing near as one and far as zero, the other way round than usual, makes distant distances precise.",
+  "definition": "Depth buffer mapping with near plane at one and far at zero, improving floating-point depth precision.",
+  "phrases": [
+    "distant mountains flicker through each other in my large world",
+    "store near as one and far as zero",
+    "huge view distance without far surfaces fighting each other",
+    "planet surface and ocean fight each other from orbit, more depth bits did not help",
+    "unity depth picture is white up close and black far away on directx, backwards",
+    "flipped the compare to greater and cleared to 0, and the far hills stopped flickering",
+    "depth one near zero far",
+    "ruler with the fine marks at the far end, because that is where i mix things up"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Visualizing Depth Precision",
+      "url": "https://developer.nvidia.com/blog/visualizing-depth-precision/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Primer On Efficient Rendering Algorithms & Clustered Shading",
+      "url": "https://www.aortiz.me/2018/12/21/CG.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

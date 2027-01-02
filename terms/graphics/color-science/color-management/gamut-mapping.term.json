@@ -1,0 +1,31 @@
+{
+  "term": "Gamut mapping",
+  "aka": [],
+  "meaning": "Deciding what happens to colors that the target screen or printer cannot show: replacing each with a similar one that it can, so the picture still looks right.",
+  "definition": "Replacement of source colors with colors inside the destination color gamut, by clipping or compression.",
+  "phrases": [
+    "what happens to colors my printer cannot print",
+    "I want vivid colors to fall back nicely on older screens",
+    "bright blue turns purple when the picture is shown on a smaller color range",
+    "my design uses a p3 orange, what will people with an old laptop see instead",
+    "css says the browser should pick the closest color it can, how does it choose",
+    "i chose a really loud green and the computer swapped it for a calmer one",
+    "swap impossible colors for nearest possible",
+    "the translator has no word for it and takes the closest one, but with colors"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Color Module Level 4",
+      "url": "https://www.w3.org/TR/css-color-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Gamut mapping",
+      "url": "https://en.wikipedia.org/wiki/Gamut_mapping",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

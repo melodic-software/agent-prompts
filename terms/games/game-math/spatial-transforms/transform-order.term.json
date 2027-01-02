@@ -1,0 +1,37 @@
+{
+  "term": "Transform order",
+  "aka": ["Transformation order", "Order of transformations"],
+  "meaning": "Moving, turning and resizing an object give a different result depending on which comes first: turn then move is not the same as move then turn.",
+  "definition": "Sequence in which scaling, rotation and translation are composed; changing it changes the result.",
+  "phrases": [
+    "object circles around a far point instead of spinning in place",
+    "does it matter whether I move or rotate the object first",
+    "model ends up skewed or in the wrong place after I combine steps",
+    "i swapped two lines and now the door swings around the room's middle",
+    "logo turtle, walk then turn right draws something else than turn right then walk",
+    "i make it bigger after moving it and suddenly it is twice as far away",
+    "rotate first or move first",
+    "like socks and shoes, the sequence matters, but for shifting and turning shapes"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Microsoft: Why Transformation Order Is Significant",
+      "url": "https://learn.microsoft.com/en-us/dotnet/desktop/winforms/advanced/why-transformation-order-is-significant",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Blend",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/obj/blend.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Card3D",
+      "url": "https://learn.foundry.com/nuke/17.1/content/reference_guide/transform_nodes/card3d.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

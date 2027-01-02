@@ -1,0 +1,57 @@
+{
+  "term": "Hit points",
+  "aka": ["HP", "health points", "health"],
+  "meaning": "A number, often drawn as a bar or hearts, that shows how much harm a character can still take before being defeated.",
+  "definition": "Numeric measure of damage a character or object can take before defeat or destruction.",
+  "phrases": [
+    "the red bar that shrinks each time a monster strikes me",
+    "how many more blows can my character take before dying",
+    "row of hearts in the corner that empties when enemies touch me",
+    "how do i show players that they're close to losing a fight",
+    "street fighter yellow bars on top that get shorter with each punch",
+    "i had 30, the goblin hit me, now i have 22",
+    "how much life is left",
+    "how many ouchies can my knight take"
+  ],
+  "examples": [
+    {
+      "work": "Doom",
+      "kind": "game",
+      "year": 1993,
+      "how": "Health appears as a percentage that falls with every hit."
+    },
+    {
+      "work": "Dungeons & Dragons",
+      "kind": "game",
+      "year": 1974,
+      "how": "Players subtract damage from a number on the character sheet."
+    },
+    {
+      "work": "The Legend of Zelda",
+      "kind": "game",
+      "year": 1986,
+      "how": "A row of hearts shows how much harm Link can take."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dungeon Crawl Stone Soup manual",
+      "url": "https://raw.githubusercontent.com/crawl/crawl/master/crawl-ref/docs/crawl_manual.rst",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Health (game terminology)",
+      "url": "https://en.wikipedia.org/wiki/Health_(game_terminology)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Enemy Attacks and Telegraphing",
+      "url": "https://www.gamedeveloper.com/design/enemy-attacks-and-telegraphing",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

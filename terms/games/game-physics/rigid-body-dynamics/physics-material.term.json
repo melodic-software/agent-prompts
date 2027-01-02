@@ -1,0 +1,37 @@
+{
+  "term": "Physics material",
+  "aka": ["Physical material"],
+  "meaning": "A label on a surface in a game that says how slippery and how bouncy it is, so that ice slides and rubber bounces.",
+  "definition": "Reusable set of surface properties, mainly coefficient of friction and coefficient of restitution, assigned to colliders.",
+  "phrases": [
+    "make the ice floor slippery and the rubber ball bouncy",
+    "crates should slide on ice but stick on carpet",
+    "where do I set how bouncy a floor is",
+    "i want to make one asset called ice and drop it on many floors for grip and bounce",
+    "unity lets you make a small file with bounce and two grip values for a shape",
+    "i put 'gum' on the ground and now the crate hops",
+    "reusable grip and bounce preset",
+    "shoe maker: where do i say this sole is leather and that one gum, for grip and spring"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Unity Manual: Physics Material",
+      "url": "https://docs.unity3d.com/Manual/class-PhysicsMaterial.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Artist 11 Add Footstep Sounds to a Character | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/artist-11-add-footstep-sounds-to-a-character",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Box2D documentation: Simulation",
+      "url": "https://box2d.org/documentation/md_simulation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

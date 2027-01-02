@@ -1,0 +1,44 @@
+{
+  "term": "Broad phase",
+  "aka": ["broad-phase collision detection"],
+  "meaning": "The quick first round of a collision check: it throws out all pairs of objects that are clearly too far apart, so only a few need a careful look.",
+  "definition": "First phase of collision detection, which culls distant pairs using bounding volumes and passes candidate pairs onward.",
+  "phrases": [
+    "thousands of objects, checking every pair makes the game crawl",
+    "quickly find which objects might touch before testing exactly",
+    "first rough step of finding collisions in a physics engine",
+    "most of my objects are nowhere near one another, how do i skip them early",
+    "the stage in bullet physics where a tree or sorted list gives you candidate pairs",
+    "first it makes a short list of who could bump, then it looks closer",
+    "coarse candidate pairs first pass",
+    "like sorting post by town before reading street names, but for things bumping in a game"
+  ],
+  "examples": [
+    {
+      "work": "Box2D",
+      "kind": "software",
+      "year": null,
+      "how": "Keeps its shapes in a tree to find possible contacts."
+    }
+  ],
+  "sources": [
+    {
+      "title": "MuJoCo documentation: Computation",
+      "url": "https://mujoco.readthedocs.io/en/stable/computation/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Collision detection",
+      "url": "https://en.wikipedia.org/wiki/Collision_detection",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Broad-Phase Collision Detection with CUDA - GPU Gems 3",
+      "url": "https://developer.nvidia.com/gpugems/gpugems3/part-v-physics-simulation/chapter-32-broad-phase-collision-detection-cuda",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

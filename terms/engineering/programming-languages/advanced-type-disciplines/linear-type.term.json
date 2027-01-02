@@ -1,0 +1,31 @@
+{
+  "term": "Linear type",
+  "aka": ["linear typing"],
+  "meaning": "The compiler makes sure that a value is used exactly once: you can neither copy it nor forget about it.",
+  "definition": "Substructural type whose values must be used exactly once.",
+  "phrases": [
+    "compiler should force me to close the file, and only once",
+    "make it impossible to use a ticket twice or throw it away",
+    "Haskell arrow with a 1 that says the argument is consumed once",
+    "people forget to free the buffer or free it twice, both should fail to build",
+    "idris 2 has a little 1 before the argument, what does that demand",
+    "i ignored the handle i got back and the compiler said i must still consume it",
+    "exactly once, no copying, no forgetting",
+    "a hot potato you must pass on, no keeping, no cloning, no dropping, but a variable"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Linear type",
+      "url": "https://en.wikipedia.org/wiki/Linear_type",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "linear type from FOLDOC",
+      "url": "https://foldoc.org/linear+type",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Direct network effect",
+  "aka": ["same-side network effect"],
+  "meaning": "A service becomes more useful to each person whenever one more person like them joins, as with a phone that is worthless until friends own one too.",
+  "definition": "Network effect in which each user gains value as more users of the same side join.",
+  "phrases": [
+    "why is a chat app useless until my friends join",
+    "want every new member to make it better for existing members",
+    "everyone uses the same messenger because everyone else does",
+    "my messenger is nicer than the others but nobody wants to go first",
+    "whatsapp, i only got it because my whole family was on it",
+    "each friend who signs up makes the app more fun for me",
+    "more members, more useful for everybody",
+    "a single walkie-talkie is a brick, with ten friends it is great"
+  ],
+  "examples": [
+    {
+      "work": "Telephone",
+      "kind": "device",
+      "year": null,
+      "how": "Every additional phone owner is another person who can be called."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Network Effects: Definition, Types, and Examples (2026) - Shopify",
+      "url": "https://www.shopify.com/blog/network-effects",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Network effect",
+      "url": "https://en.wikipedia.org/wiki/Network_effect",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Network Effects",
+      "url": "https://www.wallstreetprep.com/knowledge/network-effects/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

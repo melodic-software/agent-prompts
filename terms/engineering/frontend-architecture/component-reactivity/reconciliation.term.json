@@ -1,0 +1,32 @@
+{
+  "term": "Reconciliation",
+  "aka": ["virtual DOM diffing"],
+  "meaning": "After a change, the library compares the new description of the screen with the previous one and changes only the parts that differ.",
+  "definition": "Diffing of a new element tree against the previous one to determine DOM updates.",
+  "phrases": [
+    "how does React know which part of the page to change?",
+    "input loses its text when I reorder rows in a list",
+    "update only what is different instead of rebuilding the whole page",
+    "everything i typed is lost because i swapped the div around it for a section",
+    "react docs with two counters that keep or lose their score depending on position in the tree",
+    "library checks the old list against the new one and decides what to add, move or drop",
+    "compare old and new element tree",
+    "bookkeeper confused: matching old against new, but in a screen library, not on bank statements"
+  ],
+  "examples": [
+    {
+      "work": "React",
+      "kind": "software",
+      "year": null,
+      "how": "Compares element trees by type and key on every update."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Virtual DOM and Internals, React",
+      "url": "https://legacy.reactjs.org/docs/faq-internals.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

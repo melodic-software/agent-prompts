@@ -1,0 +1,38 @@
+{
+  "term": "Achromatic color",
+  "aka": ["achromatic neutral"],
+  "meaning": "Black, white and everything in between when it has no tinge at all, neither warm nor cool, as if all color had been drained out.",
+  "definition": "Color without chroma or hue: black, white or gray, differing only in lightness.",
+  "phrases": [
+    "gray that has no blue or brown in it at all",
+    "I want a completely neutral gray without any tinge",
+    "famous war painting done only in black, white and gray",
+    "my gray paint turns greenish on the wall, i want one that leans nowhere",
+    "casablanca or an old chaplin film, only whites, blacks and grays",
+    "i pulled the color slider down to zero and just grays are left",
+    "plain gray nothing mixed in",
+    "are black and white real colors or not, my daughter wants to know"
+  ],
+  "examples": [
+    {
+      "work": "Guernica",
+      "kind": "artwork",
+      "year": 1937,
+      "how": "Picasso painted it almost entirely in black, white and grays."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Color Module Level 4",
+      "url": "https://www.w3.org/TR/css-color-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Achromatic color",
+      "url": "https://en.wikipedia.org/wiki/Achromatic_color",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

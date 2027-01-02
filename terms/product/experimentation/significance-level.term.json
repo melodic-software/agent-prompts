@@ -1,0 +1,37 @@
+{
+  "term": "Significance level",
+  "aka": ["alpha"],
+  "meaning": "The risk of a fluke win you agree to accept in advance, often five in a hundred.",
+  "definition": "Preset limit on the probability of a Type I error, fixed before a test runs.",
+  "phrases": [
+    "where does the five percent cutoff come from",
+    "how much risk of a lucky fluke am I allowing",
+    "set how strict my experiment should be before calling winners",
+    "the zero point zero five line for p values",
+    "test tool asks for a confidence setting of 95 percent",
+    "beginner: the bar a result has to clear",
+    "should I be stricter than one in twenty",
+    "what do I pick before starting so I cannot cheat later"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Hypothesis",
+      "url": "https://en.wikipedia.org/wiki/Hypothesis",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SIGNIFICANCE LEVEL Definition & Meaning | Dictionary.com",
+      "url": "https://www.dictionary.com/browse/significance-level",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Statsig Glossary - Statistical Significance",
+      "url": "https://www.statsig.com/glossary/statistical-significance",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Time of impact",
+  "aka": ["TOI"],
+  "meaning": "The exact instant, between two calculated pictures, at which two moving things first touch.",
+  "definition": "Earliest moment within a time step at which two moving shapes touch.",
+  "phrases": [
+    "find the precise instant a fast ball touches the wall between frames",
+    "how far along its path does the object get before it hits",
+    "ball overlaps the paddle because the hit is noticed too late",
+    "billiard balls react a touch late, i need the split second when they meet",
+    "photo finish at a race, but for two objects colliding in my simulation",
+    "car is already a bit inside the barrier when my program says crash",
+    "exact collision moment within one step",
+    "i investigate accidents, at what fraction of a second did the cars make contact"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Box2D documentation: Collision",
+      "url": "https://box2d.org/documentation/md_collision.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Scene queries | Rapier",
+      "url": "https://rapier.rs/docs/user_guides/rust/scene_queries/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

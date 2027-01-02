@@ -1,0 +1,49 @@
+{
+  "term": "Snell's law",
+  "aka": ["law of refraction"],
+  "meaning": "The rule for how much light bends when it passes from one see-through material into another.",
+  "definition": "Law relating the angles of incidence and refraction to two media's indices of refraction.",
+  "phrases": [
+    "straw looks broken in a glass of water",
+    "formula for how light bends entering glass",
+    "calculate the bend angle for a lens shader",
+    "why does a pool look shallower than it is",
+    "rule for light crossing from air to water",
+    "make refraction in my ray tracer correct",
+    "angle change between two clear materials",
+    "the sine equation about bending rays"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Virtual Reality",
+      "url": "https://lavalle.pl/vr/vrbooka4.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Simulating Ocean Water (Tessendorf)",
+      "url": "https://people.computing.clemson.edu/~jtessen/reports/papers_files/coursenotes2004.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Video Game Graphics and Players’ Perception of Subjective Realism",
+      "url": "https://eprints.bournemouth.ac.uk/35717/8/NESTOROVA%2C%20Viktoria_M.Res._2020.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SNELL'S LAW Definition & Meaning | Dictionary.com",
+      "url": "https://www.dictionary.com/browse/snells-law",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Total internal reflection",
+      "url": "https://en.wikipedia.org/wiki/Total_internal_reflection",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

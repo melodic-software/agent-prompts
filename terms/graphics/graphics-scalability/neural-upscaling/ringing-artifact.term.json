@@ -1,0 +1,44 @@
+{
+  "term": "Ringing artifact",
+  "aka": ["ringing"],
+  "meaning": "Faint ripples or ghost lines that repeat beside a sharp edge, like echoes, after a picture was strongly compressed, enlarged or sharpened.",
+  "definition": "Oscillating halos beside sharp edges, caused by truncating or altering high frequencies.",
+  "phrases": [
+    "faint wavy lines next to the letters in my saved picture",
+    "get rid of ghost edges after enlarging a photo",
+    "echo lines around subtitles in a badly compressed video",
+    "roof edge in my enlarged scan has three weaker roof edges next to it",
+    "thin stripes running along the edge of the skull in an mri picture",
+    "hard edges have little waves beside them, as if a stone fell into water",
+    "repeated faint edges after compression",
+    "the edge hums on for a while, like a bell that was struck"
+  ],
+  "examples": [
+    {
+      "work": "JPEG",
+      "kind": "standard",
+      "year": 1992,
+      "how": "Strongly compressed pictures show ripples around lettering and hard edges."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Frequency Filter - HIPR2, University of Edinburgh",
+      "url": "https://homepages.inf.ed.ac.uk/rbf/HIPR2/freqfilt.htm",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ringing artifacts",
+      "url": "https://en.wikipedia.org/wiki/Ringing_artifacts",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ImageMagick Examples - Resampling Filters",
+      "url": "https://usage.imagemagick.org/filter/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

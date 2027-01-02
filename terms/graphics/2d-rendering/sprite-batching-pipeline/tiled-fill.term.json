@@ -1,0 +1,25 @@
+{
+  "term": "Tiled fill",
+  "aka": ["tiled draw mode"],
+  "meaning": "Covering a larger area by repeating a small picture at its original size, like wallpaper, rather than pulling it bigger.",
+  "definition": "Image fill that repeats a texture side by side at native size across any area.",
+  "phrases": [
+    "repeat a small brick picture across a long wall",
+    "make a platform longer without distorting its pattern",
+    "window border pattern should repeat when the panel grows",
+    "long ladder in my game should get more rungs, not taller rungs",
+    "old windows desktop background with the same little picture over and over",
+    "i make the floor wider and more planks appear",
+    "repeat pattern, keep original scale",
+    "bathroom wall, same square next to the other until it is full, for a game box"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Applying Effects — OpenToonz 1.7.1 documentation",
+      "url": "https://opentoonz.readthedocs.io/en/latest/applying_special_fx.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

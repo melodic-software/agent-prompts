@@ -1,0 +1,31 @@
+{
+  "term": "CSS specificity",
+  "aka": ["specificity", "selector specificity"],
+  "meaning": "Two style rules want different colors for the same button, and the browser picks the rule that points to it more exactly, even if the other comes later.",
+  "definition": "Selector weight, counted from IDs, classes and types, that settles conflicting CSS declarations.",
+  "phrases": [
+    "my new style is ignored although it comes last",
+    "why does the rule with an id always win",
+    "how browsers score which style rule is stronger",
+    "why is my button still blue, i wrote red underneath",
+    "the star wars chart with stormtroopers and darth vader that explains which style wins",
+    "in the inspector my line is crossed out and another one with #menu counts",
+    "which css selector wins points",
+    "a letter with the full address beats one that just says to the neighbour, for styles"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Selectors Level 4",
+      "url": "https://www.w3.org/TR/selectors-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Specificity",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Specificity",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Exposure compensation",
+  "aka": ["EV compensation"],
+  "meaning": "A plus or minus control that tells an automatic camera to make the picture brighter or darker than it would choose by itself.",
+  "definition": "Control that biases automatic exposure above or below the metered value.",
+  "phrases": [
+    "snow looks gray in my photos, how do I tell the camera",
+    "camera dial with plus and minus numbers from -3 to +3",
+    "slide up on the phone screen to brighten before taking the picture",
+    "my black cat always comes out gray and i shoot on automatic",
+    "the little sun slider next to the yellow square in the iphone camera",
+    "i hold the +/- button, turn the wheel, and the next picture is lighter",
+    "plus minus button brightness automatic mode",
+    "the camera seasons the picture by itself, how do i say a pinch more light please"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Auto Exposure in Unreal Engine | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/auto-exposure-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Physically Based Rendering in Filament",
+      "url": "https://google.github.io/filament/Filament.md.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Exposure compensation",
+      "url": "https://en.wikipedia.org/wiki/Exposure_compensation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

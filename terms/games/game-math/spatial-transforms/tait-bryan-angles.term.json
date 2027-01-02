@@ -1,0 +1,31 @@
+{
+  "term": "Tait-Bryan angles",
+  "aka": ["Cardan angles"],
+  "meaning": "Describing how an aircraft is turned with three numbers about three different axes, one after the other: heading, nose up or down, and wing tilt.",
+  "definition": "Euler angles about three different axes in sequence, such as yaw, pitch and roll.",
+  "phrases": [
+    "three numbers for heading, nose up or down and wing tilt",
+    "proper name for turn angles that use three different axes",
+    "what are yaw, pitch and roll together called in math",
+    "drone log has three angles, each about another axis, what is this system called",
+    "microsoft flight simulator shows heading, pitch and bank, what do you call that set",
+    "first i turn the toy plane, then lift its nose, then tip the wings",
+    "heading elevation bank angles name",
+    "ship's log wants heading, bow up or down and lean, one number each"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Rotation in Three Dimensions - 3D Math Primer for Graphics and Game Development",
+      "url": "https://gamemath.com/book/orient.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tait-Bryan angles",
+      "url": "https://en.wikipedia.org/wiki/Tait-Bryan_angles",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

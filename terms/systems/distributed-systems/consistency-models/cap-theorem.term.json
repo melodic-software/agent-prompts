@@ -1,0 +1,37 @@
+{
+  "term": "CAP theorem",
+  "aka": ["Brewer's theorem"],
+  "meaning": "When the connection between copies of data breaks, a system must choose: refuse some requests, or answer everyone and risk wrong or outdated data. It cannot avoid both.",
+  "definition": "Theorem that a distributed data store cannot guarantee both linearizability and availability during a network partition.",
+  "phrases": [
+    "why must a database choose between being up and being correct",
+    "the pick two of three rule for databases",
+    "connection between data centers broke: refuse requests or show old data",
+    "boss wants always online and always exact, even when the cable between sites is cut",
+    "eric brewer's talk about what a database cannot have all at once",
+    "a triangle on the slide with three wishes, and one corner gets crossed out",
+    "network split exact or online",
+    "two shops with a dead phone line: stop selling or risk selling the last chair twice"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Microsoft Learn: Caching guidance",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/caching",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CAP theorem",
+      "url": "https://en.wikipedia.org/wiki/CAP_theorem",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

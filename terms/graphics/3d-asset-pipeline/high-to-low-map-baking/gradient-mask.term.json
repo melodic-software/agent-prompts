@@ -1,0 +1,25 @@
+{
+  "term": "Gradient mask",
+  "aka": [],
+  "meaning": "A soft black-to-white transition across a model, for example from bottom to top, that controls where dirt, snow or color gradually fades in.",
+  "definition": "Mask with a smooth grayscale ramp across a model, controlling where an effect gradually appears.",
+  "phrases": [
+    "dirt should fade out from the bottom of the wall upward",
+    "make snow or moss gradually stronger toward the top of a model",
+    "statue gets darker toward its feet, how is that controlled",
+    "castle should be mossy at the foot and clean toward the roof without a visible line",
+    "photoshop fade tool from black to white, but up along a 3d statue",
+    "grey turns to white as it climbs the model, and the sand follows it",
+    "smooth fade from foot to top",
+    "like an ombre hair dye job, but on a 3d tree trunk"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Mask Editor",
+      "url": "https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/effects/generators/mask-editor",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

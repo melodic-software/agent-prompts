@@ -1,0 +1,50 @@
+{
+  "term": "Separation of concerns",
+  "aka": ["SoC"],
+  "meaning": "Divide a program so that each part deals with just one kind of question, and you can think about one without worrying about the others.",
+  "definition": "Design principle dividing a system into parts that each address a distinct concern.",
+  "phrases": [
+    "my code mixes layout, calculations and saving all in one place",
+    "change how the page looks without touching its text",
+    "principle for keeping different matters in different parts of a system",
+    "i have to think about ten things at once whenever i open this file",
+    "html for content, css for style, javascript for behavior, why are web pages cut up like that",
+    "my one script asks questions, does the math and writes files, all mixed up",
+    "one topic per code part",
+    "in our kitchen one cooks, one washes, one serves, does software do that too"
+  ],
+  "examples": [
+    {
+      "work": "On the role of scientific thought",
+      "kind": "paper",
+      "year": 1974,
+      "how": "Edsger Dijkstra describes the idea and gives it this name."
+    },
+    {
+      "work": "CSS Zen Garden",
+      "kind": "website",
+      "year": null,
+      "how": "The same page content appears in completely different designs."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Building effective agents (Anthropic)",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Democratizing Scalable Cloud Applications: Transactional Stateful Functions on Streaming Dataflows",
+      "url": "https://arxiv.org/pdf/2512.17429",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Separation of concerns",
+      "url": "https://en.wikipedia.org/wiki/Separation_of_concerns",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

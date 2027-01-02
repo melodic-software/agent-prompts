@@ -1,0 +1,50 @@
+{
+  "term": "DNS over HTTPS",
+  "aka": ["DoH"],
+  "meaning": "The browser hides its website name lookups inside ordinary encrypted web traffic, so the Wi-Fi owner or internet provider can neither read them nor easily single them out.",
+  "definition": "Protocol that carries DNS queries and responses over HTTPS, usually on port 443.",
+  "phrases": [
+    "can my internet provider see which site names my browser looks up",
+    "hide website name lookups inside normal secure web traffic",
+    "Firefox setting that sends name lookups to Cloudflare, what is it called",
+    "hotel wifi logs the names of sites i open, hide them inside normal https",
+    "what does the secure lookup switch in chrome's privacy settings do",
+    "pi-hole stopped blocking ads in firefox because it asks somewhere else now",
+    "hide site lookups on port 443",
+    "slip my address questions into ordinary sealed letters so the postman can't tell"
+  ],
+  "examples": [
+    {
+      "work": "RFC 8484",
+      "kind": "standard",
+      "year": 2018,
+      "how": "Defines how DNS queries travel in HTTPS requests."
+    },
+    {
+      "work": "Firefox",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it in the privacy settings, with a choice of provider."
+    },
+    {
+      "work": "Google Chrome",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it under the name secure DNS."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 8484: DNS Queries over HTTPS (DoH)",
+      "url": "https://www.rfc-editor.org/rfc/rfc8484.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DNS over HTTPS",
+      "url": "https://en.wikipedia.org/wiki/DNS_over_HTTPS",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

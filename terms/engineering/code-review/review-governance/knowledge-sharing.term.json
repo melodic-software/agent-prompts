@@ -1,0 +1,31 @@
+{
+  "term": "Knowledge sharing",
+  "aka": ["Knowledge transfer"],
+  "meaning": "When teammates look over each other's code, more people learn how it works, so the team is not stuck when the one who wrote it is away.",
+  "definition": "Transfer of expertise and codebase familiarity among team members; a secondary goal of code review.",
+  "phrases": [
+    "only one person on our team understands this part of the program",
+    "how to get everyone to learn from each other's code",
+    "new colleague learns our system by reading what others changed",
+    "when jan is on holiday nobody can fix the billing, how do we change that",
+    "like wikipedia, one expert knows it and soon everyone does, by reading each other's code",
+    "i read her change and finally understood how our invoices work",
+    "team learns from reading colleagues' code",
+    "whole bakery should know the sourdough recipe, not just the master, same for programs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Knowledge sharing",
+      "url": "https://en.wikipedia.org/wiki/Knowledge_sharing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Knowledge Sharing, Software Engineering at Google",
+      "url": "https://abseil.io/resources/swe-book/html/ch03.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

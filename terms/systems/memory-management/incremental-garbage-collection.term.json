@@ -1,0 +1,37 @@
+{
+  "term": "Incremental garbage collection",
+  "aka": ["incremental GC", "incremental collection"],
+  "meaning": "Memory cleanup done a little at a time between the program’s own work, so no single freeze is long.",
+  "definition": "Garbage collection split into small steps interleaved with program execution to shorten pauses.",
+  "phrases": [
+    "spread memory cleanup over several frames",
+    "one long cleanup freeze should become many tiny ones",
+    "Unity option to stop the big hitch from freeing memory",
+    "clean a bit of memory, run the game, clean more",
+    "setIncrementalStep in Lua, what is it doing",
+    "small pauses instead of one stop",
+    "collector works in slices with a time budget",
+    "step by step garbage cleaning"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Tracing garbage collection",
+      "url": "https://en.wikipedia.org/wiki/Tracing_garbage_collection",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memory Management Reference: Glossary C",
+      "url": "https://www.memorymanagement.org/glossary/c.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dirty Flag, Game Programming Patterns",
+      "url": "https://gameprogrammingpatterns.com/dirty-flag.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

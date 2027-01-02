@@ -1,0 +1,31 @@
+{
+  "term": "Trusted publishing",
+  "aka": [],
+  "meaning": "Our automation should upload new versions to the public package site without a stored password: the site recognizes the automation itself and lends it a pass for a few minutes.",
+  "definition": "Package publishing authenticated by OpenID Connect, exchanging a trusted workflow's identity for short-lived tokens.",
+  "phrases": [
+    "publish our package automatically without saving a token anywhere",
+    "somebody stole our upload token and released a fake version",
+    "PyPI wants to know which GitHub workflow may release my package",
+    "i paste an upload password into our automation and must renew it all the time",
+    "rubygems knows my github project and lets it upload without a password",
+    "i typed my repo and workflow name on the package site and uploading just worked",
+    "package upload without stored password",
+    "the gate knows our delivery van and lends it a ten minute badge, for code uploads"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "PyPI Docs: Trusted Publishers",
+      "url": "https://docs.pypi.org/trusted-publishers/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "npm Docs: Trusted publishing",
+      "url": "https://docs.npmjs.com/trusted-publishers",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

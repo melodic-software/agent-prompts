@@ -1,0 +1,37 @@
+{
+  "term": "Greedy best-first search",
+  "aka": [],
+  "meaning": "A route finder that always rushes toward whatever looks nearest the target; fast, but it can take long detours around walls.",
+  "definition": "Best-first search that expands the node with the lowest heuristic estimate, ignoring cost so far.",
+  "phrases": [
+    "Fast route finder that just heads toward the target",
+    "My enemy walks into a U-shaped wall before going around",
+    "Search that only trusts the guess of remaining distance",
+    "Quick path is found but it is not the shortest",
+    "Simpler and faster cousin of the usual shortest path method",
+    "Always explore whatever looks closest to the goal",
+    "Route algorithm ignoring how far it already walked",
+    "Good-enough paths for many units with little computing"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Introduction to A* (Amit Patel)",
+      "url": "https://theory.stanford.edu/~amitp/GameProgramming/AStarComparison.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A* search algorithm",
+      "url": "https://en.wikipedia.org/wiki/A*_search_algorithm",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Introduction to the A* Algorithm (Red Blob Games)",
+      "url": "https://www.redblobgames.com/pathfinding/a-star/introduction.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

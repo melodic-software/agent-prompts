@@ -1,0 +1,31 @@
+{
+  "term": "UI chrome",
+  "aka": ["Interface chrome", "Chrome"],
+  "meaning": "The bars, menus, buttons and frames around the thing you came for, which take up room on the screen without being that thing.",
+  "definition": "Interface controls and framing that surround user content, as distinct from the content itself.",
+  "phrases": [
+    "toolbars take up half my screen and the document is tiny",
+    "hide all bars and buttons while somebody reads or watches",
+    "everything around the page in a writing program that is not my text",
+    "i just want to see my photo big, without all the controls round it",
+    "press f11 in the browser and everything except the website disappears",
+    "tabs, address line, icons on top, and the page itself starts far below",
+    "bars and buttons around the page",
+    "like the dashboard and window frames in a car, when all i want is the road"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Design Tokens — Firefox Source Docs documentation",
+      "url": "https://firefox-source-docs.mozilla.org/toolkit/themes/shared/design-system/docs/README.design-tokens.stories.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Browser and GUI Chrome",
+      "url": "https://www.nngroup.com/articles/browser-and-gui-chrome/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

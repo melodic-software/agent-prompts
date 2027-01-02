@@ -1,0 +1,43 @@
+{
+  "term": "Stream chat",
+  "aka": ["chat"],
+  "meaning": "The scrolling messages that people watching a live broadcast type while it is going on.",
+  "definition": "Live text feed in which viewers of a broadcast write to the streamer and each other.",
+  "phrases": [
+    "scrolling messages beside a live broadcast",
+    "viewers typing while someone plays live",
+    "the Twitch comments moving really fast",
+    "let the audience vote by typing",
+    "overlay showing what watchers write",
+    "fake audience messages in my streamer game",
+    "streamer reads out what people type",
+    "live comment box next to the video"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Twitch Developer Experience",
+      "url": "https://dev.twitch.tv/marketing-assets/images/gdc-playbook/Twitch%20Game%20Developer%20Playbook.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Towards a Design Framework for Data-Driven Game Streaming: A Multi-Stakeholder Approach",
+      "url": "https://par.nsf.gov/servlets/purl/10633174",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mapping Design Spaces for Audience Participation in Game Live Streaming",
+      "url": "https://ir.cwi.nl/pub/30827/30827.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Parasocial relationship",
+      "url": "https://en.wikipedia.org/wiki/Parasocial_relationship",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

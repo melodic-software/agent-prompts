@@ -1,0 +1,31 @@
+{
+  "term": "SSRF",
+  "aka": ["Server-side request forgery"],
+  "meaning": "A stranger gives a website a web address to load, and the website's own computer fetches it, reaching private internal pages that the stranger could not open directly.",
+  "definition": "Attack that makes a server send requests to attacker-chosen destinations, often internal systems.",
+  "phrases": [
+    "image-from-link feature lets people open our internal admin pages",
+    "stop our link preview from calling private network addresses",
+    "attacker made our cloud machine fetch its own access keys",
+    "users may give our site a webhook address and someone entered localhost",
+    "capital one in 2019, asking the cloud machine for its own passwords",
+    "i typed http://127.0.0.1 into the import from link box and saw an admin page",
+    "server loads internal address for stranger",
+    "i may not enter the staff kitchen, so the waiter fetches the note for me"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Server-side request forgery",
+      "url": "https://en.wikipedia.org/wiki/Server-side_request_forgery",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Server-side request forgery (SSRF)",
+      "url": "https://portswigger.net/web-security/ssrf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

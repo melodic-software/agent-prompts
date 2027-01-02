@@ -1,0 +1,31 @@
+{
+  "term": "Sequence packing",
+  "aka": ["example packing", "sample packing"],
+  "meaning": "Several short texts are placed one after another in one fixed-length row, so that hardly any space is wasted on empty filler while an AI learns.",
+  "definition": "Concatenation of multiple short examples into one fixed-length sequence to reduce padding.",
+  "phrases": [
+    "most of my training batch is empty filler because texts are short",
+    "fit many short chats into one row to train faster",
+    "like filling a moving box with several small items instead of air",
+    "my chats have 200 tokens, the row has 4096, the rest is padding",
+    "like tetris, close the holes in every row, only with training texts",
+    "several conversations stuck together in one training line with an end sign between",
+    "combine short samples avoid padding",
+    "why send a bus with three passengers when small groups could ride together"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "SFT Trainer, Hugging Face TRL",
+      "url": "https://huggingface.co/docs/trl/sft_trainer",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Efficient Sequence Packing without Cross-contamination: Accelerating Large Language Models without Impacting Performance",
+      "url": "https://arxiv.org/abs/2107.02027",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

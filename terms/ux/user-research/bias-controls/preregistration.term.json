@@ -1,0 +1,38 @@
+{
+  "term": "Preregistration",
+  "aka": ["pre-registration"],
+  "meaning": "Researchers publicly write down what they expect and how they will judge the data before collecting any, so nobody can change the story afterwards.",
+  "definition": "Time-stamped registration of a study's hypotheses, methods and analysis plan before the data are seen.",
+  "phrases": [
+    "how to stop people changing their hypothesis after seeing the data",
+    "put our test plan on record with a date before we start",
+    "website where scientists file their study plan before doing the study",
+    "i want to prove later that i didn't bend my question to the answer",
+    "eight-ball rule: name the pocket before you shoot, but for scientists",
+    "we upload the plan, it gets a date, then nobody can edit it",
+    "plan locked before collecting data",
+    "magician seals his prediction in an envelope before the show, for scientists"
+  ],
+  "examples": [
+    {
+      "work": "ClinicalTrials.gov",
+      "kind": "website",
+      "year": null,
+      "how": "Public registry that lists clinical trials and their planned outcomes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Optimizing Learning Efficiency: Balancing Spacing and Repetition Under Time Constraints",
+      "url": "https://par.nsf.gov/servlets/purl/10620812",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Preregistration (science)",
+      "url": "https://en.wikipedia.org/wiki/Preregistration_(science)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

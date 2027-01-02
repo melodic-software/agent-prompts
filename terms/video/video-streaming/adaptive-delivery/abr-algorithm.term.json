@@ -1,0 +1,38 @@
+{
+  "term": "ABR algorithm",
+  "aka": ["Adaptive bitrate algorithm", "Bitrate adaptation algorithm"],
+  "meaning": "The decision rule inside a video player that picks which quality version to download for the next few seconds, judging by connection speed and what is already stored.",
+  "definition": "Player logic that selects each media segment’s bitrate rendition from throughput, buffer level or both.",
+  "phrases": [
+    "how does a video player decide when to switch to lower quality",
+    "stop my player from jumping between sharp and blurry too often",
+    "on the train, what picks the picture quality of my show",
+    "our web player drops to the ugly version far too early, which part of the code decides",
+    "what inside netflix picks the sharp or the fuzzy version at this second",
+    "nobody touched the settings but it went from 1080 to 480",
+    "player logic choosing next quality",
+    "a car's automatic gearbox shifts on a hill, what does the shifting in a web player"
+  ],
+  "examples": [
+    {
+      "work": "dash.js",
+      "kind": "software",
+      "year": null,
+      "how": "This open source web player includes several selectable rules."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 9317: Operational Considerations for Streaming Media",
+      "url": "https://www.rfc-editor.org/rfc/rfc9317.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Adaptive bitrate streaming",
+      "url": "https://en.wikipedia.org/wiki/Adaptive_bitrate_streaming",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

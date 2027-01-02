@@ -1,0 +1,38 @@
+{
+  "term": "PACELC theorem",
+  "aka": ["PACELC"],
+  "meaning": "The rule that copies of data force a choice twice: when the connection breaks, answers or agreement; and when all is well, speed or agreement.",
+  "definition": "CAP theorem extension: under partition, trade availability against consistency; else, latency against consistency.",
+  "phrases": [
+    "why is my copied database slow although nothing is broken",
+    "compare databases by what they give up in normal operation too",
+    "what does a database in several regions trade for fast answers",
+    "everyone talks about outages, but what do i sacrifice on a normal day",
+    "dynamodb makes me pick a quick answer or the newest one even without any outage",
+    "i learned the rule about cable cuts, now the teacher adds an else part about speed",
+    "cap rule plus latency on good days",
+    "that rule pronounced like pass elk, about copies of data"
+  ],
+  "examples": [
+    {
+      "work": "Consistency Tradeoffs in Modern Distributed Database System Design",
+      "kind": "paper",
+      "year": 2012,
+      "how": "Daniel Abadi explains the rule and sorts databases by it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Consistency levels in Azure Cosmos DB (Microsoft Learn)",
+      "url": "https://learn.microsoft.com/en-us/azure/cosmos-db/consistency-levels",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PACELC theorem",
+      "url": "https://en.wikipedia.org/wiki/PACELC_theorem",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

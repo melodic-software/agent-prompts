@@ -1,0 +1,44 @@
+{
+  "term": "Point-in-time recovery",
+  "aka": ["PITR"],
+  "meaning": "Someone deleted important data at 14:05, and you want everything back exactly as it was at 14:04, not as in last night's copy.",
+  "definition": "Restoring a database to any chosen moment by replaying logged changes onto a base backup.",
+  "phrases": [
+    "bring the database back to one minute before the accidental delete",
+    "undo a bad mass update without losing the whole day's work",
+    "last night's backup is too old, I need the state from noon",
+    "intern ran delete without where at 3 pm, we need 2:59 pm",
+    "the rewind dagger from prince of persia, but for my customer data",
+    "restore screen asks me for a date and a clock time down to the second",
+    "restore database to exact time",
+    "security camera tape, i want to stop right before the vase fell, but with our bookings"
+  ],
+  "examples": [
+    {
+      "work": "Amazon RDS",
+      "kind": "software",
+      "year": null,
+      "how": "Restores a database to a chosen second within the retention period."
+    },
+    {
+      "work": "PostgreSQL",
+      "kind": "software",
+      "year": null,
+      "how": "Replays archived log files on a base backup up to a target time."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PostgreSQL documentation: Continuous Archiving and Point-in-Time Recovery",
+      "url": "https://www.postgresql.org/docs/current/continuous-archiving.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Point-in-time recovery",
+      "url": "https://en.wikipedia.org/wiki/Point-in-time_recovery",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

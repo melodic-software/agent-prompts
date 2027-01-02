@@ -1,0 +1,49 @@
+{
+  "term": "Computer network",
+  "aka": ["network"],
+  "meaning": "Several machines joined by cables or radio so that they can send things to each other.",
+  "definition": "Set of connected devices that exchange data using shared protocols.",
+  "phrases": [
+    "connect all computers in the office so they can share files",
+    "how do the devices in my house talk to each other",
+    "what is it called when computers are linked together",
+    "our two laptops should swap files without a usb stick",
+    "setting up a lan party so everyone can play together",
+    "cables run from every pc to one box with blinking lights",
+    "linked devices sharing data",
+    "plumber asks what you call pipes joining computers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 7567: IETF Recommendations Regarding Active Queue Management",
+      "url": "https://www.rfc-editor.org/rfc/rfc7567",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Routing: Cilium documentation",
+      "url": "https://docs.cilium.io/en/stable/network/concepts/routing/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Microsoft Learn: Caching guidance",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/caching",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using the Toonz Farm — OpenToonz 1.7.1 documentation",
+      "url": "https://opentoonz.readthedocs.io/en/latest/using_the_toonz_farm.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

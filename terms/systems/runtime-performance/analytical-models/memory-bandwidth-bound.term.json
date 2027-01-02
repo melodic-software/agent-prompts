@@ -1,0 +1,37 @@
+{
+  "term": "Memory-bandwidth-bound",
+  "aka": ["Memory-bound", "bandwidth-bound", "bandwidth-limited"],
+  "meaning": "The calculating parts sit idle because data cannot be delivered to them fast enough. A quicker calculator would not help; only a wider supply road would.",
+  "definition": "Limited by memory bandwidth rather than arithmetic throughput, typical of low arithmetic intensity.",
+  "phrases": [
+    "faster processor but my program runs no quicker, data arrives too slowly",
+    "adding more cores stops helping because they all read huge arrays",
+    "why does a chatbot write slowly although the graphics chip has power left",
+    "after six threads nothing gets faster, the ram can't keep up with them",
+    "llama on my home pc, its writing speed depends on the ram, not the cpu",
+    "i overclocked the processor and nothing changed, quicker ram sticks helped right away",
+    "limited by ram speed, not computing",
+    "ten bricklayers stand idle because only one truck brings bricks, in a computer"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Train With Mixed Precision - NVIDIA",
+      "url": "https://docs.nvidia.com/deeplearning/performance/mixed-precision-training/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Roofline model",
+      "url": "https://en.wikipedia.org/wiki/Roofline_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LLM inference performance engineering: best practices, Databricks",
+      "url": "https://www.databricks.com/blog/llm-inference-performance-engineering-best-practices",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

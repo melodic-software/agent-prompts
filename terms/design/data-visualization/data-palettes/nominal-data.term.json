@@ -1,0 +1,31 @@
+{
+  "term": "Nominal data",
+  "aka": ["nominal variable"],
+  "meaning": "My values are only names, such as countries, blood types or brands: none is more or less than another, so no order or light-to-dark scale makes sense.",
+  "definition": "Categorical data whose values are names without order, supporting only equality comparison and counting.",
+  "phrases": [
+    "values are just names like countries, with no natural order",
+    "which colors for groups where none is higher than another",
+    "survey answers such as favorite fruit that I can only count",
+    "can i take the average of eye colors or is that nonsense",
+    "numbers on football shirts, where 10 is not twice as good as 5",
+    "i have a column with only words like cat, dog, bird",
+    "just labels, no ranking",
+    "apples, pears, plums, how do i sort the shelf if no sequence is right"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Encoding - Vega-Lite documentation",
+      "url": "https://vega.github.io/vega-lite/docs/encoding.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Nominal data",
+      "url": "https://en.wikipedia.org/wiki/Nominal_data",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

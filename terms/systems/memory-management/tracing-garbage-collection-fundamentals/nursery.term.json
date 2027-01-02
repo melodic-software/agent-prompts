@@ -1,0 +1,34 @@
+{
+  "term": "Nursery",
+  "aka": ["new generation"],
+  "meaning": "The small area of memory where all new objects start out; it is cleaned often and quickly, because most of them are no longer needed soon after.",
+  "definition": "Heap region for new objects, collected often; survivors are promoted to the old generation.",
+  "phrases": [
+    "separate area for brand-new objects that gets cleaned very often",
+    "want short-lived objects cleared cheaply without checking all of memory",
+    "web page makes many throwaway objects and cleanup must stay short",
+    "my script makes millions of tiny throwaway objects, they should get their own small corner",
+    "firefox's javascript engine has a kind of children's room for freshly made objects",
+    "i see a small area fill up and get emptied many times a second",
+    "small area for newborn objects",
+    "where do the baby objects sleep before they are big enough to move out",
+    "young generation",
+    "new space",
+    "nursery"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Trash talk: the Orinoco garbage collector",
+      "url": "https://v8.dev/blog/trash-talk",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memory Management Reference: glossary",
+      "url": "https://www.memorymanagement.org/glossary/n.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

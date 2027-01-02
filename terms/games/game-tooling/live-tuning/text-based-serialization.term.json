@@ -1,0 +1,31 @@
+{
+  "term": "Text-based serialization",
+  "aka": ["text serialization"],
+  "meaning": "When the program saves a scene or its settings, it writes them out as readable lines, so that a colleague can see exactly which value changed.",
+  "definition": "Serialization that writes objects as human-readable text rather than binary data.",
+  "phrases": [
+    "make Unity save scenes so we can see changes line by line",
+    "two people changed the same level, want to combine both versions",
+    "editor saves my object as gibberish, want it to write words instead",
+    "git only tells me binary files differ when my colleague touched the scene",
+    "godot writes its scenes as .tscn and i can read every position in there",
+    "i moved one lamp and the comparison shows exactly one line with the new number",
+    "scene saving readable lines diff merge",
+    "the editor should write my level down as a letter, not in secret code"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Unity Manual: Text-based scene format",
+      "url": "https://docs.unity3d.com/Manual/TextSceneFormat.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fine tuning the scummy save system of Shadow Gambit: The Cursed Crew",
+      "url": "https://gamedeveloper.com/programming/deep-dive-the-save-system-of-shadow-gambit",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Accept-Language header",
+  "aka": ["Accept-Language"],
+  "meaning": "With every page it requests, the browser quietly tells the site which languages the visitor reads, in order of preference.",
+  "definition": "HTTP request header listing a user's preferred languages, with optional quality values, for language negotiation.",
+  "phrases": [
+    "how does a website know I speak German before I choose anything",
+    "make my site open in the language set in the visitor's browser",
+    "which part of a web request lists the user's preferred languages",
+    "the site goes by my location in japan, but it should read what my browser prefers",
+    "chrome has a list of preferred languages in its settings, how does that reach a website",
+    "i moved french to the top in my browser and the site came up in french",
+    "browser sends wanted languages to server",
+    "the browser whispers to the shopkeeper which tongues its owner can read"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 9110: HTTP Semantics",
+      "url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Accept-Language header",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Accept-Language",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

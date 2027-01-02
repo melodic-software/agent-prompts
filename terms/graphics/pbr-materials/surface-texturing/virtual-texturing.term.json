@@ -1,0 +1,38 @@
+{
+  "term": "Virtual texturing",
+  "aka": [],
+  "meaning": "Surface images far too large for the graphics card's memory are cut into small squares, and only the squares now visible, at the needed sharpness, are loaded.",
+  "definition": "Texture streaming that divides huge textures into pages and keeps only needed ones in GPU memory.",
+  "phrases": [
+    "ground picture is far too big for my graphics card's memory",
+    "load only the visible pieces of a huge surface image",
+    "in Rage, surfaces look blurry for a moment after turning around",
+    "8k images on every wall, card holds only a fraction, fetch just the parts in sight",
+    "wolfenstein the new order walls sharpen square by square when i spin around",
+    "wall is a smudge, then little tiles of it get clear one after another",
+    "page table for texture tiles",
+    "same idea as online maps, only the squares you look at get downloaded, but for surfaces"
+  ],
+  "examples": [
+    {
+      "work": "Rage",
+      "kind": "game",
+      "year": 2011,
+      "how": "Uses huge unique surface images, loaded piece by piece."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Streaming Virtual Texturing",
+      "url": "https://docs.unity3d.com/Manual/svt-streaming-virtual-texturing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Id Tech 5",
+      "url": "https://en.wikipedia.org/wiki/Id_Tech_5",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "XGBoost",
+  "aka": [],
+  "meaning": "A free toolkit that wins many prediction contests on table data by building many small yes-or-no trees, each correcting the earlier ones.",
+  "definition": "Open-source library for regularized, scalable gradient-boosted decision trees.",
+  "phrases": [
+    "popular library that wins prediction contests on spreadsheet data",
+    "free toolkit for many small trees that correct each other",
+    "which tool predicts customer churn well from a table",
+    "i need the most accurate predictions from my big csv of loan records",
+    "the library that kept showing up in winning kaggle solutions",
+    "my script trains hundreds of little trees and the error drops with each one",
+    "boosted trees library for tabular data",
+    "that tree booster with an x and a g in front, what was it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Learning to Rank",
+      "url": "https://xgboost.readthedocs.io/en/stable/tutorials/learning_to_rank.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Random Feature Representation Boosting",
+      "url": "https://arxiv.org/html/2501.18283v3",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

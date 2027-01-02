@@ -1,0 +1,31 @@
+{
+  "term": "Abstract interpretation",
+  "aka": [],
+  "meaning": "Working out what a program could possibly do on every input by running it on rough stand-ins, such as \"some positive number\", instead of real values, with a mathematical guarantee.",
+  "definition": "Theory of static analysis that soundly approximates program semantics by executing the program over an abstract domain.",
+  "phrases": [
+    "prove a program never divides by zero without trying every input",
+    "pretend to run code with vague values like any positive number",
+    "how do they check airplane software for every possible input",
+    "testing can't cover everything, i want a proof that no array ever goes out of bounds",
+    "the method by which astrée checked the airbus a380 flight software",
+    "i go through my program with some number from 0 to 10 instead of a real one",
+    "run program on approximate values proof",
+    "i only track dry or wet, not each raindrop, and still prove the cellar stays dry"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Static Program Analysis, Møller and Schwartzbach",
+      "url": "https://cs.au.dk/~amoeller/spa/spa.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Abstract interpretation",
+      "url": "https://en.wikipedia.org/wiki/Abstract_interpretation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

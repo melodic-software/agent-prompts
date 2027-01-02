@@ -1,0 +1,38 @@
+{
+  "term": "Prompt adherence",
+  "aka": ["Prompt alignment", "Prompt following"],
+  "meaning": "How closely a generated picture or clip matches what you typed: the right things, in the right number, color and place, with nothing ignored.",
+  "definition": "Faithfulness of generated output to the prompt's objects, counts, attributes and relations.",
+  "phrases": [
+    "asked for three red cups and a blue plate, got two blue cups",
+    "AI picture looks beautiful but ignores half of my description",
+    "how to score whether generated images show what was asked for",
+    "i asked for a cat left of the door, it sits right, which tool listens better",
+    "dall-e 3 was praised because it finally drew everything in the description",
+    "i count what i wrote and what i see, and two things are missing",
+    "ai follows description exactly, count, colors",
+    "good waiter brings exactly what i ordered, the drawing robot forgets half"
+  ],
+  "examples": [
+    {
+      "work": "DALL-E 3",
+      "kind": "software",
+      "year": null,
+      "how": "Was presented as following detailed descriptions more closely."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Stable Diffusion 3: Research Paper",
+      "url": "https://stability.ai/news/stable-diffusion-3-research-paper",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Training-Free Structured Diffusion Guidance for Compositional Text-to-Image Synthesis",
+      "url": "https://ar5iv.labs.arxiv.org/html/2212.05032",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Build rule",
+  "aka": [],
+  "meaning": "The instruction that says: to make this file, take those files and run that command.",
+  "definition": "Declaration of how a build system produces outputs from inputs, through commands or actions.",
+  "phrases": [
+    "tell the build how to turn one file type into another",
+    "in Make, target colon inputs then commands",
+    "custom step that converts assets during compilation",
+    "Bazel has cc_library and friends, what are those",
+    "recipe for producing one output from sources",
+    "add my own generator step to the build",
+    "define what command creates each file",
+    "instruction pairing inputs, outputs and a command"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Ninja build system",
+      "url": "https://ninja-build.org/manual.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Build Systems à la Carte",
+      "url": "https://www.microsoft.com/en-us/research/uploads/prod/2018/03/build-systems.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

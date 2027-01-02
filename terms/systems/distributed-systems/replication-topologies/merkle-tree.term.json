@@ -1,0 +1,50 @@
+{
+  "term": "Merkle tree",
+  "aka": ["Hash tree"],
+  "meaning": "Fingerprints of data blocks are paired and fingerprinted again until one remains at the top, so a single value reveals any change below.",
+  "definition": "Tree of hashes whose single root hash commits to every leaf data block.",
+  "phrases": [
+    "find which block differs between two copies without comparing everything",
+    "one fingerprint that covers millions of records and shows any change",
+    "how does Git or Bitcoin notice that old data was altered",
+    "two servers hold the same huge folder, find the changed bit with only a few messages",
+    "how bittorrent v2 checks each small piece of a download against one top value",
+    "drawing where boxes at the bottom are joined in pairs until one box is on top",
+    "hashes paired up to one root",
+    "upside down family of fingerprints, change one child and grandpa changes too"
+  ],
+  "examples": [
+    {
+      "work": "Git",
+      "kind": "software",
+      "year": null,
+      "how": "Folders and commits are identified by hashes of their content."
+    },
+    {
+      "work": "ZFS",
+      "kind": "software",
+      "year": null,
+      "how": "Checksums stored in parent blocks reveal damaged data."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 9162: Certificate Transparency Version 2.0",
+      "url": "https://www.rfc-editor.org/rfc/rfc9162",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "2nd USENIX Conference on File and Storage Technologies",
+      "url": "https://www.usenix.org/legacy/event/fast03/tech/full_papers/kallahalla/kallahalla_html/index.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Merkle tree",
+      "url": "https://en.wikipedia.org/wiki/Merkle_tree",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

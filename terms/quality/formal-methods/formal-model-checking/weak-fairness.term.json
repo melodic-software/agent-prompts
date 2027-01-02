@@ -1,0 +1,37 @@
+{
+  "term": "Weak fairness",
+  "aka": ["justice"],
+  "meaning": "The assumption that whoever is ready and stays ready without a break will at some time get a turn.",
+  "definition": "Fairness assumption that an action remaining continuously enabled is eventually taken.",
+  "phrases": [
+    "process is ready all the time but the model never lets it run",
+    "assume that a step that stays possible is finally taken",
+    "checker complains that my system may simply stop and do nothing",
+    "the checker found a run where my ready worker sits there and just nothing moves",
+    "tla+ book where the hour clock may stop ticking until you add one more condition",
+    "button stays lit the whole time and still nobody presses it, rule that out",
+    "constantly enabled step finally happens",
+    "if i keep my hand up without taking it down, the teacher must call me sometime"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Specifying Systems: The TLA+ Language and Tools for Hardware and Software Engineers",
+      "url": "https://lamport.azurewebsites.net/tla/book-21-07-04.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "TLA+",
+      "url": "https://en.wikipedia.org/wiki/TLA%2B",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Learn TLA+: Temporal Properties",
+      "url": "https://learntla.com/core/temporal-logic.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

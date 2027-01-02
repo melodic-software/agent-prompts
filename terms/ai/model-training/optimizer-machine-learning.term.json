@@ -1,0 +1,43 @@
+{
+  "term": "Optimizer (machine learning)",
+  "aka": ["Optimizer"],
+  "meaning": "The rule that decides how to change the network's numbers after each round of mistakes.",
+  "definition": "Algorithm that updates model parameters from gradients during training.",
+  "phrases": [
+    "should I use Adam or SGD",
+    "what is the thing that applies weight updates",
+    "choose the update rule for training",
+    "part of the training loop that changes the model",
+    "momentum and adaptive step methods",
+    "dropdown in my LoRA trainer with Prodigy and AdamW",
+    "why does switching the update algorithm change results",
+    "the learner method that steps the weights"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "ControlNet training",
+      "url": "https://huggingface.co/docs/diffusers/training/controlnet",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deep Learning, Machine Learning - Digital Signal and Image Processing: From Theory to Application",
+      "url": "https://arxiv.org/pdf/2410.20304",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Recurrent Neural Network Implementation from Scratch (Dive into Deep Learning)",
+      "url": "https://d2l.ai/chapter_recurrent-neural-networks/rnn-scratch.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Real-Time Volume-Rendering Image Denoising Based on Spatiotemporal Weighted Kernel Prediction - PMC",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12028196/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

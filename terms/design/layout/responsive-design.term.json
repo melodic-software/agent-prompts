@@ -1,0 +1,49 @@
+{
+  "term": "Responsive design",
+  "aka": ["RWD", "responsive web design"],
+  "meaning": "One website that rearranges and resizes itself so it works well on a phone, a tablet and a big monitor.",
+  "definition": "Design approach in which one page adapts its layout through fluid sizing and responsive breakpoints.",
+  "phrases": [
+    "make my website look good on phones",
+    "site is tiny and I have to pinch to zoom",
+    "columns should stack when the screen gets narrow",
+    "one page that works on every screen size",
+    "menu turns into three lines on mobile, how",
+    "beginner asking for a mobile friendly web page",
+    "does the design adjust when I shrink the browser",
+    "stuff gets cut off on smaller devices"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Responsive Web Design: Components + Best Practices | Figma",
+      "url": "https://www.figma.com/resource-library/responsive-website-design/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mobile-first design",
+      "url": "https://en.wikipedia.org/wiki/Mobile-first_design",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Responsive web design",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Responsive_Design",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Adaptive Design? | IxDF",
+      "url": "https://ixdf.org/literature/topics/adaptive-design",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Designing for the Unexpected, A List Apart",
+      "url": "https://alistapart.com/article/designing-for-the-unexpected/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

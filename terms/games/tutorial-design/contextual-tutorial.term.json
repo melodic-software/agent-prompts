@@ -1,0 +1,35 @@
+{
+  "term": "Contextual tutorial",
+  "aka": ["Just-in-time tutorial"],
+  "meaning": "The game explains a thing at the very moment I first run into it, such as swimming when I reach water, instead of telling me everything at the start.",
+  "definition": "Tutorial delivered in small pieces at the moment each mechanic first becomes relevant.",
+  "phrases": [
+    "game explains each thing only when I first run into it",
+    "too many instructions at the start, want them spread out",
+    "little help box popped up in The Witcher 3 when something new happened",
+    "nobody remembers the ten pages we show before the game even begins",
+    "skyrim told me how picking locks works when i touched my first lock",
+    "i reached the lake and right then a note said how to swim",
+    "explain when needed not before",
+    "i explain the stove when my child wants to cook, not at breakfast, games should too",
+    "just-in-time teaching",
+    "JIT",
+    "just-in-time information"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Onboarding techniques",
+      "url": "https://create.roblox.com/docs/production/game-design/onboarding-techniques.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design Guidelines for Onboarding Experience in Narrative-rich Games",
+      "url": "https://odr.chalmers.se/server/api/core/bitstreams/c779f57d-f683-456d-bf63-62e812abb2d2/content",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

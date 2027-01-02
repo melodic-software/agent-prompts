@@ -1,0 +1,37 @@
+{
+  "term": "Draw call count",
+  "aka": [],
+  "meaning": "The number on a performance display that says how many separate paint orders the processor gave the graphics chip for one picture.",
+  "definition": "Performance statistic: number of draw calls issued per frame.",
+  "phrases": [
+    "which number shows how many paint orders each picture needs",
+    "show live how many separate objects get sent to the graphics card",
+    "performance overlay lists thousands of orders per picture",
+    "is two thousand per picture too much for a phone game",
+    "the batches number in unity's stats panel, how high may it go",
+    "the counter jumps from 200 to 5000 when i turn toward the city",
+    "gpu submissions per frame statistic",
+    "like the tally of orders a waiter carried to the kitchen in one evening"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Unity Manual: Rendering Statistics window",
+      "url": "https://docs.unity3d.com/Manual/RenderingStatistics.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reducing Draw Calls in Fortnite | Fortnite Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/fortnite/reducing-draw-calls-in-fortnite",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Optimization | The Level Design Book",
+      "url": "https://book.leveldesignbook.com/process/env-art/optimization",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "term": "Survival analysis",
+  "aka": ["time-to-event analysis"],
+  "meaning": "You want to know how long it takes until something happens, such as customers canceling or machines failing, although for many it has not happened yet.",
+  "definition": "Statistical analysis of time until an event, accounting for censored observations.",
+  "phrases": [
+    "how long do customers stay before they cancel, most are still here",
+    "estimate how long parts last when many have not failed yet",
+    "medical chart with a staircase line of patients still alive",
+    "half our pumps are still running, so how do i work out their typical lifetime",
+    "drug trial that reports median months until patients relapse, though some never did",
+    "line starts at 100 percent and slowly steps down as people drop out",
+    "expected time before breakdown, unfinished cases",
+    "insurance guy here, how do you guess lifespans when most folks haven't died"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What is Survival Analysis?",
+      "url": "https://cscu.cornell.edu/wp-content/uploads/surv.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "7. Survival Analysis",
+      "url": "https://oncology.wisc.edu/mstat/help/help/Notes-07.html",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Survival analysis",
+      "url": "https://en.wikipedia.org/wiki/Survival_analysis",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Survival analysis: Time-to-event metrics",
+      "url": "https://statsig.com/perspectives/survival-analysis-time-metrics",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Seeking survivors: introduction to survival analysis - Inside Atlassian",
+      "url": "https://www.atlassian.com/blog/how-we-build/survivor-analysis",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

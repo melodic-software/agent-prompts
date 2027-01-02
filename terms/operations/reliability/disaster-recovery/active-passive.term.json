@@ -1,0 +1,31 @@
+{
+  "term": "Active-passive",
+  "aka": ["active-passive architecture", "active-passive redundancy", "active-standby failover"],
+  "meaning": "One copy of a service does all the work while a second one waits, kept up to date, and takes over only when the first breaks.",
+  "definition": "Redundancy architecture in which a primary serves traffic while a standby waits to take over.",
+  "phrases": [
+    "second machine does nothing until the main one dies, what is that setup",
+    "want a spare system that takes over when the main one fails",
+    "our backup database just sits there copying until something goes wrong",
+    "only one database may do the writing, but i want another one ready next to it",
+    "amazon rds multi-az keeps a second database i can't use until the first fails",
+    "one lamp is green and says working, the other is yellow and says waiting",
+    "main server, idle spare waiting",
+    "the understudy knows the role but sits backstage until the star falls ill"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Disaster recovery options in the cloud (AWS)",
+      "url": "https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-options-in-the-cloud.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Health modeling for workloads - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/design-guides/health-modeling",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

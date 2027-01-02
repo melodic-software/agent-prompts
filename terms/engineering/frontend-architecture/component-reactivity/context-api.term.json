@@ -1,0 +1,37 @@
+{
+  "term": "Context API",
+  "aka": ["context", "provide/inject"],
+  "meaning": "A part high up in an app makes a value, such as the color theme, available to everything below it, without each part in between handing it on.",
+  "definition": "Component tree mechanism supplying a value to any descendant without passing props.",
+  "phrases": [
+    "passing the same value down through ten components",
+    "share the logged-in user with every nested part",
+    "React way to reach the theme from deep inside",
+    "sick of handing the language setting through every layer just for one button at the bottom",
+    "flutter has inherited widgets for this, what does react use",
+    "a wrapper called provider sits around my whole app and any part can read the user",
+    "react share value without props",
+    "like wifi in the house, any room gets it without a cable, for react"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "React: Context",
+      "url": "https://legacy.reactjs.org/docs/context.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Starting a new app with redux consider context api first",
+      "url": "https://auth0.com/blog/starting-a-new-app-with-redux-consider-context-api-first.md",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "The context",
+      "url": "https://docs.commercetools.com/frontend-development/the-context.md",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

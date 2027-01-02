@@ -1,0 +1,38 @@
+{
+  "term": "io_uring",
+  "aka": [],
+  "meaning": "The modern Linux way to hand the system a batch of reads and sends on a shared circular list and collect results from a second one, with few calls.",
+  "definition": "Linux asynchronous I/O interface built on a submission queue and completion queue shared with the kernel.",
+  "phrases": [
+    "reading thousands of files on Linux spends too much time in calls",
+    "want to queue disk and network work on Linux without waiting",
+    "newer and faster replacement for epoll that also works with files",
+    "my database on linux wants hundreds of reads under way without a thread for each",
+    "fast linux disk interface that google turned off on chromeos because of security holes",
+    "i fill slots in a ring, make one call, and pick up answers in a second ring",
+    "linux async disk network, two rings",
+    "sushi belts in linux, one takes my orders, the other brings the finished plates"
+  ],
+  "examples": [
+    {
+      "work": "Linux",
+      "kind": "software",
+      "year": null,
+      "how": "The kernel has contained it since 2019."
+    }
+  ],
+  "sources": [
+    {
+      "title": "io_uring(7) Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man7/io_uring.7.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Io uring",
+      "url": "https://en.wikipedia.org/wiki/Io_uring",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Monotonic constraint",
+  "aka": ["Monotonicity constraint", "Monotone constraint"],
+  "meaning": "Force a learned formula to move only one way for an input, so a bigger flat never gets a lower estimated price just because of odd examples.",
+  "definition": "Training restriction forcing predictions to be nondecreasing or nonincreasing in a chosen feature.",
+  "phrases": [
+    "estimated price drops when the flat gets bigger, which makes no sense",
+    "make sure higher income never lowers the credit score",
+    "how to forbid dips in the learned curve of one input",
+    "bank inspector complains that paying one more bill on time made somebody's score worse",
+    "xgboost setting so that the car price can only fall as mileage goes up",
+    "the line my program learned zigzags, but it should climb all the way",
+    "force curve to only go up",
+    "cook here, longer in the oven can never mean less done, tell the computer that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Monotonic Constraints - XGBoost",
+      "url": "https://xgboost.readthedocs.io/en/stable/tutorials/monotonic.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Monotonic Constraints - scikit-learn",
+      "url": "https://scikit-learn.org/stable/auto_examples/ensemble/plot_monotonic_constraints.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

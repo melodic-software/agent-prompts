@@ -1,0 +1,38 @@
+{
+  "term": "Data poisoning",
+  "aka": ["Training data poisoning"],
+  "meaning": "Someone slips bad or misleading examples into the material an AI learns from, so that the finished system makes mistakes or behaves as the attacker wants.",
+  "definition": "Training-time attack that manipulates pre-training, fine-tuning or embedding data to introduce vulnerabilities, backdoors or biases.",
+  "phrases": [
+    "someone sneaked fake examples into what our AI learns from",
+    "check collected web pages for tampering before teaching a model with them",
+    "artists altering their pictures so that image generators learn the wrong thing",
+    "we scrape reviews to teach our filter and rivals may be feeding us junk",
+    "trolls taught microsoft's tay to be racist on twitter, how does one prevent that",
+    "i taught it with thousands of pictures and someone had swapped the labels",
+    "sabotage what ai learns from",
+    "somebody put wrong answers in the schoolbook so the whole class learns it wrong"
+  ],
+  "examples": [
+    {
+      "work": "Nightshade",
+      "kind": "software",
+      "year": null,
+      "how": "Subtly alters artists' images so that image generators trained on them learn wrongly."
+    }
+  ],
+  "sources": [
+    {
+      "title": "LLM04:2025 Data and Model Poisoning",
+      "url": "https://genai.owasp.org/llmrisk/llm042025-data-and-model-poisoning/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data poisoning",
+      "url": "https://en.wikipedia.org/wiki/Data_poisoning",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

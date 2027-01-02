@@ -1,0 +1,44 @@
+{
+  "term": "Encapsulation",
+  "aka": [],
+  "meaning": "Keeping data together with the code that works on it, so that outsiders can change it only through a few allowed actions.",
+  "definition": "Bundling data with its operations behind an interface that restricts direct access to internal state.",
+  "phrases": [
+    "other code keeps changing my object's values directly",
+    "I want the balance to change only through deposit and withdraw",
+    "where do private fields come from in programming classes",
+    "somebody set the player's health to minus 50 from a completely different file",
+    "vending machine, you press buttons and never reach into the money box, but for objects",
+    "i write private in front of it and offer a get and a set function",
+    "data and its functions, locked together",
+    "medicine in a gel shell, you swallow it without touching what is inside, word for classes"
+  ],
+  "examples": [
+    {
+      "work": "Java",
+      "kind": "software",
+      "year": null,
+      "how": "Private fields with public methods are its everyday form."
+    }
+  ],
+  "sources": [
+    {
+      "title": "C++ Core Guidelines",
+      "url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Encapsulation (computer programming)",
+      "url": "https://en.wikipedia.org/wiki/Encapsulation_(computer_programming)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Domain-Driven Design Reference",
+      "url": "https://www.domainlanguage.com/wp-content/uploads/2016/05/DDD_Reference_2015-03.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

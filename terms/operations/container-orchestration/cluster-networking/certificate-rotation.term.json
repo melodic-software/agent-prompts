@@ -1,0 +1,31 @@
+{
+  "term": "Certificate rotation",
+  "aka": [],
+  "meaning": "Servers regularly swap their digital identity documents for fresh ones before the old ones run out, ideally automatically and without interrupting connections.",
+  "definition": "Replacement of certificates before expiry, usually automated, with new keys and overlapping validity.",
+  "phrases": [
+    "website went down because nobody renewed the certificate in time",
+    "replace server certificates automatically without downtime",
+    "services in my Kubernetes cluster keep getting new certificates by themselves",
+    "i forget the yearly swap each time and customers get a scary warning",
+    "let's encrypt gives me ninety days and certbot does the rest",
+    "the file in the folder has a new date every two months, nobody touched it",
+    "automatic swap before expiry date",
+    "change the hotel locks every few months while guests keep walking in and out"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Configure Certificate Rotation for the Kubelet",
+      "url": "https://kubernetes.io/docs/tasks/tls/certificate-rotation/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Architecture strategies for networking and connectivity - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/security/networking",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

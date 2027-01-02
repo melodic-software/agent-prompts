@@ -1,0 +1,31 @@
+{
+  "term": "Carrier-grade NAT",
+  "aka": ["CGNAT", "CGN", "large-scale NAT", "LSN"],
+  "meaning": "My internet provider puts many households behind one shared public address, so nobody outside can connect directly to my home.",
+  "definition": "NAT run in an ISP's network so that many subscribers share a few public IPv4 addresses.",
+  "phrases": [
+    "port forwarding is set up but friends still cannot reach my game server",
+    "my router's address differs from the one websites see",
+    "provider shares one public address among many customers",
+    "can't reach my home camera from outside since i changed internet company",
+    "starlink won't let me host a minecraft world for friends",
+    "router says 100.72 something but the what is my ip page says another number",
+    "isp shares public ip between homes",
+    "whole apartment block has one doorbell, so visitors never find my flat"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 6888: Common Requirements for Carrier-Grade NATs",
+      "url": "https://www.rfc-editor.org/rfc/rfc6888",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Carrier-grade NAT",
+      "url": "https://en.wikipedia.org/wiki/Carrier-grade_NAT",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

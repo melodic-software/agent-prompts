@@ -1,0 +1,43 @@
+{
+  "term": "B-format",
+  "aka": ["Ambisonic B-format"],
+  "meaning": "A multichannel recording that stores sound from all directions as a field, ready to be turned into any speaker or headphone feed.",
+  "definition": "Standard Ambisonics signal set encoding the sound field as spherical harmonic channels, independent of speakers.",
+  "phrases": [
+    "four channel file from a 360 microphone after conversion",
+    "the WXYZ tracks in surround recording",
+    "rotate a recorded soundscape with head movement",
+    "raw capsule signals need converting into what",
+    "intermediate format before playing sphere audio on headphones",
+    "one recording that works for any speaker layout",
+    "360 video asks for a certain sound layout",
+    "omni plus three figure eight channels"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Assemble Ambisonics audio for 360 video in Premiere | Premiere",
+      "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/edit-vr-content/assembling-ambisonics-audio.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mic Dictionary – need an audio definition? Find it here",
+      "url": "https://www.dpamicrophones.com/dictionary/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Studio Gear Chapter Two: Microphones 2",
+      "url": "https://cmtext.com/studio/chapter2_mics2.php",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "10 Audio Recording",
+      "url": "https://www.tonmeister.ca/main/textbook/intro_to_sound_recordingch11.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

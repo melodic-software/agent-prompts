@@ -1,0 +1,37 @@
+{
+  "term": "Deoptimization",
+  "aka": ["Deopt", "Bailout"],
+  "meaning": "A running program drops a fast version of a function that was built on a guess, because the guess proved wrong, and carries on in the slower, safe version.",
+  "definition": "Mid-execution fallback from optimized machine code to interpreter or baseline code after a speculative assumption fails.",
+  "phrases": [
+    "JavaScript function suddenly gets slow after I pass it a string",
+    "engine throws away its fast version when a guess proves wrong",
+    "stop my function from falling back to the slow version repeatedly",
+    "my browser game hiccups whenever one odd value shows up in a busy function",
+    "chrome's v8 throws out turbofan code when a number turns into text",
+    "it ran fast, then i passed null once and it was slow again",
+    "assumption fails, fast code discarded",
+    "the shortcut is closed, so the taxi turns around and takes the main road, in my script"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Maglev - V8's Fastest Optimizing JIT (V8 blog)",
+      "url": "https://v8.dev/blog/maglev",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HotSpot Glossary of Terms",
+      "url": "https://openjdk.org/groups/hotspot/docs/HotSpotGlossary.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "An Introduction to Speculative Optimization in V8",
+      "url": "https://benediktmeurer.de/2017/12/13/an-introduction-to-speculative-optimization-in-v8/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Federated computational governance",
+  "aka": ["Federated governance"],
+  "meaning": "Teams that each look after their own information agree together on a few company-wide rules, which are then built into the shared platform and enforced automatically.",
+  "definition": "Data mesh principle in which domains jointly set global policies that the self-serve platform enforces as code.",
+  "phrases": [
+    "every department handles its information differently, need shared rules without a central office",
+    "let teams decide locally but enforce common privacy rules by software",
+    "central committee approving every table is slowing all our teams down",
+    "each team tags personal details its own way, how can the platform force one agreed way",
+    "like eu countries that run themselves but share some laws, for datasets, checked by software",
+    "people from each department settle a few rules, then the system blocks tables that break them",
+    "jointly agreed data rules, automatically checked",
+    "flat owners vote on house rules and the front door itself enforces them, for department tables"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Data mesh",
+      "url": "https://en.wikipedia.org/wiki/Data_mesh",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data Mesh Principles and Logical Architecture - Martin Fowler",
+      "url": "https://martinfowler.com/articles/data-mesh-principles.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

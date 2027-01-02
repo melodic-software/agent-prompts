@@ -1,0 +1,43 @@
+{
+  "term": "p95",
+  "aka": ["95th percentile"],
+  "meaning": "The time that almost everyone beats: only the slowest one in twenty take longer.",
+  "definition": "Percentile at or below which 95 percent of measurements fall.",
+  "phrases": [
+    "Response time that only five percent of requests exceed",
+    "How slow is it for the unlucky one in twenty?",
+    "Dashboard line above the median but below the worst cases",
+    "Set a target so most users are fast, not just typical ones",
+    "Number where nineteen of twenty are quicker",
+    "What should the alert threshold on slowness track?",
+    "the 95 thing on latency graphs",
+    "Typical time looks fine but some users complain it crawls"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Timeout Inflation Monitor in Trunk Flaky Tests",
+      "url": "https://docs.trunk.io/flaky-tests/detection/timeout-inflation-monitor",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Architecture strategies for monitoring workload performance - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/performance-efficiency/monitoring",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Debezium connector for PostgreSQL - Debezium Documentation",
+      "url": "https://debezium.io/documentation/reference/stable/connectors/postgresql.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "EBU Tech 3342: Loudness Range",
+      "url": "https://tech.ebu.ch/docs/tech/tech3342.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

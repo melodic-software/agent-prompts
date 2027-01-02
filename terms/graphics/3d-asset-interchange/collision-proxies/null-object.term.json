@@ -1,0 +1,43 @@
+{
+  "term": "Null object",
+  "aka": ["empty", "locator", "null"],
+  "meaning": "An invisible helper in a 3D scene that has only a position, direction and size. You hang other things on it to move them together or to mark a spot.",
+  "definition": "Scene node without geometry, holding only a transform, used as parent, target or marker.",
+  "phrases": [
+    "invisible helper in a 3D scene that moves several things together",
+    "mark a spot in my model without adding any visible shape",
+    "little cross in the 3D program that never shows in the picture",
+    "four wheels and a body should turn as one without joining them",
+    "after effects and cinema 4d have a thing without looks that you attach others to",
+    "i added something that has arrows but nothing shows up when i render",
+    "unseen parent for grouping objects",
+    "coat hanger nobody sees, i put the parts on it and move the hanger"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Empties - Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/modeling/empties.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Null",
+      "url": "https://download.autodesk.com/global/docs/softimage2012/en_us/sdkguide/si_om/Null.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Hierarchy from Houdini to unity",
+      "url": "https://www.sidefx.com/forum/topic/55135",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Post by damza in Frequently Asked Questions (FAQ) comments - itch.io",
+      "url": "https://itch.io/post/15581272",
+      "kind": "community",
+      "checked": "2027-01-02"
+    }
+  ]
+}

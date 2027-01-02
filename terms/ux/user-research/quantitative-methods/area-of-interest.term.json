@@ -1,0 +1,31 @@
+{
+  "term": "Area of interest",
+  "aka": ["AOI"],
+  "meaning": "You draw a box around one part of a screen, such as the price, to count how often and how long people's eyes rested inside it.",
+  "definition": "Researcher-defined region of a stimulus for which eye-tracking metrics are computed separately.",
+  "phrases": [
+    "how long did people look at the buy button compared with the photo",
+    "mark regions on a page to compare how much each was looked at",
+    "in gaze recordings, those boxes drawn over the logo and the headline",
+    "need separate viewing numbers for the logo, the headline and the order button",
+    "magazine ad study where they framed the model's face and counted the glances at it",
+    "i pull a rectangle over the picture and the program says 2.3 seconds, 14 looks",
+    "marked zone with gaze statistics",
+    "goalie coach: how often does he look at the ball, how often at the feet, mark both"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Same Scrutiny, More Time: Eye Tracking Insights into Reviewing LLM-Labelled Code",
+      "url": "https://arxiv.org/pdf/2606.26505",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Eye tracking",
+      "url": "https://en.wikipedia.org/wiki/Eye_tracking",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

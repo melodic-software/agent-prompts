@@ -1,0 +1,37 @@
+{
+  "term": "Wildcard",
+  "aka": ["wildcard character"],
+  "meaning": "A special symbol, like a star, that stands for any letters, so one pattern picks many file names at once.",
+  "definition": "Symbol in a pattern that stands for any single character or run of characters.",
+  "phrases": [
+    "How do I select all files ending in .jpg at once?",
+    "What does the star do in a terminal command?",
+    "I want to delete every file that starts with temp",
+    "symbol that means anything when searching file names",
+    "My command expanded the asterisk into a list of files",
+    "joker character for matching names",
+    "Let users type partial names with a star in my tool",
+    "question mark that stands for one unknown letter"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Metrics SDK, OpenTelemetry",
+      "url": "https://opentelemetry.io/docs/specs/otel/metrics/sdk/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Read",
+      "url": "https://learn.foundry.com/nuke/17.1/content/reference_guide/image_nodes/read.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "URL Pattern API",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/URL_Pattern_API",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

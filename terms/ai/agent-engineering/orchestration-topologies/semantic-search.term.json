@@ -1,0 +1,37 @@
+{
+  "term": "Semantic search",
+  "aka": [],
+  "meaning": "You type a question in your own words and get pages that mean the same, even if they share none of your words.",
+  "definition": "Search that matches the meaning and intent of a query rather than only its words.",
+  "phrases": [
+    "find documents by what they mean, not by exact words",
+    "searching 'car won't start' should also find 'dead battery'",
+    "help center finds nothing unless I guess its exact wording",
+    "staff ask 'how do i get my train money back', the page says travel reimbursement",
+    "spotify finds podcast episodes on a topic though my words aren't in the title",
+    "i described the film in my own way and it still knew what i was after",
+    "understands question, ignores exact wording",
+    "like a bookseller who knows the book when i say 'the sad one with the whale'"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Retrieve and re-rank, Sentence Transformers documentation",
+      "url": "https://www.sbert.net/examples/sentence_transformer/applications/retrieve_rerank/README.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Semantic search",
+      "url": "https://en.wikipedia.org/wiki/Semantic_search",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Chunking Strategies for LLM Applications (Pinecone)",
+      "url": "https://www.pinecone.io/learn/chunking-strategies/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

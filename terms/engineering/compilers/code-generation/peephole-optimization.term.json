@@ -1,0 +1,37 @@
+{
+  "term": "Peephole optimization",
+  "aka": [],
+  "meaning": "A small window slides over the finished processor commands, and wherever two or three neighbors form a known clumsy pattern, they are swapped for a shorter or faster equivalent.",
+  "definition": "Local optimization replacing patterns in a small window of adjacent instructions with better ones.",
+  "phrases": [
+    "generated code stores a value and loads it right back",
+    "clean up silly neighboring commands at the end of code generation",
+    "compiler replaced my multiply by two with a shift or an add",
+    "my homemade compiler prints push rax, pop rax right behind each other, how do i tidy that",
+    "python used to have a small c file that tidied up neighboring bytecodes",
+    "add zero and jump-to-the-next-line vanish from the output",
+    "swap short clumsy instruction sequences",
+    "a proofreader who only ever sees three words at a time, for machine code"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The LLVM Target-Independent Code Generator",
+      "url": "https://llvm.org/docs/CodeGenerator.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "mlir/docs/Rationale/RationaleGenericDAGRewriter.md - llvm-project - Git at Google",
+      "url": "https://llvm.googlesource.com/llvm-project/+show/dda73336ad22bd0b5ecda17040c50fb10fcbe5fb/mlir/docs/Rationale/RationaleGenericDAGRewriter.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Peephole optimization",
+      "url": "https://en.wikipedia.org/wiki/Peephole_optimization",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

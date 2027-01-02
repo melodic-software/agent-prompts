@@ -1,0 +1,44 @@
+{
+  "term": "In-page tabs",
+  "aka": ["tabs", "tabbed interface"],
+  "meaning": "A row of labels like those on paper folders; clicking one swaps the area below for its content, while you stay on the same page.",
+  "definition": "Tabs that switch between tab panels in one area without leaving the page.",
+  "phrases": [
+    "row of labels that swaps the content below when clicked",
+    "fit description, reviews and shipping into one spot on a product page",
+    "switch between related views without loading a new page",
+    "show the recipe, the nutrition facts and the comments in turn in the same area",
+    "like the sheet names at the bottom of excel, but inside my web page",
+    "i click the other label and the text below changes, but nothing reloads",
+    "switch content without leaving page",
+    "same picture frame, i only swap the photo inside by clicking its label"
+  ],
+  "examples": [
+    {
+      "work": "Windows Task Manager",
+      "kind": "software",
+      "year": null,
+      "how": "Processes, performance and startup apps each have their own panel in one window."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tabs Pattern, ARIA Authoring Practices Guide",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/tabs/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Accordion (GUI)",
+      "url": "https://en.wikipedia.org/wiki/Accordion_(GUI)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tabs, Used Right (Nielsen Norman Group)",
+      "url": "https://www.nngroup.com/articles/tabs-used-right/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

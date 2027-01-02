@@ -1,0 +1,38 @@
+{
+  "term": "Lockfile",
+  "aka": ["dependency lockfile"],
+  "meaning": "A file made by a tool and kept with the project records the exact edition of every borrowed package, so everyone on the team installs precisely the same ones.",
+  "definition": "Generated file recording the exact version, usually with checksum, of every resolved dependency.",
+  "phrases": [
+    "Works on my machine, but a colleague gets newer packages and it breaks",
+    "Make everyone install exactly the same package versions",
+    "Should I commit package-lock.json to git",
+    "fresh install today pulled in other library releases than last week, though nobody touched our list",
+    "the Gemfile.lock beside the Gemfile in every rails project, what is it good for",
+    "npm made a giant file with thousands of lines that i never wrote",
+    "record of exact installed library versions",
+    "shopping list that even notes brand and batch number, so every cook ends up with the same cake"
+  ],
+  "examples": [
+    {
+      "work": "npm",
+      "kind": "software",
+      "year": null,
+      "how": "Writes package-lock.json with the exact version of each installed package."
+    }
+  ],
+  "sources": [
+    {
+      "title": "package-lock.json - npm Docs",
+      "url": "https://docs.npmjs.com/cli/v10/configuring-npm/package-lock-json",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Yarn: Running Yarn offline",
+      "url": "https://classic.yarnpkg.com/blog/2016/11/24/offline-mirror/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

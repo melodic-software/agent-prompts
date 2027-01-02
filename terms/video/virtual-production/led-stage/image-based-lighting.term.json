@@ -1,0 +1,31 @@
+{
+  "term": "Image-based lighting",
+  "aka": ["IBL"],
+  "meaning": "The glow on an actor or object comes from a picture of the surroundings, so its colors and brightness match the place shown, from sky to street lamps.",
+  "definition": "Lighting of subjects using a captured or rendered environment image as the light source.",
+  "phrases": [
+    "make light on the actor's face match the background video",
+    "computer object looks pasted in because its light does not fit the photo",
+    "light in the car should change with the tunnel in the video",
+    "my 3d car looks like plastic, i want the real parking lot to shine on it",
+    "drop an hdri from poly haven into blender and everything glows right",
+    "i wrapped a sunset photo around the scene and now the statue has orange cheeks",
+    "360 photo as light source",
+    "put the teapot inside a painted ball and let the paint shine on it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Physically Based Rendering in Filament",
+      "url": "https://google.github.io/filament/Filament.md.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Image-based lighting",
+      "url": "https://en.wikipedia.org/wiki/Image-based_lighting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

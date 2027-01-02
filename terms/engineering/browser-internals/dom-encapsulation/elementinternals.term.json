@@ -1,0 +1,31 @@
+{
+  "term": "ElementInternals",
+  "aka": [],
+  "meaning": "A homemade input or button needs to behave like a built-in one: send its value with the form, report errors, and tell screen readers what it is.",
+  "definition": "Interface giving custom elements form participation, validation, default accessibility semantics and custom states.",
+  "phrases": [
+    "my homemade input's value is missing when the form is sent",
+    "make a self-built web element show the browser's required-field message",
+    "star rating element should reset together with the rest of the form",
+    "clicking the label does nothing for my self-made switch tag, forms treat it as a stranger",
+    "material's web components act like real inputs in a plain form, how",
+    "i ticked my own checkbox tag and the screen reader doesn't call it a checkbox",
+    "custom tag take part in form",
+    "give my puppet input a real passport so the form lets it in"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "HTML Standard: Custom elements",
+      "url": "https://html.spec.whatwg.org/multipage/custom-elements.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MDN: ElementInternals",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/ElementInternals",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

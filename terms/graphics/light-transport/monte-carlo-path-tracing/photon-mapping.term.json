@@ -1,0 +1,31 @@
+{
+  "term": "Photon mapping",
+  "aka": [],
+  "meaning": "Making a picture in two rounds: first shoot tiny packets of light out of the lamps and remember where they land, then use those marks to brighten the view.",
+  "definition": "Two-pass global illumination: trace photons from lights, then estimate radiance from nearby stored photons.",
+  "phrases": [
+    "render bright dancing patterns under a glass of water without endless grain",
+    "send light out from the lamps first and save where it lands",
+    "blotchy bright spots on walls in my older 3D render",
+    "light through my wine glass never shows up on the table, however long i wait",
+    "maya's old mental ray option with blobs of light whose radius you had to tune",
+    "first the lamp sprays dots over the room, then the picture gets made from them",
+    "two rounds, stored light dots",
+    "like paintball from the lamp, count the splats on the wall, more splats means brighter"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Stochastic Progressive Photon Mapping, Physically Based Rendering",
+      "url": "https://pbr-book.org/3ed-2018/Light_Transport_III_Bidirectional_Methods/Stochastic_Progressive_Photon_Mapping",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Photon mapping",
+      "url": "https://en.wikipedia.org/wiki/Photon_mapping",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

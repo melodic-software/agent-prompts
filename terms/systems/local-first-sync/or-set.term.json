@@ -1,0 +1,31 @@
+{
+  "term": "OR-Set",
+  "aka": ["observed-remove set", "add-wins set"],
+  "meaning": "A shared collection allowing adding and removing on many devices, where re-adding works and an add made at the same time beats a delete.",
+  "definition": "Set CRDT whose remove deletes only observed additions, so concurrent additions survive.",
+  "phrases": [
+    "deleted item comes back after someone else added it again",
+    "shared shopping list with add and remove that syncs offline",
+    "remove then re-add an item in a synced set",
+    "if one deletes while another adds, keep the item",
+    "set where every addition gets its own unique tag",
+    "conflict-free collection that supports deletion properly",
+    "tags on a document edited on two devices merge wrongly",
+    "observed set thing where adding wins"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Delta State Replicated Data Types",
+      "url": "https://arxiv.org/pdf/1603.01529",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Conflict-free replicated data type",
+      "url": "https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

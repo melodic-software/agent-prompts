@@ -1,0 +1,33 @@
+{
+  "term": "Hybrid retrieval",
+  "aka": [],
+  "meaning": "One search that looks both for my exact words and for texts that mean the same, and merges both into one list of results.",
+  "definition": "Retrieval that runs lexical search and dense retrieval on one query and fuses the results into one ranking.",
+  "phrases": [
+    "search by meaning misses exact part numbers, but word search misses paraphrases",
+    "combine exact word matches with matches by meaning in one result list",
+    "our help-center assistant finds similar articles but overlooks the exact error code",
+    "users search for part number x-4711 and also for noisy fan, one engine must handle both",
+    "weaviate can run keyword and vector lookup in one go and hand me one list",
+    "one half finds my exact words, the other finds the same idea, and i get both",
+    "keywords plus meaning, one list",
+    "like asking the strict clerk and the clever one, then putting their tips together",
+    "hybrid search",
+    "hybrid retrieval"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Hybrid search",
+      "url": "https://learn.microsoft.com/en-us/azure/search/hybrid-search-overview",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Searching for Best Practices in Retrieval-Augmented Generation",
+      "url": "https://arxiv.org/html/2407.01219v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

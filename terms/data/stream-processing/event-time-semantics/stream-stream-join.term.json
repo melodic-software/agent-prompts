@@ -1,0 +1,31 @@
+{
+  "term": "Stream-stream join",
+  "aka": [],
+  "meaning": "Two live feeds are matched record by record, such as an ad being shown and the click on it, though either one may arrive first.",
+  "definition": "Join of two streams on a shared key that buffers each side until matches arrive.",
+  "phrases": [
+    "match ad views with clicks while both keep coming in",
+    "pair orders with payments that arrive minutes later",
+    "link two live feeds when either side can be late",
+    "ride requests are in one topic and driver answers in another, i want them side by side",
+    "kafka streams puts two kstreams together and remembers both sides for a while",
+    "one record waits in memory until its partner shows up from the other feed",
+    "pair events from two live feeds",
+    "left and right shoes come down two conveyor belts and i have to find the pairs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Structured Streaming Programming Guide (Apache Spark)",
+      "url": "https://spark.apache.org/docs/3.5.0/structured-streaming-programming-guide.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Join Event Streams with ksqlDB",
+      "url": "https://docs.ksqldb.io/en/latest/developer-guide/joins/join-streams-and-tables/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "term": "Clip space",
+  "aka": [],
+  "meaning": "The in-between coordinates, with a fourth number, in which the graphics chip cuts off whatever lies outside the picture.",
+  "definition": "Homogeneous coordinate space after projection, where geometric primitives are clipped to the view volume.",
+  "phrases": [
+    "what coordinates must my vertex shader output",
+    "position with a w value before dividing",
+    "where does the graphics chip cut off things outside the picture",
+    "my triangle does not show and i suspect the numbers leaving my shader",
+    "gl_position in glsl, which coordinate system is that in",
+    "after multiplying by the projection matrix my points have a strange fourth value",
+    "coordinates after projection before divide",
+    "the waiting room where shapes get trimmed with the extra w number"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "WebGPU",
+      "url": "https://www.w3.org/TR/webgpu/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Advanced post-processing — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/advanced_postprocessing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mathematical Topics",
+      "url": "https://gamemath.com/book/graphics.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Forward vs Deferred vs Forward+ Rendering",
+      "url": "https://www.3dgep.com/forward-plus/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "5 ways to draw an outline",
+      "url": "https://ameye.dev/notes/rendering-outlines/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Coordinate Systems",
+      "url": "https://learnopengl.com/Getting-started/Coordinate-Systems",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Depth | Cyanilux Shader Tutorials",
+      "url": "https://www.cyanilux.com/tutorials/depth/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Warm-up period",
+  "aka": ["warm-up phase", "warmup"],
+  "meaning": "The first moments of a speed test are slow because nothing is loaded or prepared yet, so you let the program run a while and do not count that time.",
+  "definition": "Initial interval before steady state, whose measurements are discarded.",
+  "phrases": [
+    "first few rounds are always slower, should I leave them out",
+    "let the program run a bit before I start measuring",
+    "Java test gets much faster after the first few seconds",
+    "the first 20 seconds ruin my average, how do i cut them off properly",
+    "jmh throws away its first iterations before counting, why",
+    "first click takes two seconds, the tenth only 50 milliseconds, start counting later",
+    "skip slow beginning of test",
+    "singers hum a bit before the concert and nobody grades that, same for my program"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Virtual Machine Warmup Blows Hot and Cold",
+      "url": "https://arxiv.org/abs/1602.00602",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Towards effective assessment of steady state performance in Java software",
+      "url": "https://link.springer.com/article/10.1007/s10664-022-10247-x",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

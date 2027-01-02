@@ -1,0 +1,38 @@
+{
+  "term": "Butteraugli",
+  "aka": [],
+  "meaning": "Compare a compressed photo with its original and score how clearly a person would notice the difference, with a map of the worst spots.",
+  "definition": "Perceptual image quality metric from Google that scores visible differences and maps where they occur.",
+  "phrases": [
+    "tool that tells whether people would notice my photo compression",
+    "how far can I shrink a picture before the damage becomes visible",
+    "Google's visible difference score used when tuning picture compressors",
+    "want to squeeze our product shots until just before customers could spot it",
+    "the checker inside google's guetzli jpeg shrinker",
+    "fed it two pngs and got 1.3 plus a picture with red spots",
+    "perceptual image difference score google",
+    "the one named after a swiss pastry, says if two photos look the same"
+  ],
+  "examples": [
+    {
+      "work": "Guetzli",
+      "kind": "software",
+      "year": null,
+      "how": "Google's JPEG encoder uses it to guide compression"
+    }
+  ],
+  "sources": [
+    {
+      "title": "google/butteraugli",
+      "url": "https://github.com/google/butteraugli",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Butteraugli",
+      "url": "https://en.wikipedia.org/wiki/Butteraugli",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Graph coloring",
+  "aka": [],
+  "meaning": "Giving each connected item a label so that no two neighbors get the same one, using few labels.",
+  "definition": "Assignment of colors to graph vertices so that no two adjacent vertices share one.",
+  "phrases": [
+    "Color a map so touching countries differ",
+    "schedule exams so no student has two at once",
+    "How do compilers fit many variables into few registers?",
+    "assign radio frequencies so neighbors do not interfere",
+    "puzzle of dots and lines with different colors per link",
+    "painting nodes problem from algorithm class",
+    "fewest groups so conflicting items are separated",
+    "coloring graphs theory"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Vertex color",
+      "url": "https://en.wikipedia.org/wiki/Vertex_color",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "graph colouring from FOLDOC",
+      "url": "https://foldoc.org/graph+coloring",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

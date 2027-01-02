@@ -1,0 +1,32 @@
+{
+  "term": "Public model release",
+  "aka": [],
+  "meaning": "A company lets everybody outside use or download its finished AI, after separate checks of safety, rights and wording, instead of keeping it for internal use.",
+  "definition": "Publication of a trained model externally, as weights or a service, with license and documentation.",
+  "phrases": [
+    "the lab finally lets everyone download its new AI",
+    "what must we check before outsiders may use our AI",
+    "an AI was first kept back as too risky, then given out",
+    "legal wants a sign-off list before we put our weights on the internet",
+    "what had to happen before meta put llama 2 online for anyone",
+    "news says the model is out now and i can get it too",
+    "publish ai weights outsiders license",
+    "after weeks of closed rehearsals comes opening night, what is that for a chatbot"
+  ],
+  "examples": [
+    {
+      "work": "GPT-2",
+      "kind": "event",
+      "year": 2019,
+      "how": "OpenAI published the larger versions in stages, citing concerns about misuse."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hub documentation",
+      "url": "https://www.huggingface.co/docs/hub/en/model-release-checklist",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

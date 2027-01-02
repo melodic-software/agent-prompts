@@ -1,0 +1,33 @@
+{
+  "term": "Influence map",
+  "aka": ["Influence mapping"],
+  "meaning": "A map colored like a weather chart shows the computer which side controls each area and how dangerous it is, strongest near the units and fading outward.",
+  "definition": "Spatial grid of propagated values, such as strength or threat, used to evaluate positions tactically.",
+  "phrases": [
+    "how does the computer opponent know which areas are dangerous",
+    "show which army controls which part of the map, fading with distance",
+    "let my enemy find a weak spot in the front line",
+    "computer player sends its workers right beside my army, it should sense bad areas",
+    "go program with shading that shows which corner belongs to black or white",
+    "red around their tanks, blue around mine and a mix in the middle",
+    "heat map of army strength",
+    "like smells in a kitchen, strong at the pot and weak at the door",
+    "influence map",
+    "heat map"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "MOBA",
+      "url": "https://en.wikipedia.org/wiki/MOBA",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Modular Tactical Influence Maps (Game AI Pro 2)",
+      "url": "https://www.gameaipro.com/GameAIPro2/GameAIPro2_Chapter30_Modular_Tactical_Influence_Maps.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

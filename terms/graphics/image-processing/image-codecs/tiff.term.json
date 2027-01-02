@@ -1,0 +1,38 @@
+{
+  "term": "TIFF",
+  "aka": ["Tagged Image File Format"],
+  "meaning": "A large picture file that print shops, scanners and archives ask for, because it keeps full quality and can hold many pages or layers. Web browsers mostly cannot show it.",
+  "definition": "Tag-based raster image file format supporting high color depth, multiple pages and several compression schemes.",
+  "phrases": [
+    "print shop wants my photo in a file without quality loss",
+    "huge scan file from the library that my browser cannot open",
+    "picture file with several scanned pages and layers in it",
+    "the magazine turned down my jpg and asked for the heavy version",
+    "our office fax saves all the pages it receives as one picture file",
+    "scanned photo is 200 megabytes and chrome only downloads it instead of showing it",
+    "archive quality multi page image",
+    "library wants my scans as tiffany or something, some big picture file"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Photoshop",
+      "kind": "software",
+      "year": null,
+      "how": "Saves layered pictures for print in this format."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Texture settings - TexturePacker",
+      "url": "https://www.codeandweb.com/texturepacker/documentation/texture-settings",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "TIFF",
+      "url": "https://en.wikipedia.org/wiki/TIFF",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

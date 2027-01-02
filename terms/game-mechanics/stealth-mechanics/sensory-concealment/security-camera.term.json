@@ -1,0 +1,45 @@
+{
+  "term": "Security camera",
+  "aka": ["surveillance camera", "CCTV camera"],
+  "meaning": "A filming device on the wall watches a hallway for the guards; if you walk into its view, they know that you are there.",
+  "definition": "Video surveillance camera; in stealth games, it raises an alarm when the player lingers in view.",
+  "phrases": [
+    "device on the ceiling that turns left and right and sees me",
+    "I want something that watches a hallway without a guard",
+    "hacking the lenses on street corners in Watch Dogs",
+    "i need to get down the corridor but the lens above the door would film me",
+    "goldeneye bunker level, where i shoot the filming boxes on the walls",
+    "small red light blinks up there and it follows me when i walk",
+    "wall lens filming hallway",
+    "black dome on the ceiling of my shop to catch shoplifters"
+  ],
+  "examples": [
+    {
+      "work": "BioShock",
+      "kind": "game",
+      "year": 2007,
+      "how": "Cameras that see the player call in flying attackers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "bydlinski 2015 gapaot Thesis",
+      "url": "https://www.cg.tuwien.ac.at/research/publications/2015/bydlinski-2015-gapaot/bydlinski-2015-gapaot-Thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Surveillance camera",
+      "url": "https://en.wikipedia.org/wiki/Surveillance_camera",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Security Cameras - The Final Heist - itch.io",
+      "url": "https://itch.io/devlog/1467677/security-cameras.amp",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

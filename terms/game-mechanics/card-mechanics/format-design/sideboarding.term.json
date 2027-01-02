@@ -1,0 +1,44 @@
+{
+  "term": "Sideboarding",
+  "aka": ["siding", "side decking"],
+  "meaning": "After the first game of a match, I swap a few cards in my deck for spare ones that work better against this opponent.",
+  "definition": "Swapping cards between main deck and sideboard between games to suit the matchup.",
+  "phrases": [
+    "players change cards in their deck between games of one match",
+    "want to adjust my deck after seeing what the opponent plays",
+    "lost game one at a card tournament, what can I change now",
+    "he beat me with the same trick, can i change my deck before we play again",
+    "magic arena best of three gives me a short time to swap cards after each game",
+    "we finish the first game, she takes out four cards and puts in four others",
+    "swap cards between games, same opponent",
+    "coach changes players at half time, how is that called in card matches"
+  ],
+  "examples": [
+    {
+      "work": "Yu-Gi-Oh! Trading Card Game",
+      "kind": "game",
+      "year": 1999,
+      "how": "Players swap cards with their Side Deck between duels of a match."
+    },
+    {
+      "work": "Magic: The Gathering",
+      "kind": "game",
+      "year": 1993,
+      "how": "Players swap cards between the games of a match."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sideboard (cards)",
+      "url": "https://en.wikipedia.org/wiki/Sideboard_(cards)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Ultimate Guide to Aggro Decks in Magic: The Gathering - Draftsim",
+      "url": "https://draftsim.com/mtg-aggro-deck/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

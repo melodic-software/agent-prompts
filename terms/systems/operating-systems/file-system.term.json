@@ -1,0 +1,43 @@
+{
+  "term": "File system",
+  "aka": ["FS"],
+  "meaning": "The way a drive is organized so that data can be saved as named files in folders and found again.",
+  "definition": "Method and on-disk structure by which an operating system names, stores and retrieves files.",
+  "phrases": [
+    "should I format my USB drive as NTFS or exFAT",
+    "how does the computer know where each file is on disk",
+    "drive shows as raw and files are gone",
+    "ext4, btrfs and ZFS are what",
+    "cannot copy a file over 4 GB to a stick",
+    "the organizing system behind folders",
+    "mounting a partition in Linux",
+    "how files are arranged on hard drive"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "File System Definition - What is a computer file system?",
+      "url": "https://techterms.com/definition/file_system",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "file system from FOLDOC",
+      "url": "https://foldoc.org/file+system",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Inode",
+      "url": "https://en.wikipedia.org/wiki/Inode",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

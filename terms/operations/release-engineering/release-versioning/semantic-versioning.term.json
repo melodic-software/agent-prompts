@@ -1,0 +1,38 @@
+{
+  "term": "Semantic versioning",
+  "aka": ["SemVer"],
+  "meaning": "Three numbers with dots, where the first rises if old uses break, the second for additions, and the third for repairs only.",
+  "definition": "Versioning convention where major, minor and patch numbers signal breaking changes, new features and bug fixes.",
+  "phrases": [
+    "what do the three numbers in 2.4.1 mean",
+    "number our library so users know whether an update breaks their code",
+    "npm package jumped from 3 to 4, is updating safe",
+    "want to see from the number whether i can update without fear",
+    "npm puts a little ^ before 1.4.2, what do the three parts tell",
+    "i only fixed a bug, so i raise the last digit and leave the other two",
+    "three part version number rules",
+    "why is it 1.10 after 1.9 and not 2.0, did nobody learn decimals at school"
+  ],
+  "examples": [
+    {
+      "work": "npm",
+      "kind": "software",
+      "year": null,
+      "how": "Uses these numbers to decide which package updates fit"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Semantic Versioning 2.0.0",
+      "url": "https://semver.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Software versioning",
+      "url": "https://en.wikipedia.org/wiki/Software_versioning",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

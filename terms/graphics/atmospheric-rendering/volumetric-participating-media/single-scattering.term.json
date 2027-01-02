@@ -1,0 +1,37 @@
+{
+  "term": "Single scattering",
+  "aka": [],
+  "meaning": "A shortcut that lets light change direction just one time inside fog or cloud before it reaches the eye, fast, but thick clouds turn out too dark.",
+  "definition": "Light model counting exactly one scattering event between light source and eye.",
+  "phrases": [
+    "my computed clouds look gray and too dark inside",
+    "want a fast shortcut where light bounces only once in mist",
+    "thick smoke in my renderer looks like soot instead of white steam",
+    "my mist is thin anyway, can i skip all the later bounces to save time",
+    "the sky from gpu gems 2, where each ray turns a corner only once",
+    "ray goes in, hits one droplet, comes to my eye, done, and dense parts are black",
+    "one bounce fog light calculation",
+    "billiards with only one cushion allowed, then count the light"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Real-time rendering of underwater scenes based on data and an approximation to multiple scattering",
+      "url": "https://zaguan.unizar.es/record/128657/files/TAZ-TFM-2022-1369.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rendering Particles in a Shaft of Light",
+      "url": "https://userpages.cs.umbc.edu/olano/635/shin7.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Precomputed Atmospheric Scattering, Eric Bruneton",
+      "url": "https://ebruneton.github.io/precomputed_atmospheric_scattering/atmosphere/functions.glsl.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

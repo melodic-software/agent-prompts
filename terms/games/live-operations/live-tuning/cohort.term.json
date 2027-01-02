@@ -1,0 +1,38 @@
+{
+  "term": "Cohort",
+  "aka": ["user cohort"],
+  "meaning": "A bunch of users who all started at the same time, such as everyone who signed up in May, followed together from then on.",
+  "definition": "Group of users sharing a starting event in one period, such as sign-up week, tracked over time.",
+  "phrases": [
+    "What do you call everyone who joined in the same week?",
+    "Keep the January newcomers separate from the February ones",
+    "Follow the players who installed during the launch week as one group",
+    "i want to compare only folks who joined at the same moment",
+    "like the class of 2020 at school, but for people in my app",
+    "i put everyone who came in may in one folder and watch just them",
+    "users grouped by start month",
+    "as a gardener i label all seedlings sown in one week and watch them"
+  ],
+  "examples": [
+    {
+      "work": "Google Analytics",
+      "kind": "software",
+      "year": null,
+      "how": "Its cohort exploration groups users by a shared starting event"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Retention report",
+      "url": "https://docs.mixpanel.com/docs/reports/retention",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cohort (statistics)",
+      "url": "https://en.wikipedia.org/wiki/Cohort_(statistics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

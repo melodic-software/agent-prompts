@@ -1,0 +1,41 @@
+{
+  "term": "AI perception",
+  "aka": ["perception system", "sensory system"],
+  "meaning": "What gives a game's guards eyes, ears and touch: it works out what each one can notice right now, so they do not simply know everything.",
+  "definition": "Simulation of senses such as sight and hearing that determines what an NPC notices.",
+  "phrases": [
+    "enemy should only react to what it can really see or hear",
+    "give my guards eyes and ears instead of letting them know everything",
+    "how do guards in Thief notice light, noise and bodies",
+    "my zombies come from the other end of the map, they need proper senses",
+    "the part in unreal engine that gives creatures sight and hearing",
+    "he looked right past me in the dark but heard my boots",
+    "senses for computer enemies",
+    "can the robots in the game smell me or only look",
+    "perception",
+    "senses",
+    "sensing"
+  ],
+  "examples": [
+    {
+      "work": "Tom Clancy's Splinter Cell",
+      "kind": "game",
+      "year": 2002,
+      "how": "Guards notice the player depending on light, noise and line of sight."
+    }
+  ],
+  "sources": [
+    {
+      "title": "AI Perception in Unreal Engine",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/ai-perception-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Building an AI Sensory System: Examining the Design of Thief (Game Developer)",
+      "url": "https://www.gamedeveloper.com/programming/building-an-ai-sensory-system-examining-the-design-of-i-thief-the-dark-project-i-",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

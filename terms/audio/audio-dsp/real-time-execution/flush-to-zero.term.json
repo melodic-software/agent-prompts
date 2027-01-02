@@ -1,0 +1,38 @@
+{
+  "term": "Flush to zero",
+  "aka": ["FTZ", "denormal flushing"],
+  "meaning": "Telling the processor to treat extremely tiny numbers, almost nothing, as exactly nothing, because calculating with them can suddenly become many times slower.",
+  "definition": "Floating-point mode replacing subnormal results with zero to avoid slow gradual underflow.",
+  "phrases": [
+    "audio effect uses far more processor power when the sound fades to silence",
+    "make the processor round extremely small numbers down to nothing",
+    "physics simulation gets slower as everything comes to rest",
+    "numbers like 1e-310 make my loop a hundred times slower",
+    "gcc fast math, what does it do with values around 1e-40",
+    "my number gets halved again and again and suddenly the processor load jumps up",
+    "round super tiny floats down",
+    "bookkeeper: just write off amounts under a millionth of a cent, in a processor"
+  ],
+  "examples": [
+    {
+      "work": "CUDA",
+      "kind": "software",
+      "year": null,
+      "how": "The compiler has an option to turn this on for single-precision calculations."
+    }
+  ],
+  "sources": [
+    {
+      "title": "What Every Computer Scientist Should Know About Floating-Point Arithmetic",
+      "url": "https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Subnormal number",
+      "url": "https://en.wikipedia.org/wiki/Subnormal_number",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "At-least-once delivery",
+  "aka": ["at-least-once semantics"],
+  "meaning": "Every message is promised to arrive, and is sent again whenever its receipt is in doubt, so none gets lost but some turn up twice.",
+  "definition": "Delivery guarantee under which unacknowledged messages are redelivered, so none is lost but duplicates occur.",
+  "phrases": [
+    "customer got the same email twice after a server hiccup",
+    "never lose a message, repeats are acceptable",
+    "payment notice from a web service reached my server two times",
+    "orders must never get lost, better to process one double than miss one",
+    "stripe may send the same webhook event to my server more than once",
+    "i crash my worker before it says done and the same message comes back",
+    "resend until confirmed, duplicates possible",
+    "postman who brings the letter again until someone signs, sometimes you end up with two",
+    "at-least-once"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Message Delivery Guarantees for Apache Kafka (Confluent)",
+      "url": "https://docs.confluent.io/kafka/design/delivery-semantics.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MQTT Version 3.1.1 (OASIS)",
+      "url": "https://docs.oasis-open.org/mqtt/mqtt/v3.1.1/os/mqtt-v3.1.1-os.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "You Cannot Have Exactly-Once Delivery (Brave New Geek)",
+      "url": "https://bravenewgeek.com/you-cannot-have-exactly-once-delivery/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

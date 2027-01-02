@@ -1,0 +1,31 @@
+{
+  "term": "Identity preservation",
+  "aka": ["Identity persistence", "Identity consistency"],
+  "meaning": "The face in an AI-made picture or video stays recognizably the same real person as in the photo I gave, whatever the scene, style or pose.",
+  "definition": "Retention of a specific person's or subject's recognizable identity while scene, pose or style changes.",
+  "phrases": [
+    "AI portrait looks nice but it doesn't look like me",
+    "put my own face into new scenes and still be recognizable",
+    "photo app made me an astronaut, but with a stranger's face",
+    "need ai headshots for a job application that my own mother would still recognize",
+    "lensa's magic avatars, only this time it should really be me",
+    "i upload a selfie, become a knight, and everyone still says that's you",
+    "recognizable me, other costume and place",
+    "would a passport officer still let me through with this made-up portrait"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What is Image-to-Video?",
+      "url": "https://huggingface.co/tasks/image-to-video",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Identity-Preserving Text-to-Video Generation by Frequency Decomposition",
+      "url": "https://arxiv.org/abs/2411.17440",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Evolutionary architecture",
+  "aka": [],
+  "meaning": "Building a system so its basic structure can keep changing in small guided steps for years, with automatic checks guarding the qualities that matter.",
+  "definition": "Architecture supporting guided, incremental change across multiple dimensions, protected by architectural fitness functions.",
+  "phrases": [
+    "how to keep changing the big structure without a complete rewrite",
+    "I want automatic checks that our structure stays healthy as it changes",
+    "every few years we throw the whole system away and start over",
+    "plans from five years ago no longer fit, i want a structure that may keep shifting safely",
+    "ship of theseus, every plank gets replaced while sailing and it stays seaworthy, for a big system",
+    "each month we reshape a bit and the robots tell us if it got worse",
+    "structure that keeps adapting, with guardrails",
+    "darwin for software, tiny changes and only the healthy ones stay"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Foreword to Building Evolutionary Architectures",
+      "url": "https://martinfowler.com/articles/evo-arch-forward.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Building Evolutionary Architectures",
+      "url": "https://evolutionaryarchitecture.com/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Model registration",
+  "aka": [],
+  "meaning": "Enter a newly trained AI in the company's central catalog, with a version number and a note of how it was made, so that others can find it.",
+  "definition": "Recording a trained model as a named version, with its lineage, in a model registry.",
+  "phrases": [
+    "enter my newly trained AI in the company catalog",
+    "give this trained AI an official name and version number",
+    "colleagues cannot find which AI file came from which training run",
+    "after training the file just lies in a folder, how do i sign it in",
+    "button in mlflow that asks for a name and then makes version 1",
+    "i saved my model and now must fill in name, version and description somewhere",
+    "record new model name version origin",
+    "librarian's question, how does a fresh ai get its shelf number"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "ML Model Registry - MLflow",
+      "url": "https://mlflow.org/docs/latest/ml/model-registry/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Work with registered models - Azure Machine Learning",
+      "url": "https://learn.microsoft.com/en-us/azure/machine-learning/how-to-manage-models",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

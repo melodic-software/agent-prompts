@@ -1,0 +1,31 @@
+{
+  "term": "Snowflake schema",
+  "aka": [],
+  "meaning": "Descriptive lists are split into further small lists, such as product to category to department, so the picture branches out more and more finely.",
+  "definition": "Star schema variant whose dimension tables are normalized into linked tables per hierarchy level.",
+  "phrases": [
+    "product list split into separate lists for brand, category and department",
+    "avoid repeating the category name on every product in reporting data",
+    "reports need many lookups because descriptions are spread over levels",
+    "i hate writing dairy and food on every cheese, so categories got lists of their own",
+    "want amazon's department levels as separate small lists, each pointing to the one above",
+    "the diagram in my report tool looks like a twig with more and more side branches",
+    "categories split into many small tables",
+    "animal points to family, family points to order, and each has its own index box"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Attributes and attribute hierarchies – Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/analysis-services/multidimensional-models-olap-logical-dimension-objects/attributes-and-attribute-hierarchies",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Snowflake schema",
+      "url": "https://en.wikipedia.org/wiki/Snowflake_schema",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

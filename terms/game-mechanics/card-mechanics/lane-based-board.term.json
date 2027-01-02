@@ -1,0 +1,45 @@
+{
+  "term": "Lane-based board",
+  "aka": ["Board lanes", "Lanes"],
+  "meaning": "The playing area is divided into separate columns, and a card mostly affects only what stands in the same column.",
+  "definition": "Board layout divided into lanes, where position determines what a card can attack or affect.",
+  "phrases": [
+    "my card can only hit the one standing opposite it",
+    "split the table into columns so that placement matters",
+    "game where you place cards at three separate places like Marvel Snap",
+    "placing cards doesn't matter in my game, i want position to count, left, middle, right",
+    "elder scrolls legends has a field half and a shadow half, cards stay on their side",
+    "my guy on the left can't touch anybody on the right",
+    "table divided into strips cards",
+    "like a swimming pool with ropes, each card stays in its own strip"
+  ],
+  "examples": [
+    {
+      "work": "Marvel Snap",
+      "kind": "game",
+      "year": 2022,
+      "how": "Cards are played to three separate locations."
+    },
+    {
+      "work": "Plants vs. Zombies Heroes",
+      "kind": "game",
+      "year": 2016,
+      "how": "Plants and zombies fight in separate columns."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Ins and Outs of Lanes",
+      "url": "https://bethesda.net/en-US/news/the-ins-and-outs-of-lanes",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Legends:Lanes - UESP Wiki - The Unofficial Elder Scrolls Pages",
+      "url": "https://en.m.uesp.net/wiki/Legends:Lanes",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Ontology",
+  "aka": [],
+  "meaning": "A formal description of what kinds of things exist in a subject, what each one means, and how they relate, so that people and computers sort facts the same way.",
+  "definition": "Formal, explicit specification of a domain's concepts, properties and relations, supporting automated inference.",
+  "phrases": [
+    "our tools mix up the asset, its file and its approval",
+    "formally define all kinds of things in our field and how they connect",
+    "how medical databases agree on what counts as a disease or a symptom",
+    "each department files the same thing under another name, and the computer cannot match them",
+    "stanford's protege program, where i enter kinds of things and how they relate",
+    "i enter whale is a mammal, mammal is an animal, and the computer concludes the rest",
+    "kinds of things and their relations",
+    "is it oncology, the one about what things are and not about cancer"
+  ],
+  "examples": [
+    {
+      "work": "Gene Ontology",
+      "kind": "website",
+      "year": null,
+      "how": "Defines and relates terms for what genes do in living things."
+    },
+    {
+      "work": "Schema.org",
+      "kind": "website",
+      "year": null,
+      "how": "Defines shared types and properties for describing things on web pages."
+    }
+  ],
+  "sources": [
+    {
+      "title": "OWL 2 Web Ontology Language Document Overview",
+      "url": "https://www.w3.org/TR/owl2-overview/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MovieLabs: Ontology for Media Creation",
+      "url": "https://movielabs.com/production-technology/ontology-for-media-creation/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ontology (information science)",
+      "url": "https://en.wikipedia.org/wiki/Ontology_(information_science)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

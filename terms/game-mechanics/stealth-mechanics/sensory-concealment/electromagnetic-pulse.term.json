@@ -1,0 +1,50 @@
+{
+  "term": "Electromagnetic pulse",
+  "aka": ["EMP"],
+  "meaning": "A sudden invisible burst that knocks out everything electronic nearby: lights die, cameras stop and robots freeze, while people are unhurt.",
+  "definition": "Brief burst of electromagnetic energy that disables or destroys electronics, often a grenade or gadget in games.",
+  "phrases": [
+    "one gadget kills all lights and cameras in the room",
+    "grenade that shuts down robots but does not hurt people",
+    "casino thieves black out the city in Ocean's Eleven",
+    "how do i get past cameras, drones and electric locks at once without shooting anyone",
+    "goldeneye, the bond film where a satellite fries everything with a chip",
+    "blue flash, then my screen goes fuzzy and the robot drops",
+    "burst that fries electronics nearby",
+    "like lightning that only hits phones and toasters, never grandma"
+  ],
+  "examples": [
+    {
+      "work": "Ocean's Eleven",
+      "kind": "film",
+      "year": 2001,
+      "how": "The crew uses a stolen device to black out Las Vegas briefly."
+    },
+    {
+      "work": "The Matrix",
+      "kind": "film",
+      "year": 1999,
+      "how": "Human ships use one as their weapon against machines."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Basic Roleplaying - Universal Game Engine - ORC Content Document",
+      "url": "https://www.chaosium.com/content/orclicense/BasicRoleplaying-ORC-Content-Document.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Electromagnetic pulse",
+      "url": "https://en.wikipedia.org/wiki/Electromagnetic_pulse",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Events Guide - RimWorld Wiki",
+      "url": "https://rimworldwiki.com/wiki/Events_Guide",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

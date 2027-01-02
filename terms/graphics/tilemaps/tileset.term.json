@@ -1,0 +1,49 @@
+{
+  "term": "Tileset",
+  "aka": ["tile sheet", "tile atlas"],
+  "meaning": "One image holding all the small square pieces, such as ground, walls and corners, used to assemble levels.",
+  "definition": "Collection of tile images, usually packed in one sheet, from which tilemaps are built.",
+  "phrases": [
+    "a picture with all the ground and wall pieces for levels",
+    "sheet of little squares to build a 2D world",
+    "draw matching blocks so edges connect seamlessly",
+    "where do I get grass and dungeon pieces for my map",
+    "the palette of squares in a level editor",
+    "pixel art pieces that repeat to make terrain",
+    "all the building block images packed into one file",
+    "set of corner and edge drawings for a top-down game"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Editing Tilesets, Tiled documentation",
+      "url": "https://doc.mapeditor.org/en/stable/manual/editing-tilesets/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using TileMaps — Godot Engine (3.3) documentation in English",
+      "url": "https://docs.godotengine.org/en/3.3/tutorials/2d/using_tilemaps.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tiles and tilemaps overview - Game development | MDN",
+      "url": "https://developer.mozilla.org/docs/Games/Techniques/Tilemaps",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Classification of Tilesets",
+      "url": "https://www.boristhebrave.com/2021/11/14/classification-of-tilesets/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to Use Tile Bitmasking to Auto-Tile Your Level Layouts",
+      "url": "https://code.tutsplus.com/how-to-use-tile-bitmasking-to-auto-tile-your-level-layouts--cms-25673t",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Scene graph",
+  "aka": [],
+  "meaning": "Everything in the scene is arranged like a family tree, so that when the car moves, its wheels, driver and the cup in his hand move along.",
+  "definition": "Hierarchy of scene nodes in which children inherit parents' transforms and other properties.",
+  "phrases": [
+    "when I move the parent object its children should follow",
+    "tree of objects in a 3D editor",
+    "sword should stay in the hand when the character moves",
+    "picking up the tray leaves the glasses hanging in the air, they should come along",
+    "godot is all nodes inside nodes, hat on head, head on body",
+    "i dragged the lamp onto the table in the list and now they move as one",
+    "parent child hierarchy of objects",
+    "mobile over a baby's bed, push the top bar and everything below swings along"
+  ],
+  "examples": [
+    {
+      "work": "OpenSceneGraph",
+      "kind": "software",
+      "year": null,
+      "how": "A graphics toolkit built around this structure and named after it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Scene graph",
+      "url": "https://en.wikipedia.org/wiki/Scene_graph",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dirty Flag, Game Programming Patterns",
+      "url": "https://gameprogrammingpatterns.com/dirty-flag.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

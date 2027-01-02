@@ -1,0 +1,31 @@
+{
+  "term": "Termination (computing)",
+  "aka": [],
+  "meaning": "Whether a program or loop is guaranteed to stop in the end.",
+  "definition": "Property of a computation that halts after finitely many steps.",
+  "phrases": [
+    "Prove my loop cannot run forever",
+    "Does this recursion always finish?",
+    "The verifier asks for a decreasing measure, to show what?",
+    "Guarantee that the algorithm stops on every input",
+    "Lean rejects my recursive function, what must I show?",
+    "Retry logic that surely ends someday",
+    "it will not hang forever proof",
+    "Check that rewriting rules cannot cycle endlessly"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Termination analysis",
+      "url": "https://en.wikipedia.org/wiki/Termination_analysis",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "part from FOLDOC",
+      "url": "https://foldoc.org/part",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

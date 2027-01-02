@@ -1,0 +1,31 @@
+{
+  "term": "Pod QoS class",
+  "aka": ["QoS class", "Quality of Service class"],
+  "meaning": "One of three grades each program gets from how firmly it reserved memory and processor time; it decides who is thrown out first when the machine runs short.",
+  "definition": "Pod grade (Guaranteed, Burstable or BestEffort) derived from requests and limits, guiding eviction.",
+  "phrases": [
+    "Which program gets killed first when the server runs out of memory?",
+    "Make my database the last thing to be removed under memory shortage",
+    "Programs without any reserved memory keep dying first on a busy machine",
+    "is there some rank that decides whether my pod or yours dies in a memory crunch",
+    "kubectl describe pod has a line near the bottom saying burstable, what are the options",
+    "i changed only the limits and kubernetes put my pod into another category",
+    "three ranks from requests and limits",
+    "first class, economy and standby, but for programs on a server"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Pod Quality of Service Classes",
+      "url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-qos/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Vertical Pod autoscaling | Google Kubernetes Engine (GKE) | Google Cloud Documentation",
+      "url": "https://cloud.google.com/kubernetes-engine/docs/concepts/verticalpodautoscaler",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

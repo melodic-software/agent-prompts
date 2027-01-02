@@ -1,0 +1,31 @@
+{
+  "term": "Critically damped spring",
+  "aka": ["Critical damping", "Critically damped"],
+  "meaning": "Something glides to its target as quickly as possible and settles there without swinging past it or wobbling.",
+  "definition": "Damping just strong enough for a spring to reach rest fastest without overshooting.",
+  "phrases": [
+    "camera should catch up quickly but never bounce past the player",
+    "smooth follow that settles without wobbling",
+    "door that closes fast but does not slam or swing back",
+    "my menu panel swings back and forth before it stops, i want it quick but calm",
+    "the math behind unity's smoothdamp for following the player",
+    "i let go and it slides to its place fast and just stays there",
+    "fast settle without bounce",
+    "mechanic, shock absorbers set so the car comes level at once, no rocking"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Damping",
+      "url": "https://en.wikipedia.org/wiki/Damping",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Spring-It-On: The Game Developer's Spring-Roll-Call",
+      "url": "https://theorangeduck.com/page/spring-roll-call",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

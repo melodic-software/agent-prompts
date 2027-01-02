@@ -1,0 +1,50 @@
+{
+  "term": "Table of contents",
+  "aka": ["TOC"],
+  "meaning": "A list at the front of a book or beside a long web page that shows all headings in order and takes you straight to the part you want.",
+  "definition": "Ordered list of a document's headings, with page numbers or links to each section.",
+  "phrases": [
+    "long page, let me see all headings and jump to one",
+    "list of chapters with page numbers at the front",
+    "the box of section links in a long Wikipedia article",
+    "readers scroll forever to find the chapter on refunds in our handbook",
+    "kindle menu where i tap a chapter and land there",
+    "first page of my schoolbook with dots and numbers on the right",
+    "clickable headings overview beside page",
+    "the index thing, but at the front of the book and not the back"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft Word",
+      "kind": "software",
+      "year": null,
+      "how": "Builds the list automatically from heading styles"
+    },
+    {
+      "work": "Wikipedia",
+      "kind": "website",
+      "year": null,
+      "how": "Longer articles list their sections as links"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Resource Hints - W3C",
+      "url": "https://www.w3.org/TR/resource-hints/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Table of contents",
+      "url": "https://en.wikipedia.org/wiki/Table_of_contents",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "In-Page Links for Content Navigation, Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/in-page-links-content-navigation/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

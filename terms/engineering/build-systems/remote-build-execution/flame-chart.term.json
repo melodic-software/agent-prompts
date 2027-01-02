@@ -1,0 +1,31 @@
+{
+  "term": "Flame chart",
+  "aka": [],
+  "meaning": "A picture of one program run from left to right in time, with nested bars that show which function called which, when each started and how long it took.",
+  "definition": "Profile visualization plotting nested call stacks chronologically, unlike the merged flame graph.",
+  "phrases": [
+    "see in what order functions ran and how long each one took",
+    "nested colored bars along a timeline in the browser's performance tool",
+    "find what my program was doing at the moment it froze",
+    "page froze for half a second, i want to walk through that exact moment",
+    "chrome f12 recording where colored blocks hang down under a time ruler",
+    "left is the start, right is the end, short blocks hang under long ones",
+    "call timeline nested bars order",
+    "a musical score of my program, what plays when and underneath what"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Performance features reference, Chrome DevTools",
+      "url": "https://developer.chrome.com/docs/devtools/performance/reference",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Flame Graphs",
+      "url": "https://www.brendangregg.com/flamegraphs.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

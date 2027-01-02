@@ -1,0 +1,37 @@
+{
+  "term": "Learning-oriented tutorial",
+  "aka": ["Tutorial"],
+  "meaning": "A guided first lesson for newcomers: you follow along, build something small that is sure to work, and gain skill and confidence on the way.",
+  "definition": "Learning-oriented documentation type: a guided, hands-on lesson in which a beginner achieves a small goal.",
+  "phrases": [
+    "page that holds my hand while I build my first small project",
+    "I am brand new and want a lesson, not a list of options",
+    "the Django site walks beginners through making a small poll app",
+    "our beginners give up on day one, we need something that surely works for them",
+    "the rust book has me build a guessing game right at the start",
+    "i type what it says and in the end i have a little working game",
+    "first guided lesson for newcomers",
+    "i teach piano, day one everybody plays a tune, we need that for our software"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Introduction to Material Based Destruction Tutorial",
+      "url": "https://www.sidefx.com/docs/houdini/destruction/tutorials/intro_to_mbd_2.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Photon Fusion 2 | Multi Climb Tutorial",
+      "url": "https://doc.photonengine.com/fusion/v2/tutorials/multi-climb",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tutorials - Diátaxis",
+      "url": "https://diataxis.fr/tutorials/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

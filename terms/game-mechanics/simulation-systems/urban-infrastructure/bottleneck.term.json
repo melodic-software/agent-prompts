@@ -1,0 +1,31 @@
+{
+  "term": "Bottleneck",
+  "aka": [],
+  "meaning": "The one slowest step in a chain holds everything else back: work piles up before it, and the steps after it sit waiting.",
+  "definition": "Process step whose limited capacity constrains the capacity of the whole chain.",
+  "phrases": [
+    "one slow station holds up my whole line",
+    "everyone queues for one doctor while other rooms are empty",
+    "which machine limits how much my factory makes",
+    "i bought faster machines and still don't get more out, what's holding us back",
+    "i love lucy, she wraps the chocolates too slowly and it all piles up",
+    "in front of one machine there's a mountain, behind it everybody's waiting",
+    "slowest step limits everything",
+    "everything must squeeze through like sand in an hourglass, where's my narrow spot"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "General optimization tips — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/performance/general_optimization.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bottleneck (production)",
+      "url": "https://en.wikipedia.org/wiki/Bottleneck_(production)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

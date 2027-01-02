@@ -1,0 +1,31 @@
+{
+  "term": "Degenerate dimension",
+  "aka": [],
+  "meaning": "The receipt number sits right in the sales rows. It groups the items of one purchase, but nothing more describes it, so it has no table of its own.",
+  "definition": "Dimension key, such as an invoice number, held in the fact table without a dimension table.",
+  "phrases": [
+    "where do I put the invoice number when it has no other details",
+    "group the items of one shopping basket by receipt number",
+    "order number column in the sales table that leads to no other table",
+    "do i need a separate table for ticket numbers if nothing else is known",
+    "amazon order number, just a long code that holds the items together, where to store",
+    "i see a column with bon 4711 and it doesn't point anywhere",
+    "receipt number without own table",
+    "the cloakroom tag says only 57, but it keeps my coat and hat together"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Degenerate Dimensions – Kimball Group",
+      "url": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/degenerate-dimension/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Degenerate dimension",
+      "url": "https://en.wikipedia.org/wiki/Degenerate_dimension",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

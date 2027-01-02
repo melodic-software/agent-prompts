@@ -1,0 +1,43 @@
+{
+  "term": "Input recording",
+  "aka": ["input log"],
+  "meaning": "Saving every button press with its moment, so that the game can later play the whole round again by itself, without storing any video.",
+  "definition": "Timestamped capture of player inputs, replayed later to reproduce a run.",
+  "phrases": [
+    "replay a match from saved button presses instead of video",
+    "repeat exactly what a tester pressed to find a bug",
+    "how can a Doom demo file be so small",
+    "i want a ghost car that repeats my steering and pedals, without saving a film",
+    "tool-made super mario runs are just a file of buttons that the console plays back",
+    "the game plays my round again by itself, pressing what i pressed",
+    "save button presses and replay them",
+    "like the paper roll in a player piano, but with joystick moves"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Class InputRecorder",
+      "url": "https://docs.unity3d.com/Packages/com.unity.inputsystem@1.1/api/UnityEngine.InputSystem.InputRecorder.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Input recording",
+      "url": "https://oldwiki.frictionalgames.com/_export/raw/hpl3/game/input_recording",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Rerecord",
+      "url": "https://en.wikipedia.org/wiki/Rerecord",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GitHub - EddieCameron/InputVCR: An input recording/playback solution for Unity",
+      "url": "https://github.com/eddiecameron/inputvcr",
+      "kind": "community",
+      "checked": "2027-01-02"
+    }
+  ]
+}

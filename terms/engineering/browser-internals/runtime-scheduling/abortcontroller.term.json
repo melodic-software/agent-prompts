@@ -1,0 +1,37 @@
+{
+  "term": "AbortController",
+  "aka": [],
+  "meaning": "I want my page's code to hold a cancel button for work it already started, such as a download, so one call stops it and everything tied to it.",
+  "definition": "Web API object whose abort() method cancels operations that observe its AbortSignal.",
+  "phrases": [
+    "how do I cancel a download my script has already started",
+    "old search results arrive late and overwrite the new ones",
+    "stop a request when the user leaves the screen",
+    "ten lookups run at once while people type, i want to kill the old ones",
+    "google drive has a small x to stop an upload, i want that too",
+    "i press cancel on my page but the loading keeps going in the background",
+    "javascript cancel running request",
+    "head chef calls off table six and every cook drops it, can code do that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DOM Standard",
+      "url": "https://dom.spec.whatwg.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Service Workers",
+      "url": "https://www.w3.org/TR/service-workers/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AbortController - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/AbortController",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

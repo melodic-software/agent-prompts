@@ -1,0 +1,33 @@
+{
+  "term": "Log replication",
+  "aka": [],
+  "meaning": "One machine writes every change into a numbered list and sends the entries to the others, so that all of them make the same changes in the same order.",
+  "definition": "Copying an ordered log of changes from one node to replicas so all apply them identically.",
+  "phrases": [
+    "my copies apply the same changes in a different order",
+    "keep several servers identical by sending them a numbered list of changes",
+    "how do the machines behind etcd all end up with the same data",
+    "the machine that takes over must have every command the old one had, in sequence",
+    "the part of raft after the voting, where the entries go out to everyone",
+    "entry 57 on the main one, a moment later entry 57 on the other four",
+    "ordered command list copied to servers",
+    "the captain dictates the ship's diary and every officer writes the same numbered line",
+    "replicated log",
+    "log replication"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "In Search of an Understandable Consensus Algorithm (Extended Version)",
+      "url": "https://raft.github.io/raft.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Raft (algorithm)",
+      "url": "https://en.wikipedia.org/wiki/Raft_(algorithm)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

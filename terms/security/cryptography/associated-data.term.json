@@ -1,0 +1,31 @@
+{
+  "term": "Associated data",
+  "aka": ["additional authenticated data", "AAD"],
+  "meaning": "Extra readable information, such as a header, that stays visible but cannot be changed without detection.",
+  "definition": "AEAD input that is authenticated and integrity-protected but not encrypted.",
+  "phrases": [
+    "keep the header readable but tamper-proof",
+    "bind a ciphertext to a user id so it cannot be moved",
+    "what is the AAD parameter in my encrypt call",
+    "attackers swap encrypted fields between records",
+    "include metadata in the integrity check without hiding it",
+    "plain info that the decryption must match exactly",
+    "routing details visible yet protected",
+    "decrypt fails when context differs, what is that input"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "AWS Glossary - AWS Glossary",
+      "url": "https://docs.aws.amazon.com/glossary/latest/reference/glos-chap.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Authenticated encryption",
+      "url": "https://en.wikipedia.org/wiki/Authenticated_encryption",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

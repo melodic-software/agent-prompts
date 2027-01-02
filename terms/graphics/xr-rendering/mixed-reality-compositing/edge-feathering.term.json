@@ -1,0 +1,31 @@
+{
+  "term": "Edge feathering",
+  "aka": ["feathering", "feathered edge"],
+  "meaning": "Let the border of a cutout fade gradually from solid to see-through, so that it melts into the picture behind it instead of ending in a hard line.",
+  "definition": "Gradual opacity falloff along the edge of a matte or layer, blending it with what lies behind.",
+  "phrases": [
+    "my cutout looks like it was cut with scissors, soften the border",
+    "make the rim of a pasted picture fade out gradually",
+    "window into my real room in the headset should fade at its border",
+    "pasted my dog into the holiday photo and his fur ends in a razor line",
+    "old wedding album portrait whose oval border melts into the page",
+    "my sticker ends too abruptly, it should get more see-through toward the outside",
+    "soft border pasted picture gradually transparent",
+    "makeup artist blends the jawline so no line shows, how do i do that with a cutout"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Roto, Nuke documentation",
+      "url": "https://learn.foundry.com/nuke/content/reference_guide/draw_nodes/roto.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Feathering",
+      "url": "https://en.wikipedia.org/wiki/Feathering",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

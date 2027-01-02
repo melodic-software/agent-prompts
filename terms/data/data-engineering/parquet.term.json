@@ -1,0 +1,43 @@
+{
+  "term": "Parquet",
+  "aka": ["Apache Parquet"],
+  "meaning": "A compact file type for big tables that stores each column together, so tools read only the columns they need.",
+  "definition": "Open columnar file format with compression and statistics, built for analytical reads.",
+  "phrases": [
+    "Smaller and faster replacement for huge CSV files",
+    "File type that reads only the columns you need",
+    "Data science export that keeps column types intact",
+    "The usual file in cloud data lakes",
+    "compressed table file for analytics",
+    "Opened a data file and it looks like binary garbage",
+    "Is it the wooden floor format for data?",
+    "Save a dataframe so it reloads quickly with the same types"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Apache Iceberg: Table Spec",
+      "url": "https://iceberg.apache.org/spec/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data Connections - Overview - PlayFab | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/xbox/playfab/data-analytics/export-data/data-connection-overview",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Lakehouse: A New Generation of Open Platforms",
+      "url": "https://www.cidrdb.org/cidr2021/papers/cidr2021_paper17.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data orientation",
+      "url": "https://en.wikipedia.org/wiki/Data_orientation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

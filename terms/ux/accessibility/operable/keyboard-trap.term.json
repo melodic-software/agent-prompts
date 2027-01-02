@@ -1,0 +1,43 @@
+{
+  "term": "Keyboard trap",
+  "aka": ["keyboard focus trap"],
+  "meaning": "Pressing Tab gets you into part of a page, such as a video player, but no key gets you out again, so without a mouse you are stuck.",
+  "definition": "Accessibility failure in which focus can enter a component but cannot leave it by keyboard.",
+  "phrases": [
+    "I press Tab and cannot get out of the embedded video",
+    "let people leave the text editor without needing a mouse",
+    "stuck in a date picker, Escape and Tab do nothing",
+    "a visitor had to close the browser because our map would not let her go on",
+    "like the joke about quitting vim, i got in with tab and can't get out",
+    "tab goes round and round in the same box and never comes out",
+    "cursor stuck inside widget, no exit",
+    "it's a lobster pot for my cursor, in is easy and out is impossible"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Understanding Success Criterion 2.1.2: No Keyboard Trap - W3C",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/no-keyboard-trap",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Keyboard Traps: Identification and Remediation",
+      "url": "https://uit.stanford.edu/accessibility/techniques/websites/website-navigation/website-keyboard-trap",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Web Accessibility Criteria - Keyboard Traps",
+      "url": "https://csun.edu/node/303636",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Keyboard Trap - Ensure Seamless Keyboard Navigation",
+      "url": "https://www.browserstack.com/docs/accessibility/rules/assisted-test/keyboard-trap",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

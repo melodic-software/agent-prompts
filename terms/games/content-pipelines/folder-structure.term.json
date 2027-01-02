@@ -1,0 +1,31 @@
+{
+  "term": "Folder structure",
+  "aka": ["directory structure", "directory layout"],
+  "meaning": "The plan for which folders a project has and what goes in each, so people can find files.",
+  "definition": "Agreed arrangement of directories that determines where each kind of project file belongs.",
+  "phrases": [
+    "How should I organize the files in my game project?",
+    "everything is dumped in one place and nobody finds anything",
+    "where do textures and scripts usually go?",
+    "template of directories for a new project",
+    "team keeps putting files in random places",
+    "I want an AI to set up tidy project directories",
+    "sort by feature or by file type?",
+    "beginner: how to arrange my project files"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Getting started — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/cpp/gdextension_cpp_example.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Populating Project Files | Blender Studio",
+      "url": "https://studio.blender.org/tools/tools/scripts/project-tools/folder-structure-setup/populating_project_files",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

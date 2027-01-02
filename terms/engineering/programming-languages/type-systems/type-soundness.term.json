@@ -1,0 +1,37 @@
+{
+  "term": "Type soundness",
+  "aka": ["Type safety"],
+  "meaning": "A guarantee about a whole language: a program that passes the check before running will never mix up kinds of data in an undefined way.",
+  "definition": "Guarantee that well-typed programs never get stuck, typically proved by progress and type preservation.",
+  "phrases": [
+    "can a program that passed the compiler still treat text as a number",
+    "guarantee that checked programs never get stuck on nonsense operations",
+    "holes in TypeScript's checks let wrong values through",
+    "before i publish my language i must show that its checker lets no nonsense through",
+    "robin milner's slogan that well-typed programs cannot go wrong",
+    "editor was all green and then it said undefined is not a function",
+    "language checker without loopholes proof",
+    "airport security that truly never misses anything, only for source code"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Static Program Analysis, Møller and Schwartzbach",
+      "url": "https://cs.au.dk/~amoeller/spa/spa.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Well-typed programs can't be blamed",
+      "url": "https://homepages.inf.ed.ac.uk/wadler/papers/blame/blame.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Type safety",
+      "url": "https://en.wikipedia.org/wiki/Type_safety",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

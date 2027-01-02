@@ -1,0 +1,31 @@
+{
+  "term": "Data class smell",
+  "aka": ["Data class"],
+  "meaning": "A type only holds values that others read and set, while all the calculations and rules about those values live somewhere else.",
+  "definition": "Code smell in which a class holds fields and accessors but no behavior of its own.",
+  "phrases": [
+    "my class has only getters and setters and does nothing itself",
+    "rules about an order are everywhere except in the order itself",
+    "should behavior move into the object that holds the values",
+    "all the logic sits in OrderService and Order is just a bag of fields",
+    "fowler complains about it, yet kotlin has a keyword for something similar",
+    "i made a class with five variables and no real methods, is that bad",
+    "only fields getters setters no logic",
+    "a worker who only holds the tools while others do the job"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Data Class",
+      "url": "https://refactoring.guru/smells/data-class",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Separated Presentation",
+      "url": "https://martinfowler.com/eaaDev/SeparatedPresentation.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

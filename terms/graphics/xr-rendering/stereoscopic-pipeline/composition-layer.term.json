@@ -1,0 +1,31 @@
+{
+  "term": "Composition layer",
+  "aka": ["Compositor layer", "compositor overlay"],
+  "meaning": "A separate picture sheet, such as a video or menu, that the headset's system lays into the view itself, so it stays sharper than the scene.",
+  "definition": "Image layer submitted separately to the XR compositor and composited at display time, avoiding extra resampling.",
+  "phrases": [
+    "text in my headset app is blurry, can the system draw it separately",
+    "show a video sharply inside a virtual room",
+    "loading screen stays steady in the goggles while the app stutters",
+    "my game runs at half speed but the subtitles should stay crisp, draw them outside it",
+    "unity option for quest where the menu skips the scene and goes straight to the headset",
+    "one picture in my goggles is razor sharp and everything else is soft, why",
+    "separate image sheet sent to headset",
+    "animators stack clear sheets on a background, can the goggles do the stacking for me"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Composition Layers",
+      "url": "https://docs.unity3d.com/Packages/com.unity.xr.compositionlayers@1.0/manual/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The OpenXR Specification",
+      "url": "https://registry.khronos.org/OpenXR/specs/1.1/html/xrspec.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

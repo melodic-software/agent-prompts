@@ -1,0 +1,31 @@
+{
+  "term": "Event retargeting",
+  "aka": ["Retargeting"],
+  "meaning": "You click a button deep inside a sealed-off web widget, but code outside is told only that the widget as a whole was clicked.",
+  "definition": "Adjusting an event's target so listeners outside a shadow tree see the shadow host.",
+  "phrases": [
+    "click inside my web component reports the whole component as target",
+    "find which inner button was really clicked inside a sealed widget",
+    "event target changes depending on where I listen for it",
+    "click statistics show only the whole widget's name, never which button in it",
+    "i press play on the browser's video player, my code hears only the video tag",
+    "i log e.target and it says my-card instead of the button i pressed",
+    "click shows outer element instead",
+    "post arrives with only the company as sender, clicks from my web component do too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DOM Standard",
+      "url": "https://dom.spec.whatwg.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Shadow DOM and events (javascript.info)",
+      "url": "https://javascript.info/shadow-dom-events",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

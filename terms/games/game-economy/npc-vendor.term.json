@@ -1,0 +1,57 @@
+{
+  "term": "NPC vendor",
+  "aka": ["NPC merchant", "Shopkeeper"],
+  "meaning": "A character run by the computer buys the things you found for little money and sells you potions, tools and gear at set prices.",
+  "definition": "Non-player character who buys and sells goods, usually at game-set prices.",
+  "phrases": [
+    "who buys all the junk I collect in dungeons",
+    "where can players always sell loot without another player",
+    "hooded man in a horror game who sells guns",
+    "my bag is full of wolf teeth and rusty swords, who takes that off me",
+    "the raccoon shop in animal crossing that always takes my fish and shells",
+    "i talk to the man behind the counter and a buy and sell list opens",
+    "buy potions, sell junk, computer character",
+    "the lady in the village isn't a real person but she gives me coins for mushrooms"
+  ],
+  "examples": [
+    {
+      "work": "Resident Evil 4",
+      "kind": "game",
+      "year": 2005,
+      "how": "A hooded merchant sells and upgrades weapons along the way."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Angband manual: Exploring the dungeon",
+      "url": "https://angband.readthedocs.io/en/latest/dungeon.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Gold sink",
+      "url": "https://en.wikipedia.org/wiki/Gold_sink",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The F-Words Of MMOs: Faucets",
+      "url": "https://gamedeveloper.com/design/the-f-words-of-mmos-faucets",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game Balance Concepts | A continued experiment in game design and teaching",
+      "url": "https://gamebalanceconcepts.wordpress.com/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Vendor trash",
+      "url": "https://warcraft.wiki.gg/wiki/Vendor_trash",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

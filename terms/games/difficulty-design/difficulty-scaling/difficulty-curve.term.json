@@ -1,0 +1,37 @@
+{
+  "term": "Difficulty curve",
+  "aka": ["difficulty ramp", "difficulty progression"],
+  "meaning": "How the challenge of a game rises and falls from the first minutes to the end, drawn as a line: gentle at the start, tougher later.",
+  "definition": "Progression of a game's challenge across time or levels, often graphed.",
+  "phrases": [
+    "game starts easy and slowly gets harder, what is that line called",
+    "plan how tough each level should be from start to finish",
+    "later levels of my platform game feel easier than the first ones",
+    "testers cruise through the beginning and quit in the middle, how do i plan the rise",
+    "portal begins with simple rooms and slowly gets trickier, how do i plan that",
+    "i drew a line over all my stages, low on the left, high on the right",
+    "hardness over whole game graph",
+    "hiking map shows flat, hilly, then steep, is there such a drawing for a game"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "PCG-Based Game Design Patterns",
+      "url": "https://arxiv.org/pdf/1610.03138.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Learning curve",
+      "url": "https://en.wikipedia.org/wiki/Learning_curve",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Balancing Inverse Difficulty Curves in Game Design",
+      "url": "https://www.gamedeveloper.com/design/balancing-inverse-difficulty-curves-in-game-design",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

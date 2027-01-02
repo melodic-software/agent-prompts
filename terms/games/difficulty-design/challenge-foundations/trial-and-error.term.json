@@ -1,0 +1,44 @@
+{
+  "term": "Trial and error",
+  "aka": ["trial-and-error gameplay"],
+  "meaning": "You cannot know the right way beforehand, so you keep guessing, dying and remembering until something works, such as a hidden trap that kills every first-time player.",
+  "definition": "Finding solutions by repeated attempts; as criticism, gameplay giving too little information to anticipate failure.",
+  "phrases": [
+    "hidden trap killed me and nothing warned me",
+    "only way through is to die and memorize it",
+    "Limbo kills me before I know what the danger is",
+    "players complain that they can only learn each room by losing in it first",
+    "dragon's lair made me guess where to push the stick and i always died",
+    "i take the left door, dead, the middle one, dead, third door was right",
+    "guess, die, remember, repeat",
+    "fiddling with a bike lock number by number until it pops open, as a game"
+  ],
+  "examples": [
+    {
+      "work": "Limbo",
+      "kind": "game",
+      "year": 2010,
+      "how": "Many traps are recognized only after they have killed the boy."
+    },
+    {
+      "work": "I Wanna Be the Guy",
+      "kind": "game",
+      "year": 2007,
+      "how": "Harmless-looking scenery suddenly kills, so players memorize each screen."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Trial and error",
+      "url": "https://en.wikipedia.org/wiki/Trial_and_error",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Quest for Good Platformer Mechanics: Fat Men on Ice Skates",
+      "url": "https://gamedeveloper.com/design/the-quest-for-good-platformer-mechanics-fat-men-on-ice-skates",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

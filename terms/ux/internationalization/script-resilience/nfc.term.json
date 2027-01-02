@@ -1,0 +1,31 @@
+{
+  "term": "NFC",
+  "aka": ["Normalization Form C"],
+  "meaning": "Two “é” look the same but one is stored as letter plus accent; this standard form merges such pairs into one code, so they compare as equal.",
+  "definition": "Unicode normalization form that applies canonical decomposition, then canonical composition into precomposed characters.",
+  "phrases": [
+    "two identical looking words with é do not match",
+    "store accented letters as one code instead of letter plus accent",
+    "file name with ü from my Mac is not found on the server",
+    "need every ö saved as a single character before i compare customer names",
+    "git on my mac shows a file with ü as new although it is already there",
+    "the letter and its little accent get pressed together into a single sign",
+    "merge letter and accent into one",
+    "glue the dots onto the u so the computer sees just one thing"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "UAX #15: Unicode Normalization Forms",
+      "url": "https://www.unicode.org/reports/tr15/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unicode equivalence",
+      "url": "https://en.wikipedia.org/wiki/Unicode_equivalence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

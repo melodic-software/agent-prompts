@@ -1,0 +1,39 @@
+{
+  "term": "Weapon reload",
+  "aka": ["Reloading", "Reload"],
+  "meaning": "My gun holds only so many bullets, and filling it up again takes a moment in which I cannot shoot.",
+  "definition": "Replenishing a weapon's ammunition, usually by swapping magazines, during which it cannot fire.",
+  "phrases": [
+    "cannot shoot for two seconds while my character changes the magazine",
+    "pressing R after every fight to fill up the gun",
+    "give enemies a short chance when the player's gun runs dry",
+    "i always run dry at the worst moment and stand there helpless",
+    "in time crisis you take your foot off the pedal to hide and fill the gun",
+    "number in the corner says 0 of 90 and he fiddles with the gun",
+    "put new magazine in empty gun",
+    "putting a new strip in the empty stapler, what's that for a pistol"
+  ],
+  "examples": [
+    {
+      "work": "Counter-Strike 2",
+      "kind": "game",
+      "year": 2023,
+      "how": "Changing the magazine at the wrong moment often costs the duel."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Mechanics of Halfway",
+      "url": "https://gamedeveloper.com/design/the-mechanics-of-halfway",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using Your Combat AI Accuracy to Balance Difficulty",
+      "url": "https://www.gameaipro.com/GameAIPro3/GameAIPro3_Chapter33_Using_Your_Combat_AI_Accuracy_to_Balance_Difficulty.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

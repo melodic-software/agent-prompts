@@ -1,0 +1,31 @@
+{
+  "term": "Fresh context",
+  "aka": ["Clean context", "Fresh context window"],
+  "meaning": "Starting the AI over with an empty conversation, so nothing said or tried earlier can distract it or bias its judgment of the work.",
+  "definition": "Context window initialized without prior session history, holding only what the new task needs.",
+  "phrases": [
+    "AI keeps defending its own mistakes because it remembers writing them",
+    "have a second AI check the work without seeing the earlier chat",
+    "long coding chat got confused, want to begin again with a clean slate",
+    "it grades its own homework too kindly, i want one who missed our talk",
+    "typing /clear in claude code and it acts like we've never met",
+    "i opened a new chat, asked again, and suddenly got a better answer",
+    "start over with empty chat",
+    "like a second doctor who hasn't read the first one's opinion, but an ai"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Best practices for Claude Code",
+      "url": "https://code.claude.com/docs/en/best-practices",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Understanding the context development lifecycle",
+      "url": "https://www.thoughtworks.com/en-br/insights/blog/generative-ai/understanding-context-development-lifecycle",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

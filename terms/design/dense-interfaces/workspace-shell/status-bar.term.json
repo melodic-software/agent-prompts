@@ -1,0 +1,31 @@
+{
+  "term": "Status bar",
+  "aka": [],
+  "meaning": "A thin strip along the bottom edge of a program that quietly shows small facts, such as page number, word count or cursor position.",
+  "definition": "Area, usually at a window's bottom, showing current state, background tasks or context information.",
+  "phrases": [
+    "thin line at the bottom showing word count and page number",
+    "I want to show the saving state without interrupting the user",
+    "the colored strip at the bottom of a code editor",
+    "where can i put small facts like zoom and line number so they don't bother anyone",
+    "the strip in microsoft word that says page 3 of 12 and 540 words",
+    "way down under my text it says ln 14, col 7 in small letters",
+    "bottom strip line column encoding",
+    "like the ticker under the tv news, but it tells me facts about my document"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Status Bars - Win32 apps",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/uxguide/ctrl-status-bars",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Status bar",
+      "url": "https://en.wikipedia.org/wiki/Status_bar",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

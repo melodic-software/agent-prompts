@@ -1,0 +1,31 @@
+{
+  "term": "Utility curve",
+  "aka": ["response curve"],
+  "meaning": "A drawn line that turns a value such as hunger into how strongly the character cares, so slight hunger hardly matters but severe hunger matters enormously.",
+  "definition": "Function mapping an input, such as health or distance, to a utility score.",
+  "phrases": [
+    "character eats at the slightest hunger, should only care when nearly starving",
+    "turn remaining health into how badly a character wants to heal",
+    "graph that shapes how urgent a need feels to a computer character",
+    "my medic treats scratches as eagerly as deadly wounds, the numbers rise too evenly",
+    "sims barely care about food at half, then panic when the bar is nearly empty",
+    "i drag a point on the graph down and he gets greedy later",
+    "bend need into importance graph",
+    "the tenth ice cream is worth less than the first, how do i draw that for a monster"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Photon Quantum 3 | Bot SDK Utility Theory (Beta)",
+      "url": "https://doc.photonengine.com/quantum/v3/addons/bot-sdk/utility-theory",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "An Introduction to Utility Theory (Game AI Pro)",
+      "url": "https://www.gameaipro.com/GameAIPro/GameAIPro_Chapter09_An_Introduction_to_Utility_Theory.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

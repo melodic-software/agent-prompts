@@ -1,0 +1,49 @@
+{
+  "term": "Dijkstra's algorithm",
+  "aka": [],
+  "meaning": "Finds the cheapest route by spreading out from the start, always continuing from the closest place not yet handled.",
+  "definition": "Shortest-path algorithm that expands graph nodes in order of cost from the source, given nonnegative edge weights.",
+  "phrases": [
+    "find the cheapest route when roads have different costs",
+    "shortest path from one place to all others",
+    "path search that spreads in every direction without guessing the goal",
+    "delivery app needs the least expensive way through weighted roads",
+    "the famous one from computer class with the dutch inventor's name",
+    "circles of visited nodes grow outward and numbers keep getting lowered",
+    "cheapest path graph no guessing",
+    "postman asking how to find quickest way to every house from the depot"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Manifold learning, scikit-learn",
+      "url": "https://scikit-learn.org/stable/modules/manifold.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Attribute Fill",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/attribfill.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Secret Sharer: Evaluating and Testing Unintended Memorization in Neural Networks",
+      "url": "https://arxiv.org/pdf/1802.08232",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Introduction to the A* Algorithm (Red Blob Games)",
+      "url": "https://www.redblobgames.com/pathfinding/a-star/introduction.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

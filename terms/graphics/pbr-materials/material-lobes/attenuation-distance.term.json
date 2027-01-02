@@ -1,0 +1,37 @@
+{
+  "term": "Attenuation distance",
+  "aka": ["transmission depth"],
+  "meaning": "How far light must travel inside tinted glass or liquid before it has taken on the chosen tint. Shorter makes the object look darker and stronger in color.",
+  "definition": "Volume parameter: path length at which white light takes on the attenuation color.",
+  "phrases": [
+    "my glass is almost black, how do I make it clearer",
+    "set how deep light goes before the drink looks fully red",
+    "large glass statue looks too dark but the small copy looks fine",
+    "my lemonade render looks like motor oil, the color builds up too fast",
+    "amber with a mosquito like in jurassic park, i must see deep enough inside",
+    "i typed a bigger number of centimeters and my green bottle got paler",
+    "depth until glass looks fully tinted",
+    "divers know how many meters down all turns blue, i need that for fake water"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "KHR_materials_volume (Khronos glTF extension)",
+      "url": "https://raw.githubusercontent.com/KhronosGroup/glTF/main/extensions/2.0/Khronos/KHR_materials_volume/README.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Nested dielectrics - Houdini documentation",
+      "url": "https://www.sidefx.com/docs/houdini/render/nested.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OpenPBR Surface specification",
+      "url": "https://academysoftwarefoundation.github.io/OpenPBR/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

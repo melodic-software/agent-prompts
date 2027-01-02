@@ -1,0 +1,31 @@
+{
+  "term": "Hex (board games)",
+  "aka": ["hex space"],
+  "meaning": "A six-sided field on a game map, like one cell of a honeycomb, which touches a neighbor on each side.",
+  "definition": "Six-sided space of a game board or map, adjacent to up to six others.",
+  "phrases": [
+    "honeycomb spaces on a war game map",
+    "map spaces where all six neighbors are equally far away",
+    "six-sided land tiles in Catan",
+    "square grids make diagonal movement weird on my map",
+    "civilization five tiles that armies march across",
+    "the map is covered in little shapes with six edges",
+    "honeycomb grid map space",
+    "the bee house shaped squares"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Playing Games with Algorithms: Algorithmic Combinatorial Game Theory",
+      "url": "https://arxiv.org/pdf/cs/0106019",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of board games",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_board_games",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

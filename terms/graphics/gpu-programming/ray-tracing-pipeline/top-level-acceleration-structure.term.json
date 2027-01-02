@@ -1,0 +1,31 @@
+{
+  "term": "Top-level acceleration structure",
+  "aka": ["TLAS"],
+  "meaning": "For tracing light rays: the upper search index that lists every placed object in the scene with its position and rotation, and points to each object's own triangle index.",
+  "definition": "Upper-level acceleration structure of instances, each a transform referencing a bottom-level acceleration structure.",
+  "phrases": [
+    "what must I rebuild each frame when objects move in ray tracing",
+    "place the same traced tree a thousand times without copying its triangles",
+    "reflections show a moving car in its old position",
+    "my car drives on, but i don't want to redo its triangles, only its place",
+    "nvidia's tutorial with wuson copies running in circles, what gets refreshed each frame",
+    "a list with one line per object: which model, where it stands, how it is turned",
+    "scene level list of objects for rays",
+    "stage plan for light rays: which prop stands where, and the props themselves are described elsewhere"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DirectX Raytracing (DXR) Functional Spec",
+      "url": "https://microsoft.github.io/DirectX-Specs/d3d/Raytracing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Vulkan specification: Acceleration Structures",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/accelstructures.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

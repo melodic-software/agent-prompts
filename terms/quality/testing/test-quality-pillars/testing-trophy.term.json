@@ -1,0 +1,31 @@
+{
+  "term": "Testing trophy",
+  "aka": [],
+  "meaning": "A recommended mix of checks, mostly for web apps: automatic code checking as the foot, some small checks, most on parts working together, few through the whole app.",
+  "definition": "Test portfolio model of static analysis, unit, integration and end-to-end tests, weighted toward integration.",
+  "phrases": [
+    "hundreds of tiny checks pass but the web page is still broken",
+    "which mix of checks gives most confidence for a React app",
+    "the cup-shaped drawing by Kent C. Dodds about checks",
+    "our react tests check tiny details but forms still break, where to put effort",
+    "drawing by the react testing library author with eslint and typescript at the foot",
+    "picture like a winner's cup, fat in the middle, linting at the bottom",
+    "frontend test mix mostly middle layer",
+    "which prize cup tells web developers what to test most"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Testing Trophy and Testing Classifications - Kent C. Dodds",
+      "url": "https://kentcdodds.com/blog/the-testing-trophy-and-testing-classifications",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The key points of Working Effectively with Legacy Code",
+      "url": "https://understandlegacycode.com/blog/key-points-of-working-effectively-with-legacy-code/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

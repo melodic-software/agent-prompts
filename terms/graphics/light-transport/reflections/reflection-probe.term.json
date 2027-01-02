@@ -1,0 +1,31 @@
+{
+  "term": "Reflection probe",
+  "aka": ["reflection capture"],
+  "meaning": "An invisible point placed in a game room takes a picture of everything around it, and shiny things nearby show that picture as if they mirrored the room.",
+  "definition": "Sample point capturing surroundings as a cubemap, used for reflections on nearby surfaces.",
+  "phrases": [
+    "shiny armor mirrors the sky even inside a cave, how do I fix it",
+    "cheap mirror images for a metal ball in my game room",
+    "why do windows in old games mirror a slightly wrong room",
+    "my chrome ball in the kitchen mirrors a blue sky instead of cupboards",
+    "windows in half-life 2 that always show the same blurry room",
+    "i place a shiny sphere icon, press a button, and the metal nearby looks right",
+    "saved surroundings picture for shiny objects",
+    "hang a camera in the middle of the room, snap all sides, stick it on the teapot"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Unity Manual: Reflection Probe",
+      "url": "https://docs.unity3d.com/Manual/class-ReflectionProbe.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Specular IBL - LearnOpenGL",
+      "url": "https://learnopengl.com/PBR/IBL/Specular-IBL",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

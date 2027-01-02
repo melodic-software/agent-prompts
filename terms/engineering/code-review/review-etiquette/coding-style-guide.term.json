@@ -1,0 +1,31 @@
+{
+  "term": "Coding style guide",
+  "aka": ["Coding conventions", "Code style guide"],
+  "meaning": "A team's written agreement on how its code should look: names, spacing, layout and which habits to avoid, so everybody writes alike.",
+  "definition": "Documented coding conventions of a language or team, covering naming, formatting, comments and preferred constructs.",
+  "phrases": [
+    "our team argues about tabs, spaces and names in every review",
+    "written rules so everyone's code looks the same",
+    "joining a project that tells contributors how to format and name things",
+    "every pull request turns into a fight over brackets and naming",
+    "pep 8 for python, or the one airbnb published for javascript",
+    "my teacher took points off because i used snake case in java",
+    "team rules naming indentation formatting",
+    "like a newspaper's house rules for commas, but for programs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "C# style guide — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/c_sharp_style_guide.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Coding conventions",
+      "url": "https://en.wikipedia.org/wiki/Coding_conventions",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

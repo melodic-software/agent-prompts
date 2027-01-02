@@ -1,0 +1,37 @@
+{
+  "term": "Latency",
+  "aka": [],
+  "meaning": "You do something, and a moment passes before anything answers. It is the length of that gap for one single action, not how much gets done in total.",
+  "definition": "Elapsed time between a request and its result for a single operation.",
+  "phrases": [
+    "time between pressing a button and seeing something happen",
+    "my connection is fast but every click still answers late",
+    "voice arrives a moment late on a video call",
+    "my guitar comes out of the headphones a bit after i pluck it",
+    "reporter by satellite on the news keeps nodding for two seconds before answering",
+    "i press jump and my figure jumps a little later",
+    "gap between action and response",
+    "i shout into the canyon and count until the echo comes, but with computers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Consistency levels in Azure Cosmos DB (Microsoft Learn)",
+      "url": "https://learn.microsoft.com/en-us/azure/cosmos-db/consistency-levels",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AMD GPUOpen: Occupancy explained",
+      "url": "https://gpuopen.com/learn/occupancy-explained/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Latency (computing)",
+      "url": "https://en.wikipedia.org/wiki/Latency_(computing)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

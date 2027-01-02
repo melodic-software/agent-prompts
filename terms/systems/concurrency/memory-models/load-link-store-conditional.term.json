@@ -1,0 +1,44 @@
+{
+  "term": "Load-link/store-conditional",
+  "aka": ["LL/SC", "Load-linked/store-conditional", "Load-reserved/store-conditional"],
+  "meaning": "A pair of processor instructions: one reads a value and starts watching it, the other writes a new value only if nobody has touched it since.",
+  "definition": "Instruction pair for atomic read-modify-write: the store succeeds only if the loaded location stayed unmodified.",
+  "phrases": [
+    "write to memory only if nobody changed it since I read it",
+    "how do ARM processors update a shared counter without locking",
+    "two-instruction update that fails if another core wrote in between",
+    "my store in the retry loop fails although the value looks unchanged, some chips do that",
+    "ldrex and strex on arm, what is that pair",
+    "i see lr.w and sc.w in risc-v code with a jump back if it failed",
+    "reserve address write fails if touched",
+    "i put my towel on the chair, the seat counts only if nobody moved the towel"
+  ],
+  "examples": [
+    {
+      "work": "DEC Alpha",
+      "kind": "device",
+      "year": null,
+      "how": "Its processors offer load-locked and store-conditional instructions for atomic updates."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ECMAScript Language Specification: Structured Data",
+      "url": "https://tc39.es/ecma262/multipage/structured-data.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Practical lock-freedom (Technical Report UCAM-CL-TR-579)",
+      "url": "https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-579.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Load-link/store-conditional",
+      "url": "https://en.wikipedia.org/wiki/Load-link/store-conditional",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

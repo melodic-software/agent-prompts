@@ -1,0 +1,44 @@
+{
+  "term": "Work breakdown structure",
+  "aka": ["WBS"],
+  "meaning": "A tree that splits everything a project must deliver into smaller and smaller parts, until each can be estimated and given to one owner.",
+  "definition": "Hierarchical decomposition of total project scope into deliverables and work packages, each appearing once.",
+  "phrases": [
+    "the project is too big, how do I split it up completely",
+    "chart breaking a film into everything that must be made",
+    "make sure no part of the job is forgotten in our plan",
+    "we forgot the permits last time, want every piece of the job in one tree",
+    "the chart from the pmp exam that divides the whole job level by level",
+    "i draw the big thing on top and keep splitting it into smaller boxes below",
+    "project split into parts tree",
+    "like a family tree, grandma is the house, the kids are roof, walls and wiring"
+  ],
+  "examples": [
+    {
+      "work": "MIL-STD-881",
+      "kind": "standard",
+      "year": 1968,
+      "how": "United States military standard for breaking down equipment programs."
+    }
+  ],
+  "sources": [
+    {
+      "title": "System Engineering Handbook: Appendix - NASA",
+      "url": "https://www.nasa.gov/reference/system-engineering-handbook-appendix/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Work breakdown structure",
+      "url": "https://en.wikipedia.org/wiki/Work_breakdown_structure",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Managing Project Scope - Jama Software",
+      "url": "https://www.jamasoftware.com/requirements-management-guide/requirements-gathering-and-management-processes/managing-project-scope-why-it-matters-and-best-practices/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Searchable encryption",
+  "aka": [],
+  "meaning": "You can look up words in files stored scrambled on someone else's computer, and that computer finds matches without being able to read them.",
+  "definition": "Encryption letting a server search ciphertext for the key holder without decrypting it.",
+  "phrases": [
+    "find a word in my locked cloud files without unlocking them all",
+    "let the database look up customers while it only sees scrambled values",
+    "how does a cloud provider answer queries on data it cannot read",
+    "law firm keeps its mails locked in the cloud but still wants to look for a client name",
+    "mongodb can query fields it cannot read, what is behind that",
+    "i type a word and the server finds the file, though it only has gibberish",
+    "keyword lookup locked cloud data",
+    "librarian finds my book by a secret sticker without being able to read any title"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Seny thesis",
+      "url": "https://www.cs.umd.edu/~jkatz/THESES/seny-thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Shared responsibility model",
+      "url": "https://en.wikipedia.org/wiki/Shared_responsibility_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

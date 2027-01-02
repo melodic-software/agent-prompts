@@ -1,0 +1,31 @@
+{
+  "term": "Albedo",
+  "aka": ["Base color"],
+  "meaning": "How light or dark, and what color, a surface is by itself, with all shadows, shine and lamps left out: the share of light it gives back.",
+  "definition": "Fraction of incident light a surface diffusely reflects, per color channel, free of shading and highlights.",
+  "phrases": [
+    "the true color of a surface without any light or shadow",
+    "my white wall glows too bright and my coal looks gray",
+    "how dark should fresh snow or asphalt be in a 3D scene",
+    "i need the plain brightness of concrete, not how it looks in the sun",
+    "the moon looks white but its rock is really as dark as old asphalt",
+    "black car gets hotter than the white one, how much sun does each throw back",
+    "percent of sunlight not absorbed",
+    "geography class: ice sends sunshine back to space, dark ocean swallows it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Physically Based Rendering in Filament",
+      "url": "https://google.github.io/filament/Filament.md.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Albedo",
+      "url": "https://en.wikipedia.org/wiki/Albedo",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

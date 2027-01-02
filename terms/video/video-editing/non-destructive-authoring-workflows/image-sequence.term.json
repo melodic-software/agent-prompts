@@ -1,0 +1,31 @@
+{
+  "term": "Image sequence",
+  "aka": ["frame sequence", "still sequence"],
+  "meaning": "Instead of one video file, a folder holds thousands of numbered pictures, one for each moment, that play as a movie when shown in order.",
+  "definition": "Video stored as consecutively numbered still-image files, one per frame.",
+  "phrases": [
+    "folder full of numbered pictures instead of one video file",
+    "computer crashed while making my animation and everything was lost",
+    "turn thousands of numbered pictures into a playable video",
+    "rendering broke off at picture 812 and i don't want to start over",
+    "blender saves 0001.png, 0002.png and so on, how do i watch that",
+    "i photographed my clay figure 600 times and now want to see it walk",
+    "numbered stills folder as video",
+    "like flipbook pages lying loose in a box with numbers on them"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Rendering Animations (Blender Manual)",
+      "url": "https://docs.blender.org/manual/en/latest/render/output/animation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cinematic Rendering Image Quality Settings - Epic Games",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/cinematic-rendering-image-quality-settings-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

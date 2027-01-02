@@ -1,0 +1,37 @@
+{
+  "term": "Non-diegetic UI",
+  "aka": ["Non-diegetic HUD", "Non-diegetic interface"],
+  "meaning": "Bars, scores and icons lie on top of the picture only for you; the characters in the story cannot see them and do not know them.",
+  "definition": "Interface outside both the fiction and the 3D game space, seen only by the player.",
+  "phrases": [
+    "score and health shown on screen that the hero cannot see",
+    "what do you call displays that are only for the player",
+    "difference between ammo in the corner and ammo shown on the gun",
+    "writing an essay, need the word for info that only the person playing sees",
+    "all those buttons and bars in world of warcraft that no orc knows about",
+    "mario has no idea that his coins are being counted up there",
+    "game info outside story world",
+    "like the translated text above the opera stage, the singers act as if it isn't there"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Video Game UI Basics: How Menus, HUDs, and Feedback Help Players",
+      "url": "https://unity.com/blog/video-game-ui-ux-basics",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "bydlinski 2015 gapaot Thesis",
+      "url": "https://www.cg.tuwien.ac.at/research/publications/2015/bydlinski-2015-gapaot/bydlinski-2015-gapaot-Thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game UI Discoveries: What Players Want",
+      "url": "https://www.gamedeveloper.com/design/game-ui-discoveries-what-players-want",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

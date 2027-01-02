@@ -1,0 +1,31 @@
+{
+  "term": "Art-directed images",
+  "aka": ["Art direction"],
+  "meaning": "On a phone the site shows a tight crop of the person's face, while on a wide screen the same spot shows the whole scene.",
+  "definition": "Responsive images technique serving differently cropped or composed images per layout, so the subject stays clear.",
+  "phrases": [
+    "People in my banner photo become tiny specks on phones",
+    "Use a different crop of the photo on small screens",
+    "News site shows a square photo on mobile, a wide one on desktop",
+    "on mobile nobody recognizes the product in our wide header photo",
+    "apple's website shows another cut of the picture on my phone than my laptop",
+    "when i make the window narrow, the picture suddenly shows only the face",
+    "other photo cut per screen width",
+    "for the wallet i cut the group photo down to one face, for phones too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "- From: Oliver Joseph Ash <oliverjash@gmail.com>",
+      "url": "https://lists.w3.org/Archives/Public/www-style/2016Jun/0072.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Responsive images - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Responsive_images",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

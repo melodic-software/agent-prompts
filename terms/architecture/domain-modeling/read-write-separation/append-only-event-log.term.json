@@ -1,0 +1,38 @@
+{
+  "term": "Append-only event log",
+  "aka": ["Event log"],
+  "meaning": "A record of everything that happened, where new facts are only ever added at the end and old ones are never changed or removed.",
+  "definition": "Ordered record of events to which entries are only added, never changed or removed.",
+  "phrases": [
+    "We overwrite the old value and can never see what it was before",
+    "I want to store every change and never edit or delete one",
+    "How does Apache Kafka keep its messages in order?",
+    "the inspector wants proof that nobody altered earlier entries",
+    "bitcoin's list of payments, where you can only add behind the last block",
+    "i can write a new line at the bottom, but rubbing out is impossible",
+    "only add at end, never change",
+    "ship's logbook in ink, and no page may be torn out"
+  ],
+  "examples": [
+    {
+      "work": "Apache Kafka",
+      "kind": "software",
+      "year": null,
+      "how": "Stores each topic partition as a log that grows at the end."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Event Sourcing",
+      "url": "https://martinfowler.com/eaaDev/EventSourcing.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Redundant against what? - Marc's Blog",
+      "url": "https://brooker.co.za/blog/2021/04/14/redundancy.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

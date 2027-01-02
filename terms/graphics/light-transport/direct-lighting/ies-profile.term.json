@@ -1,0 +1,31 @@
+{
+  "term": "IES profile",
+  "aka": ["IES light profile", "Photometric profile"],
+  "meaning": "A small measurement file from a lamp maker that makes a digital lamp throw the real product's pattern of bright and dim areas onto a wall.",
+  "definition": "Standard data file of a real luminaire's measured light distribution by direction.",
+  "phrases": [
+    "my 3D lamp makes a plain round glow, real ones make shapes",
+    "get the real beam shape of a store-bought lamp into 3D",
+    "scalloped light patterns on walls in architecture pictures",
+    "every spot i place makes the same boring circle on the wall, i want the fan shape",
+    "the little lamp files from the philips site that people load into 3ds max",
+    "i loaded a text file into my lamp and suddenly there are bright arcs on the wall",
+    "lamp beam shape file download",
+    "as an electrician i know the maker's egg-shaped curve, how do i get it into a 3d program"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "IES Profiles, Unity HDRP",
+      "url": "https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@14.0/manual/IES-Profile.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using IES Light Profiles, Unreal Engine",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/using-ies-light-profiles-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

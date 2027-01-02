@@ -1,0 +1,37 @@
+{
+  "term": "Bent normal",
+  "aka": [],
+  "meaning": "For each surface point, a stored arrow that tilts away from blocking neighbors toward the open side, so that soft surrounding light comes from where it can really reach.",
+  "definition": "Average unoccluded direction at a surface point, used to sample indirect lighting more accurately.",
+  "phrases": [
+    "store the direction in which a surface point is least blocked",
+    "light from the sky shows up inside folds facing a wall",
+    "texture of average open directions, not the direction the surface faces",
+    "my statue's armpit catches sky glow although the arm is in the way",
+    "extra arrow texture slot in unreal for sky light, beside the usual bump one",
+    "on the purple picture the arrows lean out of the crease",
+    "arrow leaning toward open sky",
+    "my corner plant leans to the window, points on a 3d model can too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Godot Docs: Standard Material 3D",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/standard_material_3d.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Irradiance Volumes, Blender Manual",
+      "url": "https://docs.blender.org/manual/en/2.93/render/eevee/light_probes/irradiance_volumes.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ambient occlusion",
+      "url": "https://en.wikipedia.org/wiki/Ambient_occlusion",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

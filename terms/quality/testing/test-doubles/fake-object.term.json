@@ -1,0 +1,31 @@
+{
+  "term": "Fake object",
+  "aka": ["fake"],
+  "meaning": "For checks you replace the real database with a small simplified one in memory that truly stores and returns things, but would never do for customers.",
+  "definition": "Test double with a working but simplified implementation, such as an in-memory database.",
+  "phrases": [
+    "simple in-memory database to use in checks instead of the real one",
+    "stand-in that really works but is too simple for real customers",
+    "checks are slow because each one talks to the real payment service",
+    "run tests without installing postgres, something light that still remembers what i save",
+    "android room can build a database that lives only in memory for tests",
+    "i wrote a little class with a dictionary that acts as user store in tests",
+    "lightweight working replacement for tests",
+    "toy cash register that really adds up, what do programmers call such a play version"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Mocking in Unit Tests - Engineering Fundamentals Playbook",
+      "url": "https://microsoft.github.io/code-with-engineering-playbook/automated-testing/unit-testing/mocking/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Test Double - Martin Fowler",
+      "url": "https://martinfowler.com/bliki/TestDouble.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Off-mesh link",
+  "aka": ["Navmesh link", "Nav link"],
+  "meaning": "Designers mark two spots, such as a ledge and the ground below, so characters know they may jump, climb or drop between them.",
+  "definition": "Navmesh connection between unjoined places, traversed by a special move such as jumping.",
+  "phrases": [
+    "enemies never jump down from the roof to chase me",
+    "let characters cross a gap or climb a ladder on their route",
+    "guards stop at a low fence instead of vaulting it",
+    "my characters don't get that they can step into this teleporter and come out there",
+    "left 4 dead horde climbs fences and leaps off roofs, how do they know where",
+    "i place two dots with a line between, the guard hops across",
+    "connect two walkable areas with jump",
+    "stunt team marks with tape, climb up here, drop down there, my actors should too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Photon Quantum 3 | Navigation SDK Introduction",
+      "url": "https://doc.photonengine.com/quantum/v3/addons/navigation-sdk/introduction",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Knowledge is Power, an Overview of AI Knowledge Representation in Games",
+      "url": "https://www.gameaipro.com/GameAIProOnlineEdition2021/GameAIProOnlineEdition2021_Chapter04_Knowledge_is_Power_an_Overview_of_AI_Knowledge_Representation_in_Games.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

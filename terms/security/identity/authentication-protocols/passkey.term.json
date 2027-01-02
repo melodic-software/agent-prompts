@@ -1,0 +1,31 @@
+{
+  "term": "Passkey",
+  "aka": [],
+  "meaning": "You log in to a website with the fingerprint, face or PIN that unlocks your phone; there is no password, and a fake site gets nothing usable.",
+  "definition": "FIDO discoverable credential, a key pair unlocked by biometric or PIN, replacing passwords.",
+  "phrases": [
+    "Website offers to save a fingerprint login instead of a password",
+    "Log in with Face ID and no password on all my devices",
+    "Shop asked whether I want to sign in by unlocking my phone",
+    "sick of passwords and fake login pages, want my phone's face unlock to handle it",
+    "playstation let me drop my password, now i just unlock my phone",
+    "a box saved something in icloud keychain and now my face opens the site",
+    "phone unlock replaces website password",
+    "the website gave my phone its own little key and my thumb turns it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Passkeys",
+      "url": "https://fidoalliance.org/passkeys/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Passkey (credential)",
+      "url": "https://en.wikipedia.org/wiki/Passkey_(credential)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

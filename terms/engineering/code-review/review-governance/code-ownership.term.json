@@ -1,0 +1,31 @@
+{
+  "term": "Code ownership",
+  "aka": [],
+  "meaning": "An agreement on which person or team is responsible for which part of a program, and who may alter it or must agree when others do.",
+  "definition": "Assignment of responsibility for source code, including who may modify each module and who approves.",
+  "phrases": [
+    "nobody knows which team is responsible for this old part of the program",
+    "may I just edit another team's module or must I ask them",
+    "bugs in the shared library stay open because no one feels responsible",
+    "the login broke at night and we didn't know whom to call about it",
+    "like the office fridge nobody cleans because it belongs to everybody, but for code",
+    "i fixed a typo in their folder and they said this is ours, ask first",
+    "team in charge of each module",
+    "farmer asks whose field is it and who may plough there, but with programs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Code ownership",
+      "url": "https://en.wikipedia.org/wiki/Code_ownership",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Code Ownership",
+      "url": "https://martinfowler.com/bliki/CodeOwnership.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

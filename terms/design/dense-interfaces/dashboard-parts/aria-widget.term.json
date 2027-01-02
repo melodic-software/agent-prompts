@@ -1,0 +1,31 @@
+{
+  "term": "ARIA widget",
+  "aka": [],
+  "meaning": "Any control people operate on a web page, such as a slider or menu, marked in code so that reading-aloud software recognizes it.",
+  "definition": "Interactive component whose ARIA role, states and properties expose it to assistive technology.",
+  "phrases": [
+    "general word for sliders, tabs and menus that screen readers understand",
+    "I want my homemade slider to work with a screen reader",
+    "custom calendar picker that blind people can operate on a booking site",
+    "my star rating works with the mouse, but blind people cannot operate it",
+    "volume slider in the youtube player, what are such things called for blind users",
+    "a thing on the page i can drag, tick or open, not just read",
+    "operable page controls blind users code",
+    "one word for all the knobs and levers of a web page, for blind folks"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Accessible Rich Internet Applications (WAI-ARIA) 1.2",
+      "url": "https://www.w3.org/TR/wai-aria-1.2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WAI-ARIA Roles",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Roles",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

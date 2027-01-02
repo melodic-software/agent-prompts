@@ -1,0 +1,56 @@
+{
+  "term": "Time-series metric",
+  "aka": ["metric"],
+  "meaning": "A number about a running system that is measured again and again, such as memory use every fifteen seconds, and drawn as a line on a graph.",
+  "definition": "Measurement captured at runtime and stored as timestamped values, usually with labels.",
+  "phrases": [
+    "graph of memory use over the last week",
+    "record a number from my program every few seconds",
+    "what are those moving lines on a server dashboard",
+    "want to know whether our disk space is shrinking week by week",
+    "task manager draws the cpu line for sixty seconds, i want that for months",
+    "a table with just a clock time and a value on each row, thousands of rows",
+    "number with timestamps graphed over time",
+    "mother writes baby's weight on a chart every sunday, the same for computers"
+  ],
+  "examples": [
+    {
+      "work": "Grafana",
+      "kind": "software",
+      "year": null,
+      "how": "Draws such measurements as graphs on dashboards."
+    },
+    {
+      "work": "Prometheus",
+      "kind": "software",
+      "year": null,
+      "how": "Stores every metric as time series with labels."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Metrics | OpenTelemetry",
+      "url": "https://opentelemetry.io/docs/concepts/signals/metrics/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Architecture strategies for monitoring workload performance - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/performance-efficiency/monitoring",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Google SRE - Monitoring Systems with Advanced Analytics",
+      "url": "https://sre.google/workbook/monitoring/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "tag-observability/whitepaper.md at main · cncf/tag-observability · GitHub",
+      "url": "https://github.com/cncf/tag-observability/blob/main/whitepaper.md",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

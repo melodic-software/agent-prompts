@@ -1,0 +1,38 @@
+{
+  "term": "Monad",
+  "aka": [],
+  "meaning": "Steps that may fail, wait or carry extra baggage are strung together by one standard connector, which unwraps each result and feeds it to the next step.",
+  "definition": "Type constructor with unit and bind operations for sequencing computations that carry effects.",
+  "phrases": [
+    "chain steps that may each return nothing without checking every time",
+    "avoid nested callbacks or null checks when one step feeds the next",
+    "Haskell \"do\" blocks with arrows, what is behind them",
+    "find the user, then his order, then its address, each can be missing, my code is all ifs",
+    "javascript's then keeps unwrapping promises so i can string steps, is there a general idea",
+    "there is a strange >>= sign between two haskell functions",
+    "unwrap, feed next step, wrap again",
+    "that burrito thing haskell people always joke about"
+  ],
+  "examples": [
+    {
+      "work": "Haskell",
+      "kind": "software",
+      "year": null,
+      "how": "Input and output, failure and state are chained through one type class."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Build Systems à la Carte",
+      "url": "https://www.microsoft.com/en-us/research/uploads/prod/2018/03/build-systems.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Monad (functional programming)",
+      "url": "https://en.wikipedia.org/wiki/Monad_(functional_programming)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

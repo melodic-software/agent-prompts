@@ -1,0 +1,45 @@
+{
+  "term": "Mahjong solitaire",
+  "aka": ["Shanghai solitaire"],
+  "meaning": "You clear a layered pile of Chinese tiles by taking away two alike at a time, but only tiles with nothing on top and one side open.",
+  "definition": "Single-player tile game of removing matching pairs of free tiles from a stacked Mahjong layout.",
+  "phrases": [
+    "game with stacked Chinese tiles where you remove equal pairs",
+    "why can't I take this tile although it has a twin",
+    "old Windows tile game with a pile shaped like a turtle",
+    "something quiet for my grandmother, finding pairs without a clock",
+    "mahjong titans on my vista laptop, hunting for the second bamboo",
+    "i click two flowers, they vanish, and under them there is a dragon",
+    "matching pairs, stacked tiles, chinese symbols",
+    "memory with dominoes that lie on top of each other, with letters i can't read"
+  ],
+  "examples": [
+    {
+      "work": "Shanghai",
+      "kind": "game",
+      "year": 1986,
+      "how": "An early computer version that made the pair-removing game popular."
+    },
+    {
+      "work": "Microsoft Mahjong",
+      "kind": "software",
+      "year": null,
+      "how": "You match free pairs in various stacked layouts."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Playing Games with Algorithms: Algorithmic Combinatorial Game Theory",
+      "url": "https://arxiv.org/pdf/cs/0106019",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mahjong solitaire",
+      "url": "https://en.wikipedia.org/wiki/Mahjong_solitaire",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

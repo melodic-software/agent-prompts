@@ -1,0 +1,38 @@
+{
+  "term": "RTP Control Protocol",
+  "aka": ["RTCP"],
+  "meaning": "The companion channel of an internet call, in which both sides regularly report how many packets were lost and how unevenly they arrive, while the sound and picture travel separately.",
+  "definition": "Companion protocol to RTP carrying reception statistics, timing and feedback rather than media.",
+  "phrases": [
+    "Sender should learn how much of the call gets lost",
+    "Match the clocks of separate voice and picture packets",
+    "Small extra report packets beside the media in my call capture",
+    "my call app should lower its quality when the other end has trouble, how does it hear",
+    "wireshark lists sender report and receiver report next to the phone call sound",
+    "every few seconds both phones swap a note on how well they hear each other",
+    "call quality reports beside media packets",
+    "the waiter who comes by now and then to ask if everything is all right"
+  ],
+  "examples": [
+    {
+      "work": "RFC 3550",
+      "kind": "standard",
+      "year": 2003,
+      "how": "Defines it together with the protocol for the media."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 3550: RTP, A Transport Protocol for Real-Time Applications",
+      "url": "https://www.rfc-editor.org/rfc/rfc3550",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RTP Control Protocol",
+      "url": "https://en.wikipedia.org/wiki/RTP_Control_Protocol",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

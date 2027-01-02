@@ -1,0 +1,37 @@
+{
+  "term": "IARC",
+  "aka": ["International Age Rating Coalition"],
+  "meaning": "A shared system where a developer answers one set of questions and receives age labels for many countries at once.",
+  "definition": "Coalition of ratings boards that issues regional age ratings for digital games and apps from one questionnaire.",
+  "phrases": [
+    "Is there one form that gives age ratings for many countries?",
+    "I want free age labels for my app in every region",
+    "The app store asked me questions and gave several age ratings",
+    "group of rating boards that work together for digital stores",
+    "how do indie developers get ratings without paying each country",
+    "one survey, different age stickers per country",
+    "worldwide age rating for downloadable games, what is it",
+    "beginner: the google store age quiz organization"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Content rating requirements for apps, games, and the ads served on both - Play Console Help",
+      "url": "https://support.google.com/googleplay/android-developer/answer/9859655",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ESRB Ratings Guide",
+      "url": "https://www.esrb.org/ratings-guide/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "International Age Rating Coalition",
+      "url": "https://en.wikipedia.org/wiki/International_Age_Rating_Coalition",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

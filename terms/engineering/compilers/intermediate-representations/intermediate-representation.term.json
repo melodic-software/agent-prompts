@@ -1,0 +1,38 @@
+{
+  "term": "Intermediate representation",
+  "aka": ["IR"],
+  "meaning": "Between the code people write and the commands a processor runs, the translating tool keeps its own in-between form of the program, which it can study and improve.",
+  "definition": "Compiler's internal form of a program, between source and target code, used for analysis and transformation.",
+  "phrases": [
+    "the compiler printed code that is neither my language nor machine code",
+    "one middle format so many languages can target many processors",
+    "saw a strange in-between listing in an online compiler viewer",
+    "i want one optimizer for my three languages, what do they all get turned into first",
+    "clang -emit-llvm gives me a .ll file full of % signs",
+    "it looks like assembly, but with endless variables and no real chip",
+    "compiler's internal middle language",
+    "from finnish to greek by way of english, is that how programming languages do it"
+  ],
+  "examples": [
+    {
+      "work": "LLVM",
+      "kind": "software",
+      "year": null,
+      "how": "Many languages are translated into its shared form, LLVM IR."
+    }
+  ],
+  "sources": [
+    {
+      "title": "LLVM Language Reference Manual",
+      "url": "https://llvm.org/docs/LangRef.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Intermediate representation",
+      "url": "https://en.wikipedia.org/wiki/Intermediate_representation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

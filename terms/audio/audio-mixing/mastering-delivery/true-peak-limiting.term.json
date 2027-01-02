@@ -1,0 +1,31 @@
+{
+  "term": "True-peak limiting",
+  "aka": ["true-peak limiter", "TP limiting", "inter-sample peak limiting"],
+  "meaning": "Holding the loudest spikes below a ceiling, including hidden ones between the digital samples that would only crackle on playback or after conversion.",
+  "definition": "Peak limiting that holds true peaks, including inter-sample peaks, below a set ceiling.",
+  "phrases": [
+    "my meter shows no clipping, but the uploaded song crackles",
+    "I want a loud master that does not distort after MP3 conversion",
+    "delivery rules demand a maximum of minus one dBTP",
+    "streaming service says my track is too hot though my levels look fine",
+    "the button in fabfilter pro-l 2 that catches overs you can't see on a normal meter",
+    "my finished song sits right at zero and gets crunchy on cheap earbuds",
+    "stop hidden overs when exporting master",
+    "tv station sent our advert back because the sound pokes over the allowed top"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "EBU R 128 s4: Loudness in cinematic content",
+      "url": "https://tech.ebu.ch/docs/r/r128s4.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Why True Peak Matters in Digital Audio & Mastering",
+      "url": "https://www.masteringbox.com/learn/true-peak",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

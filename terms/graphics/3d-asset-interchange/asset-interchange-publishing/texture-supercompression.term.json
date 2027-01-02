@@ -1,0 +1,31 @@
+{
+  "term": "Texture supercompression",
+  "aka": [],
+  "meaning": "Squeezing surface pictures a second time for download, on top of the packing that the graphics chip reads directly, so games and web pages load faster.",
+  "definition": "Additional, usually lossless, compression over GPU texture data, removed before upload to the GPU.",
+  "phrases": [
+    "surface images take too long to download for my 3D web page",
+    "shrink already packed surface pictures further for delivery",
+    "game download is huge because of all its surface images",
+    "gpu packed images are still big to send over the internet, can i zip them further",
+    "oodle helped make playstation 5 games smaller to install, something about images",
+    "file is opened up once on arrival but stays packed in video memory",
+    "extra squeeze for packed textures",
+    "vacuum bag around clothes that are already folded, for the trip only, but with game images"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "KTX File Format Specification 2.0",
+      "url": "https://registry.khronos.org/KTX/specs/2.0/ktxspec.v2.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Texture supercompression",
+      "url": "https://en.wikipedia.org/wiki/Texture_supercompression",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

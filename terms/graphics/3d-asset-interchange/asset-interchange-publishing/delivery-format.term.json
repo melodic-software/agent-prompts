@@ -1,0 +1,31 @@
+{
+  "term": "Delivery format",
+  "aka": ["transmission format"],
+  "meaning": "The file type for the finished product: everything needed only for later editing is left out, so that it is small and opens quickly for the audience.",
+  "definition": "File format for final runtime loading and display, rather than authoring.",
+  "phrases": [
+    "which file type should the finished model have for the website",
+    "my editable file is far too big to send to visitors",
+    "3D product view loads slowly on phones, what should I export",
+    "visitors only look at the chair and never edit it, how do i hand it over",
+    "like exporting an mp4 from premiere instead of sending the project, but for 3d",
+    "my work file is 900 mb, the page needs something under five",
+    "final 3d export for viewers only",
+    "the plated dish for the guest, not the kitchen and ingredients, for 3d files"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "glTF 2.0 Specification",
+      "url": "https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is glTF? The Open Format for Delivering 3D",
+      "url": "https://unity.com/glossary/gltf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

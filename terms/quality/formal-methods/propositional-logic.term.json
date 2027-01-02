@@ -1,0 +1,31 @@
+{
+  "term": "Propositional logic",
+  "aka": ["propositional calculus"],
+  "meaning": "Working out whether a whole statement is true from its yes-or-no parts, joined by \"and\", \"or\", \"not\" and \"if\".",
+  "definition": "Formal logic of propositions, each true or false, combined by logical connectives.",
+  "phrases": [
+    "table that lists true and false for every combination",
+    "rules for combining and, or, not and if-then",
+    "if it rains the street is wet, the street is dry, so what follows",
+    "i need to know if this argument with ifs and nots holds up",
+    "knights and knaves island puzzles where people lie or tell truth",
+    "letters p and q with little arrows and upside-down v signs",
+    "true false statements and or not",
+    "maths where sentences are only yes or no, like light switches"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Boolean logic (IEKO)",
+      "url": "https://www.isko.org/cyclo/boolean.htm",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "term": "Confirmation testing",
+  "aka": ["Re-testing", "Retesting", "confirmation test", "fix verification"],
+  "meaning": "After a fault was repaired, somebody repeats exactly the steps that used to fail, to see whether that fault is really gone.",
+  "definition": "Testing after a fix that reruns the failed test to confirm the defect is gone.",
+  "phrases": [
+    "developer says it's repaired, how do I make sure",
+    "run the steps from the fault report again on the new version",
+    "ticket came back to me marked 'ready to verify'",
+    "programmer closed my ticket, i don't believe him until i've seen it",
+    "windows update supposedly cured my printer, so i print the same page again",
+    "i click the same three things again and this time no error",
+    "recheck repaired fault, same steps",
+    "driving round the block after the garage fixed that one noise"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "SWE-066 - Perform Testing - SW Engineering Handbook Ver D - Global Site",
+      "url": "https://swehb.nasa.gov/spaces/SWEHBVD/pages/102695449/SWE-066+-+Perform+Testing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

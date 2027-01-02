@@ -1,0 +1,44 @@
+{
+  "term": "Atomic rename",
+  "aka": ["Atomic file rename"],
+  "meaning": "Write the new version under a temporary name, then swap it into place in one step, so readers see either the complete old file or the complete new one.",
+  "definition": "Replacement of a file name in one indivisible step within one file system, with no missing-file window.",
+  "phrases": [
+    "another program read my file while it was only half written",
+    "replace a settings file without anybody ever seeing a broken version",
+    "import folder picks up files before the copy has finished",
+    "power went out during saving and my config was empty afterwards",
+    "git writes index.lock first, then it suddenly becomes the real index",
+    "i write to settings.tmp and then use mv over the old one",
+    "swap file all or nothing",
+    "like changing the shop window behind a curtain, passers-by never see it half done"
+  ],
+  "examples": [
+    {
+      "work": "POSIX",
+      "kind": "standard",
+      "year": 1988,
+      "how": "Requires that renaming over an existing file leaves no gap for others"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Apache Iceberg: Table Spec",
+      "url": "https://iceberg.apache.org/spec/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Atomic rename",
+      "url": "https://en.wikipedia.org/wiki/Atomic_rename",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A way to do atomic writes",
+      "url": "https://lwn.net/Articles/789600/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "term": "Private key",
+  "aka": [],
+  "meaning": "The secret key you never share, used to prove it is you or to open messages sent to you.",
+  "definition": "Secret key of a key pair, used to decrypt or to create digital signatures.",
+  "phrases": [
+    "which key file must never go on GitHub",
+    "the secret half used for signing",
+    "someone got my SSH secret, what is it called",
+    "key that opens messages meant only for me",
+    "id_ed25519 without .pub, what is it",
+    "lose this and the crypto wallet is gone",
+    "thing my server keeps hidden for HTTPS",
+    "signing secret leaked in a public repository"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Architecture strategies for encryption - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/security/encryption",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cosign signing overview - Sigstore documentation",
+      "url": "https://docs.sigstore.dev/cosign/signing/overview/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RFC 9499: DNS Terminology",
+      "url": "https://www.rfc-editor.org/rfc/rfc9499",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Public-key cryptography",
+      "url": "https://en.wikipedia.org/wiki/Public-key_cryptography",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Attack Trees, Bruce Schneier",
+      "url": "https://www.schneier.com/academic/archives/1999/12/attack_trees.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

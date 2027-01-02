@@ -1,0 +1,31 @@
+{
+  "term": "Hydration mismatch",
+  "aka": ["hydration error"],
+  "meaning": "The page made on the server and the browser's first own version differ, such as another time or random number, causing a warning or a visible jump.",
+  "definition": "Discrepancy between server-rendered HTML and the client render, detected during hydration.",
+  "phrases": [
+    "warning says server HTML does not match what the browser rendered",
+    "date flickers to another time zone right after the page loads",
+    "Next.js complains about different text on server and client",
+    "greeting says good morning from the server and good evening a blink later",
+    "grammarly adds stuff to my page and next.js goes red about it",
+    "red box in my next.js app, plus and minus lines compare two versions of the page",
+    "server and browser html differ error",
+    "program booklet and actor on stage give different names, same with my page at the start"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Server-Side Rendering (SSR), Vue.js",
+      "url": "https://vuejs.org/guide/scaling-up/ssr.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Next.js: Text content does not match server-rendered HTML",
+      "url": "https://nextjs.org/docs/messages/react-hydration-error",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

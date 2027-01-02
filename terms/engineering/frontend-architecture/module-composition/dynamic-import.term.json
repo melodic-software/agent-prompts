@@ -1,0 +1,38 @@
+{
+  "term": "Dynamic import",
+  "aka": ["import()"],
+  "meaning": "Program code that fetches another piece of code only at the moment it is needed, while the page is already running, instead of loading everything at the start.",
+  "definition": "JavaScript import() expression that loads a module on demand and returns a promise.",
+  "phrases": [
+    "first visit downloads code for features nobody has opened yet",
+    "load a code file only when a condition is true",
+    "the chart library should arrive only when someone opens the report",
+    "admin tools weigh 2 mb and normal visitors never use them, fetch them later",
+    "react's lazy wants a function that loads the file with brackets around its name",
+    "i click open editor, short wait, and a new js file shows up",
+    "load javascript on click",
+    "don't carry the snow shovel all summer, get it when it snows, for code"
+  ],
+  "examples": [
+    {
+      "work": "webpack",
+      "kind": "software",
+      "year": null,
+      "how": "Turns each such request into a separately loaded file."
+    }
+  ],
+  "sources": [
+    {
+      "title": "V8: Dynamic import()",
+      "url": "https://v8.dev/features/dynamic-import",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MDN: import()",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/import",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

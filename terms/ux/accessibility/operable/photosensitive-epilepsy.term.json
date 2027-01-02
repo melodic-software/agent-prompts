@@ -1,0 +1,54 @@
+{
+  "term": "Photosensitive epilepsy",
+  "aka": ["PSE"],
+  "meaning": "A medical condition in which flickering lights, rapid flashes or bold striped patterns on a screen or in a room can set off a seizure.",
+  "definition": "Epilepsy in which visual stimuli, such as flashes or high-contrast patterns, trigger seizures.",
+  "phrases": [
+    "Why do some games warn that flashing lights can cause seizures?",
+    "Make sure my video does not give anyone a seizure",
+    "The Pokémon episode that sent Japanese children to hospital",
+    "my son had a fit in front of the telly and the doctor asked about strobes",
+    "cyberpunk 2077 gave a journalist a fit with its blinking headset scene",
+    "flicker and stripes make me black out and i wake up on the floor",
+    "illness fits caused by strobe",
+    "i'm a dj, a guest collapsed when the strobe came on, what might she have",
+    "photosensitivity",
+    "PSE",
+    "photosensitive epilepsy"
+  ],
+  "examples": [
+    {
+      "work": "Cyberpunk 2077",
+      "kind": "game",
+      "year": 2020,
+      "how": "A reviewer reported a seizure from flashing lights, and the studio responded."
+    },
+    {
+      "work": "Incredibles 2",
+      "kind": "film",
+      "year": 2018,
+      "how": "Cinemas posted warnings about its strobing light scenes."
+    },
+    {
+      "work": "Pokémon",
+      "kind": "series",
+      "year": 1997,
+      "how": "A flashing scene in one episode sent many Japanese viewers to hospital."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Understanding Success Criterion 2.3.1: Three Flashes or Below Threshold",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Photosensitive epilepsy",
+      "url": "https://en.wikipedia.org/wiki/Photosensitive_epilepsy",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Z-fighting",
+  "aka": ["depth fighting"],
+  "meaning": "Two surfaces at almost the same place flicker through each other in stripes or jagged patches as the camera moves, as if they could not agree which is in front.",
+  "definition": "Flickering between nearly coplanar surfaces whose depths the depth buffer cannot reliably separate.",
+  "phrases": [
+    "two overlapping walls flicker in jagged stripes when I move",
+    "poster flat on a wall flashes in and out of view",
+    "distant mountains in Skyrim flicker where snow and rock meet",
+    "decal on the road fights with the asphalt, moving it up a hair helps a bit",
+    "fallout 4 settlement floors i overlapped twinkle in zigzag patches",
+    "two carpets on the same height, and zebra stripes run across when i turn",
+    "overlapping surfaces flicker same depth",
+    "two kids both shout me first and the computer shows them in turns"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Z-fighting",
+      "url": "https://en.wikipedia.org/wiki/Z-fighting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Depth testing",
+      "url": "https://learnopengl.com/Advanced-OpenGL/Depth-testing",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

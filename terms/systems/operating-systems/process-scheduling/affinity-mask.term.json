@@ -1,0 +1,31 @@
+{
+  "term": "Affinity mask",
+  "aka": ["CPU affinity mask"],
+  "meaning": "A row of on and off bits, one for each processor core, that says on which cores a program is allowed to run.",
+  "definition": "CPU affinity bitmask with one bit per logical processor, marking where a thread may run.",
+  "phrases": [
+    "what does the hex number mean that picks cores for a program",
+    "describe in one number which cores a program may use",
+    "the start command on Windows wants a number for allowed cores",
+    "i want cores 0, 2 and 3 only, which number do i have to type",
+    "taskset 0x5 on linux, where does the five come from",
+    "ones and zeros in a row, one per core, i set the third to zero",
+    "core selection as hexadecimal bit number",
+    "row of light switches, one per cook, saying who may work on this dish, for processors"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "sched_setaffinity(2)",
+      "url": "https://man7.org/linux/man-pages/man2/sched_setaffinity.2.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Affinity mask",
+      "url": "https://en.wikipedia.org/wiki/Affinity_mask",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

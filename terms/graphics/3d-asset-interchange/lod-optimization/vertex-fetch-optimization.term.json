@@ -1,0 +1,31 @@
+{
+  "term": "Vertex fetch optimization",
+  "aka": [],
+  "meaning": "Storing a 3D model's corner points in the same order in which they will be needed, so the graphics chip reads memory straight through instead of jumping around.",
+  "definition": "Vertex buffer reordering to match first use by indices, improving memory locality.",
+  "phrases": [
+    "graphics chip jumps around in memory while reading model points",
+    "store my model's corner points in the order they get used",
+    "model file has its points in a messy, slow order",
+    "points of my model are scattered across the buffer and loading them is slow",
+    "last step in meshoptimizer, after the faces are sorted it moves the points too",
+    "face one uses point 9000, then 12, then 45000, looks chaotic",
+    "point data in first use order",
+    "librarian puts books on the shelf as i will read them, so nobody runs back and forth"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "meshoptimizer",
+      "url": "https://meshoptimizer.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "github.com",
+      "url": "https://GitHub.Com/zeux/meshoptimizer",
+      "kind": "community",
+      "checked": "2027-01-02"
+    }
+  ]
+}

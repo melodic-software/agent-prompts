@@ -1,0 +1,37 @@
+{
+  "term": "Linear probe",
+  "aka": ["Linear probing", "Linear classifier probe"],
+  "meaning": "A very simple classifier trained on a neural network's inner activity to test whether some information, such as true or false, can be read there.",
+  "definition": "Probing classifier, linear, trained on a frozen network's activations to test whether a property is linearly decodable.",
+  "phrases": [
+    "test whether an AI internally knows that its statement is false",
+    "read a property straight from a neural network's hidden layers",
+    "simple straight-line classifier on top of a frozen network's layers",
+    "cheap check whether layer twelve already knows if a sentence is positive",
+    "othello playing network where someone read the board off its layers with plain math",
+    "save the numbers from the middle layer and draw a line between two groups",
+    "tiny reader for hidden layer contents",
+    "a dipstick for the neural network to see if the oil reaches that depth"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Understanding intermediate layers using linear classifier probes",
+      "url": "https://arxiv.org/abs/1610.01644",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet",
+      "url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Extrinsic Hallucinations in LLMs",
+      "url": "https://lilianweng.github.io/posts/2024-07-07-hallucination/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Ambassador pattern",
+  "aka": ["ambassador container"],
+  "meaning": "A small helper program runs right beside an app and makes all its calls to the outside for it, handling retries, encryption and finding the right address.",
+  "definition": "Cloud design pattern: sidecar proxy that handles an application's outbound connections to remote services.",
+  "phrases": [
+    "add retries and encryption to an old app without changing its code",
+    "app should only talk to localhost while something else finds the server",
+    "helper container next to my app that handles outgoing network calls",
+    "our ancient program cannot do secure connections, can something beside it handle that",
+    "envoy sitting beside my app in kubernetes and making the outside calls for it",
+    "my code calls its own machine and a small program there phones the real server",
+    "helper process for outgoing requests",
+    "my secretary makes all my phone calls and redials when it is busy, apps need one too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Ambassador pattern",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/ambassador",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Distributed System ToolKit: Patterns for Composite Containers",
+      "url": "https://kubernetes.io/blog/2015/06/the-distributed-system-toolkit-patterns/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

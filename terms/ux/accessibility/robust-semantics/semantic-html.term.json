@@ -1,0 +1,37 @@
+{
+  "term": "Semantic HTML",
+  "aka": ["semantic markup"],
+  "meaning": "Every part of a web page is marked up as what it is, such as heading, menu or button, not merely made to look like it.",
+  "definition": "Markup using HTML elements that convey the meaning and role of content.",
+  "phrases": [
+    "screen reader cannot find headings or buttons on my page",
+    "should a clickable box be a real button?",
+    "mark up an article so machines understand its parts",
+    "my page is nothing but divs, and google and blind visitors can't make sense of it",
+    "safari reader view does not recognize my article, probably because it's all divs",
+    "i made a big bold text but it isn't listed as a headline anywhere",
+    "nav main article instead of div",
+    "when moving house, label the boxes by what's inside, not by how they look, for web pages"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Accessible Rich Internet Applications (WAI-ARIA) 1.2",
+      "url": "https://www.w3.org/TR/wai-aria-1.2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Semantic HTML",
+      "url": "https://en.wikipedia.org/wiki/Semantic_HTML",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WAI-ARIA Roles",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Roles",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

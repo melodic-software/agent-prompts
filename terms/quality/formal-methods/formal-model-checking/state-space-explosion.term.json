@@ -1,0 +1,43 @@
+{
+  "term": "State-space explosion",
+  "aka": ["state explosion", "state explosion problem"],
+  "meaning": "Checking every possible situation of a system becomes hopeless, because each extra part multiplies the number of situations, and the computer runs out of memory.",
+  "definition": "Exponential growth of a system's state space with its number of components and variables.",
+  "phrases": [
+    "checker ran fine with three processes and never finishes with five",
+    "too many combinations to check them all, memory runs full",
+    "why does each added variable make full checking so much slower",
+    "i added one more client and the check went from a minute to never",
+    "rubik's cube has quintillions of positions, and my design check has the same trouble",
+    "states found climbs to billions, the disk is full, and the queue still grows",
+    "number of cases grows exponentially, memory",
+    "the rice on the chessboard story, but with program situations"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "PLDI simt step",
+      "url": "https://arbersephirotheca.github.io/files/PLDI-simt-step.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Process syntax — mCRL2 202607.0 documentation",
+      "url": "https://www.mcrl2.org/web/user_manual/language_reference/process.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Model checking",
+      "url": "https://en.wikipedia.org/wiki/Model_checking",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A highly-available move operation for replicated trees",
+      "url": "https://martin.kleppmann.com/papers/move-op.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

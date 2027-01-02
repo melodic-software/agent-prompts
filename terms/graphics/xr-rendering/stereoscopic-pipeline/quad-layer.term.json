@@ -1,0 +1,31 @@
+{
+  "term": "Quad layer",
+  "aka": ["quad composition layer"],
+  "meaning": "A menu or video in the headset is handed to the system as a separate flat rectangle floating in space, so its text stays sharper than the scene around it.",
+  "definition": "Composition layer shaped as a flat rectangle posed in space, typically for menus or video.",
+  "phrases": [
+    "text in my VR menu is blurry, how to sharpen it",
+    "show a movie on a flat screen in VR at full quality",
+    "floating panel stays crisp while the 3D scene looks soft",
+    "subtitles on my flat board in vr are unreadable, hand the board over separately",
+    "netflix on quest: the film is far crisper than the sofa next to it",
+    "one rectangle hangs in front of me, clear as paper, the room behind is mushy",
+    "flat panel drawn by headset itself",
+    "pin a printed poster on the painted backdrop instead of painting the poster"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The OpenXR Specification",
+      "url": "https://registry.khronos.org/OpenXR/specs/1.1/html/xrspec.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WebXR Layers API Level 1",
+      "url": "https://www.w3.org/TR/webxrlayers-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

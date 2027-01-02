@@ -1,0 +1,55 @@
+{
+  "term": "RNN",
+  "aka": ["recurrent neural network"],
+  "meaning": "A program that reads words or sounds one after another and keeps a running summary of everything so far.",
+  "definition": "Neural network that processes a sequence step by step, carrying a hidden state between steps.",
+  "phrases": [
+    "network with a loop that feeds its own memory back in",
+    "AI that reads text one word after another and remembers",
+    "older model type for speech and time series before attention",
+    "i want to guess the next value in a long stream of sensor readings",
+    "the old phone keyboard predictor in that blog post writing fake shakespeare",
+    "the same box repeats along the sentence, passing a note to the next one",
+    "sequence network with looping memory",
+    "like reading a story one word at a time while keeping the gist in your head"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary - Hugging Face Transformers",
+      "url": "https://huggingface.co/docs/transformers/glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Recurrent Neural Network Implementation from Scratch (Dive into Deep Learning)",
+      "url": "https://d2l.ai/chapter_recurrent-neural-networks/rnn-scratch.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Secret Sharer: Evaluating and Testing Unintended Memorization in Neural Networks",
+      "url": "https://arxiv.org/pdf/1802.08232",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Playing Dialogue-Based Games with Large Language Models",
+      "url": "https://ai4lt.iar.kit.edu/334.php",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Phoneme modification for Procedural Name Generation",
+      "url": "https://www.redblobgames.com/x/1645-phoneme-namegen/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

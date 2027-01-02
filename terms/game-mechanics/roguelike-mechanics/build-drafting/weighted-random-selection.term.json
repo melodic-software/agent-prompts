@@ -1,0 +1,31 @@
+{
+  "term": "Weighted random selection",
+  "aka": ["weighted random", "weighted selection", "weighted randomness", "weighted random choice"],
+  "meaning": "A pick by chance in which some options are more likely than others, as if they had more tickets in the draw: common loot often, the legendary sword rarely.",
+  "definition": "Random choice in which each option's probability is proportional to its assigned weight.",
+  "phrases": [
+    "rare items should drop less often than common ones",
+    "pick at random, but give some options a bigger chance",
+    "racers at the back get better items from the boxes",
+    "my boss picks attacks by luck, but should mostly bite and seldom roar",
+    "genshin impact wishes, five-star heroes almost never come, how is that drawn",
+    "wheel of fortune with wide slices and very narrow ones",
+    "random pick with unequal odds",
+    "radio host wants hits to come up by chance more often than old songs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Godot: random number generation",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/math/random_number_generation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Behavior Selection Algorithms: An Overview",
+      "url": "https://www.gameaipro.com/GameAIPro/GameAIPro_Chapter04_Behavior_Selection_Algorithms.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

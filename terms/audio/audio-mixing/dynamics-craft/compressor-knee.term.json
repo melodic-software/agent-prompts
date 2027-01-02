@@ -1,0 +1,55 @@
+{
+  "term": "Compressor knee",
+  "aka": ["knee"],
+  "meaning": "The setting that decides whether an automatic volume reducer starts working abruptly at its limit or eases in gradually around it.",
+  "definition": "Compressor transition curve around the compression threshold, ranging from hard (abrupt) to soft (gradual).",
+  "phrases": [
+    "the volume control kicks in too abruptly on my singer",
+    "make loud parts get turned down more gradually",
+    "hard or soft switch on a studio volume reducer",
+    "i can hear exactly when the squeezing begins, i want it to sneak in",
+    "over easy button on the old dbx box",
+    "the line on the graph has a sharp corner and i can make it a round bend",
+    "sharp corner or round bend setting",
+    "some body part setting on the volume squasher, elbow maybe"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Live Audio Effect Reference (Ableton Reference Manual)",
+      "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Audio dynamics 101: compressors, limiters, expanders, and gates",
+      "url": "https://izotope.com/community/blog/audio-dynamics-101-compressors-limiters-expanders-and-gates",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dynamic range compression",
+      "url": "https://en.wikipedia.org/wiki/Dynamic_range_compression",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is Knee on a Compressor (+ 3 Mix Scenarios) — Pro Audio Files",
+      "url": "https://theproaudiofiles.com/compressor-knee/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is a Limiter in Audio? When & How to use in Mastering",
+      "url": "https://www.masteringbox.com/learn/audio-limiter",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dynamic Processors Techniques | Teach Me Audio",
+      "url": "https://www.teachmeaudio.com/mixing/techniques/dynamic-processor-techniques",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Purpose limitation",
+  "aka": [],
+  "meaning": "You gave your phone number to confirm a delivery, and they used it for advertising. Information collected for one reason should not be reused for an unrelated one.",
+  "definition": "Data protection principle: collect for specified, legitimate purposes; no incompatible further processing.",
+  "phrases": [
+    "gave my number for security and now they use it for ads",
+    "may we reuse customer data for something we never told them about",
+    "contact tracing data used later by police for other things",
+    "marketing wants the addresses we collected for repairs, may they have them",
+    "twitter took phone numbers meant for login security and aimed ads with them",
+    "i left my number for a table reservation and now i get promotions",
+    "data collected for one reason only",
+    "i lent you my bike for school, not for your paper round, same with my address"
+  ],
+  "examples": [
+    {
+      "work": "General Data Protection Regulation",
+      "kind": "standard",
+      "year": 2016,
+      "how": "Article 5 lists it among the basic principles."
+    }
+  ],
+  "sources": [
+    {
+      "title": "EDPB Guidelines 03/2022 on deceptive design patterns in social media platform interfaces",
+      "url": "https://www.edpb.europa.eu/system/files/2023-02/edpb_03-2022_guidelines_on_deceptive_design_patterns_in_social_media_platform_interfaces_v2_en_0.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "California Privacy Protection Agency: Frequently asked questions",
+      "url": "https://cppa.ca.gov/faq.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GDPR Article 5: Principles relating to processing of personal data",
+      "url": "https://gdpr-info.eu/art-5-gdpr/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

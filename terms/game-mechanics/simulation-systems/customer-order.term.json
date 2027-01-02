@@ -1,0 +1,45 @@
+{
+  "term": "Customer order",
+  "aka": [],
+  "meaning": "A guest tells you what they want, sometimes only in vague words, and you must make or bring exactly that.",
+  "definition": "Customer's request for a business to supply specified goods or services.",
+  "phrases": [
+    "guest asks for something warm and sweet, what do I serve",
+    "speech bubble shows the dish that the guest wants",
+    "run a shop where I work out what people really need",
+    "players should have to listen to what the guest says and then bring the right thing",
+    "papa's pizzeria, each guest gives me a ticket with the toppings",
+    "man at the counter says no onions, extra cheese, and i write it down",
+    "guest request what they want",
+    "like a pharmacist reading a scribble and handing over exactly that, in a cafe game"
+  ],
+  "examples": [
+    {
+      "work": "Coffee Talk",
+      "kind": "game",
+      "year": 2020,
+      "how": "Café guests ask for drinks, sometimes only by hints."
+    },
+    {
+      "work": "VA-11 HALL-A",
+      "kind": "game",
+      "year": 2016,
+      "how": "Bar guests ask for drinks, sometimes in riddles."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Repurposing Game Play Mechanics as a Technique for Designing Game-Based Virtual Worlds",
+      "url": "https://ics.uci.edu/~wscacchi/Papers/New/RepurposingGameMechanics-Scacchi-2014.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Order book",
+      "url": "https://en.wikipedia.org/wiki/Order_book",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

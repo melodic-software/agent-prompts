@@ -1,0 +1,37 @@
+{
+  "term": "Encoder delay",
+  "aka": ["encoder priming", "priming samples"],
+  "meaning": "A few hundredths of a second of silence gets added to the start of a song when it is saved as a small file, so loops no longer fit.",
+  "definition": "Priming samples a lossy encoder adds ahead of the audio because of block-based transform coding.",
+  "phrases": [
+    "My music loop has a tiny silence at the start after saving as MP3",
+    "Exported song starts slightly later than the original, remove the extra bit",
+    "Game background music hiccups each time the small sound file repeats",
+    "my loop is perfect as wav but hiccups at the start as mp3",
+    "why do mp3s made with lame begin about a thousand samples late",
+    "i laid the mp3 under the original and it starts a hair behind",
+    "blank bit before mp3 starts",
+    "i cut films and the sound slips a little late once i save it as aac"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "LAME Technical FAQ",
+      "url": "https://lame.sourceforge.io/tech-FAQ.txt",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FFmpeg formats documentation",
+      "url": "https://ffmpeg.org/ffmpeg-formats.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Gapless playback",
+      "url": "https://en.wikipedia.org/wiki/Gapless_playback",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

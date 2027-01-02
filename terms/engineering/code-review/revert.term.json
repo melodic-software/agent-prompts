@@ -1,0 +1,31 @@
+{
+  "term": "Revert",
+  "aka": [],
+  "meaning": "Undoing a change that already went in, by adding a new change that does the exact opposite.",
+  "definition": "New commit that undoes the changes of an earlier one, keeping history intact.",
+  "phrases": [
+    "That last change broke everything, how do I take it back?",
+    "Undo a merged update without erasing history",
+    "button on a merged request that cancels its changes",
+    "Agent should back out yesterday's commit safely",
+    "go back on one specific change but keep later ones",
+    "unmerge my code",
+    "put the file the way it was before that save",
+    "back out a bad submission from the shared branch"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Going local-first with Automerge and Convex",
+      "url": "https://stack.convex.dev/automerge-and-convex",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reading 29: Team Version Control",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/29-team-version-control/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

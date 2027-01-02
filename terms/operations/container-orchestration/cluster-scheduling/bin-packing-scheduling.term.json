@@ -1,0 +1,31 @@
+{
+  "term": "Bin-packing scheduling",
+  "aka": ["bin packing", "pod bin packing"],
+  "meaning": "I want apps packed tightly onto as few machines as possible, filling each one up before using the next, so that empty machines can be switched off.",
+  "definition": "Scheduling strategy favoring already-utilized nodes, concentrating pods onto fewer nodes.",
+  "phrases": [
+    "our servers are all half empty, put the apps together on fewer",
+    "save cloud money by filling up machines before starting new ones",
+    "like packing a suitcase, but with programs of different sizes on servers",
+    "scheduler spreads pods over twenty nodes and i would rather have eight full ones",
+    "kube-scheduler option mostallocated that prefers the node with the least room",
+    "new pods should always land on the machine that is already the most used",
+    "fill nodes first, fewest servers",
+    "mover loads one van to the roof before he opens the second one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Resource Bin Packing",
+      "url": "https://kubernetes.io/docs/concepts/scheduling-eviction/resource-bin-packing/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "About capacity buffers | Google Kubernetes Engine (GKE) | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/kubernetes-engine/docs/concepts/capacity-buffer",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Simplified Technical English",
+  "aka": ["ASD-STE100", "STE"],
+  "meaning": "An official rulebook for writing aircraft maintenance manuals with a small list of permitted words and short sentences, so mechanics worldwide understand them alike.",
+  "definition": "Controlled natural language for technical documentation, defined by ASD-STE100 with writing rules and approved dictionary.",
+  "phrases": [
+    "rules for writing repair manuals that non-native speakers understand",
+    "official list of allowed words for maintenance instructions",
+    "why airplane repair manuals use such short, uniform sentences",
+    "our new airline customer demands that the maintenance manual follows some word rulebook",
+    "boeing had a checker program that flagged forbidden words in repair texts",
+    "at most twenty words per sentence and only words from their dictionary",
+    "aerospace standard for plain manual wording",
+    "buyer from a defense firm here, what's that hundred-something spec for manual language"
+  ],
+  "examples": [
+    {
+      "work": "ASD-STE100 Simplified Technical English",
+      "kind": "standard",
+      "year": 2005,
+      "how": "The specification itself, with writing rules and a dictionary"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ASD-STE100 Simplified Technical English",
+      "url": "https://www.asd-ste100.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Simplified Technical English",
+      "url": "https://en.wikipedia.org/wiki/Simplified_Technical_English",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

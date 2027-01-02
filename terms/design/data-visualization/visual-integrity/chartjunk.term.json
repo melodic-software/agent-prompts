@@ -1,0 +1,38 @@
+{
+  "term": "Chartjunk",
+  "aka": [],
+  "meaning": "Decoration on a graph that tells you nothing: fake depth, busy patterns, heavy lines and cartoon pictures that get in the way of the numbers.",
+  "definition": "Non-data or redundant decoration in a chart that fails to inform or distracts; Tufte's coinage.",
+  "phrases": [
+    "graph full of useless decoration that hides the numbers",
+    "clean up a slide graph with 3D bars, shadows and clip art",
+    "newspaper graphic where the pictures drown out the actual figures",
+    "agency delivered a graph with gold frames and flames, and now you can't read it",
+    "usa today used to draw its front page statistics with cartoon pictures all over them",
+    "the columns are little beer mugs with shadows and i have to hunt for the value",
+    "pointless ornaments on graphs",
+    "so much tinsel that you can't see the christmas tree, but it's a diagram"
+  ],
+  "examples": [
+    {
+      "work": "The Visual Display of Quantitative Information",
+      "kind": "book",
+      "year": 1983,
+      "how": "Edward Tufte introduces the word and attacks examples from the press."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Animated Transitions in Statistical Data Graphics (Heer and Robertson, 2007)",
+      "url": "https://vis.stanford.edu/files/2007-AnimatedTransitions-InfoVis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Chartjunk",
+      "url": "https://en.wikipedia.org/wiki/Chartjunk",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

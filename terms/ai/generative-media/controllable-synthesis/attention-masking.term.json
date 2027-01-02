@@ -1,0 +1,31 @@
+{
+  "term": "Attention masking",
+  "aka": ["Attention mask"],
+  "meaning": "You tell an AI which parts of its input each piece may look at and which it must ignore, such as filler, later words, or another area of the picture.",
+  "definition": "Restriction of attention that sets which tokens each token may attend to.",
+  "phrases": [
+    "empty filler words at the end change my model's answer",
+    "stop one part of the input from influencing another part",
+    "two people in a generated picture swap clothes, keep each description separate",
+    "batch has sentences of different length and the short ones give strange results",
+    "gpt can only look back at earlier words while learning, how is the rest hidden",
+    "tokenizer gives me a row of ones and zeros next to the word numbers",
+    "hide padding tokens future words",
+    "blinkers for a horse so it doesn't look where it shouldn't, but for ai input"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary - Hugging Face Transformers",
+      "url": "https://huggingface.co/docs/transformers/glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Medusa: Simple framework for accelerating LLM generation, Together AI",
+      "url": "https://www.together.ai/blog/medusa",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

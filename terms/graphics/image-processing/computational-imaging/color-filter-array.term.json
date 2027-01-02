@@ -1,0 +1,31 @@
+{
+  "term": "Color filter array",
+  "aka": ["CFA", "Color filter mosaic"],
+  "meaning": "The tiny checkerboard of red, green and blue windows over a camera chip, so that each light-sensitive spot sees only one color.",
+  "definition": "Mosaic of color filters over an image sensor, so that each photosite records one color.",
+  "phrases": [
+    "why does each spot on a camera chip record only one color",
+    "want a camera chip that sees color, not just brightness",
+    "green red and blue squares in a microscope photo of a phone camera chip",
+    "i scraped a layer off my camera chip and now it only shoots black and white",
+    "fujifilm brags about its x-trans pattern on the chip, what is such a layer called",
+    "under the microscope i see twice as many green squares as red ones",
+    "red green blue tiles on sensor",
+    "stained glass window over every tiny light bucket in a camera"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Image forgery detection: a survey, Hany Farid",
+      "url": "https://farid.berkeley.edu/downloads/publications/spm09.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Color filter array",
+      "url": "https://en.wikipedia.org/wiki/Color_filter_array",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

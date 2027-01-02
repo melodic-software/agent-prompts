@@ -1,0 +1,37 @@
+{
+  "term": "ORCA",
+  "aka": ["Optimal reciprocal collision avoidance"],
+  "meaning": "In a packed crowd, everyone computes at each instant the smallest change of speed and direction that guarantees no bumps, and takes half of each dodge.",
+  "definition": "Reciprocal local avoidance where each agent picks the permitted velocity nearest its preferred one, sharing effort equally.",
+  "phrases": [
+    "hundreds of walkers must cross a square without touching or trembling",
+    "fast math for choosing a safe walking speed among many neighbors",
+    "robots that share a floor and never collide, without talking to each other",
+    "each drone decides alone, yet none may crash in the next two seconds",
+    "university of north carolina demo where a ring of dots swaps sides without touching",
+    "each one crosses out all speeds that would crash and takes the closest left",
+    "collision-free speeds half-planes dense crowd",
+    "packed train station, everybody gives exactly half of what is needed and nobody bumps"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Optimal Reciprocal Collision Avoidance (UNC GAMMA)",
+      "url": "https://gamma.cs.unc.edu/ORCA/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "(Perlin) Noise as AI coordinator",
+      "url": "https://arxiv.org/html/2602.18947v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Local Avoidance (A* Pathfinding Project)",
+      "url": "https://arongranberg.com/astar/docs/localavoidance.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

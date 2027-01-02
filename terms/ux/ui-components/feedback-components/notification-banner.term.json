@@ -1,0 +1,31 @@
+{
+  "term": "Notification banner",
+  "aka": ["Banner"],
+  "meaning": "A wide strip across the top of a page or app that announces something for everyone, such as planned maintenance, and stays until it is resolved or closed.",
+  "definition": "Prominent, persistent strip, usually at the top, with a page-wide or product-wide message.",
+  "phrases": [
+    "a wide colored strip at the top says the service is down tonight",
+    "tell all users about an outage without blocking what they do",
+    "the strip at the top of a government site after saving a form",
+    "we close the office on friday and every visitor of the site must see it",
+    "during covid nearly every shop site had a strip on top with the new rules",
+    "across the whole width up there it says maintenance on sunday, with an x",
+    "site wide announcement at the top",
+    "like the plane pulling a long cloth with writing over the beach, on a website"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Notification banner (GOV.UK Design System)",
+      "url": "https://design-system.service.gov.uk/components/notification-banner/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Banner UI Design: Best practices, Design variants & Examples",
+      "url": "https://mobbin.com/glossary/banner",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

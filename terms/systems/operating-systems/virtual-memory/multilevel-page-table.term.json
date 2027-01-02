@@ -1,0 +1,31 @@
+{
+  "term": "Multilevel page table",
+  "aka": ["Hierarchical page table"],
+  "meaning": "The lookup that turns a program's addresses into real memory locations is split into a tree of small lists, so unused areas take up no room.",
+  "definition": "Page table organized as a tree, omitting tables for unused address ranges.",
+  "phrases": [
+    "Why does one memory lookup go through four or five tables?",
+    "Store address translations for a huge address space without wasting RAM",
+    "My computer architecture course splits an address into several index parts",
+    "one flat list of addresses per program takes 4 mb each, how to shrink that",
+    "pml4 in the osdev wiki, why is there a table that points to tables",
+    "i cut the address into 9, 9, 9, 9 and 12 bits for the exercise",
+    "tree of address lists saves ram",
+    "phone book in booklets by country, city and street, but for memory addresses"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Page Tables - The Linux Kernel documentation",
+      "url": "https://docs.kernel.org/mm/page_tables.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Multilevel page table",
+      "url": "https://en.wikipedia.org/wiki/Multilevel_page_table",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

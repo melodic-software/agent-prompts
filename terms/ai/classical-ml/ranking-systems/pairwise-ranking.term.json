@@ -1,0 +1,31 @@
+{
+  "term": "Pairwise ranking",
+  "aka": ["Pairwise approach"],
+  "meaning": "Teach a program to sort search results by showing it two at a time and telling it which of them should stand higher.",
+  "definition": "Learning to rank from item pairs, learning which of two should rank higher.",
+  "phrases": [
+    "learn a sorted list from which of two was better",
+    "people clicked the third result and skipped the second, use that",
+    "sort search results without giving each an exact grade",
+    "our raters cannot give grades, but they can always say which of two results is better",
+    "the social network film lets you pick one of two faces, can search learn like that",
+    "i feed it a left and a right page and it says which belongs above",
+    "learn search order from duels",
+    "wine tasting, only two glasses at a time, until the whole shelf is in order"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Learning to Rank",
+      "url": "https://xgboost.readthedocs.io/en/stable/tutorials/learning_to_rank.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Learning to rank",
+      "url": "https://en.wikipedia.org/wiki/Learning_to_rank",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

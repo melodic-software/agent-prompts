@@ -1,0 +1,31 @@
+{
+  "term": "Model extraction",
+  "aka": ["Model stealing", "Model extraction attack"],
+  "meaning": "Someone sends a paid AI service masses of questions and uses the answers to build a working copy without permission.",
+  "definition": "Black-box attack that duplicates a model's functionality, or recovers parameters, by querying it.",
+  "phrases": [
+    "competitor copied our AI just by asking it lots of questions",
+    "stop people from cloning our AI through its public interface",
+    "huge numbers of systematic queries from a few accounts on our AI service",
+    "somebody asks our paid service random stuff all day and soon sells the same",
+    "plankton could get the krabby patty recipe by ordering ten thousand, works with ai too",
+    "ask it everything, write down the replies, train my own until they match",
+    "clone paid ai through its answers",
+    "he ate at our robot restaurant every night until he could cook the whole menu"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Stealing Machine Learning Models via Prediction APIs",
+      "url": "https://arxiv.org/abs/1609.02943",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distillation attack",
+      "url": "https://en.wikipedia.org/wiki/Distillation_attack",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

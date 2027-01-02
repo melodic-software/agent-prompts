@@ -1,0 +1,31 @@
+{
+  "term": "Ex unit",
+  "aka": ["ex"],
+  "meaning": "In web page code, I want sizes that follow the height of the small letters, like the letter x, in the current font.",
+  "definition": "CSS font-relative length equal to the font's x-height.",
+  "phrases": [
+    "size something in CSS by the height of small letters",
+    "small icon should be as tall as the lowercase letters",
+    "moving footnote numbers up by half the height of an x",
+    "css icon beside my text should ignore the tall letters and only match the little ones",
+    "in css there was something besides em that measured the little x",
+    "the box is now as high as an a or an o, not as a capital",
+    "css size from lowercase letter height",
+    "can i measure my web page with the letter x instead of a ruler"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Values and Units Module Level 4 (W3C)",
+      "url": "https://www.w3.org/TR/css-values-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "length - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/length",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

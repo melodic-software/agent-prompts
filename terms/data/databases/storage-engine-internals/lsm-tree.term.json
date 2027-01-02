@@ -1,0 +1,50 @@
+{
+  "term": "LSM tree",
+  "aka": ["log-structured merge-tree", "LSM"],
+  "meaning": "A way of storing data that makes saving very fast: new entries collect in memory, are written out as sorted files, and are merged later instead of changing old files.",
+  "definition": "Write-optimized structure that buffers writes in a memtable, flushes immutable SSTables and compacts them.",
+  "phrases": [
+    "my storage cannot keep up with a constant flood of small writes",
+    "store millions of sensor readings per second and still look them up",
+    "how do RocksDB and Cassandra organize their files on disk",
+    "our database does random disk writes for every event, need one that only appends",
+    "chrome keeps website data in leveldb .ldb files, what design is that",
+    "new stuff goes to ram and a log, then into numbered files that never change",
+    "write optimized, sorted files, rocksdb",
+    "papers pile up on my desk, then go sorted into folders, and folders get combined later"
+  ],
+  "examples": [
+    {
+      "work": "Apache Cassandra",
+      "kind": "software",
+      "year": null,
+      "how": "Stores every table this way."
+    },
+    {
+      "work": "RocksDB",
+      "kind": "software",
+      "year": null,
+      "how": "An embedded key-value store built on this structure."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Managing Large State in Apache Flink: An Intro to Incremental Checkpointing",
+      "url": "https://flink.apache.org/2018/01/30/managing-large-state-in-apache-flink-an-intro-to-incremental-checkpointing/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Log-structured merge-tree",
+      "url": "https://en.wikipedia.org/wiki/Log-structured_merge-tree",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Introducing Glommio, a thread-per-core crate for Rust and Linux (Datadog)",
+      "url": "https://www.datadoghq.com/blog/engineering/introducing-glommio/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

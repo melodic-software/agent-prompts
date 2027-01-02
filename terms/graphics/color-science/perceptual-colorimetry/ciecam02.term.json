@@ -1,0 +1,37 @@
+{
+  "term": "CIECAM02",
+  "aka": [],
+  "meaning": "The international formula set from 2002 that predicts how a color looks to people under given light, background and surroundings.",
+  "definition": "CIE color appearance model of 2002, predicting lightness, chroma, hue and related correlates from viewing conditions.",
+  "phrases": [
+    "2002 formula for how colors look in dark or bright surroundings",
+    "I want a picture to look alike in a dark cinema and bright office",
+    "color model in Windows that considers viewing conditions",
+    "maintaining old software, need the color look formulas from before the 2017 ones",
+    "the eye math behind matplotlib's viridis colors",
+    "i enter dim room or bright office and my gray gets another lightness, 2002 version",
+    "2002 viewing condition color formulas",
+    "sea cam two thousand something, how a color feels in a dark room"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RawPedia - CIECAM02",
+      "url": "https://rawpedia.pixls.us/ciecam02/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CIECAM02",
+      "url": "https://en.wikipedia.org/wiki/CIECAM02",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Color and Contrast.com: CAM02",
+      "url": "https://colorandcontrast.com/cam02/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

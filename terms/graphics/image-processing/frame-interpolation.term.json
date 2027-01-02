@@ -1,0 +1,37 @@
+{
+  "term": "Frame interpolation",
+  "aka": ["Video frame interpolation", "Motion interpolation"],
+  "meaning": "Software invents the in-between pictures of a video, so movement looks smoother or can be slowed down without stuttering.",
+  "definition": "Synthesis of intermediate frames between existing ones, to raise frame rate or create slow motion.",
+  "phrases": [
+    "make my 24 fps clip look smooth at 60",
+    "TV makes movies look weirdly like soap operas",
+    "create slow motion from normal footage",
+    "AI that adds pictures between pictures",
+    "choppy animation, can software fill the gaps?",
+    "boost the frame rate of an old video",
+    "generated clip is jerky, smooth it out",
+    "ghostly warping around hands after smoothing video"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "VBench: Comprehensive Benchmark Suite for Video Generative Models",
+      "url": "https://arxiv.org/html/2311.17982",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Paper gffe",
+      "url": "https://sites.cs.ucsb.edu/~lingqi/publications/paper_gffe.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Frame generation",
+      "url": "https://en.wikipedia.org/wiki/Frame_generation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Humble Object",
+  "aka": ["Humble Object pattern"],
+  "meaning": "Split code that is hard to check, such as a window, into a very thin shell and a separate, easily checked part that makes all the decisions.",
+  "definition": "Design pattern that strips logic from hard-to-test code into a separate, easily testable object.",
+  "phrases": [
+    "how do I check the logic that is stuck inside my window code",
+    "keep the screen part so simple that it hardly needs checking",
+    "my game rules sit in the engine's update callback and I can't check them",
+    "can't test my popup, all the rules are buried in the button click code",
+    "unity article about pulling the logic out of monobehaviour into a plain class",
+    "the window only shows what it is told, another class does all the thinking",
+    "move logic out of gui",
+    "waiter class just carries plates, kitchen class does the cooking, why split it so"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Specification pattern",
+      "url": "https://en.wikipedia.org/wiki/Specification_pattern",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HumbleObject (Martin Fowler)",
+      "url": "https://martinfowler.com/bliki/HumbleObject.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Text encoder",
+  "aka": [],
+  "meaning": "The part of a picture or video maker that reads your words and turns them into numbers it can follow.",
+  "definition": "Network that turns a prompt into embeddings that condition a generative model.",
+  "phrases": [
+    "which part of the image AI reads my prompt",
+    "why does it ignore words after a certain length",
+    "the CLIP or T5 file I have to download",
+    "turns sentences into numbers for the picture model",
+    "model does not understand long descriptions",
+    "separate language piece inside a diffusion system",
+    "swap the prompt reader for a smarter one",
+    "word translator that guides the drawing"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "MusicGen",
+      "url": "https://huggingface.co/docs/transformers/model_doc/musicgen",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "TANGO: Text-driven Photorealistic and Robust 3D Stylization via Lighting Decomposition",
+      "url": "https://arxiv.org/pdf/2210.11277",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Diffusion model",
+      "url": "https://en.wikipedia.org/wiki/Diffusion_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

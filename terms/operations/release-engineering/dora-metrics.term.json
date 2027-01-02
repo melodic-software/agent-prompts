@@ -1,0 +1,43 @@
+{
+  "term": "DORA metrics",
+  "aka": ["DORA software delivery metrics", "four keys"],
+  "meaning": "A small set of numbers showing how fast and how safely a team gets changes to users.",
+  "definition": "DORA’s measures of software delivery throughput and instability.",
+  "phrases": [
+    "How do we measure whether our team ships well?",
+    "research based numbers for delivery speed and stability",
+    "dashboard of how often we release and how often it breaks",
+    "Google report with elite and low performing teams",
+    "the four measurements of DevOps",
+    "Dora numbers",
+    "management wants proof our release process improved",
+    "compare speed of delivery against failures"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DORA's software delivery performance metrics",
+      "url": "https://dora.dev/guides/dora-metrics/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deployment frequency",
+      "url": "https://sourcegraph.com/blog/deployment-frequency.md",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Understanding The 4 DORA Metrics And Top Findings From 2024/25 DORA Report | Octopus",
+      "url": "https://octopus.com/devops/metrics/dora-metrics/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deployment Frequency (DF) Explained | Splunk",
+      "url": "https://splunk.com/en_us/blog/learn/deployment-frequency.html",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Waveshaping",
+  "aka": [],
+  "meaning": "Adding new overtones by sending every point of a sound wave through a fixed curve that bends it, so a plain tone becomes rich, buzzy or gritty.",
+  "definition": "Nonlinear processing or synthesis that maps input amplitude to output through a transfer function.",
+  "phrases": [
+    "turn a dull sine tone into something bright and gritty",
+    "distortion plugin where I draw the curve myself",
+    "make a bass audible on small phone speakers by adding overtones",
+    "a pure beep is boring, can i bend it so that it grows more tones",
+    "the x-shaper in serum where i draw a line and the sound gets gnarly",
+    "the straight diagonal leaves the sound alone, when i bend it, it buzzes",
+    "bend signal through drawn curve",
+    "a funhouse mirror for sound, a plain wave goes in and a crooked one comes out"
+  ],
+  "examples": [
+    {
+      "work": "Ableton Live",
+      "kind": "software",
+      "year": null,
+      "how": "Its Saturator effect includes an adjustable curve for this."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Live Audio Effect Reference (Ableton Reference Manual)",
+      "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Web Audio API (W3C)",
+      "url": "https://www.w3.org/TR/webaudio/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Waveshaper",
+      "url": "https://en.wikipedia.org/wiki/Waveshaper",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Color texture",
+  "aka": [],
+  "meaning": "A picture on a model that holds what the eye should see, such as paint or wood, so the computer must convert it for the screen, unlike pictures holding measurements.",
+  "definition": "Texture map of visible surface color, usually sRGB-encoded and converted to linear light before shading.",
+  "phrases": [
+    "model looks washed out because the paint image was read wrongly",
+    "which of my model's images need the sRGB setting",
+    "wood looks too dark after loading my model on a website",
+    "my model came with five image files, which one is the visible paint",
+    "like the skin picture you draw for your minecraft character",
+    "the file looks like a flattened jacket with its real buttons and stripes on it",
+    "picture with the actual paint",
+    "the wallpaper you glue on a 3d thing so it is not grey anymore"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "2D lights and shadows - Godot Engine documentation",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/2d/2d_lights_and_shadows.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Importance of Being Linear, GPU Gems 3",
+      "url": "https://developer.nvidia.com/gpugems/gpugems3/part-iv-image-effects/chapter-24-importance-being-linear",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

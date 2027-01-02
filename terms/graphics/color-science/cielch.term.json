@@ -1,0 +1,37 @@
+{
+  "term": "CIELCh",
+  "aka": ["LCh"],
+  "meaning": "color described by how light it is, how colorful and which hue, matching how eyes see",
+  "definition": "Cylindrical form of CIELAB expressing color as lightness, chroma and hue angle.",
+  "phrases": [
+    "color numbers where equal lightness really looks equal",
+    "CSS color function with lightness, colorfulness and angle",
+    "I want palette steps that look evenly bright",
+    "yellow and blue with same settings should look equally light",
+    "polar version of the Lab color numbers",
+    "design tool option older than the ok variant",
+    "measuring paint colors by lightness, intensity and angle",
+    "like HSL but matching human vision, CIE version"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Color Module Level 4",
+      "url": "https://www.w3.org/TR/css-color-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CIELAB",
+      "url": "https://en.wikipedia.org/wiki/CIELAB",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Color and Contrast.com: CIELAB",
+      "url": "https://colorandcontrast.com/cielab/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

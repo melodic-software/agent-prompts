@@ -1,0 +1,56 @@
+{
+  "term": "Cutout animation",
+  "aka": [],
+  "meaning": "A film in which flat figures made of paper or photo pieces are pushed and turned bit by bit, so that arms and jaws move like loose paper parts.",
+  "definition": "Stop-motion animation made by moving flat cut-out pieces, physically or digitally, frame by frame.",
+  "phrases": [
+    "cartoon that looks like moving pieces of paper",
+    "make a short film from cut pieces of old photos",
+    "how was the first South Park episode made",
+    "school project, we have scissors, magazines and a phone camera and want a film",
+    "monty python, a giant foot squashes people and old photos shuffle about",
+    "the man's jaw flaps as if it were fixed with a paper fastener",
+    "paper figures moved and photographed",
+    "shadow theatre player looking for films with jointed cardboard people on a table"
+  ],
+  "examples": [
+    {
+      "work": "South Park",
+      "kind": "series",
+      "year": 1997,
+      "how": "Began with paper pieces; computers later imitated the look."
+    },
+    {
+      "work": "Monty Python's Flying Circus",
+      "kind": "series",
+      "year": 1969,
+      "how": "Terry Gilliam moved pieces of old pictures and photos."
+    },
+    {
+      "work": "The Adventures of Prince Achmed",
+      "kind": "film",
+      "year": 1926,
+      "how": "Lotte Reiniger moved jointed silhouettes cut from card."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cutout animation — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/animation/cutout_animation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cutout animation",
+      "url": "https://en.wikipedia.org/wiki/Cutout_animation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Types of Animation | 2D, 3D, Stop Motion and Motion Graphics | FilmDaft",
+      "url": "https://filmdaft.com/types-of-animation-a-complete-guide-to-animation-styles-and-techniques/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

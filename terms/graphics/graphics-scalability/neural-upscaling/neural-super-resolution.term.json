@@ -1,0 +1,50 @@
+{
+  "term": "Neural super resolution",
+  "aka": ["AI upscaling", "neural upscaling", "AI super resolution"],
+  "meaning": "A trained computer model turns a small, rough picture into a large, sharp one by filling in fine detail it has learned to expect.",
+  "definition": "Neural network upscaling that reconstructs high-resolution images from lower-resolution input.",
+  "phrases": [
+    "game looks sharp although it really draws far fewer pixels",
+    "make a low-resolution picture bigger and sharper with a trained model",
+    "PS5 Pro feature that makes games look sharper without slowing them down",
+    "i want 4k on my television but my card is only good enough for 1080p",
+    "NVIDIA dlss makes a small picture big with learned detail, what is this technique called",
+    "i zoom in and the computer drew eyelashes that were not in the small picture",
+    "ai enlarges small game picture",
+    "like in the crime shows: enhance, enhance, and then you can read the license plate",
+    "super resolution",
+    "DLSS",
+    "FSR",
+    "SR",
+    "XeSS",
+    "neural upscaling"
+  ],
+  "examples": [
+    {
+      "work": "Control",
+      "kind": "game",
+      "year": 2019,
+      "how": "Offers DLSS to rebuild a sharp image from fewer pixels."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wavelet-Space Representations for Neural Super-Resolution in Rendering Pipelines",
+      "url": "https://arxiv.org/pdf/2508.16024",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "AI upscaling",
+      "url": "https://en.wikipedia.org/wiki/AI_upscaling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Neural Super Resolution",
+      "url": "https://semiengineering.com/neural-super-resolution/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Arabic-Indic digits",
+  "aka": ["Arabic-Indic numerals"],
+  "meaning": "Prices and phone numbers in Egypt use different number shapes: a dot means zero and a small circle means five.",
+  "definition": "Digits ٠١٢٣٤٥٦٧٨٩ (U+0660–U+0669), used with Arabic script in Egypt and much of the Middle East.",
+  "phrases": [
+    "number symbols in Egypt where zero is a dot",
+    "show prices with the number shapes that readers in Cairo expect",
+    "what are the strange numbers on Egyptian license plates",
+    "i have to dial an iraqi phone number and don't know the signs",
+    "the coins from my holiday in egypt have number signs i can't read",
+    "on a shop sign in cairo a v means seven and an upside-down v means eight",
+    "numbers as written in arab countries",
+    "i teach maths and my pupil from baghdad writes five as a little circle"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Arabic and Persian Layout Requirements",
+      "url": "https://www.w3.org/TR/alreq/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unicode Core Specification, chapter 9: Middle East-I",
+      "url": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-9/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Eastern Arabic numerals",
+      "url": "https://en.wikipedia.org/wiki/Eastern_Arabic_numerals",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

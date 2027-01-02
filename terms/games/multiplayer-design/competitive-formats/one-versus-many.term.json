@@ -1,0 +1,57 @@
+{
+  "term": "One-versus-many",
+  "aka": ["1vN", "one-vs-many", "1vMany", "one-against-many"],
+  "meaning": "One powerful person plays against a whole team of weaker ones, such as a monster hunting four survivors.",
+  "definition": "Match setup in which one player, with special power or knowledge, opposes a team of others.",
+  "phrases": [
+    "one friend is the monster and the rest of us run",
+    "make a match where a single strong player faces a team",
+    "board game where one person hides and everyone else hunts",
+    "one of us is far better, can he fight the other three together",
+    "Dead by Daylight, one killer, four people fixing generators",
+    "I was huge and slow and all of them ran away from me",
+    "single powerful player against whole team",
+    "hide and seek with only one seeker, but he has a chainsaw"
+  ],
+  "examples": [
+    {
+      "work": "Dead by Daylight",
+      "kind": "game",
+      "year": 2016,
+      "how": "One killer hunts four survivors who try to escape."
+    },
+    {
+      "work": "Evolve",
+      "kind": "game",
+      "year": 2015,
+      "how": "Four hunters fight one player-controlled monster that grows stronger."
+    },
+    {
+      "work": "Scotland Yard",
+      "kind": "game",
+      "year": 1983,
+      "how": "Detectives chase one hidden player through London."
+    }
+  ],
+  "sources": [
+    {
+      "title": "4.6. Information¶",
+      "url": "https://computerscience.chemeketa.edu/cis125greader/GamesAsSystems/Information.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hunter vs. Hunted - by Exeunt Press - Skeleton Code Machine",
+      "url": "https://www.skeletoncodemachine.com/p/hunter-vs-hunted",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game Balance Concepts | A continued experiment in game design and teaching",
+      "url": "https://gamebalanceconcepts.wordpress.com/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

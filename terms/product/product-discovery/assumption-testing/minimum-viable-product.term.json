@@ -1,0 +1,44 @@
+{
+  "term": "Minimum viable product",
+  "aka": ["MVP"],
+  "meaning": "The smallest first version of a new product that real customers can already use, released early to learn whether the idea is worth continuing.",
+  "definition": "Product version that yields the most validated learning about customers for the least effort.",
+  "phrases": [
+    "how little can we launch with and still learn if people want it",
+    "we spent two years building and then nobody came",
+    "the startup released something very basic first and improved it with users",
+    "money for three months only, what is the least we can sell to real people",
+    "the drawing with skateboard, scooter, bike and car about building products",
+    "our first shop has one page, one item and a pay button, and people already order",
+    "smallest first product to sell",
+    "a food truck with only one dish before i open the whole restaurant"
+  ],
+  "examples": [
+    {
+      "work": "The Lean Startup",
+      "kind": "book",
+      "year": 2011,
+      "how": "Eric Ries made the term widely known with this book."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Working in small batches",
+      "url": "https://dora.dev/capabilities/working-in-small-batches/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Release on Demand",
+      "url": "https://framework.scaledagile.com/release-on-demand/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Minimum viable product",
+      "url": "https://en.wikipedia.org/wiki/Minimum_viable_product",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

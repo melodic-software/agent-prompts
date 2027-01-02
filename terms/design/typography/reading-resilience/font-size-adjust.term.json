@@ -1,0 +1,31 @@
+{
+  "term": "Font-size-adjust",
+  "aka": [],
+  "meaning": "The replacement lettering looks bigger or smaller at the same size setting; I want its lowercase letters as tall as those of the original.",
+  "definition": "CSS property that rescales fonts to a consistent aspect value, typically matching x-height across fallback fonts.",
+  "phrases": [
+    "text suddenly looks larger when the backup lettering shows up",
+    "make two typefaces look equally big at the same size",
+    "page jumps when the web lettering finishes loading",
+    "paragraph gets two rows longer whenever the substitute font kicks in, want them equal",
+    "verdana looks way bigger than times new roman at 12 points, can css even that out",
+    "both say 16 pixels but one has tiny a's and the other has big ones",
+    "css match substitute font small letters",
+    "two kids, same age, different height: my spare letters should grow to match"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Fonts Module Level 4 (W3C)",
+      "url": "https://www.w3.org/TR/css-fonts-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "font-size-adjust - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/font-size-adjust",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

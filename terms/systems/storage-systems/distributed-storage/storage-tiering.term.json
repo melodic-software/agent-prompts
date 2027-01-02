@@ -1,0 +1,44 @@
+{
+  "term": "Storage tiering",
+  "aka": ["tiered storage", "data tiering"],
+  "meaning": "Data is kept on fast, expensive disks while people use it often, and moved to slower, cheaper ones when hardly anyone asks for it.",
+  "definition": "Placement of data across storage tiers by access frequency, performance needs, cost and retention.",
+  "phrases": [
+    "old files fill our expensive fast disks",
+    "want rarely opened data moved somewhere cheaper but still reachable",
+    "cloud bill is high because everything sits in the priciest class",
+    "flash is full of stuff nobody opened since spring, it should move down on its own",
+    "what Apple's Fusion Drive did with its small quick part and big slow part",
+    "files I use daily open at once, old ones lie on the slow disk",
+    "hot and cold data, different disks",
+    "grocer: bestsellers at eye level, slow sellers in the basement, same for files"
+  ],
+  "examples": [
+    {
+      "work": "Amazon S3",
+      "kind": "software",
+      "year": null,
+      "how": "Offers storage classes from frequent access to deep archive."
+    },
+    {
+      "work": "Apple Fusion Drive",
+      "kind": "device",
+      "year": null,
+      "how": "Keeps often used files on flash and the rest on hard disk."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Architecture strategies for continuous performance optimization - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/performance-efficiency/continuous-performance-optimize",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tiered storage",
+      "url": "https://en.wikipedia.org/wiki/Tiered_storage",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

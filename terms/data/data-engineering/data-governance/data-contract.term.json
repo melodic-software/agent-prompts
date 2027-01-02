@@ -1,0 +1,38 @@
+{
+  "term": "Data contract",
+  "aka": [],
+  "meaning": "A written agreement between the team that supplies a dataset and the teams that use it: which fields, what they mean, how current, and what happens on changes.",
+  "definition": "Agreement between data producers and consumers on schema, semantics, data quality and service levels, often machine-checkable.",
+  "phrases": [
+    "another team renamed a field and broke all our reports",
+    "agree in writing what a shared table will always contain",
+    "how do suppliers and users of a dataset settle what is promised",
+    "developers changed the order table overnight without telling us and every dashboard died",
+    "like the published spec of a web api, only for a table another team sends us",
+    "there's a yaml file with each column, its meaning, delivery time and whom to warn first",
+    "signed promise about table fields",
+    "landlord and tenant put everything on paper, can two departments do that for a shared spreadsheet"
+  ],
+  "examples": [
+    {
+      "work": "Open Data Contract Standard",
+      "kind": "standard",
+      "year": 2023,
+      "how": "It defines a common file format for such agreements."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Open Data Contract Standard",
+      "url": "https://bitol-io.github.io/open-data-contract-standard/latest/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data contract",
+      "url": "https://en.wikipedia.org/wiki/Data_contract",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

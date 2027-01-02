@@ -1,0 +1,38 @@
+{
+  "term": "Tracking error",
+  "aka": [],
+  "meaning": "Noisy horizontal bands and a jittering, bent picture on an old videotape because the player's reading heads do not follow the recorded stripes exactly.",
+  "definition": "Videotape playback fault in which heads drift off recorded tracks, producing noise bands.",
+  "phrases": [
+    "noisy stripes rolling across an old videotape picture",
+    "add that fuzzy horizontal band from worn tapes to my video",
+    "what did the adjustment knob on the video recorder fix",
+    "grandma's wedding cassette jumps and has a noisy strip along the bottom",
+    "pressing plus and minus on the vcr until the rented film stopped wobbling",
+    "bottom of the picture bends sideways and white streaks crawl upward",
+    "vcr playback wobble, noise bars",
+    "a record needle slips out of the groove, what is that with video cassettes"
+  ],
+  "examples": [
+    {
+      "work": "V/H/S",
+      "kind": "film",
+      "year": 2012,
+      "how": "Found tapes show noise bands and picture breakup."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Boris FX Post-Production Blog",
+      "url": "https://borisfx.com/blog/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tracking Error (AV Artifact Atlas)",
+      "url": "https://bavc.github.io/avaa/artifacts/tracking_error.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

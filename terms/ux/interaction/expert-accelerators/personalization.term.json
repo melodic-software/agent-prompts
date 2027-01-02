@@ -1,0 +1,44 @@
+{
+  "term": "Personalization",
+  "aka": [],
+  "meaning": "The app shows me other things than it shows my friend, because it has learned what I like, without my setting anything.",
+  "definition": "System-initiated tailoring of content or interface to an individual, based on data about them.",
+  "phrases": [
+    "why does my home page look different from my friend's",
+    "show each visitor what fits them without asking them",
+    "music app that makes me a playlist from my listening",
+    "our shop offers winter coats in hot countries, it should adapt to each customer by itself",
+    "netflix even gives me other cover pictures than my wife",
+    "i watched one cooking clip and now everything is about cooking",
+    "app adapts to each user automatically",
+    "like a barkeeper who pours my usual before i say a word"
+  ],
+  "examples": [
+    {
+      "work": "Netflix",
+      "kind": "software",
+      "year": null,
+      "how": "The home screen suggests titles based on earlier viewing."
+    },
+    {
+      "work": "Spotify",
+      "kind": "software",
+      "year": null,
+      "how": "Playlists are put together from each listener's habits."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Personalization",
+      "url": "https://en.wikipedia.org/wiki/Personalization",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Customization vs. Personalization in the User Experience",
+      "url": "https://www.nngroup.com/articles/customization-personalization/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

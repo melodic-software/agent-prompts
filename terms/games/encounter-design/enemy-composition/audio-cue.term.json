@@ -1,0 +1,51 @@
+{
+  "term": "Audio cue",
+  "aka": ["sound cue"],
+  "meaning": "A short, recognizable noise tells you that something happened or is about to, such as an enemy winding up, so you can react without looking.",
+  "definition": "Short, distinct sound with an assigned meaning, signaling an event, state or direction to a player or user.",
+  "phrases": [
+    "a noise that warns me before the enemy attacks",
+    "players miss the event when they are not looking at it",
+    "finding the way in The Last of Us Part II by listening",
+    "players keep getting shot from behind, how can i let them hear it coming",
+    "that noise in metal gear solid when a guard spots you",
+    "it goes ding and i know my health is low without checking",
+    "little noise that tells players something",
+    "on the field i have my whistle, what does a video game use"
+  ],
+  "examples": [
+    {
+      "work": "Street Fighter 6",
+      "kind": "game",
+      "year": 2023,
+      "how": "Optional sounds tell players about distance and hits without looking."
+    },
+    {
+      "work": "Left 4 Dead",
+      "kind": "game",
+      "year": 2008,
+      "how": "Special infected give themselves away by their own sounds."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Xbox Accessibility Guideline 103: Additional channels for visual and audio cues",
+      "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/103",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Report full edit version",
+      "url": "https://projekter.aau.dk/projekter/files/414942586/Report_FULL_edit_version.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game Design Deep Dive: Dynamic detection in Shadow Tactics",
+      "url": "https://gamedeveloper.com/design/game-design-deep-dive-dynamic-detection-in-i-shadow-tactics-i-",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

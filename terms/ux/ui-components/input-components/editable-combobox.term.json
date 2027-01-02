@@ -1,0 +1,31 @@
+{
+  "term": "Editable combobox",
+  "aka": [],
+  "meaning": "A field where you can type freely or pick from a list that opens below it, and typing shortens the list to what matches.",
+  "definition": "Combobox whose text input accepts typing, either free-form or filtering its popup options.",
+  "phrases": [
+    "dropdown I can also type into",
+    "long country list where typing a few letters narrows the choices",
+    "font size box in Word: pick a number or type my own",
+    "our job title list can't cover everything, people need to write in their own",
+    "old internet explorer address line, write one or open the list of earlier ones",
+    "i wrote something that isn't in the list and it still took it",
+    "dropdown that accepts custom text",
+    "like ordering from the card or telling the cook your own wish, in one field"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Combobox Pattern, ARIA Authoring Practices Guide",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/combobox/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Combo box",
+      "url": "https://en.wikipedia.org/wiki/Combo_box",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

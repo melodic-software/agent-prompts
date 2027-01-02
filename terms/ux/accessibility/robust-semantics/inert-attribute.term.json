@@ -1,0 +1,37 @@
+{
+  "term": "Inert attribute",
+  "aka": ["Inert"],
+  "meaning": "While a pop-up is open, everything behind it should be dead: no clicks, no stopping there with Tab, nothing read aloud, all switched off with one word in the code.",
+  "definition": "HTML attribute making an element's subtree non-interactive, unfocusable and hidden from assistive technology.",
+  "phrases": [
+    "Tab key still reaches buttons behind my open pop-up",
+    "switch off a whole part of a page for mouse, keyboard and speech",
+    "slide-out menu is closed but its links still get selected",
+    "cookie banner is up but people can still tab into the article underneath",
+    "when the windows save box is up the program behind only beeps, i want that online",
+    "the box is in front, but my clicks still go through to the stuff underneath",
+    "freeze everything behind dialog html",
+    "like a dust sheet over the back of the stage, but for a webpage"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "HTML Standard: User interaction",
+      "url": "https://html.spec.whatwg.org/multipage/interaction.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Motion: AnimatePresence",
+      "url": "https://motion.dev/docs/react-animate-presence",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTML inert global attribute - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/inert",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

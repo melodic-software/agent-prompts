@@ -1,0 +1,31 @@
+{
+  "term": "Multi-cloud",
+  "aka": [],
+  "meaning": "Using more than one of the big hosting companies at the same time instead of depending on just one.",
+  "definition": "Strategy of using services from two or more public cloud providers.",
+  "phrases": [
+    "use two big hosting providers at once",
+    "avoid being stuck with one vendor for servers",
+    "spread our apps across different cloud companies",
+    "what if our only provider goes down completely",
+    "some teams use one rented platform, others another",
+    "plan to not depend on a single host",
+    "run the same system on rival providers",
+    "we want the best tool from each online host"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "NIST SP 800-207: Zero Trust Architecture",
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DevOps: The Complete Guide To Culture, Technology, And Tools | Octopus",
+      "url": "https://octopus.com/devops/devops-approach/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

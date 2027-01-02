@@ -1,0 +1,38 @@
+{
+  "term": "K-means++",
+  "aka": [],
+  "meaning": "My automatic grouping into a fixed number of clusters turns out differently each time, so I want starting centers that are chosen at random but spread far apart.",
+  "definition": "Seeding method for k-means clustering that favors initial centers far from those already chosen.",
+  "phrases": [
+    "grouping gives a different and sometimes bad result on every run",
+    "how to choose good starting centers that are far from each other",
+    "two starting points landed in the same group of customers",
+    "bad first guesses ruin my customer segments, i want smarter first guesses",
+    "the default way scikit-learn picks the first centers",
+    "first center by lottery, the next one likelier the farther away it is",
+    "spread out random first centers",
+    "ice cream stands: first one anywhere, the next far from it, then see who walks where"
+  ],
+  "examples": [
+    {
+      "work": "scikit-learn",
+      "kind": "software",
+      "year": null,
+      "how": "Its k-means uses this way of starting by default."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Clustering performance evaluation, scikit-learn",
+      "url": "https://scikit-learn.org/stable/modules/clustering.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "K-means++",
+      "url": "https://en.wikipedia.org/wiki/K-means%2B%2B",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

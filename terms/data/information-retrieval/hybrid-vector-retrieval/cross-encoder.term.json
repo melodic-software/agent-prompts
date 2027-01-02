@@ -1,0 +1,31 @@
+{
+  "term": "Cross-encoder",
+  "aka": [],
+  "meaning": "An AI model reads the question and one candidate text together and gives a score for how well they fit: very accurate, but too slow to run on every text.",
+  "definition": "Neural model that reads query and document as one joint input and outputs a relevance score.",
+  "phrases": [
+    "model that reads question and document together and outputs one score",
+    "put my top 50 search hits in better order, accuracy first",
+    "nothing can be prepared beforehand because each pair needs its own pass",
+    "the first hits are roughly right, i need something smarter to reorder just those few",
+    "cohere rerank gets my question plus one text and returns a number",
+    "i glue question and passage together, send them through the model, and get one number",
+    "score question and text jointly, slow",
+    "like a judge who hears both sides in the same room, not from separate letters"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Retrieve and re-rank, Sentence Transformers documentation",
+      "url": "https://www.sbert.net/examples/sentence_transformer/applications/retrieve_rerank/README.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Poly-encoders: Architectures and Pre-training Strategies for Fast and Accurate Multi-sentence Scoring",
+      "url": "https://arxiv.org/abs/1905.01969",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

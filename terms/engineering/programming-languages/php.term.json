@@ -1,0 +1,43 @@
+{
+  "term": "PHP",
+  "aka": [],
+  "meaning": "A coding language that runs on the website's own computer and puts pages together before they are sent to visitors.",
+  "definition": "General-purpose scripting language used mainly for server-side web development.",
+  "phrases": [
+    "coding language that WordPress is written in",
+    "language that builds web pages on the server",
+    "code in a web page that visitors never see",
+    "i want to edit my blog theme files that run on the host",
+    "what facebook was first built with, and wikipedia too",
+    "files end in .p h p and have dollar signs before names",
+    "server side web scripting language",
+    "the elephant logo coding thing for websites"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "W3C: ESI Language Specification 1.0",
+      "url": "https://www.w3.org/TR/esi-lang/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WebAssembly Garbage Collection (WasmGC) now enabled by default in Chrome",
+      "url": "https://developer.chrome.com/blog/wasmgc",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of internet-related terms",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_internet-related_terms",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cross Site Scripting, OWASP",
+      "url": "https://owasp.org/www-community/attacks/xss/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

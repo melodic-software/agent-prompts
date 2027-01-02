@@ -1,0 +1,37 @@
+{
+  "term": "Bearer token",
+  "aka": [],
+  "meaning": "A secret string sent with each call that lets anyone who has it in, like cash or a concert ticket.",
+  "definition": "Security token usable by whoever holds it, without proving possession of a key.",
+  "phrases": [
+    "secret string in the Authorization header, what is that called",
+    "anyone who copies this key can use my account, what kind",
+    "login string that works for whoever holds it",
+    "how do apps send proof of login with every call",
+    "curl example has Authorization and a long random string",
+    "pass that works like cash, if stolen it still works",
+    "my API docs want a long code before each call",
+    "the word before the key in the authorization line"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "OAuth 2.0 access tokens",
+      "url": "https://oauth.net/2/access-tokens/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RFC 7662: OAuth 2.0 Token Introspection",
+      "url": "https://www.rfc-editor.org/rfc/rfc7662",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "NIST SP 800-63B",
+      "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

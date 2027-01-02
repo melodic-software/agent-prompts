@@ -1,0 +1,49 @@
+{
+  "term": "Memory allocator",
+  "aka": ["allocator"],
+  "meaning": "The part of a program’s machinery that hands out pieces of memory when asked and takes them back for reuse.",
+  "definition": "Component that manages a heap, handing out memory blocks on request and reclaiming freed ones.",
+  "phrases": [
+    "what actually runs when I call malloc and free",
+    "swap in jemalloc to make my server faster",
+    "thing that keeps track of free memory blocks",
+    "memory use stays high even after freeing everything",
+    "write my own memory handing-out code for a game engine",
+    "crash inside free, which part manages the heap",
+    "tcmalloc and mimalloc are what kind of thing",
+    "the memory giver library"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Scudo Hardened Allocator (LLVM documentation)",
+      "url": "https://llvm.org/docs/ScudoHardenedAllocator.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Magazines and Vmem: Extending the Slab Allocator to Many CPUs and Arbitrary Resources",
+      "url": "https://www.usenix.org/legacy/publications/library/proceedings/usenix01/full_papers/bonwick/bonwick_html/index.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Memory Allocator",
+      "url": "https://gee.cs.oswego.edu/dl/html/malloc.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Internal fragmentation",
+      "url": "https://en.wikipedia.org/wiki/Internal_fragmentation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Untangling Lifetimes: The Arena Allocator",
+      "url": "https://www.rfleury.com/p/untangling-lifetimes-the-arena-allocator",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

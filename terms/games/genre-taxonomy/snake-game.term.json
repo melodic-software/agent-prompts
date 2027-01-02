@@ -1,0 +1,51 @@
+{
+  "term": "Snake game",
+  "aka": ["snake"],
+  "meaning": "You steer a line that never stops moving and gets longer with each bite; touch the wall or your own tail and it is over.",
+  "definition": "Action game of steering an ever-growing line while avoiding walls and its own body.",
+  "phrases": [
+    "old phone game with a growing line that eats dots",
+    "I want a line that must not bump into its own tail",
+    "online game where glowing worms make each other crash",
+    "first thing to code as a beginner, something that crawls and grows",
+    "the hungry worm on my nokia 3310",
+    "i ate an apple, got longer, turned around and bit myself",
+    "growing tail eat dots grid",
+    "the worm that gets longer and longer and must not eat its own bum"
+  ],
+  "examples": [
+    {
+      "work": "Slither.io",
+      "kind": "game",
+      "year": 2016,
+      "how": "Many players' worms grow and make each other crash."
+    },
+    {
+      "work": "Snake",
+      "kind": "game",
+      "year": 1997,
+      "how": "The version on Nokia phones made the idea known worldwide."
+    },
+    {
+      "work": "Blockade",
+      "kind": "game",
+      "year": 1976,
+      "how": "Two players leave growing trails and try not to hit them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Player Experience and the Mathematics of Snake",
+      "url": "https://eprints.gla.ac.uk/395865/2/395865.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Snake (video game genre)",
+      "url": "https://en.wikipedia.org/wiki/Snake_(video_game_genre)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

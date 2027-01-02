@@ -1,0 +1,31 @@
+{
+  "term": "Cheat detection",
+  "aka": [],
+  "meaning": "Finding out which players in an online game play unfairly, for example because their aim is impossibly perfect or the numbers in their matches look inhuman.",
+  "definition": "Anti-cheat method that identifies cheaters by known cheat software or by behavior impossible for honest players.",
+  "phrases": [
+    "how do games notice that someone uses an aimbot",
+    "spot players whose headshot numbers are too good to be true",
+    "player turns and hits instantly every time, can we flag that automatically",
+    "i get reports about suspicious players all day, which ones really do it",
+    "counter-strike let experienced players review suspicious rounds and judge them guilty or not",
+    "one guy has 95 percent hits to the head and reacts in no time, something's off",
+    "find unfair players from statistics",
+    "exam supervisor here, somebody has every answer right in two minutes, how do games notice that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "A Systematic Review of Technical Defenses Against Software-Based Cheating in Online Multiplayer Games",
+      "url": "https://arxiv.org/html/2512.21377",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Cheating in online games",
+      "url": "https://en.wikipedia.org/wiki/Cheating_in_online_games",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

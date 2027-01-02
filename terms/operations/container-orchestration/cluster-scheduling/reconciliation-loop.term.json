@@ -1,0 +1,38 @@
+{
+  "term": "Reconciliation loop",
+  "aka": ["reconcile loop", "control loop", "controller reconciliation"],
+  "meaning": "A tireless helper compares again and again what should exist with what really exists, and fixes each difference, so deleted things come back by themselves.",
+  "definition": "Controller control loop that repeatedly drives observed state toward desired state.",
+  "phrases": [
+    "I deleted a running copy and a new one appeared within seconds",
+    "Software that keeps correcting reality until it matches my written wish",
+    "Manual changes on our servers are undone automatically after a moment",
+    "how do i write an operator that keeps repairing things until they match the yaml",
+    "argo cd with self heal puts back whatever i change by hand",
+    "i scale to zero by hand and something turns it back to three each time",
+    "observe, compare, act, repeat controller",
+    "gardener walks round all day putting each gnome back on its spot"
+  ],
+  "examples": [
+    {
+      "work": "Kubernetes",
+      "kind": "software",
+      "year": null,
+      "how": "Its controllers keep the cluster close to the declared state."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kubernetes: Controllers",
+      "url": "https://kubernetes.io/docs/concepts/architecture/controller/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is GitOps? | Octopus",
+      "url": "https://octopus.com/devops/gitops/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

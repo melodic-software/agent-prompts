@@ -1,0 +1,31 @@
+{
+  "term": "Crosstalk cancellation",
+  "aka": ["XTC"],
+  "meaning": "Processing that stops the left speaker reaching your right ear and vice versa, giving headphone-like 3D sound from speakers.",
+  "definition": "Filtering that cancels each loudspeaker’s signal at the opposite ear, letting binaural audio work over speakers.",
+  "phrases": [
+    "get 3D headphone effect from two speakers",
+    "soundbar makes noises seem behind me with no rear units",
+    "left speaker should only reach left ear",
+    "laptop speakers faking surround around my head",
+    "play ear recordings on desktop speakers correctly",
+    "virtual surround that only works in one seat",
+    "cancel the sound leaking to the other ear",
+    "why does the fake ears recording flatten on speakers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Spatial Audio | Android media | Android Developers",
+      "url": "https://developer.android.com/media/grow/spatial-audio?hl=en",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sensaura",
+      "url": "https://en.wikipedia.org/wiki/Sensaura",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "term": "Interleaved evaluation",
+  "aka": [
+    "Interleaving experiment",
+    "Interleaving",
+    "interleaved comparison",
+    "online interleaving"
+  ],
+  "meaning": "Comparing two ways of ordering search results by mixing both into one list for the same person, then seeing whose results get more clicks.",
+  "definition": "Online evaluation that merges two rankers' results into one list and credits clicks to the contributing ranker.",
+  "phrases": [
+    "splitting visitors into two groups takes too long to show which ranking is better",
+    "show results from both versions in one list and count the clicks",
+    "how do streaming services compare two recommendation orders with few viewers",
+    "only 500 searches a day, how do i still find out which of two rankings wins",
+    "netflix blog, two recommendation lists shuffled into one row to see which gets watched",
+    "one list, every other result is from the new version, and i count who gets clicked",
+    "blend two rankings, compare clicks",
+    "pepsi and coke on the same tray, which cup do people grab, but for search results"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Large-Scale Validation and Analysis of Interleaved Search Evaluation",
+      "url": "https://www.cs.cornell.edu/people/tj/publications/chapelle_etal_12a.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unbiased Learning-to-Rank with Biased Feedback",
+      "url": "https://arxiv.org/pdf/1608.04468",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

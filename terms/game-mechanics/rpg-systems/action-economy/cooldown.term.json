@@ -1,0 +1,45 @@
+{
+  "term": "Cooldown",
+  "aka": ["Ability cooldown", "CD"],
+  "meaning": "After you use a strong move, its button goes gray and you must wait some seconds or turns before you can use it again.",
+  "definition": "Lockout period, in seconds or turns, before a used ability becomes available again.",
+  "phrases": [
+    "why is my special move button gray for some seconds",
+    "stop players from using the strongest move over and over",
+    "shaded icons that slowly fill again in World of Warcraft",
+    "my big fireball won't fire again and i'm standing there with nothing to do",
+    "tracer's recall in overwatch counts down before i may press it again",
+    "numbers count down on top of the picture of my spell",
+    "wait before using skill again",
+    "my hero has to catch his breath before he can do the big trick twice"
+  ],
+  "examples": [
+    {
+      "work": "League of Legends",
+      "kind": "game",
+      "year": 2009,
+      "how": "Each champion's abilities recharge on visible timers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Glossary of video game terms",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Designing a deep strategy game with no random elements",
+      "url": "https://www.gamedeveloper.com/design/designing-a-deep-strategy-game-with-no-random-elements",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cooldown (Warcraft Wiki)",
+      "url": "https://warcraft.wiki.gg/wiki/Cooldown",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

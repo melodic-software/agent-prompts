@@ -1,0 +1,25 @@
+{
+  "term": "Rate-limited state",
+  "aka": ["Rate limited", "Throttled state"],
+  "meaning": "You did something too often in a short time, and the app makes you wait before you may do it again.",
+  "definition": "State in which requests are refused because a rate limit was exceeded.",
+  "phrases": [
+    "app says I sent too many and must wait",
+    "tell people how long until they can try again",
+    "chat assistant stopped answering until this evening because I asked so much",
+    "somebody hammers the resend code button and we have to slow them down",
+    "reddit says you are doing that too much, try again in 9 minutes",
+    "it says slow down and counts backwards before i can click again",
+    "too many attempts wait timer",
+    "mom says no more questions for ten minutes, but it's the app saying it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Manage costs effectively (Claude Code documentation)",
+      "url": "https://code.claude.com/docs/en/costs",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

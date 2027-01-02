@@ -1,0 +1,43 @@
+{
+  "term": "Blur",
+  "aka": ["blurring"],
+  "meaning": "Making a picture or part of it soft and fuzzy so that sharp edges and small details disappear.",
+  "definition": "Filtering that softens an image by averaging each pixel with its neighbors, removing fine detail.",
+  "phrases": [
+    "make the background soft and out of focus",
+    "my picture needs to look fuzzy behind the text",
+    "hide a face or license plate by smearing it",
+    "soften harsh edges in an image",
+    "the effect that makes everything look unsharp",
+    "frosted unclear look when a menu opens",
+    "how do I make things less crisp on purpose",
+    "smudgy soft filter for a photo"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Filter effects reference, Adobe Photoshop",
+      "url": "https://helpx.adobe.com/photoshop/using/filter-effects-reference.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "darktable 5.8 user manual - spektrafilm",
+      "url": "https://docs.darktable.org/usermanual/5.8/en/module-reference/processing-modules/spektrafilm/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Noise reduction",
+      "url": "https://en.wikipedia.org/wiki/Noise_reduction",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ImageMagick Examples - Resampling Filters",
+      "url": "https://usage.imagemagick.org/filter/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

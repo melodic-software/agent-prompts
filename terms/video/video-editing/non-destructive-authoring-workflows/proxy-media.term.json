@@ -1,0 +1,31 @@
+{
+  "term": "Proxy media",
+  "aka": ["proxy", "proxy files"],
+  "meaning": "Small, light copies of big camera files that you edit with so the computer keeps up. The full-quality originals come back for the final version.",
+  "definition": "Low-resolution or easily decoded copies of original footage, used for editing and swapped out for finishing.",
+  "phrases": [
+    "4K footage stutters on my laptop while I cut it",
+    "edit with small copies and export with the big originals",
+    "video looks blurry while editing but sharp after export",
+    "my old macbook chokes on the drone shots and i can't afford a new one",
+    "premiere has a button that flips between the light files and the real ones",
+    "i cut with a fuzzy version and the pretty one comes back at the end",
+    "lightweight stand-in files for editing",
+    "a stunt double for my huge camera files that does the hard work"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Offline editing",
+      "url": "https://en.wikipedia.org/wiki/Offline_editing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to Choose the Right Codec for Every Project",
+      "url": "https://blog.frame.io/2017/02/15/choose-the-right-codec/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

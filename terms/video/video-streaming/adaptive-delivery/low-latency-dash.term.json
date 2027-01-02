@@ -1,0 +1,31 @@
+{
+  "term": "Low-latency DASH",
+  "aka": ["LL-DASH"],
+  "meaning": "Live internet video, made with the open international standard, not a phone maker's own, sent in bits while each piece is still being made, so viewers lag only seconds.",
+  "definition": "MPEG-DASH live delivery mode sending each media segment in chunks while it is still being produced.",
+  "phrases": [
+    "cut the thirty second delay of our live web broadcast",
+    "neighbors cheer the goal long before my stream shows it",
+    "live auction video on Android and web must be nearly immediate",
+    "our betting site streams to android and the pictures come twenty seconds too late, no apple stuff",
+    "the dash.js demo that stays only three seconds behind the real clock",
+    "video piece arrives in crumbs while the server is still baking it, in chrome",
+    "mpd live stream, few seconds behind",
+    "serve the soup by the spoon while it still cooks, for every brand of phone"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "FFmpeg formats documentation",
+      "url": "https://ffmpeg.org/ffmpeg-formats.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RFC 9317: Operational Considerations for Streaming Media",
+      "url": "https://www.rfc-editor.org/rfc/rfc9317.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

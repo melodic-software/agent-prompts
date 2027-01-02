@@ -1,0 +1,37 @@
+{
+  "term": "State layer",
+  "aka": ["state overlay"],
+  "meaning": "A thin see-through film of color over a button or list row that shows it is being pointed at, selected by keyboard or pressed.",
+  "definition": "Semi-transparent overlay of fixed opacity signaling an interface element's interaction state.",
+  "phrases": [
+    "list row gets slightly darker when my mouse is over it",
+    "show hover and press without a separate color for every button",
+    "faint see-through color appears over Android buttons when I press them",
+    "my buttons give no feeling of being touched, what can i lay over them",
+    "gmail's round icons, a faint gray circle shows up when my mouse comes near",
+    "when i hold my finger on a row it gets a darker see-through coat",
+    "hover press overlay opacity button",
+    "tinted foil on a window, thin when i point at it, thicker when i push"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Ripple, Material Web",
+      "url": "https://material-web.dev/components/ripple/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Interaction states",
+      "url": "https://playbook.ebay.com/foundations/interaction-states",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Color",
+      "url": "https://jkguidaven.github.io/tessera-ui/design-language/color",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

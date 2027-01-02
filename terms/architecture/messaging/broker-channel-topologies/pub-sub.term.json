@@ -1,0 +1,38 @@
+{
+  "term": "Pub/sub",
+  "aka": ["publish-subscribe", "publish-subscribe messaging"],
+  "meaning": "A sender announces something once under a subject, without knowing who listens, and everyone who signed up for that subject gets their own copy.",
+  "definition": "Messaging style in which each message published to a message topic reaches every subscriber.",
+  "phrases": [
+    "tell many programs about a new order without knowing them",
+    "each interested program should get its own copy of the news",
+    "smart home sensor value should reach several apps at once",
+    "every time we add an app we must change the sender, i'm sick of it",
+    "redis clients subscribe to a channel and all of them hear it, what's that style",
+    "i shout once and all five programs hear it",
+    "broadcast events to all subscribers",
+    "like a magazine, it's printed once and whoever subscribed finds it at the door"
+  ],
+  "examples": [
+    {
+      "work": "Redis",
+      "kind": "software",
+      "year": null,
+      "how": "Clients publish to channels that other clients subscribe to."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Publisher-Subscriber pattern - Azure Architecture Center",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/publisher-subscriber",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Publish-Subscribe Channel - Enterprise Integration Patterns",
+      "url": "https://www.enterpriseintegrationpatterns.com/patterns/messaging/PublishSubscribeChannel.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

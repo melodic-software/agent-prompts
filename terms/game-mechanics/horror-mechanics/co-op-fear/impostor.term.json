@@ -1,0 +1,38 @@
+{
+  "term": "Impostor",
+  "aka": ["imposter", "hidden traitor"],
+  "meaning": "One person in the group secretly works against everyone else while pretending to be an ordinary member, and the others must work out who it is.",
+  "definition": "Hidden traitor role in social deduction games that poses as crew while sabotaging or eliminating them.",
+  "phrases": [
+    "someone in our crew is secretly the bad guy and lies about it",
+    "I want one player to pretend to be normal while sabotaging the rest",
+    "the hidden killer on the spaceship in Among Us",
+    "how do i lie convincingly when the others ask where i was",
+    "one of the men at the antarctic station is not human in the thing",
+    "everyone else repairs stuff, i only act busy, and then they point at me",
+    "fake crewmate secretly sabotaging",
+    "a wolf dressed up as a sheep sits at our table"
+  ],
+  "examples": [
+    {
+      "work": "Among Us",
+      "kind": "game",
+      "year": 2018,
+      "how": "Hidden crew members sabotage a ship and eliminate the others"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Game Design",
+      "url": "https://learn.unity.com/pathway/game-development/unit/planning-a-game/tutorial/game-design.md?language=en",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Among Us",
+      "url": "https://en.wikipedia.org/wiki/Among_Us",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

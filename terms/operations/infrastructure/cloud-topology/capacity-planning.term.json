@@ -1,0 +1,37 @@
+{
+  "term": "Capacity planning",
+  "aka": [],
+  "meaning": "Working out ahead of time how many machines and how much storage will be needed for expected growth and busy days, so they are ready when demand arrives.",
+  "definition": "Forecasting demand and provisioning resources in time to meet performance targets without costly overprovisioning.",
+  "phrases": [
+    "our shop crashed on Black Friday because we had too few servers",
+    "estimate how many servers we need for next year",
+    "game launch next month, how many machines should we order",
+    "tax deadline is in april, how much hardware will it take, asked in january",
+    "pokemon go got fifty times the players they had reckoned with at launch",
+    "i draw our visitor line into next year and see when it hits the ceiling",
+    "forecast server needs for growth",
+    "like a caterer counting guests before ordering plates, but for computers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Test your service's performance - Service Manual - GOV.UK",
+      "url": "https://www.gov.uk/service-manual/operations/load-and-performance-testing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Capacity planning",
+      "url": "https://en.wikipedia.org/wiki/Capacity_planning",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Introduction, Site Reliability Engineering",
+      "url": "https://sre.google/sre-book/introduction/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

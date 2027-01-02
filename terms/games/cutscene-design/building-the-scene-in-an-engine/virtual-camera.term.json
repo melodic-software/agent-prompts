@@ -1,0 +1,44 @@
+{
+  "term": "Virtual camera",
+  "aka": ["VCam"],
+  "meaning": "Someone walks around holding a tablet like a film camera, and it shows and records a digital world from wherever they point it.",
+  "definition": "Camera within a digital scene, on set often operated through a tracked handheld device.",
+  "phrases": [
+    "use my tablet like a real camera inside a 3D scene",
+    "natural handheld shake for a shot in a computer animated film",
+    "director walks through an empty room and films a digital jungle",
+    "camera moves in my animated film feel robotic, i want to hold something and walk them",
+    "how the 2019 lion king crew pushed real dollies to film a savanna that wasn't there",
+    "i wave the ipad around and on its screen the 3d castle moves with me",
+    "tablet as handheld viewfinder for 3d",
+    "a magic window you carry about, wherever you aim it, the fairy world gets filmed"
+  ],
+  "examples": [
+    {
+      "work": "Avatar",
+      "kind": "film",
+      "year": 2009,
+      "how": "The director used a handheld display to film the digital world."
+    }
+  ],
+  "sources": [
+    {
+      "title": "What Is Mixed Reality Capture? How VR Demo Videos Work",
+      "url": "https://unity.com/glossary/mixed-reality-capture",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Scan&Paint: Image-based Projection Painting",
+      "url": "https://reality.tf.fau.de/publications/lgdv/klein2021scan/klein2021scan.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Virtual camera system",
+      "url": "https://en.wikipedia.org/wiki/Virtual_camera_system",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

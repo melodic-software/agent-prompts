@@ -1,0 +1,31 @@
+{
+  "term": "Indeterminate checkbox",
+  "aka": ["mixed-state checkbox", "tri-state checkbox"],
+  "meaning": "The little square above a list shows a dash instead of a tick, because only some of the items below it are ticked.",
+  "definition": "Checkbox in the indeterminate state, signaling that its child items are only partly checked.",
+  "phrases": [
+    "a dash instead of a check mark in the select-all box",
+    "show that only part of a group has been chosen",
+    "small line in the top box when some Gmail messages are picked",
+    "user selected 3 of 10 rows, neither ticked nor empty is right for the top square",
+    "windows features window shows a filled square when only part of a group is on",
+    "the square has a minus in it, not a hook, and it isn't empty either",
+    "half selected parent tick box",
+    "is that square yes or no, it looks like it says sort of"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Checkbox Pattern (W3C ARIA Authoring Practices Guide)",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/checkbox/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Checkbox",
+      "url": "https://en.wikipedia.org/wiki/Checkbox",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

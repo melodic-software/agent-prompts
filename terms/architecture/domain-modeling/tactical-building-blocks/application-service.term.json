@@ -1,0 +1,37 @@
+{
+  "term": "Application service",
+  "aka": [],
+  "meaning": "A thin part of the program that takes one user request, fetches the right business objects, lets them do the deciding, and saves the result.",
+  "definition": "Stateless operation that carries out a use case by coordinating domain objects and transactions, without business rules.",
+  "phrases": [
+    "Where do I put code that only loads, calls and saves things?",
+    "I want screens and business rules separated by a thin coordinating step",
+    "My web controller opens the transaction, loads the order and sends emails",
+    "my web controllers are fat, and the phone app needs the very same steps",
+    "the use case classes in uncle bob's clean architecture that only direct the others",
+    "one method per button: fetch the order, tell it to cancel, save it",
+    "thin coordinator without business rules",
+    "a film director who plays no part himself, he only tells everyone when to act"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Application Services (ABP documentation)",
+      "url": "https://abp.io/docs/latest/framework/architecture/domain-driven-design/application-services",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Use tactical DDD to design microservices",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/microservices/model/tactical-ddd",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Effective Aggregate Design Part II",
+      "url": "https://www.dddcommunity.org/wp-content/uploads/files/pdf_articles/Vernon_2011_2.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

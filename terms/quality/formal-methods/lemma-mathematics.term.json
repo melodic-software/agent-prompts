@@ -1,0 +1,55 @@
+{
+  "term": "Lemma (mathematics)",
+  "aka": ["lemma"],
+  "meaning": "A small result that you prove first because you need it to prove the bigger thing.",
+  "definition": "Proven proposition used mainly as a stepping stone to a larger theorem.",
+  "phrases": [
+    "Split my big proof into smaller helper results",
+    "What do you call a helper theorem?",
+    "The proof assistant needs an intermediate fact first",
+    "Prove a small claim once and reuse it",
+    "In Lean, what is the auxiliary statement before the main one?",
+    "Mini proof used inside a larger proof",
+    "lemon thing in math before the theorem",
+    "My verifier is stuck; give it a stepping stone"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Fully Dynamic Approximation of LIS in Polylogarithmic Time",
+      "url": "https://arxiv.org/pdf/2011.09761",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "cs.ox.ac.uk",
+      "url": "https://www.cs.ox.ac.uk/files/3449/PRG121.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Lemma (mathematics)",
+      "url": "https://en.wikipedia.org/wiki/Lemma_(mathematics)",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "LEMMA Definition & Meaning | Dictionary.com",
+      "url": "https://www.dictionary.com/browse/lemma",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "LEMMA | English meaning - Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/lemma",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "lemma from FOLDOC",
+      "url": "https://foldoc.org/lemma",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

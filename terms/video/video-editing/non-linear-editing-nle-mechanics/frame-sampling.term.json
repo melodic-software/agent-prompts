@@ -1,0 +1,37 @@
+{
+  "term": "Frame sampling",
+  "aka": ["nearest frame"],
+  "meaning": "Slowed-down video stutters, because the program simply shows some pictures twice, or skips some when it is sped up, without making new ones.",
+  "definition": "Retiming or frame-rate conversion method that repeats or drops existing frames, creating no new ones.",
+  "phrases": [
+    "slow motion stutters but every single picture is sharp",
+    "change the speed of a clip without ghosting or warped edges",
+    "old game recording should stay crisp when I slow it down",
+    "i sped up my drawing video and don't want any smeared lines",
+    "premiere's plainest choice for changing speed, no ghosts, no melting, just repeats",
+    "step by step i see the same picture twice, then the next one twice",
+    "repeat or drop pictures speed change",
+    "like a flipbook where somebody copied every page twice"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Apply time interpolation methods in Premiere | Premiere",
+      "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/change-clip-speed/apply-time-interpolation-methods-to-adjust-clip-speed.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Conform frame sizes and rates in Final Cut Pro for Mac - Apple Support",
+      "url": "https://support.apple.com/guide/final-cut-pro/conform-frame-sizes-and-rates-ver3363b44e/mac",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to Edit Slow-Motion Video | Frame Rates and Optical Flow | FilmDaft",
+      "url": "https://filmdaft.com/guide-how-to-edit-awesome-slow-motion-video-with-video-examples/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

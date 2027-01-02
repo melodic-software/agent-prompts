@@ -1,0 +1,49 @@
+{
+  "term": "Facial action unit",
+  "aka": ["Action unit", "AU"],
+  "meaning": "One single, numbered basic movement of a face, such as raising the inner brows, from which whole expressions are put together.",
+  "definition": "Smallest visible facial movement coded in FACS, produced by one or more muscles.",
+  "phrases": [
+    "what is the number for wrinkling the nose",
+    "split a smile into its separate muscle movements for my face controls",
+    "software that reads faces from video gives me codes like 12 and 6",
+    "i need to switch on just the cheek raise, without the rest of the smile",
+    "openface gives me a column called au06, what does that one stand for",
+    "the inner part of the forehead goes up and looks sad, that is number one",
+    "one numbered muscle move, face",
+    "like one piano key of the face, while a whole expression is the chord"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Semantic 3D Motion Retargeting for Facial Animation",
+      "url": "https://www.staff.ncl.ac.uk/q.c.vuong/pdfs/Curioetal2006.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Action unit intensity regression for facial MoCap aimed towards digital humans",
+      "url": "https://link.springer.com/article/10.1007/s11042-024-19400-8",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "2007 facial animation survey bookchapter",
+      "url": "https://graphics.cs.uh.edu/wp-content/uploads/papers/2007/2007_facial_animation_survey_bookchapter.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "MA scriptie R Paul",
+      "url": "https://essay.utwente.nl/fileshare/file/59640/MA_scriptie_R_Paul.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Facial Action Coding System",
+      "url": "https://en.wikipedia.org/wiki/Facial_Action_Coding_System",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

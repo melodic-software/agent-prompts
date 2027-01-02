@@ -1,0 +1,41 @@
+{
+  "term": "Effectively-once processing",
+  "aka": ["effectively-once delivery", "effectively-once semantics", "exactly-once processing"],
+  "meaning": "A message may arrive several times, but its result counts only once, because repeats are recognized or do no further harm.",
+  "definition": "Processing in which redelivery may occur but each message's effect is applied only once.",
+  "phrases": [
+    "repeats may arrive but the account must be charged a single time",
+    "totals stay correct even after a crash and a second attempt",
+    "ad clicks were counted double after the stream program restarted",
+    "after a crash the stream job replays records, but the sums must not change",
+    "kafka streams promises correct totals although records may be read again after a crash",
+    "i send the same record three times and the counter goes up by one",
+    "duplicates arrive, result counts one time",
+    "teacher calls my name twice, but i only get one mark in the book",
+    "exactly-once semantics",
+    "effectively-once",
+    "exactly-once"
+  ],
+  "examples": [
+    {
+      "work": "Apache Flink",
+      "kind": "software",
+      "year": null,
+      "how": "Restores saved state after a failure so that results count once."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Messaging - Apache Pulsar",
+      "url": "https://pulsar.apache.org/docs/concepts-messaging/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Democratizing Scalable Cloud Applications: Transactional Stateful Functions on Streaming Dataflows",
+      "url": "https://arxiv.org/pdf/2512.17429",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Pointer compression",
+  "aka": ["compressed pointers", "compressed oops"],
+  "meaning": "Store the links between objects in half the space, as short distances from a fixed starting point instead of full-length addresses, so the same data takes less memory.",
+  "definition": "Storing references as 32-bit offsets from a base address instead of 64-bit pointers.",
+  "phrases": [
+    "links between objects take 8 bytes each, can they take 4",
+    "want my program on a 64-bit machine to use less memory for links",
+    "Java needs noticeably more memory once its limit passes 32 gigabytes",
+    "64-bit links eat up my ram although i never use more than 4 gb",
+    "chrome's v8 saved a lot of memory by storing addresses in 32 bits",
+    "i set java to 33 gb and it holds less than it did with 31",
+    "32 bit offsets instead of addresses",
+    "everyone lives in the same town, so leave it out and write only the house number"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Pointer compression in V8",
+      "url": "https://v8.dev/blog/pointer-compression",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CompressedOops (OpenJDK Wiki)",
+      "url": "https://wiki.openjdk.org/display/HotSpot/CompressedOops",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

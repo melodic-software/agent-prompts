@@ -1,0 +1,31 @@
+{
+  "term": "Tile variation",
+  "aka": ["tile variant", "random tile"],
+  "meaning": "Several slightly different pictures for the same kind of ground, mixed by chance, so a large meadow does not show one square repeated over and over.",
+  "definition": "Interchangeable tile images for one tile type, usually weighted random picks, to hide repetition.",
+  "phrases": [
+    "my grass field looks like the same square copied everywhere",
+    "mix a few different grass pictures by chance",
+    "rare flowers or cracks scattered across a plain floor",
+    "you notice from a mile away that my lawn is one picture repeated",
+    "minecraft turns its dirt pictures around at random so the repeat isn't obvious",
+    "some floor pieces have a pebble or a little crack, others are plain",
+    "random different grass pictures less repetitive",
+    "when i lay parquet i shuffle boards from several packs so no pattern shows"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Using TileMaps — Godot Engine (3.3) documentation in English",
+      "url": "https://docs.godotengine.org/en/3.3/tutorials/2d/using_tilemaps.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "2-edge Wang Tiles",
+      "url": "https://www.boristhebrave.com/permanent/24/06/cr31/stagecast/wang/2edge.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

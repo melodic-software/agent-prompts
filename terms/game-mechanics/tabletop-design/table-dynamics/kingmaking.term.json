@@ -1,0 +1,45 @@
+{
+  "term": "Kingmaking",
+  "aka": ["kingmaker problem", "Kingmaker scenario"],
+  "meaning": "Somebody who can no longer win still decides which of the others does, just through their last move.",
+  "definition": "Player unable to win deciding, deliberately or not, who does.",
+  "phrases": [
+    "he could not win anymore, so he just handed the victory to her",
+    "how to keep a losing player from deciding who comes first",
+    "Catan: the last-placed player traded everything to one of the leaders",
+    "i played better all evening and lost because a third person had a favorite",
+    "he knew he was done in risk, threw all his armies at me and she won",
+    "i'm last, i can only hurt red or blue, and whoever i hurt loses",
+    "hopeless player decides the winner",
+    "tiny party with no chance decides which big one governs, but at a board game"
+  ],
+  "examples": [
+    {
+      "work": "Catan",
+      "kind": "game",
+      "year": 1995,
+      "how": "A player far behind can still trade with or block a leader."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kingmaker scenario",
+      "url": "https://en.wikipedia.org/wiki/Kingmaker_scenario",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Solving the three-player problem - Skeleton Code Machine",
+      "url": "https://www.skeletoncodemachine.com/p/three-player-problem",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game Balance Concepts | A continued experiment in game design and teaching",
+      "url": "https://gamebalanceconcepts.wordpress.com/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

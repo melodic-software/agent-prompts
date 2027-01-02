@@ -1,0 +1,44 @@
+{
+  "term": "Ray-traced shadows",
+  "aka": ["RT shadows"],
+  "meaning": "Shadows in a game that are crisp at an object's base and softer farther away, without blocky edges, because the computer checks the straight line to each lamp.",
+  "definition": "Shadows computed by tracing rays from surface points toward lights to test visibility.",
+  "phrases": [
+    "shadow edges in my game are jagged blocks, I want them true to life",
+    "shadow sharp at the foot of a pole and blurry at its tip",
+    "which option in Shadow of the Tomb Raider makes candle shadows soft",
+    "stair edges on every shadow, i have a strong card and want exact ones",
+    "call of duty modern warfare from 2019, extra setting for truer shadows",
+    "lamp post shadow crisp at the base, fuzzy at the end, and no crawling edges",
+    "exact shadows graphics card rays",
+    "stretch a string from the floor to the lamp, if it touches something it is dark there"
+  ],
+  "examples": [
+    {
+      "work": "Cyberpunk 2077",
+      "kind": "game",
+      "year": 2020,
+      "how": "Offers them as part of its ray-traced lighting."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unity HDRP: Ray-Traced Shadows",
+      "url": "https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@14.0/manual/Ray-Traced-Shadows.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ray tracing (graphics)",
+      "url": "https://en.wikipedia.org/wiki/Ray_tracing_(graphics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RTXPT/Docs/intro-sample.md at main · NVIDIA-RTX/RTXPT · GitHub",
+      "url": "https://github.com/NVIDIA-RTX/RTXPT/blob/main/Docs/intro-sample.md",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

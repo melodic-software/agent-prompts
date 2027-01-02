@@ -1,0 +1,31 @@
+{
+  "term": "Build matrix",
+  "aka": ["matrix build", "job matrix"],
+  "meaning": "I want the same automated checks to run on every combination of operating system and language version, without writing each combination out by hand.",
+  "definition": "Job configuration that expands lists of variables into one job for each combination.",
+  "phrases": [
+    "run my tests on Windows, Mac and Linux with three Python versions",
+    "it works on my version but breaks for users on an older one",
+    "a GitHub project page shows one check repeated for many system versions",
+    "customers on an old node version complain because we only ever test the newest",
+    "travis page with a row for linux, one for osx and each ruby version",
+    "i wrote three systems and four versions in the file and twelve jobs appeared",
+    "test all os version combinations automatically",
+    "every shirt with every pair of trousers, try them all, but with computers and programs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Build Matrix, Travis CI documentation",
+      "url": "https://docs.travis-ci.com/user/build-matrix/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "25 Great CI/CD Tools And How To Choose | Octopus",
+      "url": "https://octopus.com/devops/ci-cd/ci-cd-tools/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Mean free path",
+  "aka": ["MFP", "scattering distance"],
+  "meaning": "How far light travels on average inside skin, wax, milk or fog before it hits something and changes direction or is swallowed; larger values look softer and more see-through.",
+  "definition": "Average distance light travels in a medium before being scattered or absorbed.",
+  "phrases": [
+    "my character looks like wax because light goes too far under the skin",
+    "setting for how deep red light travels inside an ear",
+    "how far light gets in thick fog before it bumps into a droplet",
+    "my marble statue looks like plastic, light should sink in deeper before turning",
+    "holding a flashlight behind my fingers, how deep does the red travel",
+    "i raise the radius for red and the ears start to glow",
+    "average travel before light gets deflected",
+    "walking blindfolded through a crowd, how many steps until i bump into someone"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "OpenPBR Surface specification",
+      "url": "https://academysoftwarefoundation.github.io/OpenPBR/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mean free path",
+      "url": "https://en.wikipedia.org/wiki/Mean_free_path",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

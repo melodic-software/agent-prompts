@@ -1,0 +1,37 @@
+{
+  "term": "Halation",
+  "aka": ["film halation"],
+  "meaning": "In movies shot on real film, a soft reddish glow bleeds around lamps and bright edges, because light bounced back inside the film itself.",
+  "definition": "Glow around bright highlights from light reflecting off the film base and re-exposing the emulsion.",
+  "phrases": [
+    "reddish glow around street lamps in movies shot on film",
+    "make my digital video glow around lights like old film",
+    "red halos around neon signs in night photos",
+    "neon in my night clip is too clean, should have that warm bleeding edge",
+    "cinestill 800t photos with the red ring around every bulb",
+    "around the candle there is an orange-red fuzz, but only in the old movie",
+    "red glow around lights, celluloid",
+    "why do traffic lights in analog photos look like they have a rash"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "darktable 5.8 user manual - spektrafilm",
+      "url": "https://docs.darktable.org/usermanual/5.8/en/module-reference/processing-modules/spektrafilm/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Halation",
+      "url": "https://en.wikipedia.org/wiki/Halation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary Film Terms | Film Connection",
+      "url": "https://filmconnection.com/glossary-film-terms/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

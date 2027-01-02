@@ -1,0 +1,25 @@
+{
+  "term": "Preload scanner",
+  "aka": ["Lookahead pre-parser", "Speculative parser"],
+  "meaning": "While the browser is stuck waiting for a script, a helper reads further ahead in the page's code and already starts fetching the pictures and files it finds.",
+  "definition": "Secondary HTML parser that fetches resources ahead while the main parser is blocked.",
+  "phrases": [
+    "why are images already downloading while a script still blocks the page",
+    "make the browser find my main picture sooner while the page loads",
+    "main photo of a news page loads late because a script inserts it",
+    "my big picture comes in through css and arrives last, who looks for files",
+    "webpagetest chart shows pictures starting before the blocking script has ended",
+    "script at the top stops everything, yet files below it are already loading",
+    "browser looks ahead for files",
+    "does the browser have a kitchen boy who reads ahead and gets the eggs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Don't fight the browser preload scanner",
+      "url": "https://web.dev/articles/preload-scanner",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

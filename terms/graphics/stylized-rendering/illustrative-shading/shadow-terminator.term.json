@@ -1,0 +1,43 @@
+{
+  "term": "Shadow terminator",
+  "aka": ["terminator"],
+  "meaning": "The line across a ball or 3D model where the lit side ends and the side facing away from the lamp begins, like day and night on the moon.",
+  "definition": "Shadow boundary where a surface turns from the light, prone to jagged artifacts on coarse meshes.",
+  "phrases": [
+    "jagged dark blocks on my smooth low-poly ball near the dark side",
+    "fix faceted edge between light and dark on a smoothed model",
+    "render shows triangles where the light fades on a round shape",
+    "more polygons would fix the stair pattern at the dark edge, but i cannot afford them",
+    "blender got an offset setting in 2.90 against dark zigzags on coarse balls",
+    "the ball looks smooth in the bright part, then comes a row of black triangles",
+    "black zigzag smooth shaded low poly",
+    "my bowl is round but the shade on it has corners where it turns dark"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Shadow Terminators",
+      "url": "https://docs.openmoonray.org/user-reference/how-to-guides/shadow-terminators",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Mitchell team fortress",
+      "url": "https://www.cs.princeton.edu/courses/archive/fall07/cos597B/papers/mitchell-team-fortress.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "“Taming the Shadow Terminator”",
+      "url": "https://history.siggraph.org/learning/taming-the-shadow-terminator",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "DISNEY ANIMATION",
+      "url": "https://disneyanimation.com/publications/taming-the-shadow-terminator",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

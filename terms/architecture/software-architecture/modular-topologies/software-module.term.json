@@ -1,0 +1,38 @@
+{
+  "term": "Software module",
+  "aka": ["module"],
+  "meaning": "A large program is divided into self-contained parts. Each part does its own job, shows the others only a few ways to use it, and keeps the rest inside.",
+  "definition": "Self-contained unit of a program that exposes an interface and hides its implementation.",
+  "phrases": [
+    "my whole program is in one huge file, what are separate parts called",
+    "how to divide code into parts that can be changed independently",
+    "in Python I write import math, what is the thing I import",
+    "want to put my helper functions in their own file and show others only three of them",
+    "in linux i can load a driver piece into the running system with modprobe",
+    "this file has its own functions, some i may call and some are private",
+    "self-contained code part, private inside",
+    "like drawers in a cupboard, one for sewing, one for tools, but inside a program"
+  ],
+  "examples": [
+    {
+      "work": "Python",
+      "kind": "software",
+      "year": null,
+      "how": "Each source file can be imported by others as a module."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Modular programming",
+      "url": "https://en.wikipedia.org/wiki/Modular_programming",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Modular Monolith: A Primer",
+      "url": "https://www.kamilgrzybek.com/blog/posts/modular-monolith-primer",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

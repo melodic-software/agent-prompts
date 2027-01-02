@@ -1,0 +1,31 @@
+{
+  "term": "Reference line",
+  "aka": [],
+  "meaning": "An extra straight line across the chart marks a value to compare with, such as the average or last year's figure, so I see what lies above or below.",
+  "definition": "Line marking a constant, average, target or model for comparison with the data.",
+  "phrases": [
+    "straight line across the bars that shows the average",
+    "mark last year's level so people see who is above it",
+    "doctor's chart with a line for what is normal",
+    "readers should see at a glance which shops sell more than the typical one",
+    "the world record line that moves with the swimmers on TV",
+    "a dashed line goes through all the columns and says average",
+    "line for comparing with average",
+    "pencil marks on the door frame, plus one line for how tall dad is"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Reference lines: horizontal, vertical, and diagonal, ggplot2",
+      "url": "https://ggplot2.tidyverse.org/reference/geom_abline.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reference Lines, Bands, Distributions, and Boxes, Tableau",
+      "url": "https://help.tableau.com/current/pro/desktop/en-us/reference_lines.htm",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

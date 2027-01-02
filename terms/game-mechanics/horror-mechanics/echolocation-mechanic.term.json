@@ -1,0 +1,39 @@
+{
+  "term": "Echolocation mechanic",
+  "aka": ["Echolocation"],
+  "meaning": "You are blind or in total darkness and must make noise to see: each sound briefly draws the outlines of the surroundings, but monsters hear it too.",
+  "definition": "Perception mechanic in which emitted sound briefly reveals the surroundings.",
+  "phrases": [
+    "game where the screen is black until you clap or tap",
+    "let a blind hero see the room by tapping a cane",
+    "each noise shows the walls as lines, but the monster comes",
+    "players should have to choose between seeing and staying hidden in pitch dark",
+    "dark echo on my phone, where footsteps shoot out as lines",
+    "i throw a bottle, the kitchen's outline flashes up, then it's black again",
+    "see by making noise dark game",
+    "can i be a bat that screams to find the walls"
+  ],
+  "examples": [
+    {
+      "work": "Perception",
+      "kind": "game",
+      "year": 2017,
+      "how": "A blind woman taps her cane to sense a haunted house."
+    }
+  ],
+  "sources": [
+    {
+      "title": "[2208.14573] Uncovering Visually Impaired Gamers’ Preferences for Spatial Awareness Tools Within Video Games",
+      "url": "https://ar5iv.labs.arxiv.org/html/2208.14573",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Perception (video game)",
+      "url": "https://en.wikipedia.org/wiki/Perception_(video_game)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

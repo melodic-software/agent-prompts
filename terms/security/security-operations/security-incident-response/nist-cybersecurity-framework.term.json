@@ -1,0 +1,31 @@
+{
+  "term": "NIST Cybersecurity Framework",
+  "aka": ["NIST CSF", "CSF"],
+  "meaning": "A widely used voluntary US government guide that helps any organization manage its risk from hackers, arranged around six words, from govern and identify to recover.",
+  "definition": "Voluntary NIST framework of cybersecurity outcomes in six functions: Govern, Identify, Protect, Detect, Respond, Recover.",
+  "phrases": [
+    "guide with govern, identify, protect, detect, respond and recover",
+    "want a recognized structure for our whole company's protection against hackers",
+    "customer asks how mature our security is across six areas",
+    "small company, no idea where to start with security, need a recognized american guide for everything",
+    "a wheel with five colored slices and govern in the middle, about protection from hackers",
+    "i fill in where we stand today and where we want to be, under six headings",
+    "voluntary us cyber risk guide",
+    "insurance man asks which american guideline we follow for cyber risk, something with five or six verbs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Cybersecurity Framework (NIST)",
+      "url": "https://www.nist.gov/cyberframework",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "NIST Cybersecurity Framework",
+      "url": "https://en.wikipedia.org/wiki/NIST_Cybersecurity_Framework",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

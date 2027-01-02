@@ -1,0 +1,37 @@
+{
+  "term": "Parameter estimation",
+  "aka": [],
+  "meaning": "My simulated ball should bounce like the filmed one. I want the computer to work out which weight, friction or stiffness values make both agree.",
+  "definition": "Fitting a model's unknown parameters, such as mass or friction, to measured data.",
+  "phrases": [
+    "find the friction value that makes my simulation match the video",
+    "stop guessing the stiffness numbers for my simulated cloth",
+    "work out a ball's bounciness from a phone clip",
+    "i try friction numbers by hand until both balls stop together, automate it",
+    "pendulum video from physics class, let a program fit the damping",
+    "i press go and the program changes bounce and weight until both balls fly alike",
+    "fit simulation numbers to video",
+    "like tasting a soup and working out how much salt went in, but for physics settings"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What Is Parameter Estimation?",
+      "url": "https://www.mathworks.com/discovery/parameter-estimation.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Parameter Estimation",
+      "url": "https://doc.comsol.com/6.3/doc/com.comsol.help.comsol/comsol_ref_solver.36.081.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Mixture model",
+      "url": "https://en.wikipedia.org/wiki/Mixture_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

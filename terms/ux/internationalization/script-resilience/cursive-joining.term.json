@@ -1,0 +1,31 @@
+{
+  "term": "Cursive joining",
+  "aka": [],
+  "meaning": "Arabic letters connect to their neighbors and change shape at the start, middle or end of a word, even in print.",
+  "definition": "Connection of adjacent letters in scripts such as Arabic, each taking a contextual form by position.",
+  "phrases": [
+    "Arabic letters are disconnected in my video title",
+    "make Arabic letters link up as in handwriting",
+    "letter spacing tears Arabic words apart on my web page",
+    "my tattoo artist did the arabic name with gaps between all the letters",
+    "a shop sign in my town where none of the arabic letters touch",
+    "the same arabic letter looks different in front, in the middle and at the end",
+    "connected arabic letters in print",
+    "the letters must hold hands or my egyptian neighbor can't read it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Arabic and Persian Layout Requirements",
+      "url": "https://www.w3.org/TR/alreq/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unicode Core Specification, chapter 9: Middle East-I",
+      "url": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-9/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

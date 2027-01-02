@@ -1,0 +1,31 @@
+{
+  "term": "X-as-a-Service mode",
+  "aka": ["X-as-a-Service", "XaaS"],
+  "meaning": "One team simply uses what another team offers, with clear instructions and hardly any meetings, much like a customer using an outside provider's product.",
+  "definition": "Team Topologies interaction mode in which one team consumes another's offering with minimal collaboration.",
+  "phrases": [
+    "use another team's tool without having to talk to them every week",
+    "our group wants to offer its work so others need no meetings",
+    "after months of joint work, the other team should now just use it",
+    "we hand our login part to other groups and don't want daily calls and hand-holding",
+    "like using stripe, read the docs and go, but the supplier is the group upstairs",
+    "i read their page, call their thing, and have never met them",
+    "docs instead of calls between departments",
+    "like tap water, i open it and never talk to the waterworks, but between departments"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Key concepts",
+      "url": "https://teamtopologies.com/key-concepts",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Team Topologies",
+      "url": "https://martinfowler.com/bliki/TeamTopologies.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

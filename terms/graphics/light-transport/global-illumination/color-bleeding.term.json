@@ -1,0 +1,31 @@
+{
+  "term": "Color bleeding",
+  "aka": ["Color bleed"],
+  "meaning": "A brightly colored wall or object tints pale things next to it, because light picks up its color and carries it over, like a red wall reddening a white floor.",
+  "definition": "Indirect lighting effect in which light reflected off a colored surface tints nearby surfaces.",
+  "phrases": [
+    "white floor turns reddish next to a red wall",
+    "want colored surfaces to tint the things beside them",
+    "my 3D room looks fake because walls do not color each other",
+    "baby next to the green sofa should look a bit green, mine stays pink",
+    "test box with one red and one green side where white blocks get tinted",
+    "i hold a buttercup under my chin and the skin turns yellow",
+    "paint rubs off through light",
+    "the red sock dyed the white shirt, only it was the sunshine that did it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Rendering Particles in a Shaft of Light",
+      "url": "https://userpages.cs.umbc.edu/olano/635/shin7.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Color bleeding (computer graphics)",
+      "url": "https://en.wikipedia.org/wiki/Color_bleeding_(computer_graphics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

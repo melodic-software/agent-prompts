@@ -1,0 +1,31 @@
+{
+  "term": "ALiBi",
+  "aka": ["Attention with Linear Biases"],
+  "meaning": "A text AI must know word order. Here each word simply pays less attention to another the farther back it stands, so longer texts than it practiced on still work.",
+  "definition": "Positional method that biases attention scores with a linear penalty proportional to token distance.",
+  "phrases": [
+    "my language model falls apart on texts longer than it learned from",
+    "give word order by a penalty that grows steadily with distance",
+    "how MPT language models read long inputs without learned position numbers",
+    "trained on two thousand tokens, must read eight thousand, without a position table",
+    "bloom language model has no position vectors but subtracts something in attention, what",
+    "i see a triangle of minus numbers, bigger the further left the word stands",
+    "distance penalty attention scores slopes",
+    "that thing a suspect needs, but about how far apart words are"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Optimizing LLMs for Speed and Memory (Hugging Face Transformers)",
+      "url": "https://huggingface.co/docs/transformers/llm_tutorial_optimization",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Train Short, Test Long: Attention with Linear Biases Enables Input Length Extrapolation",
+      "url": "https://arxiv.org/abs/2108.12409",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

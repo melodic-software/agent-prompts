@@ -1,0 +1,38 @@
+{
+  "term": "Information architecture",
+  "aka": ["IA"],
+  "meaning": "Someone must decide how all the content of a website, app or manual is grouped, named and connected, so that people understand it and find what they need.",
+  "definition": "Discipline of organizing, labeling and connecting content for findability and understanding; also the resulting structure.",
+  "phrases": [
+    "our site has grown messy and nobody finds anything",
+    "who plans how pages are grouped, named and linked together",
+    "rulebook is complete, but during play we never find the right rule",
+    "we are merging three websites and nobody knows where everything should go",
+    "someone planned ikea so that you find the beds, i need that for our intranet",
+    "every time we add a page we argue about where it belongs and what to call it",
+    "organizing website content so people find things",
+    "i design buildings, who does the floor plan for what is on a website"
+  ],
+  "examples": [
+    {
+      "work": "Information Architecture for the World Wide Web",
+      "kind": "book",
+      "year": 1998,
+      "how": "The textbook by Rosenfeld and Morville that made the field widely known."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Information architecture",
+      "url": "https://en.wikipedia.org/wiki/Information_architecture",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Difference Between Information Architecture (IA) and Navigation - Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/ia-vs-navigation/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

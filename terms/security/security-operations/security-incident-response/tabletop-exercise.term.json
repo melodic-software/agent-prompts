@@ -1,0 +1,31 @@
+{
+  "term": "Tabletop exercise",
+  "aka": ["TTX"],
+  "meaning": "Managers and technicians sit around a meeting table and talk through an invented hacker attack, deciding what each would do, without touching any real systems.",
+  "definition": "Discussion-based exercise in which a team walks through its response to a hypothetical incident.",
+  "phrases": [
+    "practice a hacker attack with the bosses by just talking it through",
+    "test our emergency plan without risking any real computers",
+    "moderator reads out that all files are locked and asks who calls whom",
+    "our directors have never faced a hack, want a dry run in the meeting room",
+    "like a dungeons and dragons evening, but the monster is ransomware",
+    "we got cards with bad news every ten minutes and had to say what we'd do",
+    "pretend cyberattack discussion with management",
+    "like a fire drill, but everybody stays seated and only talks, about hackers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Tabletop exercise (NIST glossary)",
+      "url": "https://csrc.nist.gov/glossary/term/tabletop_exercise",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CISA Tabletop Exercise Packages",
+      "url": "https://www.cisa.gov/resources-tools/services/cisa-tabletop-exercise-packages",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

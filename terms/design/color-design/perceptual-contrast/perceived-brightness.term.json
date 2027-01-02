@@ -1,0 +1,31 @@
+{
+  "term": "Perceived brightness",
+  "aka": ["brightness"],
+  "meaning": "How light or dark a color seems to a person, which can differ from what a meter says: vivid red can seem lighter than an equal gray.",
+  "definition": "Subjective impression of light intensity, affected by luminance, saturation, surround and adaptation.",
+  "phrases": [
+    "yellow and blue have the same value but yellow seems much lighter",
+    "make all accent colors in my app seem equally strong",
+    "same gray looks lighter on a black background",
+    "sort my paint swatches from dark to light, the way a person would",
+    "that checkerboard with the cylinder's shadow where squares a and b are the same gray",
+    "my phone seems glaring in bed and dim at noon, though nothing was changed",
+    "how light it feels, not measured",
+    "knitter, i squint at two wools and one seems lighter, is there a formula for that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Mathematical Topics",
+      "url": "https://gamemath.com/book/graphics.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Helmholtz–Kohlrausch effect",
+      "url": "https://en.wikipedia.org/wiki/Helmholtz%E2%80%93Kohlrausch_effect",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

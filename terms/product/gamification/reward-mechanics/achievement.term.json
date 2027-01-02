@@ -1,0 +1,51 @@
+{
+  "term": "Achievement",
+  "aka": ["Video game achievement", "trophy"],
+  "meaning": "While playing, a small message pops up saying I did something special, like winning without being hit, and it stays listed on my profile forever.",
+  "definition": "Optional goal defined by a game or platform, permanently recorded on the player's profile once unlocked.",
+  "phrases": [
+    "message popped up because I finished the level without getting hurt",
+    "add optional feats to my game that players can show off",
+    "list of completed feats with percentages on my console profile",
+    "i want to honor players for weird extras like finishing without jumping",
+    "xbox goes bloop and gives me 10 g for a silly stunt",
+    "a little box slid in at the bottom and said well done",
+    "special feats list on steam profile",
+    "grandson is proud of a certificate the game gave him for petting every dog"
+  ],
+  "examples": [
+    {
+      "work": "Team Fortress 2",
+      "kind": "game",
+      "year": 2007,
+      "how": "Players complete listed feats, and some of them unlock weapons."
+    },
+    {
+      "work": "Steam",
+      "kind": "software",
+      "year": null,
+      "how": "Games list feats on the player's profile, with how many players have each."
+    },
+    {
+      "work": "Xbox 360",
+      "kind": "device",
+      "year": null,
+      "how": "Completed feats add points to the player's Gamerscore."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Steamworks: Stats and Achievements",
+      "url": "https://partner.steamgames.com/doc/features/achievements",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Achievement (video games)",
+      "url": "https://en.wikipedia.org/wiki/Achievement_(video_games)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

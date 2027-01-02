@@ -1,0 +1,44 @@
+{
+  "term": "Backpressure",
+  "aka": ["Back pressure"],
+  "meaning": "When a slow step cannot keep up, it makes the steps before it slow down too, so that work does not pile up until something overflows or crashes.",
+  "definition": "Flow control effect by which an overloaded consumer slows its upstream producers.",
+  "phrases": [
+    "one slow stage makes the whole pipeline slow down back to the source",
+    "make the sender wait when the receiver is full instead of crashing",
+    "memory fills up because data arrives faster than we can handle it",
+    "consumer is too slow and the queue keeps growing till the server dies",
+    "node.js write returns false and i'm supposed to wait for drain",
+    "everything was fast, then one box turned red and all the boxes before it got slow",
+    "slow receiver tells sender to wait",
+    "kitchen is swamped, so the waiters stop taking orders for a while"
+  ],
+  "examples": [
+    {
+      "work": "Reactive Streams",
+      "kind": "standard",
+      "year": 2015,
+      "how": "Defines how a receiver tells a sender how much it can take."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Apache Flink: Monitoring Back Pressure",
+      "url": "https://nightlies.apache.org/flink/flink-docs-stable/docs/ops/monitoring/back_pressure/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reactive Streams",
+      "url": "https://www.reactive-streams.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Back pressure",
+      "url": "https://en.wikipedia.org/wiki/Back_pressure",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Temporal consistency",
+  "aka": ["Temporal coherence"],
+  "meaning": "In a good AI-made clip, each picture follows smoothly from the one before: nothing flickers, pops or changes its pattern from moment to moment.",
+  "definition": "Frame-to-frame coherence of shape, texture, color and lighting in video, without flicker.",
+  "phrases": [
+    "my AI clip flickers and the wallpaper pattern crawls",
+    "stop textures from changing between one moment and the next in AI clips",
+    "filtered my holiday footage picture by picture and now it shimmers",
+    "the shirt stripes dance around in my generated clip, they should stay calm",
+    "a-ha's take on me, where the drawn lines jitter, and i want the opposite",
+    "i step through it frame by frame, and the wall looks a bit different each time",
+    "no flicker from frame to frame",
+    "my eyes hurt, the computer film twinkles like christmas lights"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What is Image-to-Video?",
+      "url": "https://huggingface.co/tasks/image-to-video",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Learning Blind Video Temporal Consistency",
+      "url": "https://arxiv.org/abs/1808.00449",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deepfake",
+      "url": "https://en.wikipedia.org/wiki/Deepfake",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

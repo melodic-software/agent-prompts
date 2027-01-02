@@ -1,0 +1,25 @@
+{
+  "term": "Soft selection",
+  "aka": ["proportional editing", "soft select"],
+  "meaning": "Pulling one point of a 3D model so that the area around it follows, strongly nearby and ever less farther away, giving a gentle hill instead of a spike.",
+  "definition": "Editing mode in which moving selected vertices drags neighbors with influence that falls off with distance.",
+  "phrases": [
+    "pull one point and have the surroundings follow gently",
+    "moving a point on my 3D face makes a sharp spike",
+    "shape rolling hills by dragging a flat 3D ground",
+    "when i lift the nose i want the cheeks to come along a little",
+    "press o in blender and a circle appears around my mouse",
+    "colors fade from yellow to black around the point i picked in maya",
+    "drag with fading influence around",
+    "like lifting a tablecloth in the middle with two fingers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Proportional Editing - Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/editors/3dview/controls/proportional_editing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

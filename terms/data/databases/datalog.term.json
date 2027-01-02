@@ -1,0 +1,31 @@
+{
+  "term": "Datalog",
+  "aka": [],
+  "meaning": "You write down facts and if-then rules, such as parent of a parent is an ancestor, and the computer works out everything that follows.",
+  "definition": "Declarative logic query language that derives new facts from stored facts through recursive rules.",
+  "phrases": [
+    "find all ancestors from parent facts using rules",
+    "query language with rules that refer to themselves",
+    "language like Prolog but for asking stored facts",
+    "i want permissions inherited through nested groups without writing loops",
+    "like the family tree exercise from logic class but run over a fact store",
+    "i write path(x,z) if edge(x,y) and path(y,z) and answers appear",
+    "recursive rules derive new facts query",
+    "somebody asks for prolog for databases, the one that always finishes"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Equality saturation: egg",
+      "url": "https://egraphs-good.github.io/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

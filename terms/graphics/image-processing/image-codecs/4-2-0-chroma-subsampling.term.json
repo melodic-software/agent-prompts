@@ -1,0 +1,50 @@
+{
+  "term": "4:2:0 chroma subsampling",
+  "aka": ["4:2:0"],
+  "meaning": "Video files keep full brightness detail but store only one color value for every two-by-two block of pixels, which saves half the data yet smears small colored text.",
+  "definition": "Chroma subsampling that halves chroma resolution both horizontally and vertically relative to luma.",
+  "phrases": [
+    "red text in my exported video looks fuzzy but white text is sharp",
+    "smallest common way to store video color without people noticing",
+    "why colored subtitles look blurry on streamed movies",
+    "my screen recording is fine except the red letters on blue, they're mush after upload",
+    "youtube turns thin red lines in my video fuzzy however good my file was",
+    "zoomed in on a video frame, the color comes in two by two squares",
+    "video color stored at quarter resolution",
+    "paint by numbers, four squares share one colour but each has its own pencil shading"
+  ],
+  "examples": [
+    {
+      "work": "Blu-ray Disc",
+      "kind": "standard",
+      "year": 2006,
+      "how": "Stores movies with color at quarter pixel count"
+    },
+    {
+      "work": "DVD-Video",
+      "kind": "standard",
+      "year": 1996,
+      "how": "Stores movies with color at quarter pixel count"
+    }
+  ],
+  "sources": [
+    {
+      "title": "DXGI_FORMAT (dxgiformat.h) - Win32 apps | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/api/dxgiformat/ne-dxgiformat-dxgi_format",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "4:2:0",
+      "url": "https://en.wikipedia.org/wiki/4:2:0",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Web video codec guide - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Video_codecs",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

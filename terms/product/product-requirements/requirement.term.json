@@ -1,0 +1,37 @@
+{
+  "term": "Requirement",
+  "aka": [],
+  "meaning": "A stated thing that what you are building has to do or be, which you can later check.",
+  "definition": "Documented condition or capability that a product or system must meet.",
+  "phrases": [
+    "the things my software must be able to do",
+    "list of musts to give the developer",
+    "how to write down what the system needs",
+    "each line in the spec saying it shall",
+    "what the client demands the product does",
+    "condition we have to satisfy to finish",
+    "statement of a need that can be checked",
+    "what do I call one item in a spec"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "5.3 Product Verification - NASA",
+      "url": "https://www.nasa.gov/reference/5-3-product-verification/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Demystifying evals for AI agents (Anthropic)",
+      "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Monitoring Informed Testing for IoT",
+      "url": "https://arxiv.org/pdf/1812.05776",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    }
+  ]
+}

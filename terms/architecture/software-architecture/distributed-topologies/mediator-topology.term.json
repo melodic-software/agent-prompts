@@ -1,0 +1,31 @@
+{
+  "term": "Mediator topology",
+  "aka": ["event mediator topology"],
+  "meaning": "When something happens, one central coordinator knows all the steps and tells each part of the system what to do and when.",
+  "definition": "Event-driven architecture topology: a central event mediator orchestrates the processing steps and handles errors.",
+  "phrases": [
+    "one central coordinator sends each step of an order to the right service",
+    "we need to know which step failed and restart from there",
+    "services react to events, but nobody controls the order of steps",
+    "refund needs five steps in order and someone must undo them if the third fails",
+    "like the air traffic tower telling each plane when to go, but for order handling",
+    "one program has the whole checklist and ticks it off as the others report back",
+    "central boss steering every event step",
+    "wedding planner calls cook, band and driver one after another, which software setup is that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Event-driven architecture style - Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/event-driven",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Event-driven architecture",
+      "url": "https://en.wikipedia.org/wiki/Event-driven_architecture",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

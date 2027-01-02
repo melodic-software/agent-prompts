@@ -1,0 +1,37 @@
+{
+  "term": "Partial correctness",
+  "aka": [],
+  "meaning": "A promise that if the program finishes, the answer is right, without promising that it ever finishes.",
+  "definition": "Guarantee that a program's result satisfies its specification whenever the program terminates.",
+  "phrases": [
+    "Proof says answer is right if it ends, what is that called?",
+    "My loop might run forever but never returns wrong results",
+    "What does a Hoare triple guarantee by itself?",
+    "Right output, no promise about stopping",
+    "Verified the result but not that it halts",
+    "Difference term for ignoring infinite loops in proofs",
+    "correct only if it finishes",
+    "Check the sorted output without proving the sort ends"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "QED at Large: A Survey of Engineering of Formally Verified Software",
+      "url": "https://arxiv.org/pdf/2003.06458",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Propositional Dynamic Logic (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/logic-dynamic/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Correctness (computer science)",
+      "url": "https://en.wikipedia.org/wiki/Correctness_(computer_science)",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

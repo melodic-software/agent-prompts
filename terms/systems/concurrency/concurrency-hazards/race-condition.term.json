@@ -1,0 +1,44 @@
+{
+  "term": "Race condition",
+  "aka": ["race hazard"],
+  "meaning": "The result changes from run to run depending on which of two simultaneous activities finishes first, so the bug appears only sometimes and often vanishes when you look closely.",
+  "definition": "Flaw in which correctness depends on the uncontrolled timing or ordering of concurrent events.",
+  "phrases": [
+    "bug only happens sometimes, depending on which part finishes first",
+    "make the result the same no matter which request returns first",
+    "search box shows results for old text because the earlier answer arrived late",
+    "the app crashes once in fifty starts and never with the debugger on",
+    "therac-25 radiation machine overdosed patients when the operator typed too fast",
+    "i click save twice quickly and sometimes get two orders, sometimes one",
+    "random timing dependent bug",
+    "two people buy the last concert seat online at once and who gets it is luck"
+  ],
+  "examples": [
+    {
+      "work": "Northeast blackout of 2003",
+      "kind": "event",
+      "year": 2003,
+      "how": "A timing bug silenced the alarm system in a power company's control room."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Glossary - Python documentation",
+      "url": "https://docs.python.org/3/glossary.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "open(2), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man2/open.2.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Race condition",
+      "url": "https://en.wikipedia.org/wiki/Race_condition",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

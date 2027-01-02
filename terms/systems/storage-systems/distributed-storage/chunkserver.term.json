@@ -1,0 +1,38 @@
+{
+  "term": "Chunkserver",
+  "aka": [],
+  "meaning": "One of many ordinary machines in a huge file system that holds only pieces of files on its disks and sends them straight to whoever asks.",
+  "definition": "Server in a distributed file system that stores chunks and serves them directly to clients.",
+  "phrases": [
+    "what do the many machines below the central server do",
+    "store files too large for one computer on a hundred cheap machines",
+    "a storage machine died but all files can still be read",
+    "the control machine just knows where things are, but who actually hands out the bytes",
+    "the boxes below the master in the google file system drawing",
+    "this computer has nothing but numbered 64 megabyte files on it, no names",
+    "worker machine holding file parts",
+    "i only have boxes with numbers in my warehouse, the office knows what is in them"
+  ],
+  "examples": [
+    {
+      "work": "The Google File System",
+      "kind": "paper",
+      "year": 2003,
+      "how": "Hundreds of these machines store the file pieces on ordinary disks."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Google File System",
+      "url": "https://static.googleusercontent.com/media/research.google.com/en//archive/gfs-sosp2003.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Google File System",
+      "url": "https://en.wikipedia.org/wiki/Google_File_System",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

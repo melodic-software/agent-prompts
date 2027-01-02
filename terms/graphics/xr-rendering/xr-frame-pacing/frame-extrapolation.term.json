@@ -1,0 +1,31 @@
+{
+  "term": "Frame extrapolation",
+  "aka": [],
+  "meaning": "Guessing the next picture from the movement in the last ones, so motion stays smooth when the computer cannot draw every picture in time.",
+  "definition": "Frame synthesis that predicts a future frame from past frames' motion, without waiting for the next.",
+  "phrases": [
+    "headset invents the next picture when my computer is too slow",
+    "smooth motion by predicting a picture that has not been drawn",
+    "edges wobble around moving hands when my headset fills in pictures",
+    "my pc manages only 45 pictures a second but the headset wants 90",
+    "oculus rift kept motion smooth at half speed by guessing every other picture",
+    "things behind my waving controller look like jelly in the headset",
+    "predict future image from motion vectors",
+    "like a goalkeeper who already jumps to where the ball will be"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The OpenXR Specification",
+      "url": "https://registry.khronos.org/OpenXR/specs/1.1/html/xrspec.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WebXR Layers API Level 1",
+      "url": "https://www.w3.org/TR/webxrlayers-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

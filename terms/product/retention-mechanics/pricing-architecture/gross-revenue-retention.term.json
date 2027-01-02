@@ -1,0 +1,31 @@
+{
+  "term": "Gross revenue retention",
+  "aka": ["GRR", "gross dollar retention", "GDR"],
+  "meaning": "How much of last year's regular income from the same customers is still there after cancellations and cheaper plans, ignoring anyone who now pays more.",
+  "definition": "Share of recurring revenue kept from existing customers after churn and downgrades, excluding expansion.",
+  "phrases": [
+    "share of last year's income left after cancellations, ignoring upgrades",
+    "see how leaky our customer base is without upgrades hiding it",
+    "investor asks for the number that can never exceed 100 percent",
+    "upgrades make our report look great but money is dripping out underneath",
+    "pitch deck with two percentages for old clients, i mean the one that tops out at 100",
+    "i add up last year's clients, subtract what was cut, and skip whoever upgraded",
+    "income kept, only losses counted",
+    "how much water is still in the bucket if nobody pours any in"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Gross Revenue Retention (GRR): Formula & SQL for Metabase",
+      "url": "https://www.metabase.com/metrics/gross-revenue-retention",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Gross revenue retention: What it is, how to calculate it, and what it can tell businesses",
+      "url": "https://stripe.com/en-cn/resources/more/gross-revenue-retention-what-it-is-how-to-calculate-it-and-what-it-can-tell-businesses",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

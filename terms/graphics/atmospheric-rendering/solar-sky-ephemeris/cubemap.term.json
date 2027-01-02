@@ -1,0 +1,31 @@
+{
+  "term": "Cubemap",
+  "aka": [],
+  "meaning": "Six square pictures, folded like a box around a point, show the view in every direction; games use them for skies and reflections in shiny things.",
+  "definition": "Texture of six square faces of a cube, sampled by a direction vector.",
+  "phrases": [
+    "shiny car reflects surroundings that do not quite match the scene",
+    "wrap six pictures around my scene as a sky",
+    "window in an older shooter reflects a fixed picture of the room",
+    "my chrome teapot needs something around it to mirror",
+    "shiny floors in custom counter-strike maps look wrong until the reflections are built",
+    "front, back, left, right, up and down photos make one whole sky",
+    "six sided environment texture reflection",
+    "like sitting in a cardboard box with a landscape painted on every inside wall"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Cube mapping",
+      "url": "https://en.wikipedia.org/wiki/Cube_mapping",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cubemaps (LearnOpenGL)",
+      "url": "https://learnopengl.com/Advanced-OpenGL/Cubemaps",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Image file format",
+  "aka": ["image format"],
+  "meaning": "The way a picture is saved, which decides its size, its quality and whether it can have see-through parts.",
+  "definition": "File format specifying how an image's pixels and metadata are encoded.",
+  "phrases": [
+    "should I save my picture as PNG or JPEG",
+    "saved photo gets ugly blocks around the edges",
+    "which picture type keeps a see-through background",
+    "my upload is rejected because the picture is the wrong kind of file",
+    "the choice in the save as dropdown with png jpg and webp",
+    "the letters after the dot on my photo name, and iphone ones will not open",
+    "picture file types compression transparency",
+    "which flavour of photo should i email to the print shop"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Images Module Level 4 (W3C)",
+      "url": "https://www.w3.org/TR/css-images-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AV1 Image File Format specification",
+      "url": "https://aomediacodec.github.io/av1-avif/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Supported file formats in Premiere | Premiere",
+      "url": "https://helpx.adobe.com/premiere/desktop/organize-media/import-files/supported-file-formats.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

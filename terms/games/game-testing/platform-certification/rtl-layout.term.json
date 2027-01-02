@@ -1,0 +1,37 @@
+{
+  "term": "RTL layout",
+  "aka": ["right-to-left layout"],
+  "meaning": "In the Arabic or Hebrew version, the finished screen starts at the right edge: menu and text on the right, next buttons on the left.",
+  "definition": "Page or screen arrangement for right-to-left scripts, with content starting at the right and flowing leftward.",
+  "phrases": [
+    "how should our page be arranged for Arabic readers",
+    "sidebar belongs on the other side in the Hebrew version",
+    "Arabic news site has its menu and logo on the right",
+    "our shop for kuwait needs its menu, basket and columns planned from the right edge",
+    "hebrew wikipedia has its side menu on the right",
+    "on my uncle's egyptian phone everything hugs the right side",
+    "arabic page everything begins right",
+    "i dress shop windows in dubai, people there look from the right, how about a screen"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Support different languages and cultures (Android)",
+      "url": "https://developer.android.com/training/basics/supporting-devices/languages",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Changelog (Ren'Py 7.x-) — Ren'Py Documentation",
+      "url": "https://www.renpy.org/doc/html/changelog.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Localization as accessibility: How language barriers exclude users (and what to do about it) | SimpleLocalize",
+      "url": "https://simplelocalize.io/blog/posts/localization-and-accessibility/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

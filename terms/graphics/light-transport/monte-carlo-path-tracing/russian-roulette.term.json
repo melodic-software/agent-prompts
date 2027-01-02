@@ -1,0 +1,31 @@
+{
+  "term": "Russian roulette",
+  "aka": ["Russian roulette path termination"],
+  "meaning": "Faint light paths are ended by a random draw, and the survivors count for more, so the computer saves time while the picture stays correct on average.",
+  "definition": "Unbiased random path termination that reweights surviving paths to compensate.",
+  "phrases": [
+    "stop following weak light early without making my picture darker",
+    "fairer way to end light paths than a fixed number of bounces",
+    "random survival chance for each bounce in a path tracer",
+    "cutting off all rays at five bounces eats brightness, i want to save time without losing any",
+    "named like the deadly dare with one bullet, but it ends light rays",
+    "some rays just die by chance and the ones left get brighter",
+    "randomly kill weak rays, boost survivors",
+    "send some couriers home by lottery and let the rest carry their parcels too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Blender Manual: Sampling",
+      "url": "https://docs.blender.org/manual/en/latest/render/cycles/render_settings/sampling.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Physically Based Rendering: Russian Roulette and Splitting",
+      "url": "https://pbr-book.org/3ed-2018/Monte_Carlo_Integration/Russian_Roulette_and_Splitting",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

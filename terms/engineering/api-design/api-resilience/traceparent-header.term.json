@@ -1,0 +1,31 @@
+{
+  "term": "Traceparent header",
+  "aka": ["traceparent"],
+  "meaning": "The standard line that one web service adds to its call to the next, holding the request's code and the calling step's code, so the recording continues there.",
+  "definition": "W3C Trace Context HTTP header carrying version, trace ID, parent span ID and trace flags.",
+  "phrases": [
+    "request recording stops at the next service, how to pass it on",
+    "which HTTP header carries the tracing identifiers",
+    "header that looks like 00-4bf92f35-00f067aa-01",
+    "our php service must read the caller's ids by hand, where are they in the request",
+    "azure application insights used to send request-id, now dotnet sends another line instead",
+    "four parts with dashes between: version, long code, short code, 01",
+    "http header version ids flags dashes",
+    "like the delivery note taped to the box, saying which order and who sent it last"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Trace Context | W3C",
+      "url": "https://www.w3.org/TR/trace-context/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Context propagation (OpenTelemetry documentation)",
+      "url": "https://opentelemetry.io/docs/concepts/context-propagation/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

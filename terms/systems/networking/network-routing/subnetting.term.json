@@ -1,0 +1,31 @@
+{
+  "term": "Subnetting",
+  "aka": ["IP subnetting"],
+  "meaning": "Splitting one big block of network addresses into smaller blocks, so that the office, the guests and the machines each get their own separate range.",
+  "definition": "Division of an IP network into smaller networks by extending the network prefix.",
+  "phrases": [
+    "divide our address range so each department has its own part",
+    "guest devices and office computers should not sit in one big network",
+    "how many devices fit in a network that ends in /26",
+    "cameras should have their own small address range, how do i cut 192.168.1.0 in pieces",
+    "cisco packet tracer homework with /26, /27 and wasted hosts",
+    "typed 255.255.255.192 and suddenly the printer is unreachable",
+    "calculate network mask hosts ranges",
+    "cutting one long street into blocks, each with its own first and last house number"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 950: Internet Standard Subnetting Procedure",
+      "url": "https://www.rfc-editor.org/rfc/rfc950.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Subnet",
+      "url": "https://en.wikipedia.org/wiki/Subnet",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Random access point",
+  "aka": ["RAP"],
+  "meaning": "A spot in a compressed video where playback can start or jump to and show correct pictures, without needing anything stored earlier.",
+  "definition": "Stream position where decoding can begin and yield correct output without earlier data.",
+  "phrases": [
+    "Player lands a few seconds away from where I clicked",
+    "Add more spots where viewers can jump into the video",
+    "Joining a live channel stays black until the picture can start",
+    "people tuning into our channel stare at black until it finds somewhere to begin",
+    "zapping on digital tv takes two seconds, what spot is the box waiting for",
+    "i can only enter the film at certain places, in between it shows junk",
+    "spot where decoding can begin cleanly",
+    "like doors along a train, you can only get on where there is one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Media Source Extensions (W3C)",
+      "url": "https://www.w3.org/TR/media-source-2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ffmpeg Documentation",
+      "url": "https://ffmpeg.org/ffmpeg.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Video compression picture types",
+      "url": "https://en.wikipedia.org/wiki/Video_compression_picture_types",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

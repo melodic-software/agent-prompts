@@ -1,0 +1,32 @@
+{
+  "term": "Mix-and-match attack",
+  "aka": [],
+  "meaning": "An attacker gives your updater genuine pieces that were never published together, such as an old list for one package and a new one for another, creating a harmful combination.",
+  "definition": "Software update attack serving a combination of signed metadata that never coexisted on the repository.",
+  "phrases": [
+    "every file is genuinely signed, but this combination was never released together",
+    "stop a mirror from combining package lists of different dates",
+    "updater must accept only parts that belong to one and the same release",
+    "our updater took monday's list for one part and an older one for another",
+    "real clips from different speeches cut together into a lie, but with software updates",
+    "each part checks out alone, but together they were never one version",
+    "genuine update parts, wrong combination",
+    "real legs from one bed kit, real frame from another, and at night it collapses"
+  ],
+  "examples": [
+    {
+      "work": "The Update Framework",
+      "kind": "software",
+      "year": null,
+      "how": "Names the attack and counters it with signed snapshot metadata."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Security - The Update Framework",
+      "url": "https://theupdateframework.io/docs/security/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Form button",
+  "aka": ["Form actions"],
+  "meaning": "The things I click at the end of a form to send it, go back or cancel.",
+  "definition": "Button that acts on the whole form, such as submit, save, back or cancel.",
+  "phrases": [
+    "cannot find what to click to send this form",
+    "want Save to stand out and Cancel to be less prominent",
+    "wiped everything because Reset sat right beside Send",
+    "which of the two choices at the bottom should be the bold one",
+    "google's old homepage had i'm feeling lucky next to the normal search one",
+    "at the very bottom there are two things to press, send and cancel",
+    "send cancel reset at the bottom",
+    "i run a sewing shop, what do people press to send me their order page"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Button, GitLab Pajamas Design System",
+      "url": "https://design.gitlab.com/components/button/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Primary & Secondary Actions in Web Forms",
+      "url": "https://www.lukew.com/ff/entry.asp?571",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

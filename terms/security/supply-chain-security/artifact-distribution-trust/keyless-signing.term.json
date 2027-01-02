@@ -1,0 +1,31 @@
+{
+  "term": "Keyless signing",
+  "aka": ["Identity-based signing"],
+  "meaning": "Sealing a release by logging in with an account or automation identity; a certificate valid for minutes replaces the long-lived secret that you would have to store and protect.",
+  "definition": "Artifact signing with ephemeral keys and short-lived certificates bound to an OpenID Connect identity.",
+  "phrases": [
+    "sign our releases without storing a private key anywhere",
+    "our signing secret leaked, is there a way without one",
+    "cosign opened a browser login when I wanted to sign an image",
+    "nobody on our team wants to guard the secret file that seals our releases",
+    "sigstore lets me seal a package with just my google login",
+    "browser opened, i logged in with github and my file was sealed, no password file",
+    "seal release by login, short-lived certificate",
+    "hotel cards die after a day so losing one is fine, for stamping software"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Cosign signing overview - Sigstore documentation",
+      "url": "https://docs.sigstore.dev/cosign/signing/overview/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Verify signed Kubernetes artifacts",
+      "url": "https://kubernetes.io/docs/tasks/administer-cluster/verify-signed-artifacts/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

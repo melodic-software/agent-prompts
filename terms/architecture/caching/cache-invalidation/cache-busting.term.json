@@ -1,0 +1,31 @@
+{
+  "term": "Cache busting",
+  "aka": [],
+  "meaning": "Visitors still get the old look after an update, so each new version of a file gets a different name or address, forcing browsers to fetch it.",
+  "definition": "Changing an asset's URL when its content changes, so caches fetch it anew.",
+  "phrases": [
+    "visitors see the old design until they force a reload",
+    "make browsers fetch my new stylesheet right after I publish an update",
+    "why do website script files have random letters in their names",
+    "customer says the button is still in the old place, and i tell him to press ctrl f5",
+    "wordpress puts ?ver= and a number behind its css links, why",
+    "changed the css, uploaded it, and nothing looks different in my browser",
+    "new url after css update",
+    "put a new number on the box so people do not reach for last week's, with website files"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Texture settings - TexturePacker",
+      "url": "https://www.codeandweb.com/texturepacker/documentation/texture-settings",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTTP caching (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

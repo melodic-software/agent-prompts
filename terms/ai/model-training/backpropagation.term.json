@@ -1,0 +1,31 @@
+{
+  "term": "Backpropagation",
+  "aka": ["backprop"],
+  "meaning": "Working out, from the final mistake back to the start, how much each little setting in the network was to blame.",
+  "definition": "Algorithm that computes loss gradients layer by layer, backward through a neural network.",
+  "phrases": [
+    "how does a network know which weights caused the error",
+    "send the mistake from the output back to earlier layers",
+    "chain rule homework about training a network with hidden layers",
+    "i have to code the part that tells every weight which way to change",
+    "the step that happens when you call loss dot backward in torch",
+    "arrows flow from the wrong answer back toward the start, adjusting numbers",
+    "error blame backwards through layers gradients",
+    "the backwards teaching thing where the mistake travels back up the brain"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Procedural Content Generation via Knowledge Transformation (PCG-KT)",
+      "url": "https://arxiv.org/pdf/2305.00644",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

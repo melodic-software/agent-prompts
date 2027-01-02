@@ -1,0 +1,31 @@
+{
+  "term": "Unique solution",
+  "aka": ["uniqueness"],
+  "meaning": "There is only one right way to fill the puzzle in.",
+  "definition": "Property of a puzzle whose rules and clues allow exactly one correct answer.",
+  "phrases": [
+    "my puzzle has two right answers",
+    "make sure only one answer works",
+    "players found another way to fill it",
+    "check generated sudoku is fair",
+    "exactly one correct arrangement",
+    "ambiguous puzzle where either could be true",
+    "solver that counts how many answers",
+    "is it okay if several fill-ins work"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of Sudoku",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_Sudoku",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Rob's Puzzle Page - Pattern Puzzles",
+      "url": "https://www.robspuzzlepage.com/pattern.htm",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Source text",
+  "aka": ["source copy", "source string"],
+  "meaning": "The original wording from which all other language versions are made, so an unclear joke or phrase there causes trouble in each of them.",
+  "definition": "Original text in the source language from which translations are made.",
+  "phrases": [
+    "write the English original so that it is easy to translate",
+    "translators keep asking what our original sentence means",
+    "which version is the original when the French and English manuals differ",
+    "thirty translators ask the same question because one english line is vague",
+    "what did the japanese line say before zero wing turned it into all your base",
+    "first they write it in english, then everyone else works from that one",
+    "original wording before translation",
+    "the mother dough from which all the language versions are baked"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Pseudolocalization (Microsoft Learn)",
+      "url": "https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Source text",
+      "url": "https://en.wikipedia.org/wiki/Source_text",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

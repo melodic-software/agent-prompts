@@ -1,0 +1,44 @@
+{
+  "term": "Byzantine fault",
+  "aka": ["Byzantine failure", "Arbitrary failure"],
+  "meaning": "A broken or hacked machine does not simply stop: it keeps taking part, but lies or tells different machines different things, so the others cannot agree on its state.",
+  "definition": "Fault in which a node behaves arbitrarily, including sending conflicting messages to different peers.",
+  "phrases": [
+    "one server tells each of the others a different answer",
+    "what is it called when a machine lies instead of crashing",
+    "the problem of army generals with traitors sending false messages",
+    "a sensor with a loose wire reports hot to one computer and cold to the other",
+    "like the impostor in among us, still votes with everyone but tells each a different story",
+    "node 3 is not down, it answers, but with nonsense that changes by who asks",
+    "malicious node contradictory messages",
+    "my coworker tells the boss one thing and me another, like a computer gone bad"
+  ],
+  "examples": [
+    {
+      "work": "Practical Byzantine Fault Tolerance",
+      "kind": "paper",
+      "year": 1999,
+      "how": "Builds a replicated service that survives such machines."
+    },
+    {
+      "work": "The Byzantine Generals Problem",
+      "kind": "paper",
+      "year": 1982,
+      "how": "Names the problem through a story of generals and traitors."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Writings of Leslie Lamport",
+      "url": "https://lamport.azurewebsites.net/pubs/pubs.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Byzantine fault",
+      "url": "https://en.wikipedia.org/wiki/Byzantine_fault",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Constant propagation",
+  "aka": [],
+  "meaning": "When a variable is known to always hold the same number at some point, the compiler writes that number in wherever the variable is used afterwards.",
+  "definition": "Optimization replacing uses of variables known to hold constants with those constant values.",
+  "phrases": [
+    "compiler swapped my variable for the number it always holds",
+    "whole if branch vanished because the compiler knew the setting's value",
+    "carry a known fixed value forward through the rest of the code",
+    "i set debug to false at the top, are all the later checks still made",
+    "one filled square in sudoku settles the next ones, do compilers do that with my variables",
+    "i wrote n everywhere, but the assembly has 10 everywhere",
+    "swap variable names for fixed numbers",
+    "if everybody knows lunch is at twelve, nobody has to look at the plan, for x in code"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Checker Framework Manual",
+      "url": "https://checkerframework.org/manual/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Static Program Analysis, Møller and Schwartzbach",
+      "url": "https://cs.au.dk/~amoeller/spa/spa.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Constant propagation",
+      "url": "https://en.wikipedia.org/wiki/Constant_propagation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

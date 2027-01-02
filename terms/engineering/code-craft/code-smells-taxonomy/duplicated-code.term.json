@@ -1,0 +1,47 @@
+{
+  "term": "Duplicated code",
+  "aka": ["Duplicate code"],
+  "meaning": "The same lines, or nearly the same, appear in several places of the program because someone copied and pasted them.",
+  "definition": "Code smell of identical or near-identical code fragments occurring in more than one place.",
+  "phrases": [
+    "same block of lines pasted in five different files",
+    "find copied and pasted parts in my project",
+    "fixed a bug on one page but the identical bug remains on another",
+    "i corrected the discount bug and it came back from a second copy",
+    "sonarqube shows a percentage of this and marks the blocks",
+    "i hit ctrl c and ctrl v a lot and now it's everywhere",
+    "copy pasted code blocks detector",
+    "the same paragraph shows up in five chapters of the book",
+    "duplication",
+    "copy-paste",
+    "duplicated code"
+  ],
+  "examples": [
+    {
+      "work": "PMD",
+      "kind": "software",
+      "year": null,
+      "how": "Includes a copy-paste detector that finds repeated passages."
+    },
+    {
+      "work": "SonarQube",
+      "kind": "software",
+      "year": null,
+      "how": "Reports repeated blocks as part of its code analysis."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Duplicate code",
+      "url": "https://en.wikipedia.org/wiki/Duplicate_code",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Duplicate Code - Refactoring.Guru",
+      "url": "https://refactoring.guru/smells/duplicate-code",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "term": "Foreign key",
+  "aka": ["FK"],
+  "meaning": "A field in one table that points to a record in another, and the database refuses pointers to things that do not exist.",
+  "definition": "Column or column set whose values must match a key in a referenced table.",
+  "phrases": [
+    "Link each order to the customer who made it",
+    "Database stops me deleting a user who still has posts",
+    "A column that points to a row in another table",
+    "Orphan records keep appearing after deletions",
+    "how to connect two tables so they stay consistent",
+    "Insert fails saying the referenced record does not exist",
+    "Is it the key that opens another database?",
+    "Lines between boxes in a database diagram, what are they?"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Hibernate ORM User Guide",
+      "url": "https://docs.jboss.org/hibernate/orm/current/userguide/html_single/Hibernate_User_Guide.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Referential integrity",
+      "url": "https://en.wikipedia.org/wiki/Referential_integrity",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "foreign key from FOLDOC",
+      "url": "https://foldoc.org/foreign+key",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "What Is Database Normalization? | IBM",
+      "url": "https://www.ibm.com/think/topics/database-normalization",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

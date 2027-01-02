@@ -1,0 +1,38 @@
+{
+  "term": "Reference lifetime",
+  "aka": ["Lifetime"],
+  "meaning": "The stretch of code during which a pointer to someone else's data is guaranteed safe to use, because that data still exists.",
+  "definition": "Program region during which a reference must remain valid, checked by the borrow checker.",
+  "phrases": [
+    "compiler says borrowed value does not live long enough",
+    "make sure a pointer never outlives the thing it points to",
+    "what does the apostrophe a mean in Rust",
+    "i gave back a pointer to a local variable and got garbage, until when was it good",
+    "rust's &'static str, why may that text be used until the program ends",
+    "the error draws two marks, value dropped here and still used there",
+    "how long pointer stays valid",
+    "an address is worthless once the house is torn down, until when may i use it"
+  ],
+  "examples": [
+    {
+      "work": "Rust",
+      "kind": "software",
+      "year": null,
+      "how": "Lifetimes can be named in signatures with an apostrophe."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Validating References with Lifetimes, The Rust Programming Language",
+      "url": "https://doc.rust-lang.org/book/ch10-03-lifetime-syntax.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Borrow checker",
+      "url": "https://en.wikipedia.org/wiki/Borrow_checker",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

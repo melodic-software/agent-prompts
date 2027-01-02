@@ -1,0 +1,31 @@
+{
+  "term": "Isotonic regression",
+  "aka": [],
+  "meaning": "I want to fit a line of flat steps that may only rise or stay level, never fall, with no other assumption about its shape.",
+  "definition": "Nonparametric regression fitting a monotonic step function by least squares.",
+  "phrases": [
+    "fit a staircase that never goes down through noisy points",
+    "correct a model's confidence scores with a curve that only goes up",
+    "dose should never lower the response, but my noisy averages dip",
+    "older boilers should never fail less than newer ones, but my averages zigzag",
+    "scikit-learn offers two ways to fix confidence, the s-curve or this staircase",
+    "wherever the next average dips, i merge it with its neighbor until nothing falls",
+    "best fitting line, never falls",
+    "a child never shrinks but may stay the same height, draw the best such line"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Isotonic regression",
+      "url": "https://scikit-learn.org/stable/modules/isotonic.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Isotonic regression",
+      "url": "https://en.wikipedia.org/wiki/Isotonic_regression",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

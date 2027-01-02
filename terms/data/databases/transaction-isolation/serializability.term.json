@@ -1,0 +1,38 @@
+{
+  "term": "Serializability",
+  "aka": ["Serializable isolation", "serializable"],
+  "meaning": "Many jobs change the data at once, yet the outcome is always one that running them one after another, in some order, could have produced.",
+  "definition": "Guarantee that concurrent transactions produce the same result as some serial order; the strictest isolation level.",
+  "phrases": [
+    "concurrent transactions give a result that no one-at-a-time order could explain",
+    "strictest database setting so simultaneous transactions never interfere",
+    "two simultaneous bookings each passed the check but together broke the rule",
+    "need a guarantee that overlapping transfers end up as if they stood in a queue",
+    "cockroachdb's default setting where every transaction behaves as if it were alone",
+    "homework: does this mixed-up order of reads and writes equal some neat order",
+    "overlapping transactions same as single file",
+    "bank with many open counters, but the books look like one clerk did everything"
+  ],
+  "examples": [
+    {
+      "work": "PostgreSQL",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it as its strictest transaction isolation level."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PostgreSQL documentation: Transaction Isolation",
+      "url": "https://www.postgresql.org/docs/current/transaction-iso.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Serializability",
+      "url": "https://en.wikipedia.org/wiki/Serializability",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

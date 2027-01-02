@@ -1,0 +1,31 @@
+{
+  "term": "Internal developer portal",
+  "aka": ["Developer portal"],
+  "meaning": "A website inside the company where programmers look up every service, its owner and its documents, and start common jobs with a click.",
+  "definition": "Web interface to an internal developer platform: software catalog, documentation and self-service actions.",
+  "phrases": [
+    "one page to find who owns which service at work",
+    "our documents, tools and services are scattered across too many sites",
+    "website like Backstage for a company's own programmers",
+    "i waste hours asking in chat who is responsible for some api and where its manual is",
+    "the website spotify made for its engineers and then gave away for free",
+    "i open an intranet page, search an app, see who to ask and press create",
+    "intranet hub for coders",
+    "like the front desk of a hospital where you find every ward, but for our software"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What is Backstage?",
+      "url": "https://backstage.io/docs/overview/what-is-backstage/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Internal Developer Platform: Developer portals",
+      "url": "https://internaldeveloperplatform.org/developer-portals/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

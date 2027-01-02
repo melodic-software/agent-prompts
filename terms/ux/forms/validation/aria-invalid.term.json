@@ -1,0 +1,31 @@
+{
+  "term": "aria-invalid",
+  "aka": ["aria-invalid attribute"],
+  "meaning": "A mark in the code of a form box that tells reading-aloud software the value entered is wrong, as a red border shows sighted people.",
+  "definition": "ARIA attribute indicating that a field's entered value does not conform to the expected format.",
+  "phrases": [
+    "red border shows the mistake but the screen reader does not mention it",
+    "I want blind users to hear which field is filled in wrong",
+    "screen reader says \"invalid entry\" on a field I just filled",
+    "how does my code say a box was filled in wrong, not only by color",
+    "voiceover says \"invalid data\" on my email box although i am still typing",
+    "i typed letters in the phone number box and the voice called it wrong",
+    "mark form box wrong in code",
+    "teacher's red cross next to the answer, but one that can be heard"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Accessible Rich Internet Applications (WAI-ARIA) 1.2",
+      "url": "https://www.w3.org/TR/wai-aria-1.2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ARIA: aria-invalid attribute",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes/aria-invalid",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

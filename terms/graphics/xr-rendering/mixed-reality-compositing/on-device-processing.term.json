@@ -1,0 +1,38 @@
+{
+  "term": "On-device processing",
+  "aka": ["local processing"],
+  "meaning": "You want the phone itself to recognize your face or voice, without sending the picture or recording to a company's computers.",
+  "definition": "Computation performed locally on the user's device, so raw data need not leave it.",
+  "phrases": [
+    "does my phone send my voice to the internet to understand it",
+    "want photo recognition that works without uploading my pictures",
+    "dictation still works in airplane mode, so where does it happen",
+    "i don't want my recordings going to some server just to be turned into text",
+    "pixel phone names the song playing nearby without any internet",
+    "i switched off wifi and the phone still recognizes my face",
+    "speech recognition offline no cloud",
+    "can the gadget do the thinking in my pocket instead of at headquarters"
+  ],
+  "examples": [
+    {
+      "work": "Face ID",
+      "kind": "device",
+      "year": null,
+      "how": "Matches the face on the phone itself; face data stays there."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Apple privacy features",
+      "url": "https://www.apple.com/privacy/features/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Privacy by Architecture: How On-Device Biometric Processing Became a Market Expectation",
+      "url": "https://palm.tencent.com/resources/privacy-by-architecture-on-device-biometric",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

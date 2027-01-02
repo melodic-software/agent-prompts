@@ -1,0 +1,44 @@
+{
+  "term": "Generation loss",
+  "aka": [],
+  "meaning": "A copy of a copy of a copy gets worse each time: softer, noisier, blockier, because every new save or tape copy throws a little more away.",
+  "definition": "Cumulative quality loss across successive copies or lossy re-encodes.",
+  "phrases": [
+    "meme gets blurrier and blockier every time it is reposted",
+    "how to edit a photo many times without it getting worse",
+    "copied VHS tape looks worse than the tape it came from",
+    "our logo was saved so many times that it looks like mud, no original left",
+    "somebody re-uploaded one clip to youtube a thousand times until it melted",
+    "i open, save, open, save and the picture gets more crumbs every time",
+    "repeated saving ruins photo quality",
+    "kids whispering a sentence down the row until it is nonsense, but with photocopies"
+  ],
+  "examples": [
+    {
+      "work": "JPEG",
+      "kind": "standard",
+      "year": 1992,
+      "how": "Repeated editing and saving can add new compression errors."
+    },
+    {
+      "work": "VHS",
+      "kind": "device",
+      "year": null,
+      "how": "Copies of copied tapes look softer and noisier."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Generation loss",
+      "url": "https://en.wikipedia.org/wiki/Generation_loss",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to Choose the Right Codec for Every Project",
+      "url": "https://blog.frame.io/2017/02/15/choose-the-right-codec/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

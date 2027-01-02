@@ -1,0 +1,37 @@
+{
+  "term": "Global window",
+  "aka": [],
+  "meaning": "One endless bucket for all events, where nothing is calculated until you say when.",
+  "definition": "Single window covering all time for a key, needing a trigger to emit from unbounded data.",
+  "phrases": [
+    "Group all events together with no time boundaries",
+    "Emit a result every hundred events, ignoring time",
+    "One never-closing group per user in a stream",
+    "My window never produces output in the streaming job",
+    "single window covering the whole stream",
+    "Need my own rule for when to fire results",
+    "Is it a window shared by all the computers worldwide?",
+    "Default grouping in Beam before I set anything"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Apache Beam Programming Guide",
+      "url": "https://beam.apache.org/documentation/programming-guide/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Dataflow Model (VLDB 2015)",
+      "url": "https://www.vldb.org/pvldb/vol8/p1792-Akidau.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Streaming 102: The world beyond batch",
+      "url": "https://www.oreilly.com/radar/the-world-beyond-batch-streaming-102/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

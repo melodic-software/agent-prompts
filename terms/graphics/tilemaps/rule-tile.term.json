@@ -1,0 +1,31 @@
+{
+  "term": "Rule tile",
+  "aka": [],
+  "meaning": "A smart map square that looks at what is next to it and picks the right picture by itself.",
+  "definition": "Tile asset whose neighbor rules automatically choose the image, collider or animation each cell shows.",
+  "phrases": [
+    "one brush that picks corners and edges for me automatically",
+    "Unity tile that changes look depending on its neighbors",
+    "set up conditions so walls join correctly when painted",
+    "paint a path and the turns draw themselves",
+    "define which picture appears when a neighbor is missing",
+    "grid of checkmarks and crosses around a tile in the editor",
+    "my platform ends should get special art without hand placing",
+    "tile that obeys if-then settings about the squares around it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Paint levels with tilemaps • Unity Spark",
+      "url": "https://docs.unity.com/en-us/unity-spark/create/build/2d/tilemaps",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "2D Water Shader Breakdown | Cyanilux Shader Tutorials",
+      "url": "https://www.cyanilux.com/tutorials/2d-water-shader-breakdown/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

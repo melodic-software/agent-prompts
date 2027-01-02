@@ -1,0 +1,38 @@
+{
+  "term": "Certificate validation",
+  "aka": ["Certificate verification"],
+  "meaning": "Before trusting a server, your program checks its identity document fully: right name, still in date, allowed for this use, and vouched for by someone it trusts.",
+  "definition": "Acceptance check of a certificate: chain to a trust anchor, validity period, name, key usage, revocation.",
+  "phrases": [
+    "my script only works when I turn off the SSL verify option",
+    "what does the browser check before it shows a secure connection",
+    "connection fails with an error about wrong host name or expired date",
+    "our app talks to any fake server without complaint, which check did we forget",
+    "chrome says your connection is not private, what went wrong behind that",
+    "the clock on my old laptop was wrong and suddenly no website would open",
+    "check server's name, expiry and issuer",
+    "border guard looks at photo, date and stamp, what does my browser look at"
+  ],
+  "examples": [
+    {
+      "work": "curl",
+      "kind": "software",
+      "year": null,
+      "how": "Refuses servers that fail the checks unless told to ignore them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 5280: Internet X.509 Public Key Infrastructure Certificate and CRL Profile",
+      "url": "https://www.rfc-editor.org/rfc/rfc5280",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Certification path validation algorithm",
+      "url": "https://en.wikipedia.org/wiki/Certification_path_validation_algorithm",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

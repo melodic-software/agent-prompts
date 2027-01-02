@@ -1,0 +1,75 @@
+{
+  "term": "Interactive fiction",
+  "aka": ["IF"],
+  "meaning": "The whole game is writing on a screen: you read what happens, then type a command or pick an option, and the story answers in more writing.",
+  "definition": "Text-based interactive narrative software, played by typed commands or by choosing links and options.",
+  "phrases": [
+    "game with no graphics where you just read and type commands",
+    "I want to write a story that readers can steer",
+    "old computer game where you type open mailbox",
+    "i'm blind and want to play something that my screen reader can read to me",
+    "the hitchhiker's guide one by infocom, where i never got the babel fish",
+    "it says you are in a dark forest, i write go north, and it answers",
+    "text only, typed commands, no pictures",
+    "a novel that talks back when i write to it"
+  ],
+  "examples": [
+    {
+      "work": "80 Days",
+      "kind": "game",
+      "year": 2014,
+      "how": "You choose routes and replies in a written trip around the world."
+    },
+    {
+      "work": "Photopia",
+      "kind": "game",
+      "year": 1998,
+      "how": "A short typed-command work that puts story before puzzles."
+    },
+    {
+      "work": "The Hitchhiker's Guide to the Galaxy",
+      "kind": "game",
+      "year": 1984,
+      "how": "You type commands to play through the comic novel's story."
+    },
+    {
+      "work": "Zork",
+      "kind": "game",
+      "year": 1977,
+      "how": "You explore an underground empire by typing short commands."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Interactive Fiction Games Introduction - Twine and Interactive Fiction Research - Research Guides at University of California Irvine",
+      "url": "https://guides.lib.uci.edu/twine/if-games",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Interactive fiction",
+      "url": "https://en.wikipedia.org/wiki/Interactive_fiction",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Plotting for Interactivity: The Set-Piece or Crisis",
+      "url": "https://emshort.blog/2011/07/14/plotting-for-interactivity-the-set-piece-or-crisis/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Interactive fiction - IFWiki",
+      "url": "https://www.ifwiki.org/Interactive_fiction",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is [your definition of] \"Interactive Fiction\"?",
+      "url": "https://groups.google.com/g/seattle-if/c/A3J4MNQ2pls",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

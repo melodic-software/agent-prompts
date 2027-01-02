@@ -1,0 +1,31 @@
+{
+  "term": "Test impact analysis",
+  "aka": ["TIA"],
+  "meaning": "After a code change, a tool works out which checks touch the changed lines and runs only those instead of the thousands that exist.",
+  "definition": "Regression test selection that maps tests to code and runs only those a change affects.",
+  "phrases": [
+    "I changed one line and wait an hour for every check",
+    "run only the checks that my code change could break",
+    "the build server skipped most checks because my edit did not touch them",
+    "which of our five thousand tests even touch the function i just edited",
+    "azure pipelines checkbox that only runs impacted tests",
+    "the tool keeps a map of which test walks through which file",
+    "map edited code to affected tests",
+    "if this street closes, which bus lines care, same question for my tests"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Use Test Impact Analysis - Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/devops/pipelines/test/test-impact-analysis",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Rise of Test Impact Analysis - Martin Fowler",
+      "url": "https://martinfowler.com/articles/rise-test-impact-analysis.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

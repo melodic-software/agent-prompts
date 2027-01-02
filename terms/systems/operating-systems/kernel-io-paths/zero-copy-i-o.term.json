@@ -1,0 +1,37 @@
+{
+  "term": "Zero-copy I/O",
+  "aka": ["Zero-copy"],
+  "meaning": "Send a file to the network without the program first loading it into its own memory and handing it back, which saves processor time.",
+  "definition": "Data transfer between devices, files or sockets without processor copies between kernel and user space.",
+  "phrases": [
+    "file server uses a lot of processor time just passing bytes along",
+    "send a big file over a socket without reading it into my program",
+    "why is Kafka so fast at sending stored messages",
+    "i read into a buffer and write the same buffer out again, that feels wasteful",
+    "how netflix pushes so much video out of a single freebsd server",
+    "i replaced my read and write loop with one call and the load dropped by half",
+    "disk to network without app buffer",
+    "crates go straight from the truck to the train, not through my living room"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "io_uring_register(2), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man2/io_uring_register.2.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Zero-copy",
+      "url": "https://en.wikipedia.org/wiki/Zero-copy",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The C10K problem (Dan Kegel)",
+      "url": "https://www.kegel.com/c10k.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

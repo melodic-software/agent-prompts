@@ -1,0 +1,44 @@
+{
+  "term": "Dead-letter queue",
+  "aka": ["DLQ", "dead-letter channel"],
+  "meaning": "Messages that fail again and again are moved to a separate place, where someone can look at them later, so they no longer hold up the rest.",
+  "definition": "Queue holding messages that cannot be delivered or processed, for inspection and redrive.",
+  "phrases": [
+    "one broken order keeps failing and blocks everything behind it",
+    "put failed jobs aside so somebody can check them later",
+    "find out where webhook calls end up after all attempts failed",
+    "one malformed message gets retried forever, i want it out of the way",
+    "amazon sqs can push a message elsewhere after it was received too many times",
+    "i find messages in a separate list with the error noted, none of them processed",
+    "failed messages parked for inspection",
+    "post office room for letters nobody can deliver, but for computers"
+  ],
+  "examples": [
+    {
+      "work": "Amazon SQS",
+      "kind": "software",
+      "year": null,
+      "how": "Moves messages aside after too many failed receives."
+    },
+    {
+      "work": "Azure Service Bus",
+      "kind": "software",
+      "year": null,
+      "how": "Gives every queue a built-in place for failed messages."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Using dead-letter queues in Amazon SQS",
+      "url": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-dead-letter-queues.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dead letter queue",
+      "url": "https://en.wikipedia.org/wiki/Dead_letter_queue",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Fade-out",
+  "aka": ["audio fade-out"],
+  "meaning": "The song has no real ending: the band keeps playing while everything gets slowly quieter until nothing is left.",
+  "definition": "Fade that gradually lowers level to silence, typically at the end of a recording or clip.",
+  "phrases": [
+    "song that just gets quieter at the end instead of stopping",
+    "make my recording end gently instead of cutting off abruptly",
+    "old pop singles on the radio where the chorus repeats into silence",
+    "i never found an ending for my song, can it just slip away",
+    "the end of hey jude, na na na getting quieter and quieter",
+    "the band still sings but moves farther and farther away until it is over",
+    "volume slowly down to silence",
+    "my daughter says the song falls asleep at the end"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Fade and Crossfade - Audacity Manual",
+      "url": "https://manual.audacityteam.org/man/fade_and_crossfade.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fade (audio engineering)",
+      "url": "https://en.wikipedia.org/wiki/Fade_(audio_engineering)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

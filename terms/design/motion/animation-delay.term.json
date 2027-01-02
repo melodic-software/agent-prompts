@@ -1,0 +1,31 @@
+{
+  "term": "Animation delay",
+  "aka": ["transition delay", "delay"],
+  "meaning": "A pause between something being triggered and the movement actually starting.",
+  "definition": "Time that an animation or transition waits after its trigger before starting.",
+  "phrases": [
+    "wait a moment before the menu starts moving",
+    "things begin to fade in too soon",
+    "there is a lag before the popup animates",
+    "make the second item start a bit later",
+    "css setting to postpone when movement begins",
+    "how long to hold before the effect plays",
+    "tooltip animation starts instantly and annoys me",
+    "time gap between click and motion on purpose"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Vue: Transition",
+      "url": "https://vuejs.org/guide/built-ins/transition.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Test Simulation: Crowd Transition",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/testsim_crowdtransition.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

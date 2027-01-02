@@ -1,0 +1,38 @@
+{
+  "term": "Native resolution",
+  "aka": [],
+  "meaning": "The exact number of dots, across and down, that a flat screen physically has. Pictures of that size look sharpest; any other size gets stretched and turns soft.",
+  "definition": "Display panel's physical pixel grid, such as 1920 by 1080.",
+  "phrases": [
+    "everything looks blurry after I chose a smaller screen size",
+    "which size setting makes text sharpest on my monitor",
+    "laptop picture looks soft when a game is set to 1280 by 720",
+    "letters are fuzzy on the new monitor, which two numbers do i have to enter",
+    "Windows marks one entry in the screen size list as recommended, what is that one",
+    "i choose 1920 x 1080 and suddenly every line is crisp again",
+    "real pixel count of my monitor",
+    "cross-stitch: one stitch per hole in the cloth, otherwise the picture turns to mush"
+  ],
+  "examples": [
+    {
+      "work": "Steam Deck",
+      "kind": "device",
+      "year": null,
+      "how": "Its built-in screen has a fixed grid of 1280 by 800 pixels."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Native resolution",
+      "url": "https://en.wikipedia.org/wiki/Native_resolution",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Analytical Anti-Aliasing",
+      "url": "https://blog.frost.kiwi/analytical-anti-aliasing/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

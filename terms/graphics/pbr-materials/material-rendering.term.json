@@ -1,0 +1,31 @@
+{
+  "term": "Material (rendering)",
+  "aka": [],
+  "meaning": "The settings that make a 3D object look like wood, metal, glass or skin.",
+  "definition": "Set of shader, parameters and textures defining how a surface responds to light.",
+  "phrases": [
+    "what makes a 3D object look like metal or wood",
+    "my model is all flat gray in the engine",
+    "assign a surface look to part of a mesh",
+    "pink objects because their look is missing",
+    "change how a car body reflects without changing shape",
+    "the ball in a preview window showing a surface",
+    "where do color and shine settings live in 3D",
+    "make this cube look like glass"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Line Renderer",
+      "url": "https://docs.unity3d.com/2019.1/Documentation/Manual/class-TrailRenderer.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Forward vs Deferred vs Forward+ Rendering",
+      "url": "https://www.3dgep.com/forward-plus/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

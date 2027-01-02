@@ -1,0 +1,31 @@
+{
+  "term": "Global filter",
+  "aka": ["dashboard filter"],
+  "meaning": "One choice at the top of the page, such as a date range or country, changes every chart and number below at the same time.",
+  "definition": "Dashboard filter applied to all its dashboard widgets at once.",
+  "phrases": [
+    "change the date once and all charts on the page update",
+    "I want one country picker that affects every chart on the page",
+    "the date range at the top of a website statistics page",
+    "i have to set the month on each of the nine charts separately, so annoying",
+    "grafana time picker in the top right corner changes everything",
+    "i pick germany at the top and every number below jumps",
+    "one date range for all charts",
+    "one light switch by the door for all lamps, but for my charts"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "User-defined dashboard filters - Looker",
+      "url": "https://cloud.google.com/looker/docs/filters-user-defined-dashboards",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Visibility Console | PagerDuty Docs",
+      "url": "https://docs.pagerduty.com/incident-management/incidents/visibility-console",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

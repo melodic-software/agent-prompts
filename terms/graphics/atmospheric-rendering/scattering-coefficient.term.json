@@ -1,0 +1,43 @@
+{
+  "term": "Scattering coefficient",
+  "aka": [],
+  "meaning": "A number for how much light gets bounced in new directions per meter of fog, smoke or air.",
+  "definition": "Rate per unit distance at which a participating medium scatters light.",
+  "phrases": [
+    "how much fog bounces light per meter",
+    "value that makes smoke look white and bright",
+    "why is sky blue, per color bounce strength number",
+    "volume shader input for redirecting light",
+    "RGB constants for air in an atmosphere shader",
+    "more glow in mist without changing absorption",
+    "physics number for light deflected per distance",
+    "milkiness amount of cloudy water"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Real-time rendering of underwater scenes based on data and an approximation to multiple scattering",
+      "url": "https://zaguan.unizar.es/record/128657/files/TAZ-TFM-2022-1369.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Simulating Ocean Water (Tessendorf)",
+      "url": "https://people.computing.clemson.edu/~jtessen/reports/papers_files/coursenotes2004.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Precomputed Atmospheric Scattering, Eric Bruneton",
+      "url": "https://ebruneton.github.io/precomputed_atmospheric_scattering/atmosphere/functions.glsl.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Scalable and Production Ready Sky and Atmosphere Rendering Technique",
+      "url": "https://sebh.github.io/publications/egsr2020.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

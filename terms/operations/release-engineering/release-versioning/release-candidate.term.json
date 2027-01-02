@@ -1,0 +1,50 @@
+{
+  "term": "Release candidate",
+  "aka": ["RC"],
+  "meaning": "A nearly finished version of a program that becomes the official one unless somebody still finds a serious problem in it.",
+  "definition": "Build deemed ready to ship, becoming the final release unless testing finds serious bugs.",
+  "phrases": [
+    "what does the rc1 after a version number mean",
+    "want to try the almost final version before the official one",
+    "Linux kernel download page lists a version ending in rc3",
+    "install the one that is nearly done, or should i wait for the real thing",
+    "windows 7 had a nearly finished edition to download free before it went on sale",
+    "if nobody finds anything bad this week, this exact file becomes version 3",
+    "almost final version, last check",
+    "dress rehearsal of a program, if nothing goes wrong tonight the same show opens tomorrow"
+  ],
+  "examples": [
+    {
+      "work": "Linux kernel",
+      "kind": "software",
+      "year": null,
+      "how": "Weekly test versions numbered rc1, rc2 and onward precede each new kernel"
+    },
+    {
+      "work": "Python",
+      "kind": "software",
+      "year": null,
+      "how": "Candidates marked rc are published before each yearly feature version"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Django's release process",
+      "url": "https://docs.djangoproject.com/en/dev/internals/release-process/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Release candidate",
+      "url": "https://en.wikipedia.org/wiki/Release_candidate",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Software Engineering at Google: Continuous Integration",
+      "url": "https://abseil.io/resources/swe-book/html/ch23.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

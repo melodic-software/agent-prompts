@@ -1,0 +1,31 @@
+{
+  "term": "Kerning",
+  "aka": ["pair kerning"],
+  "meaning": "The gap between two particular letters, such as A and V, looks too big or too small, and I want to fix just that pair.",
+  "definition": "Spacing adjustment between specific glyph pairs to make letterspacing look even.",
+  "phrases": [
+    "gap between the A and V in my logo looks too wide",
+    "move just two letters closer together",
+    "shop sign where badly spaced letters read as a different word",
+    "the t and o in my shop name look like separate words, only that spot",
+    "xkcd joke about teaching someone you hate to notice badly spaced letters",
+    "cursor between two letters, alt and arrow key, and only that space shrinks",
+    "adjust space between two letters",
+    "the w and the a won't cuddle, there's a hole between them"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Registered features: 'liga', Standard Ligatures",
+      "url": "https://learn.microsoft.com/en-us/typography/opentype/spec/features_ko",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Kerning",
+      "url": "https://en.wikipedia.org/wiki/Kerning",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

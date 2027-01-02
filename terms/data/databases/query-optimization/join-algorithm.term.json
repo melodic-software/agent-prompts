@@ -1,0 +1,37 @@
+{
+  "term": "Join algorithm",
+  "aka": [],
+  "meaning": "The general name for the ways a machine can match up rows from two lists that belong together, such as customers and their orders, some far faster than others.",
+  "definition": "Method for executing a join, chosen by the optimizer according to input sizes, ordering and indexes.",
+  "phrases": [
+    "same question over two tables is sometimes instant and sometimes takes minutes",
+    "choose the fastest way to match orders with their customers",
+    "the query plan shows different methods for combining my two tables",
+    "before tuning i want an overview of the strategies for combining tables",
+    "in sql server i can write loop, hash or merge before join, a choice of what",
+    "the box between my two tables in the plan sometimes has one name, sometimes another",
+    "nested loop, hash, merge, which when",
+    "ways to pair up socks from two baskets, and which is quickest"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Join algorithm",
+      "url": "https://en.wikipedia.org/wiki/Join_algorithm",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Introducing Low-Level GPU Virtual Memory Management | NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/?p=16913",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PostgreSQL wiki: UPSERT",
+      "url": "https://wiki.postgresql.org/wiki/UPSERT",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "term": "Mana curve",
+  "aka": ["cost curve", "energy curve", "Curve"],
+  "meaning": "How many cheap, medium and expensive cards your deck holds, often drawn as bars, so you have something to play each turn.",
+  "definition": "Distribution of card costs in a deck, usually charted as one bar per cost.",
+  "phrases": [
+    "bar chart in the deck builder showing how expensive my cards are",
+    "I never have anything cheap to play in the first turns",
+    "how many low and high cost cards should my Hearthstone deck have",
+    "my cards are always either too cheap or too expensive, how many of each do i need",
+    "magic arena deck editor with small columns from one to six plus",
+    "little towers under my deck, tall on the left, short on the right",
+    "cheap medium expensive cards ratio",
+    "like planning a menu, a few snacks, some mains, one big roast, but card prices",
+    "mana curve",
+    "curve"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Introduction to Deck Building",
+      "url": "https://bethesda.net/en-ZA/news/introduction-to-deck-building",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "The Ultimate Guide to Aggro Decks in Magic: The Gathering - Draftsim",
+      "url": "https://draftsim.com/mtg-aggro-deck/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mana curve (MTG Wiki)",
+      "url": "https://mtg.wiki/page/Mana_curve",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

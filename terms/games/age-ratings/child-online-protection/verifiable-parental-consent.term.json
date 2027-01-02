@@ -1,0 +1,38 @@
+{
+  "term": "Verifiable parental consent",
+  "aka": ["VPC"],
+  "meaning": "Before an American app stores anything about a child under 13, a mother or father must agree and show they really are the parent, perhaps with a card payment.",
+  "definition": "Under COPPA, parental permission obtained by a method reasonably designed to confirm the consenter is the parent.",
+  "phrases": [
+    "app charges my card a little to prove I am the parent",
+    "how do I get a real yes from parents before kids sign up",
+    "kid's game account waits for an email answer from mom",
+    "kids just tick 'my mom says yes', how do i know she really agreed",
+    "epic games wants a parent's card or id before my kid chats in fortnite",
+    "my tablet says get a grown-up, and then mom has to pay 50 cents",
+    "proof that mom really said yes",
+    "signed permission slip for the school trip, but for an app under american law"
+  ],
+  "examples": [
+    {
+      "work": "Children's Online Privacy Protection Act",
+      "kind": "standard",
+      "year": 1998,
+      "how": "Requires it before collecting data from children under 13."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Complying with COPPA: Frequently Asked Questions (FTC)",
+      "url": "https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "16 CFR 312.5 Parental consent (Cornell LII)",
+      "url": "https://www.law.cornell.edu/cfr/text/16/312.5",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "term": "Memory bandwidth",
+  "aka": [],
+  "meaning": "How fast a chip can pull data from its memory, which often matters more than how fast it calculates.",
+  "definition": "Rate at which data moves between memory and a processor, in bytes per second.",
+  "phrases": [
+    "why is my fast GPU slow at generating text",
+    "how quickly memory can feed the processor",
+    "GB per second spec on graphics cards",
+    "more cores did not help my number crunching",
+    "bus speed between RAM and chip",
+    "Mac runs big models at this many gigabytes per second",
+    "data pipe to the processor is too narrow",
+    "which spec predicts tokens per second"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "All About Rooflines, How to Scale Your Model",
+      "url": "https://jax-ml.github.io/scaling-book/roofline/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memory Management Reference: glossary",
+      "url": "https://www.memorymanagement.org/glossary/m.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "VRAM Definition - What is VRAM?",
+      "url": "https://techterms.com/definition/vram",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "LLM inference performance engineering: best practices, Databricks",
+      "url": "https://www.databricks.com/blog/llm-inference-performance-engineering-best-practices",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

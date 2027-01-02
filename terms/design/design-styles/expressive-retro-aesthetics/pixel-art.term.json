@@ -1,0 +1,74 @@
+{
+  "term": "Pixel art",
+  "aka": [],
+  "meaning": "Pictures made of visible little squares, like in old video games, where the artist has placed each square by hand.",
+  "definition": "Digital art form in which individual pixels are deliberately placed and remain visible.",
+  "phrases": [
+    "what is the blocky style of old video games called",
+    "I want my game to look like an 8-bit classic",
+    "the farming game with little square-looking people and crops",
+    "i can't draw well, but little boxes on a grid i could manage for my game",
+    "super mario on the first nintendo, you can count the squares",
+    "when i zoom in, the hero is just a mosaic of single colored boxes",
+    "old game look drawn square by square",
+    "looks like grandma's cross-stitch, but on a computer"
+  ],
+  "examples": [
+    {
+      "work": "Celeste",
+      "kind": "game",
+      "year": 2018,
+      "how": "Characters and mountain levels are drawn with visible pixels"
+    },
+    {
+      "work": "Stardew Valley",
+      "kind": "game",
+      "year": 2016,
+      "how": "The farm, villagers and crops are drawn with visible pixels"
+    },
+    {
+      "work": "Shovel Knight",
+      "kind": "game",
+      "year": 2014,
+      "how": "Levels and characters follow the look of 8-bit games"
+    },
+    {
+      "work": "Space Invaders",
+      "kind": "game",
+      "year": 1978,
+      "how": "Aliens are tiny figures made of a few blocks"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Video Game Art Styles: How to Pick One and Stay Consistent",
+      "url": "https://unity.com/blog/game-art-styles-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What’s Your Game Art Style? Aesthetics Every Artist Should Know",
+      "url": "https://www.champlain.edu/blog/stories/common-game-art-styles/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pixel art",
+      "url": "https://en.wikipedia.org/wiki/Pixel_art",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pixel Art Tutorial (Derek Yu)",
+      "url": "https://www.derekyu.com/makegames/pixelart.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Pixel Art Tutorial (Pixel Joint)",
+      "url": "https://pixeljoint.com/forum/forum_posts.asp?TID=11299",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

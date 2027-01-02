@@ -1,0 +1,41 @@
+{
+  "term": "Artifact registry",
+  "aka": ["binary repository"],
+  "meaning": "Our finished builds lie around on laptops and build machines. We want one central, controlled store where every packaged version is kept and machines can download it.",
+  "definition": "Repository server that stores, versions and serves build artifacts such as packages and container images.",
+  "phrases": [
+    "where should finished packages and container images be stored",
+    "cannot find the exact build that we shipped last month",
+    "build machine was wiped and all our packaged versions are gone",
+    "colleagues mail each other zip files of releases, we need one proper place with versions",
+    "docker hub, but only for our company's own builds",
+    "pipeline pushes the package somewhere and the server pulls it from there",
+    "central storage for built packages",
+    "warehouse for finished goods, every box labeled, but for software",
+    "artifact repository",
+    "artifact registry",
+    "binary repository"
+  ],
+  "examples": [
+    {
+      "work": "Sonatype Nexus Repository",
+      "kind": "software",
+      "year": null,
+      "how": "Hosts built components and proxies public package sources."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dependency Management",
+      "url": "https://bazel.build/basics/dependencies",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Binary repository manager",
+      "url": "https://en.wikipedia.org/wiki/Binary_repository_manager",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

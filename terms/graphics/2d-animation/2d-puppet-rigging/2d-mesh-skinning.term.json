@@ -1,0 +1,25 @@
+{
+  "term": "2D mesh skinning",
+  "aka": ["2D skinning", "mesh skinning"],
+  "meaning": "A flat picture of an arm bends at the elbow like soft rubber, with no gap or hard crease, because each spot on it follows several joints to different degrees.",
+  "definition": "Mesh deformation driven by weighted bones, bending flat artwork smoothly at joints.",
+  "phrases": [
+    "arm of my flat character shows a gap when the elbow bends",
+    "bend a flat drawn limb smoothly instead of like paper pieces",
+    "tail made of one picture curves softly in a side-scrolling game",
+    "knee of my side-view hero breaks into two pieces, the picture should stretch across the joint",
+    "in spine you can share each point of a picture between two bones",
+    "one drawing of a leg, and it curves like a rubber hose when the joints turn",
+    "image points pulled by several joints",
+    "i sew costumes, a sleeve follows upper and lower arm at once, how for drawings"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Spine User Guide: Weights",
+      "url": "https://esotericsoftware.com/spine-weights",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "term": "Aux send",
+  "aka": ["auxiliary send", "effects send", "FX send"],
+  "meaning": "A knob on each channel that feeds an adjustable copy of its sound to a shared echo or reverb, while the original continues unchanged.",
+  "definition": "Channel output feeding an adjustable copy of the signal to a separate bus, typically for effects or monitors.",
+  "phrases": [
+    "how do I put several instruments into the same echo",
+    "give each track a different amount of one shared reverb",
+    "row of extra knobs above each fader on a mixing desk",
+    "every track has its own hall and my computer chokes, can they share one",
+    "the fx knob on every strip of my mackie mixer, what does it feed",
+    "i turn this knob up and get more echo while the voice stays equally loud",
+    "channel copy to shared echo",
+    "a sip from each glass into one shared bowl, the glasses stay put, for mixing",
+    "send",
+    "aux send"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Studio Gear Chapter Two: Signal Processing",
+      "url": "https://cmtext.com/studio/chapter2_effects.php",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Aux-send",
+      "url": "https://en.wikipedia.org/wiki/Aux-send",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Theatrecrafts - Glossary of Terms - Sound",
+      "url": "https://theatrecrafts.com/pages/home/topics/sound/glossary/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Beginner's Guide to Signal Flow for Mixing — Pro Audio Files",
+      "url": "https://theproaudiofiles.com/signal-flow/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Diffuse white",
+  "aka": ["HDR reference white", "Reference white"],
+  "meaning": "The brightness at which a plain sheet of paper or a white shirt is shown in extra-bright video, leaving room above it for sun glints and lamps.",
+  "definition": "Signal level of a matte white surface, the anchor above which HDR places highlights.",
+  "phrases": [
+    "how bright should white paper and subtitles be in very bright video",
+    "white menus are blinding when I watch a modern bright movie",
+    "setting in games for how bright normal white is, separate from the maximum",
+    "subtitles hurt my eyes in hdr, what level should ordinary white sit at",
+    "windows slider for how bright normal apps look while hdr is on",
+    "the page in my scene is as bright as the lamp, paper should sit lower",
+    "normal white level below highlights hdr",
+    "i paint houses, how bright should a plain white wall be in those super bright films"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Color HDR Module Level 1",
+      "url": "https://www.w3.org/TR/css-color-hdr-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Understand Heads-Up Displays in Premiere | Premiere",
+      "url": "https://helpx.adobe.com/premiere/desktop/correct-color/get-started-with-color-mode/understanding-heads-up-displays.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "darktable 5.8 user manual - output color profile",
+      "url": "https://docs.darktable.org/usermanual/5.8/en/module-reference/processing-modules/output-color-profile/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

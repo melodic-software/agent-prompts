@@ -1,0 +1,68 @@
+{
+  "term": "Economy of mechanism",
+  "aka": ["principle of economy of mechanism"],
+  "meaning": "The rule that the part of a system that protects it should be as small and simple as possible, so that people can check all of it.",
+  "definition": "Security design principle: keep protection mechanisms as small and simple as possible, so they can be verified.",
+  "phrases": [
+    "our login code is so complicated that nobody can check it",
+    "reason to keep the protecting part of a program tiny",
+    "classic rule that says simple locks are safer than clever ones",
+    "cut the guard code down until one person can read it in a day",
+    "wireguard boasts of only a few thousand lines so experts can read all of it",
+    "i get lost in our permission code, somebody said less of it would be safer",
+    "small simple protection code easy inspection",
+    "grandpa says a lock with fewer parts has fewer things that can go wrong"
+  ],
+  "examples": [
+    {
+      "work": "The Protection of Information in Computer Systems",
+      "kind": "paper",
+      "year": 1975,
+      "how": "Lists it first among its eight design principles"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Design Principles for Secure Coding",
+      "url": "https://docs.oracle.com/en/operating-systems/oracle-linux/8/security/security-DesignPrinciplesforSecureCoding.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "The Protection of Information in Computer Systems, University of Virginia copy",
+      "url": "https://www.cs.virginia.edu/~evans/cs551/saltzer/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Principles of Security",
+      "url": "https://www.cs.cornell.edu/courses/cs5430/2015sp/notes/principles.php",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "DWagner DesignPrinciples",
+      "url": "https://home.uncg.edu/cmp/faculty/srtate/495.s15/DWagner-DesignPrinciples.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Design principles",
+      "url": "https://personal.utdallas.edu/~muratk/courses/dbsec09s_files/design-principles.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Lec2 principles",
+      "url": "https://homes.luddy.indiana.edu/yh33/Teaching/I433-2016/lec2-principles.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "How to Strengthen Your Code: Essential Secure Design Principles for Developers",
+      "url": "https://freecodecamp.org/news/essential-secure-design-principles-for-developers",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

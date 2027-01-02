@@ -1,0 +1,49 @@
+{
+  "term": "Requests per second",
+  "aka": ["RPS", "queries per second", "QPS"],
+  "meaning": "How many calls a server gets or answers in one second.",
+  "definition": "Rate measure counting requests sent to or completed by a system each second.",
+  "phrases": [
+    "How much traffic can my server take each second?",
+    "Number showing calls handled every second",
+    "What do QPS and RPS on a benchmark mean?",
+    "Our API must survive a thousand hits a second",
+    "Which figure compares web server speed?",
+    "Set the load test to a fixed number of calls each second",
+    "how many asks a second",
+    "Dashboard graph of incoming API calls over time"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Benchmark goodput with ai perf",
+      "url": "https://docs.nvidia.com/aiperf/latest/tutorials/metrics-analysis/benchmark-goodput-with-ai-perf.md",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Why goodput matters more than throughput for LLM serving",
+      "url": "https://www.cncf.io/blog/2026/07/20/why-goodput-matters-more-than-throughput-for-llm-serving/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Scaling Memcache at Facebook - USENIX NSDI 2013",
+      "url": "https://www.usenix.org/system/files/conference/nsdi13/nsdi13-final170_update.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Queries per second",
+      "url": "https://en.wikipedia.org/wiki/Queries_per_second",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is LLM Throughput?",
+      "url": "https://arize.com/glossary/llm-throughput/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

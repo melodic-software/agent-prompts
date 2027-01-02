@@ -1,0 +1,31 @@
+{
+  "term": "Contour plot",
+  "aka": ["contour chart"],
+  "meaning": "Curved lines on a flat picture join all places with the same value, like the height lines on a hiking map, but for any measurement.",
+  "definition": "Two-dimensional plot of a three-variable surface using isolines of equal value.",
+  "phrases": [
+    "graph with wavy rings like the height lines on a hiking map",
+    "show a surface with hills and valleys without drawing it in 3D",
+    "rings around the crowded areas in a cloud of points",
+    "measured a metal plate at many spots, want lines where the temperature is equal",
+    "weather map with curved lines where the air pressure is the same",
+    "rings inside rings, with a little number written on each one",
+    "lines through points of equal value",
+    "like growth rings of a tree seen from above, and the middle one is the summit"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Contour plots in Python",
+      "url": "https://plotly.com/python/contour-plots/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Handling overlapping points, Fundamentals of Data Visualization",
+      "url": "https://clauswilke.com/dataviz/overlapping-points.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

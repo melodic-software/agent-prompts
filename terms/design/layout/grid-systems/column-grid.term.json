@@ -1,0 +1,31 @@
+{
+  "term": "Column grid",
+  "aka": ["multicolumn grid"],
+  "meaning": "The page is divided into invisible upright strips of equal width with gaps between them, often twelve, and everything starts and ends at their edges.",
+  "definition": "Layout grid of vertical columns separated by gutters, which elements span.",
+  "phrases": [
+    "Why do so many websites divide the page into twelve strips?",
+    "I want text and pictures to line up along the same upright edges",
+    "Newspaper pages where photos are exactly one, two or three strips wide",
+    "my boxes start all over the place, i want guides from top to bottom to snap to",
+    "bootstrap's col-6 and col-4 that add up to twelve",
+    "the designer shows pink see-through stripes over the web page",
+    "twelve vertical strips for page",
+    "a field with even furrows, and every crop begins at one of them"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Button usage, Carbon Design System",
+      "url": "https://carbondesignsystem.com/components/button/usage/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using Grids in Interface Designs",
+      "url": "https://www.nngroup.com/articles/using-grids-in-interface-designs/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

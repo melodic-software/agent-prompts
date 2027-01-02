@@ -1,0 +1,31 @@
+{
+  "term": "Transitive closure",
+  "aka": [],
+  "meaning": "The full set of everything something needs: what it uses directly, what those things use in turn, and so on to the very end.",
+  "definition": "All elements reachable from a starting element by following a relation any number of times.",
+  "phrases": [
+    "list everything a program needs, including what its parts need",
+    "which files must I copy so nothing is missing at the end",
+    "find all projects that a change could reach through any chain",
+    "moving one app to an offline machine, what does it drag along in the end",
+    "nix sends a program with everything below it to another computer",
+    "i click what it needs, then what that needs, and so on, and want one list",
+    "all direct and indirect requirements together",
+    "friends, their friends and their friends' friends, until nobody new turns up"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Bazel: Query language reference",
+      "url": "https://bazel.build/query/language",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Transitive closure",
+      "url": "https://en.wikipedia.org/wiki/Transitive_closure",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Data mixture",
+  "aka": ["domain weighting", "data mixing"],
+  "meaning": "The recipe that says how much of an AI's reading material comes from each kind of source, such as half web pages, a fifth program code and some books.",
+  "definition": "Proportions in which data sources, such as web text, code and books, make up training data.",
+  "phrases": [
+    "how much code versus web text should a language AI read",
+    "our AI got good at code but worse at chatting after we changed sources",
+    "what share of books, web and math goes into a chatbot's learning",
+    "have wikipedia, github and forums, what percentage of each goes into the batches",
+    "the pile lists github, pubmed and books with a weight for each, what's that list",
+    "config file says web 0.6, code 0.25, math 0.15",
+    "source proportions language model corpus",
+    "muesli question, how much oats, nuts and raisins, only for an ai's reading"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining",
+      "url": "https://arxiv.org/abs/2305.10429",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet",
+      "url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

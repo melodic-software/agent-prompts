@@ -1,0 +1,31 @@
+{
+  "term": "Initialization vector",
+  "aka": ["IV"],
+  "meaning": "A fresh starting value mixed in before scrambling, so that the same text scrambled twice with the same key looks different each time.",
+  "definition": "Usually non-secret starting value for a cipher, making identical plaintexts encrypt differently under one key.",
+  "phrases": [
+    "same text gives the same encrypted result every time, how to avoid",
+    "what is the extra random block stored in front of encrypted data",
+    "old WEP Wi-Fi was broken because a short starting value repeated",
+    "a listener sees that we send the same order every morning because the scrambled text repeats",
+    "enigma operators picked a start position for each message, what is that called today",
+    "library asks for the key and another 16 bytes, what do i put there",
+    "random first block cbc encryption",
+    "shuffle the cards a bit differently before each round and tell your partner how"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 8446: The Transport Layer Security (TLS) Protocol Version 1.3",
+      "url": "https://www.rfc-editor.org/rfc/rfc8446",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Initialization vector",
+      "url": "https://en.wikipedia.org/wiki/Initialization_vector",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

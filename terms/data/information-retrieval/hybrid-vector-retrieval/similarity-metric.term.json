@@ -1,0 +1,37 @@
+{
+  "term": "Similarity metric",
+  "aka": ["similarity function"],
+  "meaning": "The formula you choose for saying how alike two items are once they are lists of numbers: by angle, by straight-line distance, or by multiplying and adding.",
+  "definition": "Function that quantifies how alike two items, often vectors, are.",
+  "phrases": [
+    "which formula should I use to compare two embeddings",
+    "nearest results change when I switch from angle to distance",
+    "vector database asks me to pick cosine, dot product or Euclidean",
+    "setting up a vector table and it wants me to choose how 'alike' is worked out",
+    "pgvector has <->, <=> and <#> and i don't know which one to use",
+    "same two lists of numbers, one way says very close, the other says far apart",
+    "formula for comparing number lists",
+    "as the crow flies or by compass direction, when do i call two places near"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Learn the Force We Can: Enabling Sparse Motion Control in Multi-Object Video Generation",
+      "url": "https://arxiv.org/html/2306.03988v2",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Similarity measure",
+      "url": "https://en.wikipedia.org/wiki/Similarity_measure",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

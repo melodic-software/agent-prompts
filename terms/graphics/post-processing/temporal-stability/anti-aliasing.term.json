@@ -1,0 +1,31 @@
+{
+  "term": "Anti-aliasing",
+  "aka": ["AA"],
+  "meaning": "Slanted lines and outlines on a screen look like little staircases; this smooths them by giving the edge dots in-between colors.",
+  "definition": "Rendering methods that reduce jaggies, shimmer and other aliasing caused by undersampling.",
+  "phrases": [
+    "diagonal edges in my game look like stairs",
+    "smooth the jagged outlines of letters and shapes on screen",
+    "power lines in a racing game look broken into steps",
+    "how do i stop my logo from looking chewed at the edges when it is small",
+    "windows has a tick box to smooth the edges of screen fonts",
+    "when i zoom in, the black line has gray pixels beside it",
+    "smooth pixel edges graphics setting",
+    "how do screens hide the little steps that my cross-stitch circles always have"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Anti-aliasing",
+      "url": "https://en.wikipedia.org/wiki/Anti-aliasing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Anti Aliasing (LearnOpenGL)",
+      "url": "https://learnopengl.com/Advanced-OpenGL/Anti-Aliasing",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

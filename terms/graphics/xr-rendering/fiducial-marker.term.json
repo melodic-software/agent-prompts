@@ -1,0 +1,39 @@
+{
+  "term": "Fiducial marker",
+  "aka": ["AR marker"],
+  "meaning": "A printed pattern, often a black-and-white square, that a camera recognizes instantly to work out exactly where it is and which way it is turned.",
+  "definition": "Known pattern or object placed in view as a reference for camera pose estimation.",
+  "phrases": [
+    "What are those blocky black-and-white squares stuck on robots and film sets?",
+    "Print something a camera can use to find exact position and angle",
+    "Card game where a camera makes monsters stand on the cards",
+    "camera must find the exact corner of the workbench, what can i stick on it",
+    "boston dynamics spot looks for a printed square on its charging dock",
+    "looks like a qr code but with only a few big squares",
+    "printed square, camera position, angle",
+    "surgeon's screen knows where the tool is thanks to small patterns stuck on it"
+  ],
+  "examples": [
+    {
+      "work": "ARToolKit",
+      "kind": "software",
+      "year": null,
+      "how": "Tracks printed black squares to place virtual objects on them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Detection of ArUco Markers, OpenCV",
+      "url": "https://docs.opencv.org/4.x/d5/dae/tutorial_aruco_detection.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fiducial marker - The Virtual Production Glossary",
+      "url": "https://vpglossary.com/vpglossary/fiducial-marker/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Speech-to-text",
+  "aka": ["STT", "Automatic speech recognition", "ASR", "Speech recognition"],
+  "meaning": "Software listens to someone talking and writes down the words, for example so that a deaf player can read the voice chat.",
+  "definition": "Automatic speech recognition that transcribes live or recorded speech into text.",
+  "phrases": [
+    "Write down what people say in voice chat so I can read it",
+    "Dictate a message instead of typing it",
+    "Automatic written version of what my phone hears",
+    "my fingers hurt, i would like to talk my essay onto the page",
+    "the little microphone on the iphone keyboard that types what i say",
+    "i talk and the sentences appear on the screen by themselves",
+    "talking turned into typing",
+    "i'm a doctor, i mumble notes into my phone and want them as a letter"
+  ],
+  "examples": [
+    {
+      "work": "Live Transcribe",
+      "kind": "software",
+      "year": null,
+      "how": "Writes down nearby speech live on an Android phone."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Xbox Accessibility Guideline 119: Speech-to-text and text-to-speech chat",
+      "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/119",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Speech-to-text",
+      "url": "https://en.wikipedia.org/wiki/Speech-to-text",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Texel density",
+  "aka": [],
+  "meaning": "In a game, one crate looks sharp while the wall beside it looks blurry. I want every object to get the same number of image pixels per meter.",
+  "definition": "Number of texels per unit length of a model's surface, usually per meter or centimeter.",
+  "phrases": [
+    "why is one wall blurry and the crate next to it sharp",
+    "how many image pixels should each meter of a model get",
+    "some props in my game look lower resolution than their neighbors",
+    "my gun is razor sharp but the floor under it is mush",
+    "every minecraft block has sixteen dots per side, how do my props stay that even",
+    "the door's picture was chunky up close, but its handle was crisp",
+    "same image sharpness on all props",
+    "same dpi on every poster, like in my print shop, but for game houses"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Importing images — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/importing_images.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Video Game Graphics and Players’ Perception of Subjective Realism",
+      "url": "https://eprints.bournemouth.ac.uk/35717/8/NESTOROVA%2C%20Viktoria_M.Res._2020.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Parameterization-Aware MIP-Mapping",
+      "url": "https://people.engr.tamu.edu/schaefer/research/ParamAwareMIP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

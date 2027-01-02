@@ -1,0 +1,37 @@
+{
+  "term": "Busy state",
+  "aka": ["aria-busy", "Busy"],
+  "meaning": "One part of a screen shows that it is still working on its content, so people and screen readers wait for that part while the rest stays usable.",
+  "definition": "State of an element being updated, exposed to assistive technology through aria-busy.",
+  "phrases": [
+    "one panel shows it is working while the rest stays usable",
+    "stop the screen reader from announcing half-finished updates",
+    "button shows a spinner after I press pay",
+    "only one box on my dashboard is still fetching, how do i mark just that box",
+    "google sheets, one cell says loading while the other cells work normally",
+    "one corner of the page is still thinking, but i can click everywhere else",
+    "aria part of page still updating",
+    "like one supermarket lane being restocked while the others keep serving"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Feed Pattern, ARIA Authoring Practices Guide",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/feed/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "aria-busy (MDN Web Docs)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes/aria-busy",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Accessible notifications with ARIA live regions",
+      "url": "https://www.sarasoueidan.com/blog/accessible-notifications-with-aria-live-regions-part-1/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

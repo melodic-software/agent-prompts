@@ -1,0 +1,43 @@
+{
+  "term": "Video on demand",
+  "aka": ["VOD"],
+  "meaning": "You pick a movie or episode and start it whenever you like, instead of waiting for it to be on TV.",
+  "definition": "Delivery service that lets viewers play a chosen video whenever they want.",
+  "phrases": [
+    "watch a movie whenever I want instead of at a fixed time",
+    "let people replay our stream later",
+    "services like Netflix where you pick what to watch",
+    "i keep missing my show because i work late",
+    "bbc iplayer or the netflix way of picking an episode",
+    "i scroll through posters, press one and it starts",
+    "watch anytime streaming catalogue",
+    "tv where the child chooses when cartoons start"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Web Media Application Developer Guidelines",
+      "url": "https://www.w3.org/2018/12/webmediaguidelines.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Performing rights",
+      "url": "https://en.wikipedia.org/wiki/Performing_rights",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "What is OTT (over the top)? | AppsFlyer mobile glossary",
+      "url": "https://www.appsflyer.com/glossary/ott-over-the-top/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is VoD (Video on Demand) | Video Glossary | Mux",
+      "url": "https://www.mux.com/video-glossary/vod-video-on-demand",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

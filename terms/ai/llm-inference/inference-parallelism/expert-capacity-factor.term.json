@@ -1,0 +1,37 @@
+{
+  "term": "Expert capacity factor",
+  "aka": ["capacity factor"],
+  "meaning": "In an AI with many specialist parts, a setting for how much more than an even share of the work each part may accept before the surplus gets skipped.",
+  "definition": "Mixture-of-experts setting for each expert's token capacity as a multiple of an even share.",
+  "phrases": [
+    "some specialists in my AI overflow and words get dropped, which setting",
+    "how much spare room should each specialist in the network have",
+    "Switch Transformer setting that limits how many words each specialist takes",
+    "tokens get dropped when too many pick one expert, can i allow 25 percent extra",
+    "deepspeed moe layer has separate train and eval numbers limiting tokens per expert",
+    "i raise it from 1.0 to 1.5, fewer tokens are skipped but memory goes up",
+    "moe overflow token limit multiplier",
+    "how many extra chairs in each doctor's waiting room before patients get sent home"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Switch Transformers",
+      "url": "https://arxiv.org/pdf/2101.03961",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mixture of experts",
+      "url": "https://en.wikipedia.org/wiki/Mixture_of_experts",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mixture of Experts Explained - Hugging Face",
+      "url": "https://huggingface.co/blog/moe",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "term": "Node editor",
+  "aka": ["node-based editor", "node graph editor"],
+  "meaning": "A workspace where you build a look or behavior by placing boxes and drawing wires between them, instead of writing lines of code.",
+  "definition": "Visual editor that defines logic or processing by wiring nodes into a graph.",
+  "phrases": [
+    "program where you connect little boxes with lines to make a material",
+    "make effects by joining blocks with wires instead of typing code",
+    "what is the spaghetti screen with boxes in Blender called",
+    "i can't program but want to make my own shader by plugging things together",
+    "unreal blueprints, the screen with white wires running from box to box",
+    "i pull a line from one box to the next and the ball changes color",
+    "visual boxes wires no code",
+    "i patch cables on my synth all day, which picture programs work that way",
+    "node graph",
+    "graph editor",
+    "node editor"
+  ],
+  "examples": [
+    {
+      "work": "Game Builder Garage",
+      "kind": "game",
+      "year": 2021,
+      "how": "Players connect creature-like boxes with lines to program small games."
+    },
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Materials, shapes and image effects are built from wired boxes."
+    },
+    {
+      "work": "Nuke",
+      "kind": "software",
+      "year": null,
+      "how": "Film artists combine image layers by wiring boxes together."
+    }
+  ],
+  "sources": [
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Node editor",
+      "url": "https://en.wikipedia.org/wiki/Node_editor",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

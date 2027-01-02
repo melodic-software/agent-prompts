@@ -1,0 +1,43 @@
+{
+  "term": "Upscaling",
+  "aka": ["Upsampling"],
+  "meaning": "Making a small or low-detail picture or video bigger while trying to keep it sharp.",
+  "definition": "Raising the resolution of an image or video by estimating the additional pixels.",
+  "phrases": [
+    "make my tiny photo bigger without blur",
+    "enhance old video to 4K",
+    "my generated image is too small to print",
+    "blocky when I zoom in, can software fix it?",
+    "increase resolution of game textures",
+    "render small then enlarge for more speed",
+    "the enhance button from crime shows",
+    "blow up a picture and keep the detail"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Boris FX Post-Production Blog",
+      "url": "https://borisfx.com/blog/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dynamic resolution scaling",
+      "url": "https://en.wikipedia.org/wiki/Dynamic_resolution_scaling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Resize Video in Premiere Pro | Change Aspect Ratio, 3 Ways | FilmDaft",
+      "url": "https://filmdaft.com/how-to-resize-videos-in-premiere-pro/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

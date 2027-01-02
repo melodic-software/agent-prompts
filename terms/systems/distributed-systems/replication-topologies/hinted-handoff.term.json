@@ -1,0 +1,44 @@
+{
+  "term": "Hinted handoff",
+  "aka": [],
+  "meaning": "While one storage computer is down, another keeps a note of the changes meant for it and delivers them as soon as it is back.",
+  "definition": "Temporary storage of writes for an unreachable replica, with a hint, for delivery when it returns.",
+  "phrases": [
+    "server was down for ten minutes; how does it get the missed changes",
+    "a neighbor should keep writes for a dead machine and deliver them later",
+    "database stores notes for a node that is currently unreachable",
+    "i reboot storage machines one by one and writes must not fail or get lost meanwhile",
+    "cassandra collects these for three hours by default when a node is gone",
+    "there is a folder with files that wait for node 3 to come back",
+    "store writes for offline node",
+    "the neighbor takes my parcel while i am on holiday and brings it over later"
+  ],
+  "examples": [
+    {
+      "work": "Apache Cassandra",
+      "kind": "software",
+      "year": null,
+      "how": "Keeps hints for nodes that are down and replays them later."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hints",
+      "url": "https://cassandra.apache.org/doc/latest/cassandra/managing/operating/hints.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Riak KV documentation: Glossary",
+      "url": "https://docs.riak.com/riak/kv/latest/learn/glossary/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Merkle tree",
+      "url": "https://en.wikipedia.org/wiki/Merkle_tree",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

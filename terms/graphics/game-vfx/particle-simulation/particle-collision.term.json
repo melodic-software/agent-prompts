@@ -1,0 +1,31 @@
+{
+  "term": "Particle collision",
+  "aka": [],
+  "meaning": "Sparks, raindrops or bits of dirt bounce off, slide along or stop at floors and walls instead of passing straight through them.",
+  "definition": "Particle response on contact with scene geometry: bounce, slide, stick, die or trigger.",
+  "phrases": [
+    "sparks fall through the floor instead of bouncing",
+    "make hail bounce off the ground",
+    "welding sparks in a game skip across the concrete",
+    "hail goes right through the tin roof in my scene",
+    "like pachinko balls that hit every pin, i want my sparks to do that",
+    "the confetti lands on the table and stays there, not under it",
+    "sparks stopped by walls and floor",
+    "crumbs should land on the plate and not drop through to the cellar"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "3D particle collisions - Godot documentation",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/particles/collision.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Particle System Collision module - Unity Manual",
+      "url": "https://docs.unity3d.com/Manual/PartSysCollisionModule.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

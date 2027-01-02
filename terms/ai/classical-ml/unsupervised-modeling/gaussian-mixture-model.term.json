@@ -1,0 +1,38 @@
+{
+  "term": "Gaussian mixture model",
+  "aka": ["GMM", "Mixture of Gaussians"],
+  "meaning": "Describing a cloud of measurements as several overlapping bell-shaped heaps, where each point belongs to every heap with a certain percentage.",
+  "definition": "Probabilistic model representing data as a weighted sum of Gaussian distributions.",
+  "phrases": [
+    "groups overlap, so I want percentages instead of a hard yes or no",
+    "chart with two humps, split it into two bell curves",
+    "penguin sizes form stretched ovals that overlap, which bird is which species",
+    "some customers are half bargain hunter, half luxury buyer, don't force them into one box",
+    "old faithful eruptions, short and long ones, with two ovals drawn over the dots",
+    "three ovals lie over my dots and each dot gets 70, 25 and 5 percent",
+    "overlapping bell curves, soft groups",
+    "two sand heaps ran together, what are the odds this grain came from the left one"
+  ],
+  "examples": [
+    {
+      "work": "scikit-learn",
+      "kind": "software",
+      "year": null,
+      "how": "Includes it for clustering and density estimation."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gaussian mixture models",
+      "url": "https://scikit-learn.org/stable/modules/mixture.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mixture model",
+      "url": "https://en.wikipedia.org/wiki/Mixture_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

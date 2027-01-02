@@ -1,0 +1,38 @@
+{
+  "term": "KV cache quantization",
+  "aka": [],
+  "meaning": "Storing an AI's running notes on the conversation with coarser, smaller numbers, so that longer texts or more users fit into the same memory.",
+  "definition": "Quantization of the KV cache's keys and values, such as to 8 or 4 bits.",
+  "phrases": [
+    "fit a much longer conversation into the same graphics memory",
+    "shrink what the AI remembers while it writes, not the AI itself",
+    "local AI setting stores its conversation memory in fewer bits",
+    "my model is already squeezed, but the 100k conversation itself eats 20 gigabytes",
+    "ollama has an environment variable to switch the stored chat from f16 to q8_0",
+    "i picked q8 for k and v in the settings and suddenly had three free gigabytes",
+    "conversation memory in eight bits",
+    "write my notes in smaller handwriting so more pages fit in the folder, not shrink the brain"
+  ],
+  "examples": [
+    {
+      "work": "llama.cpp",
+      "kind": "software",
+      "year": null,
+      "how": "Lets users choose a smaller number format for the cache."
+    }
+  ],
+  "sources": [
+    {
+      "title": "KIVI: A Tuning-Free Asymmetric 2bit Quantization for KV Cache",
+      "url": "https://arxiv.org/abs/2402.02750",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unlocking Longer Generation with Key-Value Cache Quantization (Hugging Face)",
+      "url": "https://huggingface.co/blog/kv-cache-quantization",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Audio dynamic range",
+  "aka": ["dynamic range"],
+  "meaning": "The distance between the quietest and the loudest sound in a piece or a device: whispers you must turn up, then explosions that make you grab the remote.",
+  "definition": "Level range in decibels between the softest and loudest parts of a signal or system.",
+  "phrases": [
+    "movie dialogue is too quiet but the explosions are too loud",
+    "how far apart are the softest and loudest moments of this music",
+    "why does classical music go from whisper to thunder but pop does not",
+    "neighbors complain about film bangs at night, yet i can't follow the talking",
+    "ravel's bolero starts tiny and ends huge, what is that difference called",
+    "the bars hardly move at first and then jump all the way up",
+    "softest to loudest difference decibels",
+    "from mouse to elephant, how big is that jump in a song"
+  ],
+  "examples": [
+    {
+      "work": "Death Magnetic",
+      "kind": "music",
+      "year": 2008,
+      "how": "Metallica album known for having very little of it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Live Audio Effect Reference (Ableton Reference Manual)",
+      "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PHYS406 P406POM Lect10 Part2 slide6",
+      "url": "https://timan.cs.illinois.edu/pdfjs_csintro//static/slides/PHYS406/P406POM_Lect10_Part2/PHYS406---P406POM_Lect10_Part2---slide6.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dynamic range",
+      "url": "https://en.wikipedia.org/wiki/Dynamic_range",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

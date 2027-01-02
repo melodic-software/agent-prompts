@@ -1,0 +1,56 @@
+{
+  "term": "Anti-cheat",
+  "aka": [],
+  "meaning": "Software that runs alongside an online game to stop players who use forbidden helper programs such as automatic aiming or seeing through walls.",
+  "definition": "Client-side and server-side software and measures that prevent, detect and punish cheating in online games.",
+  "phrases": [
+    "program that must run before I can join the online match",
+    "how do games stop people using aimbots",
+    "game won't start because it found a forbidden program on my PC",
+    "shooter is full of wallhackers, what do i build in to keep them out",
+    "valorant wants vanguard running since my pc started, what's that for",
+    "a little window loads before the game and says it's checking my computer",
+    "program blocks aimbots online game",
+    "airport security, but it searches your computer before you get on the game"
+  ],
+  "examples": [
+    {
+      "work": "Valorant",
+      "kind": "game",
+      "year": 2020,
+      "how": "Riot Vanguard runs on the player's computer and guards the game against cheats."
+    },
+    {
+      "work": "Fortnite",
+      "kind": "game",
+      "year": 2017,
+      "how": "Third-party protection software starts together with the game on PC."
+    },
+    {
+      "work": "Easy Anti-Cheat",
+      "kind": "software",
+      "year": null,
+      "how": "Many online games include it to block cheating tools."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Copyright Infringement in the Video Game Industry",
+      "url": "https://Wipo.Int/edocs/mdocs/enforcement/en/wipo_ace_15/wipo_ace_15_4.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Anti-cheat",
+      "url": "https://en.wikipedia.org/wiki/Anti-cheat",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How Server-Authoritative Logic Prevents Cheating",
+      "url": "https://accelbyte.io/blog/server-authoritative-logic-to-prevent-cheating",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

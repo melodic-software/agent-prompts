@@ -1,0 +1,38 @@
+{
+  "term": "Share-alike",
+  "aka": ["SA"],
+  "meaning": "You may change and even sell this free work, but you must then offer your version to everybody under the same terms.",
+  "definition": "Copyleft condition requiring adaptations to be released under the same or a compatible license.",
+  "phrases": [
+    "if I edit this free picture, must my version be free too",
+    "I want people to remix my art but keep it open for all",
+    "what rule applies when I build on a Wikipedia article",
+    "somebody improved my free tileset and now locks it away, how do i prevent that",
+    "like the scp stories, you can sell a game from them but must keep it open",
+    "page shows a circle arrow sign and says pass it on with the same conditions",
+    "remix allowed, same terms required",
+    "grandma's recipe rule, change it all you want but your version stays free for everyone"
+  ],
+  "examples": [
+    {
+      "work": "OpenStreetMap",
+      "kind": "website",
+      "year": null,
+      "how": "Databases adapted from its data must stay under its open license."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Attribution-ShareAlike 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Share-alike",
+      "url": "https://en.wikipedia.org/wiki/Share-alike",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

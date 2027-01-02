@@ -1,0 +1,38 @@
+{
+  "term": "Edit point",
+  "aka": ["cut point", "cut"],
+  "meaning": "The exact place in an edited video where one shot ends and the next begins; I want to select it and move it.",
+  "definition": "Timeline position where one clip ends and another clip, or a gap, begins.",
+  "phrases": [
+    "exact spot where one shot ends and the next begins",
+    "the switch to the next shot comes two frames too late",
+    "jump along the timeline from one join to the next",
+    "i want to shift the seam between two clips but always grab the whole clip",
+    "in premiere i press the down arrow and hop to the following seam",
+    "i click the little line where two clips touch and it turns red",
+    "seam between two neighboring clips",
+    "plumbers have a joint where two pipes meet, what do two clips have"
+  ],
+  "examples": [
+    {
+      "work": "2001: A Space Odyssey",
+      "kind": "film",
+      "year": 1968,
+      "how": "One famous join leads from a thrown bone to a spacecraft."
+    }
+  ],
+  "sources": [
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary - Apple Support",
+      "url": "https://support.apple.com/guide/final-cut-pro/ver90ba496f/10.6/mac/11.5.1",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Secondary button",
+  "aka": [],
+  "meaning": "Next to the boldly colored main choice sits a quieter, often just outlined one for the other reasonable action, such as Cancel or Save draft.",
+  "definition": "Button of medium emphasis for an alternative to the primary action.",
+  "phrases": [
+    "outlined button beside the solid colored one",
+    "how should Save draft look next to Publish",
+    "two buttons in a form, the less important one looks paler",
+    "there are two good choices on my page, but only one of them should shout",
+    "cookie banner where reject is just a thin frame and accept is bright blue",
+    "one button is filled with color, the one next to it only has a border",
+    "less important button border only",
+    "the silver medal button that stands next to the gold one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Button usage, Carbon Design System",
+      "url": "https://carbondesignsystem.com/components/button/usage/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Button, GOV.UK Design System",
+      "url": "https://design-system.service.gov.uk/components/button/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

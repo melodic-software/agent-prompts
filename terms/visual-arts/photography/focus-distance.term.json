@@ -1,0 +1,31 @@
+{
+  "term": "Focus distance",
+  "aka": [],
+  "meaning": "How far away the thing is that the camera shows sharp.",
+  "definition": "Distance from the camera to the plane rendered sharpest.",
+  "phrases": [
+    "set how far away the sharp spot is",
+    "camera blurs the face and sharpens the wall",
+    "number on a lens ring in meters or feet",
+    "depth blur in my game is sharp at the wrong depth",
+    "keep the character crisp as they walk closer",
+    "which setting moves the sharp area forward or back",
+    "distance to the in-focus point in Blender camera",
+    "is this the same as zoom length"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Understanding Stereoscopic 3D in After Effects | After Effects",
+      "url": "https://helpx.adobe.com/si/after-effects/desktop/work-with-3d-composition/stereoscopic-3d/stereoscopic-3d-effects.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Depth of Field and Hyperfocal Distance Calculator (Free)",
+      "url": "https://filmdaft.com/resources/depth-of-field-calculator/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

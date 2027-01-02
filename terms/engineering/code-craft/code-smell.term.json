@@ -1,0 +1,43 @@
+{
+  "term": "Code smell",
+  "aka": ["smell"],
+  "meaning": "Something in a program that works but looks wrong, hinting that the design underneath will cause trouble.",
+  "definition": "Surface sign in source code that suggests a deeper design problem worth refactoring.",
+  "phrases": [
+    "The code works but something about it feels off",
+    "What do you call warning signs of bad design in programs?",
+    "My reviewer says this function hints at a bigger problem",
+    "list of signs that code needs cleaning up",
+    "It is not a bug but it will bite us later",
+    "stinky code, what is the proper word?",
+    "Ask the agent to point out suspicious structure in my project",
+    "patterns that show a program is getting hard to change"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Code smell",
+      "url": "https://en.wikipedia.org/wiki/Code_smell",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Code Smell",
+      "url": "https://martinfowler.com/bliki/CodeSmell.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Software Unit Test Smells",
+      "url": "https://testsmells.org/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Duplicate Code - Refactoring.Guru",
+      "url": "https://refactoring.guru/smells/duplicate-code",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

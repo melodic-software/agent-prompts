@@ -1,0 +1,44 @@
+{
+  "term": "Static single-assignment form",
+  "aka": ["SSA", "SSA form", "Static single assignment"],
+  "meaning": "Inside a code translator, every variable is renamed so that each name gets its value in exactly one place: x becomes x1, x2, x3.",
+  "definition": "Intermediate representation property where each variable is assigned exactly once.",
+  "phrases": [
+    "why does the translator rename x to x1 and x2",
+    "make it obvious which assignment a variable's value came from",
+    "LLVM rejects my code because I assign the same name twice",
+    "writing an optimizer and can't tell which assignment a variable refers to after an if",
+    "llvm output where every %number stands left of an equals sign only once",
+    "my one counter became count.0, count.1 and count.2 in the compiler's notes",
+    "every variable assigned only once compiler",
+    "math teacher here, x = x + 1 is nonsense, do compilers rewrite it with fresh names"
+  ],
+  "examples": [
+    {
+      "work": "LLVM",
+      "kind": "software",
+      "year": null,
+      "how": "Its intermediate code requires a single definition for each register."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Generating Instruction Selectors For Large Pattern Sets",
+      "url": "https://i44vm2.informatik.kit.edu/uploads/publikationen/schlegel18masterarbeit.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memory-Efficient Object-Oriented Programming on GPUs",
+      "url": "https://arxiv.org/pdf/1908.05845",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Static single-assignment form",
+      "url": "https://en.wikipedia.org/wiki/Static_single-assignment_form",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

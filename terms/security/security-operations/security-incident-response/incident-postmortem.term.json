@@ -1,0 +1,31 @@
+{
+  "term": "Incident postmortem",
+  "aka": ["Post-incident review", "Postmortem", "Post-incident analysis"],
+  "meaning": "Once the outage is over, the team meets and writes down what happened, why, and what to change so it does not return.",
+  "definition": "Written retrospective of an incident's impact, causes and follow-up actions.",
+  "phrases": [
+    "what to write after an outage so we learn from it",
+    "same breakdown again because nobody looked back at the last one",
+    "game studio explains in a long article why its servers failed",
+    "the outage is fixed, what now, i never want to go through that again",
+    "cloudflare writes those long blog posts about what went wrong and at what minute",
+    "template with headings timeline, cause, what went well, what we change",
+    "after-outage report and lessons",
+    "the coach shows us the lost match again and we talk, do website people do that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Site Reliability Engineering: Postmortem Culture",
+      "url": "https://sre.google/sre-book/postmortem-culture/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Atlassian: Incident postmortems",
+      "url": "https://www.atlassian.com/incident-management/postmortem",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

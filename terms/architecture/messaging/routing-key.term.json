@@ -1,0 +1,31 @@
+{
+  "term": "Routing key",
+  "aka": [],
+  "meaning": "A label attached to each message that the server reads to decide which waiting lines should get it.",
+  "definition": "Message attribute that a broker matches against bindings to decide which queues receive the message.",
+  "phrases": [
+    "label on a message that decides which queue",
+    "RabbitMQ dotted words like order.created",
+    "subscribe to only some kinds of events by pattern",
+    "address tag the broker uses to send it on",
+    "why is my published message reaching no queue",
+    "wildcard matching for which messages I receive",
+    "string the sender attaches to steer delivery",
+    "the key used for directing, not for encryption"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Error Handling with Spring AMQP - Baeldung",
+      "url": "https://www.baeldung.com/spring-amqp-error-handling",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Message Filter",
+      "url": "https://www.enterpriseintegrationpatterns.com/patterns/messaging/Filter.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

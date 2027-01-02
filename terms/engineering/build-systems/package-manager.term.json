@@ -1,0 +1,49 @@
+{
+  "term": "Package manager",
+  "aka": [],
+  "meaning": "The command that fetches and installs libraries or programs for you, along with whatever they need.",
+  "definition": "Tool that installs, updates and removes packages and their dependencies, fetching them from repositories.",
+  "phrases": [
+    "npm pip apt, what is that kind of tool",
+    "install a library with one command",
+    "tool that downloads code other people published",
+    "keep track of installed versions in my project",
+    "what should I use to add third party libraries",
+    "app store but for the terminal",
+    "update all my libraries at once",
+    "fetches what my project needs and their needs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Motivation - pnpm",
+      "url": "https://pnpm.io/motivation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary • Unity 6.7 User Manual • 6000.7 • Unity Editor",
+      "url": "https://docs.unity.com/en-us/engine/6000.7/manual/glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reading 2: Basic TypeScript",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/02-basic-typescript/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Binary repository manager",
+      "url": "https://en.wikipedia.org/wiki/Binary_repository_manager",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Version SAT",
+      "url": "https://research.swtch.com/version-sat",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

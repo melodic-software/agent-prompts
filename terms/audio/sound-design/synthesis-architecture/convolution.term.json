@@ -1,0 +1,38 @@
+{
+  "term": "Convolution",
+  "aka": ["audio convolution"],
+  "meaning": "A calculation that stamps the character of one recording onto another, so a dry voice sounds as if spoken in a particular cathedral or through a certain loudspeaker.",
+  "definition": "Operation summing scaled, shifted copies of one signal, one for each sample of another.",
+  "phrases": [
+    "make my voice sound like it was recorded in a real church",
+    "use a recorded balloon pop to copy a room's echo",
+    "blend two sounds so one speaks through the other",
+    "my guitar should take on the sound of one old radio speaker i recorded",
+    "altiverb lets you sing inside famous buildings, what is the math behind that",
+    "i drop a short sound file into the effect and everything takes on its color",
+    "smear one sound with another recording",
+    "i blur photos by sliding a small grid over them, can sound do that too"
+  ],
+  "examples": [
+    {
+      "work": "Logic Pro",
+      "kind": "software",
+      "year": null,
+      "how": "Its Space Designer reverb works with recorded room responses."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Web Audio API (W3C)",
+      "url": "https://www.w3.org/TR/webaudio/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Convolution",
+      "url": "https://en.wikipedia.org/wiki/Convolution",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

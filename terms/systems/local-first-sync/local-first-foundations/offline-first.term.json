@@ -1,0 +1,44 @@
+{
+  "term": "Offline-first",
+  "aka": [],
+  "meaning": "Building an app on the assumption that the internet will often be missing, so it stays usable and catches up once the connection returns.",
+  "definition": "Design approach in which core functions work without a network and sync happens opportunistically.",
+  "phrases": [
+    "app should stay usable with no internet and catch up later",
+    "design for bad reception instead of showing an error page",
+    "hiking map app keeps working in the mountains without signal",
+    "our field workers lose signal all day, the program must not depend on it",
+    "the kindle app lets me read in the subway and my page syncs afterwards",
+    "airplane mode is on and the app acts as if nothing happened",
+    "build app assuming no connection",
+    "i am a nurse in remote villages and need an app planned without network"
+  ],
+  "examples": [
+    {
+      "work": "CouchDB",
+      "kind": "software",
+      "year": null,
+      "how": "Database built around syncing copies that work apart."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Local-first architecture with Expo",
+      "url": "https://docs.expo.dev/guides/local-first.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Building Local-First Apps: The Complete Guide to Offline-First Database Sync",
+      "url": "https://turso.tech/blog/building-local-first-apps-the-complete-guide-to-offline-first-database-sync",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Local-first software: You own your data, in spite of the cloud",
+      "url": "https://www.inkandswitch.com/essay/local-first/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

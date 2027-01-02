@@ -1,0 +1,31 @@
+{
+  "term": "Form-associated custom element",
+  "aka": ["FACE"],
+  "meaning": "A self-made HTML tag that counts as a real input: its value is sent with the rest, it can be marked invalid, and it clears on reset.",
+  "definition": "Custom element that participates in forms like a native control, with value, validation and reset.",
+  "phrases": [
+    "my homemade input's value is missing when the form is sent",
+    "make my own star rating tag behave like a real input",
+    "show the browser's required message on my self-made date picker",
+    "our own checkbox looks nice but its tick never reaches the server on submit",
+    "google's material web text field gets submitted like a normal one, how",
+    "i press reset and every field empties except my own slider tag",
+    "own input tag submits value",
+    "my homemade tag is like a hand-drawn ballot, nobody counts it with the form"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "HTML Standard: Custom elements",
+      "url": "https://html.spec.whatwg.org/multipage/custom-elements.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "More capable form controls (web.dev)",
+      "url": "https://web.dev/articles/more-capable-form-controls",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

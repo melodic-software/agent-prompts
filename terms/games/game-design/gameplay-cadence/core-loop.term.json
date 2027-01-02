@@ -1,0 +1,44 @@
+{
+  "term": "Core loop",
+  "aka": ["core gameplay loop"],
+  "meaning": "The short cycle I repeat all the time: do something, get a reward, use it to get better, and do it again.",
+  "definition": "Primary repeated cycle of actions and rewards that drives play, each iteration feeding the next.",
+  "phrases": [
+    "fight, collect, upgrade, fight again and I cannot stop",
+    "what should players be doing again and again",
+    "why hunting, crafting and hunting again in Monster Hunter feels good",
+    "players quit after ten minutes because nothing pulls them into another round",
+    "diablo, kill monsters, grab loot, get stronger, kill bigger monsters",
+    "i plant, i harvest, i sell, i buy more seeds, and it is midnight",
+    "repeat cycle: play, reward, upgrade",
+    "a washing machine, same round again, only my socks get better each time"
+  ],
+  "examples": [
+    {
+      "work": "Monster Hunter: World",
+      "kind": "game",
+      "year": 2018,
+      "how": "Hunt monsters, make gear from them, and hunt stronger ones."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Core loops | Documentation - Roblox Creator Hub",
+      "url": "https://create.roblox.com/docs/production/game-design/core-loops",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to find your core game loop",
+      "url": "https://unity.com/blog/find-your-core-game-loop",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Core loop",
+      "url": "https://en.wikipedia.org/wiki/Core_loop",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

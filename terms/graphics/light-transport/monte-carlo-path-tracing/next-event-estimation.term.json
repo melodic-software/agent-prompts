@@ -1,0 +1,44 @@
+{
+  "term": "Next-event estimation",
+  "aka": ["NEE", "Direct light sampling"],
+  "meaning": "At every spot where a followed light ray lands, also checking straight toward a lamp to see if it is blocked, instead of hoping to hit one by chance.",
+  "definition": "Path tracing step that samples a light directly from each path vertex, testing visibility.",
+  "phrases": [
+    "small lamp makes my ray renderer extremely grainy, big sky is fine",
+    "aim a ray at the lamp from every bounce instead of waiting for luck",
+    "trick to clear up a dark room with one tiny bulb faster",
+    "only one ray in a thousand finds my little bulb, the rest come back black",
+    "modified 99-line c++ renderer that asks the lamp directly from each hit",
+    "at each landing spot a second line shoots to the bulb to see if something is between",
+    "test lamp directly at each bounce",
+    "do not stumble around in the dark, look straight at the lamp from where you stand"
+  ],
+  "examples": [
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "The Cycles renderer aims rays at lights from each bounce."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Path tracing",
+      "url": "https://en.wikipedia.org/wiki/Path_tracing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Probability Theory for Physically Based Rendering: Part 2",
+      "url": "https://jacco.ompf2.com/2019/12/13/probability-theory-for-physically-based-rendering-part-2/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Revisiting Physically Based Shading at Imageworks (slides)",
+      "url": "https://blog.selfshadow.com/publications/s2017-shading-course/imageworks/s2017_pbs_imageworks_slides_v2.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

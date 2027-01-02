@@ -1,0 +1,37 @@
+{
+  "term": "requestAnimationFrame",
+  "aka": ["rAF"],
+  "meaning": "My code asks the browser to call it right before the next picture is drawn, so that movement keeps step with the screen and pauses in hidden tabs.",
+  "definition": "Method scheduling a callback to run before the next repaint.",
+  "phrases": [
+    "my JavaScript animation with a timer jerks and skips",
+    "run my drawing code exactly once per screen refresh in the browser",
+    "game loop for a browser game on a canvas",
+    "my moving picture on a website drains the battery even when nobody looks",
+    "chrome's dinosaur game runs so evenly, what do they use instead of setinterval",
+    "i am learning javascript and my sliding square looks choppy, not fluid",
+    "javascript smooth movement every monitor refresh",
+    "flipbook artist: tap me on the shoulder just before each page flips"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "WebGPU",
+      "url": "https://www.w3.org/TR/webgpu/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Window: requestAnimationFrame() method",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/requestAnimationFrame",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Debouncing and Throttling Explained Through Examples, CSS-Tricks",
+      "url": "https://css-tricks.com/debouncing-throttling-explained-examples/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

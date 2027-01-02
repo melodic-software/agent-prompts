@@ -1,0 +1,31 @@
+{
+  "term": "Graphical mark",
+  "aka": ["Mark"],
+  "meaning": "The basic shape in a graph that stands for a piece of data: a dot, a line, a bar or an area, before you choose its color or size.",
+  "definition": "Geometric primitive, such as point, line or area, that represents a data item or link.",
+  "phrases": [
+    "what are the dots, bars and lines in a graph called in general",
+    "choose whether each row becomes a dot, a bar or a line",
+    "plotting tool asks which shape should stand for each data row",
+    "i need one word for dot, line and bar in my documentation",
+    "in Vega-Lite i must write bar, point or line before anything shows",
+    "i choose whether the numbers become little circles or little columns",
+    "dot, line, bar or area",
+    "like picking a stamp first and the ink later, when drawing numbers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Vega: Marks",
+      "url": "https://vega.github.io/vega/docs/marks/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hypothetical Outcome Plots Outperform Error Bars and Violin Plots",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0142444",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

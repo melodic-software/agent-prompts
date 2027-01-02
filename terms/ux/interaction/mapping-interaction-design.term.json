@@ -1,0 +1,31 @@
+{
+  "term": "Mapping (interaction design)",
+  "aka": [],
+  "meaning": "Which control does what, and how their layout and movement match the results, like stove knobs and burners.",
+  "definition": "Relationship between controls and their effects, including spatial and movement correspondence.",
+  "phrases": [
+    "I never know which switch turns on which light",
+    "stove knobs do not match the burners",
+    "should pushing the stick up move the view up or down",
+    "buttons laid out so you can guess what each affects",
+    "the slider moves the opposite way from what I expect",
+    "link between a control and the thing it changes",
+    "arrange controls like the things they operate",
+    "confusing which arrow moves which panel"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Natural mapping (interface design)",
+      "url": "https://en.wikipedia.org/wiki/Natural_mapping_(interface_design)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Principles of Virtual Sensation",
+      "url": "https://www.gamedeveloper.com/design/principles-of-virtual-sensation",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

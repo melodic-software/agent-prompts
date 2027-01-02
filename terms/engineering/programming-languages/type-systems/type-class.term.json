@@ -1,0 +1,44 @@
+{
+  "term": "Type class",
+  "aka": [],
+  "meaning": "A named set of operations, such as comparing or printing, that separately written definitions supply for each kind of data, even for kinds that already exist.",
+  "definition": "Named set of operations that types implement through instances, enabling ad hoc polymorphism.",
+  "phrases": [
+    "one sort function for everything that somebody has defined an order for",
+    "add printing to an existing type without editing that type",
+    "what does the part before the fat arrow in Haskell signatures mean",
+    "i want one average function for anything that somebody taught how to add",
+    "haskell's Eq and Show, the words you put after deriving",
+    "ghci says no instance for show when i print my own data",
+    "shared operations with separate instances haskell",
+    "a certificate that even old employees can be given later, each with their own exam"
+  ],
+  "examples": [
+    {
+      "work": "Haskell",
+      "kind": "software",
+      "year": null,
+      "how": "Equality, ordering and printing are defined this way."
+    }
+  ],
+  "sources": [
+    {
+      "title": "A Gentle Introduction to Haskell: Classes",
+      "url": "https://www.haskell.org/tutorial/classes.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Type class",
+      "url": "https://en.wikipedia.org/wiki/Type_class",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A highly-available move operation for replicated trees",
+      "url": "https://martin.kleppmann.com/papers/move-op.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

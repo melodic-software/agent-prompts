@@ -1,0 +1,37 @@
+{
+  "term": "G-Counter",
+  "aka": ["grow-only counter"],
+  "meaning": "A shared tally that only goes up, can be increased on many devices while offline, and combines without losing or double counting.",
+  "definition": "Grow-only counter CRDT in which each replica increments its own slot and merge takes slot maxima.",
+  "phrases": [
+    "count likes on many servers without losing any",
+    "offline devices each add to a total that must merge correctly",
+    "a number that only goes up and syncs safely",
+    "view counter that does not double count after reconnecting",
+    "two phones added one each and the total shows only one",
+    "simplest example in a CRDT tutorial, a vector of counts",
+    "tally that never goes down across replicas",
+    "grow counter thing for distributed apps"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Delta State Replicated Data Types",
+      "url": "https://arxiv.org/pdf/1603.01529",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Conflict-free replicated data type",
+      "url": "https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "convergent 0.1.0 - Docs.rs",
+      "url": "https://docs.rs/crate/convergent/0.1.0/source/src/gcounter.rs",
+      "kind": "community",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "term": "Grouped bar chart",
+  "aka": ["clustered bar chart"],
+  "meaning": "A graph with little clusters of bars, one bar per group, so you can compare within each cluster.",
+  "definition": "Bar chart placing bars of several series side by side within each category.",
+  "phrases": [
+    "bars side by side for each year and region",
+    "compare men and women for every age band",
+    "several colored columns huddled per month",
+    "spreadsheet chart with clusters of rectangles",
+    "show two products next to each other in each quarter",
+    "not stacked, next to each other",
+    "double bar graph from school",
+    "sets of bars with a legend of colors"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Data visualisation: charts (Government Analysis Function)",
+      "url": "https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-charts/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Animated Transitions in Statistical Data Graphics (Heer and Robertson, 2007)",
+      "url": "https://vis.stanford.edu/files/2007-AnimatedTransitions-InfoVis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bar chart",
+      "url": "https://en.wikipedia.org/wiki/Bar_chart",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Grouped Bar Chart | Data Viz Project",
+      "url": "https://datavizproject.com/data-type/grouped-bar-chart/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

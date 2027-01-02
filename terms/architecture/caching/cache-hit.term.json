@@ -1,0 +1,49 @@
+{
+  "term": "Cache hit",
+  "aka": ["hit"],
+  "meaning": "The lucky case where the saved copy is already there, so nothing has to be fetched or recomputed.",
+  "definition": "Lookup served from a cache because the requested data is already stored there.",
+  "phrases": [
+    "log says HIT or MISS, what does HIT mean",
+    "request answered from the saved copy, not the server",
+    "the data was already stored so it was instant",
+    "CDN header shows it came from the edge",
+    "build step skipped because result already existed",
+    "successful lookup in a temporary store",
+    "opposite of having to go to the database",
+    "how often the stored copy gets used, each success"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Fastly: Shielding",
+      "url": "https://www.fastly.com/documentation/guides/concepts/shielding/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Prompt caching (Claude documentation)",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MoE-Beyond: Learning-Based Expert Activation Prediction on Edge Devices",
+      "url": "https://arxiv.org/pdf/2508.17137",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cache hit ratio",
+      "url": "https://en.wikipedia.org/wiki/Cache_hit_ratio",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "cache from FOLDOC",
+      "url": "https://foldoc.org/cache",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

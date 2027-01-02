@@ -1,0 +1,44 @@
+{
+  "term": "Image registration",
+  "aka": ["Image alignment"],
+  "meaning": "Two or more pictures of the same thing, taken from different spots, times or devices, are shifted, turned or bent until the same points lie exactly on each other.",
+  "definition": "Alignment of images of one scene into a common coordinate system by estimating a transformation.",
+  "phrases": [
+    "handheld shots do not line up when I layer them",
+    "lay last year's scan exactly over this year's scan",
+    "stack many night sky photos so the stars match",
+    "before and after pictures of my kitchen don't sit on each other, one is turned a bit",
+    "photoshop auto-align layers, what do scientists call that",
+    "i flip between two scans and the bone jumps to the side",
+    "line up two pictures exactly",
+    "old map on tracing paper, shift and turn it until the rivers match the new one"
+  ],
+  "examples": [
+    {
+      "work": "Hugin",
+      "kind": "software",
+      "year": null,
+      "how": "Aligns overlapping photos before joining them into a panorama."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Image Registration - MATLAB & Simulink",
+      "url": "https://www.mathworks.com/help/images/image-registration.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Image Registration Techniques: A Survey",
+      "url": "https://arxiv.org/pdf/1712.07540",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Image registration",
+      "url": "https://en.wikipedia.org/wiki/Image_registration",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

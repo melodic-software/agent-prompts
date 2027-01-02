@@ -1,0 +1,31 @@
+{
+  "term": "Identity map",
+  "aka": ["Identity map pattern"],
+  "meaning": "While doing one job, a program keeps a list of every database record it has already loaded, so asking for the same one again returns the very same object.",
+  "definition": "Per-transaction map of loaded objects by key, ensuring each database row is loaded only once.",
+  "phrases": [
+    "loaded the same customer twice and now have two differing copies",
+    "same row should always give me the same object in memory",
+    "why does the second lookup by id not query the database",
+    "i changed the customer in one place, and another part of the code still holds the old one",
+    "hibernate's session hands me the identical object when i fetch id 5 again",
+    "i load number 7 twice, compare the two, and it says they are one and the same",
+    "already loaded records, same instance",
+    "a cloakroom that never gives out two coats for one ticket"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Identity map pattern",
+      "url": "https://en.wikipedia.org/wiki/Identity_map_pattern",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Identity Map",
+      "url": "https://martinfowler.com/eaaCatalog/identityMap.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

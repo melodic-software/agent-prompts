@@ -1,0 +1,44 @@
+{
+  "term": "Separation logic",
+  "aka": [],
+  "meaning": "A way to prove code with pointers correct by looking only at the piece of memory it owns, because everything apart from that piece stays untouched.",
+  "definition": "Extension of Hoare logic for heap and pointer reasoning, with a separating conjunction over disjoint memory.",
+  "phrases": [
+    "prove that code with pointers does not disturb other memory",
+    "reason about a linked list without describing all of memory",
+    "math behind tools that find memory leaks and null pointers",
+    "every proof step about my linked list drags along facts about the entire heap",
+    "facebook's infer finds null pointer mistakes in apps with this kind of math",
+    "formula with a little star meaning these two memory pieces do not overlap",
+    "heap pointer proof, local reasoning",
+    "check just one child's desk because nobody touches other desks, but for computer memory"
+  ],
+  "examples": [
+    {
+      "work": "Infer",
+      "kind": "software",
+      "year": null,
+      "how": "Facebook's analyzer grew out of this logic and finds memory errors."
+    },
+    {
+      "work": "Iris",
+      "kind": "software",
+      "year": null,
+      "how": "A framework for proofs about concurrent programs in the Coq proof assistant."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CakeML",
+      "url": "https://cakeml.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Separation logic",
+      "url": "https://en.wikipedia.org/wiki/Separation_logic",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

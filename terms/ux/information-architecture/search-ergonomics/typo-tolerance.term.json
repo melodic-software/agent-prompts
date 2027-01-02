@@ -1,0 +1,31 @@
+{
+  "term": "Typo tolerance",
+  "aka": ["Typo-tolerant search"],
+  "meaning": "The search box still finds the right things when you hit a wrong key, swap two letters or leave one out, without making you fix it.",
+  "definition": "Fuzzy matching of query words despite a few typos, usually ranking exact matches first.",
+  "phrases": [
+    "search should still work when people hit the wrong key",
+    "find 'iphone' even if someone types 'ihpone'",
+    "our shop search shows nothing after one wrong letter",
+    "on a phone everyone fat-fingers the search and our shop says no products",
+    "algolia shows the right shoes even while i write 'addidas'",
+    "i wrote 'chocolte' and didn't even notice, the right cake was there",
+    "forgiving search despite wrong letters",
+    "my dad with his thick thumbs still finds his fishing rod in that app"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Typo tolerance - Algolia documentation",
+      "url": "https://www.algolia.com/doc/guides/managing-results/optimize-search-results/typo-tolerance/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Search | PagerDuty Docs",
+      "url": "https://docs.pagerduty.com/get-started/search",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

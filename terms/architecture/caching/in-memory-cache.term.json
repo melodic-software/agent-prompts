@@ -1,0 +1,43 @@
+{
+  "term": "In-memory cache",
+  "aka": [],
+  "meaning": "Keeping often-needed results in the computer’s working memory so they come back very fast instead of being read or computed again.",
+  "definition": "Cache that holds its entries in RAM rather than on disk.",
+  "phrases": [
+    "store results in RAM so pages load faster",
+    "database is slow, keep popular answers in memory",
+    "what is Redis or memcached used for",
+    "keep lookups super fast without hitting the disk",
+    "remember computed values while the program runs",
+    "fast temporary storage that empties on restart",
+    "my site queries the same thing thousands of times",
+    "memory thing that holds data for speed"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Preloading, TanStack Router",
+      "url": "https://tanstack.com/router/latest/docs/framework/react/guide/preloading",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Automating Cache Invalidation With Change Data Capture - Debezium",
+      "url": "https://debezium.io/blog/2018/12/05/automating-cache-invalidation-with-change-data-capture/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Speculation Rules API - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Speculation_Rules_API",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Addressing Cascading Failures (Google SRE Book)",
+      "url": "https://sre.google/sre-book/addressing-cascading-failures/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

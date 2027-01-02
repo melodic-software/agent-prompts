@@ -1,0 +1,31 @@
+{
+  "term": "Collation",
+  "aka": ["locale-aware collation", "locale-sensitive sorting"],
+  "meaning": "Names in a list should be in the alphabetical order of the reader's language: Swedish puts ä after z, German beside a.",
+  "definition": "Locale-dependent ordering and comparison of text strings, as readers of a language expect.",
+  "phrases": [
+    "names with accents end up at the bottom of my list",
+    "sort a contact list the way Swedish readers expect",
+    "why does ä come after z in a Swedish dictionary",
+    "customers can't find Öberg in our list because it isn't where they look",
+    "in the danish phone book aarhus comes at the very end",
+    "i click on the name column and Åse lands below Zoe",
+    "alphabetical order for each country",
+    "i work in a library, does Čapek go on the shelf with c or after it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "UTS #10: Unicode Collation Algorithm",
+      "url": "https://www.unicode.org/reports/tr10/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Collation",
+      "url": "https://en.wikipedia.org/wiki/Collation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

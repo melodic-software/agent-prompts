@@ -1,0 +1,38 @@
+{
+  "term": "F-stop",
+  "aka": ["F-number", "Focal ratio"],
+  "meaning": "The numbers on a lens, such as 2.8 or 16, that tell how wide its opening is; confusingly, a smaller number means a bigger opening.",
+  "definition": "Ratio of lens focal length to aperture diameter; smaller numbers pass more light.",
+  "phrases": [
+    "what do 2.8, 4, 5.6 and 8 on my lens mean",
+    "why does a smaller number give a blurrier background",
+    "which lens number do I need for dark concert halls",
+    "want only my kid sharp and the park blurry, what number do i choose on the lens",
+    "iphone portrait mode slider that goes from 1.4 to 16",
+    "i turn the ring on my lens and it clicks at 4, 5.6, 8, 11",
+    "lens opening number small means wide",
+    "pipe sizes make sense to me, why is a 2 wider than a 16 on a lens"
+  ],
+  "examples": [
+    {
+      "work": "Barry Lyndon",
+      "kind": "film",
+      "year": 1975,
+      "how": "Famous for f/0.7 lenses, used in candlelit scenes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Physical light and camera units - Godot documentation",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/physical_light_and_camera_units.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "F-stop",
+      "url": "https://en.wikipedia.org/wiki/F-stop",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

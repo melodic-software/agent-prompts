@@ -1,0 +1,38 @@
+{
+  "term": "Reference counting",
+  "aka": ["refcounting", "RC"],
+  "meaning": "Each object keeps a tally of how many others are using it, and the moment the tally reaches zero, it is removed.",
+  "definition": "Memory management that tracks each object's reference count and frees it at zero.",
+  "phrases": [
+    "keep a tally of users and delete the thing when nobody is left",
+    "want shared textures unloaded as soon as the last user is gone",
+    "two Python objects that point at each other are not removed right away",
+    "several parts of my program share one image, who is allowed to delete it",
+    "shared_ptr in c++ knows how many copies of itself exist",
+    "python tells me my list has 2 users, what is it adding up there",
+    "count owners delete at zero",
+    "last one out of the clubhouse locks up, so we keep track of how many are inside"
+  ],
+  "examples": [
+    {
+      "work": "Swift",
+      "kind": "software",
+      "year": null,
+      "how": "The compiler inserts the counting for class instances."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Reference Counting (Python C API)",
+      "url": "https://docs.python.org/3/c-api/refcounting.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reference counting",
+      "url": "https://en.wikipedia.org/wiki/Reference_counting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

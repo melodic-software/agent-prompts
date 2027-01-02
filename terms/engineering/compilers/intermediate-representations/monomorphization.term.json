@@ -1,0 +1,31 @@
+{
+  "term": "Monomorphization",
+  "aka": [],
+  "meaning": "One function written for any kind of data is turned into a separate copy for each kind actually used, which runs fast but makes the program bigger and builds slower.",
+  "definition": "Compilation of generic code into a specialized copy for each concrete type used.",
+  "phrases": [
+    "my program file grew because one general function exists many times",
+    "write a function once for all types without slowing it down",
+    "Rust build is slow and large after using many generic functions",
+    "i want one max function for ints and floats, but no boxing and no slowdown",
+    "c++ makes a new sort function for every type i sort",
+    "the symbol list has my function five times with different types in the name",
+    "own version per concrete type",
+    "the tailor sews one suit per customer and not one stretchy suit for everybody, in code"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Rust Compiler Development Guide: Monomorphization",
+      "url": "https://rustc-dev-guide.rust-lang.org/backend/monomorph.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Monomorphization",
+      "url": "https://en.wikipedia.org/wiki/Monomorphization",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

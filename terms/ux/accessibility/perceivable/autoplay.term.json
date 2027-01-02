@@ -1,0 +1,31 @@
+{
+  "term": "Autoplay",
+  "aka": [],
+  "meaning": "A video or sound starts by itself as soon as you open the page or finish the previous clip, without you pressing anything.",
+  "definition": "Automatic start of audio or video playback without a user's request.",
+  "phrases": [
+    "videos start on their own when I scroll",
+    "stop the next episode from starting by itself",
+    "TikTok clips run without me pressing play, what is that called",
+    "news site eats my mobile data because clips begin before i touch anything",
+    "netflix previews start talking as soon as i stop on a title",
+    "i open the page in the office and suddenly someone is shouting an ad",
+    "stop videos starting without click",
+    "jukebox that goes off although nobody put in a coin, but on my computer"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Autoplay policy in Chrome",
+      "url": "https://developer.chrome.com/blog/autoplay",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Autoplay guide for media and Web Audio APIs - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Autoplay",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

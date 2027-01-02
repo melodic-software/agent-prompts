@@ -1,0 +1,38 @@
+{
+  "term": "Cross-compilation",
+  "aka": ["cross-compiling"],
+  "meaning": "Building a program on one kind of computer so that it runs on a different kind, such as making software for a small device on a laptop.",
+  "definition": "Compilation on a host platform of code that runs on a different target platform.",
+  "phrases": [
+    "build a Windows program on my Linux computer",
+    "make software on my laptop for a tiny board with another processor",
+    "program built on my PC says exec format error on the Raspberry Pi",
+    "my tiny router is too weak to compile its own software, can my pc do it",
+    "arduino sketches are built on my pc and then sent to the board",
+    "i set goos=linux on my mac and copy the file to the server",
+    "build for different processor or system",
+    "translate the program on the big computer so the little one understands it"
+  ],
+  "examples": [
+    {
+      "work": "Android NDK",
+      "kind": "software",
+      "year": null,
+      "how": "Builds native code for phones on a desktop computer."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cross-compilation using Clang",
+      "url": "https://clang.llvm.org/docs/CrossCompilation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cross-compilation",
+      "url": "https://en.wikipedia.org/wiki/Cross-compilation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

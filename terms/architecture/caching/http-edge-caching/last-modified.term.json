@@ -1,0 +1,31 @@
+{
+  "term": "Last-Modified",
+  "aka": ["Last-Modified header"],
+  "meaning": "Along with a file, the server states the date and time when that file was most recently edited.",
+  "definition": "HTTP response header field giving when the origin server believes the resource was last modified.",
+  "phrases": [
+    "where can I see when a web file was edited most recently",
+    "server should tell browsers the date of the newest edit",
+    "date in the response headers that is older than today",
+    "want to show readers when a pdf on my site was changed, without opening it",
+    "curl -I on a picture prints its type, its size and a gmt date from last year",
+    "network tab has a line with weekday, date and time for each image the server sent",
+    "response header with file change date",
+    "note under the notice that says edited on tuesday, but for files on the web"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 9110: HTTP Semantics",
+      "url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MDN: Last-Modified header",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Last-Modified",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Chain-of-thought prompting",
+  "aka": ["CoT prompting"],
+  "meaning": "Asking an AI to work through a problem in written steps before answering, so that it gets more sums and puzzles right.",
+  "definition": "Prompting technique that elicits intermediate reasoning steps from a language model before its final answer.",
+  "phrases": [
+    "AI gets math word problems wrong when it answers right away",
+    "get the model to show its working before the final answer",
+    "why does adding \"let's think step by step\" improve the answer",
+    "the ai blurts out wrong totals, make it write down what's in between",
+    "the paper with roger's tennis balls, where the example shows the sums in between",
+    "i asked it to explain everything first and then the result was suddenly right",
+    "make ai reason before it answers",
+    "teacher always said show your work, does that help the computer too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+      "url": "https://arxiv.org/abs/2201.11903",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Chain-of-thought prompting",
+      "url": "https://en.wikipedia.org/wiki/Chain-of-thought_prompting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

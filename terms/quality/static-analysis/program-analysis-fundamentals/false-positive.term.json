@@ -1,0 +1,31 @@
+{
+  "term": "False positive",
+  "aka": ["False alarm", "Spurious warning"],
+  "meaning": "The checker reports a problem, but when you look at the code, nothing is wrong with it.",
+  "definition": "Reported finding where no real problem exists.",
+  "phrases": [
+    "scanner complains about code that is perfectly fine",
+    "tool keeps warning me about a bug that is not there",
+    "security report lists a hole that nobody could ever reach",
+    "wasted an hour on a warning and the line turned out to be right",
+    "virus scanner locked up my own harmless little program, now the code checker does that too",
+    "red squiggle says it could be null, but i check for null one line above",
+    "warning without a real bug",
+    "my scanner is the boy who cried wolf and there is no wolf"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "False positives and false negatives",
+      "url": "https://en.wikipedia.org/wiki/False_positives_and_false_negatives",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Static Code Analysis (OWASP)",
+      "url": "https://owasp.org/www-community/controls/Static_Code_Analysis",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

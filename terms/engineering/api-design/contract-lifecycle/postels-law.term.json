@@ -1,0 +1,37 @@
+{
+  "term": "Postel's law",
+  "aka": ["Robustness principle"],
+  "meaning": "A program should follow the rules exactly in what it sends, but put up with small mistakes in what others send.",
+  "definition": "Design guideline: be conservative in what you send, liberal in what you accept.",
+  "phrases": [
+    "be strict in what you send, forgiving in what you accept",
+    "form should accept phone numbers with spaces, dashes or dots",
+    "browsers still show web pages that are full of mistakes",
+    "partner sends dates in slightly wrong format, should my import reject or swallow it",
+    "vlc plays half broken video files, what is that tolerant attitude called",
+    "typed my email with a space at the end and the site just fixed it",
+    "conservative output liberal input rule",
+    "speak clean grammar yourself but understand people who mumble, as a rule for programmers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 1122: Requirements for Internet Hosts",
+      "url": "https://www.rfc-editor.org/rfc/rfc1122",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Robustness principle",
+      "url": "https://en.wikipedia.org/wiki/Robustness_principle",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Martin Fowler: Tolerant Reader",
+      "url": "https://martinfowler.com/bliki/TolerantReader.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

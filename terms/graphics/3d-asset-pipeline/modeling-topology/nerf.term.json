@@ -1,0 +1,31 @@
+{
+  "term": "NeRF",
+  "aka": ["Neural radiance field"],
+  "meaning": "From ordinary photos of a place, a small trained network learns the color and haze at every point in space, so I can view the place from new spots.",
+  "definition": "Radiance field stored in a neural network trained on photos, returning color and density for novel views.",
+  "phrases": [
+    "AI learns a 3D scene from my phone photos",
+    "fly through a place using only photos, with real reflections",
+    "which neural network stores a whole scene instead of a 3D model",
+    "filmed my old workshop, can a neural network learn it so i can fly through",
+    "luma app from 2023, film something and an ai makes a flyable scene",
+    "trained for hours on a hundred pictures and now i can orbit the lego bulldozer",
+    "neural network remembers place from photos",
+    "i sell flats, ai that studied the pictures and shows me every corner"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis",
+      "url": "https://arxiv.org/abs/2003.08934",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Neural radiance field",
+      "url": "https://en.wikipedia.org/wiki/Neural_radiance_field",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

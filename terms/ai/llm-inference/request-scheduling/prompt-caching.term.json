@@ -1,0 +1,31 @@
+{
+  "term": "Prompt caching",
+  "aka": ["Prefix caching", "Context caching"],
+  "meaning": "When many requests begin with the same long text, the AI service keeps its work on that beginning and reuses it, so later requests are cheaper and quicker.",
+  "definition": "Reuse of a processed prompt prefix's KV cache across requests that begin identically.",
+  "phrases": [
+    "I send the same long instructions every time and pay each time",
+    "reuse the work on a long document for several questions",
+    "AI bill lists some of my input at a much lower price",
+    "each question about our 200-page manual costs as if it had been read fresh",
+    "anthropic lets me mark a part with cache_control and charges a tenth for it afterwards",
+    "the usage report shows 12,000 cached input and only 80 new",
+    "cheaper repeated system instructions api",
+    "copy shop keeps my first fifty pages on file, i pay full price only for the new sheet"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Prompt caching (Claude documentation)",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Automatic Prefix Caching (vLLM documentation)",
+      "url": "https://docs.vllm.ai/en/latest/design/prefix_caching.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "@starting-style",
+  "aka": [],
+  "meaning": "A piece of web code tells the browser how a new box should look just before it first appears, so it can fade in instead of popping up.",
+  "definition": "CSS at-rule defining an element's starting styles for transitions when it is first rendered.",
+  "phrases": [
+    "popup appears suddenly although I set a fade in CSS",
+    "fade in an element that was hidden with display none",
+    "animate a web dialog when it opens, without JavaScript",
+    "my tooltip only fades when it goes away, never when it shows up",
+    "new css rule since chrome 117 that gives a box a before-state on arrival",
+    "i put a transition in my stylesheet, the added box just pops anyway",
+    "css first frame entry fade",
+    "css should tell the actor where to stand before the curtain opens"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Animate to height: auto, Chrome for Developers",
+      "url": "https://developer.chrome.com/docs/css-ui/animate-to-height-auto",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Exit animation example & tutorial for React | Motion",
+      "url": "https://motion.dev/tutorials/react-exit-animation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "@starting-style, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@starting-style",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

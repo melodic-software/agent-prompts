@@ -1,0 +1,38 @@
+{
+  "term": "Workgroup shared memory",
+  "aka": ["LDS", "local data share", "groupshared memory", "thread group shared memory"],
+  "meaning": "A small, very fast scratchpad on the graphics chip that only one team of threads can use together, and whose contents vanish when that team has finished.",
+  "definition": "Fast on-chip memory visible to all threads of one workgroup for the group's lifetime.",
+  "phrases": [
+    "let threads in one group share results without slow main memory",
+    "load neighboring pixels once and reuse them for my blur",
+    "why am I limited to 32 kilobytes of shared variables in a shader",
+    "every pixel of my blur fetches the same neighbors again, keep them close by",
+    "variables marked groupshared in a Unity compute shader, where do they live",
+    "i fill a little array in my shader, for the next team it is empty",
+    "tiny fast storage per thread team",
+    "the whiteboard in a team's meeting room, wiped afterwards and hidden from others"
+  ],
+  "examples": [
+    {
+      "work": "CUDA",
+      "kind": "software",
+      "year": null,
+      "how": "Offers the same kind of memory under the name shared memory."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HLSL: Variable Syntax",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/direct3dhlsl/dx-graphics-hlsl-variable-syntax",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AMD GPUOpen: Occupancy explained",
+      "url": "https://gpuopen.com/learn/occupancy-explained/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

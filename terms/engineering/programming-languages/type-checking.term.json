@@ -1,0 +1,43 @@
+{
+  "term": "Type checking",
+  "aka": [],
+  "meaning": "The tool making sure you do not mix up kinds of data, like adding text to a number.",
+  "definition": "Verification that a program's operations receive values of compatible types.",
+  "phrases": [
+    "The editor complains I passed text where a number belongs",
+    "catch wrong kinds of values before running",
+    "add safety to my Python or JavaScript project",
+    "red squiggle says not assignable",
+    "Run a check that data shapes match across the project",
+    "type cheking",
+    "why does compilation fail about mismatched kinds of data",
+    "tool that verifies function inputs and outputs fit"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Mining Function Specifications - The Fuzzing Book",
+      "url": "https://www.fuzzingbook.org/html/DynamicInvariants.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reading 1: Static Checking",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/01-static-checking/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Existential type",
+      "url": "https://en.wikipedia.org/wiki/Existential_type",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Value Object (Martin Fowler)",
+      "url": "https://martinfowler.com/bliki/ValueObject.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

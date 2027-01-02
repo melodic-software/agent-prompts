@@ -1,0 +1,31 @@
+{
+  "term": "Stylistic set",
+  "aka": [],
+  "meaning": "A numbered option inside a font that swaps several letters at once for other designed versions, such as a different a and g.",
+  "definition": "Numbered OpenType feature that switches on a designed group of alternate glyphs together.",
+  "phrases": [
+    "switch a group of letters to their other designs together",
+    "same font but with a simpler a and g",
+    "numbered options in my design program change some letter shapes",
+    "love this font except for its weird g, can i swap it for another one",
+    "word's font window has a dropdown with default, 1, 2, 3 that changes some letters",
+    "i clicked ss01 and the a lost its roof and the g its glasses",
+    "numbered bundle alternative letter shapes",
+    "letters have outfit number one and outfit number two, and all change together"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Registered features: 'tnum', Tabular Figures",
+      "url": "https://learn.microsoft.com/en-us/typography/opentype/spec/features_pt",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Typeface anatomy",
+      "url": "https://en.wikipedia.org/wiki/Typeface_anatomy",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

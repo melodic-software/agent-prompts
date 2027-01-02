@@ -1,0 +1,44 @@
+{
+  "term": "Fused multiply-add",
+  "aka": ["FMA"],
+  "meaning": "The processor multiplies two numbers and adds a third in one go, rounding only once at the end instead of after each step.",
+  "definition": "Floating-point operation that computes a × b + c with a single rounding.",
+  "phrases": [
+    "one processor instruction that does a times b plus c",
+    "avoid losing digits between multiplying and then adding",
+    "result changed slightly after the compiler combined my multiplication and addition",
+    "my dot product loses accuracy because it rounds after every product",
+    "intel haswell got a new instruction that does multiply and plus together",
+    "i see vfmadd in the assembly instead of two separate lines",
+    "times plus one step single rounding",
+    "like a cashier who rounds only the final total, not every item, but in a chip"
+  ],
+  "examples": [
+    {
+      "work": "IEEE 754-2008",
+      "kind": "standard",
+      "year": 2008,
+      "how": "Defines the operation as a multiplication and addition with a single rounding."
+    }
+  ],
+  "sources": [
+    {
+      "title": "What Every Computer Scientist Should Know About Floating-Point Arithmetic",
+      "url": "https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WebGPU Shading Language",
+      "url": "https://www.w3.org/TR/WGSL/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fused multiply-add",
+      "url": "https://en.wikipedia.org/wiki/Fused_multiply-add",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Principle of proportional ink",
+  "aka": ["proportional ink"],
+  "meaning": "If a number is twice as big, the colored surface that stands for it should be twice as big too, otherwise the picture lies.",
+  "definition": "Integrity rule that a shaded region's area must be proportional to the value it represents.",
+  "phrases": [
+    "bar looks five times bigger but the number is barely higher",
+    "how big should each circle be so the picture is honest",
+    "ad where a small lead looks huge because the bars are cut off",
+    "i doubled the money bag's height and width, now it looks like four times as much",
+    "rule from the Calling Bullshit course about how much of a chart may be colored in",
+    "twice the number, twice the color on the paper",
+    "colored area matches the number",
+    "double the wall needs double the paint, we painters know, does that go for charts"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Principle of Proportional Ink, Calling Bullshit",
+      "url": "https://callingbullshit.org/tools/tools_proportional_ink.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The principle of proportional ink, Fundamentals of Data Visualization",
+      "url": "https://clauswilke.com/dataviz/proportional-ink.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

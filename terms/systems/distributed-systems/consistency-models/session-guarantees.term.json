@@ -1,0 +1,31 @@
+{
+  "term": "Session guarantees",
+  "aka": [],
+  "meaning": "Promises to one user during one visit: you always see your own changes and never jump back to older data, even if different servers answer you.",
+  "definition": "Four client-centric consistency guarantees: read-your-writes, monotonic reads, writes follow reads and monotonic writes.",
+  "phrases": [
+    "my comment vanished after a refresh, then came back",
+    "each visitor should at least see their own changes in order",
+    "shopping cart jumps between old and new contents as servers switch",
+    "while somebody is logged in, the site should feel like one single server to them",
+    "azure cosmos db default level, tied to a token for each visitor",
+    "i click around and sometimes my last change is there, sometimes it is not",
+    "consistent view per user login",
+    "during my stay, every shift at the hotel desk should remember what i already told them"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Session Guarantees for Weakly Consistent Replicated Data",
+      "url": "https://www.cs.cornell.edu/courses/cs734/2000FA/cached%20papers/SessionGuaranteesPDIS_1.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Causal consistency",
+      "url": "https://en.wikipedia.org/wiki/Causal_consistency",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

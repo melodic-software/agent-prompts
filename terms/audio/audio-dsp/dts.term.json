@@ -1,0 +1,49 @@
+{
+  "term": "DTS",
+  "aka": ["Digital Theater Systems"],
+  "meaning": "A rival movie sound type on discs, often offered in the menu as the other choice for speakers all around the room.",
+  "definition": "Family of multichannel surround sound codecs used in cinema and home video.",
+  "phrases": [
+    "other movie sound choice in the disc menu besides the usual one",
+    "cinema sound that came on a separate disc with the film",
+    "TV plays the movie file without sound but picture is fine",
+    "my soundbar stays silent on some movie discs but works on others",
+    "like the jurassic park cinemas that played sound from separate cd-roms",
+    "the disc menu offers a second 5.1 option with three letters",
+    "cinema surround codec rival to dolby",
+    "cinema usher: the other surround brand on the poster beside dolby"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "FFmpeg formats documentation",
+      "url": "https://ffmpeg.org/ffmpeg-formats.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mic Dictionary – need an audio definition? Find it here",
+      "url": "https://www.dpamicrophones.com/dictionary/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Embedded DSP Systems Considerations with Audio Signal Processing",
+      "url": "https://ti.com/lit/pdf/sprp518",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of digital audio",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_digital_audio",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PlayStation 2 Architecture",
+      "url": "https://www.copetti.org/writings/consoles/playstation-2/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

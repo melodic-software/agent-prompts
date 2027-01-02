@@ -1,0 +1,37 @@
+{
+  "term": "Helmholtz–Kohlrausch effect",
+  "aka": ["H-K effect"],
+  "meaning": "Very vivid colors, above all red, blue and magenta, look brighter to people than a gray that gives off exactly the same amount of light.",
+  "definition": "Perceptual effect in which saturated colors appear brighter than neutrals of equal luminance.",
+  "phrases": [
+    "red light looks brighter than white light although the meter says equal",
+    "pure blue button looks brighter than a gray one with the same measured lightness",
+    "why do colored LED signs seem to glow more than white ones",
+    "my magenta label jumps out though i matched it to the gray beside it",
+    "neon beer signs in a bar seem to blaze, though my light app shows tiny numbers",
+    "i turned my picture black and white and the loud pink became a boring dark gray",
+    "strong colors seem extra bright",
+    "stage lighting guy, deep blue spots punch harder than the meter claims"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "darktable 5.8 user manual - color balance rgb",
+      "url": "https://docs.darktable.org/usermanual/5.8/en/module-reference/processing-modules/color-balance-rgb/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RawPedia - CIECAM02",
+      "url": "https://rawpedia.pixls.us/ciecam02/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Helmholtz–Kohlrausch effect",
+      "url": "https://en.wikipedia.org/wiki/Helmholtz%E2%80%93Kohlrausch_effect",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

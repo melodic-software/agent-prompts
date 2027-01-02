@@ -1,0 +1,31 @@
+{
+  "term": "Bone influence",
+  "aka": ["skin influence", "joint influence"],
+  "meaning": "The pull that one joint of a character's hidden skeleton has on a point of its skin, so that the point moves along when the joint moves.",
+  "definition": "Weighted link by which one bone or joint moves one vertex of a skinned mesh.",
+  "phrases": [
+    "why does the elbow skin follow both the upper and lower arm",
+    "moving the thigh also drags part of the character's belly",
+    "make a skin point follow two skeleton joints at once",
+    "i turn the neck and the collar comes along, why is it tied to that joint",
+    "blender weight paint view, red areas follow the joint and blue ones do not",
+    "when i lift the arm, part of the chest lifts too",
+    "how strongly joint moves skin",
+    "puppet strings, which ones tug at this bit of cloth and how hard"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "UsdSkel Schemas In-Depth",
+      "url": "https://openusd.org/release/api/_usd_skel__schemas.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Set Custom Bone Influence Limit",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/BlueprintAPI/Interchange/Node/SkeletalMesh/SetCustomBoneInfluenceLimit",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

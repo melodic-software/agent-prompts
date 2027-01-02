@@ -1,0 +1,31 @@
+{
+  "term": "Token tier",
+  "aka": ["token level"],
+  "meaning": "Shared style values are stacked in layers: raw values at the bottom, purposes above, and values for single elements on top, each pointing down.",
+  "definition": "Layer in a design token hierarchy whose tokens typically reference the layer below.",
+  "phrases": [
+    "how many layers of color names do we need",
+    "chain from button color to brand color to hex code",
+    "Material Design's reference, system and component layers of values",
+    "our color names point to other names and nobody knows how deep that should go",
+    "adobe's spectrum splits its values into global ones, aliases and ones for a single element",
+    "i follow the button's color to another name, then another, until a hex code appears",
+    "raw, purpose, element: three value layers",
+    "peel the button color like an onion and under it there's another name, and another"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Design Tokens — Firefox Source Docs documentation",
+      "url": "https://firefox-source-docs.mozilla.org/toolkit/themes/shared/design-system/docs/README.design-tokens.stories.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design Systems 101 - Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/design-systems-101/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

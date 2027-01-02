@@ -1,0 +1,37 @@
+{
+  "term": "Feedback delay network",
+  "aka": ["FDN"],
+  "meaning": "Artificial room echo built from several parallel loops that each repeat the sound late and feed into all the others, until the repeats blur into smooth fading.",
+  "definition": "Reverberator structure of parallel delay lines fed back into one another through a mixing matrix.",
+  "phrases": [
+    "build my own hall echo in code from several crossed feedback loops",
+    "my homemade echo sounds metallic, how do I make it denser",
+    "matrix that mixes several delay lines back into each other",
+    "three delays in my plug-in still sound like a spring, i want it smooth and thick",
+    "signal lecture with four delay lines tied together by a hadamard matrix",
+    "each echo goes back into all the other echoes until it's a cloud",
+    "crossed delay loops matrix smooth echo",
+    "eight gossips who each pass everything on to all the others a little later"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "reverbs - Faust Libraries",
+      "url": "https://faustlibraries.grame.fr/libs/reverbs/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Physical Audio Signal Processing: Feedback Delay Networks (CCRMA, Stanford)",
+      "url": "https://ccrma.stanford.edu/~jos/pasp/Feedback_Delay_Networks_FDN.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Signal Flow and Effects in Ambisonic Productions | Springer Nature Link",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-030-17207-7_5",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

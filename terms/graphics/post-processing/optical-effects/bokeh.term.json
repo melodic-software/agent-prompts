@@ -1,0 +1,37 @@
+{
+  "term": "Bokeh",
+  "aka": [],
+  "meaning": "Behind a sharp face, the lights of the city at night turn into soft, round discs. It is about how beautiful or restless the unsharp part of the picture looks.",
+  "definition": "Rendering quality of out-of-focus areas, especially highlight discs, shaped by lens and aperture.",
+  "phrases": [
+    "soft round light circles behind a person in night photos",
+    "make background lights turn into pretty discs in my game camera",
+    "why are the blurry lights in this movie oval instead of round",
+    "the unsharp part of my portraits looks nervous and ugly, which lens is calmer",
+    "iphone portrait mode turns the fairy lights behind my kid into round dots",
+    "behind the girl there are big soft colorful balls of light",
+    "round blurry lights background beauty",
+    "christmas tree without my glasses, all the candles turn into bubbles"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "ZDefocus, Nuke Reference Guide",
+      "url": "https://learn.foundry.com/nuke/content/reference_guide/filter_nodes/zdefocus.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bokeh",
+      "url": "https://en.wikipedia.org/wiki/Bokeh",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Depth of Field",
+      "url": "https://catlikecoding.com/unity/tutorials/advanced-rendering/depth-of-field/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Prefix query",
+  "aka": ["prefix search"],
+  "meaning": "Looking for everything that starts with the letters typed so far, so \"auto\" finds \"automatic\" and \"autobahn\".",
+  "definition": "Query matching all terms that begin with the given characters.",
+  "phrases": [
+    "find all words that start with the letters I typed",
+    "show every product code beginning with AB12",
+    "typing a few first letters in my contacts already lists matching names",
+    "customer remembers the article number only up to the fourth digit, show all candidates",
+    "typing micro* in pubmed to get microbe, microscope and microwave",
+    "i write 'sun' and get sunday, sunflower and sunglasses",
+    "words beginning with given letters",
+    "my daughter wants all animals that begin with 'ele', can the dictionary list them"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Elasticsearch: Prefix query",
+      "url": "https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-prefix-query.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Search | PagerDuty Docs",
+      "url": "https://docs.pagerduty.com/get-started/search",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

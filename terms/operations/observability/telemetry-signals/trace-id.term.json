@@ -1,0 +1,31 @@
+{
+  "term": "Trace ID",
+  "aka": ["trace identifier"],
+  "meaning": "One unique code that a request receives at the start and keeps through every program it passes, so that all its recorded steps can be found together.",
+  "definition": "Unique identifier shared by all spans in a trace.",
+  "phrases": [
+    "find everything that happened to one request across all services",
+    "code in the error message that support asks me for",
+    "same long hex number in the logs of different services",
+    "customer sends a screenshot with a long code, i want to pull up everything about it",
+    "like the ray id at the bottom of a cloudflare error page, but through all our services",
+    "thirty-two letters and numbers, identical in the logs of shop, payment and mail",
+    "one code for whole request journey",
+    "like the parcel tracking number that stays the same in every depot"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Traces | OpenTelemetry",
+      "url": "https://opentelemetry.io/docs/concepts/signals/traces/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Trace Context | W3C",
+      "url": "https://www.w3.org/TR/trace-context/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Right alignment",
+  "aka": ["flush right", "ragged left"],
+  "meaning": "Every row ends at the same edge on the side where English rows finish, while the beginnings are uneven, as with amounts in a price column.",
+  "definition": "Alignment flush at the right margin, leaving the left edge ragged.",
+  "phrases": [
+    "amounts in a price list should all end at the same edge",
+    "left side of the text is uneven but the other side is straight",
+    "spreadsheet pushes numbers to the far side of the cell",
+    "my address and the date belong on the far side of the letter, lines ending together",
+    "pressed ctrl+r in word and everything jumped to the other margin",
+    "all my lines end neatly but start at different places",
+    "text lines end same edge",
+    "as if someone tipped the page and all the words slid to the east"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "WebVTT: The Web Video Text Tracks Format - W3C",
+      "url": "https://www.w3.org/TR/webvtt1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Typographic alignment",
+      "url": "https://en.wikipedia.org/wiki/Typographic_alignment",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "term": "Word error rate",
+  "aka": ["WER"],
+  "meaning": "A score for how badly a computer misheard speech: the wrong, missing and added words, counted against what was really said.",
+  "definition": "Speech recognition metric: substitutions, deletions and insertions divided by the number of reference words.",
+  "phrases": [
+    "how do I measure how many mistakes my automatic captions make",
+    "compare two dictation programs by how much they get wrong",
+    "check whether my artificial voice can be understood, using a transcript",
+    "our call transcripts are full of slips, i need one number for the boss",
+    "youtube's automatic captions get names wrong all the time, how do people count that",
+    "i lay my script next to what it typed and count the slips",
+    "percent misheard in automatic transcript",
+    "school dictation, red marks at the edge, only the pupil is a computer"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Humanizing Word Error Rate for ASR Transcript Readability and Accessibility - Apple Machine Learning Research",
+      "url": "https://pr-mlr-shield-prod.apple.com/research/humanizing-wer",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Measure and improve speech accuracy",
+      "url": "https://docs.cloud.google.com/speech-to-text/docs/v1/speech-accuracy",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Word error rate",
+      "url": "https://en.wikipedia.org/wiki/Word_error_rate",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "2025 State of ASR",
+      "url": "https://www.3playmedia.com/wp-content/uploads/2025/04/2025-State-of-ASR.pdf",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

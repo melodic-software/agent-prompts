@@ -1,0 +1,31 @@
+{
+  "term": "Ticker",
+  "aka": ["News ticker"],
+  "meaning": "A narrow strip along the edge of the screen in which headlines or share prices keep moving sideways, one after another.",
+  "definition": "Narrow strip in which headlines or prices scroll past continuously.",
+  "phrases": [
+    "headlines running along the bottom of the TV screen",
+    "add a strip of moving share prices to my page",
+    "the moving news lights on a building in Times Square",
+    "our lobby screen should show announcements in a thin band without covering the video",
+    "cnbc, company letters with green and red arrows creeping past under the host",
+    "little sentences wander by at the lower edge, i always miss the first words",
+    "stock quotes band crawling by",
+    "grandpa calls it the worm with the news that crawls under the television picture"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Understanding Success Criterion 2.2.2: Pause, Stop, Hide",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "News ticker",
+      "url": "https://en.wikipedia.org/wiki/News_ticker",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

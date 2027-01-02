@@ -1,0 +1,38 @@
+{
+  "term": "Throttling",
+  "aka": ["throttle", "Event throttling"],
+  "meaning": "Something that fires constantly, like scrolling, should run my code only once per fixed stretch of time, steadily, however often it fires.",
+  "definition": "Rate limiting that runs a function at most once per interval, however often events fire.",
+  "phrases": [
+    "scrolling makes my page stutter because code runs hundreds of times",
+    "run a function at most once every 200 milliseconds",
+    "position display should update regularly while I keep dragging, but not constantly",
+    "window resize code fires like mad and my chart can't keep up",
+    "my scroll code should fire like a held trigger in counter-strike, at a steady fixed pace",
+    "i move the mouse and the console fills with hundreds of lines a second",
+    "limit how often scroll handler runs",
+    "a tap that drips once a second no matter how far you turn it"
+  ],
+  "examples": [
+    {
+      "work": "Lodash",
+      "kind": "software",
+      "year": null,
+      "how": "Includes a ready-made function for this."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Throttle, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Throttle",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Debouncing and Throttling Explained Through Examples, CSS-Tricks",
+      "url": "https://css-tricks.com/debouncing-throttling-explained-examples/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

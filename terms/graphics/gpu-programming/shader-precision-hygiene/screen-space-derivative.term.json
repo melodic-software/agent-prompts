@@ -1,0 +1,31 @@
+{
+  "term": "Screen-space derivative",
+  "aka": ["shader derivative", "pixel derivative"],
+  "meaning": "Inside the program that colors one pixel, I want to know how quickly a value changes toward the pixel beside or below it, for example to keep drawn lines smooth.",
+  "definition": "Rate of change of a shader value between neighboring pixels, horizontally or vertically.",
+  "phrases": [
+    "keep a drawn line equally thin at any zoom in my shader",
+    "how does the graphics card know how blurry a texture should be",
+    "ddx and ddy in my pixel shader, what are they",
+    "my shader only knows its own pixel, but i need the difference to the one beside it",
+    "three.js gives low-poly models flat facets by comparing positions with the pixel next door",
+    "i draw this value and only the places where the color changes quickly light up",
+    "difference to neighboring pixel in shader",
+    "hiker's view: how steep is it here, one step to the right and one step down"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "WebGPU Shading Language",
+      "url": "https://www.w3.org/TR/WGSL/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "dFdx, dFdy (OpenGL 4 Reference Pages)",
+      "url": "https://registry.khronos.org/OpenGL-Refpages/gl4/html/dFdx.xhtml",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

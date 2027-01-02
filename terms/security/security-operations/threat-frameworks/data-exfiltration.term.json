@@ -1,0 +1,44 @@
+{
+  "term": "Data exfiltration",
+  "aka": ["Data exfil", "Exfiltration"],
+  "meaning": "Someone secretly copies confidential files out of a company's network to a place that they control.",
+  "definition": "Unauthorized transfer of data out of an organization's systems by an attacker, malware or insider.",
+  "phrases": [
+    "Huge upload to an unknown server in the middle of the night",
+    "How did hackers get our customer files out without anyone noticing",
+    "Hackers stole unreleased films and emails from a movie studio",
+    "somebody is sneaking our designs out bit by bit, how do we spot that",
+    "the snowden film where he smuggles the files out inside a rubik's cube",
+    "i notice that our file server sends far more out than it gets in",
+    "stolen files leaving company network secretly",
+    "the thief is already in the library, now he passes books out through the window"
+  ],
+  "examples": [
+    {
+      "work": "Equifax data breach",
+      "kind": "event",
+      "year": 2017,
+      "how": "Attackers took personal data of more than 140 million people."
+    },
+    {
+      "work": "Sony Pictures hack",
+      "kind": "event",
+      "year": 2014,
+      "how": "Attackers copied emails and unreleased films, then published them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Exfiltration, Tactic TA0010",
+      "url": "https://attack.mitre.org/tactics/TA0010/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data exfiltration",
+      "url": "https://en.wikipedia.org/wiki/Data_exfiltration",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

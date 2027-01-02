@@ -1,0 +1,43 @@
+{
+  "term": "Training set",
+  "aka": ["Train set"],
+  "meaning": "The examples the computer actually learns from, kept apart from the ones used to test it afterwards.",
+  "definition": "Portion of a dataset used to fit a model's parameters.",
+  "phrases": [
+    "Which part of my data does the model learn from?",
+    "the examples I show the AI to teach it",
+    "split data into study material and exam",
+    "how many rows should go to learning",
+    "the practice questions, not the final test ones",
+    "my model memorized these records",
+    "collection of labeled photos for teaching",
+    "what is the 80 percent part called"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Cross-validation, scikit-learn",
+      "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unbiased Learning-to-Rank with Biased Feedback",
+      "url": "https://arxiv.org/pdf/1608.04468",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Machine Learning Basics - Deep Learning",
+      "url": "https://www.deeplearningbook.org/contents/ml.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AI-generated content",
+      "url": "https://en.wikipedia.org/wiki/AI-generated_content",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

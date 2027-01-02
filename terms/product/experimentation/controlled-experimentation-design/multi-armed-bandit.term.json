@@ -1,0 +1,31 @@
+{
+  "term": "Multi-armed bandit",
+  "aka": ["MAB", "bandit"],
+  "meaning": "A test that does not split visitors evenly until the end, but keeps sending more to whichever version is doing best, while still trying the others sometimes.",
+  "definition": "Sequential allocation problem of choosing among arms with unknown rewards, trading off exploration and exploitation.",
+  "phrases": [
+    "stop wasting visitors on the losing version during a test",
+    "automatically show the best headline more often while still testing",
+    "which slot machine should I keep playing to win most",
+    "i can't afford to show half the people the bad ad for a month",
+    "netflix learns which cover picture works while it is already showing them to people",
+    "at first both got half, now the blue one gets 80 percent by itself",
+    "traffic shifts to the winner automatically",
+    "ice cream shop: mostly my favorite, but sometimes i try a new one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Multi-armed bandit",
+      "url": "https://en.wikipedia.org/wiki/Multi-armed_bandit",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Statsig Glossary - Multi-Armed Bandit",
+      "url": "https://www.statsig.com/glossary/multi-armed-bandit",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Continual learning",
+  "aka": ["lifelong learning"],
+  "meaning": "An AI that keeps picking up new things one after another over its life, as people do, without being rebuilt from scratch and without losing what it knew.",
+  "definition": "Learning from a stream of tasks or data over time while retaining earlier capabilities.",
+  "phrases": [
+    "my model is outdated and restarting from zero each time is too expensive",
+    "keep adding new skills to a model over time without losing old ones",
+    "robot that should get better at new chores every week at home",
+    "facts change daily, how do i update the network each week instead of rebuilding it",
+    "data from star trek picks up something every day and keeps the rest, real ai like that",
+    "i feed it task after task and it still passes the earlier tests",
+    "incremental training stream of tasks",
+    "a kid doesn't get a new brain every school year, why does the computer"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "A Comprehensive Survey of Continual Learning: Theory, Method and Application",
+      "url": "https://arxiv.org/abs/2302.00487",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Continual learning",
+      "url": "https://en.wikipedia.org/wiki/Continual_learning",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

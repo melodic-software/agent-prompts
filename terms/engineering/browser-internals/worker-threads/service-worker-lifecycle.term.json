@@ -1,0 +1,31 @@
+{
+  "term": "Service worker lifecycle",
+  "aka": [],
+  "meaning": "A website's background helper passes through fixed stages: it is downloaded, set up, waits until old tabs are closed, takes over and is later replaced.",
+  "definition": "Stages of a service worker: registration, installation, waiting, activation and redundancy.",
+  "phrases": [
+    "I updated my offline script but reloading still runs the old one",
+    "make the new background script take over without closing all tabs",
+    "web app says a new version is available, reload to update",
+    "users must shut every window before my offline update kicks in",
+    "chrome's application panel says waiting to activate and offers skipwaiting",
+    "i see installing, then waiting, then activated beside my offline script",
+    "offline script install wait activate order",
+    "new night guard may only start when the old one went home, for websites"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The service worker lifecycle",
+      "url": "https://web.dev/articles/service-worker-lifecycle",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Service Worker API",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

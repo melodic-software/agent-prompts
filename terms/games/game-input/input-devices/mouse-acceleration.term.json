@@ -1,0 +1,32 @@
+{
+  "term": "Mouse acceleration",
+  "aka": ["pointer acceleration"],
+  "meaning": "The pointer travels farther when you move your hand fast than when you move it slowly, even over the same distance on the desk.",
+  "definition": "Speed-dependent pointer gain: faster mouse movement travels farther over the same physical distance.",
+  "phrases": [
+    "pointer goes farther when I move my hand quickly",
+    "same hand distance should always give the same pointer distance",
+    "why does my aim feel different every time in Counter-Strike",
+    "i flick and overshoot, i drag slowly and fall short, with the same hand path",
+    "windows has a tick box called enhance pointer precision, what does it really do",
+    "quick shove: the arrow flies to the edge. slow push, same way: only half",
+    "cursor distance depends on hand speed",
+    "the arrow cheats: when i hurry it goes farther than when i'm careful"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Mouse acceleration",
+      "url": "https://en.wikipedia.org/wiki/Mouse_acceleration",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pointer Lock API",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Pointer_Lock_API",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

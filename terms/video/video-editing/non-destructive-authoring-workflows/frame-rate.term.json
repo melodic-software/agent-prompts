@@ -1,0 +1,50 @@
+{
+  "term": "Frame rate",
+  "aka": ["frames per second", "fps"],
+  "meaning": "How many still pictures are shown each second to create movement; fewer look choppy or dreamy, more look very smooth.",
+  "definition": "Number of frames captured or displayed per second.",
+  "phrases": [
+    "my video looks choppy, more pictures per second needed",
+    "why does this movie look too smooth, like a soap opera",
+    "The Hobbit looked strangely smooth in some cinemas",
+    "should i set my phone to 24, 30 or 60 for a holiday video",
+    "fortnite feels so much smoother at 60 than at 30",
+    "i flip the corner of my notebook quicker and the stick man walks better",
+    "pictures per second setting",
+    "grandad's old reels where everybody walks too quickly and jerky"
+  ],
+  "examples": [
+    {
+      "work": "Gemini Man",
+      "kind": "film",
+      "year": 2019,
+      "how": "Shot with far more pictures per second than usual."
+    },
+    {
+      "work": "The Hobbit: An Unexpected Journey",
+      "kind": "film",
+      "year": 2012,
+      "how": "Shown in some cinemas at twice the usual number."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ffmpeg Documentation",
+      "url": "https://ffmpeg.org/ffmpeg.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Frame rate",
+      "url": "https://en.wikipedia.org/wiki/Frame_rate",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Web video codec guide - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Video_codecs",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

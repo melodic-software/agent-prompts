@@ -1,0 +1,31 @@
+{
+  "term": "Line cap",
+  "aka": ["stroke cap", "end cap", "stroke-linecap"],
+  "meaning": "The shape in which a drawn stroke stops: cut off flat, rounded like a finger, or squared off a little further out.",
+  "definition": "Stroke style setting the shape of open ends: butt, round or square.",
+  "phrases": [
+    "the ends of my drawn strokes look chopped off",
+    "make both tips of a stroke round instead of flat",
+    "dashes in my drawing program run together when I round them",
+    "progress ring should finish in a soft round tip, not a hard cut",
+    "apple watch activity rings have rounded tips, how do i get that",
+    "my line stops too early, it should stick out a bit past the last point",
+    "rounded line ends setting",
+    "sign painter asking how a brush mark finishes on a computer, blunt or round"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "W3C: SVG 2, Painting",
+      "url": "https://www.w3.org/TR/SVG2/painting.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "stroke-linecap - SVG - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Attribute/stroke-linecap",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

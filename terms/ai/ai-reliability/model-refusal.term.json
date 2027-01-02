@@ -1,0 +1,43 @@
+{
+  "term": "Model refusal",
+  "aka": ["refusal"],
+  "meaning": "The assistant answers that it will not or cannot do what you asked.",
+  "definition": "Response in which a language model declines all or part of a request instead of fulfilling it.",
+  "phrases": [
+    "the chatbot says it cannot help with that",
+    "AI keeps telling me no instead of doing the task",
+    "how do I make the model decline dangerous requests",
+    "the assistant apologizes and will not write my villain speech",
+    "count how often the bot turns down what users ask",
+    "my agent stopped and said it is not able to do that",
+    "what do you call when the AI says no",
+    "train it to politely say it will not do harmful things"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "How the agent loop works (Claude Agent SDK documentation)",
+      "url": "https://platform.claude.com/docs/en/agent-sdk/agent-loop",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Running agents (OpenAI Agents SDK)",
+      "url": "https://openai.github.io/openai-agents-python/running_agents/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "JailbreakBench: An Open Robustness Benchmark for Jailbreaking Large Language Models",
+      "url": "https://www.arxiv.org/pdf/2404.01318",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "JailbreakBench: An Open Robustness Benchmark for Jailbreaking Large Language Models",
+      "url": "https://par.nsf.gov/biblio/10596555/media/xml",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Space graph",
+  "aka": ["Space structure"],
+  "meaning": "A diagram of a game level's places and the passages between them, kept apart from the list of tasks the player must do there.",
+  "definition": "Graph of a level's places and their connections, such as doors, drops and locks.",
+  "phrases": [
+    "tasks and places are tangled together in my level generator",
+    "sketch which rooms connect before drawing the actual map",
+    "planning a Zelda-style level as circles and lines for its rooms",
+    "i need to know which place leads to which, without the quests mixed in",
+    "like the bubble charts that fans draw of metroid areas and the doors between them",
+    "i draw bubbles for places and lines for doors on a napkin",
+    "bubbles and lines for level places",
+    "like a subway map of a castle, which hall connects to which, nothing about the story"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Designing Procedurally Generated Levels",
+      "url": "https://repository.tudelft.nl/file/File_4d2961c4-b974-4ad2-b63a-75a4f25d2881",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Constraint-Based Graph Grammar Approach Unifying Level and Playthrough Generation",
+      "url": "https://ceur-ws.org/Vol-4090/short5.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Procedural Content Generation in Games, Chapter 5: Grammars and L-systems",
+      "url": "https://pcgbook.com/wp-content/uploads/chapter05.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

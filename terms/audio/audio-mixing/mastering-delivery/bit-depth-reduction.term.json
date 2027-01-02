@@ -1,0 +1,31 @@
+{
+  "term": "Bit-depth reduction",
+  "aka": ["word-length reduction"],
+  "meaning": "Storing each measurement of a recording with fewer digits, so that it fits a format such as CD, at the cost of slightly more hiss.",
+  "definition": "Requantization of digital audio to fewer bits per sample, raising the noise floor.",
+  "phrases": [
+    "quiet fade sounds grainy after exporting for CD",
+    "turn my 24-bit master into a 16-bit file properly",
+    "old game samples that sound crunchy and hissy",
+    "cd factory refuses my file because it has too many bits",
+    "gritty 12-bit drums like on the old sp-1200 sampler",
+    "the quiet end of my piano piece turns into fizzy crumbs after saving",
+    "24 to 16 conversion without grit",
+    "rounding every sound value to a shorter number, what does that do to my music"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Noise shaping",
+      "url": "https://en.wikipedia.org/wiki/Noise_shaping",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Understanding Dithering in Audio & Its Importance in Mastering",
+      "url": "https://www.masteringbox.com/learn/audio-dithering",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

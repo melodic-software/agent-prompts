@@ -1,0 +1,49 @@
+{
+  "term": "Facial animation",
+  "aka": [],
+  "meaning": "Making a character's face move so it shows feelings, blinks and talks.",
+  "definition": "Animation of a character’s face, including expressions, eyes, brows and speech shapes.",
+  "phrases": [
+    "my character talks with a frozen face",
+    "make the game character smile and frown",
+    "eyes and eyebrows should move during conversations",
+    "how do animators make faces show emotion",
+    "the mouth and face of a 3D person look dead",
+    "record my own expressions and put them on an avatar",
+    "faces in cutscenes look like masks",
+    "moving face on a cartoon, what is that work called"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Speech Synchronization for Physics-Based Facial Animation",
+      "url": "https://dspace5.zcu.cz/bitstream/11025/5927/1/D83.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "KIB AER 2014 Online",
+      "url": "https://researchonline.ljmu.ac.uk/id/eprint/209/1/KIB-AER-2014-Online.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "LPIPS-AttnWav2Lip: Generic Audio-Driven lip synchronization for Talking Head Generation in the Wild",
+      "url": "https://arxiv.org/pdf/2602.00189",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Dynamic Texture for Facial Expression",
+      "url": "https://www.cs.uky.edu/~cheng/PUBL/Paper_DynamicTexture_CASA2012.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Computer facial animation",
+      "url": "https://en.wikipedia.org/wiki/Computer_facial_animation",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "BTDF",
+  "aka": ["bidirectional transmittance distribution function"],
+  "meaning": "A rule for see-through surfaces only: for light arriving on one side, how much comes out on the other side in each direction, leaving out any reflection.",
+  "definition": "BxDF describing transmitted light: how it passes through a surface for each pair of directions.",
+  "phrases": [
+    "formula for only the light that passes through a surface",
+    "describe how frosted glass spreads light on its far side",
+    "math for a lampshade: light in at the back, out at front",
+    "i only want what leaves the back of a paper screen, no mirror part",
+    "old rear projection tvs, how does the screen spread the picture to the viewers",
+    "the shading abbreviation with a t in it, for going through instead of back",
+    "back side glow math, no mirror",
+    "i grow tomatoes, how does milky greenhouse film scatter sun onto my plants"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Surface Reflection, Physically Based Rendering, 4th edition",
+      "url": "https://pbr-book.org/4ed/Radiometry,_Spectra,_and_Color/Surface_Reflection",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bidirectional scattering distribution function",
+      "url": "https://en.wikipedia.org/wiki/Bidirectional_scattering_distribution_function",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

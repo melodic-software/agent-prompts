@@ -1,0 +1,31 @@
+{
+  "term": "Hybrid signature",
+  "aka": [],
+  "meaning": "Proving who wrote a document with two seals at once, one from a long-trusted method and one from a quantum-proof method, so forging needs both broken.",
+  "definition": "Digital signature combining several algorithms, usually classical and post-quantum, unforgeable while any one holds.",
+  "phrases": [
+    "sign software with an old and a quantum-safe algorithm together",
+    "seal stays valid even if one of the two algorithms is broken",
+    "certificate that carries both an ECDSA and an ML-DSA proof",
+    "firmware must be trusted for twenty years, i don't want to bet on one signing method",
+    "like a cheque that needs two signatures, only one is old math and one is quantum math",
+    "the file now has two proofs of the author attached, one tiny and one huge",
+    "old and quantum proof signing together",
+    "stamp the letter with the wax seal and the new hologram, a faker has to copy both"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Hybrid signature spectrums",
+      "url": "https://datatracker.ietf.org/doc/draft-ietf-pquip-hybrid-signature-spectrums/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Post-quantum cryptography",
+      "url": "https://en.wikipedia.org/wiki/Post-quantum_cryptography",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

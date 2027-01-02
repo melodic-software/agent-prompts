@@ -1,0 +1,38 @@
+{
+  "term": "Memory leak",
+  "aka": ["leak"],
+  "meaning": "A program uses more and more memory the longer it runs, because it never gives back what it no longer needs, until it slows down or crashes.",
+  "definition": "Fault in which a program never releases memory it no longer needs, so usage accumulates.",
+  "phrases": [
+    "app uses more memory every hour until I restart it",
+    "want to find what keeps growing in memory while my program runs",
+    "browser tab left open overnight eats all my memory",
+    "have to restart the server every night, otherwise the ram runs full",
+    "firefox years ago got fatter and fatter the longer it stayed open",
+    "i just let it run in a loop and the number in task manager keeps going up",
+    "ram usage keeps growing never drops",
+    "guest who keeps borrowing plates and never brings one back until the cupboard is empty"
+  ],
+  "examples": [
+    {
+      "work": "Valgrind",
+      "kind": "software",
+      "year": null,
+      "how": "Its Memcheck tool lists blocks that a program never freed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Memory Management Reference: glossary",
+      "url": "https://www.memorymanagement.org/glossary/m.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memory leak",
+      "url": "https://en.wikipedia.org/wiki/Memory_leak",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

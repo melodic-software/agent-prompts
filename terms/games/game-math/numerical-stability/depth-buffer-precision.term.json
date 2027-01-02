@@ -1,0 +1,31 @@
+{
+  "term": "Depth buffer precision",
+  "aka": ["Depth precision", "Z-buffer precision"],
+  "meaning": "How finely the computer can tell which of two surfaces is nearer; it is very fine close to the camera and too coarse for distant mountains, which then flicker.",
+  "definition": "Smallest depth difference the depth buffer can resolve, distributed unevenly between near and far planes.",
+  "phrases": [
+    "distant mountains flicker through each other but nearby things look fine",
+    "make far surfaces sort correctly in a huge open world",
+    "faraway buildings shimmer in my flight simulator",
+    "i moved the near plane closer and now the horizon flickers like crazy",
+    "three.js has a logarithmic option for scenes from dust grain to planet",
+    "near things look right, but far hills and water swap places all the time",
+    "24 bit distance values too coarse",
+    "like a ruler with fine marks at one end and only whole meters at the other"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Visualizing Depth Precision",
+      "url": "https://developer.nvidia.com/blog/visualizing-depth-precision/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Depth testing",
+      "url": "https://learnopengl.com/Advanced-OpenGL/Depth-testing",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

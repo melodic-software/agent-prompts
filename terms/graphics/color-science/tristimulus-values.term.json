@@ -1,0 +1,43 @@
+{
+  "term": "Tristimulus values",
+  "aka": [],
+  "meaning": "The set of three numbers that together say exactly which color a person would see.",
+  "definition": "Amounts of three reference primaries that together match a given color.",
+  "phrases": [
+    "what are the three numbers that define any color scientifically",
+    "turn a light spectrum into three values",
+    "the X Y Z figures on my color meter reading",
+    "why can three amounts match almost any color",
+    "measurement that reduces a spectrum to what eyes see",
+    "numbers before converting to screen red green blue",
+    "color matching functions give which result",
+    "beginner: the triple of color amounts from the eye experiment"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Frequency of Metamerism in Natural Scenes - PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2040061",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "CIE 1931 color space",
+      "url": "https://en.wikipedia.org/wiki/CIE_1931_color_space",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "TRISTIMULUS VALUES Definition & Meaning | Dictionary.com",
+      "url": "https://www.dictionary.com/browse/tristimulus-values",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Metamerism -- from Wolfram MathWorld",
+      "url": "https://mathworld.wolfram.com/Metamerism.html",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "term": "Dunning",
+  "aka": ["dunning management", "dunning process"],
+  "meaning": "A company sends a customer a series of messages, each more insistent, because a bill is still unpaid, before finally cutting off the service.",
+  "definition": "Escalating sequence of notices to a customer to collect an overdue or failed payment.",
+  "phrases": [
+    "emails getting stricter because my card payment did not go through",
+    "automatic reminders to customers who still owe us money",
+    "streaming service keeps writing that my last bill is unpaid",
+    "customers do not pay on time and i hate writing the same angry letters",
+    "phone company wrote friendly, then final notice, then cut my line",
+    "subject lines go from oops to last warning before we close your account",
+    "overdue payment letters, increasingly strict",
+    "mom says it nicely, then loudly, then takes the tablet away, but about money owed"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Involuntary churn",
+      "url": "https://docs.recurly.com/docs/involuntary-churn",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Dunning (process)",
+      "url": "https://en.wikipedia.org/wiki/Dunning_(process)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Involuntary Churn: What It Is and How to Reduce It [2026]",
+      "url": "https://solidgate.com/blog/involuntary-churn/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Involuntary churn – the basics: What it is, why it happens and seven ways to reduce it",
+      "url": "https://stripe.com/en-hu/resources/more/involuntary-churn-101-what-it-is-why-it-happens-and-seven-ways-to-reduce-it",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

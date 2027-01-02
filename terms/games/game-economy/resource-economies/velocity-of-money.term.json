@@ -1,0 +1,31 @@
+{
+  "term": "Velocity of money",
+  "aka": ["currency velocity", "velocity of circulation"],
+  "meaning": "How often the same coin gets spent in a year: whether cash keeps passing from hand to hand or just sits in people's purses.",
+  "definition": "Average number of times a unit of currency is spent within a period.",
+  "phrases": [
+    "players hoard their gold and nobody spends it, how to measure",
+    "how many times does each coin get spent per month",
+    "number in EVE Online's economic report for how fast currency circulates",
+    "there is plenty of gold on the server, yet the shops stand empty, are people sitting on it",
+    "the federal reserve chart that dropped in 2020 because nobody was spending",
+    "i pay the baker, he pays the smith, she pays me, all with the same ten coins",
+    "how fast cash changes hands",
+    "how many people hold one banknote before it ends up under a mattress?"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "How to design a game economy that supports IAP, hybrid, and D2C transactions",
+      "url": "https://unity.com/en/resources/game-economy-design-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Velocity of money",
+      "url": "https://en.wikipedia.org/wiki/Velocity_of_money",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

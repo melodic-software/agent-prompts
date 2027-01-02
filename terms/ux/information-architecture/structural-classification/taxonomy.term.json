@@ -1,0 +1,44 @@
+{
+  "term": "Taxonomy",
+  "aka": [],
+  "meaning": "An agreed set of categories and subcategories for sorting everything in a collection, from general groups down to specific ones.",
+  "definition": "Controlled vocabulary arranged hierarchically to classify and tag content.",
+  "phrases": [
+    "our files have no order and everyone invents their own folders",
+    "sort all our products into groups and smaller groups within them",
+    "online shop where I go from clothing to shoes to sandals",
+    "our shared drive is chaos, we need one official set of topics everybody files under",
+    "like animals in biology class, mammals, then cats, down to the lion",
+    "i put every photo into a group, and the groups sit inside bigger groups",
+    "category tree for all our content",
+    "like the shelves in a supermarket, food, then dairy, then cheese"
+  ],
+  "examples": [
+    {
+      "work": "Dewey Decimal Classification",
+      "kind": "book",
+      "year": 1876,
+      "how": "Divides library subjects into ten classes, then into narrower ones."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Data-Driven Classifications of Video Game Vocabulary",
+      "url": "https://export.arxiv.org/pdf/2303.07179",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Faceted classification",
+      "url": "https://en.wikipedia.org/wiki/Faceted_classification",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Taxonomy 101: Definition, Best Practices, and How It Complements Other IA Work",
+      "url": "https://www.nngroup.com/articles/taxonomy-101/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

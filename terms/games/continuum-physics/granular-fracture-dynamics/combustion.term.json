@@ -1,0 +1,50 @@
+{
+  "term": "Combustion",
+  "aka": ["burning"],
+  "meaning": "Wood or gas reacts with oxygen in the air, gives off heat and light, and turns into smoke, ash and hot gas.",
+  "definition": "Rapid exothermic oxidation of a fuel, usually by air, releasing heat, often light, and smoke.",
+  "phrases": [
+    "wooden house catches fire and slowly turns to ash in a game",
+    "make logs give off heat, smoke and ash when lit",
+    "what actually happens to wood in a campfire",
+    "my campfire never uses up the logs, they should be gone by morning",
+    "school experiment where a candle under a jar goes out after a while",
+    "i light a sheet of paper and get black flakes, warmth and a smell",
+    "fuel plus air makes heat",
+    "where does the log go when the fire eats it"
+  ],
+  "examples": [
+    {
+      "work": "The Legend of Zelda: Breath of the Wild",
+      "kind": "game",
+      "year": 2017,
+      "how": "Grass and wooden things catch fire, and the heat creates rising air."
+    },
+    {
+      "work": "Far Cry 2",
+      "kind": "game",
+      "year": 2008,
+      "how": "Fire spreads through dry grass and trees."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pyro Solver",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/dop/pyrosolver.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary - SAAMI",
+      "url": "https://saami.org/saami-glossary/?letter=D",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Combustion",
+      "url": "https://en.wikipedia.org/wiki/Combustion",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

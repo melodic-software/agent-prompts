@@ -1,0 +1,44 @@
+{
+  "term": "Deblocking filter",
+  "aka": ["In-loop deblocking filter"],
+  "meaning": "A step inside video compression that softens the visible borders between the small squares a picture was divided into, without blurring real edges.",
+  "definition": "In-loop or post-processing filter that smooths block edges in decoded frames.",
+  "phrases": [
+    "smooth out the grid of squares in strongly compressed video",
+    "why does newer video look soft instead of showing little tiles",
+    "encoder option that hides tile borders but keeps real edges sharp",
+    "sky in my tiny clip looks like bathroom tiles, can the encoder soften the seams",
+    "x264 setting with two numbers like -1:-1 that anime rippers argue about",
+    "little squares are gone but now his skin looks like wax",
+    "smooth block edges inside codec",
+    "fill the joints between the tiles but leave the real corners sharp, in a video"
+  ],
+  "examples": [
+    {
+      "work": "H.265/HEVC",
+      "kind": "standard",
+      "year": 2013,
+      "how": "Combines it with a second filter for other flaws."
+    },
+    {
+      "work": "H.264/AVC",
+      "kind": "standard",
+      "year": 2003,
+      "how": "Includes it as a fixed part of decoding."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dickey Brian",
+      "url": "https://uwspace.uwaterloo.ca/bitstream/10012/6645/1/Dickey_Brian.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Deblocking filter",
+      "url": "https://en.wikipedia.org/wiki/Deblocking_filter",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

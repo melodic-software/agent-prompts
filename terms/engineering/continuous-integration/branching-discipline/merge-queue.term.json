@@ -1,0 +1,31 @@
+{
+  "term": "Merge queue",
+  "aka": ["merge train", "submit queue", "commit queue"],
+  "meaning": "Two code changes each pass alone but break together, so approved ones should line up and be tested in order with those ahead before they go in.",
+  "definition": "Queue that tests each approved change against the target branch plus changes ahead before merging.",
+  "phrases": [
+    "both pull requests passed their checks, but together they broke the project",
+    "I keep updating my change because others get theirs in first",
+    "GitHub button puts my approved change in a line instead of adding it",
+    "on busy days twenty approved changes rush in together and main breaks",
+    "i write bors r+ and the robot tests my change and adds it for me",
+    "i clicked and it says position 4, about 30 minutes",
+    "approved changes line up tested before joining",
+    "pull a number at the butcher's counter, but for getting code in"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Managing a merge queue, GitHub Docs",
+      "url": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/configuring-pull-request-merges/managing-a-merge-queue",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Merge trains, GitLab documentation",
+      "url": "https://docs.gitlab.com/ci/pipelines/merge_trains/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Split toning",
+  "aka": ["split tone"],
+  "meaning": "I want to give the dark parts of a picture one tint and the bright parts another, such as bluish shadows with golden highlights.",
+  "definition": "Toning that gives shadows and highlights different colors.",
+  "phrases": [
+    "blue shadows and warm highlights in the same photo",
+    "tint only the dark areas one color and bright ones another",
+    "old photo prints with brown darks and cool lights",
+    "my portraits feel flat, want cool darks and sunny brights, not one overall tint",
+    "old lightroom panel with one color for the brights and one for the darks",
+    "the shade under the tree is bluish and the sunlit hair is honey",
+    "two tints, one dark one bright",
+    "dip-dyed fabric, dark end one color and light end another, but for photos"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Lightroom",
+      "kind": "software",
+      "year": null,
+      "how": "Its color grading controls tint shadows and highlights separately."
+    }
+  ],
+  "sources": [
+    {
+      "title": "darktable 5.8 user manual - split-toning",
+      "url": "https://docs.darktable.org/usermanual/5.8/en/module-reference/processing-modules/split-toning/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HDR Color Grading Component - Open 3D Engine",
+      "url": "https://docs.o3de.org/docs/user-guide/components/reference/atom/hdr-color-grading/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Photographic print toning",
+      "url": "https://en.wikipedia.org/wiki/Photographic_print_toning",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sepia Tone Photography | What It Is and How to Get the Look | FilmDaft",
+      "url": "https://filmdaft.com/what-is-sepia-tone-photography-definition-how-it-works/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

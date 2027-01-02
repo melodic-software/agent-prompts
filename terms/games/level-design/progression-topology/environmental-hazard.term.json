@@ -1,0 +1,61 @@
+{
+  "term": "Environmental hazard",
+  "aka": ["Stage hazard"],
+  "meaning": "The place itself can hurt you: spikes, lava, crushing machines or falling rocks do damage, even when no enemy is near.",
+  "definition": "Level element that damages or hinders characters, such as spikes, lava or moving machinery.",
+  "phrases": [
+    "floor spikes and lava killed me, not the enemies",
+    "make the arena itself dangerous during a fight",
+    "fighting game level where a passing train hits the players",
+    "my arena is boring, something other than enemies should do damage there",
+    "super mario, bowser's castle with lava and turning fire bars",
+    "i stepped on the floor and it burned me, nobody was there",
+    "dangerous floor, saws, falling stones",
+    "the floor is lava, but it really hurts and the ceiling bites too",
+    "hazard",
+    "environmental hazard",
+    "spikes",
+    "trap"
+  ],
+  "examples": [
+    {
+      "work": "Super Smash Bros. Ultimate",
+      "kind": "game",
+      "year": 2018,
+      "how": "Some stages strike, burn or push the fighters."
+    },
+    {
+      "work": "Super Mario Bros.",
+      "kind": "game",
+      "year": 1985,
+      "how": "Lava, fire bars and pits endanger the player in castles."
+    }
+  ],
+  "sources": [
+    {
+      "title": "TMNT Enemy Encounters and Obstacles in Unreal Editor for Fortnite | Fortnite Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/uefn/tmnt-enemy-encounters-and-obstacles-in-unreal-editor-for-fortnite",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Stage hazard - SmashWiki, the Super Smash Bros. wiki",
+      "url": "https://www.ssbwiki.com/Hazard",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mechanics - Official TF2 Wiki | Official Team Fortress Wiki",
+      "url": "https://wiki.teamfortress.com/wiki/Mechanics",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Post by Alessandro \"Ordnas\" Capriolo in Citizen Pain",
+      "url": "https://itch.io/post/8843439",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

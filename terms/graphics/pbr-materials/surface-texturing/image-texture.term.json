@@ -1,0 +1,31 @@
+{
+  "term": "Image texture",
+  "aka": ["bitmap texture"],
+  "meaning": "A photo or painting wrapped around a model like gift paper, so it gets bricks, wood or a face; close up it turns blurry or blocky.",
+  "definition": "Texture taken from a stored raster image rather than generated procedurally.",
+  "phrases": [
+    "put a photo of bricks on a flat wall model",
+    "wall looks sharp from afar but blocky when I stand close",
+    "nineties shooter where walls are scanned or drawn pictures",
+    "i have a photo of my own floor and want it on the room",
+    "guards in goldeneye on the n64 had photographed faces of the staff stuck on",
+    "i dragged a jpg onto the cube, now my cat is on every side",
+    "jpg stuck onto 3d object",
+    "i hang wallpaper, how do i paste a printed sheet onto a computer wall"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Blender Manual: Image Texture node",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/textures/image.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Texture map",
+      "url": "https://en.wikipedia.org/wiki/Texture_map",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

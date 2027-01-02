@@ -1,0 +1,31 @@
+{
+  "term": "Draw call sort key",
+  "aka": ["Sort key", "render sort key"],
+  "meaning": "Packing each object's layer, material and distance into one number, so that putting the numbers in order gives the best painting order for the whole picture.",
+  "definition": "Integer packing layer, material and depth fields, whose sorted order sets draw call submission order.",
+  "phrases": [
+    "one number per object that decides when it is painted",
+    "order thousands of objects by layer, material and distance quickly",
+    "pack layer, material and distance into 64 bits for ordering",
+    "switching materials back and forth costs too much, put my objects in a smart sequence",
+    "blog post by a god of war 3 programmer on ordering render work with integers",
+    "first digits say glass or solid, the next ones which material, then just sort",
+    "bit packed integer render queue ordering",
+    "like a library call number that puts every book in the right place by itself"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "bgfx: Internals",
+      "url": "https://bkaradzic.github.io/bgfx/internals.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Order your graphics draw calls around!",
+      "url": "https://realtimecollisiondetection.net/blog/?p=86",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Coulomb friction",
+  "aka": ["Coulomb friction model"],
+  "meaning": "The simple rule that the most two touching surfaces can resist sliding grows in proportion to how hard they are pressed together, no matter how big the touching area is.",
+  "definition": "Dry friction model limiting friction force to normal force times a coefficient, independent of contact area.",
+  "phrases": [
+    "Why does a heavier crate need a harder push before it slides",
+    "I want a simple rule for how grip depends on pressing weight",
+    "Which rule do game engines use to decide whether a box slides",
+    "i need the simplest formula that caps grip by how much weight rests on it",
+    "school lab: a brick on its narrow or broad side needs the same pull",
+    "i lean on the box and now it is harder to drag",
+    "grip limit proportional to load",
+    "that french electricity man also had a law about rubbing things, which one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "MuJoCo documentation: Computation",
+      "url": "https://mujoco.readthedocs.io/en/stable/computation/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Modern Robotics: 12.2.1 Friction",
+      "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/12-2-1-friction/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Coulomb friction",
+      "url": "https://en.wikipedia.org/wiki/Coulomb_friction",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

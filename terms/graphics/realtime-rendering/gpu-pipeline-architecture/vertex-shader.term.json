@@ -1,0 +1,38 @@
+{
+  "term": "Vertex shader",
+  "aka": [],
+  "meaning": "A small program on the graphics card runs once for every corner point of a 3D model and decides where that point lands on the screen.",
+  "definition": "Shader that runs per vertex, transforming its position and passing attributes onward.",
+  "phrases": [
+    "which graphics card program decides where each model point lands",
+    "bend or move the points of a model on the graphics card",
+    "first program I must write to get a triangle on screen",
+    "model sits at the origin, which code multiplies every corner with the camera matrix",
+    "learnopengl triangle code sets gl_position at the end, what kind of program is that",
+    "my program ran exactly three times for one triangle",
+    "gpu program run per corner",
+    "usher who shows every corner of the figure to its seat on the screen"
+  ],
+  "examples": [
+    {
+      "work": "GeForce 3",
+      "kind": "device",
+      "year": null,
+      "how": "Early consumer graphics card whose point processing could be programmed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vertex Shader (VS) stage",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/direct3d11/vertex-shader-stage",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Vertex shader",
+      "url": "https://en.wikipedia.org/wiki/Vertex_shader",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "term": "Transformation matrix",
+  "aka": ["transform matrix"],
+  "meaning": "A small grid of numbers that moves, turns, resizes or slants every point of a shape at once when each point is multiplied by it.",
+  "definition": "Matrix that applies a transform, such as rotation, scale or shear, to points or vectors.",
+  "phrases": [
+    "grid of 16 numbers that says where a 3D object is and its turn",
+    "combine moving, rotating and scaling into a single calculation",
+    "six numbers in a drawing file that shift and flip a shape",
+    "shifting ten thousand points step by step is slow, do all steps in one go",
+    "css has a command with six values that slants and shifts my button at once",
+    "a square full of numbers, and when i change one, the picture leans over",
+    "4x4 numbers move rotate scale combined",
+    "robot arm manual, number table for where the gripper is and how it is turned"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Fuzzy Or",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/vop/fuzzyor.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Matrices and transforms — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/math/matrices_and_transforms.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Transformation matrix",
+      "url": "https://en.wikipedia.org/wiki/Transformation_matrix",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sun Beams / God Rays Shader Breakdown | Cyanilux Shader Tutorials",
+      "url": "https://www.cyanilux.com/tutorials/god-rays-shader-breakdown/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

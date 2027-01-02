@@ -1,0 +1,31 @@
+{
+  "term": "Parallel garbage collection",
+  "aka": ["parallel GC"],
+  "meaning": "Memory cleanup split among several processor cores so that it finishes sooner.",
+  "definition": "Garbage collection in which several collector threads share the work, often during a stop-the-world pause.",
+  "phrases": [
+    "use all my cores to clean memory faster",
+    "Java flag that picks the throughput collector",
+    "many cleanup threads work at once during the freeze",
+    "memory cleanup takes too long on a big machine",
+    "difference between cleaning beside the app and cleaning with many workers",
+    "GC threads setting on my server",
+    "best collector for batch jobs where pauses are fine",
+    "multi threaded trash cleanup"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "HotSpot Glossary of Terms",
+      "url": "https://openjdk.org/groups/hotspot/docs/HotSpotGlossary.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Locality-Aware Many-Core Garbage Collection",
+      "url": "https://www.cecs.uci.edu/technical_report/TR10-08.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "term": "Rotoscoping",
+  "aka": ["rotoscope animation", "roto"],
+  "meaning": "Real actors are filmed first, and artists then trace them picture by picture, so the drawn figures move with strikingly lifelike weight and small human gestures.",
+  "definition": "Animation technique of tracing live-action footage frame by frame.",
+  "phrases": [
+    "cartoon that looks like real people were drawn over",
+    "I want to trace my video into a drawn animation",
+    "how did they make A Scanner Darkly look like that",
+    "i cannot draw a believable dance, but i have my sister on video",
+    "take on me by a-ha, the pencil man runs with real moves",
+    "i draw over my dad walking on the tablet, picture by picture",
+    "draw over filmed actors",
+    "tracing a photo at the window, but the photo is a whole film"
+  ],
+  "examples": [
+    {
+      "work": "Undone",
+      "kind": "series",
+      "year": 2019,
+      "how": "Actors were filmed, then drawn over and set in painted scenes."
+    },
+    {
+      "work": "A Scanner Darkly",
+      "kind": "film",
+      "year": 2006,
+      "how": "Live footage of the actors was traced with software."
+    },
+    {
+      "work": "Another World",
+      "kind": "game",
+      "year": 1991,
+      "how": "Filmed movements were traced for the flat-shaded hero."
+    },
+    {
+      "work": "Prince of Persia",
+      "kind": "game",
+      "year": 1989,
+      "how": "The hero's moves were traced from video of the designer's brother."
+    }
+  ],
+  "sources": [
+    {
+      "title": "What is rotoscoping animation and how to do it",
+      "url": "https://www.adobe.com/mena_en/creativecloud/video/discover/rotoscoping-animation.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Rotoscope animation",
+      "url": "https://people.wku.edu/joon.sung/edu/anim/art497_2d/rotoscope.html",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "[1]\\fnmRuben \\surTous",
+      "url": "https://ar5iv.labs.arxiv.org/html/2402.09883",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Exploring 3D Playblast-To-2D Animation Rotoscoping Techniques",
+      "url": "https://publisher.unimas.my/ojs/index.php/TUR/article/download/3499/1547/14254",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Rotoscoping",
+      "url": "https://en.wikipedia.org/wiki/Rotoscoping",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Rotoscope Animation? The Process Explained",
+      "url": "https://www.studiobinder.com/blog/what-is-rotoscope-animation/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

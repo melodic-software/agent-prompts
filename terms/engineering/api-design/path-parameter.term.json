@@ -1,0 +1,37 @@
+{
+  "term": "Path parameter",
+  "aka": ["path variable"],
+  "meaning": "The changing part in the middle of a web address, such as the number naming which user you want.",
+  "definition": "Variable segment of a URI path that identifies which resource a request addresses.",
+  "phrases": [
+    "the id inside the URL like /users/42",
+    "route with a colon or curly braces in it",
+    "variable piece of an address before the question mark",
+    "how to pass which item I want in the route",
+    "one handler for every product page address",
+    "the number after the slash that picks a record",
+    "defining /orders/{id} in my API spec",
+    "placeholder in a web route"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "OpenAPI Specification",
+      "url": "https://spec.openapis.org/oas/latest.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "REST API, GitLab documentation",
+      "url": "https://docs.gitlab.com/api/rest/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Update an Enablement for a Service | PagerDuty API Reference",
+      "url": "https://docs.pagerduty.com/developer/api/reference/rest/services/update-service-feature-enablement",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

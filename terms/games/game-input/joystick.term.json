@@ -1,0 +1,43 @@
+{
+  "term": "Joystick",
+  "aka": [],
+  "meaning": "A stick standing on a base that you grip and push in any direction to steer something on the screen.",
+  "definition": "Input device with an upright lever that reports the direction, and often the angle, of its tilt.",
+  "phrases": [
+    "lever you tilt to steer in arcade games",
+    "control a flight simulator with a stick instead of a keyboard",
+    "stick with a fire button on the Atari 2600",
+    "flying with arrow keys feels awful, i want something to grab",
+    "the thing pilots pull back in top gun style games",
+    "a ball on top of a rod that i wiggle to move",
+    "upright tilting stick game input",
+    "my dad calls it the gear shift for video games"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Android NDK reference: Input",
+      "url": "https://developer.android.com/ndk/reference/group/input",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Look to Go: An Empirical Evaluation of Eye-Based Travel in Virtual Reality",
+      "url": "https://www.csit.carleton.ca/~rteather/pdfs/sui18.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of video game terms",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "inp from FOLDOC",
+      "url": "https://foldoc.org/inp",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Motion capture",
+  "aka": ["Mocap"],
+  "meaning": "Recording the movements of a real person or animal and using them to move a digital character.",
+  "definition": "Recording of a performer's movement as data that drives a digital character.",
+  "phrases": [
+    "actor in a suit with dots becomes a digital creature",
+    "put a real dancer's movements on a 3D character",
+    "how did an actor play Gollum in The Lord of the Rings",
+    "i cannot animate but i can act, get my acting onto a monster",
+    "zoe saldana in avatar, she really played it and then she was blue and huge",
+    "a man crawls about in a tight suit and on the screen a dragon crawls",
+    "real person's moves onto digital figure",
+    "they filmed my cousin jumping and now he is a gorilla in a game"
+  ],
+  "examples": [
+    {
+      "work": "The Last of Us",
+      "kind": "game",
+      "year": 2013,
+      "how": "Actors' recorded movements are the basis of the story scenes."
+    },
+    {
+      "work": "Avatar",
+      "kind": "film",
+      "year": 2009,
+      "how": "Actors' recorded performances drive the blue Na'vi."
+    },
+    {
+      "work": "The Lord of the Rings: The Two Towers",
+      "kind": "film",
+      "year": 2002,
+      "how": "Andy Serkis's recorded movements helped bring Gollum to life."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Active Learning for Real-Time Motion Controllers",
+      "url": "https://grail.cs.washington.edu/wp-content/uploads/2015/08/cooper2007alf.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Motion capture",
+      "url": "https://en.wikipedia.org/wiki/Motion_capture",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

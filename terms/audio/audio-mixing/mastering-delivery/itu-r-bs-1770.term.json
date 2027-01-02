@@ -1,0 +1,38 @@
+{
+  "term": "ITU-R BS.1770",
+  "aka": ["BS.1770"],
+  "meaning": "The worldwide technical document with the formula by which meters calculate how loud a program seems to human ears, which regional TV rules then build on.",
+  "definition": "International Telecommunication Union recommendation defining algorithms for measuring program loudness and true-peak level.",
+  "phrases": [
+    "official formula that volume meters use to imitate human hearing",
+    "which worldwide document defines how to measure how loud a program is",
+    "writing a meter plug-in, where is the calculation specified",
+    "two meters show different loudness for the same file, which paper says who is right",
+    "american a/85 and the european rule both point to the same paper for the maths",
+    "in the meter settings i can choose dash 3, dash 4 or dash 5 of some standard",
+    "international standard loudness algorithm",
+    "lawyer needs the exact global norm behind the loudness figure in our contract"
+  ],
+  "examples": [
+    {
+      "work": "EBU R 128",
+      "kind": "standard",
+      "year": 2010,
+      "how": "The European loudness rules rely on this way of measuring."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Recommendation ITU-R BS.1770",
+      "url": "https://www.itu.int/rec/R-REC-BS.1770",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ITU-R BS.1770",
+      "url": "https://en.wikipedia.org/wiki/ITU-R_BS.1770",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

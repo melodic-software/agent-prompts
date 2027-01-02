@@ -1,0 +1,31 @@
+{
+  "term": "Lamport timestamp",
+  "aka": ["Lamport clock"],
+  "meaning": "Events on many computers get numbers from simple counters: each message carries the count, and the receiver jumps above it, so effects always get higher numbers than their causes.",
+  "definition": "Logical clock value, incremented per event and advanced past received values, that respects causal order.",
+  "phrases": [
+    "number events on several computers without trusting their clocks",
+    "simple counter that travels with each message and jumps ahead on arrival",
+    "log lines from two servers appear in an impossible order",
+    "cheap way to number events on my three servers, one integer each, no time of day",
+    "the 1978 paper about time and the ordering of events, with the counters",
+    "mine is 4, a message comes in with 9, so now i am at 10",
+    "counter maximum plus one on receive",
+    "kids pass notes, and each writes a number higher than any they have seen"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Lamport timestamp",
+      "url": "https://en.wikipedia.org/wiki/Lamport_timestamp",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Cosine decay",
+  "aka": ["cosine annealing", "cosine learning-rate schedule"],
+  "meaning": "While an AI learns, its correction steps get smaller over time along a smooth curve: slowly at first, faster in the middle, and gently leveling off near zero.",
+  "definition": "Learning-rate schedule that anneals the rate along a half cosine from peak to minimum.",
+  "phrases": [
+    "learning jumps around at the end because the steps stay too large",
+    "make the step size glide down smoothly instead of dropping suddenly",
+    "the setting behind the smooth falling half-wave in my learning chart",
+    "loss wobbles in the last epochs, want the rate to fade out without sharp drops",
+    "pytorch scheduler with t_max and eta_min, what shape does it follow",
+    "learning rate plot looks like a playground slide, flat, steep, flat",
+    "smooth curved learning rate reduction",
+    "sinus thing where the steps shrink until the learner is nearly standing still"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CosineDecay - Keras documentation",
+      "url": "https://keras.io/api/optimizers/learning_rate_schedules/cosine_decay/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Learning Rate Scheduling - Dive into Deep Learning",
+      "url": "https://d2l.ai/chapter_optimization/lr-scheduler.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Small-scale proxies for large-scale Transformer training instabilities",
+      "url": "https://ar5iv.labs.arxiv.org/html/2309.14322",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

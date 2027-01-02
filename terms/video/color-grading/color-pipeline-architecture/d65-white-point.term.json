@@ -1,0 +1,38 @@
+{
+  "term": "D65 white point",
+  "aka": ["D65"],
+  "meaning": "The agreed shade of white for televisions, monitors and the web, modeled on average daylight around noon, slightly bluish next to a cozy lamp.",
+  "definition": "White point of CIE illuminant D65, about 6504 K, used by sRGB, Rec. 709 and Rec. 2020.",
+  "phrases": [
+    "which shade of white should my monitor be set to",
+    "white on my screen looks too blue, what is the standard white",
+    "6500 kelvin setting when adjusting a television",
+    "projector, tv and laptop all show different whites, which one is officially right",
+    "samsung tv tips say choose warm 2 because it is closest to the proper white",
+    "after the setup white looks yellowish to me, they say that is correct",
+    "official daylight white for screens",
+    "is screen white meant to be milk white or snow white, and who agreed on that"
+  ],
+  "examples": [
+    {
+      "work": "Rec. 709",
+      "kind": "standard",
+      "year": 1990,
+      "how": "Sets it as the white of high-definition television."
+    }
+  ],
+  "sources": [
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SRGB",
+      "url": "https://en.wikipedia.org/wiki/SRGB",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

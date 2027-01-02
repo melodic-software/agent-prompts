@@ -1,0 +1,38 @@
+{
+  "term": "Counter metric",
+  "aka": ["counter"],
+  "meaning": "A measured number that only ever goes up, like a car's total mileage, for example all requests served since the program started.",
+  "definition": "Cumulative metric type that only increases, or resets to zero on restart.",
+  "phrases": [
+    "number on my dashboard only climbs and jumps to zero after restart",
+    "how to record the total number of requests or errors so far",
+    "turn an ever-growing total in Prometheus into requests per second",
+    "need a figure of how many orders we ever handled, it must never go down",
+    "the electricity meter in the cellar only runs forward, same thing for my server",
+    "the line always goes up like stairs and i can't see how many per minute",
+    "only increasing total number metric type",
+    "bouncer with a clicker who clicks for everyone coming in and never subtracts"
+  ],
+  "examples": [
+    {
+      "work": "Prometheus",
+      "kind": "software",
+      "year": null,
+      "how": "Has it as one of its basic metric types."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Metric types | Prometheus",
+      "url": "https://prometheus.io/docs/concepts/metric_types/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Metrics | OpenTelemetry",
+      "url": "https://opentelemetry.io/docs/concepts/signals/metrics/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

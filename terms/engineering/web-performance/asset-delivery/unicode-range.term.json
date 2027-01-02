@@ -1,0 +1,37 @@
+{
+  "term": "unicode-range",
+  "aka": [],
+  "meaning": "A typeface is split into files by alphabet, and each file states which characters it covers, so an English page never downloads the Greek or Japanese letters.",
+  "definition": "CSS @font-face descriptor declaring a font file's characters, so it downloads only when needed.",
+  "phrases": [
+    "font file is huge because it contains every alphabet",
+    "download only the letters that my page really uses",
+    "Japanese lettering on our site loads megabytes at once",
+    "our korean font is 4 mb and most visitors read english only",
+    "google fonts css has blocks marked cyrillic, greek, latin, with weird u+ numbers",
+    "i write u+0400 to u+04ff in the font rule, only russian pages load it",
+    "font files per alphabet css",
+    "only bring the russian dictionary if somebody in the room speaks russian"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "font best practices",
+      "url": "https://web.dev/articles/font-best-practices?hl=nl",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS Fonts Module Level 4 (W3C)",
+      "url": "https://www.w3.org/TR/css-fonts-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "unicode-range - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/unicode-range",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

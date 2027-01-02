@@ -1,0 +1,31 @@
+{
+  "term": "Path constraint",
+  "aka": ["path condition"],
+  "meaning": "The collected list of yes-or-no conditions that an input must satisfy to send a program along one particular route through its branches.",
+  "definition": "Logical formula over symbolic inputs that holds exactly when execution follows a given path.",
+  "phrases": [
+    "which input makes the program go into this exact branch",
+    "want all the if-conditions on the way to a crash as one formula",
+    "formula a bug-finding tool hands to a solver to get test inputs",
+    "need to know exactly what has to be true about the input to end up at line 80",
+    "klee can write out a file with the conditions behind each test it made",
+    "at each if the tool glues another and onto a long formula",
+    "conditions collected along one execution route",
+    "choose your own adventure book, you need the sword and no horse to land on page 90"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Machine Learning Testing: Survey, Landscapes and Horizons",
+      "url": "https://arxiv.org/pdf/1906.10742",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Symbolic execution",
+      "url": "https://en.wikipedia.org/wiki/Symbolic_execution",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

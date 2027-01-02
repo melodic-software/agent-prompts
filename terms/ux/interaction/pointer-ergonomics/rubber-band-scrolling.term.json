@@ -1,0 +1,31 @@
+{
+  "term": "Rubber-band scrolling",
+  "aka": ["Rubber banding", "Rubber-band effect", "Elastic overscroll"],
+  "meaning": "When I pull a list beyond its end, it stretches with growing resistance and springs back when I let go.",
+  "definition": "Elastic overscroll effect: content follows the drag with increasing resistance, then springs back on release.",
+  "phrases": [
+    "list bounces when I get to the bottom",
+    "make the end of a page feel soft instead of a hard stop",
+    "phone page stretches at the top, then jumps back",
+    "how do i stop my mac from hopping back at the top of every page",
+    "iphone contacts, fling them to the last name and the list bobs back",
+    "i pull, it gets harder and harder, and then it hops back",
+    "stretchy page end, bouncy feeling",
+    "like a trampoline at the bottom of my phone"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Overscroll Behavior Module Level 1",
+      "url": "https://www.w3.org/TR/css-overscroll-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "env() CSS function",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/env",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Color gamut",
+  "aka": ["gamut"],
+  "meaning": "The full range of colors that a screen, printer or file can show. Whatever lies outside it, such as a glowing neon orange, comes out duller.",
+  "definition": "Range of colors that a device, color space or process can reproduce or encode.",
+  "phrases": [
+    "why can my printer not print the bright green I see on screen",
+    "I want a monitor that can show more vivid reds and greens",
+    "triangle drawn on a horseshoe-shaped rainbow chart in monitor reviews",
+    "my neon pink design prints as sad salmon, does the printer not own that pink",
+    "photoshop can gray out the spots that ink is unable to print",
+    "some greens on my new phone simply do not exist on the old one",
+    "all colors a screen can make",
+    "a piano goes from lowest to highest note, how far do a printer's colors go"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Color Module Level 4",
+      "url": "https://www.w3.org/TR/css-color-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Gamut",
+      "url": "https://en.wikipedia.org/wiki/Gamut",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "sRGB gamut clipping (Björn Ottosson)",
+      "url": "https://bottosson.github.io/posts/gamutclipping/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

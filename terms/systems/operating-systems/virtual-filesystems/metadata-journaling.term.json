@@ -1,0 +1,44 @@
+{
+  "term": "Metadata journaling",
+  "aka": ["Metadata-only journaling"],
+  "meaning": "To survive a power cut, the disk first notes down only changes to names, sizes and locations of files, not the contents that were being saved.",
+  "definition": "Journaling mode that logs only file system metadata, such as inodes and directories, not file data.",
+  "phrases": [
+    "After a power cut the folders were fine but a file held garbage",
+    "Protect the disk's structure from crashes without writing everything twice",
+    "Why does my Linux disk log only names and sizes, not contents?",
+    "disk log should only guard the folder tree, i will not pay for double writes",
+    "xfs after a crash: folders perfect, but my fresh file full of zeros",
+    "pulled the plug, name and size of my file are right but inside is nonsense",
+    "log names and sizes, not contents",
+    "warehouse diary of a disk: which box went where, not what was inside"
+  ],
+  "examples": [
+    {
+      "work": "NTFS",
+      "kind": "software",
+      "year": null,
+      "how": "The Windows file system logs structural changes to recover after crashes."
+    },
+    {
+      "work": "XFS",
+      "kind": "software",
+      "year": null,
+      "how": "This file system logs changes to its structures, not file contents."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ext4 General Information, Linux kernel",
+      "url": "https://docs.kernel.org/admin-guide/ext4.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Crash Consistency: FSCK and Journaling",
+      "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-journaling.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

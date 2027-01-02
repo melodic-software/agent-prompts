@@ -1,0 +1,38 @@
+{
+  "term": "Confidential computing",
+  "aka": [],
+  "meaning": "Data stays scrambled even while a rented computer is working on it, because a sealed area inside the processor keeps out even the computer's owner.",
+  "definition": "Protection of data in use by processing it inside a hardware-based trusted execution environment.",
+  "phrases": [
+    "process patient data in the cloud without the provider being able to see it",
+    "data is protected on disk and on the way, but not while in use",
+    "two banks want to combine secret data on a computer neither controls",
+    "we may not use a foreign cloud because their admins could look into running machines",
+    "signal looks up my contacts inside a sealed chip area on its servers",
+    "provider says not even they can see what my virtual machine calculates",
+    "encrypted memory during cloud processing",
+    "cook prepares my secret recipe in a closed box and never learns it"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft Azure",
+      "kind": "software",
+      "year": null,
+      "how": "Offers virtual machines whose memory the cloud provider cannot read."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Confidential Computing Consortium",
+      "url": "https://confidentialcomputing.io/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Confidential computing",
+      "url": "https://en.wikipedia.org/wiki/Confidential_computing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

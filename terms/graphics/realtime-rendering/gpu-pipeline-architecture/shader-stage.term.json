@@ -1,0 +1,31 @@
+{
+  "term": "Shader stage",
+  "aka": [],
+  "meaning": "One station on the graphics card's assembly line that you can program, with its own job, such as placing corner points, before it hands over to the next.",
+  "definition": "Programmable step of the graphics pipeline with defined inputs and outputs, such as the vertex stage.",
+  "phrases": [
+    "which programmable steps does the graphics card go through",
+    "difference between the step for points and the step for pixels",
+    "order of the small programs while a triangle is drawn",
+    "bound my code to the wrong slot of the pipeline, which slots are there",
+    "the vs hs ds gs ps buttons in renderdoc, what is each one",
+    "first my point code runs, then something fills it in, then my color code runs",
+    "programmable steps of graphics pipeline",
+    "one worker bends, next one paints, what do you call each place on the gpu line"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Vulkan specification: Drawing commands",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/drawing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tessellation stages",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/direct3d11/direct3d-11-advanced-stages-tessellation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

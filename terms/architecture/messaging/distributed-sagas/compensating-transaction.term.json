@@ -1,0 +1,31 @@
+{
+  "term": "Compensating transaction",
+  "aka": ["compensating action", "compensation"],
+  "meaning": "A later step in a long job failed, so a new action cancels out what an earlier step already saved, like refunding a payment instead of erasing it.",
+  "definition": "Transaction that semantically reverses the effects of an earlier committed transaction.",
+  "phrases": [
+    "flight booking failed but the hotel is already booked, cancel it automatically",
+    "undo work that other systems have already saved",
+    "refund the customer automatically when the item turns out to be sold out",
+    "payment already went through but shipping failed, how do i put that right automatically",
+    "like on my bank statement, the wrong charge stays and a second line gives it back",
+    "i cannot roll back because step one is long saved, so i save the opposite",
+    "opposite action after later failure",
+    "accountant: never erase, write a reverse entry, how do programs do that across systems"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Compensating Transaction pattern (Azure Architecture Center)",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/compensating-transaction",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Compensating transaction",
+      "url": "https://en.wikipedia.org/wiki/Compensating_transaction",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

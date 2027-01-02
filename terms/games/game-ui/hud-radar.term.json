@@ -1,0 +1,45 @@
+{
+  "term": "HUD radar",
+  "aka": ["Radar"],
+  "meaning": "A small round display in the corner shows dots for enemies around me, with me in the middle, but no streets or walls.",
+  "definition": "HUD element plotting nearby characters or vehicles as blips relative to the player.",
+  "phrases": [
+    "circle in the corner with red dots for enemies nearby",
+    "let players sense who is behind them without showing a full map",
+    "the circle with moving dots at the bottom left in Halo",
+    "i only see forward and get jumped, i need dots for who is close",
+    "like the motion tracker with blips in the movie aliens",
+    "green circle, i'm the middle, and red blips move around me",
+    "enemy blips circle without streets",
+    "the airport control tower screen, but tiny in the corner of my game"
+  ],
+  "examples": [
+    {
+      "work": "Halo: Combat Evolved",
+      "kind": "game",
+      "year": 2001,
+      "how": "A motion tracker shows moving allies and enemies as dots."
+    },
+    {
+      "work": "Elite",
+      "kind": "game",
+      "year": 1984,
+      "how": "A scanner below the cockpit view shows ships around the player."
+    }
+  ],
+  "sources": [
+    {
+      "title": "A Design Framework for Awareness Cues in Distributed Multiplayer Games",
+      "url": "https://par.nsf.gov/servlets/purl/10564899",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mini-map",
+      "url": "https://en.wikipedia.org/wiki/Mini-map",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

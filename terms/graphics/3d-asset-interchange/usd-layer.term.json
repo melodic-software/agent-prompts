@@ -1,0 +1,37 @@
+{
+  "term": "USD layer",
+  "aka": ["layer"],
+  "meaning": "One file of changes in a shared 3D scene that can override others without editing them.",
+  "definition": "OpenUSD file or document of scene opinions, composed with other layers into a stage.",
+  "phrases": [
+    "edit a shared 3D scene without overwriting my teammate's file",
+    "separate files for lighting and modeling stacked together",
+    "non destructive override file in a Pixar style scene",
+    "one of the stacked documents in a universal 3D scene",
+    "change a prop in one shot without touching the original",
+    "Omniverse file that sits on top of others",
+    "where do my edits get saved in a composed 3D scene",
+    "like Photoshop layers but for a whole 3D scene"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "USD Basics: Stage, Prims, and Layers",
+      "url": "https://learn.foundry.com/nuke/17.1/content/comp_environment/usd-3d-comp/usd-basics.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is USD? Composing 3D Scenes from Layers",
+      "url": "https://unity.com/glossary/usd",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "USD Terms and Concepts - OpenUSD documentation",
+      "url": "https://openusd.org/release/glossary.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

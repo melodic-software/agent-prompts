@@ -1,0 +1,38 @@
+{
+  "term": "Developer console",
+  "aka": ["debug console", "in-game console"],
+  "meaning": "A text field that drops down inside a game, where I type instructions to change settings, load a level or make things appear.",
+  "definition": "In-game command-line interface for entering commands and reading log output.",
+  "phrases": [
+    "pressing the key under Escape opened a strip for typing in the game",
+    "type instructions into my running game to spawn things and load levels",
+    "where do people type god mode in Skyrim",
+    "want to give myself a sword by typing while my game runs, not through menus",
+    "pressing the tilde key in quake and a brown strip with text comes down",
+    "half the screen went dark with a blinking cursor, and it wants me to type",
+    "type commands inside game window",
+    "a chat where i talk to the game itself instead of people"
+  ],
+  "examples": [
+    {
+      "work": "Quake",
+      "kind": "game",
+      "year": 1996,
+      "how": "A text window drops down over the game for typed commands."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Logging — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/logging.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "In-game console",
+      "url": "https://en.wikipedia.org/wiki/In-game_console",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

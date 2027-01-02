@@ -1,0 +1,31 @@
+{
+  "term": "Inverse Conway maneuver",
+  "aka": ["reverse Conway maneuver"],
+  "meaning": "Rearranging teams on purpose so that the software they build ends up with the structure you want.",
+  "definition": "Organizing teams and communication to elicit the desired architecture, exploiting Conway's law.",
+  "phrases": [
+    "change our teams first so the system splits up the way we want",
+    "our software looks exactly like our department chart, can we exploit that",
+    "we want independent services but three departments must approve every change",
+    "want three separate products, so should i first make three separate crews",
+    "amazon made teams small enough for two pizzas and the software came out in small pieces",
+    "we got new desks and new team names before anybody wrote a line of code",
+    "reorganise people to shape the software",
+    "to get four dishes, set up four kitchens first, is that a thing in software companies"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Conway's Law - Martin Fowler",
+      "url": "https://martinfowler.com/bliki/ConwaysLaw.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Inverse Conway Maneuver - Thoughtworks Technology Radar",
+      "url": "https://www.thoughtworks.com/radar/techniques/inverse-conway-maneuver",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

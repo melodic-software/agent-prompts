@@ -1,0 +1,31 @@
+{
+  "term": "Ray generation shader",
+  "aka": ["raygen shader"],
+  "meaning": "The small program that starts everything when a picture is made by following light: once per pixel, it sends the first lines into the scene and stores the resulting color.",
+  "definition": "Entry-point shader of a ray tracing pipeline, run per launch index to cast rays and store results.",
+  "phrases": [
+    "which program shoots the first rays from the camera",
+    "where do I write the final pixel color when tracing light",
+    "start tracing from each pixel in DirectX or Vulkan",
+    "i have my scene index, now something has to fire a line for every pixel",
+    "the file ending in rgen in nvidia's vulkan light tracing tutorial",
+    "in this code i compute a direction from the pixel number and then call trace",
+    "camera rays start program",
+    "the pitcher of the game: who throws the first ball for every dot of the picture"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DirectX Raytracing (DXR) Functional Spec",
+      "url": "https://microsoft.github.io/DirectX-Specs/d3d/Raytracing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Vulkan Specification: Ray Tracing",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/raytracing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

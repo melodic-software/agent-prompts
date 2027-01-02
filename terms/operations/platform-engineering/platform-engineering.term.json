@@ -1,0 +1,49 @@
+{
+  "term": "Platform engineering",
+  "aka": [],
+  "meaning": "A team building ready-made tools and paths so other programmers can set up and ship things themselves.",
+  "definition": "Discipline of building and running an internal developer platform as a self-service product.",
+  "phrases": [
+    "team that builds tools for our own developers",
+    "developers spend too long fighting infrastructure",
+    "self-service so nobody files a ticket for a database",
+    "job about making internal tooling for programmers",
+    "what comes after everyone doing their own server setup",
+    "central group offering ready-made ways to deploy",
+    "reduce the things each programmer must know to ship",
+    "treat internal tools like a product for engineers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What is Platform Engineering? | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/platform-engineering/what-is-platform-engineering",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GitOps",
+      "url": "https://en.wikipedia.org/wiki/GitOps",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Red Hat: What is a Golden Path for software development?",
+      "url": "https://www.redhat.com/en/topics/devops/golden-paths",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DevOps Glossary | Octopus",
+      "url": "https://octopus.com/devops/glossary/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Internal Developer Platform: Developer portals",
+      "url": "https://internaldeveloperplatform.org/developer-portals/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

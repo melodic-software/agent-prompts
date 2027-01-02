@@ -1,0 +1,38 @@
+{
+  "term": "Read-after-write consistency",
+  "aka": ["strong read-after-write consistency"],
+  "meaning": "As soon as a file has been stored successfully, everybody who fetches it gets the new version, never an old one or \"not found\".",
+  "definition": "Storage consistency guarantee that reads after an acknowledged write return that version or newer.",
+  "phrases": [
+    "uploaded a file, got a success message, then it was not found",
+    "next step must be able to fetch a file right after upload",
+    "does Amazon S3 return the new version directly after I replace a file",
+    "my script uploads a picture and the next program gets error 404 for it",
+    "amazon's file storage could hand out the old file for a while until december 2020",
+    "upload says done, so anybody who opens the link should get the new file",
+    "fresh upload immediately visible to all",
+    "i put the book on the shelf, so the next person must find it there"
+  ],
+  "examples": [
+    {
+      "work": "Google Cloud Storage",
+      "kind": "software",
+      "year": null,
+      "how": "Makes an uploaded object available to all readers right after success."
+    }
+  ],
+  "sources": [
+    {
+      "title": "What is Amazon S3?",
+      "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PACELC theorem",
+      "url": "https://en.wikipedia.org/wiki/PACELC_theorem",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

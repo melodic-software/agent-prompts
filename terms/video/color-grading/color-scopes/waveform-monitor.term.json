@@ -1,0 +1,31 @@
+{
+  "term": "Waveform monitor",
+  "aka": ["WFM", "waveform scope", "waveform"],
+  "meaning": "I want the graph that shows how bright each part of my video is, from the left edge to the right, with black at the bottom and white on top.",
+  "definition": "Video scope plotting signal level vertically against horizontal picture position.",
+  "phrases": [
+    "graph that shows whether the sky in my clip is too bright",
+    "measure video brightness because my screen cannot be trusted",
+    "green wavy lines on a screen in TV control rooms",
+    "my screen sits in a sunny room, how do i know the face is light enough",
+    "atomos recorder screens can show a smoky brightness graph over the picture",
+    "the window on the left shows up as a hump at the top left of the graph",
+    "video brightness graph left to right",
+    "heart nurse, it looks like an ecg but for how light the film is"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Waveform monitor",
+      "url": "https://en.wikipedia.org/wiki/Waveform_monitor",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

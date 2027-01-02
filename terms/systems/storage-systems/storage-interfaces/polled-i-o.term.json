@@ -1,0 +1,38 @@
+{
+  "term": "Polled I/O",
+  "aka": ["I/O polling", "polling-mode I/O", "polling"],
+  "meaning": "The processor keeps asking a device whether it is finished, over and over, rather than doing other work until the device reports back.",
+  "definition": "I/O in which the processor repeatedly checks device status instead of waiting for an interrupt.",
+  "phrases": [
+    "One processor core is always at 100 percent although little data moves",
+    "Get the lowest possible delay from a very fast SSD",
+    "On my Arduino a loop checks the sensor again and again",
+    "wake-up signal of my nvme drive costs more time than the read itself",
+    "donkey in shrek 2 asking are we there yet, but the processor asks the disk",
+    "while(!ready) in my loop, and the chip does nothing else meanwhile",
+    "cpu keeps asking device, ready yet",
+    "baker: does a computer also keep opening the oven instead of setting a timer"
+  ],
+  "examples": [
+    {
+      "work": "DPDK",
+      "kind": "software",
+      "year": null,
+      "how": "Network toolkit whose drivers keep checking the network card for packets."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fortnite Glossary | Fortnite Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/fortnite/fortnite-glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Polled I/O",
+      "url": "https://en.wikipedia.org/wiki/Polled_I%2FO",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

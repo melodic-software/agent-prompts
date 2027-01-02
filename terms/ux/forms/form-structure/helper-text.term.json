@@ -1,0 +1,31 @@
+{
+  "term": "Helper text",
+  "aka": ["Hint text", "help text", "Field hint"],
+  "meaning": "A short line beside the box that stays visible and tells me what to enter or where to find it, such as \"8 digits, on your letter\".",
+  "definition": "Persistent text beside a field explaining expected input, format or purpose.",
+  "phrases": [
+    "small gray line under the box explains where to find the number",
+    "want to explain what to type without the explanation vanishing",
+    "tax form has a little sentence under each question saying what it means",
+    "callers keep asking what we mean by reference, explain it right there by the box",
+    "gmail sign-up says you can use letters, numbers and periods under the username",
+    "tiny words under the box say we will never share your email",
+    "short explanation under a form box",
+    "like the small print beside each line of the tax paper that says what goes there"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Text input, Carbon Design System",
+      "url": "https://carbondesignsystem.com/components/text-input/usage/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Text input (GOV.UK Design System)",
+      "url": "https://design-system.service.gov.uk/components/text-input/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "term": "Skeletal animation",
+  "aka": ["bone animation"],
+  "meaning": "A character is moved by an inner set of connected joints, and its surface follows, instead of redrawing or reshaping every frame.",
+  "definition": "Animation that moves a mesh or artwork through a hierarchy of posable bones.",
+  "phrases": [
+    "move a character by posing joints instead of redrawing it",
+    "3D model with bones inside that drive the movement",
+    "reuse one set of movements on several characters",
+    "how do games make characters bend their arms",
+    "animation with a stick structure inside the body",
+    "my imported character moves with joints, what is that system",
+    "save memory instead of storing every frame of a person",
+    "puppet with invisible bones under the skin"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Animation for 2D projects",
+      "url": "https://learn.unity.com/pathway/game-development/unit/animation/tutorial/animation-for-2d-projects.md?language=en",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "# Puppet Warp Introduction",
+      "url": "https://docs.wallpaperengine.io/en/scene/puppet-warp/introduction.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Mathematical Topics",
+      "url": "https://gamemath.com/book/graphics.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Skeletal animation",
+      "url": "https://en.wikipedia.org/wiki/Skeletal_animation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

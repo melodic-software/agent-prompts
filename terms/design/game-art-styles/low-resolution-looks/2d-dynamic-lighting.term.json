@@ -1,0 +1,38 @@
+{
+  "term": "2D dynamic lighting",
+  "aka": ["Dynamic 2D lighting"],
+  "meaning": "In a flat, side-on or top-down game, torches and lamps brighten the drawn characters and walls around them, and the brightness changes live as things move.",
+  "definition": "Real-time lighting of 2D scenes, in which lights and shadows respond to movement.",
+  "phrases": [
+    "flat drawn game where a moving torch really brightens the walls",
+    "make lamps and explosions light up my hand-drawn characters live",
+    "digging game where caves are black until you place torches",
+    "my wizard throws a fireball, the bricks nearby should glow orange as it passes",
+    "starbound flashlight, the drawn walls get bright where i point it",
+    "i carry the candle and the painted wall gets bright where i am",
+    "moving lamp brightens drawn scene",
+    "i do stage lights, how do i hang spotlights in a flat cartoon world"
+  ],
+  "examples": [
+    {
+      "work": "Sea of Stars",
+      "kind": "game",
+      "year": 2023,
+      "how": "Pixel-art places change with moving light and time of day."
+    }
+  ],
+  "sources": [
+    {
+      "title": "2D lights and shadows - Godot Engine documentation",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/2d/2d_lights_and_shadows.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Super Fast Soft Shadows",
+      "url": "https://www.slembcke.net/blog/SuperFastSoftShadows/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

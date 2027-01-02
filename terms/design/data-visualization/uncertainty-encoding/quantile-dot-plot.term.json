@@ -1,0 +1,31 @@
+{
+  "term": "Quantile dot plot",
+  "aka": [],
+  "meaning": "A forecast is drawn as a small pile of, say, 20 equally likely balls, so I can count how many of them mean I would miss my bus.",
+  "definition": "Uncertainty dot plot whose dots each represent an equal share of probability.",
+  "phrases": [
+    "pile of 20 balls showing how likely each arrival time is",
+    "show chances so people can count them instead of reading percentages",
+    "bus app that shows when it might come as stacked dots",
+    "passengers should count how many of twenty chances they have to catch the tram",
+    "heap of balls under the pins at the science museum, but for my arrival time",
+    "little balls are stacked up and three of them lie left of the line",
+    "twenty stacked balls for chances",
+    "turn the odds curve into a handful of marbles that my betting customers can count"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Dots + interval stats and geoms, ggdist documentation",
+      "url": "https://mjskay.github.io/ggdist/articles/dotsinterval.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Visualizing uncertainty, Fundamentals of Data Visualization",
+      "url": "https://clauswilke.com/dataviz/visualizing-uncertainty.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

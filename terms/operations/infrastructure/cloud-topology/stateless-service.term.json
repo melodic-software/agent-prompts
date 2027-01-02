@@ -1,0 +1,38 @@
+{
+  "term": "Stateless service",
+  "aka": ["stateless process", "stateless application"],
+  "meaning": "Any copy of the server program can answer any request, because none remembers earlier visits itself. Copies can be added, restarted or thrown away without anyone losing anything.",
+  "definition": "Service retaining no client state between requests; state lives in backing stores or arrives with requests.",
+  "phrases": [
+    "users get logged out whenever one of our servers restarts",
+    "how to add more servers without tying each visitor to one of them",
+    "shopping cart is empty when the next click reaches another server",
+    "want to kill and restart any server at noon without a single visitor noticing",
+    "a server like dory in finding nemo, every request is like meeting me for the first time",
+    "the server wants my token again with every click, as if it never met me",
+    "server keeps no session, any copy answers",
+    "call center where any agent can help, because everything is in the file and not in heads"
+  ],
+  "examples": [
+    {
+      "work": "Kubernetes",
+      "kind": "software",
+      "year": null,
+      "how": "Its Deployments suit applications whose copies are interchangeable."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kubernetes",
+      "url": "https://en.wikipedia.org/wiki/Kubernetes",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Implementing health checks | AWS Builder Center",
+      "url": "https://builder.aws.com/content/3Ev53O39izHCtWLzp4XU6t8PC1O/implementing-health-checks",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

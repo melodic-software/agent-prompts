@@ -1,0 +1,31 @@
+{
+  "term": "Data uniqueness",
+  "aka": ["Uniqueness"],
+  "meaning": "Each real person, order or thing appears only once in the records, never as two or three entries for the same one.",
+  "definition": "Data quality dimension measuring whether each real-world entity appears only once in a dataset.",
+  "phrases": [
+    "same customer shows up three times in our list",
+    "measure how many of our records are repeats of each other",
+    "newsletter reached me twice because I am in their list two times",
+    "we paid a supplier twice because he is in the system under two numbers",
+    "my phone contacts list mum three times after the sync",
+    "i search for a customer and get four hits that are clearly the same woman",
+    "share of double entries in records",
+    "no twins allowed on the class list, how do i check that everyone is there once"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Architecture strategies for optimizing data performance - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/performance-efficiency/optimize-data-performance",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data quality dimensions - IBM",
+      "url": "https://www.ibm.com/think/topics/data-quality-dimensions",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

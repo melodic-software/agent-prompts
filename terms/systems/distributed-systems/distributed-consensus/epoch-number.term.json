@@ -1,0 +1,37 @@
+{
+  "term": "Epoch number",
+  "aka": ["Term number"],
+  "meaning": "Each time a group of computers gets a new boss, a counter goes up, so orders from a former boss carry a lower count and are ignored.",
+  "definition": "Monotonically increasing leadership counter attached to messages so that stale leaders are rejected.",
+  "phrases": [
+    "old main server came back and still gave orders to the others",
+    "how do servers know that a message comes from a former boss",
+    "database log shows a counter that rises after every change of main server",
+    "the network healed and two machines gave orders, i want the older one ignored",
+    "raft calls this counter a term, what do zookeeper and kafka call it",
+    "the number went from 6 to 7 right after another machine took over",
+    "leadership change counter reject old",
+    "letters signed under the previous king no longer count, do machines have that too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "In Search of an Understandable Consensus Algorithm (Extended Version)",
+      "url": "https://raft.github.io/raft.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Raft (algorithm)",
+      "url": "https://en.wikipedia.org/wiki/Raft_(algorithm)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

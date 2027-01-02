@@ -1,0 +1,38 @@
+{
+  "term": "Unity of command",
+  "aka": [],
+  "meaning": "The rule that every person takes orders from, and reports to, only one boss, so that nobody gets contradicting instructions.",
+  "definition": "Principle that each person reports to exactly one supervisor.",
+  "phrases": [
+    "two managers give me opposite orders during the outage",
+    "make sure each helper has exactly one boss",
+    "army rule that a soldier answers to only one superior",
+    "my team leader says restart, the department head says wait, whom do i obey",
+    "office space, eight bosses nag him about one mistake, what rule forbids that",
+    "i have one name to report to and ignore everybody else's orders",
+    "only one boss per person rule",
+    "i train dogs, one person says sit, otherwise the dog goes mad, same with staff"
+  ],
+  "examples": [
+    {
+      "work": "National Incident Management System",
+      "kind": "standard",
+      "year": 2004,
+      "how": "Lists it among the management principles for emergency response."
+    }
+  ],
+  "sources": [
+    {
+      "title": "National Incident Management System",
+      "url": "https://www.fema.gov/sites/default/files/2020-07/fema_nims_doctrine-2017.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Incident Command System",
+      "url": "https://en.wikipedia.org/wiki/Incident_Command_System",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

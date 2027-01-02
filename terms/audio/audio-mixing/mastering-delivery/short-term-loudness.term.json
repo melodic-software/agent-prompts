@@ -1,0 +1,38 @@
+{
+  "term": "Short-term loudness",
+  "aka": ["short-term LUFS"],
+  "meaning": "A meter reading of how loud a program has sounded over about the last three seconds, constantly moving along with it.",
+  "definition": "Ungated loudness measured over a sliding three-second window.",
+  "phrases": [
+    "loudness meter number that covers only the last three seconds",
+    "I want to see how loud the chorus is compared with the verse",
+    "which number on a broadcast loudness meter follows each passage",
+    "i want to know how loud the last sentence was, not the whole episode",
+    "the letter s on a tv loudness meter, slower than m, faster than i",
+    "the number slides along behind the music, a few breaths late",
+    "loudness of last three seconds",
+    "runner's watch shows my current pace, not each step or the whole race, i want that for volume"
+  ],
+  "examples": [
+    {
+      "work": "EBU Tech 3341",
+      "kind": "standard",
+      "year": 2010,
+      "how": "Defines the three-second window for meters in EBU mode."
+    }
+  ],
+  "sources": [
+    {
+      "title": "EBU Tech 3341: Loudness metering, EBU Mode",
+      "url": "https://tech.ebu.ch/docs/tech/tech3341.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "EBU R 128",
+      "url": "https://en.wikipedia.org/wiki/EBU_R_128",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

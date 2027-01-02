@@ -1,0 +1,43 @@
+{
+  "term": "Audio bus",
+  "aka": ["bus"],
+  "meaning": "One shared path that collects several sounds, such as all drums or all effects, so that a single control changes them together.",
+  "definition": "Signal path that sums several channels or signals for shared processing, level control and routing.",
+  "phrases": [
+    "one slider turns down all the sound effects together",
+    "control all my drum tracks with one fader",
+    "separate volume sliders for music, voices and effects in game settings",
+    "i want to squash all backing singers as one group and not each on her own",
+    "godot's bottom panel with columns like master and music that sounds run through",
+    "i point six tracks at one new strip and its slider moves them all",
+    "group channel for many tracks",
+    "all side roads lead onto one highway with a single toll gate, for sounds"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Audio buses — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/audio/audio_buses.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Audio Engine Overview in Unreal Engine | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/audio-engine-overview-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Audio bus",
+      "url": "https://en.wikipedia.org/wiki/Audio_bus",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Beginner's Guide to Signal Flow for Mixing — Pro Audio Files",
+      "url": "https://theproaudiofiles.com/signal-flow/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

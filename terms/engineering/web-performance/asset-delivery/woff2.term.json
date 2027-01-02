@@ -1,0 +1,31 @@
+{
+  "term": "WOFF2",
+  "aka": ["Web Open Font Format 2"],
+  "meaning": "The tightly packed file type for lettering that websites send to browsers, clearly smaller than the files you install on a computer.",
+  "definition": "Compressed web font file format using Brotli and font-specific preprocessing.",
+  "phrases": [
+    "lettering files on my site are too big",
+    "which file type for typefaces is smallest for websites",
+    "turn an installed typeface file into one for my homepage",
+    "our ttf is 180 kb, can the same typeface be half that size on the web",
+    "google fonts gives my browser files with an ending i have never seen, not ttf",
+    "i saved the lettering from a website and windows won't install it",
+    "compressed web font file format",
+    "vacuum bag for letters so they fit in a smaller suitcase"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "WOFF File Format 2.0 - W3C",
+      "url": "https://www.w3.org/TR/WOFF2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "font best practices",
+      "url": "https://web.dev/articles/font-best-practices?hl=nl",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

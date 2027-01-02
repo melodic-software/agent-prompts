@@ -1,0 +1,31 @@
+{
+  "term": "Protocol specification",
+  "aka": [],
+  "meaning": "An exact written description of which messages computers may send each other, in which order, and how each side must react.",
+  "definition": "Precise definition, in prose or formal model, of a protocol's messages, states and rules.",
+  "phrases": [
+    "write down exactly how two programs must talk to each other",
+    "our client and server disagree about who answers first",
+    "document that lets any company build a compatible network device",
+    "another company wants to build a device that talks to ours, what do we hand them",
+    "rfc 793 for tcp with the little diagram of syn sent and established",
+    "paper with arrows between client and server, hello, ok, data, bye, and what if none comes",
+    "message order and format rules document",
+    "kids with walkie talkies agree when to say over and who answers, but written for computers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 793: Transmission Control Protocol",
+      "url": "https://www.rfc-editor.org/rfc/rfc793.txt",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Communication protocol",
+      "url": "https://en.wikipedia.org/wiki/Communication_protocol",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

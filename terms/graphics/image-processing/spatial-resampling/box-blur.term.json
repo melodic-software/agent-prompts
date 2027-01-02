@@ -1,0 +1,31 @@
+{
+  "term": "Box blur",
+  "aka": ["Box filter"],
+  "meaning": "The simplest, fastest way to soften a picture: every pixel becomes the plain average of the square around it, which can leave blocky, square-looking smears.",
+  "definition": "Blur that replaces each pixel with the unweighted mean of a rectangular neighborhood.",
+  "phrases": [
+    "simplest way to soften a picture by averaging the neighbors",
+    "bright points turn into soft squares when I soften the image",
+    "very fast softening effect for a slow device",
+    "need a softening effect on a tiny chip, no time for weights or curves",
+    "browsers run this cheap smear three times to fake a nice soft shadow",
+    "added up nine pixels, divided by nine, wrote that in the middle one",
+    "plain average of neighbor pixels",
+    "everyone in the square puts their sweets in one pile and shares equally"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Box blur",
+      "url": "https://en.wikipedia.org/wiki/Box_blur",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "5 ways to draw an outline",
+      "url": "https://ameye.dev/notes/rendering-outlines/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

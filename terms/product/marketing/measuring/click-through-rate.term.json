@@ -1,0 +1,44 @@
+{
+  "term": "Click-through rate",
+  "aka": ["CTR"],
+  "meaning": "Out of everybody who was shown a link, picture or advertisement, the percentage who actually tapped it.",
+  "definition": "Clicks divided by impressions, expressed as a percentage.",
+  "phrases": [
+    "thousands see my video in the list but few open it",
+    "which of two ad pictures gets more people to tap",
+    "percentage next to my search result in Google's report",
+    "my title is shown a lot but people scroll past, which number tells me that",
+    "youtube studio says 4.2 percent of those who saw my small picture opened the video",
+    "100 people saw the button and 3 pressed it, so 3 percent",
+    "share of viewers who clicked link",
+    "angler with a web page: of all fish that saw the bait, how many bit"
+  ],
+  "examples": [
+    {
+      "work": "Google Search Console",
+      "kind": "software",
+      "year": null,
+      "how": "Shows site owners how often searchers click their results."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Search analytics metrics - Algolia documentation",
+      "url": "https://www.algolia.com/doc/guides/search-analytics/concepts/metrics/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Parallel Prototyping Leads to Better Design Results, More Divergence, and Increased Self-Efficacy",
+      "url": "https://hci.stanford.edu/publications/2010/parallel-prototyping/ParallelPrototyping2010.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Click-through rate",
+      "url": "https://en.wikipedia.org/wiki/Click-through_rate",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

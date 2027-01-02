@@ -1,0 +1,37 @@
+{
+  "term": "Unsupervised learning",
+  "aka": [],
+  "meaning": "A program looks for groups and patterns in data by itself, without anyone giving it the right answers.",
+  "definition": "Machine learning that finds structure in data without labels.",
+  "phrases": [
+    "find patterns in data when nobody has tagged anything",
+    "let a program discover customer groups by itself",
+    "learning without giving the computer the correct answers",
+    "i have piles of records and no idea what groups are hiding in them",
+    "like a music app lumping similar songs together without anyone naming the genres",
+    "the dots sort themselves into coloured blobs although nothing was marked",
+    "no labels, find groups and patterns",
+    "a child sorting a box of buttons into piles without being told how"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Machine Learning Testing: Survey, Landscapes and Horizons",
+      "url": "https://arxiv.org/pdf/1906.10742",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Keyword (IEKO)",
+      "url": "https://www.isko.org/cyclo/keyword.htm",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

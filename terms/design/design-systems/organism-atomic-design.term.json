@@ -1,0 +1,37 @@
+{
+  "term": "Organism (atomic design)",
+  "aka": [],
+  "meaning": "A larger self-contained section of a screen built from smaller groups, like a whole site header with logo, menu and search.",
+  "definition": "Atomic design level combining molecules and atoms into a distinct, complex interface section.",
+  "phrases": [
+    "whole header built from smaller reusable groups",
+    "the big section level in the building block method",
+    "product card grid as one large component",
+    "chemistry naming for a page header",
+    "level above small combinations and below page templates",
+    "complex section of an interface made of several groups",
+    "footer with links, form and logo as one unit",
+    "the third level of component sizes"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Building Design System–Friendly Components",
+      "url": "https://www.telerik.com/blogs/building-design-system-friendly-components",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Feature-Sliced Design",
+      "url": "https://feature-sliced.design/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Atomic Design, chapter 2: Atomic Design Methodology",
+      "url": "https://atomicdesign.bradfrost.com/chapter-2/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

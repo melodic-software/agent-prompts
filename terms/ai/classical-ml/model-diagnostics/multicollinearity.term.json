@@ -1,0 +1,37 @@
+{
+  "term": "Multicollinearity",
+  "aka": ["Collinearity"],
+  "meaning": "Two or more inputs tell nearly the same story, such as height in inches and shoe size, so the formula cannot tell which deserves credit and its weights jump wildly.",
+  "definition": "Strong linear dependence among regression predictors that makes individual coefficient estimates unstable.",
+  "phrases": [
+    "weights flip from plus to minus when I drop one column",
+    "two columns say almost the same thing, which one matters",
+    "house size and number of rooms compete for the credit",
+    "my results say heavier cars cost less, probably because engine size is in there too",
+    "boston house price exercise where tax and highway access move together and confuse the weights",
+    "i put in the temperature in celsius and in fahrenheit and the numbers went crazy",
+    "overlapping inputs confuse regression",
+    "two cooks always salt the soup together, so i cannot say whose fault it is"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Linear Models",
+      "url": "https://scikit-learn.org/stable/modules/linear_model.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Productivity Assessment of Neural Code Completion",
+      "url": "https://ar5iv.labs.arxiv.org/html/2205.06537",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Multicollinearity",
+      "url": "https://en.wikipedia.org/wiki/Multicollinearity",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

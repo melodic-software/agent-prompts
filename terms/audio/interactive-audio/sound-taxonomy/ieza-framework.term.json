@@ -1,0 +1,31 @@
+{
+  "term": "IEZA framework",
+  "aka": ["IEZA model"],
+  "meaning": "A scheme for sorting all game sounds into four groups: menus, things that happen, the surrounding place, and mood.",
+  "definition": "Game audio model classifying sound as interface, effect, zone or affect, inside or outside the game world.",
+  "phrases": [
+    "sort every sound in my game into a few clear groups",
+    "a model that separates menu sounds, event sounds, surroundings and mood",
+    "which four groups do researchers use to describe sound in games",
+    "writing my thesis, i need boxes to put all game noises in",
+    "that dutch model from utrecht about game sound, four letters",
+    "one pile for button clicks, one for bangs, one for wind, one for feeling",
+    "game audio categories four types",
+    "like sorting laundry, but with the sounds of a game and four baskets"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "IEZA Framework",
+      "url": "https://en.wikipedia.org/wiki/IEZA_Framework",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "IEZA: A Framework For Game Audio",
+      "url": "https://www.gamedeveloper.com/audio/ieza-a-framework-for-game-audio",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

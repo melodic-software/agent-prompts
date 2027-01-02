@@ -1,0 +1,38 @@
+{
+  "term": "Virtual joystick",
+  "aka": ["virtual thumbstick", "on-screen joystick", "virtual stick"],
+  "meaning": "A circle drawn on the phone screen: you slide your thumb on it, and your character walks that way, faster the farther you push.",
+  "definition": "On-screen touch stick whose knob, dragged from center, gives direction and magnitude.",
+  "phrases": [
+    "the round thing on the phone screen that I walk with",
+    "give a phone game walking in all directions without a controller",
+    "my thumb slips off the circle for walking on my phone",
+    "my phone game needs walking in every direction, but there are no real buttons",
+    "brawl stars, left thumb on the round thing to walk",
+    "my thumb slides up on the ring at the bottom left, and he walks up",
+    "on-screen thumb circle for walking",
+    "the painted steering knob on the glass that isn't really there"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Game controls",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/game-controls.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Xbox Accessibility Guideline 107: Input",
+      "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/107",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "nippleJS: a virtual joystick for touch capable interfaces",
+      "url": "https://github.com/yoannmoinet/nipplejs",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

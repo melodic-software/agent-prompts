@@ -1,0 +1,49 @@
+{
+  "term": "k-means clustering",
+  "aka": ["k-means"],
+  "meaning": "Sorting unlabeled data into a fixed number of groups by repeatedly moving each group's middle point and reassigning everything to the closest one.",
+  "definition": "Clustering algorithm that partitions data into k groups by assigning each point to the nearest centroid.",
+  "phrases": [
+    "split customers into five groups when I have no labels",
+    "group points around moving centers until nothing changes",
+    "reduce a picture to eight main colors automatically",
+    "i want to sort my shoppers into a handful of types and nobody has defined them",
+    "how a photo editor cuts an image down to a palette of a few colours",
+    "crosses jump to the middle of each coloured cloud again and again",
+    "fixed number of groups, moving centres",
+    "like placing three ice cream vans and moving each to the middle of its queue"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Clustering performance evaluation, scikit-learn",
+      "url": "https://scikit-learn.org/stable/modules/clustering.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cluster",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/cluster.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Product Quantization for Nearest Neighbor Search",
+      "url": "https://inria.hal.science/inria-00514462v2/document",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Interaktives Gras Rendering in Echtzeit unter Verwendung moderner OpenGL Methoden",
+      "url": "https://www.cg.tuwien.ac.at/research/publications/2016/JAHRMANN-2016-IGR/JAHRMANN-2016-IGR-thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

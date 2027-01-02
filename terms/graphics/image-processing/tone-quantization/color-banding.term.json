@@ -1,0 +1,40 @@
+{
+  "term": "Color banding",
+  "aka": ["gradient banding", "Banding", "Tonal banding"],
+  "meaning": "A sky or soft glow that should fade smoothly shows visible steps or stripes of slightly different shades instead.",
+  "definition": "Artifact in which a smooth gradient breaks into visible steps because of insufficient color depth.",
+  "phrases": [
+    "visible stripes in the sky of my photo instead of a smooth fade",
+    "get rid of steps in a dark background gradient",
+    "dark scenes in a streamed series show ugly rings of gray",
+    "my sunset wallpaper has ugly rings around the sun",
+    "game of thrones, the long night, was all gray stripes on my tv",
+    "i see lines in the blue where it should slowly get lighter",
+    "visible rings in game fog",
+    "why does the sky in my picture look like layers of a cake",
+    "quantization banding",
+    "banding",
+    "posterization"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Volumetric fog and fog volumes, Godot documentation",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/volumetric_fog.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Color banding",
+      "url": "https://en.wikipedia.org/wiki/Color_banding",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

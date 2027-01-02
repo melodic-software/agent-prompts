@@ -1,0 +1,37 @@
+{
+  "term": "Rollback",
+  "aka": ["deployment rollback", "release rollback"],
+  "meaning": "After a bad update, the team puts the previous working version back in place so that everything runs as before.",
+  "definition": "Reversion of a deployment to the previously running version.",
+  "phrases": [
+    "new version broke the site, put yesterday's version back",
+    "undo an update that causes errors for customers",
+    "after last night's update everything fails and we need the old one",
+    "everything worked yesterday, i just want yesterday back",
+    "windows has a go back button for ten days after a big update",
+    "i clicked on the older entry in the list and the site was normal again",
+    "go back to previous version",
+    "can you un-update my program, the new one is rubbish"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Deployments",
+      "url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Continuous Delivery: Origins, 5 Principles, And 7 Key Capabilities | Octopus",
+      "url": "https://octopus.com/devops/continuous-delivery/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Software Deployment, Speed, and Safety - Marc's Blog",
+      "url": "https://brooker.co.za/blog/2022/01/31/deployments.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

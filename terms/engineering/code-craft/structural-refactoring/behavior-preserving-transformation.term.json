@@ -1,0 +1,33 @@
+{
+  "term": "Behavior-preserving transformation",
+  "aka": [],
+  "meaning": "You rearrange how a program is written inside, and everyone using it still gets exactly the same results as before.",
+  "definition": "Small change to code structure that leaves externally observable behavior unchanged; the unit step of refactoring.",
+  "phrases": [
+    "change the code's insides without changing what it does",
+    "how to prove my cleanup step gave the same results",
+    "rewriting a messy calculation while customers must notice nothing",
+    "i want to tidy this up without anybody getting a bug out of it",
+    "what intellij promises when it renames something across the project",
+    "i moved things around and all the tests are still green",
+    "same output different internal structure",
+    "rewiring the house while every switch still turns on the same lamp",
+    "behavior preservation",
+    "behavior-preserving change"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Refactoring.com (Martin Fowler)",
+      "url": "https://refactoring.com/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Continuous Integration, Martin Fowler",
+      "url": "https://martinfowler.com/articles/continuousIntegration.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

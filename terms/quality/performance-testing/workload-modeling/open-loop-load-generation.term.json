@@ -1,0 +1,31 @@
+{
+  "term": "Open-loop load generation",
+  "aka": ["open workload model", "open model", "open-loop load testing"],
+  "meaning": "A traffic test in which new requests keep coming on schedule even when the server is slow and earlier ones are unanswered, as with real strangers visiting a website.",
+  "definition": "Open workload model where requests arrive at a scheduled rate, independent of completion of earlier ones.",
+  "phrases": [
+    "keep sending requests at the same rate even if the server gets slow",
+    "imitate visitors who don't know or care that the site is busy",
+    "test tool slows down with the server, but real customers keep coming",
+    "server got slow and my tool politely held back, i need it to keep firing",
+    "vegeta keeps attacking at 50 per second no matter what comes back",
+    "unanswered requests pile up in my test and new ones still go out",
+    "constant new requests never waiting",
+    "post keeps landing in the box though i haven't opened last week's letters, test like that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Open and closed models, Grafana k6 documentation",
+      "url": "https://grafana.com/docs/k6/latest/using-k6/scenarios/concepts/open-vs-closed/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "On Coordinated Omission",
+      "url": "https://www.scylladb.com/2021/04/22/on-coordinated-omission/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

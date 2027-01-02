@@ -1,0 +1,31 @@
+{
+  "term": "Non-functional requirement",
+  "aka": ["NFR", "Quality requirement"],
+  "meaning": "A demand on how well a product works instead of what it does: how fast, secure, reliable, easy to use or cheap to run it has to be.",
+  "definition": "Requirement on a system's quality attributes or constraints, rather than a specific behavior.",
+  "phrases": [
+    "app does everything we asked but is slow and insecure",
+    "where to specify speed, security and reliability",
+    "spec section with response times, uptime and number of users",
+    "the new system can do everything but crawls when fifty people log in",
+    "old twitter showed a whale whenever too many people came, what demand covers that",
+    "i write: page opens in one second, never down, safe from hackers",
+    "speed, safety, reliability demands for software",
+    "i don't ask whether the car drives but how thirsty, loud and safe it is"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Non-functional requirement",
+      "url": "https://en.wikipedia.org/wiki/Non-functional_requirement",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to align your enterprise architecture strategy with your innovation strategy",
+      "url": "https://www.redhat.com/architect/innovation-enterprise-architecture-strategy",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

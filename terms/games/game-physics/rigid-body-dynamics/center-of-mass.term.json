@@ -1,0 +1,43 @@
+{
+  "term": "Center of mass",
+  "aka": ["Center of gravity", "CoG", "CoM"],
+  "meaning": "The balance point of an object, where all its heaviness seems to sit; put it low and a car stays upright, put it high and it tips.",
+  "definition": "Mass-weighted average position of a body; a force applied through it causes no rotation.",
+  "phrases": [
+    "my truck tips over in every curve",
+    "at which point does an object balance on a finger",
+    "rocket building game marker that shows where the heaviness sits",
+    "my forklift falls forward when it lifts a crate, where should the weight go",
+    "those toy birds that rest on the tip of their beak, why do they not fall",
+    "i hang a broom on one hand and it stays level at only one place",
+    "balance point low car stability",
+    "judo teacher: get your hips under that spot near his belly button and he goes over"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Center of Gravity | Glenn Research Center | NASA",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/center-of-gravity/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RBD Packed Object",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/dop/rbdpackedobject.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Center of mass",
+      "url": "https://en.wikipedia.org/wiki/Center_of_mass",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Physics in 3D | Gaffer On Games",
+      "url": "https://gafferongames.com/post/physics_in_3d/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

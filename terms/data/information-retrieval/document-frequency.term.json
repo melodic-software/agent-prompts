@@ -1,0 +1,37 @@
+{
+  "term": "Document frequency",
+  "aka": ["DF"],
+  "meaning": "How many of all the texts in a collection contain a particular word at least once.",
+  "definition": "Number of documents in a collection that contain a given term.",
+  "phrases": [
+    "Count how many files mention a word at all",
+    "Words appearing in nearly every text are useless for search",
+    "The number stored next to each word in an index",
+    "How common is a word across the whole collection?",
+    "number of texts containing a keyword",
+    "Building search scoring, need rarity of each word",
+    "Is it how often documents are opened?",
+    "Find which words to drop because they are everywhere"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Faster retrieval of top hits in Elasticsearch with block-max WAND - Elastic",
+      "url": "https://www.elastic.co/blog/faster-retrieval-of-top-hits-in-elasticsearch-with-block-max-wand",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tf-idf",
+      "url": "https://en.wikipedia.org/wiki/Tf-idf",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

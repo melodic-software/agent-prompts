@@ -1,0 +1,37 @@
+{
+  "term": "VSync",
+  "aka": ["vertical sync", "vertical synchronization"],
+  "meaning": "The game waits for the monitor to finish showing one picture before it hands over the next, so the image never looks cut and shifted across the middle.",
+  "definition": "Synchronization of frame presentation with the display's vertical blank, preventing screen tearing.",
+  "phrases": [
+    "picture looks cut in half and shifted when I turn quickly",
+    "game should wait for my monitor before showing the next picture",
+    "mouse feels slightly late since I removed the horizontal cuts",
+    "horizontal rip goes through the image when i strafe, i want it gone",
+    "dead space on pc has that option that stops image cuts but makes the mouse swim",
+    "turned it on, the cut is gone and frames stay at exactly 60",
+    "match game frames to monitor",
+    "wait for the page to be turned before drawing on the next one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Best practices for profiling game performance, Unity",
+      "url": "https://unity.com/how-to/best-practices-for-profiling-game-performance",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Screen tearing",
+      "url": "https://en.wikipedia.org/wiki/Screen_tearing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Streamline: DLSS Frame Generation programming guide (NVIDIA)",
+      "url": "https://github.com/NVIDIA-RTX/Streamline/blob/main/docs/ProgrammingGuideDLSS_G.md",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

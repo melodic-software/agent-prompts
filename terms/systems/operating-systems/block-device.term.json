@@ -1,0 +1,43 @@
+{
+  "term": "Block device",
+  "aka": [],
+  "meaning": "Hardware or a virtual thing, such as a disk, that the system reads and writes in chunks at any location.",
+  "definition": "Device that stores data in fixed-size blocks, readable and writable at any position.",
+  "phrases": [
+    "what are /dev/sda and /dev/nvme0n1",
+    "disk versus keyboard style devices in Linux",
+    "attach a raw volume to my cloud server and format it",
+    "lsblk lists what kind of things",
+    "storage read in fixed chunks anywhere on it",
+    "loop mount an image file as a disk",
+    "ls shows a b at the start of the permissions",
+    "chunk device like a hard drive"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Multi-queue block IO queueing mechanism",
+      "url": "https://www.kernel.org/doc/html/latest/block/blk-mq.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AWS Glossary - AWS Glossary",
+      "url": "https://docs.aws.amazon.com/glossary/latest/reference/glos-chap.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Btrfs",
+      "url": "https://en.wikipedia.org/wiki/Btrfs",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The File system, in The Linux Kernel (The Linux Documentation Project)",
+      "url": "https://tldp.org/LDP/tlk/fs/filesystem.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Sign-in",
+  "aka": ["login"],
+  "meaning": "Getting back into your account by entering your email and password or another proof of who you are.",
+  "definition": "User flow in which a returning user authenticates to access an account.",
+  "phrases": [
+    "screen where you enter email and password",
+    "getting back into my account",
+    "people forget their password at the entrance screen",
+    "add a way for returning users to enter",
+    "button that lets members into their stuff",
+    "design the door to the account area",
+    "should we offer Google to get into accounts",
+    "authenticate screen for my app"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "docker login",
+      "url": "https://docs.docker.com/reference/cli/docker/login/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Making Content Usable for People with Cognitive and Learning Disabilities",
+      "url": "https://www.w3.org/TR/coga-usable/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Single Sign-On (SSO) | PagerDuty Docs",
+      "url": "https://docs.pagerduty.com/account-admin/sso",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

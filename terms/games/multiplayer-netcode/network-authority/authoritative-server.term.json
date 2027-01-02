@@ -1,0 +1,38 @@
+{
+  "term": "Authoritative server",
+  "aka": ["server authority", "server-authoritative architecture"],
+  "meaning": "In an online game, one central computer decides what really happened. Players' machines only send what they want to do, so nobody can simply claim a hit or extra money.",
+  "definition": "Server that runs the canonical game simulation; clients send inputs and display the resulting state.",
+  "phrases": [
+    "stop players from faking their health or money in online games",
+    "who decides what really happened when two players' screens disagree",
+    "my shot hit on my screen but the game said no",
+    "players edit the memory and suddenly have a million coins, where should the truth live",
+    "world of warcraft, you can't just tell it you own more gold, it knows better",
+    "i press forward, my pc asks, and the big computer tells me where i am",
+    "central computer has final word",
+    "both kids yell goal, but only the referee can say it was one, who's that online"
+  ],
+  "examples": [
+    {
+      "work": "Quake",
+      "kind": "game",
+      "year": 1996,
+      "how": "The server runs the match; players' machines send input and draw results."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Client-Server Game Architecture (Gabriel Gambetta)",
+      "url": "https://www.gabrielgambetta.com/client-server-game-architecture.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How Server-Authoritative Logic Prevents Cheating",
+      "url": "https://accelbyte.io/blog/server-authoritative-logic-to-prevent-cheating",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

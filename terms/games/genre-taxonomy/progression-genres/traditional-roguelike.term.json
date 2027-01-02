@@ -1,0 +1,57 @@
+{
+  "term": "Traditional roguelike",
+  "aka": ["Roguelike", "classic roguelike"],
+  "meaning": "A dungeon made of squares that is different every time; monsters move only when you do, and when you die, everything is lost and you start over from nothing.",
+  "definition": "Role-playing game after Rogue: turn-based grid-based movement, procedurally generated dungeons and permadeath.",
+  "phrases": [
+    "dungeon game where nothing moves until I move and death is final",
+    "I want a new maze every time and no upgrades kept after dying",
+    "what kind of game is NetHack",
+    "i want dead to mean dead, and all the time in the world to think",
+    "pixel dungeon on my phone, one step for me, one step for the rat",
+    "i'm an @ sign, the letter d is a dog, and it walks when i walk",
+    "random dungeon grid turns final death",
+    "like chess in a cellar that somebody rebuilds every night"
+  ],
+  "examples": [
+    {
+      "work": "Tales of Maj'Eyal",
+      "kind": "game",
+      "year": 2012,
+      "how": "Turn-based fights on a grid with many character classes."
+    },
+    {
+      "work": "Mystery Dungeon: Shiren the Wanderer",
+      "kind": "game",
+      "year": 1995,
+      "how": "Dungeons change each time, and a defeat sends you back."
+    },
+    {
+      "work": "NetHack",
+      "kind": "game",
+      "year": 1987,
+      "how": "Letters and symbols form a deep dungeon with permanent death."
+    },
+    {
+      "work": "Rogue",
+      "kind": "game",
+      "year": 1980,
+      "how": "The game that gave the genre its name."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Roguelike",
+      "url": "https://en.wikipedia.org/wiki/Roguelike",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Key Design Elements of Roguelikes",
+      "url": "https://code.tutsplus.com/the-key-design-elements-of-roguelikes--cms-23510a",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

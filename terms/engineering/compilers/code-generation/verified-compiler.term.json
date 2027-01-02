@@ -1,0 +1,38 @@
+{
+  "term": "Verified compiler",
+  "aka": ["Certified compiler", "Verified compilation"],
+  "meaning": "A code translator that comes with a mathematical proof, checked by machine, that it never changes what any program does.",
+  "definition": "Compiler with a machine-checked proof that generated code preserves source program semantics.",
+  "phrases": [
+    "compiler with a mathematical proof that it adds no bugs",
+    "airplane software needs a translator we can fully trust",
+    "C translator whose correctness was proved with Coq",
+    "our pacemaker code is checked, but who guarantees the tool that turns it into machine code",
+    "that french c compiler, compcert i think, where random test programs found no wrong optimizations",
+    "a c compiler website says proved correct and not just tested, what does that mean",
+    "machine-checked proof compiler correctness",
+    "a sworn interpreter who can prove every sentence will always keep its meaning, for programs"
+  ],
+  "examples": [
+    {
+      "work": "CompCert",
+      "kind": "software",
+      "year": null,
+      "how": "A C compiler proved correct with the Coq proof assistant."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The CompCert C verified compiler: Documentation and user's manual",
+      "url": "https://compcert.org/man/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CakeML",
+      "url": "https://cakeml.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

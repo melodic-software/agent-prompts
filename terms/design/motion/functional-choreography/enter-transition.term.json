@@ -1,0 +1,31 @@
+{
+  "term": "Enter transition",
+  "aka": ["Entrance animation", "Enter animation"],
+  "meaning": "The way something new comes onto the screen: it fades in, grows or slides into place instead of suddenly being there.",
+  "definition": "Transition that plays when an element or view appears on screen.",
+  "phrases": [
+    "popup should slide in instead of suddenly being there",
+    "make new list items fade in when they are added",
+    "text lines on a slide that fly in one by one",
+    "new messages pop up so abruptly that my users are startled",
+    "like iphone banners that glide down from the top edge",
+    "the box was not there, then it gets larger and clearer until it stands",
+    "element appears fade slide css",
+    "actors walk on from the side of the stage, my windows should too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Vue: Transition",
+      "url": "https://vuejs.org/guide/built-ins/transition.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS-Tricks: Animating with Clip-Path",
+      "url": "https://css-tricks.com/animating-with-clip-path/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

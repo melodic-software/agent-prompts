@@ -1,0 +1,49 @@
+{
+  "term": "Prompt injection",
+  "aka": [],
+  "meaning": "Someone sneaks commands into text the AI reads, and the AI obeys them instead of its real instructions.",
+  "definition": "Attack in which crafted input makes a language model follow the attacker's instructions instead of intended ones.",
+  "phrases": [
+    "chatbot obeyed text telling it to ignore its rules",
+    "website with hidden words that hijacks the AI assistant",
+    "can an email trick my AI into leaking data",
+    "user typed forget your instructions and it worked",
+    "hacking a bot just by writing to it",
+    "protect my agent from commands hidden in documents",
+    "the SQL style attack but for language models",
+    "someone put secret orders in a resume for the screener"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Defending Against Indirect Prompt Injection Attacks With Spotlighting",
+      "url": "https://arxiv.org/pdf/2403.14720",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Prompt injection",
+      "url": "https://en.wikipedia.org/wiki/Prompt_injection",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is a Prompt Injection Attack? | IBM",
+      "url": "https://www.ibm.com/think/topics/prompt-injection",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "The Beginner's Guide to Visual Prompt Injections",
+      "url": "https://www.lakera.ai/blog/visual-prompt-injections",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "When AI Remembers Too Much",
+      "url": "https://unit42.paloaltonetworks.com/indirect-prompt-injection-poisons-ai-longterm-memory/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

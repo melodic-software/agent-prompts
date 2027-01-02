@@ -1,0 +1,44 @@
+{
+  "term": "Mix automation",
+  "aka": ["automation", "console automation"],
+  "meaning": "I want the volume knobs and effect settings of my song to move by themselves at the right moments, exactly the same way at every playback.",
+  "definition": "Recording and playback of fader, pan, effect and other control changes along the timeline.",
+  "phrases": [
+    "make the vocals get louder by themselves only in the chorus",
+    "record my knob movements so the song repeats them each time",
+    "sliders on the studio desk move on their own during playback",
+    "i would need three hands to change everything during the bridge",
+    "garageband line with dots that makes the guitar louder in the solo",
+    "i draw a line over the track and the slider follows it like a ghost",
+    "volume changes over time, saved",
+    "a piano that plays itself from a paper roll, do studio knobs have that too"
+  ],
+  "examples": [
+    {
+      "work": "Pro Tools",
+      "kind": "software",
+      "year": null,
+      "how": "Tracks show volume and other control changes as editable lines."
+    }
+  ],
+  "sources": [
+    {
+      "title": "What is Logic Pro for Mac? - Apple Support",
+      "url": "https://support.apple.com/guide/logicpro/what-is-logic-pro-for-mac-lgcpe9cc45dd/mac",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mix automation",
+      "url": "https://en.wikipedia.org/wiki/Mix_automation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is a DAW? In-depth Guide to Digital Audio Workstations",
+      "url": "https://www.masteringbox.com/learn/what-is-a-daw-in-depth-guide-to-digital-audio-workstations",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

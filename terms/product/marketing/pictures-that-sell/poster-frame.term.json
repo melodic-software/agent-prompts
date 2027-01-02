@@ -1,0 +1,37 @@
+{
+  "term": "Poster frame",
+  "aka": ["Poster image", "Video poster"],
+  "meaning": "The still picture that stands in a video's place until you press play.",
+  "definition": "Still image shown for a video before playback starts.",
+  "phrases": [
+    "video shows only a black box until I press play",
+    "choose which picture stands there before my video starts",
+    "movie on my presentation slide shows an ugly blurry first picture",
+    "before anyone clicks, my website clip should show a nice picture instead of nothing",
+    "in keynote i can slide to pick the picture a movie shows before it plays",
+    "i see a still image with a triangle on it, then it starts moving",
+    "still image before video starts",
+    "the painted curtain you look at before the puppet show begins, but for a clip"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "HTML Standard: Media elements",
+      "url": "https://html.spec.whatwg.org/multipage/media.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Paint Timing",
+      "url": "https://www.w3.org/TR/paint-timing/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Video Embed element",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/video",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "MaxFALL",
+  "aka": ["Maximum frame-average light level"],
+  "meaning": "One number stored with an HDR film that gives the average brightness of its brightest whole picture, so that a TV knows how much light the full screen must produce.",
+  "definition": "HDR metadata value: highest frame-average light level of any frame in the program, in nits.",
+  "phrases": [
+    "TV dims when the whole picture is bright snow",
+    "HDR export asks for the highest average brightness of a picture",
+    "second brightness number on a 4K Blu-ray, lower than the pixel one",
+    "ice hockey scene makes my display drop its brightness, what should the file have warned about",
+    "snow scenes on the planet earth ii 4k disc, which value tells the entire frame's light",
+    "i have to type two numbers at export, the smaller one is about complete images",
+    "brightest frame, averaged, nits",
+    "electrician, how much power will the lightest full picture pull from the panel"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "W3C: Portable Network Graphics (PNG) Specification",
+      "url": "https://www.w3.org/TR/png-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "x265 command line options",
+      "url": "https://x265.readthedocs.io/en/master/cli.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "High-dynamic-range television",
+      "url": "https://en.wikipedia.org/wiki/High-dynamic-range_television",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

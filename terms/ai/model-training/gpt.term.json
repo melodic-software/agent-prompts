@@ -1,0 +1,31 @@
+{
+  "term": "GPT",
+  "aka": ["generative pre-trained transformer"],
+  "meaning": "A kind of text program that first learned to guess the next word from huge amounts of writing and was then tuned to help.",
+  "definition": "Decoder-only transformer language model pretrained to predict the next token.",
+  "phrases": [
+    "what do the three letters in the famous chat program mean",
+    "text model that learned by guessing the next word",
+    "one big language network first trained broadly, then tuned for tasks",
+    "i want to understand what sits under the hood of text completion chatbots",
+    "the letters after chat in the name of openai's famous assistant",
+    "it keeps adding the most likely next word to whatever i typed",
+    "next word text model, pretrained",
+    "the autocomplete on my phone but enormous and able to chat"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Language models scale reliably with over-training and on downstream tasks",
+      "url": "https://arxiv.org/html/2403.08540v2",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Marimekko chart",
+  "aka": ["Mekko chart"],
+  "meaning": "A full block of stacked columns in which both the width and the height of each piece count, so you see market size and each company’s share together.",
+  "definition": "Stacked chart with column widths showing group size and segment heights showing shares within each.",
+  "phrases": [
+    "stacked columns with different widths that fill a whole rectangle",
+    "show the size of each market and who owns how much of it",
+    "consultant slide with a patchwork of colored blocks for market shares",
+    "i have three regions of unequal size and four brands, and want both in one block",
+    "the Titanic picture with passenger class as width and survivors as height",
+    "columns without gaps, some fat and some thin, each cut into colored pieces",
+    "stacked bars of unequal width",
+    "is it named after that finnish dress brand, the chart with fat and thin blocks"
+  ],
+  "examples": [
+    {
+      "work": "think-cell",
+      "kind": "software",
+      "year": null,
+      "how": "A PowerPoint add-in that offers this chart for business slides."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Marimekko chart",
+      "url": "https://en.wikipedia.org/wiki/Marimekko_chart",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Marimekko Chart | Data Viz Project",
+      "url": "https://datavizproject.com/data-type/marimekko-chart/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

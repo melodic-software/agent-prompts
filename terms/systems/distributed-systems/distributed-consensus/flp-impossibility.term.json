@@ -1,0 +1,31 @@
+{
+  "term": "FLP impossibility",
+  "aka": ["FLP result", "FLP theorem"],
+  "meaning": "A proof that computers that only exchange messages, with no limit on delays, can never be sure to reach a common decision if even one might silently die.",
+  "definition": "Proof that no deterministic asynchronous distributed consensus algorithm guarantees termination if one process may crash.",
+  "phrases": [
+    "is there a proof that servers cannot always agree when one may crash",
+    "why does every agreement method for servers need timeouts or chance",
+    "lecture said agreement cannot be guaranteed when messages may take forever",
+    "i tried for weeks to write agreement code without any timeout and it can always hang",
+    "the famous 1985 proof by three authors that a single bad machine spoils agreement",
+    "the professor can always delay one message so that nobody ever decides",
+    "guaranteed agreement cannot exist one crash",
+    "friends who only send slow letters can never be certain of a date if one may be dead"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Consensus (computer science)",
+      "url": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

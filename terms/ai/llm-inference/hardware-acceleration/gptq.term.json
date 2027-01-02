@@ -1,0 +1,31 @@
+{
+  "term": "GPTQ",
+  "aka": [],
+  "meaning": "A finished model is compressed to tiny numbers layer by layer; after each rounding, the weights not yet rounded are adjusted to make up for the error.",
+  "definition": "Post-training weight-only quantization using second-order error information to update the not-yet-quantized weights.",
+  "phrases": [
+    "compress a finished model by fixing each rounding error in the remaining weights",
+    "one-time compression to 4 bits without training again",
+    "four letters in the names of many compressed model downloads",
+    "plain rounding to four bits wrecked my model, i have sample text and a few hours of gpu",
+    "thebloke put out hundreds of these on hugging face for gpu users in 2023",
+    "log counts through layers 1 to 32, each shows a loss, then the small model gets saved",
+    "layerwise rounding with error compensation",
+    "carpenter: one board is cut too short, so i cut the next ones longer and the shelf fits"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Hugging Face: Quantization concepts",
+      "url": "https://huggingface.co/docs/transformers/quantization/concept_guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers",
+      "url": "https://arxiv.org/abs/2210.17323",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

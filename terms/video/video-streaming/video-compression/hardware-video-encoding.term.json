@@ -1,0 +1,31 @@
+{
+  "term": "Hardware video encoding",
+  "aka": ["Hardware encoding", "Hardware-accelerated encoding"],
+  "meaning": "I can record or broadcast my game live while it barely slows down, because a special part of the graphics chip shrinks the video instead of the main processor.",
+  "definition": "Video encoding on dedicated fixed-function circuitry, typically in the GPU or system-on-chip.",
+  "phrases": [
+    "game stutters as soon as I start streaming it",
+    "record my screen without slowing the computer down",
+    "exporting a long video takes hours and I want it faster",
+    "want to go live but my game drops to 30 fps the moment i do",
+    "nvidia shadowplay records all the time and i don't even notice",
+    "in obs i changed x264 to the nvidia one and the lag was gone",
+    "gpu compresses recording, not cpu",
+    "a dishwasher that runs by itself while i cook, but for capturing my screen"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Hardware acceleration introduction - FFmpeg wiki",
+      "url": "https://trac.ffmpeg.org/wiki/HWAccelIntro",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Nvidia NVENC",
+      "url": "https://en.wikipedia.org/wiki/Nvidia_NVENC",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Axis-angle representation",
+  "aka": ["Axis-angle", "Angle-axis"],
+  "meaning": "Describe how something is turned by naming one straight line that it spins around and how far it spins, instead of three separate turns.",
+  "definition": "Rotation representation as a unit axis vector plus an angle of rotation around it.",
+  "phrases": [
+    "store a turn as one direction plus how far to spin",
+    "rotate an object around a slanted line, not just x, y or z",
+    "spin a door around its hinge line in code",
+    "i want one tilted spin instead of juggling three turns for my asteroid",
+    "like a school globe that spins around its slanted rod",
+    "i type in an arrow and the degrees, and the thing spins around that arrow",
+    "spin around any slanted line",
+    "chicken on a spit, tell where the stick goes and how far it turned"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Rotation in Three Dimensions - 3D Math Primer for Graphics and Game Development",
+      "url": "https://gamemath.com/book/orient.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Axis-angle representation",
+      "url": "https://en.wikipedia.org/wiki/Axis-angle_representation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

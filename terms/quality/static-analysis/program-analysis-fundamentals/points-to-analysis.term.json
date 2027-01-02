@@ -1,0 +1,37 @@
+{
+  "term": "Points-to analysis",
+  "aka": ["Pointer analysis"],
+  "meaning": "Working out, without running the code, which objects or memory places each stored address could refer to.",
+  "definition": "Static analysis computing the set of memory locations each pointer or reference may refer to.",
+  "phrases": [
+    "which objects could this variable refer to at this line",
+    "want to know what a write through an address might change",
+    "how a compiler decides what memory an address can lead to",
+    "c code full of pointers, i want a list of what each one can hold",
+    "soot for java gives me a set of allocation lines for every variable",
+    "the diagram has boxes for variables and arrows to the things made with new",
+    "possible targets of each pointer",
+    "mail sorter asks which houses each address label could belong to, but for memory"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Options That Control Optimization (GCC)",
+      "url": "https://gcc.gnu.org/onlinedocs/gcc/Optimize-Options.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Static Program Analysis, Møller and Schwartzbach",
+      "url": "https://cs.au.dk/~amoeller/spa/spa.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pointer analysis",
+      "url": "https://en.wikipedia.org/wiki/Pointer_analysis",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

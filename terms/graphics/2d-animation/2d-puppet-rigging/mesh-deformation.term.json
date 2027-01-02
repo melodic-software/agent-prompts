@@ -1,0 +1,31 @@
+{
+  "term": "Mesh deformation",
+  "aka": ["mesh deform"],
+  "meaning": "A flat drawing of a character is covered with a net of small triangles. Moving their corners makes cloth, hair or a belly bend instead of staying stiff.",
+  "definition": "Shape change made by moving the vertices of the mesh that carries a picture or model.",
+  "phrases": [
+    "the arm of my flat character looks like stiff cardboard",
+    "make drawn hair and cloth sway without new drawings",
+    "how do Live2D characters breathe and move so softly",
+    "her dress is one flat picture, i want it to swing like fabric",
+    "dragon's crown figures breathe and jiggle although they are paintings",
+    "there are little triangles over my picture, i drag one corner and the belly gets fat",
+    "net of triangles bends character drawing",
+    "draw a face on a balloon and squeeze it, that is what my game monster needs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Meshes, Spine User Guide",
+      "url": "https://esotericsoftware.com/spine-meshes",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Animating Childlike Drawings with 2.5D Character Rigs",
+      "url": "https://arxiv.org/html/2502.17866v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

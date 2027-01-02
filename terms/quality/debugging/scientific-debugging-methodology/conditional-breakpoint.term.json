@@ -1,0 +1,38 @@
+{
+  "term": "Conditional breakpoint",
+  "aka": [],
+  "meaning": "Pause the running program at this line, but only when something special is true, such as the counter being at 500.",
+  "definition": "Breakpoint that suspends execution only when a specified expression or condition holds.",
+  "phrases": [
+    "stop in the loop only at the 500th round",
+    "program halts a thousand times before the interesting case, skip those",
+    "pause the web page script only when the name is empty",
+    "only customer 4711 goes wrong and i don't want to press continue thousands of times",
+    "right-click the line number in chrome and type when it should stop",
+    "i typed i == 500 into a little box and it ran past all the others",
+    "stop at line only if true",
+    "a doorman for my code: let all rounds pass, stop the one with the red hat"
+  ],
+  "examples": [
+    {
+      "work": "Visual Studio",
+      "kind": "software",
+      "year": null,
+      "how": "Lets you attach a condition to a marked line."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Use breakpoints in the Visual Studio debugger",
+      "url": "https://learn.microsoft.com/en-us/visualstudio/debugger/using-breakpoints",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Breakpoint",
+      "url": "https://en.wikipedia.org/wiki/Breakpoint",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Bottom-level acceleration structure",
+  "aka": ["BLAS"],
+  "meaning": "The search index for light rays that holds the actual triangles of one single object, built once and reused for every copy of that object in the scene.",
+  "definition": "Lower-level acceleration structure holding triangles or procedural primitives in object space, reusable by many instances.",
+  "phrases": [
+    "trace light against a thousand copies of one tree without storing it each time",
+    "which ray index do I rebuild when a character's mesh bends",
+    "my scene has one mesh, what do I build first for ray tracing",
+    "memory explodes because every rock i place brings its own triangles for light tracing",
+    "first thing nvidia's vulkan ray tutorial builds from the vertices of a single model",
+    "i hand over my corner points once and get something back that i can place many times",
+    "per model triangle index for rays",
+    "like the blueprint of one house type that every house on the estate refers to"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DirectX Raytracing (DXR) Functional Spec",
+      "url": "https://microsoft.github.io/DirectX-Specs/d3d/Raytracing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Vulkan specification: Acceleration Structures",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/accelstructures.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Default state",
+  "aka": ["Rest state", "Resting state", "Normal state"],
+  "meaning": "How a button or field looks when nobody is touching, pointing at or using it: the plain starting look from which all others differ.",
+  "definition": "Appearance of an enabled control receiving no interaction.",
+  "phrases": [
+    "how the button looks when nobody touches it",
+    "which button look should I design first",
+    "the plain look a button goes back to after the mouse leaves",
+    "take away all button effects and show me just its normal look",
+    "figma button set where the first version is the ordinary one that nobody touches",
+    "i take the mouse away and the button looks like it always does",
+    "normal button look untouched",
+    "how the button looks when it is asleep and nobody bothers it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Read-only states, Carbon Design System",
+      "url": "https://carbondesignsystem.com/patterns/read-only-states-pattern/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Button States: Communicate Interaction, Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/button-states-communicate-interaction/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

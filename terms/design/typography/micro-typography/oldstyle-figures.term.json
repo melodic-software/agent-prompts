@@ -1,0 +1,38 @@
+{
+  "term": "Oldstyle figures",
+  "aka": ["text figures", "old-style numerals"],
+  "meaning": "Digits of different heights that blend into a sentence like small letters: some are short, while 3, 4, 5, 7 and 9 hang below the row.",
+  "definition": "Figures with ascenders and descenders that blend with lowercase running text.",
+  "phrases": [
+    "why do the 3 and 9 hang lower than the 1",
+    "make years blend into my paragraph instead of shouting",
+    "numbers in old books go up and down",
+    "years in my running text stick out like capitals, i want quieter numbers",
+    "in georgia the year 1984 looks like it's bouncing, i love that",
+    "the 1 and 2 are small, the 6 stands up and the 9 dangles",
+    "vintage font bouncing digits",
+    "numbers on a trampoline: one up, one down, one in between"
+  ],
+  "examples": [
+    {
+      "work": "Georgia",
+      "kind": "software",
+      "year": null,
+      "how": "This Microsoft screen font uses such digits by default."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Text figures",
+      "url": "https://en.wikipedia.org/wiki/Text_figures",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Alternate figures (Butterick's Practical Typography)",
+      "url": "https://practicaltypography.com/alternate-figures.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

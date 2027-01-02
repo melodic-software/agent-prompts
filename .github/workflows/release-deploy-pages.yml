@@ -10,6 +10,7 @@ on:
       - "starters/**"
       - "adapters/**"
       - "tasks/**"
+      - "terms/**"
       - "guides/**"
       - "package.json"
       - "package-lock.json"

@@ -1,0 +1,31 @@
+{
+  "term": "App shell",
+  "aka": ["UI shell", "application shell"],
+  "meaning": "The top strip and side menu of a web program stay put on every screen, while only the middle part changes as I click around.",
+  "definition": "Persistent application frame, such as header and navigation, into which view content loads.",
+  "phrases": [
+    "header and side menu never reload, only the middle of the page changes",
+    "build the fixed frame around all screens of my web program first",
+    "in my webmail the left menu and top search stay while messages change",
+    "the whole screen flashes white each time i switch sections, only the content should swap",
+    "spotify on the computer keeps its sidebar and player while the middle changes",
+    "the outer border of the program stays the same no matter where i go",
+    "fixed header sidebar around content",
+    "the stage stays built and only the scenery in the middle is swapped, for a web program"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "UI shell header, Carbon Design System",
+      "url": "https://carbondesignsystem.com/components/UI-shell-header/usage/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The app shell model, Chrome for Developers",
+      "url": "https://developer.chrome.com/docs/workbox/app-shell-model",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

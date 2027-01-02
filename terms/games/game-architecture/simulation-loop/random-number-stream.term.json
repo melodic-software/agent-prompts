@@ -1,0 +1,31 @@
+{
+  "term": "Random number stream",
+  "aka": ["RNG stream", "random stream"],
+  "meaning": "The map, the treasure and the fights each draw chance from their own separate supply, so one extra dice roll in a fight does not change the map.",
+  "definition": "Independent, seeded sequence of random numbers reserved for one purpose, unaffected by draws from other streams.",
+  "phrases": [
+    "one extra attack roll changes all the treasure later in the run",
+    "keep map, loot and combat luck apart so they do not affect each other",
+    "adding a new random effect broke all my repeatable levels",
+    "opening one more chest changes which enemies i meet three floors later, how do i prevent that",
+    "slay the spire keeps card rewards and monster moves on different luck counters",
+    "i added a sparkle effect and now the same code builds a different dungeon",
+    "own dice for each game system",
+    "like giving every player their own dice bag so nobody messes up the others' rolls"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Random Streams in Unreal Engine",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/random-streams-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Photon Quantum 3 | Deterministic Randomness with RNGSession",
+      "url": "https://doc.photonengine.com/quantum/v3/video-tutorials/rng-sessions",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

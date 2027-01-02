@@ -1,0 +1,31 @@
+{
+  "term": "Vertical flip",
+  "aka": [],
+  "meaning": "Mirrors a picture from top to bottom, like a reflection in a lake, so the sky ends up below. Left and right stay as they were.",
+  "definition": "Mirroring of an image top to bottom by reversing the order of its pixel rows.",
+  "phrases": [
+    "mirror a picture so that the top is at the bottom",
+    "my texture is loaded upside down in the game",
+    "make a water reflection from a copy of the building",
+    "telescope photo has the sky at the bottom, but left and right are correct",
+    "like in vvvvvv, when the little man suddenly walks on the ceiling",
+    "pressed the two stacked triangles and my house stood on its roof",
+    "mirror upside down keep left right",
+    "put a looking glass on the floor under my castle, i want that picture"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Global Tile IDs, Tiled documentation",
+      "url": "https://doc.mapeditor.org/en/stable/reference/global-tile-ids/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Modern effects | Premiere",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-video-effects/types-of-effects/effects.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

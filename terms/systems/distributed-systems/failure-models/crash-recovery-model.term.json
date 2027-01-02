@@ -1,0 +1,31 @@
+{
+  "term": "Crash-recovery model",
+  "aka": [],
+  "meaning": "Planning for machines that may go down at any moment and come back later, having forgotten everything except what they saved on disk.",
+  "definition": "Failure model in which crashed processes may restart, losing volatile state but keeping stable storage.",
+  "phrases": [
+    "server restarts and rejoins but forgot what it had promised",
+    "design for machines that fail and later come back",
+    "what must be written to disk so a rebooted server stays correct",
+    "my node voted, rebooted and voted again differently, how should i have planned for that",
+    "raft writes its vote to disk before answering because machines may return",
+    "the computer fell over, got up again and only remembered what was written down",
+    "nodes fail restart keep disk",
+    "a patient wakes up without memory and has only his diary, as an assumption about servers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Paxos (computer science)",
+      "url": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

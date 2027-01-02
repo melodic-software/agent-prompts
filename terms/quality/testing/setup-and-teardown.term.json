@@ -1,0 +1,49 @@
+{
+  "term": "Setup and teardown",
+  "aka": ["before and after hooks"],
+  "meaning": "Code that gets things ready before each test and tidies up afterward so tests do not affect each other.",
+  "definition": "Routines run before and after tests to prepare required state and then clean it up.",
+  "phrases": [
+    "run something before every test automatically",
+    "clean the database after each test",
+    "tests leave junk behind and the next one fails",
+    "where to put repeated preparation code in tests",
+    "beforeEach and afterEach, what is that called",
+    "close the server once all tests finish",
+    "my test only passes when run alone",
+    "reset everything between test cases"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Automated Testing — Ren'Py Documentation",
+      "url": "https://www.renpy.org/doc/html/testcases.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unit testing best practices - Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-best-practices",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Command-line API, Node.js",
+      "url": "https://nodejs.org/api/cli.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "unittest — Unit testing framework — Python 3.15.3 documentation",
+      "url": "https://docs.python.org/3/library/unittest.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Test fixture",
+      "url": "https://en.wikipedia.org/wiki/Test_fixture",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

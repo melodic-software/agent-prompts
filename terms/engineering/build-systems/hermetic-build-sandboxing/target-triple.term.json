@@ -1,0 +1,31 @@
+{
+  "term": "Target triple",
+  "aka": ["target triplet"],
+  "meaning": "A short text with dashes, such as \"x86_64-unknown-linux-gnu\", that tells the build tool which processor and system the finished program is for.",
+  "definition": "Target platform identifier naming architecture, vendor, operating system and often ABI.",
+  "phrases": [
+    "what does aarch64-apple-darwin mean in a download list",
+    "build my program on a PC for a Raspberry Pi",
+    "which name do I give the compiler for another operating system",
+    "my rust program won't start on alpine linux, i think i picked gnu instead of musl",
+    "that odd wasm32-unknown-unknown you have to type with rustup",
+    "clang prints x86_64-pc-linux-gnu when i ask its version, what is that line",
+    "cpu vendor os string with dashes",
+    "shipping label on a program that says chip, maker and system"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Cross-compilation using Clang",
+      "url": "https://clang.llvm.org/docs/CrossCompilation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Conditional compilation - The Rust Reference",
+      "url": "https://doc.rust-lang.org/reference/conditional-compilation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

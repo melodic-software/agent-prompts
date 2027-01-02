@@ -1,0 +1,31 @@
+{
+  "term": "Dynamic testing",
+  "aka": ["dynamic test"],
+  "meaning": "Judge software by actually running it, feeding it input and watching what it does, because reading the code or looking at a picture of it proves too little.",
+  "definition": "Testing that executes the software and evaluates its runtime behavior.",
+  "phrases": [
+    "screenshot looks perfect but does the program really work when started",
+    "check the software while it is running, not by reading the code",
+    "review found nothing wrong, yet the app crashed as soon as we opened it",
+    "the code reads fine on paper, i want to see it behave for real",
+    "like taking a car for a spin instead of studying the brochure, for apps",
+    "i start the program, type stuff in and look at what comes out",
+    "execute program observe real behavior",
+    "is there a word for watching software while its engine is on"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "SWE-066 - Perform Testing - SW Engineering Handbook Ver D - Global Site",
+      "url": "https://swehb.nasa.gov/spaces/SWEHBVD/pages/102695449/SWE-066+-+Perform+Testing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dynamic testing",
+      "url": "https://en.wikipedia.org/wiki/Dynamic_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

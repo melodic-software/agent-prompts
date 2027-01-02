@@ -1,0 +1,37 @@
+{
+  "term": "Coupling",
+  "aka": [],
+  "meaning": "How much separate parts of a program depend on each other, so that touching one forces changes in the others.",
+  "definition": "Degree of interdependence between software modules.",
+  "phrases": [
+    "every time I fix one thing, something else breaks",
+    "I want to change one part without touching all the others",
+    "changing the payment page broke the newsletter in our shop",
+    "cannot take the chat out of our app without half of it falling over",
+    "like jenga, pull one block and the tower wobbles, but with pieces of code",
+    "i pull at one class and five others come with it",
+    "parts too dependent on each other",
+    "train cars hooked so tight you cannot swap one, what is that in programming"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Coupling (computer programming)",
+      "url": "https://en.wikipedia.org/wiki/Coupling_(computer_programming)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Service Locator, Game Programming Patterns",
+      "url": "https://gameprogrammingpatterns.com/service-locator.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Connascence",
+      "url": "https://connascence.io/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

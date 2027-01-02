@@ -1,0 +1,31 @@
+{
+  "term": "Decompose conditional",
+  "aka": [],
+  "meaning": "You take a complicated if with its long test and branches, and move each part into its own function whose name says what it means.",
+  "definition": "Refactoring that extracts a conditional's test and branches into separate, intention-revealing functions.",
+  "phrases": [
+    "my if statement has five ands and ors and nobody understands it",
+    "give each part of a complicated if its own clear name",
+    "ticket price depends on a confusing test of dates and seasons",
+    "i want if isSummer instead of comparing four dates inside the brackets",
+    "fowler's example with summer charge and winter charge",
+    "this if takes up three lines before the curly bracket even starts",
+    "extract if then else into functions",
+    "break one monster question into little ones with names"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Decompose Conditional",
+      "url": "https://refactoring.com/catalog/decomposeConditional.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Long Method (Refactoring.Guru)",
+      "url": "https://refactoring.guru/smells/long-method",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

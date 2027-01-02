@@ -1,0 +1,37 @@
+{
+  "term": "Reynolds number",
+  "aka": [],
+  "meaning": "One number made from size, speed and thickness of the liquid or air that tells whether a flow stays smooth or turns wild and swirly.",
+  "definition": "Dimensionless ratio of inertial to viscous forces, indicating laminar or turbulent flow.",
+  "phrases": [
+    "how to predict if water in a pipe flows smoothly or churns",
+    "why can a tiny insect not fly like a scaled-down airplane",
+    "number for matching a small wind tunnel model to the real aircraft",
+    "my toy boat moves nothing like a real ship, how do i compare sizes",
+    "video where dye in a glass pipe stays one straight line, then goes wild",
+    "tap open a little, water like clear glass, open more and it gets rough",
+    "smooth versus messy flow number",
+    "why is water like syrup for a tiny germ but not for me"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Boundary Layer | Glenn Research Center | NASA",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reynolds number",
+      "url": "https://en.wikipedia.org/wiki/Reynolds_number",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Reynolds Number (Re)? (Complete Guide) | SimScale",
+      "url": "https://www.simscale.com/docs/simwiki/numerics-background/what-is-the-reynolds-number/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

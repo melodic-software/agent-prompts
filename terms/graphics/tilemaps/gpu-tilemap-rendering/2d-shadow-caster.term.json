@@ -1,0 +1,25 @@
+{
+  "term": "2D shadow caster",
+  "aka": ["light occluder"],
+  "meaning": "The invisible outline attached to a wall or crate in a flat game that tells the lamps where their light is blocked, so a dark area appears behind it.",
+  "definition": "Light-blocking outline in a 2D scene, often simpler than the sprite it belongs to.",
+  "phrases": [
+    "lamp shines straight through the walls in my flat game",
+    "make a crate block the light of a torch in a top-down scene",
+    "which outline decides the shape of the dark area behind a pillar",
+    "torch should not reach the room behind the door, what do i add to the door",
+    "in godot i draw a polygon on the wall so the lamp stops there",
+    "i put a shape around the pillar and now there is a dark strip behind it",
+    "shape that blocks lamp light",
+    "shadow puppets need a hand in front of the lamp, what plays the hand here"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "2D lights and shadows - Godot Engine documentation",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/2d/2d_lights_and_shadows.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

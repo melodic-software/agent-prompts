@@ -1,0 +1,31 @@
+{
+  "term": "Simulation mesh",
+  "aka": ["sim mesh"],
+  "meaning": "A simple, hidden version of a garment or squishy body that the computer moves by physics, while the detailed version you see follows it.",
+  "definition": "Coarse mesh on which physics is solved, driving the detailed render mesh.",
+  "phrases": [
+    "detailed dress is too slow to move by physics, use a simpler hidden copy",
+    "fancy jacket should follow a low-detail version in my game engine",
+    "hidden rough model drives the visible cloth on a character",
+    "frame rate dies when her wedding gown with all the lace starts to move",
+    "unreal has a rough cape that moves and a pretty one stuck on top",
+    "debug view shows a chunky blocky shirt under the real one",
+    "low poly stand-in for moving clothes",
+    "like the plain wire frame that moves a fancy puppet costume"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Soft Bodies - PhysX documentation",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.1.0/docs/SoftBodies.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "File dfc0dc14 d586 4c25 add6 a2a0fb36fb13",
+      "url": "https://repository.tudelft.nl/file/File_dfc0dc14-d586-4c25-add6-a2a0fb36fb13",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

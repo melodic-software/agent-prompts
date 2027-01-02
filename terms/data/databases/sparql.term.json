@@ -1,0 +1,37 @@
+{
+  "term": "SPARQL",
+  "aka": [],
+  "meaning": "The language for asking questions of linked facts, such as listing all painters born in Paris from Wikidata.",
+  "definition": "W3C query language for data stored as RDF triples.",
+  "phrases": [
+    "ask Wikidata for all painters born in Paris",
+    "SQL equivalent for linked facts on the web",
+    "search a collection of subject predicate object facts",
+    "i need every film by one director from dbpedia's linked facts",
+    "the query box on query.wikidata.org with the run button",
+    "i write select ?person where with three part patterns and question marks",
+    "w3c query language for triples",
+    "historian wants to ask the linked data web who was born where"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "AWS Glossary - AWS Glossary",
+      "url": "https://docs.aws.amazon.com/glossary/latest/reference/glos-chap.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Simple Knowledge Organization System (SKOS) (IEKO)",
+      "url": "https://www.isko.org/cyclo/skos.htm",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

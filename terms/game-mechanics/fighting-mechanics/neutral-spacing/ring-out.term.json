@@ -1,0 +1,57 @@
+{
+  "term": "Ring-out",
+  "aka": ["RO"],
+  "meaning": "A fighter loses the round at once because they were pushed or thrown off the edge of the arena, no matter how much health they had left.",
+  "definition": "Round or point decided by a fighter leaving the arena, regardless of health.",
+  "phrases": [
+    "I had full health but lost because I fell off the platform",
+    "want players to win by knocking each other out of the arena",
+    "losing by falling off the edge in Soulcalibur",
+    "i want short matches where one shove off the platform ends everything",
+    "virtua fighter round was over because i stepped off the square mat",
+    "i fell in the water around the arena and that was it",
+    "pushed over the edge, instant loss",
+    "sumo rule in a video game, leave the circle and you lose"
+  ],
+  "examples": [
+    {
+      "work": "Soulcalibur",
+      "kind": "game",
+      "year": 1998,
+      "how": "Throws and heavy blows can send a rival out of the arena."
+    },
+    {
+      "work": "Virtua Fighter",
+      "kind": "game",
+      "year": 1993,
+      "how": "Leaving the square platform loses the round."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fighting game",
+      "url": "https://en.wikipedia.org/wiki/Fighting_game",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "glossary.infil.net",
+      "url": "https://glossary.infil.net/json/glossary.json",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fighters Destiny/Mechanics",
+      "url": "https://wiki.gbl.gg/w/Fighters_Destiny/Mechanics",
+      "kind": "community",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "GLOSSARY > GENERAL TERMS > RING OUT",
+      "url": "https://iplaywinner.squarespace.com/glossary/general-terms/ring-out.html",
+      "kind": "community",
+      "checked": "2027-01-02"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

@@ -1,0 +1,49 @@
+{
+  "term": "Analog-to-digital converter",
+  "aka": ["ADC", "A/D converter"],
+  "meaning": "The electronic part that turns the changing voltage from a microphone into numbers that a computer can use.",
+  "definition": "Converter that samples an analog signal and quantizes it into digital values.",
+  "phrases": [
+    "part that turns microphone voltage into numbers",
+    "what in my recording box lets the computer understand the mic",
+    "how does electricity from a guitar become computer data",
+    "my synth has only a line out and my computer needs numbers",
+    "like the audio interface that lets garageband hear your guitar",
+    "i plug in a mic and the wiggly voltage becomes sample values",
+    "voltage to numbers sampling chip",
+    "electrician: the chip that reads a smooth voltage and gives ones and zeros"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "iZotope RX: Mouth De-click",
+      "url": "https://www.izotope.com/en/products/rx/features/mouth-de-click.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "De-hum - iZotope RX 9 documentation",
+      "url": "https://s3.amazonaws.com/izotopedownloads/docs/rx9/en/de-hum/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mic Dictionary – need an audio definition? Find it here",
+      "url": "https://www.dpamicrophones.com/dictionary/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "8 Digital Audio",
+      "url": "https://www.tonmeister.ca/main/textbook/intro_to_sound_recordingch9.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "2025 Fall G8 SD2 Design Doc",
+      "url": "https://creol.ucf.edu/wp-content/uploads/sites/2/2025/12/2025_Fall_G8_SD2_Design_Doc.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

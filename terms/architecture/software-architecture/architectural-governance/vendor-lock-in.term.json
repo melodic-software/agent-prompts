@@ -1,0 +1,38 @@
+{
+  "term": "Vendor lock-in",
+  "aka": [],
+  "meaning": "You would like to leave a supplier, but your files, tools and habits fit only its products. Switching costs so much that you stay and accept its prices.",
+  "definition": "Dependence on a supplier's product that makes switching prohibitively costly or impractical.",
+  "phrases": [
+    "the service doubled its price and we cannot get our data out",
+    "how to avoid depending on one cloud company forever",
+    "bought songs that play only on one company's devices",
+    "another provider is cheaper but moving ten years of files out would cost even more",
+    "my whole family is on imessage and icloud so nobody dares to buy an android",
+    "i want to cancel but the export button gives me a file nothing else opens",
+    "stuck with supplier, switching too expensive",
+    "printer that only takes its own brand of ink, but for all our office software"
+  ],
+  "examples": [
+    {
+      "work": "iTunes Store",
+      "kind": "software",
+      "year": null,
+      "how": "Its early songs had copy protection tied to Apple's software and players."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vendor lock-in",
+      "url": "https://en.wikipedia.org/wiki/Vendor_lock-in",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CPaaS: Communications Platform as a Service explained",
+      "url": "https://bloggeek.me/webrtcglossary/cpaas/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

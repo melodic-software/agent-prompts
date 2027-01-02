@@ -1,0 +1,44 @@
+{
+  "term": "Natural light",
+  "aka": ["natural lighting"],
+  "meaning": "The light that comes from the sun and the sky, through a window or outdoors, without any lamps.",
+  "definition": "Light from the sun, sky or moon, varying with time of day and weather.",
+  "phrases": [
+    "portrait by the window with no lamps at all",
+    "make the scene look lit only by the sun",
+    "The Revenant looks as if nobody used film lamps",
+    "no power at our cabin, can i film there without bringing anything electric",
+    "nomadland, looks like they just waited for the sky to be right",
+    "i open the curtains, switch everything off and her face looks best",
+    "sun only, no lamps",
+    "estate agent, the flat should look bright on its own with the switches off"
+  ],
+  "examples": [
+    {
+      "work": "The Revenant",
+      "kind": "film",
+      "year": 2015,
+      "how": "Wilderness scenes rely almost entirely on sun, sky and fire."
+    },
+    {
+      "work": "Days of Heaven",
+      "kind": "film",
+      "year": 1978,
+      "how": "Much of it was filmed shortly after sunset."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Physical Light Units - Unity HDRP",
+      "url": "https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@14.0/manual/Physical-Light-Units.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fill flash",
+      "url": "https://en.wikipedia.org/wiki/Fill_flash",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

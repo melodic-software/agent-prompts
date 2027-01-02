@@ -1,0 +1,38 @@
+{
+  "term": "Chunking",
+  "aka": [],
+  "meaning": "Splitting a long string of digits or a long list into a few small meaningful groups makes it much easier to remember and take in.",
+  "definition": "Memory strategy that groups items into meaningful units, easing working memory limits.",
+  "phrases": [
+    "why is a phone number easier to remember with spaces in it",
+    "how do I break a long form or text into pieces people can digest",
+    "chess masters remember whole boards as a few familiar patterns",
+    "nobody can type our 16 digit code without losing their place",
+    "my visa card shows four blocks of four, why is that easier than one long row",
+    "i say my number as three little bits instead of ten single digits",
+    "long number split into groups",
+    "dance teacher here, i teach eight counts at a time instead of the whole routine"
+  ],
+  "examples": [
+    {
+      "work": "The Magical Number Seven, Plus or Minus Two",
+      "kind": "paper",
+      "year": 1956,
+      "how": "George Miller explains memory limits in terms of grouped units."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Chunking (psychology)",
+      "url": "https://en.wikipedia.org/wiki/Chunking_(psychology)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Nielsen Norman Group: How Chunking Helps Content Processing",
+      "url": "https://www.nngroup.com/articles/chunking/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

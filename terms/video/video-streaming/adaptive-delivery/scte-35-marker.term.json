@@ -1,0 +1,25 @@
+{
+  "term": "SCTE-35 marker",
+  "aka": ["Splice marker", "SCTE-35 cue", "SCTE-35"],
+  "meaning": "A hidden signal inside a TV or live video feed that says exactly where commercials may begin and end, so that other equipment can swap in local or personal ones.",
+  "definition": "Standardized in-stream cue signaling splice points, such as ad break starts and ends.",
+  "phrases": [
+    "Mark in our live feed exactly where commercials may start",
+    "Swap national commercials for local ones at the right moment",
+    "Live sports stream changes to different commercials for each viewer",
+    "our regional station needs to know when to drop its own spots into the network feed",
+    "the beeps on old cable channels before local ads, what replaced them in digital",
+    "a secret note in the broadcast says ad break in ten seconds, sixty long",
+    "ad break cue in live feed",
+    "the invisible stage hand who signals now the advert, now back to the show"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What is AWS Elemental MediaTailor?",
+      "url": "https://docs.aws.amazon.com/mediatailor/latest/ug/what-is.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

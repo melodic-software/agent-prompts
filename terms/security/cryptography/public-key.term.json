@@ -1,0 +1,49 @@
+{
+  "term": "Public key",
+  "aka": [],
+  "meaning": "The key you can hand to anyone so they can check your signature or send you secrets.",
+  "definition": "Shareable key of a key pair, used to encrypt or to verify digital signatures.",
+  "phrases": [
+    "which key do I paste into GitHub settings",
+    "the half that is safe to share",
+    "key others use to send me locked messages",
+    "the .pub file",
+    "how can people verify my signature",
+    "published code next to a crypto address",
+    "give a server access without giving away my secret",
+    "key printed on a website for encrypted email"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Architecture strategies for encryption - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/security/encryption",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RFC 8446: TLS Protocol Version 1.3",
+      "url": "https://www.rfc-editor.org/rfc/rfc8446.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Public-key cryptography",
+      "url": "https://en.wikipedia.org/wiki/Public-key_cryptography",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Algorithm confusion attacks",
+      "url": "https://portswigger.net/web-security/jwt/algorithm-confusion",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "nodedb 0.2.1 - Docs.rs",
+      "url": "https://docs.rs/crate/nodedb/0.2.1/source/src/control/security/jwt.rs",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

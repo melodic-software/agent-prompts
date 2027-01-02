@@ -1,0 +1,31 @@
+{
+  "term": "Pit of success",
+  "aka": ["Falling into the pit of success"],
+  "meaning": "A tool built so that the easiest, most obvious way to use it is also the correct and safe one, and people do it right without trying.",
+  "definition": "Design goal of making correct use the easiest, default path.",
+  "phrases": [
+    "everybody uses our library wrong unless they read the whole manual",
+    "design it so beginners do the right thing without thinking",
+    "framework that escapes web page text safely unless I say otherwise",
+    "new colleagues keep making the same security mistake, the library should make that hard",
+    "jeff atwood's coding horror post about falling into doing things right",
+    "i did not read anything, just took the first suggestion, and it was correct",
+    "easy way is the right way",
+    "like a funnel, wherever i drop the ball it lands in the right hole, but for programmers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Pit of Success, Brad Abrams",
+      "url": "https://learn.microsoft.com/en-us/archive/blogs/brada/the-pit-of-success",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Falling Into The Pit of Success, Coding Horror",
+      "url": "https://blog.codinghorror.com/falling-into-the-pit-of-success/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

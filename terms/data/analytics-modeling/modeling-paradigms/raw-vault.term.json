@@ -1,0 +1,31 @@
+{
+  "term": "Raw vault",
+  "aka": ["Raw Data Vault"],
+  "meaning": "A first storage area keeps everything from all source systems as delivered, sorted into identifiers, relationships and history, before company rules apply.",
+  "definition": "Data Vault layer of source data in hubs, links and satellites, without business rules.",
+  "phrases": [
+    "keep source data unchanged but already linked by customer number",
+    "prove later what each source system delivered on a given day",
+    "company rules changed, and we must recalculate from the untouched originals",
+    "somebody cleaned the numbers on the way in, now nobody can show what really arrived",
+    "lightroom never touches my original photos, is there such a first layer for company data linked by keys",
+    "i see delivered records sorted into keys, links and dated details, nothing corrected yet",
+    "untouched source data keys links history",
+    "police evidence room for data, all bagged as found and tagged with case numbers, nobody interprets yet"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Bridge tables – AutomateDV documentation",
+      "url": "https://automate-dv.readthedocs.io/en/latest/tutorial/tut_bridges/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data vault modeling",
+      "url": "https://en.wikipedia.org/wiki/Data_vault_modeling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

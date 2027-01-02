@@ -1,0 +1,44 @@
+{
+  "term": "Accessibility",
+  "aka": ["a11y"],
+  "meaning": "Making a product so that people who cannot see, hear, move or concentrate well can use it as fully as everyone else.",
+  "definition": "Extent to which people with the widest range of disabilities can use a product, service or environment.",
+  "phrases": [
+    "my blind friend cannot use our app at all",
+    "I want disabled people to be able to use my website",
+    "game with options for players who cannot see or hear well",
+    "customers with bad eyes or stiff fingers keep giving up on our product",
+    "blind people can play the last of us part ii, what is that field called",
+    "grandma cannot read, tap or hear anything in this app",
+    "design for blind deaf disabled users",
+    "i build ramps and wide doors, what is the same thing for software"
+  ],
+  "examples": [
+    {
+      "work": "The Last of Us Part II",
+      "kind": "game",
+      "year": 2020,
+      "how": "Offers extensive options for players with vision, hearing or motor disabilities."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Involving Users in Web Projects for Better, Easier Accessibility",
+      "url": "https://www.w3.org/WAI/planning/involving-users/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "VPAT",
+      "url": "https://www.itic.org/policy/accessibility/vpat",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Accessibility",
+      "url": "https://en.wikipedia.org/wiki/Accessibility",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

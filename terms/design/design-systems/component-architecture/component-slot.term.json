@@ -1,0 +1,31 @@
+{
+  "term": "Component slot",
+  "aka": ["slot"],
+  "meaning": "A marked empty spot inside a ready-made card or dialog where I can put whatever content I like, while the frame around it stays the same.",
+  "definition": "Named placeholder in a UI component that its consumer fills with their own content.",
+  "phrases": [
+    "leave an opening in our shared card so teams can insert their own content",
+    "our dialog needs a new setting for every icon, badge or link someone wants",
+    "how Vue lets me pass my own markup into the middle of a part",
+    "i need a picture inside the shared dialog, but it only accepts text",
+    "in web components, the html tag that marks a gap for my own content",
+    "the card's border and title are fixed, and the middle is a dashed blank area",
+    "placeholder for custom content inside card",
+    "like the picture frame from the shop, i put in my own photo, but for a popup"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Slots – Vue.js",
+      "url": "https://vuejs.org/guide/components/slots.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "slot element – MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/slot",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

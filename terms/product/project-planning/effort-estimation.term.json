@@ -1,0 +1,31 @@
+{
+  "term": "Effort estimation",
+  "aka": ["estimation"],
+  "meaning": "Guessing ahead of time how long or how much work something will take, based on what is known.",
+  "definition": "Forecasting of the work effort needed to complete a task or project.",
+  "phrases": [
+    "How long will this feature take to build?",
+    "Put numbers on tasks before we commit to dates",
+    "Boss wants to know the work involved before approving",
+    "Our guesses about schedules are always too short",
+    "Size up the to-do list for next month",
+    "Figure out the hours needed for all the animations",
+    "How do teams guess workload with cards or points?",
+    "Give me a rough time forecast for this project"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Agile Ceremonies - Engineering Fundamentals Playbook",
+      "url": "https://microsoft.github.io/code-with-engineering-playbook/agile-development/ceremonies/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Software development effort estimation",
+      "url": "https://en.wikipedia.org/wiki/Software_development_effort_estimation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

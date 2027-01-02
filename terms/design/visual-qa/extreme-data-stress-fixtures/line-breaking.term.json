@@ -1,0 +1,41 @@
+{
+  "term": "Line breaking",
+  "aka": ["line wrapping"],
+  "meaning": "How running text is split into rows when it reaches the edge of its space, and which places count as allowed spots to go on below.",
+  "definition": "Division of text into lines that fit the measure, governed by rules for permitted breaks.",
+  "phrases": [
+    "text runs past the edge instead of continuing on the next row",
+    "decide where a sentence may continue on the next row",
+    "Japanese text has no spaces, so where does a row end",
+    "my program prints a long paragraph as one endless string off the screen",
+    "typewriter bell told me when to start a new row, how does the computer know",
+    "when i make the window smaller, words drop down to the row below",
+    "rules where text rows end",
+    "why does my sentence jump down before the paper is full, asks my son",
+    "text wrapping",
+    "line wrapping",
+    "word wrap"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft Word",
+      "kind": "software",
+      "year": null,
+      "how": "Words move to the next line by themselves as you type."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unicode Line Breaking Algorithm (UAX #14)",
+      "url": "https://www.unicode.org/reports/tr14/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Line wrap and word wrap",
+      "url": "https://en.wikipedia.org/wiki/Line_wrap_and_word_wrap",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Victory screen",
+  "aka": ["win screen"],
+  "meaning": "The screen that celebrates when you win a level or match.",
+  "definition": "Screen shown when the player wins, celebrating the result and offering what comes next.",
+  "phrases": [
+    "the screen that appears when you beat the level",
+    "show a big you won message with confetti",
+    "what to display after the boss is defeated",
+    "stars and rewards pop up when the stage is complete",
+    "happy end of match page with next level button",
+    "my game just stops when you win, need a celebration",
+    "banner that says you are the champion",
+    "opposite of the game over page"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Photon Fusion 2 | Project Architecture - Host Mode",
+      "url": "https://doc.photonengine.com/fusion/v2/game-samples/tanknarok/project-architecture-host",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "TMNT Enemy Encounters and Obstacles in Unreal Editor for Fortnite | Fortnite Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/uefn/tmnt-enemy-encounters-and-obstacles-in-unreal-editor-for-fortnite",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

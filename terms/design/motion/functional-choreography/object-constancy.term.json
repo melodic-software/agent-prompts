@@ -1,0 +1,37 @@
+{
+  "term": "Object constancy",
+  "aka": [],
+  "meaning": "When the chart re-sorts or updates, each bar glides to its new place and stays recognizably the same bar, so I never lose track of it.",
+  "definition": "Animation principle that a graphical mark keeps representing the same data item across view changes.",
+  "phrases": [
+    "bars slide to their new rank so I can follow my country",
+    "after sorting, everything jumps and I cannot find my item again",
+    "bubbles that move through the years but stay the same country",
+    "when i switch the year the circles are swapped and nobody knows which is which",
+    "YouTube bar races where i can follow Coca-Cola while others overtake it",
+    "i press sort and the columns swap places slowly so i can watch mine",
+    "same bar, moving, still recognizable",
+    "the cup trick with the ball: move slowly so i don't lose my cup, for charts"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Encoding - Vega-Lite documentation",
+      "url": "https://vega.github.io/vega-lite/docs/encoding.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Animated Transitions in Statistical Data Graphics (Heer and Robertson, 2007)",
+      "url": "https://vis.stanford.edu/files/2007-AnimatedTransitions-InfoVis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Object Constancy, Mike Bostock",
+      "url": "https://bost.ocks.org/mike/constancy/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

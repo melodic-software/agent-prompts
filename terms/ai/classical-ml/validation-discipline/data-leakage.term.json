@@ -1,0 +1,31 @@
+{
+  "term": "Data leakage",
+  "aka": ["leakage"],
+  "meaning": "A prediction program scores brilliantly in testing and fails in real use, because its learning material secretly contained information it would never have at that moment.",
+  "definition": "Use during training of information unavailable at prediction time, inflating measured performance.",
+  "phrases": [
+    "test results look too good to be true, then it fails in real use",
+    "make sure no hints about the answers slip into the training examples",
+    "my competition entry scored great locally but collapsed on the hidden answers",
+    "98 percent right in the lab, useless on monday, where did the answers sneak in",
+    "kaggle contest where the order of the rows gave the answers away",
+    "i averaged the whole table before splitting it and my friend calls that cheating",
+    "answers hidden in training columns",
+    "like a pupil who found the answer key, top marks in class, hopeless at work"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Common pitfalls and recommended practices",
+      "url": "https://scikit-learn.org/stable/common_pitfalls.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Leakage (machine learning)",
+      "url": "https://en.wikipedia.org/wiki/Leakage_(machine_learning)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "On-call rotation",
+  "aka": ["on-call schedule", "on-call rota"],
+  "meaning": "A calendar that shares out emergency duty: each week or day, a different team member must be reachable when something breaks.",
+  "definition": "Recurring schedule rotating responsibility for urgent response among team members.",
+  "phrases": [
+    "take turns being reachable when the website breaks at night",
+    "fairly share weekend emergency duty among the team",
+    "how do hospitals decide which doctor gets called tonight",
+    "it's always me who gets the weekend calls, how do we split that up",
+    "list in the pharmacy window showing who is open tonight, but for engineers",
+    "calendar says tom this week, me next week, lea after that",
+    "weekly turns, emergency phone, calendar",
+    "in our volunteer fire brigade we swap the beeper every sunday, what's that plan called"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "On-Call, The Site Reliability Workbook",
+      "url": "https://sre.google/workbook/on-call/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A better approach to on-call scheduling | Atlassian",
+      "url": "https://www.atlassian.com/incident-management/on-call/on-call-schedules",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Edit Schedules | PagerDuty Docs",
+      "url": "https://docs.pagerduty.com/incident-management/schedules/edit-schedules",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

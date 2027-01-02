@@ -1,0 +1,37 @@
+{
+  "term": "Image-to-3D generation",
+  "aka": ["Image-to-3D"],
+  "meaning": "Turning one flat photo or drawing of an object into a model that I can rotate and view from every side, with the hidden back invented by AI.",
+  "definition": "Generation of a 3D asset from one or a few images, inferring unseen sides.",
+  "phrases": [
+    "make a model I can turn around from a single photo",
+    "turn my character drawing into something I can 3D print",
+    "AI made the back of my object look wrong, it only saw the front",
+    "i only have a product photo, but the web shop wants something customers can spin",
+    "that meshy site, upload a picture and get a figure for the printer",
+    "i load a snapshot of my mug and can turn it with the mouse",
+    "snapshot to rotatable 3d thing",
+    "can the computer pull my dinosaur out of the paper so i see his tail from behind"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What is Image-to-3D?",
+      "url": "https://huggingface.co/tasks/image-to-3d",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ImaginateAR: AI-Assisted In-Situ Authoring in Augmented Reality",
+      "url": "https://arxiv.org/pdf/2504.21360",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AI Filmmaking | How AI Is Used From Script to Final Cut | FilmDaft",
+      "url": "https://filmdaft.com/ai-filmmaking/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

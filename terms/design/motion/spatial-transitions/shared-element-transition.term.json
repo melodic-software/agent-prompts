@@ -1,0 +1,31 @@
+{
+  "term": "Shared element transition",
+  "aka": ["Hero animation", "Hero transition"],
+  "meaning": "I tap a small picture in a list, and the same picture flies and grows to its place on the next screen instead of being replaced.",
+  "definition": "Transition in which an element common to both views moves and resizes between them.",
+  "phrases": [
+    "thumbnail flies to its new place on the next screen",
+    "keep the same picture visible while the app changes screens",
+    "photo app where the tapped picture grows to full screen",
+    "people wonder if it is still the same product, the photo should travel along",
+    "app store today tab, the card itself swells into the article",
+    "i tap the little album cover, it sails up and becomes the big one",
+    "same picture travels between screens",
+    "the actor stays on stage while the scenery behind him is swapped"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Shared element transitions in Compose, Android Developers",
+      "url": "https://developer.android.com/develop/ui/compose/animation/shared-elements",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hero animations, Flutter",
+      "url": "https://docs.flutter.dev/ui/animations/hero-animations",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

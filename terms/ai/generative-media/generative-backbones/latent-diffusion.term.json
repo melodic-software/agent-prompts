@@ -1,0 +1,38 @@
+{
+  "term": "Latent diffusion",
+  "aka": ["Latent diffusion model", "LDM"],
+  "meaning": "The trick that lets AI picture makers run on home computers: they clear up noise in a small compressed version and only then unfold it to full size.",
+  "definition": "Diffusion performed in an autoencoder's latent space, then decoded to pixels.",
+  "phrases": [
+    "how can an AI picture generator run on my own graphics card",
+    "generate big pictures without computing every single pixel at each step",
+    "what kind of model is Stable Diffusion",
+    "i have just 8 gb of graphics memory, which way of generating is thrifty enough",
+    "the munich university method that became stable diffusion",
+    "it seems to work on a tiny blurry thing and blows it up at the very end",
+    "remove static while small, then unpack",
+    "plan the route on the folded map and open it only when you're done"
+  ],
+  "examples": [
+    {
+      "work": "Stable Diffusion",
+      "kind": "software",
+      "year": null,
+      "how": "Well-known open image generator built on this method."
+    }
+  ],
+  "sources": [
+    {
+      "title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+      "url": "https://arxiv.org/abs/2112.10752",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Latent diffusion model",
+      "url": "https://en.wikipedia.org/wiki/Latent_diffusion_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

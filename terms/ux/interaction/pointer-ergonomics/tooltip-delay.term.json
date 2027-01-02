@@ -1,0 +1,31 @@
+{
+  "term": "Tooltip delay",
+  "aka": ["Tooltip show delay"],
+  "meaning": "The little explanation box for a button shows up only after the mouse has rested on it for a moment, not the instant you pass over it.",
+  "definition": "Hover time before a tooltip appears.",
+  "phrases": [
+    "little hint boxes pop up everywhere when I just cross the toolbar",
+    "make a button's hint wait until the mouse rests on it",
+    "why does the hint for an icon take a second to appear",
+    "yellow notes keep covering my work whenever the mouse travels over the icons",
+    "old windows, rest on an icon and after a bit a yellow note says its name",
+    "i held the arrow still and then a small text came",
+    "hover help text waiting time",
+    "shop assistant who comes only when i stop at a shelf, not when i walk past"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Tooltip – V3",
+      "url": "https://react-spectrum.adobe.com/v3/Tooltip.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Accessible Rich Internet Applications (WAI-ARIA) 1.2",
+      "url": "https://www.w3.org/TR/wai-aria-1.2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

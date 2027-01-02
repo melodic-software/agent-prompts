@@ -1,0 +1,44 @@
+{
+  "term": "Generational garbage collection",
+  "aka": ["generational GC", "generational collection"],
+  "meaning": "Automatic memory cleanup that checks newly created objects often and long-lived ones rarely, because most objects are soon no longer needed.",
+  "definition": "Garbage collection that collects the young generation often and the old generation rarely.",
+  "phrases": [
+    "clean up short-lived objects often without scanning all of memory",
+    "why are there many quick cleanups and only a few long ones",
+    "Java logs show minor and major collections",
+    "want a collector that does not look through all my old stuff every single time",
+    "c# memory report lists gen 0, gen 1 and gen 2, what system is that",
+    "i clean only the newest things and the older ones are not even looked at",
+    "young and old objects cleaned separately",
+    "check the fridge for leftovers daily but the cellar only once a year, as memory cleanup"
+  ],
+  "examples": [
+    {
+      "work": ".NET",
+      "kind": "software",
+      "year": null,
+      "how": "Sorts objects into generations 0, 1 and 2."
+    },
+    {
+      "work": "V8",
+      "kind": "software",
+      "year": null,
+      "how": "Collects young objects separately with its Scavenger."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Memory Management Reference: Glossary G",
+      "url": "https://www.memorymanagement.org/glossary/g.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Generational garbage collection",
+      "url": "https://en.wikipedia.org/wiki/Generational_garbage_collection",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Answer set programming",
+  "aka": ["ASP"],
+  "meaning": "I only want to list the facts and rules a game level must obey, and let a logic program hand me every layout that fits.",
+  "definition": "Declarative logic programming in which a solver computes answer sets, each a solution satisfying all rules.",
+  "phrases": [
+    "write rules for a puzzle level and have a solver find all valid ones",
+    "my generator makes impossible puzzles, I want to forbid them with logic rules",
+    "logic language used in research to generate mazes and puzzles",
+    "i keep coding special cases, i would rather just state what a legal dungeon looks like",
+    "refraction, the game that teaches fractions, got its puzzles from a logic solver",
+    "i type facts that end with a dot and the program prints all possible boards",
+    "logic facts solver lists every layout",
+    "something like prolog, but it spits out every possible world at once"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Answer set programming",
+      "url": "https://en.wikipedia.org/wiki/Answer_set_programming",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Procedural Content Generation in Games, Chapter 1: Introduction",
+      "url": "https://pcgbook.com/wp-content/uploads/chapter01.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Saturday Paper - Goldilocks And The Three Puzzles",
+      "url": "https://www.gamedeveloper.com/business/the-saturday-paper-goldilocks-and-the-three-puzzles",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "term": "Skill check",
+  "aka": ["skill test", "skill roll"],
+  "meaning": "To pick a lock or talk a guard round, you roll a die, add how good your hero is at it, and hope to beat a number.",
+  "definition": "Die roll modified by training in a skill to decide success at a task.",
+  "phrases": [
+    "roll dice to see if my hero can pick the lock",
+    "make success depend on both training and luck",
+    "the two dice before a risky choice in Disco Elysium",
+    "player wants to climb the wall, how do i decide whether that works",
+    "baldur's gate 3 big die on screen before i lie, need fifteen or more",
+    "the door needs 12, i rolled 9 plus 4, click, open",
+    "die plus talent against target number",
+    "like a driving test with a bit of luck in it, for picking locks"
+  ],
+  "examples": [
+    {
+      "work": "Disco Elysium",
+      "kind": "game",
+      "year": 2019,
+      "how": "Two dice plus a skill decide thoughts, talks and actions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Quickstart Rules",
+      "url": "https://www.chaosium.com/content/FreePDFs/CoC/CHA23131%20Call%20of%20Cthulhu%207th%20Edition%20Quick-Start%20Rules.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Character-Driven Narratives in D&D5e and Fate: Core System",
+      "url": "https://todigra.org/index.php/todigra/article/download/2176/2174",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Magic system",
+      "url": "https://en.wikipedia.org/wiki/Magic_system",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Core of Fate Core",
+      "url": "https://evilhat.com/?p=2920",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

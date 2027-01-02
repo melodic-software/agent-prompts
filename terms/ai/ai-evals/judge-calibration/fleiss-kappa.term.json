@@ -1,0 +1,31 @@
+{
+  "term": "Fleiss' kappa",
+  "aka": ["Fleiss' κ"],
+  "meaning": "A number for how well a whole group of judges, three or more, agree when sorting items into categories, with lucky matches taken out.",
+  "definition": "Chance-corrected statistic of categorical agreement among a fixed number of raters per item.",
+  "phrases": [
+    "five people labeled the same messages, how much do they agree",
+    "agreement score for more than two reviewers",
+    "several doctors put each patient in a category, are they consistent",
+    "six people sorted the same comments into groups and i need one figure for how alike",
+    "the four coaches on the voice, do they turn round for the same singers beyond coincidence",
+    "rows are patients, columns are diagnoses, cells count how many doctors chose it",
+    "agreement beyond chance, three plus raters",
+    "eight tasters put every wine in good, okay or bad, is that agreement or coincidence"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "SoK: Robustness in Large Language Models against Jailbreak Attacks",
+      "url": "https://arxiv.org/html/2605.05058v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fleiss' kappa",
+      "url": "https://en.wikipedia.org/wiki/Fleiss'_kappa",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

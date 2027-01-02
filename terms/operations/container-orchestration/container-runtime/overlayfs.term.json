@@ -1,0 +1,44 @@
+{
+  "term": "OverlayFS",
+  "aka": ["overlay filesystem"],
+  "meaning": "Several folders are stacked and appear as one: the lower ones are never changed, and every change lands in a separate top folder.",
+  "definition": "Linux union file system that merges a writable upper directory over read-only lower directories.",
+  "phrases": [
+    "My changes in a container vanish but the original image stays intact",
+    "Show two folders as one without touching the originals",
+    "How can many Docker containers share the same base files?",
+    "try an update on top of a read-only system and throw the changes away afterwards",
+    "ubuntu live stick lets me change files although the image on it is read-only",
+    "i mount with lowerdir and upperdir and see both folders mixed together",
+    "stack folders, changes go on top",
+    "architect: tracing paper over the plan, but with folders, original stays clean"
+  ],
+  "examples": [
+    {
+      "work": "Docker",
+      "kind": "software",
+      "year": null,
+      "how": "Combines the layers of an image into the file tree of a container."
+    },
+    {
+      "work": "OpenWrt",
+      "kind": "software",
+      "year": null,
+      "how": "Router system that lays changeable settings over a read-only base."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Overlay Filesystem - The Linux Kernel documentation",
+      "url": "https://docs.kernel.org/filesystems/overlayfs.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OverlayFS",
+      "url": "https://en.wikipedia.org/wiki/OverlayFS",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

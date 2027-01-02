@@ -1,0 +1,37 @@
+{
+  "term": "Module script",
+  "aka": ["ES module script"],
+  "meaning": "Code added to a page in a form that can pull in other code files by itself, and that waits for the page's text to be read before running.",
+  "definition": "Script loaded with type=\"module\", with its own scope, import support and deferred execution by default.",
+  "phrases": [
+    "script tag with type module, what does it do differently",
+    "let my page's code files load each other without a build tool",
+    "error says cannot use import statement outside this kind of file",
+    "function from one js file is undefined in the other, how do i import it",
+    "vite puts a type attribute on the script line in index.html, why is it there",
+    "my script runs after the html is ready even though i never wrote defer",
+    "import export directly in the browser",
+    "code files that borrow tools from each other, like neighbors sharing a shed"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "JavaScript modules",
+      "url": "https://v8.dev/features/modules",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Web workers",
+      "url": "https://html.spec.whatwg.org/multipage/workers.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "script element - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/script",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Prefab",
+  "aka": ["entity template"],
+  "meaning": "You build a lamp with its light, sound and behavior once, save it as a master, and place many copies; changing the master changes all of them.",
+  "definition": "Reusable template asset of a configured object, whose linked instances inherit its changes.",
+  "phrases": [
+    "change one enemy and have all its copies in every level change",
+    "save a finished object with all its parts to place again",
+    "placed two hundred street lamps in Unity, now all need brighter bulbs",
+    "copied my torch into thirty rooms and now the flame is wrong in all of them",
+    "blue cube icon in the unity list, what does it mean",
+    "i drag one finished door from the folder and it already opens and squeaks",
+    "master object with parts reusable copies",
+    "a cookie cutter where the old cookies change too when i bend the cutter"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Unity Manual: Prefabs",
+      "url": "https://docs.unity3d.com/Manual/Prefabs.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Lights and Bridges Puzzle in Fortnite | Fortnite Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/fortnite/lights-and-bridges-puzzle-in-fortnite",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Non-drop-frame timecode",
+  "aka": ["non-drop frame", "NDF"],
+  "meaning": "The clock on North American video counts every frame without skipping a number, so after an hour it runs several seconds behind a real clock.",
+  "definition": "Timecode counting every frame without skipping numbers, so at 29.97 fps it drifts from real time.",
+  "phrases": [
+    "my video's frame clock is 3.6 seconds off after one hour",
+    "count frames without skipped numbers, even if it drifts from real time",
+    "one-hour program is longer than its own counter says",
+    "my short is for the web, not live tv, just number every frame",
+    "premiere shows colons, not semicolons, and my hour is not quite an hour",
+    "59 seconds 29, then one minute 00, nothing missing, but my watch disagrees",
+    "29.97 continuous count clock drift",
+    "as an accountant i want no gaps in the frame numbers, even if clocks disagree"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Elements Catalog",
+      "url": "https://developer.apple.com/library/archive/documentation/AppleApplications/Reference/FinalCutPro_XML/Elements/Elements.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SMPTE timecode",
+      "url": "https://en.wikipedia.org/wiki/SMPTE_timecode",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

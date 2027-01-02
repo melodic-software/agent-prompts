@@ -1,0 +1,31 @@
+{
+  "term": "Data-driven model",
+  "aka": ["Empirical model"],
+  "meaning": "A program that predicts how something behaves purely from past recordings of it, without anyone writing down the causes or laws behind it.",
+  "definition": "Model that learns input-output relationships from observations rather than from first principles.",
+  "phrases": [
+    "nobody knows the formula, can we predict the machine from its old recordings",
+    "want forecasts learned from past measurements instead of physics equations",
+    "weather forecast made by learning from old weather records, not by simulating air",
+    "no engineer can explain why the furnace acts up, but we have ten years of logs",
+    "google flu trends guessed the flu from searches, without knowing how it spreads",
+    "i throw in past readings and it spits out the next one, no theory inside",
+    "learned from recordings, no theory",
+    "my dad guesses the bus from years of waiting, not from traffic rules"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Detecting socially interacting groups using f-formation",
+      "url": "https://arxiv.org/pdf/2108.06181",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data-driven model",
+      "url": "https://en.wikipedia.org/wiki/Data-driven_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

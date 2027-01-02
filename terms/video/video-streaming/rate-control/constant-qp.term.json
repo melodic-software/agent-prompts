@@ -1,0 +1,31 @@
+{
+  "term": "Constant QP",
+  "aka": ["CQP", "Constant quantization parameter"],
+  "meaning": "Every picture of a video is squeezed with the same fixed strength, no matter how hard the scene is or how large the file becomes.",
+  "definition": "Rate control mode applying a fixed quantization parameter per frame type, with no bitrate target.",
+  "phrases": [
+    "encoder setting that uses the same compression strength for every picture",
+    "record gameplay in steady quality when file size does not matter",
+    "compare two video encoders without automatic bit distribution interfering",
+    "testing codecs and the encoder keeps being clever with the bits, i want it dumb",
+    "obs nvenc option where you type 20 and the recordings get gigantic",
+    "calm or wild, the log shows 22 for every single picture",
+    "same squeeze level every frame",
+    "press every orange with the same force no matter how juicy, in a video encoder"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "FFmpeg Codecs Documentation",
+      "url": "https://ffmpeg.org/ffmpeg-codecs.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Understanding Rate Control Modes",
+      "url": "https://slhck.info/video/2017/03/01/rate-control.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

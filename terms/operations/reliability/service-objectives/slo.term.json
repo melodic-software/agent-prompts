@@ -1,0 +1,37 @@
+{
+  "term": "SLO",
+  "aka": ["Service level objective"],
+  "meaning": "The team's own target for how often its service must work well for users, such as 99.9% of requests over four weeks.",
+  "definition": "Target value or range for an SLI over a period.",
+  "phrases": [
+    "how reliable should our service be, if 100 percent is unrealistic",
+    "team goal: 99.9 percent of page loads succeed each month",
+    "when should we stop adding features and fix reliability instead",
+    "developers want new features, operations wants calm, we need an agreed line for good enough",
+    "google's reliability book says to aim below 100 percent on purpose",
+    "red line on the chart at 99.9 and we try to stay above it",
+    "internal reliability goal, percent per month",
+    "bus company aims for 95 of 100 buses on time, what is that for a website"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Observability primer | OpenTelemetry",
+      "url": "https://opentelemetry.io/docs/concepts/observability-primer/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Implementing SLOs",
+      "url": "https://sre.google/workbook/implementing-slos/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

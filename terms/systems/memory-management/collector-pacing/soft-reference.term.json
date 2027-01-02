@@ -1,0 +1,38 @@
+{
+  "term": "Soft reference",
+  "aka": [],
+  "meaning": "A link that lets the system throw the data away when memory runs low, but keeps it as long as there is enough room.",
+  "definition": "Reference that the garbage collector may clear under memory pressure, otherwise keeping its object.",
+  "phrases": [
+    "keep images cached but drop them when memory gets tight",
+    "cache should shrink by itself instead of crashing the app",
+    "Java link that only gets cleared shortly before running out of memory",
+    "thumbnails may stay in ram as long as nobody else needs the space",
+    "old android tutorials kept downloaded pictures in links that clear when memory is tight",
+    "i store something in java and it turns null only after i fill up the memory",
+    "java cache cleared when memory low",
+    "keep the old magazines until the shelf is full, then they may go"
+  ],
+  "examples": [
+    {
+      "work": "Java",
+      "kind": "software",
+      "year": null,
+      "how": "The standard library offers it as a class for memory-sensitive caches."
+    }
+  ],
+  "sources": [
+    {
+      "title": "SoftReference (Java SE 21)",
+      "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/ref/SoftReference.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Soft reference",
+      "url": "https://en.wikipedia.org/wiki/Soft_reference",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

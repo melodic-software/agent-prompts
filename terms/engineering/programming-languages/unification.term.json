@@ -1,0 +1,31 @@
+{
+  "term": "Unification",
+  "aka": [],
+  "meaning": "Making two expressions with blanks match by working out what each blank must be.",
+  "definition": "Algorithm that finds substitutions for variables making two symbolic expressions identical.",
+  "phrases": [
+    "how Prolog fills in the blanks to make things match",
+    "solving what unknown kinds must be inside a compiler",
+    "make two tree expressions equal by replacing variables",
+    "the matching engine behind logic programming",
+    "type checker algorithm that merges two unknowns",
+    "find values for placeholders so both sides look the same",
+    "occurs check error when building an inference engine",
+    "two way pattern matching where both sides have variables"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Static Program Analysis, Møller and Schwartzbach",
+      "url": "https://cs.au.dk/~amoeller/spa/spa.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hindley–Milner type system",
+      "url": "https://en.wikipedia.org/wiki/Hindley%E2%80%93Milner_type_system",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "term": "Dynamic EQ",
+  "aka": ["dynamic equalization", "dynamic equalizer"],
+  "meaning": "A tone control that turns down a harsh or boomy pitch range only at the moments when it gets too strong.",
+  "definition": "Equalizer whose band gains change automatically with the signal level in those bands.",
+  "phrases": [
+    "one note booms but the others are fine",
+    "tame harshness only when the singer gets loud",
+    "tone curve that moves by itself while the music plays",
+    "my acoustic guitar only booms on certain chords and a permanent cut makes it thin",
+    "fabfilter pro-q bands that start bouncing when the sound gets strong",
+    "the dot on the curve jumps down each time she hits the high note",
+    "tone cut only when too strong",
+    "sunglasses that darken only in bright sun, does a filter for shrill tones do that too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "How to master a song from start to finish with Ozone",
+      "url": "https://izotope.com/community/blog/how-to-master-a-song-from-start-to-finish",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "6 Electroacoustics",
+      "url": "https://www.tonmeister.ca/main/textbook/intro_to_sound_recordingch7.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "De-essing",
+      "url": "https://en.wikipedia.org/wiki/De-essing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Basics of Dynamic EQ (+ 4 Mix Tips) — Pro Audio Files",
+      "url": "https://theproaudiofiles.com/dynamic-eq/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

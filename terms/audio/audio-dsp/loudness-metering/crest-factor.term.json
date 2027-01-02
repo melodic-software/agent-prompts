@@ -1,0 +1,37 @@
+{
+  "term": "Crest factor",
+  "aka": ["peak-to-RMS ratio", "peak-to-average ratio"],
+  "meaning": "How far the short spikes of a sound, such as drum hits, stand out above its average loudness: high feels punchy, low feels flat and dense.",
+  "definition": "Ratio of a signal's peak level to its RMS level, usually in decibels.",
+  "phrases": [
+    "my master is loud but the drums lost their punch",
+    "measure how spiky a sound is compared with its average",
+    "modern remaster looks like a solid brick and feels lifeless",
+    "is my mix squashed, i need a number for how far the hits stick out",
+    "metallica's death magnetic sounds so flattened, which number would show that",
+    "the needle hardly moves while the little peak dot jumps far above it",
+    "gap between spikes and usual level",
+    "electrician asking: tallest bump compared with the normal height of a wave, for songs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What Is Crest Factor and Why Is It Important?",
+      "url": "https://izotope.com/community/blog/what-is-crest-factor",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Facts about speech intelligibility",
+      "url": "https://www.dpamicrophones.com/mic-university/background-knowledge/facts-about-speech-intelligibility/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Crest factor",
+      "url": "https://en.wikipedia.org/wiki/Crest_factor",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

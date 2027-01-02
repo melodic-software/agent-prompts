@@ -1,0 +1,38 @@
+{
+  "term": "Stereo image",
+  "aka": ["stereo imaging"],
+  "meaning": "With eyes closed between two speakers, you can point to where each instrument seems to be, from left to right, near or far.",
+  "definition": "Perceived placement of sound sources in width and depth between stereo loudspeakers.",
+  "phrases": [
+    "why can I point to each instrument between my two speakers",
+    "I want listeners to hear where every musician is standing",
+    "voices jump from left to right in Bohemian Rhapsody",
+    "i can't tell where anybody is in my song, it's just a cloud between the speakers",
+    "the coins and cash register in pink floyd's money, i can point at each one",
+    "eyes closed, piano here, drummer there, singer right in front of my nose",
+    "where instruments seem to sit",
+    "blind listener, i place people by ear, does a recording have such a map too"
+  ],
+  "examples": [
+    {
+      "work": "Bohemian Rhapsody",
+      "kind": "music",
+      "year": 1975,
+      "how": "Queen's voices answer each other from different sides."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Live Audio Effect Reference (Ableton Reference Manual)",
+      "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Stereo image",
+      "url": "https://en.wikipedia.org/wiki/Stereo_image",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

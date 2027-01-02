@@ -1,0 +1,31 @@
+{
+  "term": "TAA",
+  "aka": ["temporal anti-aliasing", "temporal antialiasing"],
+  "meaning": "Jagged, crawling edges in a game are smoothed by blending each new frame with earlier ones; the price is a softer image and faint trails.",
+  "definition": "Anti-aliasing that jitters the camera by subpixel offsets and accumulates frames in a history buffer.",
+  "phrases": [
+    "game looks blurry in motion but edges are smooth",
+    "stop thin wires and fences from crawling when I move",
+    "faint trails behind cars with edge smoothing turned on",
+    "cannot read small signs since the game forces edge smoothing with old frames",
+    "red dead redemption 2 on pc, edge option that makes everything a bit soft",
+    "hair and wires look smooth, but when i turn quickly it all gets mushy",
+    "smooth edges using previous frames",
+    "draw a line ten times with a shaky hand and from afar it looks even"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Temporal anti-aliasing",
+      "url": "https://en.wikipedia.org/wiki/Temporal_anti-aliasing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Temporal AA and the quest for the Holy Trail",
+      "url": "https://www.elopezr.com/temporal-aa-and-the-quest-for-the-holy-trail/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

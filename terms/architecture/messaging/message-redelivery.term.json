@@ -1,0 +1,31 @@
+{
+  "term": "Message redelivery",
+  "aka": ["redelivery"],
+  "meaning": "The same message shows up a second time because the system was not sure the first attempt was handled.",
+  "definition": "Broker’s sending of a message again because it was not acknowledged or was rejected.",
+  "phrases": [
+    "same job got processed twice",
+    "message comes back after the worker crashed",
+    "queue sends it again when not confirmed",
+    "why do I see duplicate events",
+    "stuck message keeps returning forever",
+    "retry from the broker side after failure",
+    "customer charged twice because message repeated",
+    "it resends if I do not say done"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Messaging - Apache Pulsar",
+      "url": "https://pulsar.apache.org/docs/concepts-messaging/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Queues (RabbitMQ)",
+      "url": "https://www.rabbitmq.com/docs/queues",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

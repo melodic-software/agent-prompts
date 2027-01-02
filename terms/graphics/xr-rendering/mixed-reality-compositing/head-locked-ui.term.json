@@ -1,0 +1,31 @@
+{
+  "term": "Head-locked UI",
+  "aka": ["head-locked content", "head-fixed UI"],
+  "meaning": "Text or icons in a headset stay stuck to the same spot of my view and follow every turn of my head, like dirt on glasses.",
+  "definition": "Interface fixed in view space, moving with every head movement.",
+  "phrases": [
+    "Menu in VR sticks to my face and I can't look at its corner",
+    "Keep a small status icon always in view however I turn",
+    "Smart glasses show a message in one corner wherever I look",
+    "the score is glued to players' eyes and annoys them, what is this style called",
+    "iron man's helmet readouts that move along with his face",
+    "i try to look at the words at the side, and they run away",
+    "text glued to view, never leaves",
+    "bus driver wants the speed before his eyes even when he looks sideways"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Coordinate systems",
+      "url": "https://learn.microsoft.com/en-us/windows/mixed-reality/design/coordinate-systems",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "developers.meta.com",
+      "url": "https://developers.meta.com/horizon/design/head/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

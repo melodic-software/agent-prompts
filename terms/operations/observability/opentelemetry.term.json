@@ -1,0 +1,37 @@
+{
+  "term": "OpenTelemetry",
+  "aka": ["OTel"],
+  "meaning": "A common, free way for programs to report what they are doing, so any monitoring tool can receive it.",
+  "definition": "Vendor-neutral open standard and toolkit for generating, collecting and exporting traces, metrics and logs.",
+  "phrases": [
+    "one standard way to send app measurements to any dashboard",
+    "instrument code once without locking into one monitoring vendor",
+    "collect request timings, numbers and logs the same way everywhere",
+    "switch monitoring tools without rewriting all the tracking code",
+    "open library for tracking requests across services",
+    "our services each report health data in different formats",
+    "add tracing that works with several backends",
+    "common plumbing for sending diagnostics out of programs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "OpenTelemetry Logging",
+      "url": "https://opentelemetry.io/docs/specs/otel/logs/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Agent tracing overview - Microsoft Foundry | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/observability/concepts/trace-agent-concept",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DORA | Capabilities: Monitoring and observability",
+      "url": "https://dora.dev/capabilities/monitoring-and-observability/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

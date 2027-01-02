@@ -1,0 +1,31 @@
+{
+  "term": "Trim path",
+  "aka": [],
+  "meaning": "A setting for drawn lines in animation software: only the piece between a start and an end mark shows, and moving the marks makes the line grow or shrink.",
+  "definition": "Shape modifier that shows only the path segment between animatable start and end values.",
+  "phrases": [
+    "show only part of a line and animate how much",
+    "make an outline grow along its shape in After Effects",
+    "a ring that fills up around an icon by moving its end",
+    "my handwriting stroke should extend from the left in a video, without masks",
+    "after effects add-on for shape layers with start, end and offset percentages",
+    "i drag the end number to 100 and the stroke creeps around the circle",
+    "stroke start end percent shape layer",
+    "cutting a string at both ends with scissors, but it's a stroke in lottie"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Shape attributes, paint operations and path operations, After Effects, Adobe",
+      "url": "https://helpx.adobe.com/after-effects/using/shape-attributes-paint-operations-path.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Shapes, Lottie Animation Format",
+      "url": "https://lottie.github.io/lottie-spec/1.0/specs/shapes/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

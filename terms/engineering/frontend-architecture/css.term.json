@@ -1,0 +1,49 @@
+{
+  "term": "CSS",
+  "aka": ["Cascading Style Sheets"],
+  "meaning": "The code that decides how a web page looks: its colors, fonts, spacing and where things sit.",
+  "definition": "Style sheet language describing the presentation of HTML or XML documents.",
+  "phrases": [
+    "change the colors and fonts of my website",
+    "code that controls how a web page looks",
+    "web page shows only plain text without any design",
+    "my site looks ugly and the menu sits in the wrong place",
+    "the old myspace trick of pasting code to restyle your profile",
+    "i write selectors with curly brackets and the button turns blue",
+    "web page styling colors layout fonts",
+    "the paint and decorating part of a website, not the walls"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Timed Text Markup Language 2 - W3C",
+      "url": "https://www.w3.org/TR/ttml2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RFC 9218: Extensible Prioritization Scheme for HTTP",
+      "url": "https://www.rfc-editor.org/rfc/rfc9218.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Working in Xsheet/Timeline — OpenToonz 1.7.1 documentation",
+      "url": "https://opentoonz.readthedocs.io/en/latest/working_in_xsheet.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reading 20: Callbacks and Graphical User Interfaces",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/20-callbacks-guis/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of internet-related terms",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_internet-related_terms",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

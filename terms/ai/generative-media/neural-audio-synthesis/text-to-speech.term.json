@@ -1,0 +1,45 @@
+{
+  "term": "Text-to-speech",
+  "aka": ["TTS", "Speech synthesis"],
+  "meaning": "A computer reads written words out loud in an artificial voice.",
+  "definition": "Synthesis of spoken audio from written text, including pronunciation and prosody.",
+  "phrases": [
+    "make my computer read this article out loud to me",
+    "game that reads its menus aloud for blind players",
+    "I need a narrator for my clip but don't want to record myself",
+    "my eyes are bad, somebody should speak this letter to me",
+    "the machine stephen hawking used for talking",
+    "i paste a page and a robot lady says it",
+    "have a page spoken aloud",
+    "how does the bus know how to say the next stop by itself"
+  ],
+  "examples": [
+    {
+      "work": "The Theory of Everything",
+      "kind": "film",
+      "year": 2014,
+      "how": "Stephen Hawking speaks through a computer voice."
+    },
+    {
+      "work": "Google Translate",
+      "kind": "website",
+      "year": null,
+      "how": "Reads many translations aloud at the press of a button."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Voice Extensible Markup Language (VoiceXML) Version 2.0",
+      "url": "https://www.w3.org/TR/voicexml20/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Speech synthesis",
+      "url": "https://en.wikipedia.org/wiki/Speech_synthesis",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

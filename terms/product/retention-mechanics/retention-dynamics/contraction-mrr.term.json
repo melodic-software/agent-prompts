@@ -1,0 +1,25 @@
+{
+  "term": "Contraction MRR",
+  "aka": ["contraction monthly recurring revenue", "downgrade MRR"],
+  "meaning": "Customers stayed, but some moved to a cheaper plan or cut seats, so less money comes in each month; this is the amount lost that way.",
+  "definition": "Monthly recurring revenue lost when existing customers downgrade but do not cancel.",
+  "phrases": [
+    "customers did not leave but they pay us less each month",
+    "want to separate income lost by smaller plans from customers lost",
+    "software company whose clients are cutting seats instead of quitting",
+    "three big clients halved their licenses, where does that go in the monthly report",
+    "chartmogul chart has a bar for clients who now pay less than before",
+    "income chart has a small orange piece below zero for people on smaller packages",
+    "monthly income shrinkage from remaining clients",
+    "kids still come to my lemonade stand but now they buy the small cup"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Report: Net MRR Retention",
+      "url": "https://help.chartmogul.com/article/143-chart-net-mrr-retention",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

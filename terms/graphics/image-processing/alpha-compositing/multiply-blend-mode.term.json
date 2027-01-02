@@ -1,0 +1,31 @@
+{
+  "term": "Multiply blend mode",
+  "aka": ["multiply blending", "multiply", "multiplicative blending"],
+  "meaning": "Lay one picture on another so that it can only darken: white disappears, black stays black, and colors mix like two slides stacked in front of a lamp.",
+  "definition": "Blend mode that multiplies the two layers' color values, so the result never gets lighter.",
+  "phrases": [
+    "make the white paper of my scanned drawing disappear without cutting it out",
+    "layer setting that lets shadows darken the picture but keeps its texture",
+    "put ink lines on top of colors in a drawing app",
+    "line art scanned on white, color should go below and both show",
+    "procreate layer with the small m that everybody uses for shading",
+    "two reds on top of each other get deeper and white does nothing",
+    "shading layer white becomes invisible",
+    "stacking colored cellophane in front of a window, each sheet makes it dimmer"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Compositing and Blending Level 1",
+      "url": "https://www.w3.org/TR/compositing-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Blend modes",
+      "url": "https://en.wikipedia.org/wiki/Blend_modes",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

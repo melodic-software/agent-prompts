@@ -1,0 +1,44 @@
+{
+  "term": "System call",
+  "aka": ["Syscall"],
+  "meaning": "A program may not touch the disk, screen or network itself, so it stops and asks the core of the computer's software to do it through a fixed doorway.",
+  "definition": "Program's request to the kernel for a privileged service, such as file or process operations.",
+  "phrases": [
+    "how does a program ask the computer's core to open a file",
+    "reduce how often my program has to ask the kernel for something",
+    "list of read, write and open requests printed while a program runs",
+    "how can my code put text on the screen without any library at all",
+    "the xv6 homework where you add your own numbered request such as trace",
+    "my code pauses, linux does the job, then my code carries on",
+    "app asks os for a service",
+    "ringing the bell at the bank counter because customers may not enter the vault"
+  ],
+  "examples": [
+    {
+      "work": "Linux",
+      "kind": "software",
+      "year": null,
+      "how": "Programs use it to open files, send data and start processes."
+    },
+    {
+      "work": "strace",
+      "kind": "software",
+      "year": null,
+      "how": "Prints each request that a program makes to the kernel."
+    }
+  ],
+  "sources": [
+    {
+      "title": "syscalls(2), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man2/syscalls.2.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "System call",
+      "url": "https://en.wikipedia.org/wiki/System_call",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Clock synchronization",
+  "aka": ["clock sync", "time synchronization"],
+  "meaning": "Making the time on many machines match by repeatedly asking a trusted reference, allowing for the travel time of the message, and correcting the local time.",
+  "definition": "Process of bringing clocks into agreement with each other or a reference, and keeping them there.",
+  "phrases": [
+    "all servers should show the same time",
+    "how does my phone always know the exact time",
+    "multiplayer game needs client and server to agree on the current time",
+    "i have to compare logs of twenty machines, so they must all tell equal time",
+    "windows asks time.windows.com now and then and corrects itself",
+    "the computer asked a server what time it was and jumped two seconds",
+    "automatic network time correction",
+    "like agents in old films saying 'set your watches', but for machines"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Writings of Leslie Lamport",
+      "url": "https://lamport.azurewebsites.net/pubs/pubs.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Paxos Quorum Leases: Fast Reads Without Sacrificing Writes",
+      "url": "https://www.cs.cmu.edu/~dga/papers/leases-socc2014.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Clock synchronization",
+      "url": "https://en.wikipedia.org/wiki/Clock_synchronization",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

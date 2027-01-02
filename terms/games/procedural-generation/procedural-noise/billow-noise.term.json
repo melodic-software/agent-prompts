@@ -1,0 +1,31 @@
+{
+  "term": "Billow noise",
+  "aka": ["Billowy noise"],
+  "meaning": "A computed random pattern of soft, round, puffy lumps with thin creases between them, like cotton clouds or rolling little hills.",
+  "definition": "Fractal noise that sums absolute values of gradient noise octaves, giving rounded lumps separated by sharp creases.",
+  "phrases": [
+    "random texture that looks like puffy cotton clouds",
+    "my computed hills look too plain, I want rounded bulges with sharp creases",
+    "noise setting for rounded lumpy hills in a terrain tool",
+    "my clouds look flat and smeared, they should look like cauliflower",
+    "libnoise module that makes puffy lumps instead of mountain ridges",
+    "round bumps like bubble wrap with dark creases between them",
+    "puffy rounded lumps random texture",
+    "make the ground look like a quilt or a pile of pillows"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "libnoise: noise::module::Billow",
+      "url": "https://libnoise.sourceforge.net/docs/classnoise_1_1module_1_1Billow.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Procedurally Generating Wrapping World Maps in Unity C# – Part 4",
+      "url": "https://www.gamedeveloper.com/programming/procedurally-generating-wrapping-world-maps-in-unity-c-part-4",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "ChaCha20-Poly1305",
+  "aka": [],
+  "meaning": "A fast way to scramble data and detect tampering, good on devices without special encryption hardware.",
+  "definition": "AEAD algorithm combining the ChaCha20 stream cipher with the Poly1305 authenticator.",
+  "phrases": [
+    "fast encryption for phones without hardware support",
+    "alternative to AES used by WireGuard and TLS",
+    "scramble and detect changes in one go, software friendly",
+    "which cipher with the dance name should I pick",
+    "encrypt messages safely on a small device",
+    "the Bernstein cipher paired with a checker",
+    "tamper-proof encryption that is quick in plain code",
+    "TLS lists CHACHA in the suite, what is it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 9001: Using TLS to Secure QUIC",
+      "url": "https://www.rfc-editor.org/rfc/rfc9001",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Security with network protocols, Android Developers",
+      "url": "https://developer.android.com/privacy-and-security/security-ssl",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Transport Layer Security",
+      "url": "https://en.wikipedia.org/wiki/Transport_Layer_Security",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

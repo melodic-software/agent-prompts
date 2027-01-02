@@ -1,0 +1,31 @@
+{
+  "term": "One thing per page",
+  "aka": ["One question per page"],
+  "meaning": "Instead of a long page full of boxes, each screen asks me just a single question, and then I press Continue.",
+  "definition": "Form pattern giving each question, decision or piece of information its own page.",
+  "phrases": [
+    "every screen asks only a single question, then Continue",
+    "make a long application feel less overwhelming on a phone",
+    "government site asks my name, then my birthday on a new screen",
+    "our long page scares people on phones, ask them things bit by bit",
+    "typeform fills the whole screen with just one question",
+    "big question, one box, green button, next question, green button",
+    "single question each screen form",
+    "talk to me like a phone operator, ask, wait, then ask the next"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Question pages (GOV.UK Design System)",
+      "url": "https://design-system.service.gov.uk/patterns/question-pages/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Better Form Design: One Thing Per Page (Smashing Magazine)",
+      "url": "https://www.smashingmagazine.com/2017/05/better-form-design-one-thing-per-page/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

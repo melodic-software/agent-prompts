@@ -1,0 +1,31 @@
+{
+  "term": "Simplicity",
+  "aka": [],
+  "meaning": "The design has as few parts, rules and special cases as the job allows, so that nothing in it is there without need.",
+  "definition": "Design quality of containing only the concepts, parts and dependencies the problem requires; absence of accidental complexity.",
+  "phrases": [
+    "our code has layers nobody needs, how do I argue for less",
+    "want a design with fewer moving parts that still does the job",
+    "new project has twelve services for a page that shows a list",
+    "nobody can explain our design in five minutes anymore, i want to cut it down",
+    "the game of go needs only a handful of rules, i want a design like that",
+    "i deleted half the code and it still does everything it did before",
+    "fewer parts, no extras, nothing clever",
+    "a wooden spoon, nothing on it that could break, but for programs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Lecture3 architecting for quality",
+      "url": "https://se.ewi.tudelft.nl/delftswa/2022/slides/lecture3-architecting-for-quality.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Site Reliability Engineering: Simplicity",
+      "url": "https://sre.google/sre-book/simplicity/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

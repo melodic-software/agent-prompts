@@ -1,0 +1,31 @@
+{
+  "term": "Inverse transpose",
+  "aka": ["Inverse transpose matrix"],
+  "meaning": "Undoing a grid of numbers and then flipping its rows and columns, so that directions sticking out of a stretched surface still stick out squarely.",
+  "definition": "Transpose of a matrix's inverse, used to transform surface normals correctly under nonuniform scaling.",
+  "phrases": [
+    "matrix trick to keep arrows perpendicular after uneven stretching",
+    "lighting looks wrong on a sphere that I squashed flat",
+    "why does shader code flip and undo the object's matrix",
+    "stretched my ball into an egg and now the surface arrows lean over",
+    "that odd flip and undo line in the learnopengl lighting lesson",
+    "i reverse the table, swap rows with columns, and the arrows stand straight again",
+    "undo, then swap rows and columns",
+    "hairbrush squashed flat, how do i get the bristles to stand straight out again"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Mathematical Topics",
+      "url": "https://gamemath.com/book/graphics.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Normal (geometry)",
+      "url": "https://en.wikipedia.org/wiki/Normal_(geometry)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

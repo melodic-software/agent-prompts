@@ -1,0 +1,31 @@
+{
+  "term": "User activation",
+  "aka": ["user gesture"],
+  "meaning": "A page may not play sound, open pop-ups or go fullscreen by itself; the browser first wants a real click, tap or key press from the visitor.",
+  "definition": "Record of real user interaction with a page, required by activation-gated APIs.",
+  "phrases": [
+    "sound in my web game stays silent until someone clicks",
+    "browser blocks fullscreen unless the visitor presses a button",
+    "video only starts with sound after I tap the page",
+    "background music of my site does not play when the page opens",
+    "chrome console: the audiocontext was not allowed to start",
+    "i open my own page and it is silent, i click and there is the sound",
+    "autoplay blocked until real click",
+    "click made by my script does not count, the browser wants a human finger"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "HTML Standard: User interaction",
+      "url": "https://html.spec.whatwg.org/multipage/interaction.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Features gated by user activation",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Security/User_activation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

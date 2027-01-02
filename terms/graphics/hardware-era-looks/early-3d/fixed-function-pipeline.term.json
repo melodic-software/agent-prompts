@@ -1,0 +1,37 @@
+{
+  "term": "Fixed-function pipeline",
+  "aka": ["Fixed-function rendering"],
+  "meaning": "Older graphics cards could only do a built-in list of effects, such as simple light, fog and smooth textures, which a game switched on but could not reprogram.",
+  "definition": "Graphics pipeline whose stages are configurable but not programmable, preceding programmable shaders.",
+  "phrases": [
+    "old graphics cards with only built-in light and fog settings",
+    "recreate the late 1990s PC look with simple light and fog",
+    "how did games draw before artists could program surfaces",
+    "how do i use glbegin and gllight, tutorials say that way is outdated",
+    "voodoo cards drew everything with ready-made switches, no custom programs",
+    "i can switch fog on or off but not invent my own effect",
+    "legacy opengl built in lighting fog",
+    "like a washing machine with five preset programs and no way to write your own"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Fixed-function pipeline",
+      "url": "https://en.wikipedia.org/wiki/Fixed-function_pipeline",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PlayStation 2 Architecture",
+      "url": "https://www.copetti.org/writings/consoles/playstation-2/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Forward vs Deferred vs Forward+ Rendering",
+      "url": "https://www.3dgep.com/forward-plus/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

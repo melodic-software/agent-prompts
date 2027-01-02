@@ -1,0 +1,34 @@
+{
+  "term": "CLI help text",
+  "aka": ["Help text", "Usage text", "--help output"],
+  "meaning": "The short summary a command prints about itself when asked, listing what you can type after it and what each choice does.",
+  "definition": "Built-in description a command prints on request: purpose, usage, options and often examples.",
+  "phrases": [
+    "how do I see what a command can do without searching the web",
+    "what should my tool print when someone has no idea how to use it",
+    "typed git with nothing after it and got a list of commands",
+    "i forgot which letters this tool takes and do not want to open the browser",
+    "typing a slash and question mark after dir on windows shows what it can do",
+    "i put two dashes and the word help behind it and a list of choices scrolled by",
+    "list of options printed by command",
+    "pills come with a leaflet, the program should print one about itself",
+    "usage message",
+    "synopsis",
+    "usage line"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Ninja build system",
+      "url": "https://ninja-build.org/manual.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Command Line Interface Guidelines",
+      "url": "https://clig.dev/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Test pyramid",
+  "aka": ["test automation pyramid", "testing pyramid"],
+  "meaning": "The advice to have very many small, quick checks, fewer medium ones, and only a handful of slow ones through the whole app, drawn as a triangle.",
+  "definition": "Test portfolio model: many unit tests, fewer integration or service tests, fewest end-to-end tests.",
+  "phrases": [
+    "most of our checks click through the whole app and take hours",
+    "how many small, medium and full-app checks should we have",
+    "the triangle drawing with small checks at the bottom",
+    "we have 400 browser tests and ten little ones, isn't that upside down",
+    "mike cohn's drawing, ui on top, service in the middle, many little ones below",
+    "picture with a wide base of fast tests and a thin tip",
+    "many small few large tests ratio",
+    "the food triangle from school, only my colleague drew it about tests"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Practical Test Pyramid",
+      "url": "https://martinfowler.com/articles/practical-test-pyramid.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Just Say No to More End-to-End Tests, Google Testing Blog",
+      "url": "https://testing.googleblog.com/2015/04/just-say-no-to-more-end-to-end-tests.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

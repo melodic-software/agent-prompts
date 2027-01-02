@@ -1,0 +1,31 @@
+{
+  "term": "Cohesion behavior",
+  "aka": ["Cohesion"],
+  "meaning": "Each member of a swarm drifts toward the middle of those nearby, so that the group stays together and stragglers come back.",
+  "definition": "Flocking steering behavior moving a mover toward the average position of its neighbors.",
+  "phrases": [
+    "my swarm slowly falls apart and everyone drifts off alone",
+    "make stray fish swim back toward the middle of their group",
+    "why do birds at the edge keep pulling back into the swarm",
+    "a duckling that strayed never comes back to the others on its own",
+    "march of the penguins, the ones at the rim shuffle back into the huddle",
+    "everyone looks where the middle of the others is and goes there a bit",
+    "pull each member toward group center",
+    "kindergarten outing, whoever strays too far hurries back to the bunch"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Steering Behaviors For Autonomous Characters (Craig Reynolds)",
+      "url": "https://www.red3d.com/cwr/steer/gdc99/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Flocking",
+      "url": "https://en.wikipedia.org/wiki/Flocking",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

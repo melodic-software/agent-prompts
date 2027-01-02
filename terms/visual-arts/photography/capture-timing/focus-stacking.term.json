@@ -1,0 +1,50 @@
+{
+  "term": "Focus stacking",
+  "aka": ["Focal plane merging"],
+  "meaning": "Taking several pictures of a tiny subject, each sharp at a different distance, and merging them so that it is sharp from front to back.",
+  "definition": "Merging frames focused at different distances into one image with greater depth of field.",
+  "phrases": [
+    "only the fly's eye is sharp, I want the whole insect sharp",
+    "combine several shots so a ring is sharp from front to back",
+    "how are those completely sharp giant insect portraits made",
+    "my ring pictures are only sharp at the stone, the band is mush",
+    "levon biss's giant museum beetles, razor sharp from feelers to legs",
+    "i took twenty pictures of a flower, each sharp somewhere else, now what",
+    "merge shots sharp everywhere tiny subject",
+    "my microscope shows one clear slice at a time, how do i get all slices in one"
+  ],
+  "examples": [
+    {
+      "work": "Helicon Focus",
+      "kind": "software",
+      "year": null,
+      "how": "Merges a series focused at different distances into one sharp picture."
+    }
+  ],
+  "sources": [
+    {
+      "title": "How to focus stack in Lightroom in 5 steps | Adobe",
+      "url": "https://www.adobe.com/creativecloud/photography/discover/focus-stacking.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Focus stacking",
+      "url": "https://en.wikipedia.org/wiki/Focus_stacking",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deep Focus Shot | Movie Examples and How to Get It on Camera | FilmDaft",
+      "url": "https://filmdaft.com/what-is-a-deep-focus-shot-in-film-definition-examples/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Focus Stacking — Examples & How to Stack Photos",
+      "url": "https://www.studiobinder.com/blog/what-is-focus-stacking-in-photography/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "YAGNI",
+  "aka": ["You aren't gonna need it"],
+  "meaning": "Don't build a feature because we might want it someday. Wait until somebody really needs it, since most such guesses turn out wrong.",
+  "definition": "Extreme Programming principle: implement a capability only when actually needed, never merely foreseen.",
+  "phrases": [
+    "should I build this now in case we want it later",
+    "stop my team from building features nobody asked for",
+    "adding support for ten languages when our app has one",
+    "we spent a month on an export that not one customer has ever used",
+    "doomsday preppers stock up for a day that never comes, we do it with features",
+    "i start typing code for later and then stop, because nobody asked for it",
+    "only build what is needed now",
+    "mom says no baby clothes before there is a baby, also true for software"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "You aren't gonna need it",
+      "url": "https://en.wikipedia.org/wiki/You_aren't_gonna_need_it",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Yagni",
+      "url": "https://martinfowler.com/bliki/Yagni.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "LimitRange",
+  "aka": ["limit range"],
+  "meaning": "A team's area on a shared platform has house rules for each single program: a smallest and largest share of memory, and a standard share if none is stated.",
+  "definition": "Namespace policy setting default, minimum and maximum resources per container, pod or claim.",
+  "phrases": [
+    "someone started one program that claims all the memory, cap each one",
+    "give every container a default memory size when developers forget to set one",
+    "error says maximum memory usage per Container is 1Gi",
+    "pods without resources cause trouble, i want a number filled in for the whole namespace",
+    "kubernetes put 512mi on my container though i never typed that, only in this namespace",
+    "i ask for 4 gigs for one container and the namespace allows only 2",
+    "per container min max default, namespace",
+    "canteen rule, nobody takes more than two scoops, and if you say nothing you get one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Limit Ranges",
+      "url": "https://kubernetes.io/docs/concepts/policy/limit-range/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tenant Isolation: Amazon EKS Best Practices",
+      "url": "https://docs.aws.amazon.com/eks/latest/best-practices/tenant-isolation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

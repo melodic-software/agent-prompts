@@ -1,0 +1,37 @@
+{
+  "term": "Token set",
+  "aka": [],
+  "meaning": "A named bundle of shared style values kept together, such as all base colors or one brand's values, that can be switched on or layered over others.",
+  "definition": "Named group of design tokens stored and applied as a unit, combinable with other sets.",
+  "phrases": [
+    "split our huge style values file into bundles I can combine",
+    "put one brand's colors in a group I can turn on",
+    "checkbox list of value groups in the Tokens Studio Figma plugin",
+    "i want to hand the partner company only their colors, not our whole values file",
+    "figma sorts variables into collections, is there a general word for such a group",
+    "i ticked the box brand b and its colors were laid over the base ones",
+    "named group of style values, switchable",
+    "one crayon box for the forest, one for the sea, and i choose which to draw with"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Token Sets - Tokens Studio",
+      "url": "https://docs.tokens.studio/manage-tokens/token-sets",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design Tokens Glossary | Design Tokens Community Group",
+      "url": "https://www.designtokens.org/glossary/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GitHub - tokens-studio/resolver-spec: A living document for the resolver proposal for tokens",
+      "url": "https://github.com/tokens-studio/resolver-spec",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

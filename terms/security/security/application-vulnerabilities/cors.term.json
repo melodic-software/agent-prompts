@@ -1,0 +1,38 @@
+{
+  "term": "CORS",
+  "aka": ["cross-origin resource sharing"],
+  "meaning": "A browser lets a page read data from another website only if that website's reply says that this page's site is welcome.",
+  "definition": "HTTP-header mechanism by which servers relax the same-origin policy for chosen origins.",
+  "phrases": [
+    "request works in a command tool, but the browser blocks the answer",
+    "let our web app read data from our server at a different address",
+    "console error says no permission header is present on the requested resource",
+    "my react page on port 3000 cannot get data from my own server on port 8000",
+    "postman shows me the data, chrome with the same address does not",
+    "red text in the browser, has been blocked, no access-control-allow-origin",
+    "let other domain read my api",
+    "school tells my aunt my grades only if my parents put her on a note, websites too"
+  ],
+  "examples": [
+    {
+      "work": "Cross-Origin Resource Sharing",
+      "kind": "standard",
+      "year": 2014,
+      "how": "The W3C recommendation that specified the mechanism."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cross-Origin Resource Sharing (CORS), MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cross-origin resource sharing",
+      "url": "https://en.wikipedia.org/wiki/Cross-origin_resource_sharing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

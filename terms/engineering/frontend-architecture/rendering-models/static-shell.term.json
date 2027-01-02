@@ -1,0 +1,31 @@
+{
+  "term": "Static shell",
+  "aka": ["prerendered shell"],
+  "meaning": "The fixed part of a page, such as header, menu and gray placeholders, prepared in advance and shown instantly while the personal parts are still coming.",
+  "definition": "Prerendered part of a page with holes into which dynamic content streams.",
+  "phrases": [
+    "menu and layout appear instantly, personal content pops in a moment later",
+    "prepare the unchanging page frame in advance and fill the gaps afterwards",
+    "shop page shows its frame immediately while my cart is still loading",
+    "put the header and empty boxes on the cdn so people never stare at white",
+    "youtube shows the top bar and gray boxes before any video appears",
+    "logo and menu at once, gray stripes in the middle, then my name appears",
+    "prebuilt page frame with holes",
+    "the house frame is already standing when you arrive, the furniture comes by truck"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Partial prerendering, Vercel",
+      "url": "https://vercel.com/blog/partial-prerendering-with-next-js-creating-a-new-default-rendering-model",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cache Components, Next.js",
+      "url": "https://nextjs.org/docs/app/getting-started/cache-components",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

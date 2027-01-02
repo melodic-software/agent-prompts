@@ -1,0 +1,37 @@
+{
+  "term": "Pagehide",
+  "aka": ["pagehide event"],
+  "meaning": "A signal the browser gives a page when you leave it for another one, including when the page is kept in memory for an instant return.",
+  "definition": "Event fired when a page is left, whether it is destroyed or enters the bfcache.",
+  "phrases": [
+    "which event fires when visitors leave but the page stays in memory",
+    "run cleanup when someone leaves without breaking instant back",
+    "replacing the old unload handler on my news site",
+    "my unload code makes the return slow, where else do i close my connection",
+    "on iphones my goodbye code never runs in safari, which event do i use",
+    "somebody goes to another page, is mine only set aside or really closed",
+    "event when leaving web page",
+    "closing time in my web shop, i count the till but leave the lights on"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Page Lifecycle API",
+      "url": "https://developer.chrome.com/docs/web-platform/page-lifecycle-api",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Window: pagehide event - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/pagehide_event",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Beaconing in Practice - NicJ.net",
+      "url": "https://nicj.net/beaconing-in-practice/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

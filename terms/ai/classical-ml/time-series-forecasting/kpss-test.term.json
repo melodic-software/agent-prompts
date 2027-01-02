@@ -1,0 +1,31 @@
+{
+  "term": "KPSS test",
+  "aka": ["Kwiatkowski-Phillips-Schmidt-Shin test"],
+  "meaning": "Before forecasting, I want a check that starts by assuming my series is steady around a level or trend, and raises an alarm if it wanders off.",
+  "definition": "Hypothesis test whose null hypothesis is stationarity of a time series around a level or trend.",
+  "phrases": [
+    "check that assumes my sales series is steady until proven otherwise",
+    "does this series keep returning to its level or drift away for good",
+    "second opinion on steadiness when the usual wandering check is unclear",
+    "i want a check that presumes calm and must be convinced of wandering",
+    "what r's automatic forecasting uses to decide how often to subtract",
+    "here a small p-value is bad news: my series is not steady",
+    "presume steady series, small p bad",
+    "innocent until proven guilty, but for a wobbly sales line"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Stationarity and differencing, Forecasting: Principles and Practice",
+      "url": "https://otexts.com/fpp3/stationarity.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "KPSS test",
+      "url": "https://en.wikipedia.org/wiki/KPSS_test",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

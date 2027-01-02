@@ -1,0 +1,31 @@
+{
+  "term": "Local tone mapping",
+  "aka": ["local exposure", "localized tone mapping"],
+  "meaning": "A dark room and the bright view through its window both stay clear in one picture, because each area is brightened or darkened by its own amount.",
+  "definition": "Tone mapping whose curve or exposure varies spatially with each pixel's neighborhood luminance.",
+  "phrases": [
+    "window turns white or room turns black, want both visible",
+    "brighten dark corners of the picture without washing out the sky",
+    "phone photo shows sunset and shaded faces equally well",
+    "my cave is pitch black, but brightening it burns out the entrance",
+    "house listing photos where living room and sunny garden are both perfectly visible",
+    "i can see the lamp and the dark corner under the table at once",
+    "lift shadows only, keep sky detail",
+    "every corner of the photo gets its own sunglasses or its own flashlight"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Local tone mapping",
+      "url": "https://en.wikipedia.org/wiki/Local_tone_mapping",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Exposure fusion: local tonemapping for real-time rendering, Bart Wronski",
+      "url": "https://bartwronski.com/2022/02/28/exposure-fusion-local-tonemapping-for-real-time-rendering/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

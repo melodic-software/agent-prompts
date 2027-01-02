@@ -1,0 +1,40 @@
+{
+  "term": "Loss function",
+  "aka": ["cost function"],
+  "meaning": "The formula that turns an AI's mistakes into one number saying how wrong it is, which training then tries to make as small as possible.",
+  "definition": "Function scoring the error between predictions and targets, which training minimizes.",
+  "phrases": [
+    "a number that says how wrong the AI's answer is",
+    "how does the computer know that it is getting better while learning",
+    "my AI ignores rare mistakes, how do I make them count more",
+    "my picture sorter treats near misses and total blunders the same, punish blunders harder",
+    "like golf where the lowest score wins, only it is a computer that practices",
+    "after each round my script prints a figure that should shrink, what calculates it",
+    "penalty score for bad predictions",
+    "which marking scheme does a computer use on its own homework",
+    "loss",
+    "loss function",
+    "training loss"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Using BigCat",
+      "url": "https://learn.foundry.com/nuke/17.1/content/comp_environment/air_tools/using-bigcat.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reward Models - RLHF Book",
+      "url": "https://rlhfbook.com/c/05-reward-models",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is a Surrogate Model? Types, Training and Examples",
+      "url": "https://www.simscale.com/docs/simwiki/general/what-is-a-surrogate-model/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

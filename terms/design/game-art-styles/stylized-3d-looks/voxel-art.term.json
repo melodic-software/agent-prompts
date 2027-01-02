@@ -1,0 +1,56 @@
+{
+  "term": "Voxel art",
+  "aka": ["Voxel style"],
+  "meaning": "Everything is built from equal little cubes, like toy bricks, so that round hills, trees and animals have stair-like edges.",
+  "definition": "3D art built from voxels on a regular grid, the volumetric analog of pixel art.",
+  "phrases": [
+    "world made completely of little cubes, like digital toy bricks",
+    "I want to build chunky animals from tiny colored cubes",
+    "game like Crossy Road where chickens and trees are made of cubes",
+    "i can't sculpt smooth models, stacking tiny colored blocks would be easier",
+    "houses in teardown crumble into tiny blocks because everything is built from them",
+    "the hill looks like stairs and the cow has corners everywhere",
+    "models made of small cubes",
+    "sugar cubes glued together into a castle, but on the computer"
+  ],
+  "examples": [
+    {
+      "work": "Teardown",
+      "kind": "game",
+      "year": 2020,
+      "how": "Buildings and vehicles consist of small cubes and break apart piece by piece."
+    },
+    {
+      "work": "The Touryst",
+      "kind": "game",
+      "year": 2019,
+      "how": "Holiday islands and people are built from small cubes."
+    },
+    {
+      "work": "Crossy Road",
+      "kind": "game",
+      "year": 2014,
+      "how": "A cube-built chicken hops across roads and rivers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "An In-Depth Guide to Voxel Art",
+      "url": "https://www.adobe.com/uk/creativecloud/illustration/discover/digital-art/voxel-art.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Voxel",
+      "url": "https://en.wikipedia.org/wiki/Voxel",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Voxelart Styles in Video Games",
+      "url": "https://gamedeveloper.com/art/voxelart-styles-in-video-games",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

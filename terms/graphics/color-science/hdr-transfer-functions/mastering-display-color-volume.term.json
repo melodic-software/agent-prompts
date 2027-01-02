@@ -1,0 +1,31 @@
+{
+  "term": "Mastering display color volume",
+  "aka": ["MDCV", "Mastering display metadata", "SMPTE ST 2086"],
+  "meaning": "A note inside an HDR movie that states which colors and which darkest and brightest levels the studio monitor could show when the film was finished.",
+  "definition": "Static HDR metadata giving the mastering display's color primaries, white point, and minimum and peak luminance.",
+  "phrases": [
+    "how does my TV know which monitor the movie was graded on",
+    "HDR export asks for the primaries and min max nits of my grading screen",
+    "what to enter for the grading monitor when making a 4K Blu-ray",
+    "youtube does not treat my upload as extra bright, some numbers about my monitor are missing",
+    "x265 option with long g, b, r, wp and l numbers in brackets",
+    "media info shows a line with min 0.0001 and max 1000 for my movie",
+    "colorist screen limits stored in movie",
+    "label on the film saying which studio tv the director sat in front of"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "W3C: Portable Network Graphics (PNG) Specification",
+      "url": "https://www.w3.org/TR/png-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SMPTE ST 2086",
+      "url": "https://en.wikipedia.org/wiki/SMPTE_ST_2086",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

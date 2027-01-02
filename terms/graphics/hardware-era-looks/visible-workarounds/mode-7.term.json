@@ -1,0 +1,56 @@
+{
+  "term": "Mode 7",
+  "aka": ["Mode 7 graphics"],
+  "meaning": "An old console turns, enlarges and tilts one flat picture into ground that reaches the horizon, like a racetrack painted on a tabletop with nothing standing up from it.",
+  "definition": "SNES background mode that rotates and scales one layer, often per scanline to fake a ground plane.",
+  "phrases": [
+    "old racing game where the whole track spins around under my kart",
+    "turn a flat map into a floor that reaches the horizon",
+    "how did F-Zero look 3D on a 2D console",
+    "i have one big drawing of a track and want to drive across it",
+    "flying the airship in final fantasy 6, with the world map spinning beneath me",
+    "the whole ground turns when i steer, but it's flat as a carpet",
+    "snes rotating zooming ground",
+    "like laying a poster on the floor and crouching down to look along it"
+  ],
+  "examples": [
+    {
+      "work": "Super Mario Kart",
+      "kind": "game",
+      "year": 1992,
+      "how": "The flat race track turns under the karts."
+    },
+    {
+      "work": "F-Zero",
+      "kind": "game",
+      "year": 1990,
+      "how": "Futuristic race tracks rotate around the vehicle."
+    },
+    {
+      "work": "Pilotwings",
+      "kind": "game",
+      "year": 1990,
+      "how": "The landscape below turns and grows during flight."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mode 7",
+      "url": "https://en.wikipedia.org/wiki/Mode_7",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Super Nintendo Architecture",
+      "url": "https://www.copetti.org/writings/consoles/super-nintendo/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Seeds, The Binding of Isaac: Rebirth Wiki",
+      "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Seeds",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Corner pin",
+  "aka": ["corner pinning", "four-corner pin"],
+  "meaning": "A flat picture is stretched by dragging its four outer points, until it fits exactly onto a slanted surface in the shot, such as a phone display or a billboard.",
+  "definition": "Perspective warp that places an image's four corners at chosen positions.",
+  "phrases": [
+    "fit my picture onto a tilted phone display in a video",
+    "drag the four edges of an image to match a slanted sign",
+    "put a new poster on a wall seen from the side",
+    "my screenshot has to sit on the laptop in the photo, but the laptop is turned sideways",
+    "photoshop's distort where you pull each point separately until it fits the billboard",
+    "four little handles on my picture, each one bends it into a crooked shape",
+    "skew picture into crooked frame",
+    "fitted sheet on a crooked mattress, one end at a time, but with a picture"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Corner Pin Node, Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/compositing/types/transform/corner_pin.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distort effects in After Effects",
+      "url": "https://helpx.adobe.com/after-effects/using/distort-effects.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

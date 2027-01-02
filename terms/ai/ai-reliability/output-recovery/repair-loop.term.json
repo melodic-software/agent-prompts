@@ -1,0 +1,34 @@
+{
+  "term": "Repair loop",
+  "aka": ["output repair loop"],
+  "meaning": "If the AI's output has the wrong format, the program sends it back with the error message and asks for a corrected version until it fits.",
+  "definition": "Cycle returning invalid model output, with its errors, to the model for correction.",
+  "phrases": [
+    "AI returns broken JSON, make it fix it automatically",
+    "send the error message back to the model so it corrects itself",
+    "import of AI-made product data stops because a field is missing",
+    "tired of pasting the error text back into the chat by hand so it tries again",
+    "instructor for python asks the model again when the answer doesn't fit the form",
+    "program says the date is missing, bot says sorry and sends a new one until it passes",
+    "wrong format, send back, try again",
+    "like the clerk who hands my form back with a note until every box is right",
+    "reask",
+    "re-prompting",
+    "validation retry"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "One Goal, Many Commands: Characterizing Denylist Fragility in AI Agents",
+      "url": "https://arxiv.org/pdf/2606.15549",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Title: Is Three the Magic Number? An Empirical Evaluation of LLM-Based Repair Loops",
+      "url": "https://huggingface.co/papers/2607.05197.md",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

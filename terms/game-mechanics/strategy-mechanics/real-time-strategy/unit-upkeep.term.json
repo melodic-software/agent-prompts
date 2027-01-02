@@ -1,0 +1,57 @@
+{
+  "term": "Unit upkeep",
+  "aka": ["Upkeep", "unit maintenance"],
+  "meaning": "Every soldier you own keeps costing money or food as time passes, so a huge army drains your treasury even if it never fights.",
+  "definition": "Recurring cost of maintaining units, charged each turn or against income.",
+  "phrases": [
+    "my army costs so much every turn that I am going broke",
+    "I want big armies to be expensive even when they only stand around",
+    "losing gold income in Warcraft because I have too many soldiers",
+    "my treasury shrinks each month though i'm at peace, who eats all the money",
+    "civ takes gold from me each turn for tanks that just sit in the city",
+    "red minus number beside the coins gets bigger with every knight i train",
+    "paying soldiers' wages every turn",
+    "like horses in a stable, cheap to buy, expensive to feed"
+  ],
+  "examples": [
+    {
+      "work": "Warcraft III: Reign of Chaos",
+      "kind": "game",
+      "year": 2002,
+      "how": "Larger armies reduce the gold income."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Battle for Wesnoth Manual",
+      "url": "https://www.wesnoth.org/manual/stable/manual.en.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The importance and challenge of 'speed bumps' In RTS economies",
+      "url": "https://www.gamedeveloper.com/game-platforms/the-importance-and-challenge-of-speed-bumps-in-rts-economies",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dominions 6",
+      "url": "https://steamcommunity.com/app/2511500/discussions/0/691996377956257521/",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unit Maintenance Explained",
+      "url": "https://civfanatics.com/civ4/strategy/game-mechanics/unit-maintenance-explained/",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Warcraft III - Basics -> Upkeep",
+      "url": "https://classic.hiveworkshop.com/war3/basics/upkeep.shtml",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

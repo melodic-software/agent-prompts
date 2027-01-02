@@ -1,0 +1,37 @@
+{
+  "term": "Room impulse response",
+  "aka": ["RIR"],
+  "meaning": "You pop a balloon in a hall and record everything that comes back; this recording captures the hall, so any dry sound can later seem played there.",
+  "definition": "Response of a room to an impulse, between one source position and one receiver position.",
+  "phrases": [
+    "record a balloon pop in a church to copy its acoustics",
+    "capture how a hall sounds so I can apply it to my vocals",
+    "recording of a starter pistol shot in an empty concert hall",
+    "need an echo file of our stairwell for my plug-in, how do i make one",
+    "researchers popped balloons in hagia sophia so a choir could sing in it from far away",
+    "i clap once, record the answer of the room and save it as a wav",
+    "recorded echo fingerprint of hall",
+    "plaster cast of a footprint, except it's how a room answers a bang"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Pyroomacoustics: Room Simulation",
+      "url": "https://pyroomacoustics.readthedocs.io/en/pypi-release/pyroomacoustics.room.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Signal Flow and Effects in Ambisonic Productions | Springer Nature Link",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-030-17207-7_5",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "9 Digital Signal Processing",
+      "url": "https://www.tonmeister.ca/main/textbook/intro_to_sound_recordingch10.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

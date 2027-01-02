@@ -1,0 +1,31 @@
+{
+  "term": "RGB histogram",
+  "aka": [],
+  "meaning": "I want a graph with three colored hills that shows how many dots of my picture are dark, medium or bright in red, green and blue.",
+  "definition": "Graph of the number of pixels at each level in the red, green and blue channels.",
+  "phrases": [
+    "chart with red green and blue mountains next to my picture",
+    "see whether the highlights of my shot lost detail",
+    "what is the hill-shaped graph on my camera screen",
+    "is my sunset losing detail in the red part, which camera graph tells me",
+    "the colored hump graph at the top right in lightroom",
+    "everything is heaped up at the left edge, blue more than red, photo is dark",
+    "red green blue brightness count chart",
+    "a population chart of my photo, how many dark, middling and light dots, in three colors"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Histogram display options in Final Cut Pro for Mac - Apple Support",
+      "url": "https://support.apple.com/guide/final-cut-pro/histogram-display-options-ver761cb0f2/mac",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Histogram Definition - What is Histogram by SLR Lounge",
+      "url": "https://www.slrlounge.com/glossary/histogram-definition-photography/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

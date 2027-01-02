@@ -1,0 +1,37 @@
+{
+  "term": "Beam search",
+  "aka": ["beam search decoding"],
+  "meaning": "When writing a sentence, the computer keeps several of the most promising beginnings alive side by side, extends each, and drops the weaker ones at every step.",
+  "definition": "Search that keeps only a fixed number of the most probable partial sequences at each step.",
+  "phrases": [
+    "translator should compare several half-finished sentences before choosing one",
+    "keep the best five unfinished sentences while generating",
+    "picking the likeliest word each time gives a worse sentence overall",
+    "my caption generator commits to a bad first word and can't recover from it",
+    "whisper transcription has a size setting, usually 5, for comparing several partial transcripts",
+    "on the slide there is a tree, and at each level only three branches survive",
+    "keep top few partial sequences",
+    "hikers try five trails at once, and at every fork the worst ones turn back"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Hugging Face: Generation strategies",
+      "url": "https://huggingface.co/docs/transformers/generation_strategies",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Secret Sharer: Evaluating and Testing Unintended Memorization in Neural Networks",
+      "url": "https://arxiv.org/pdf/1802.08232",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Beam search",
+      "url": "https://en.wikipedia.org/wiki/Beam_search",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

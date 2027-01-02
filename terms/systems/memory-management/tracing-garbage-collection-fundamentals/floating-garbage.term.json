@@ -1,0 +1,31 @@
+{
+  "term": "Floating garbage",
+  "aka": [],
+  "meaning": "Objects that became useless while the cleanup was already running, so this round still treats them as in use and only the next round removes them.",
+  "definition": "Dead objects that survive the current collection cycle because they died after being examined or marked.",
+  "phrases": [
+    "dead objects survive a cleanup that runs alongside my program",
+    "why does memory stay higher than expected right after a background cleanup",
+    "objects dropped halfway through a collection only vanish in the following one",
+    "cleanup just finished, but what i dropped during it still takes up space",
+    "old java cms collector left some trash lying around until its next run",
+    "i set my list to null in the middle of the cleanup and memory did not go down",
+    "trash missed until next cycle",
+    "someone drops a wrapper behind the street sweeper, it lies there until tomorrow's round"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Concurrent Mark Sweep (CMS) Collector",
+      "url": "https://docs.oracle.com/javase/8/docs/technotes/guides/vm/gctuning/cms.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memory Management Reference: Glossary F",
+      "url": "https://www.memorymanagement.org/glossary/f.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

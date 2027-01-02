@@ -1,0 +1,31 @@
+{
+  "term": "Speaker identification",
+  "aka": ["Speaker label", "Speaker ID"],
+  "meaning": "Three characters talk at once and I only read the lines. I want to see at every line whose words they are.",
+  "definition": "Subtitle or caption label, such as name, color or portrait, showing who is speaking.",
+  "phrases": [
+    "I cannot tell which character says the line at the bottom",
+    "put the name of the person before each line",
+    "different text colors per person in The Secret of Monkey Island",
+    "everyone is off camera and i have no clue whose sentence i'm reading",
+    "bbc subtitles where every person talking has another color",
+    "it just says 'run!' and i don't know who is shouting",
+    "name of talker in subtitles",
+    "actor here, a script has the role in front of each sentence, games should too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Xbox Accessibility Guideline 104: Subtitles and captions",
+      "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/104",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Video Game Accessibility Basics: How to Make Your Game More Accessible",
+      "url": "https://unity.com/blog/video-game-accessibility-basics",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Wide color gamut",
+  "aka": ["Wide-gamut color", "WCG", "wide gamut"],
+  "meaning": "Screens and pictures that can show clearly stronger reds and greens than ordinary computer or HD television screens.",
+  "definition": "Color gamut clearly larger than Rec. 709 or sRGB, such as Display P3 or Rec. 2020.",
+  "phrases": [
+    "reds on my new phone look much stronger than on my old monitor",
+    "show more vivid colors on screens that can, with a fallback",
+    "TV advertised as showing over a billion richer colors",
+    "poppy field from my camera looks tame on the monitor, which screen shows it properly",
+    "iphones since the 7 show richer reds, what is that called in the specs",
+    "same red shoe, on my tablet it glows, on the office computer it looks like brick",
+    "p3 screen stronger colors",
+    "there is a bigger paint box in the new tv than in the old one"
+  ],
+  "examples": [
+    {
+      "work": "iPhone 7",
+      "kind": "device",
+      "year": null,
+      "how": "Phone whose screen and camera support the P3 color range."
+    }
+  ],
+  "sources": [
+    {
+      "title": "W3C: Portable Network Graphics (PNG) Specification",
+      "url": "https://www.w3.org/TR/png-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wide color gamut",
+      "url": "https://en.wikipedia.org/wiki/Wide_color_gamut",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

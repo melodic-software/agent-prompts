@@ -1,0 +1,50 @@
+{
+  "term": "Node-based compositing",
+  "aka": ["node graph compositing"],
+  "meaning": "Combining pictures by wiring small boxes together in a flowchart, each box doing one operation, instead of stacking the pictures on top of each other.",
+  "definition": "Compositing paradigm built as a graph of connected nodes, each processing images and passing results on.",
+  "phrases": [
+    "video effects program with boxes connected by lines instead of a stack",
+    "combine many picture parts without hundreds of stacked tracks",
+    "what are the connected boxes in a movie effects artist screen",
+    "can't find which of my ninety tracks does the color, i'd rather see it as a drawing",
+    "the noodle diagram on davinci resolve's fusion page",
+    "i pull a line from the blur box to the next box and the picture changes",
+    "flowchart boxes wires combine images",
+    "guitar pedals plugged together with cables, but with movie pictures"
+  ],
+  "examples": [
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Its compositor processes renders with connected nodes."
+    },
+    {
+      "work": "DaVinci Resolve",
+      "kind": "software",
+      "year": null,
+      "how": "Its Fusion page combines images with connected nodes."
+    },
+    {
+      "work": "Nuke",
+      "kind": "software",
+      "year": null,
+      "how": "Shots are built as a graph of connected nodes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Merge, Nuke Reference Guide",
+      "url": "https://learn.foundry.com/nuke/content/reference_guide/merge_nodes/merge.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Compositing software",
+      "url": "https://en.wikipedia.org/wiki/Compositing_software",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

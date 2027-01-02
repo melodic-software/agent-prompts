@@ -1,0 +1,44 @@
+{
+  "term": "Link",
+  "aka": [],
+  "meaning": "Words, often blue and underlined, that take you to another page when you click them.",
+  "definition": "Reference from text or an image to another resource or location, followed on activation.",
+  "phrases": [
+    "blue underlined words that open another page",
+    "make a word in my text lead to another website",
+    "clicking a word in Wikipedia brings me to another article",
+    "how do i make \"click here\" in my newsletter bring people to our shop",
+    "google results, the blue titles i click to get to the site",
+    "the arrow turns into a little hand over that word",
+    "clickable words to another page",
+    "a door inside a sentence, i touch the word and i'm somewhere else"
+  ],
+  "examples": [
+    {
+      "work": "HyperCard",
+      "kind": "software",
+      "year": null,
+      "how": "Clickable areas led from card to card before the web existed."
+    },
+    {
+      "work": "Wikipedia",
+      "kind": "website",
+      "year": null,
+      "how": "Blue words in every article lead to other articles."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Link Pattern, ARIA Authoring Practices Guide",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/link/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hyperlink",
+      "url": "https://en.wikipedia.org/wiki/Hyperlink",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

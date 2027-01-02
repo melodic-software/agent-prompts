@@ -1,0 +1,38 @@
+{
+  "term": "Utility AI",
+  "aka": ["utility system", "utility-based AI"],
+  "meaning": "The character gives each thing it could do a number for how useful it is right now, then does the one with the highest number.",
+  "definition": "Action selection that scores each option's utility in context and picks the highest or a weighted best.",
+  "phrases": [
+    "character should weigh eating, sleeping and fighting, then do what matters most",
+    "fixed priorities make my enemies predictable, want them to weigh options",
+    "how do simulated people decide whether to eat or shower first",
+    "long if-chains make my villager stupid, i'd rather give points to each option",
+    "xcom aliens rate every possible move with points and take the top one",
+    "eating 40, sleeping 75, dancing 10, so she goes to bed",
+    "score every option, take highest",
+    "i pick holidays with points for beach and price, can a robot live that way"
+  ],
+  "examples": [
+    {
+      "work": "The Sims",
+      "kind": "game",
+      "year": 2000,
+      "how": "Characters compare how much each activity would help their needs."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Utility system",
+      "url": "https://en.wikipedia.org/wiki/Utility_system",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "An Introduction to Utility Theory (Game AI Pro)",
+      "url": "https://www.gameaipro.com/GameAIPro/GameAIPro_Chapter09_An_Introduction_to_Utility_Theory.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

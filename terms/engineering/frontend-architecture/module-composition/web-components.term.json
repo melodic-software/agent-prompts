@@ -1,0 +1,31 @@
+{
+  "term": "Web Components",
+  "aka": [],
+  "meaning": "Build your own reusable page elements with their own tag name and protected styling, using only what browsers offer, so they work with any framework.",
+  "definition": "Web standards, chiefly custom elements, shadow DOM and templates, for reusable encapsulated elements.",
+  "phrases": [
+    "make my own HTML tag that works in every framework",
+    "share one button between React and Vue apps without rewriting it",
+    "reusable widget whose styles do not clash with the page",
+    "our company uses angular, vue and plain pages and wants one date picker for all",
+    "youtube's page is full of tags like ytd-video-renderer, how are those made",
+    "i want to write <my-clock> in html and a clock appears",
+    "custom html tags without framework",
+    "lego bricks for websites that fit whatever set they came from"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Web Components",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_components",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Web Components",
+      "url": "https://en.wikipedia.org/wiki/Web_Components",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

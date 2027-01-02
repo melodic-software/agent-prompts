@@ -1,0 +1,38 @@
+{
+  "term": "White-box monitoring",
+  "aka": ["whitebox monitoring"],
+  "meaning": "Watching a system through what it reports from the inside, such as its logs and internal counters, instead of only testing it from the outside like a visitor.",
+  "definition": "Monitoring based on system internals, such as logs, internal metrics and profiling interfaces.",
+  "phrases": [
+    "see problems building up inside before users notice",
+    "watch queue lengths and internal counters of our program",
+    "the site answers fine, but something inside is retrying constantly",
+    "outside checks stay green until it's too late, i need figures out of the engine room",
+    "mysql show global status gives hundreds of internal numbers, i want to watch those",
+    "i open /metrics on our app and see its own counts of retries and cache hits",
+    "internal counters logs, not external checks",
+    "doctor with an x-ray instead of only asking how the patient feels, for servers"
+  ],
+  "examples": [
+    {
+      "work": "Prometheus",
+      "kind": "software",
+      "year": null,
+      "how": "Collects internal numbers that programs expose about themselves."
+    }
+  ],
+  "sources": [
+    {
+      "title": "DORA | Capabilities: Monitoring and observability",
+      "url": "https://dora.dev/capabilities/monitoring-and-observability/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Monitoring Distributed Systems - Google SRE Book",
+      "url": "https://sre.google/sre-book/monitoring-distributed-systems/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

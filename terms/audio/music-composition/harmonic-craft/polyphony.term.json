@@ -1,0 +1,50 @@
+{
+  "term": "Polyphony",
+  "aka": [],
+  "meaning": "Several independent tunes sound at once and weave around each other, each worth following on its own, instead of one tune with backing.",
+  "definition": "Texture of two or more independent melodic lines sounding together.",
+  "phrases": [
+    "several voices sing different tunes at once and it still fits together",
+    "how to write music where no part is mere accompaniment",
+    "old church choir music where every voice goes its own way",
+    "my altos are bored humming along, everyone should have a real tune",
+    "thomas tallis piece with forty singing parts, no two the same",
+    "i follow one voice, then lose it, because another one is just as interesting",
+    "many equal voices, no accompaniment",
+    "all my aunts talk at dinner at once and it is still lovely, but sung"
+  ],
+  "examples": [
+    {
+      "work": "The Art of Fugue",
+      "kind": "music",
+      "year": 1751,
+      "how": "Several equal lines develop one theme against each other."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Ontario Curriculum Grades 1-8: The Arts",
+      "url": "https://www.edu.gov.on.ca/eng/curriculum/elementary/arts18b09curr.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Polyphony",
+      "url": "https://en.wikipedia.org/wiki/Polyphony",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LilyPond Music Glossary",
+      "url": "https://lilypond.org/doc/v2.24/Documentation/music-glossary-big-page.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dolmetsch Online - Music Dictionary P - Pd",
+      "url": "https://www.dolmetsch.com/defsp.htm",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

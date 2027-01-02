@@ -1,0 +1,37 @@
+{
+  "term": "ELT",
+  "aka": ["extract, load, transform"],
+  "meaning": "First copy the raw data into the big analysis database, then clean and reshape it there using that database’s own power.",
+  "definition": "Data integration process that loads raw data into the target, then applies data transformation there.",
+  "phrases": [
+    "Dump raw data into the warehouse first, clean it afterward",
+    "Should we reshape data before or after loading it?",
+    "Analysts want the untouched source data kept for reprocessing",
+    "Using SQL inside the warehouse to clean imported data",
+    "modern pipeline where cleaning happens in the destination",
+    "Tool copies app tables over, then queries tidy them",
+    "Is it the old pipeline but with two letters swapped?",
+    "We keep losing raw records because we filter before saving"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What Is Data Transformation? ETL, ELT & Types",
+      "url": "https://unity.com/glossary/data-transformation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Data Ingestion? | IBM",
+      "url": "https://www.ibm.com/think/topics/data-ingestion",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Star Schema vs. OBT for Data Warehouse Performance - Fivetran",
+      "url": "https://www.fivetran.com/blog/star-schema-vs-obt",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

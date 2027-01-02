@@ -1,0 +1,43 @@
+{
+  "term": "Search-based PCG",
+  "aka": ["SBPCG", "search-based procedural content generation"],
+  "meaning": "The computer keeps making levels or items, scores them, and breeds or tweaks the best ones until they get good.",
+  "definition": "Procedural generation that searches a content space, often by evolutionary algorithm, guided by an evaluation function.",
+  "phrases": [
+    "evolve game levels until they score well",
+    "computer improves random maps over many tries",
+    "use genetic algorithms to design weapons",
+    "score generated stuff and keep mutating the best",
+    "AI that breeds better levels generation after generation",
+    "optimize random content toward what makes it fun",
+    "let evolution design my tracks",
+    "search through possible levels for a good one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Understanding Procedural Content Generation: A Design-Centric Analysis of the Role of PCG in Games",
+      "url": "https://www.cas.mcmaster.ca/~carette/CAS761/Understanding%20PCG-A%20Design%20Centric%20Analysis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "User-Centred Artificial Intelligence for Game Design and Development with GAGeTx",
+      "url": "https://bura.brunel.ac.uk/bitstream/2438/30775/1/FulltextThesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Panorama of Artificial and Computational Intelligence in Games",
+      "url": "https://www.um.edu.mt/library/oar/bitstream/123456789/29774/1/A_panorama_of_artificial_and_computational_intelligence_in_games_2015.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The search-based approach",
+      "url": "https://www.pcgbook.com/chapter02.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

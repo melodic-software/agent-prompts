@@ -1,0 +1,55 @@
+{
+  "term": "Sliding window rate limiting",
+  "aka": [],
+  "meaning": "Each caller may send only so many requests within the last 60 seconds, counted back from this very moment, not from the start of a clock minute.",
+  "definition": "Rate limiting that counts requests within a window continuously moving with the current time.",
+  "phrases": [
+    "people send double the requests right when the minute changes",
+    "allow 100 requests in any 60 seconds, not per clock minute",
+    "blocked from the service until my oldest requests were a minute old",
+    "clever users wait for the full minute and fire two batches back to back",
+    "truck drivers may drive only so many hours in any seven days, looking back from today",
+    "my allowance comes back bit by bit, not all together at the top of the hour",
+    "request limit over the past minute",
+    "three cookies in any hour, and mom looks back from now, not from the last bell"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Rate Limiting Algorithms Mapped to Traffic Patterns - Vercel",
+      "url": "https://vercel.com/i/rate-limiting-algorithms",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Rate limiting window types",
+      "url": "https://developer.konghq.com/gateway/rate-limiting/window-types/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Rate Limiting Strategies with Valkey/Redis - Percona",
+      "url": "https://www.percona.com/?p=35685",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Improve Rate Limiting Accuracy Across Gateway Instances",
+      "url": "https://docs.api7.ai/api7-gateway/how-to-guides/traffic-management/rate-limiting-accuracy",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "How we built rate limiting capable of scaling to millions of domains (Cloudflare)",
+      "url": "https://blog.cloudflare.com/counting-things-a-lot-of-different-things/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "# `Hammer.Redis.SlidingWindow`",
+      "url": "https://hexdocs.pm/hammer_backend_redis/Hammer.Redis.SlidingWindow.md",
+      "kind": "community",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Free list",
+  "aka": [],
+  "meaning": "Released pieces of memory are chained together, each one pointing to the next, so that a new request can simply take one from the chain.",
+  "definition": "Linked list of free blocks, usually threaded through the blocks themselves.",
+  "phrases": [
+    "how does malloc remember which pieces of memory are available",
+    "reuse released slots quickly without searching all of memory",
+    "write a simple pool where each empty slot stores the address of the next",
+    "need to find an unused slot in my pool in one step",
+    "sqlite file strings its deleted pages together so it can use them again",
+    "after i release a block, it suddenly contains the address of some other block",
+    "linked chain of unused blocks",
+    "cloakroom where every empty hook has a note saying where the next empty hook is"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Physical Page Allocation",
+      "url": "https://www.kernel.org/doc/gorman/html/understand/understand009.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Free list",
+      "url": "https://en.wikipedia.org/wiki/Free_list",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memory Management Reference: Glossary F",
+      "url": "https://www.memorymanagement.org/glossary/f.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

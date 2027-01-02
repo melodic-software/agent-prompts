@@ -1,0 +1,44 @@
+{
+  "term": "In-game inflation",
+  "aka": ["currency inflation", "inflation"],
+  "meaning": "Players earn more and more gold that never leaves the online world, so everything they buy from each other keeps getting more expensive.",
+  "definition": "General rise in player prices because resource faucets create currency faster than resource sinks remove it.",
+  "phrases": [
+    "Why does a simple potion cost a million gold now?",
+    "How do I stop prices from climbing in our online game?",
+    "New players on our old server cannot afford anything from others",
+    "i saved for weeks and now the horse costs three times as much",
+    "the diablo iii auction house, where good gear ended up costing billions of gold",
+    "monsters give everyone coins all day and the numbers at the market get longer and longer",
+    "too much gold, rising market prices",
+    "grandpa says bread used to cost pennies, and swords on our server are going the same way"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Virtual Economies and Macroeconomic Dynamics: Analyzing the Money Market and Inflation in Old School RuneScape",
+      "url": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/d7f6a081-0abb-4b5c-af61-c85340bc8eef/content",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Market Interventions in a Large-Scale Virtual Economy",
+      "url": "https://arxiv.org/pdf/2210.07970",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Gold sink",
+      "url": "https://en.wikipedia.org/wiki/Gold_sink",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Managing Virtual Economies: Inflation Domination",
+      "url": "https://www.gamedeveloper.com/business/managing-virtual-economies-inflation-domination",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

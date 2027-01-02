@@ -1,0 +1,31 @@
+{
+  "term": "Full-range video",
+  "aka": ["Full range", "PC range"],
+  "meaning": "Black is stored as the number 0 and white as 255, using every step, not the television habit of 16 to 235. Mixing them up gives gray or crushed blacks.",
+  "definition": "Video using the entire code value range, 0–255 at 8 bits, without headroom or footroom.",
+  "phrases": [
+    "blacks turned gray after I exported my screen recording",
+    "keep every brightness step from 0 to 255 in my clip",
+    "game console picture loses shadow detail on the television",
+    "captured game looks washed out next to the real monitor",
+    "playstation menu offers rgb limited and the other one, which do i take",
+    "black should be black but it's like fog over the picture",
+    "0-255 versus 16-235 levels",
+    "a piano on tv leaves out the lowest and highest keys, i want all of them, for brightness"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "W3C: Portable Network Graphics (PNG) Specification",
+      "url": "https://www.w3.org/TR/png-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

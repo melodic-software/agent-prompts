@@ -1,0 +1,31 @@
+{
+  "term": "Datagram",
+  "aka": [],
+  "meaning": "A single self-contained message sent off like a postcard: it carries its own address, and nobody promises that it arrives or arrives in order.",
+  "definition": "Self-contained, independently routed message of a connectionless service, with no guarantee of delivery or ordering.",
+  "phrases": [
+    "message sent without first opening a connection",
+    "small network messages that may get lost or overtake each other",
+    "send each player position as its own independent message",
+    "no conversation needed, just throw a single sensor reading at the server",
+    "what does the d in udp stand for",
+    "i send three little messages and number two arrives last",
+    "single message no connection no guarantee",
+    "message in a bottle with the address on it, may never get there"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 9147: The Datagram Transport Layer Security (DTLS) Protocol Version 1.3",
+      "url": "https://www.rfc-editor.org/rfc/rfc9147.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Datagram",
+      "url": "https://en.wikipedia.org/wiki/Datagram",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

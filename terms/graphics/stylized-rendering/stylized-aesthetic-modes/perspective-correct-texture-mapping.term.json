@@ -1,0 +1,38 @@
+{
+  "term": "Perspective-correct texture mapping",
+  "aka": ["perspective correction"],
+  "meaning": "A picture on a slanted 3D surface shrinks properly with distance, so floor tiles stay straight and do not bend or swim as they do on old consoles.",
+  "definition": "Texture mapping that interpolates coordinates with depth correction, avoiding affine warping.",
+  "phrases": [
+    "floor tiles bend and zigzag when I walk, like on old consoles",
+    "keep a picture straight on a wall that runs into the distance",
+    "textures wobble along the diagonal of my homemade 3D wall",
+    "my own software engine bends the brick pattern on walls that go off to the side",
+    "lara croft's floors warp on ps1 but stay straight on pc with a 3dfx card",
+    "checkerboard on the ground kinks along a line where two triangles meet",
+    "divide texture coordinates by depth",
+    "rail track photo glued on a ramp gets squeezed evenly, though far sleepers should look closer together"
+  ],
+  "examples": [
+    {
+      "work": "Quake",
+      "kind": "game",
+      "year": 1996,
+      "how": "Keeps textures straight on walls and floors at any angle."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Texture mapping",
+      "url": "https://en.wikipedia.org/wiki/Texture_mapping",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PlayStation Architecture",
+      "url": "https://www.copetti.org/writings/consoles/playstation/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

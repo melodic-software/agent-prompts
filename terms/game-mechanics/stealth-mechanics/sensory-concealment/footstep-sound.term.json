@@ -1,0 +1,44 @@
+{
+  "term": "Footstep sound",
+  "aka": ["footsteps"],
+  "meaning": "The noise of somebody walking or running, which changes with the floor and can tell me where they are.",
+  "definition": "Character step sound effect, typically selected by surface material, footwear and gait.",
+  "phrases": [
+    "I can hear someone walking behind me before I see them",
+    "make walking on gravel sound different from walking on carpet",
+    "in Thief, tiles make me loud and carpet keeps me quiet",
+    "my hero glides over the ground like a ghost because you hear nothing",
+    "counter strike, i hear boots on metal and know he is upstairs",
+    "tap tap on stone, crunch crunch on snow",
+    "walking noise per floor material",
+    "film noise maker with old shoes in a box of gravel, but inside a game"
+  ],
+  "examples": [
+    {
+      "work": "Thief: The Dark Project",
+      "kind": "game",
+      "year": 1998,
+      "how": "Hard floors make steps loud, and guards come to look."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Artist 11 Add Footstep Sounds to a Character | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/artist-11-add-footstep-sounds-to-a-character",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Report full edit version",
+      "url": "https://projekter.aau.dk/projekter/files/414942586/Report_FULL_edit_version.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Foley (filmmaking)",
+      "url": "https://en.wikipedia.org/wiki/Foley_(filmmaking)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

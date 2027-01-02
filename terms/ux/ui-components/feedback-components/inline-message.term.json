@@ -1,0 +1,34 @@
+{
+  "term": "Inline message",
+  "aka": ["inline alert", "inline notification"],
+  "meaning": "A short colored note that appears right at the part of the page it is about, such as \"Payment failed, try another card\" above the card fields.",
+  "definition": "Message embedded in the page beside what it concerns, reporting error, warning, success or information.",
+  "phrases": [
+    "red box inside the form that says what went wrong",
+    "tell people about a problem right where it happened",
+    "checkout says my card was declined, right above the card number",
+    "the error shows up far at the top and people don't see which part it's about",
+    "booking a flight, the site wrote \"this fare has expired\" right above the price",
+    "between two sections a little yellow strip says my card runs out soon",
+    "error note next to affected section",
+    "like my teacher writing in red right beside the wrong sum, not at the end",
+    "alert",
+    "callout",
+    "inline alert"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Notification, Carbon Design System",
+      "url": "https://carbondesignsystem.com/components/notification/usage/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Usability Testing of Inline Form Validation (Baymard Institute)",
+      "url": "https://baymard.com/blog/inline-form-validation",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

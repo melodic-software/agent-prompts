@@ -1,0 +1,31 @@
+{
+  "term": "False hierarchy",
+  "aka": [],
+  "meaning": "Several choices should count equally, but the one the company prefers looks like the main or only one, while the others look minor or unavailable.",
+  "definition": "Deceptive pattern giving one option visual prominence over equivalent ones, implying it is the only sensible choice.",
+  "phrases": [
+    "the no option looks like it is switched off, but it works",
+    "design two choices so neither looks more important than the other",
+    "installer shows a big express button and custom setup as tiny gray text",
+    "visitors think our second option is disabled because it's only a faint link",
+    "windows setup where going without a microsoft account was small text in the corner",
+    "one button is big and blue, the other is just gray words beneath it",
+    "equal options, only one stands out",
+    "waiter praises the expensive menu and only mumbles that there is another one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Bringing Dark Patterns to Light",
+      "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/P214800%20Dark%20Patterns%20Report%209.14.2022%20-%20FINAL.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "An Ontology of Dark Patterns Knowledge (Gray et al.)",
+      "url": "https://arxiv.org/pdf/2309.09640",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

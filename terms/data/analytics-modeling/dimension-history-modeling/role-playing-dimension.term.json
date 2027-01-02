@@ -1,0 +1,31 @@
+{
+  "term": "Role-playing dimension",
+  "aka": [],
+  "meaning": "The same calendar list is used several times for one order, once as the order date, once as the shipping date and once as the delivery date.",
+  "definition": "Single dimension table referenced several times by a fact table, each reference with its own meaning.",
+  "phrases": [
+    "one calendar for order date, ship date and delivery date",
+    "filter flights by departure airport and arrival airport from one list",
+    "my date filter cannot tell ordered from delivered",
+    "pick one month for booking and another month for travel, but i have only one date list",
+    "booking.com check-in and check-out both come from the same calendar, how do i build that in reports",
+    "i dragged the calendar into my report twice and gave each copy another name",
+    "same date list used twice",
+    "one actor plays king, cook and ghost, and our date list does the same"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Understand star schema and the importance for Power BI - Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/power-bi/guidance/star-schema",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dimension (data warehouse)",
+      "url": "https://en.wikipedia.org/wiki/Dimension_(data_warehouse)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

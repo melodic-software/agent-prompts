@@ -1,0 +1,44 @@
+{
+  "term": "Plain language",
+  "aka": ["Plain English"],
+  "meaning": "Official or complicated information is written so clearly that its readers understand it the first time, with everyday words and short sentences.",
+  "definition": "Writing whose wording, structure and design let intended readers readily find, understand and use information.",
+  "phrases": [
+    "government letter I had to read three times to understand",
+    "rewrite our contract so that normal people understand it",
+    "privacy notice written in simple words and short sentences",
+    "my mother can't make sense of her insurance papers, somebody should write them normally",
+    "gov.uk explains taxes so simply that i needed no advisor",
+    "it says 'pay by friday' and not 'remittance is due', finally",
+    "simple wording for official letters",
+    "explain this law to me as if we sat at the kitchen table"
+  ],
+  "examples": [
+    {
+      "work": "ISO 24495-1",
+      "kind": "standard",
+      "year": 2023,
+      "how": "Sets out principles and guidelines for writing in plain language."
+    }
+  ],
+  "sources": [
+    {
+      "title": "EDPB Guidelines 03/2022 on deceptive design patterns in social media platform interfaces",
+      "url": "https://www.edpb.europa.eu/system/files/2023-02/edpb_03-2022_guidelines_on_deceptive_design_patterns_in_social_media_platform_interfaces_v2_en_0.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Plain language",
+      "url": "https://en.wikipedia.org/wiki/Plain_language",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GDPR Recital 58: The principle of transparency",
+      "url": "https://gdpr-info.eu/recitals/no-58/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Phase response",
+  "aka": [],
+  "meaning": "A curve showing how far a device shifts the wave of each pitch within its cycle, even when the loudness of every pitch stays the same.",
+  "definition": "Phase shift a system applies as a function of frequency.",
+  "phrases": [
+    "which graph shows how an equalizer shifts waves, not their loudness",
+    "two microphones on one drum sound thin after I change the tone",
+    "speaker measurement shows a second curve in degrees, what is it",
+    "sub and main speakers cancel each other, which graph in degrees tells me why",
+    "smaart shows a second trace that jumps from 180 to minus 180",
+    "my eq leaves all levels flat and still the wave looks different afterwards",
+    "degrees over frequency curve",
+    "same dance steps but some start a quarter turn later, a chart of that for tones"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Web Audio API (W3C)",
+      "url": "https://www.w3.org/TR/webaudio/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Phase response",
+      "url": "https://en.wikipedia.org/wiki/Phase_response",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

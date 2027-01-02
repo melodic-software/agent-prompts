@@ -1,0 +1,38 @@
+{
+  "term": "Focal length",
+  "aka": [],
+  "meaning": "The millimeter number on a lens that tells whether it shows a wide view or brings far things close.",
+  "definition": "Distance from a lens's optical center to its focal point at infinity; longer means more magnification.",
+  "phrases": [
+    "what do 24 mm and 85 mm on a lens mean",
+    "which lens number do I need to get distant birds large",
+    "same spot, but one lens shows the whole room, another only a face",
+    "what must be different on a lens so the whole building fits in",
+    "iphone has 0.5x and 3x buttons, what would that be on a real lens",
+    "i turn the zoom ring and the number goes from 18 up to 55",
+    "mm number on camera lens",
+    "is the 200 on my uncle's lens how long the tube is"
+  ],
+  "examples": [
+    {
+      "work": "Vertigo",
+      "kind": "film",
+      "year": 1958,
+      "how": "The dizzying stairwell shot combines a changing focal length with camera movement."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Physical light and camera units - Godot documentation",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/physical_light_and_camera_units.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Focal length",
+      "url": "https://en.wikipedia.org/wiki/Focal_length",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

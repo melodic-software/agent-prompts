@@ -1,0 +1,31 @@
+{
+  "term": "Distance field shadows",
+  "aka": ["SDF shadows", "Distance field soft shadows"],
+  "meaning": "Shadows that start crisp and get blurrier with distance, found by stepping toward the lamp through stored distances to the nearest surface and noting how close the ray came.",
+  "definition": "Soft shadows ray marched through a signed distance field, widening penumbrae from near misses.",
+  "phrases": [
+    "shadow that gets softer farther from the object without many rays",
+    "cheap shadows for thousands of far trees",
+    "soft shadow in a shader where shapes are math formulas",
+    "shade for my formula shapes, crisp at the foot and melting away at the tip",
+    "little shadertoy worlds made only of formulas, with that melting shade",
+    "the closer the ray brushes past something on its way to the lamp, the darker",
+    "melting shade from nearest-surface distances",
+    "with a cane i feel how far the wall is, step, feel again, until the lamp"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Distance Field Soft Shadows, Unreal Engine",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/distance-field-soft-shadows-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Creating a Dreamy Game-Ready Landscape in UE4 & Substance Designer",
+      "url": "https://80.lv/articles/creating-a-dreamy-game-ready-landscape-in-ue4-substance-designer",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

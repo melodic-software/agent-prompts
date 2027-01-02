@@ -1,0 +1,38 @@
+{
+  "term": "Interpolation",
+  "aka": [],
+  "meaning": "I want to estimate a value that lies between examples I already have, such as the temperature at noon from readings at eleven and one.",
+  "definition": "Estimation of a value within the range of known data points from neighboring ones.",
+  "phrases": [
+    "estimate a missing reading between two measurements",
+    "is my model safe for cases that lie between its training examples",
+    "fill the gap between two points on a growth chart",
+    "the thermometer skipped three o'clock, but i have two and four o'clock",
+    "motion smoothing on my tv makes up pictures between two real ones",
+    "i draw a line from one dot to the next and read off the middle",
+    "value between two known points",
+    "she was 120 cm in may and 126 in november, how tall in august"
+  ],
+  "examples": [
+    {
+      "work": "SciPy",
+      "kind": "software",
+      "year": null,
+      "how": "The library has a module for estimating between data points."
+    }
+  ],
+  "sources": [
+    {
+      "title": "basics - Faust Libraries",
+      "url": "https://faustlibraries.grame.fr/libs/basics/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Interpolation",
+      "url": "https://en.wikipedia.org/wiki/Interpolation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

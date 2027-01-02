@@ -1,0 +1,49 @@
+{
+  "term": "Familiar size cue",
+  "aka": ["Familiar size"],
+  "meaning": "Because we know how big a car or a person really is, we judge from how small it looks how far away it must be.",
+  "definition": "Monocular depth cue comparing an object's apparent size with its remembered actual size.",
+  "phrases": [
+    "I know how big a car is, so a tiny one must be far",
+    "add something known so that viewers can judge the distance",
+    "a giant comb in a tiny room confuses my sense of scale",
+    "my mountain looks like a pebble, should i put a cow on it",
+    "father ted explaining that these cows are small but those are far away",
+    "the bus is as tiny as my thumb, and buses are huge, so it's far",
+    "known object tells distance",
+    "at sea i know a lighthouse is tall, so i can guess how far off it is"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "AM66 22",
+      "url": "https://www.faa.gov/sites/faa.gov/files/data_research/research/med_humanfacs/oamtechreports/AM66-22.pdf",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "The effects of familiar size on judgments of size and distance",
+      "url": "https://link.springer.com/content/pdf/10.3758/BF03206333.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Familiar size affects the perceived size and distance of real objects even with binocular vision",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8479574/",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Familiar size VIS22",
+      "url": "https://personal.fbw.vu.nl/~jsmeets/2022/Familiar_size-VIS22.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Depth perception",
+      "url": "https://en.wikipedia.org/wiki/Depth_perception",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

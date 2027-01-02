@@ -1,0 +1,31 @@
+{
+  "term": "Interior mapping",
+  "aka": ["fake interiors"],
+  "meaning": "City windows show furnished rooms that shift correctly as you pass, yet nothing is built behind the glass: it is a trick on a flat wall.",
+  "definition": "Shader technique that ray casts virtual rooms behind a flat surface, without interior geometry.",
+  "phrases": [
+    "rooms behind skyscraper windows without modeling every room",
+    "apartment windows seem to have depth, but the wall is flat",
+    "superhero game where I climb past windows and see rooms inside",
+    "my city has three thousand windows and i cannot furnish every flat",
+    "simcity from 2013, zoom in and there are rooms behind the windows",
+    "shelves behind the shop front moved as i passed, then i hit a flat wall",
+    "pretend apartments inside skyscraper glass",
+    "painted stage backdrop behind a window that shifts with you like a real room"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Joost van Dongen: Interior Mapping (paper)",
+      "url": "https://www.proun-game.com/Oogst3D/CODING/InteriorMapping/InteriorMapping.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Windows AC/Row/Infinite | Simonschreibt.",
+      "url": "https://simonschreibt.de/gat/windows-ac-row-ininite/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

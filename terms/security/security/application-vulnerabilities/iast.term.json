@@ -1,0 +1,31 @@
+{
+  "term": "IAST",
+  "aka": ["interactive application security testing"],
+  "meaning": "Sensors placed inside my running app watch its own code while testers use it, and name the exact line where unsafe input does harm.",
+  "definition": "Security testing that instruments a running application to trace data flows through its code during use.",
+  "phrases": [
+    "find weak spots from inside the app while our normal tests run",
+    "outside scan finds a problem but not the line of code",
+    "agent in the application server that reports unsafe data during testing",
+    "our testers click through everything anyway, can a helper inside the app spot holes meanwhile",
+    "contrast's agent in our java server that named the faulty line during testing",
+    "i click around in the app and an extra agent lists unsafe spots in the code",
+    "sensor inside app finds holes testing",
+    "like swallowing a tiny camera pill while the doctor lets you do your exercises"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Interactive application security testing",
+      "url": "https://en.wikipedia.org/wiki/Interactive_application_security_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Free for Open Source Application Security Tools, OWASP",
+      "url": "https://owasp.org/www-community/Free_for_Open_Source_Application_Security_Tools",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

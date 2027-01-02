@@ -1,0 +1,31 @@
+{
+  "term": "IntersectionObserver",
+  "aka": ["Intersection Observer API"],
+  "meaning": "Letting the browser tell a script when something scrolls into or out of view, for example to load pictures just in time or count seen ads.",
+  "definition": "API asynchronously reporting changes in an element's intersection with the viewport or an ancestor.",
+  "phrases": [
+    "load images only when the reader scrolls near them",
+    "run an animation once a section becomes visible on screen",
+    "news feed loads more posts when I reach the bottom",
+    "i want to know whether people ever got as far as the price table",
+    "contents list on mdn marks the chapter i am reading right now",
+    "i scroll down and the number starts counting up just as it appears",
+    "detect element enters screen javascript",
+    "like a museum guard, tell me when a reader steps into part four of my page"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Intersection Observer",
+      "url": "https://www.w3.org/TR/intersection-observer/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Intersection Observer API (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

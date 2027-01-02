@@ -1,0 +1,31 @@
+{
+  "term": "Autoplay policy",
+  "aka": ["autoplay blocking"],
+  "meaning": "Videos on a web page start silently or not at all, and sound comes only after I click something.",
+  "definition": "Browser rules governing when media may play unprompted, usually muted unless the user has interacted.",
+  "phrases": [
+    "why does my video only start when it is muted",
+    "game in the browser has no sound until I click",
+    "background music does not play when the page opens",
+    "the clip on our landing page stands still for visitors until they press play",
+    "youtube player on my site will not start on its own in chrome",
+    "the picture moves but i hear nothing until i touch the page somewhere",
+    "browser blocks sound before first click",
+    "our church website should greet people with organ music but it stays quiet"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "> Documentation index: https://developer.chrome.com/blog/llms.txt",
+      "url": "https://developer.chrome.com/blog/autoplay.md",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Autoplay guide for media and Web Audio APIs - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Autoplay",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

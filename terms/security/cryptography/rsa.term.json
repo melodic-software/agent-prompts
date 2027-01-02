@@ -1,0 +1,49 @@
+{
+  "term": "RSA",
+  "aka": ["Rivest-Shamir-Adleman"],
+  "meaning": "The classic method with a public half and private half, built on huge prime numbers.",
+  "definition": "Public-key algorithm for encryption and digital signatures based on the difficulty of factoring large integers.",
+  "phrases": [
+    "encryption based on multiplying two giant primes",
+    "the 2048 bit key thing",
+    "old standard public and private key method",
+    "id_something key file, which algorithm is the default old one",
+    "why can quantum computers break today's website keys",
+    "math trick where factoring is the hard part",
+    "three inventors initials encryption",
+    "RS256 signing in tokens, what is underneath"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "OpenID Connect Core 1.0",
+      "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Why Constant-Time Crypto?",
+      "url": "https://www.bearssl.org/constanttime.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hybrid signature spectrums",
+      "url": "https://datatracker.ietf.org/doc/draft-ietf-pquip-hybrid-signature-spectrums/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "2nd USENIX Conference on File and Storage Technologies",
+      "url": "https://www.usenix.org/legacy/event/fast03/tech/full_papers/kallahalla/kallahalla_html/index.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Public-key cryptography",
+      "url": "https://en.wikipedia.org/wiki/Public-key_cryptography",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

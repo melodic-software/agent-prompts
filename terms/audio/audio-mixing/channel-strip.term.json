@@ -1,0 +1,49 @@
+{
+  "term": "Channel strip",
+  "aka": [],
+  "meaning": "The vertical column of controls for one instrument or microphone on a mixing desk, from input level to volume slider.",
+  "definition": "Set of processing and level controls that one mixer channel applies to its signal.",
+  "phrases": [
+    "one column of knobs and a slider on a sound desk",
+    "all the controls belonging to a single microphone",
+    "plugin that bundles tone, dynamics and input level together",
+    "the repeated vertical sections on a studio console",
+    "what is each lane in the mixer window called",
+    "where the gain, tone knobs and mute for one input live",
+    "build a mixer UI with identical columns per track",
+    "saved chain of processing for my vocal track"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Connect a microphone to a computer running Logic Pro for Mac - Apple Support",
+      "url": "https://support.apple.com/guide/logicpro/connect-a-microphone-lgcpebe7da73/mac",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Studio Gear Chapter Two: Mixing Consoles 2",
+      "url": "https://cmtext.com/studio/chapter2_mixers2.php",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mixing Console | Teach Me Audio",
+      "url": "https://www.teachmeaudio.com/mixing/equipment/mixer",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is a DAW? In-depth Guide to Digital Audio Workstations",
+      "url": "https://www.masteringbox.com/learn/what-is-a-daw-in-depth-guide-to-digital-audio-workstations",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

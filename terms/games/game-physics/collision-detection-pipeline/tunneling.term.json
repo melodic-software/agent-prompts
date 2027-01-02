@@ -1,0 +1,31 @@
+{
+  "term": "Tunneling",
+  "aka": ["bullet-through-paper problem"],
+  "meaning": "A fast object passes straight through a thin wall, because it is in front of it in one frame and already behind it in the next.",
+  "definition": "Collision detection failure in which a fast body passes through a thin obstacle between time steps.",
+  "phrases": [
+    "bullet goes through the wall without hitting it",
+    "fast ball sometimes ends up outside the level",
+    "thin floor does not stop objects that drop from very high",
+    "arrows in my archery game skip the target when i make them quicker",
+    "speedrunner gets crazy fast in super mario 64 and pops through a closed door",
+    "ball was left of the fence, next moment right of it, never bounced",
+    "quick projectile ignores thin barrier",
+    "my car was so speedy it turned into a ghost for the wall"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Box2D documentation: Simulation",
+      "url": "https://box2d.org/documentation/md_simulation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Speculative CCD (Unity Manual)",
+      "url": "https://docs.unity3d.com/Manual/speculative-ccd.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

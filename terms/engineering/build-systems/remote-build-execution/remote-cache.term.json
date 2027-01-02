@@ -1,0 +1,38 @@
+{
+  "term": "Remote cache",
+  "aka": ["remote build cache", "shared build cache"],
+  "meaning": "Results of compile and test steps are kept on a server for the whole team, so if a colleague's computer already did a step, mine just downloads the result.",
+  "definition": "Networked build cache that lets machines reuse outputs produced by one another.",
+  "phrases": [
+    "My colleague already compiled this, why must my computer do it again",
+    "Share finished compile results between all developers and the CI machines",
+    "Turborepo says the result was downloaded instead of running the task",
+    "ci starts from zero although the very same commit was built an hour ago",
+    "nx cloud spares me the build because someone on the team ran it before",
+    "new laptop, first build, and it was done in ten seconds without compiling anything",
+    "team server for finished build outputs",
+    "neighbor already baked this bread, so i take a loaf from the freezer we share"
+  ],
+  "examples": [
+    {
+      "work": "Gradle",
+      "kind": "software",
+      "year": null,
+      "how": "Its build cache can be shared between machines over HTTP."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bazel: Remote caching",
+      "url": "https://bazel.build/remote/caching",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Build Cache - Gradle User Manual",
+      "url": "https://docs.gradle.org/current/userguide/build_cache.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

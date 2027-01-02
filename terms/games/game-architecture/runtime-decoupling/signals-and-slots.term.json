@@ -1,0 +1,38 @@
+{
+  "term": "Signals and slots",
+  "aka": [],
+  "meaning": "A button announces “I was clicked” without knowing who cares; any other part can be plugged into that announcement and its matching function then runs.",
+  "definition": "Observer mechanism in which an emitted signal invokes every connected slot function.",
+  "phrases": [
+    "connect a button click to a function without the button knowing it",
+    "how does Godot tell other objects that something happened",
+    "link two parts of a program like a plug and a socket",
+    "my volume slider should change the number label without knowing the label exists",
+    "in qt you write connect, sender, clicked, receiver, what is that called",
+    "in godot i double click 'pressed' and it makes me a function in another script",
+    "connect button clicked to function",
+    "like a doorbell, wire it to the gong, the lamp or both, the button doesn't care"
+  ],
+  "examples": [
+    {
+      "work": "Qt",
+      "kind": "software",
+      "year": null,
+      "how": "Windows and buttons communicate through signals connected to slots."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Signals & Slots - Qt Core",
+      "url": "https://doc.qt.io/qt-6/signalsandslots.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Signals and slots",
+      "url": "https://en.wikipedia.org/wiki/Signals_and_slots",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

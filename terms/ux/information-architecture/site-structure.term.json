@@ -1,0 +1,31 @@
+{
+  "term": "Site structure",
+  "aka": ["site architecture"],
+  "meaning": "How all the pages of a website are arranged: which sections exist, what sits under what and how they connect.",
+  "definition": "Arrangement of a website’s pages into sections and levels, and the links among them.",
+  "phrases": [
+    "plan how the pages of my website fit together",
+    "what goes under which section",
+    "my site grew randomly and needs an order",
+    "how deep should pages be nested",
+    "layout of the whole website, not one page",
+    "tree of sections and subpages for a new site",
+    "search engines cannot crawl my pages because of how they are arranged",
+    "the skeleton of which page belongs where"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Tree testing",
+      "url": "https://en.wikipedia.org/wiki/Tree_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Flat vs. Deep Website Hierarchies - Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/flat-vs-deep-hierarchy/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

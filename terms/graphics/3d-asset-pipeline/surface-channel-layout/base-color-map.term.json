@@ -1,0 +1,31 @@
+{
+  "term": "Base color map",
+  "aka": ["albedo map"],
+  "meaning": "The picture wrapped around a 3D object that holds only its plain surface colors, such as wood brown or paint red, without shadows or shine.",
+  "definition": "Texture storing per-point base color: diffuse albedo for dielectrics, specular color for metals.",
+  "phrases": [
+    "which picture gives my 3D chair its wood colors",
+    "add only the flat colors to a model, no shadows",
+    "files of a downloaded material: which one is the colored one",
+    "repaint my game car without touching how shiny it is, which image file",
+    "the skin file in minecraft that you paint over to change your character",
+    "folder has purple and gray pictures and one that looks like normal wood",
+    "paint only image for mesh",
+    "the first coat on my model trains, before varnish, but as an image"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "3D computer graphics",
+      "url": "https://en.wikipedia.org/wiki/3D_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Marmoset: PBR Texture Conversion",
+      "url": "https://marmoset.co/posts/pbr-texture-conversion/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

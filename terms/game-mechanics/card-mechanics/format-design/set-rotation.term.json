@@ -1,0 +1,56 @@
+{
+  "term": "Set rotation",
+  "aka": ["format rotation", "rotation"],
+  "meaning": "Every year the older cards stop being allowed in official matches, so players must build decks from the recent releases.",
+  "definition": "Scheduled removal of the oldest sets from a format as new sets enter it.",
+  "phrases": [
+    "my old cards are no longer allowed in the main tournament mode",
+    "want to keep the game fresh by retiring older cards every year",
+    "Hearthstone moved my cards out of Standard and my deck is illegal",
+    "new players cannot catch up because ten years of old cards are still allowed",
+    "pokemon cards have a small letter in the corner and the old letters are out of tournaments",
+    "i went to the shop event and they told me my deck is too old to play",
+    "old cards expire from official play",
+    "do cards have a best-before date, milk does and my brother says his deck went bad"
+  ],
+  "examples": [
+    {
+      "work": "Hearthstone",
+      "kind": "game",
+      "year": 2014,
+      "how": "The Standard format drops older expansions once a year."
+    },
+    {
+      "work": "Pokémon Trading Card Game",
+      "kind": "game",
+      "year": 1996,
+      "how": "The Standard format regularly retires older cards."
+    },
+    {
+      "work": "Magic: The Gathering",
+      "kind": "game",
+      "year": 1993,
+      "how": "The Standard format allows only recent sets."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Booster draft",
+      "url": "https://en.wikipedia.org/wiki/Booster_draft",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "2026 and the 2027 MTG Standard Rotation: Current Sets and How It Works - Draftsim",
+      "url": "https://draftsim.com/mtg-standard-rotation/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rotation",
+      "url": "https://mtg.wiki/page/Rotation",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

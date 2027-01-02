@@ -1,0 +1,37 @@
+{
+  "term": "Field of view",
+  "aka": ["FOV", "angle of view"],
+  "meaning": "How wide a slice of the world you see at once, measured as an angle: wide shows more at the sides, narrow feels like looking through a tube.",
+  "definition": "Angular extent of the scene a camera captures, measured horizontally, vertically or diagonally.",
+  "phrases": [
+    "game feels like I am looking through a tube and makes me sick",
+    "show more of the surroundings at the left and right",
+    "how wide can I see in a shooter, measured in degrees",
+    "shooters make me sick, somebody said turn a number up to 90 or 100",
+    "minecraft slider whose highest setting is called quake pro",
+    "moved the slider and now my gun looks long and the edges are stretched",
+    "angle of what i can see",
+    "how much a horse sees to the sides with and without blinkers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Field of view in video games",
+      "url": "https://en.wikipedia.org/wiki/Field_of_view_in_video_games",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ray Tracing in One Weekend",
+      "url": "https://raytracing.github.io/books/RayTracingInOneWeekend.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

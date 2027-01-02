@@ -1,0 +1,55 @@
+{
+  "term": "Discoverability",
+  "aka": [],
+  "meaning": "Whether people notice by themselves that a function exists and work out how to use it, without being told or reading a manual.",
+  "definition": "Degree to which users can find a product's functions and learn how to use them unaided.",
+  "phrases": [
+    "I used the app for years and never knew it could do that",
+    "people do not notice our new feature, how do we fix that",
+    "hidden swipe on my phone that somebody had to show me",
+    "support keeps getting requests for something the program has been able to do for years",
+    "snapchat, where nobody over thirty finds anything without help",
+    "i pressed around for ten minutes until i found out you can do that",
+    "users find features without manual",
+    "the light switch in the hotel is so well hidden that you need a treasure map"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Ribbons, Windows design guidelines",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/uxguide/cmd-ribbons",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "An Ontology of Dark Patterns Knowledge (Gray et al.)",
+      "url": "https://arxiv.org/pdf/2309.09640",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Discoverability",
+      "url": "https://en.wikipedia.org/wiki/Discoverability",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is Discoverability? | IxDF",
+      "url": "https://ixdf.org/literature/topics/discoverability",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is Product Discoverability?",
+      "url": "https://amplitude.com/explore/product/product-discoverability.md",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Prompt Controls in GenAI Chatbots: 4 Main Uses and Best Practices",
+      "url": "https://www.nngroup.com/articles/prompt-controls-genai/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

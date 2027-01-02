@@ -1,0 +1,45 @@
+{
+  "term": "Context-sensitive button",
+  "aka": ["context-sensitive action button", "context button"],
+  "meaning": "The same button opens a door, climbs a ladder or talks to someone, depending on what you stand next to, and the screen names the action.",
+  "definition": "Button whose action changes with the situation, usually signaled by an on-screen prompt.",
+  "phrases": [
+    "one button opens doors, talks and climbs depending on where I am",
+    "fit many interactions on a single gamepad button",
+    "the A button label kept changing in Ocarina of Time",
+    "i have one free button left but doors, levers and people to talk to",
+    "standing on a b pad in conker gives him whatever he needs right there",
+    "by the door it says open, by the dog it says pet, always the same x",
+    "same key, changing meaning nearby",
+    "swiss army knife button that knows by itself what i need"
+  ],
+  "examples": [
+    {
+      "work": "Resident Evil 4",
+      "kind": "game",
+      "year": 2005,
+      "how": "A prompt offers kicks, jumps or climbing where they fit."
+    },
+    {
+      "work": "The Legend of Zelda: Ocarina of Time",
+      "kind": "game",
+      "year": 1998,
+      "how": "The action button opens, climbs, talks or rolls."
+    }
+  ],
+  "sources": [
+    {
+      "title": "bydlinski 2015 gapaot Thesis",
+      "url": "https://www.cg.tuwien.ac.at/research/publications/2015/bydlinski-2015-gapaot/bydlinski-2015-gapaot-Thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Legend of Zelda",
+      "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

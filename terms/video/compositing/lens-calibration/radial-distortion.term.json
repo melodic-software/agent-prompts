@@ -1,0 +1,44 @@
+{
+  "term": "Radial distortion",
+  "aka": [],
+  "meaning": "Straight lines bow outward or inward in a photo, more toward the edges, because the lens magnifies the middle and the borders differently.",
+  "definition": "Lens distortion displacing points radially, increasingly with distance from its center, so straight lines curve.",
+  "phrases": [
+    "straight walls look curved near the edges of my wide photo",
+    "remove the bulging look from action camera footage",
+    "why do door frames bend in pictures from a wide lens",
+    "tiles in my bathroom photo bow outward like a balloon",
+    "gopro horizon that bends up or down when i tilt the camera",
+    "lines through the middle stay straight, the ones near the rim curve",
+    "wide lens curves straight edges",
+    "why does my house look like it's painted on a ball in the picture"
+  ],
+  "examples": [
+    {
+      "work": "GoPro",
+      "kind": "device",
+      "year": null,
+      "how": "Wide views from the action camera often show curved straight lines."
+    },
+    {
+      "work": "OpenCV",
+      "kind": "software",
+      "year": null,
+      "how": "Its camera calibration estimates and corrects this lens error."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Camera Calibration, OpenCV documentation",
+      "url": "https://docs.opencv.org/4.x/dc/dbb/tutorial_py_calibration.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distortion (optics)",
+      "url": "https://en.wikipedia.org/wiki/Distortion_(optics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

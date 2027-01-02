@@ -1,0 +1,31 @@
+{
+  "term": "Fan chart",
+  "aka": [],
+  "meaning": "A graph of the past is one line, but from today it spreads into wider and paler bands, showing that the further ahead, the less certain the guess.",
+  "definition": "Time series line chart whose forecast spreads into nested probability bands around a central estimate.",
+  "phrases": [
+    "prediction line that spreads out into paler and paler bands",
+    "how do I show that my forecast gets less certain each month",
+    "central bank graph where future inflation widens like a cone",
+    "my sales outlook should show that next month is fairly sure but next year is not",
+    "United Nations population graph where the years up to 2100 open up like a funnel",
+    "one line until today, then it opens up like a trumpet",
+    "future line getting wider",
+    "the graph that has a peacock tail at the end where tomorrow starts"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Fan chart (time series)",
+      "url": "https://en.wikipedia.org/wiki/Fan_chart_(time_series)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fan Chart (Time Series) | Data Viz Project",
+      "url": "https://datavizproject.com/data-type/fan-chart-time-series/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

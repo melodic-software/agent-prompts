@@ -1,0 +1,37 @@
+{
+  "term": "Single pointer",
+  "aka": ["single-pointer input"],
+  "meaning": "Everything can be done with one finger, one mouse or one stylus: a tap, a click or a long press, never two contacts at once.",
+  "definition": "Input using one point of screen contact at a time, including taps, clicks, long presses and path-based gestures.",
+  "phrases": [
+    "Can this app be used with just one finger?",
+    "Every function should work with one tap or one mouse click",
+    "I steer with a head stick and can only touch one point",
+    "a man who can move one finger wants to use our whole app",
+    "flappy bird needs nothing but a tap, can our app be as simple to operate",
+    "i just poke at one spot and it does what i want, no second hand needed",
+    "one fingertip or pen is enough",
+    "i hold a pen in my teeth to poke the tablet, will your program cope"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "WCAG 2.2: single pointer",
+      "url": "https://www.w3.org/TR/WCAG22/#dfn-single-pointer",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tap and press (Android Developers)",
+      "url": "https://developer.android.com/develop/ui/compose/touch-input/pointer-input/tap-and-press",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Xbox Accessibility Guideline 107: Input",
+      "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/107",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

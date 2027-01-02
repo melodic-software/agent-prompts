@@ -1,0 +1,37 @@
+{
+  "term": "Unhappy path",
+  "aka": ["sad path"],
+  "meaning": "What happens when things go wrong along the way: a declined card, a wrong password, a lost connection, and the screens that deal with it.",
+  "definition": "Scenario in which errors or exceptions occur, including the product's error handling and recovery.",
+  "phrases": [
+    "what should people see when their card is declined",
+    "we only designed the screens for when everything works",
+    "booking fails because the seat was just taken, what then",
+    "testers keep finding dead ends when the internet drops in the middle of an order",
+    "apollo 13 style, planning for the trip where something breaks on the way",
+    "i typed the wrong code three times and was stuck with no way out",
+    "plan for errors and failed steps",
+    "pilot: we rehearse engine failure, do app makers rehearse trouble too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Happy path",
+      "url": "https://en.wikipedia.org/wiki/Happy_path",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Happy Path: definition and examples",
+      "url": "https://uxcel.com/glossary/happy-path",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Understanding the Happy Path in UX: What It Is and How to Test It",
+      "url": "https://blog.uxtweak.com/es/happy-path-ux/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

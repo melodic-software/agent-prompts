@@ -1,0 +1,31 @@
+{
+  "term": "Decision threshold",
+  "aka": ["Confidence threshold", "Confidence cutoff", "Classification threshold", "Cutoff"],
+  "meaning": "The lowest score at which a program says yes. Move it down and it misses fewer real cases but raises more false alarms.",
+  "definition": "Score cutoff above which a classifier assigns the positive class.",
+  "phrases": [
+    "spam filter blocks real mail, how sure must it be before blocking",
+    "make the detector stricter so that it raises fewer false alarms",
+    "camera alert goes off for every cat, how certain should it be first",
+    "our alarm stops too many harmless people, which knob decides when it goes off",
+    "the slider of my ring doorbell, so it stops reporting every passing car",
+    "everything above 0.5 counted as yes, i moved it to 0.3 and caught more",
+    "minimum score for saying yes",
+    "how sour must milk smell before mum throws it away, same for my spam program"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Tuning the decision threshold for class prediction, scikit-learn",
+      "url": "https://scikit-learn.org/stable/modules/classification_threshold.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Assessing the performance of prediction models: a framework for traditional and novel measures",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3575184/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

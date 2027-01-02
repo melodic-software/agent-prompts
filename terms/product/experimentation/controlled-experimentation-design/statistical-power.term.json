@@ -1,0 +1,44 @@
+{
+  "term": "Statistical power",
+  "aka": ["power"],
+  "meaning": "How likely a test is to notice a real difference if there is one; with too few people, a true improvement usually goes unseen.",
+  "definition": "Probability that a test detects an effect of a given size when it exists, commonly targeted at 80%.",
+  "phrases": [
+    "my test found nothing, were there just too few users",
+    "how many people do I need to notice a small improvement",
+    "study was criticized as too small to find anything",
+    "before we spend the money, will this study even be able to find something",
+    "where's waldo with ten seconds per page, not finding him says nothing",
+    "i run it again and again, only three times in ten it shows the difference",
+    "chance to catch a real difference",
+    "my fishing net has big holes, so no small fish in it proves nothing"
+  ],
+  "examples": [
+    {
+      "work": "G*Power",
+      "kind": "software",
+      "year": null,
+      "how": "Calculates it and the required sample size for many tests."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Controlled experiments on the web: survey and practical guide",
+      "url": "https://ai.stanford.edu/~ronnyk/2009controlledExperimentsOnTheWebSurvey.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Power (statistics)",
+      "url": "https://en.wikipedia.org/wiki/Power_(statistics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Improving the Sensitivity of Online Controlled Experiments by Utilizing Pre-Experiment Data",
+      "url": "https://www.exp-platform.com/Documents/2013-02-CUPED-ImprovingSensitivityOfControlledExperiments.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

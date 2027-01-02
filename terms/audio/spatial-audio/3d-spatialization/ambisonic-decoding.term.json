@@ -1,0 +1,37 @@
+{
+  "term": "Ambisonic decoding",
+  "aka": [],
+  "meaning": "The step that turns a stored full sphere of surrounding noise into the right signal for each speaker in the room, wherever those speakers stand.",
+  "definition": "Conversion of an Ambisonics signal into speaker or headphone feeds for a particular playback layout.",
+  "phrases": [
+    "turn a full-sphere sound recording into signals for my eight speakers",
+    "360 recording plays wrong because my speakers stand in odd places",
+    "play a B-format file in a dome with many speakers",
+    "i have a four-track w x y z file and six speakers in my living room, now what",
+    "planetarium where the same round recording had to be adapted to the speakers in the dome",
+    "i load the 360 file, type in where my speakers stand, and get one signal for each",
+    "sphere recording to speaker feeds",
+    "who translates the round recording into the language of my eight boxes"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Introduction to ambisonic audio decoders • Ambisonic audio • 6000.7 • Unity Editor",
+      "url": "https://docs.unity.com/en-us/engine/6000.7/manual/audio/ambisonic/decoder",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ambisonic Amplitude Panning and Decoding in Higher Orders | Springer Nature Link",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-030-17207-7_4",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ambisonic decoding",
+      "url": "https://en.wikipedia.org/wiki/Ambisonic_decoding",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

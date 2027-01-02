@@ -1,0 +1,31 @@
+{
+  "term": "Strong eventual consistency",
+  "aka": ["SEC"],
+  "meaning": "Copies that have received the same changes show the same result at once, whatever order the changes came in, and nobody has to settle conflicts.",
+  "definition": "Eventual consistency guaranteeing that replicas with the same set of updates are in the same state.",
+  "phrases": [
+    "two people edit offline and both phones must end up identical",
+    "merge changes in any order without asking a central server",
+    "shared notes that never show a conflict message after reconnecting",
+    "no pop-ups asking which version to keep, the copies should just come out equal",
+    "like the automerge or yjs libraries, where typing offline always ends in the same text",
+    "i get the edits in another order than you, and we still see the same page",
+    "same updates, any order, same result",
+    "two kids stick the same stickers in their albums, and in the end the albums match"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Strong eventual consistency",
+      "url": "https://en.wikipedia.org/wiki/Strong_eventual_consistency",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A highly-available move operation for replicated trees",
+      "url": "https://martin.kleppmann.com/papers/move-op.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

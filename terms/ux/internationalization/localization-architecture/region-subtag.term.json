@@ -1,0 +1,31 @@
+{
+  "term": "Region subtag",
+  "aka": [],
+  "meaning": "The country part at the end of a short language code, such as GB in en-GB, which tells British from American English.",
+  "definition": "Optional language tag subtag naming a country or area with two letters or three digits.",
+  "phrases": [
+    "what does the BR in pt-BR stand for",
+    "mark our Spanish text as Mexican rather than from Spain",
+    "do I need the two capital letters after the dash in en-US",
+    "we need separate texts for portugal and brazil, how do i label them apart",
+    "microsoft addresses have en-us in them, what is the us bit",
+    "two capital letters for the country behind fr, like fr-CA",
+    "country letters after language code",
+    "i sort parcels, is the AT in de-AT the same as on mail to austria"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Language tags in HTML and XML (W3C)",
+      "url": "https://www.w3.org/International/articles/language-tags/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RFC 5646",
+      "url": "https://www.rfc-editor.org/rfc/rfc5646",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

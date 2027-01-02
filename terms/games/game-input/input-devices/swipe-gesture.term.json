@@ -1,0 +1,45 @@
+{
+  "term": "Swipe gesture",
+  "aka": ["swipe"],
+  "meaning": "You flick one finger quickly across the screen in a direction to turn to the next picture or make a game character jump or dodge.",
+  "definition": "Quick directional finger movement across a touch surface, recognized as a command.",
+  "phrases": [
+    "flick a finger left or right to turn to the next photo",
+    "control a phone game with quick finger flicks instead of buttons",
+    "runner on rails dodges trains when I flick sideways in Subway Surfers",
+    "my card game should feel like throwing pages aside, without a next button",
+    "tinder, left means no and right means yes",
+    "i whisk my finger over the glass and the next picture comes",
+    "quick finger stroke changes page",
+    "like wiping crumbs off the table, and the page goes away"
+  ],
+  "examples": [
+    {
+      "work": "Subway Surfers",
+      "kind": "game",
+      "year": 2012,
+      "how": "Flicks make the runner change lanes, jump and roll."
+    },
+    {
+      "work": "Fruit Ninja",
+      "kind": "game",
+      "year": 2010,
+      "how": "Finger strokes across the screen slice flying fruit."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Toast layout, animation, and interaction · gunnartorfis/sonner-native-toasts | Grepository",
+      "url": "https://www.greptile.com/grepository/gunnartorfis/sonner-native-toasts/docs/layout-animation-and-interaction",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Keystroke-level model",
+      "url": "https://en.wikipedia.org/wiki/Keystroke-level_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

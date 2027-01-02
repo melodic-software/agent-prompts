@@ -1,0 +1,51 @@
+{
+  "term": "Leaderboard",
+  "aka": ["high-score table", "high score list"],
+  "meaning": "After my game a list shows everybody's names in order of points, with the best on top, and I can see who is just above me.",
+  "definition": "Ranking of participants by score, time or another measure, best first.",
+  "phrases": [
+    "list of the top ten players with their points",
+    "show users how they rank compared with everyone else",
+    "type three letters after an arcade game to join the list",
+    "my quiz needs a screen that shows who is winning",
+    "kahoot shows the five best names after each question",
+    "names stand under each other with numbers, i am in place seven",
+    "ranking table highest points first",
+    "like the football table in the newspaper, but for my pub quiz"
+  ],
+  "examples": [
+    {
+      "work": "Geometry Wars: Retro Evolved 2",
+      "kind": "game",
+      "year": 2008,
+      "how": "Friends' scores are shown to beat in every mode."
+    },
+    {
+      "work": "Asteroids",
+      "kind": "game",
+      "year": 1979,
+      "how": "Players enter their initials beside their high scores."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Steamworks: Leaderboards",
+      "url": "https://partner.steamgames.com/doc/features/leaderboards",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "osu! client interface",
+      "url": "https://osu.ppy.sh/wiki/en/Client/Interface",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Score bug",
+      "url": "https://en.wikipedia.org/wiki/Score_bug",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

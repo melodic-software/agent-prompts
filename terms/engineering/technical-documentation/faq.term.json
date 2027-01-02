@@ -1,0 +1,43 @@
+{
+  "term": "FAQ",
+  "aka": ["Frequently asked questions"],
+  "meaning": "A page that lists the things people keep asking, with a short answer under each one.",
+  "definition": "Help page of common reader questions, each with a short answer.",
+  "phrases": [
+    "people keep emailing me the same questions",
+    "page with questions and answers about my product",
+    "collapsible list of common queries on a website",
+    "add a help section answering typical doubts",
+    "where are the usual questions about shipping and refunds",
+    "reduce support messages with a quick answers page",
+    "Q and A section at the bottom of landing page",
+    "common problems people ask about, listed with replies"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Checker Framework Manual",
+      "url": "https://checkerframework.org/manual/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Exploit Prediction Scoring System (EPSS)",
+      "url": "https://www.first.org/epss/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is Augmented Virtuality (AV)? How It Works and Uses",
+      "url": "https://unity.com/glossary/augmented-virtuality",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "First 2 Words: A Signal for the Scanning Eye - Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/first-2-words-a-signal-for-scanning/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

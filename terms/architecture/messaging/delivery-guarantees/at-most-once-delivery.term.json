@@ -1,0 +1,32 @@
+{
+  "term": "At-most-once delivery",
+  "aka": ["at-most-once semantics"],
+  "meaning": "Each message is sent a single time and never repeated, so nobody gets it twice, but it is simply gone if something fails on the way.",
+  "definition": "Delivery guarantee without redelivery: each message arrives once or not at all.",
+  "phrases": [
+    "some sensor readings just vanish and nobody sends them again",
+    "send it once and forget it, repeats are worse than gaps",
+    "live temperature display skips a value when the network drops",
+    "a missed position update is fine, an old one sent again would only confuse",
+    "mqtt with quality level 0, now and then a value is just missing",
+    "i pull the network cable for a second and those messages never show up later",
+    "no retries, no duplicates, loss okay",
+    "kid shouts it across the street a single time, heard or not",
+    "at-most-once"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Message Delivery Guarantees for Apache Kafka (Confluent)",
+      "url": "https://docs.confluent.io/kafka/design/delivery-semantics.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MQTT Version 3.1.1 (OASIS)",
+      "url": "https://docs.oasis-open.org/mqtt/mqtt/v3.1.1/os/mqtt-v3.1.1-os.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Base image",
+  "aka": ["parent image"],
+  "meaning": "The ready-made starting package, often a small operating system, that you build your own on top of.",
+  "definition": "Container image that a build starts from and adds its own layers to.",
+  "phrases": [
+    "what goes after FROM at the top of the file",
+    "choose a small starting system for my container",
+    "my package is huge because of what it starts from",
+    "security holes come from the thing I built on",
+    "ready-made foundation with the language already installed",
+    "should I start from alpine or debian",
+    "the bottom part my container is stacked on",
+    "starter picture for docker, which one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Base images",
+      "url": "https://docs.docker.com/build/building/base-images/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dependency and Container Scanning - Engineering Fundamentals Playbook",
+      "url": "https://microsoft.github.io/code-with-engineering-playbook/CI-CD/dev-sec-ops/dependency-and-container-scanning/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DevOps: The Complete Guide To Culture, Technology, And Tools | Octopus",
+      "url": "https://octopus.com/devops/devops-approach/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

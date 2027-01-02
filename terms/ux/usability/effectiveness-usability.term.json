@@ -1,0 +1,49 @@
+{
+  "term": "Effectiveness (usability)",
+  "aka": [],
+  "meaning": "Whether people manage to finish what they set out to do, and get it right, regardless of how long it takes.",
+  "definition": "Usability component: accuracy and completeness with which users achieve specified goals.",
+  "phrases": [
+    "can users actually complete the task correctly",
+    "measure whether people reach their goal at all",
+    "fast is not the point, did they get it right",
+    "one of the three parts of the ISO usability definition",
+    "how many finish without wrong results",
+    "does my checkout let people succeed",
+    "quality of outcomes when using the product",
+    "not efficiency, the other one about getting things done properly"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Orri Annex 2 System and software quality",
+      "url": "https://www.stjornarradid.is/media/fjarmalaraduneyti-media/media/utgafa/Orri_Annex_2_System_and_software_quality.pdf",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "NIST SP 800-63B",
+      "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "In use qualities from ISO/IEC 25010",
+      "url": "https://www.irit.fr/recherches/ICS/projects/twintide/upload/435.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "On the Evaluation of Military Simulations: Towards A Taxonomy of Assessment Criteria",
+      "url": "https://arxiv.org/pdf/2004.09340",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Extending Quality in Use to Provide a Framework for Usability Measurement",
+      "url": "https://link.springer.com/content/pdf/10.1007/978-3-642-02806-9_2.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    }
+  ]
+}

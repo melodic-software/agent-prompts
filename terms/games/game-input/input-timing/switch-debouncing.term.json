@@ -1,0 +1,31 @@
+{
+  "term": "Switch debouncing",
+  "aka": ["Debouncing", "debounce", "input debouncing"],
+  "meaning": "One press of a worn button sometimes counts as two, so the electronics or software ignore the rapid flickering right after the first contact.",
+  "definition": "Filtering of contact bounce from a mechanical switch so one press registers once.",
+  "phrases": [
+    "one press on my keyboard types the letter twice",
+    "ignore extra signals within a few milliseconds after a button is pushed",
+    "my homemade button box counts three presses for one",
+    "wired a push button to my board, and the counter jumps by three each time",
+    "the arduino example with the fifty millisecond wait for a button",
+    "on the scope the signal hops up and down a few times, then it is steady",
+    "ignore flicker after button contact",
+    "electrician: the contact clatters when i push once, how do i filter that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "2025 Fall G8 SD2 Design Doc",
+      "url": "https://creol.ucf.edu/wp-content/uploads/sites/2/2025/12/2025_Fall_G8_SD2_Design_Doc.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Debouncing",
+      "url": "https://en.wikipedia.org/wiki/Debouncing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

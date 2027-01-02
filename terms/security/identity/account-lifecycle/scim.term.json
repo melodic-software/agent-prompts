@@ -1,0 +1,31 @@
+{
+  "term": "SCIM",
+  "aka": ["System for Cross-domain Identity Management"],
+  "meaning": "A shared standard by which a company's staff directory automatically creates, updates and removes people's accounts in all the outside services they use.",
+  "definition": "Standard REST protocol and schema for provisioning users and groups across domains.",
+  "phrases": [
+    "New hires should automatically get accounts in every service we use",
+    "Which standard syncs our staff directory with outside web software?",
+    "A customer wants our app to add and remove users from their directory",
+    "enterprise client won't sign until their okta can create and remove users in our product",
+    "slack members appear and vanish by themselves whenever our azure directory changes",
+    "okta sends a post to /users on our server every time somebody gets hired",
+    "staff directory pushes users to apps",
+    "skim? skimming? the thing that copies our staff list into all the apps"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 7644: System for Cross-domain Identity Management: Protocol",
+      "url": "https://www.rfc-editor.org/rfc/rfc7644",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "System for Cross-domain Identity Management",
+      "url": "https://en.wikipedia.org/wiki/System_for_Cross-domain_Identity_Management",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

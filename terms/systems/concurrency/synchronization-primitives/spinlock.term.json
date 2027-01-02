@@ -1,0 +1,38 @@
+{
+  "term": "Spinlock",
+  "aka": ["Spin lock"],
+  "meaning": "Instead of going to sleep while something is taken, the waiting worker keeps asking \"free yet?\" nonstop, which is quick for tiny waits but burns processor time on long ones.",
+  "definition": "Lock whose waiters busy-wait, repeatedly checking until it is free, instead of sleeping.",
+  "phrases": [
+    "thread keeps checking in a tight loop until the resource is free",
+    "processor at full load although threads are only waiting",
+    "wait a few nanoseconds without the cost of going to sleep",
+    "my lock is held for a blink, putting the thread to bed takes longer than that",
+    "the linux kernel has this lock where the cpu just loops until it gets in",
+    "one core jumps to 100 percent while my thread does nothing but try the lock again",
+    "busy waiting lock, no sleep",
+    "like a kid in the back seat asking are we there yet without a pause"
+  ],
+  "examples": [
+    {
+      "work": "Linux kernel",
+      "kind": "software",
+      "year": null,
+      "how": "Uses such locks for short sections where sleeping is not allowed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Boost.Lockfree documentation",
+      "url": "https://www.boost.org/doc/libs/1_84_0/doc/html/lockfree.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Spinlock",
+      "url": "https://en.wikipedia.org/wiki/Spinlock",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "term": "Visual novel",
+  "aka": ["VN"],
+  "meaning": "You mostly read: drawn characters stand in front of a background, their words appear in a box below, and now and then your choice changes how the story goes.",
+  "definition": "Text-driven narrative game with character sprites, backgrounds, music and often branching routes.",
+  "phrases": [
+    "anime-style story game that is almost only reading",
+    "I want to read a story with pictures, music and different endings",
+    "what kind of game is Steins;Gate",
+    "i like anime and i like books and want something in between",
+    "doki doki literature club, cute poems and then it gets disturbing",
+    "i click, she says a line, i click again, and sometimes i must pick an answer",
+    "anime characters text box choices",
+    "a comic that asks me whom to kiss"
+  ],
+  "examples": [
+    {
+      "work": "Doki Doki Literature Club!",
+      "kind": "game",
+      "year": 2017,
+      "how": "A school romance told in text boxes turns disturbing."
+    },
+    {
+      "work": "Steins;Gate",
+      "kind": "game",
+      "year": 2009,
+      "how": "Phone messages to the past lead to different endings."
+    },
+    {
+      "work": "Phoenix Wright: Ace Attorney",
+      "kind": "game",
+      "year": 2001,
+      "how": "Court drama is read in dialogue, with evidence to present."
+    }
+  ],
+  "sources": [
+    {
+      "title": "NVL-mode script for The Question — Ren'Py Documentation",
+      "url": "https://www.renpy.org/doc/html/thequestion_nvl.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Interactive Fiction Games Introduction - Twine and Interactive Fiction Research - Research Guides at University of California Irvine",
+      "url": "https://guides.lib.uci.edu/twine/if-games",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Comprehensive Categorization Framework for Interactive Fiction Games",
+      "url": "https://digital.lib.washington.edu/researchworks/bitstreams/3b97fe41-511b-42fa-98e2-2e024ceb3189/download",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Visual novel",
+      "url": "https://en.wikipedia.org/wiki/Visual_novel",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Visual Novels: An Analysis - itch.io",
+      "url": "https://itch.io/blog/773422/visual-novels-an-analysis",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

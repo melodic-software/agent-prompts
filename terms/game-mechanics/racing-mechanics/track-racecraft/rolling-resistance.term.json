@@ -1,0 +1,31 @@
+{
+  "term": "Rolling resistance",
+  "aka": [],
+  "meaning": "Even on flat ground with no wind, a coasting car slowly loses speed because its wheels keep squashing and unsquashing, and soft ground makes it worse.",
+  "definition": "Resistance to a rolling wheel, mainly energy lost as tire and surface deform.",
+  "phrases": [
+    "my car slows much faster on sand when I release the gas",
+    "make wheels lose speed naturally when the player stops accelerating",
+    "why soft, underinflated bicycle tires are so tiring to pedal",
+    "my electric car loses range with too little air in the tires, which force eats it up",
+    "trains need so little energy because steel wheels on steel hardly squash",
+    "i take my foot off on a flat road and it still gets slower all by itself",
+    "coasting drag from tires not air",
+    "wheelbarrow with a half flat tire is a pain to push, what is that called"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Box2D documentation: Simulation",
+      "url": "https://box2d.org/documentation/md_simulation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rolling resistance",
+      "url": "https://en.wikipedia.org/wiki/Rolling_resistance",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

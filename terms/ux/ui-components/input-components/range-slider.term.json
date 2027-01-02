@@ -1,0 +1,31 @@
+{
+  "term": "Range slider",
+  "aka": ["dual-thumb slider", "two-thumb slider"],
+  "meaning": "A line with two handles that you drag to set the lowest and highest price, so that only things in between are shown.",
+  "definition": "Slider with two thumbs setting the lower and upper bounds of a range.",
+  "phrases": [
+    "line with two handles for lowest and highest price",
+    "let people filter by a minimum and a maximum in one control",
+    "setting the price limits when searching for a place on Airbnb",
+    "my shop has too many products, customers want to cut off both the cheap and the pricey ones",
+    "booking.com bar where i pull both ends until it fits my hotel budget",
+    "i pull the left knob and the right knob and the list gets shorter",
+    "from to bar two knobs",
+    "children's books for ages 6 to 9, like moving two beads on one string"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Slider (Multi-Thumb) Pattern (ARIA Authoring Practices Guide)",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/slider-multithumb/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MIDI Tools — Ableton Reference Manual Version 12 | Ableton",
+      "url": "https://www.ableton.com/en/live-manual/12/midi-tools/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

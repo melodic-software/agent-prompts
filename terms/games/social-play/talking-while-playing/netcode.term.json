@@ -1,0 +1,50 @@
+{
+  "term": "Netcode",
+  "aka": [],
+  "meaning": "What players praise or blame when an online match feels smooth or laggy: all the programming that keeps everyone's game in step over the internet.",
+  "definition": "Blanket term for a game's networking code, especially how it synchronizes players and hides latency.",
+  "phrases": [
+    "word for how well a game handles online play",
+    "the fighting game is great offline but online it feels terrible",
+    "which part of a game's code keeps players in step over the internet",
+    "reviews say the online part is bad, not the servers, not my line, then what",
+    "smash ultimate, everyone moans that online stutters and blames nintendo's programming",
+    "alone everything's smooth, against others it hops and hitches though my line is good",
+    "quality of online play programming",
+    "what's the word my son shouts when he loses and blames the internet bit of the game"
+  ],
+  "examples": [
+    {
+      "work": "Street Fighter 6",
+      "kind": "game",
+      "year": 2023,
+      "how": "Online fights were widely praised for feeling close to playing side by side."
+    },
+    {
+      "work": "Battlefield 4",
+      "kind": "game",
+      "year": 2013,
+      "how": "Players complained loudly about its online faults after release."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Netcode",
+      "url": "https://en.wikipedia.org/wiki/Netcode",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Explaining fighting game netcode (Infil)",
+      "url": "https://words.infil.net/w02-netcode.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How netcode works, and what makes 'good' netcode: Page 2 - Page 2 | PC Gamer",
+      "url": "https://www.pcgamer.com/netcode-explained/2/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

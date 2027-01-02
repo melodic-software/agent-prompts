@@ -1,0 +1,37 @@
+{
+  "term": "2:1 isometric line",
+  "aka": ["2:1 line"],
+  "meaning": "A slanted line of little squares that always goes two across and one up, used for the floor edges of blocky worlds seen from above at an angle.",
+  "definition": "Pixel line stepping two across per one up, the ground axis of isometric pixel art.",
+  "phrases": [
+    "which slope to use for tile edges in an angled city builder",
+    "my diagonal floor edges look bumpy, I want an even stair pattern",
+    "two squares sideways then one up, like roads in old tycoon games",
+    "the walls of my little room don't meet because my slanted lines have different steps",
+    "diagonal streets in simcity 2000, how steep are they in squares",
+    "two to the right, one up, two to the right, one up",
+    "slanted tile edge step pattern",
+    "i lay floors for a living, at which slope do the diamond tiles in these games lie"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Fundamentals of Isometric Pixel Art",
+      "url": "https://pixelparmesan.com/fundamentals-of-isometric-pixel-art/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pixelblog - 41 - Isometric Pixel art / by Raymond Schlitter",
+      "url": "https://www.slynyrd.com/blog/2022/11/28/pixelblog-41-isometric-pixel-art",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "1. Design & Illustration",
+      "url": "https://design.tutsplus.com/tutorials/create-an-isometric-pixel-art-house-in-adobe-photoshop--cms-22088",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

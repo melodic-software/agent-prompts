@@ -1,0 +1,31 @@
+{
+  "term": "Gram-Schmidt process",
+  "aka": ["Gram-Schmidt orthogonalization", "Gram-Schmidt orthonormalization"],
+  "meaning": "Straightening a set of slanted arrows one after another, by removing from each the part that runs along the earlier ones, until all are at right angles.",
+  "definition": "Method that orthogonalizes linearly independent vectors one by one, usually also normalizing them.",
+  "phrases": [
+    "make three almost square directions exactly square to each other again",
+    "my object's axes slowly become skewed after many small turns",
+    "fix an up direction that is not at a right angle to forward",
+    "my camera gets slowly squashed because its three arrows no longer stand square",
+    "the step in the learnopengl bumpy wall lesson that straightens the tangent arrow",
+    "i keep the first arrow, then take its share out of the second",
+    "make leaning arrows square again",
+    "carpenter, first beam stays, then i true up the second and third against it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Gram-Schmidt process",
+      "url": "https://en.wikipedia.org/wiki/Gram-Schmidt_process",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Normal Mapping - LearnOpenGL",
+      "url": "https://learnopengl.com/Advanced-Lighting/Normal-Mapping",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

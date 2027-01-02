@@ -1,0 +1,31 @@
+{
+  "term": "Head-of-line blocking",
+  "aka": ["HOL blocking"],
+  "meaning": "One slow or missing item at the front of a line holds up everything behind it, although the rest would be ready to go.",
+  "definition": "Queuing delay in which the first item of an ordered queue stalls all items behind it.",
+  "phrases": [
+    "one lost piece of data freezes all the other downloads",
+    "small quick requests wait behind one huge slow request",
+    "why does one slow file hold up the rest of the page",
+    "position updates stutter because the game waits for an old lost one",
+    "the problem that made them build http/3 on udp",
+    "all bars stop in the network tab and then jump ahead together",
+    "first item stuck, rest waits",
+    "granny counts coins at the till and ten of us stand behind her with one apple"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 9330: L4S Internet Service: Architecture",
+      "url": "https://www.rfc-editor.org/rfc/rfc9330",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Head-of-line blocking",
+      "url": "https://en.wikipedia.org/wiki/Head-of-line_blocking",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

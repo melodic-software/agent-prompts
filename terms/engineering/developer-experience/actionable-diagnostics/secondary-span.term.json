@@ -1,0 +1,25 @@
+{
+  "term": "Secondary span",
+  "aka": [],
+  "meaning": "An error message underlines the faulty spot, and also underlines another place that explains it, with a short note such as \"value was given away here\".",
+  "definition": "Diagnostic annotation on related source code that gives context for the primary error location.",
+  "phrases": [
+    "error message that also points to the earlier line that caused it",
+    "show the related code location next to the actual mistake",
+    "Rust errors underline a second place with dashes",
+    "users see what broke but not why, my error output should mark the cause too",
+    "that blue 'first borrow occurs here' line above the red one in rust",
+    "two bits of my code are marked in one error, a main one and a helper one",
+    "compiler error extra highlighted place note",
+    "teacher circles the mistake and also the earlier sentence it contradicts, in code"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Errors and lints, Rust Compiler Development Guide",
+      "url": "https://rustc-dev-guide.rust-lang.org/diagnostics.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

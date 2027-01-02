@@ -1,0 +1,31 @@
+{
+  "term": "Evaluator-optimizer",
+  "aka": ["Generator-critic", "Evaluator-optimizer loop"],
+  "meaning": "One AI writes a draft, a second one criticizes it, and the first improves it, round after round, until the critic is satisfied.",
+  "definition": "Workflow in which one model call generates and another evaluates and gives feedback, iteratively.",
+  "phrases": [
+    "use a second AI to criticize the first one's text until it's good",
+    "AI draft is mediocre at first, improve it automatically with feedback",
+    "translation is reviewed and rewritten several times by two AI roles",
+    "i'd like one ai to nag and another to rewrite until it's right",
+    "like whiplash, one plays, the other says not my tempo, but with two ais",
+    "one window writes, the other finds faults, back and forth a few times",
+    "writer ai, critic ai, several rounds",
+    "tailor pins, customer tries on, tailor corrects until it fits, done by two ais"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Building effective agents (Anthropic)",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Workflows and agents (LangGraph documentation)",
+      "url": "https://docs.langchain.com/oss/python/langgraph/workflows-agents",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

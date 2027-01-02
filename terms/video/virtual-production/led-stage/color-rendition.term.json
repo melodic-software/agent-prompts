@@ -1,0 +1,43 @@
+{
+  "term": "Color rendition",
+  "aka": ["color rendering"],
+  "meaning": "How true or wrong skin, cloth and paint look under a certain lamp, compared with how they look in daylight.",
+  "definition": "Effect of a light source on object colors, judged against a reference illuminant.",
+  "phrases": [
+    "skin looks sickly and pink under LED panels but fine in sunlight",
+    "which lamp makes clothes and faces look natural on camera",
+    "red dress turns dull orange when lit by the video wall",
+    "makeup looks right in the mirror and wrong under the stage lamps",
+    "yellow street lamps that make every parked car look the same gray",
+    "in the shop the socks looked black, outside they were blue",
+    "how natural colors look under lamp",
+    "cheap bulb makes my tomatoes look sick, the painter's expensive one doesn't"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Jointly Optimizing Color Rendition and In-Camera Backgrounds in an RGB Virtual Production Stage",
+      "url": "https://arxiv.org/pdf/2205.12403v2.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Color%20Reproduction%20in%20LED%20Wall%20Virtual%20Production%20Stages 20221010 02",
+      "url": "https://www.hdm-stuttgart.de/~froehlichj/CIC2022/Color%20Reproduction%20in%20LED%20Wall%20Virtual%20Production%20Stages_20221010_02.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Color rendering",
+      "url": "https://en.wikipedia.org/wiki/Color_rendering",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Color Fidelity in LED Volumes: Part Two",
+      "url": "https://theasc.com/article/color-fidelity-in-led-volumes-part-two/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

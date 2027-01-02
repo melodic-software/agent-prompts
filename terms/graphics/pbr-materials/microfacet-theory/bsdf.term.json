@@ -1,0 +1,38 @@
+{
+  "term": "BSDF",
+  "aka": ["bidirectional scattering distribution function"],
+  "meaning": "One complete rule for what a surface does with light arriving from any direction: how much goes in each direction, both bounced back and passed through.",
+  "definition": "BxDF describing all surface scattering of light, both reflection and transmission: BRDF plus BTDF.",
+  "phrases": [
+    "rule that covers both reflected light and light passing through",
+    "one material description for glass that mirrors and lets light in",
+    "what does the main material box in Blender calculate",
+    "separate rules for mirroring and see-through, or is there one for everything",
+    "the all-in-one surface from the blender donut tutorial, does glass and icing alike",
+    "every green box in blender ends with the same four letters, what are they",
+    "mirror and window math combined",
+    "i sell windows, some light returns, some goes in, what describes the whole split"
+  ],
+  "examples": [
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Its main material node is called Principled BSDF."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Surface Reflection, Physically Based Rendering, 4th edition",
+      "url": "https://pbr-book.org/4ed/Radiometry,_Spectra,_and_Color/Surface_Reflection",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bidirectional scattering distribution function",
+      "url": "https://en.wikipedia.org/wiki/Bidirectional_scattering_distribution_function",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

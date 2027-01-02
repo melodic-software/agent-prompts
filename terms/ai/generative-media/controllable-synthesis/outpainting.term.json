@@ -1,0 +1,50 @@
+{
+  "term": "Outpainting",
+  "aka": ["Image outpainting"],
+  "meaning": "Making a picture bigger than its frame: the computer invents what lies beyond the edges, so a tall photo becomes wide without cropping or stretching.",
+  "definition": "Generative extension of an image beyond its borders, matching scene, style and perspective.",
+  "phrases": [
+    "turn my upright photo into a wide banner without cutting anything off",
+    "AI that imagines the rest of the room outside the photo",
+    "how they filled the giant Sphere screen with The Wizard of Oz",
+    "heads are cut off at the top of my photo, add what's missing above",
+    "zoom out button in midjourney that shows more all around",
+    "i drag the border outward and new trees and sky show up",
+    "extend photo past its borders ai",
+    "what was next to the mona lisa, can the computer draw more of her room"
+  ],
+  "examples": [
+    {
+      "work": "The Wizard of Oz at Sphere",
+      "kind": "show",
+      "year": 2025,
+      "how": "AI extended the 1939 film's frames to fill the giant screen."
+    },
+    {
+      "work": "Adobe Photoshop",
+      "kind": "software",
+      "year": null,
+      "how": "Generative Expand fills the area added when the canvas grows."
+    },
+    {
+      "work": "DALL-E 2",
+      "kind": "software",
+      "year": null,
+      "how": "Its editor could extend famous paintings past their frames."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Outpainting",
+      "url": "https://huggingface.co/docs/diffusers/advanced_inference/outpaint",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Stable Diffusion",
+      "url": "https://en.wikipedia.org/wiki/Stable_Diffusion",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

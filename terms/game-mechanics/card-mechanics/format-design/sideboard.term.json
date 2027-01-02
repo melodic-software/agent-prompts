@@ -1,0 +1,62 @@
+{
+  "term": "Sideboard",
+  "aka": ["side deck"],
+  "meaning": "A small pile of extra cards that I bring to a tournament beside my main deck, to exchange some between games against the same opponent.",
+  "definition": "Reserve of cards outside the main deck, swappable in between games of a match.",
+  "phrases": [
+    "the extra 15 cards players bring next to their main deck",
+    "want spare cards ready for opponents my deck is weak against",
+    "what is the separate small pile at a Magic tournament for",
+    "where do i put the cards that are only useful against some opponents",
+    "yu-gi-oh tournament players have a main deck, an extra deck and one more pile for later duels",
+    "she keeps a small stack in the box that is not part of her deck",
+    "spare cards allowed at tournament",
+    "football fan asks if a card deck has a substitutes' bench"
+  ],
+  "examples": [
+    {
+      "work": "Yu-Gi-Oh! Trading Card Game",
+      "kind": "game",
+      "year": 1999,
+      "how": "Players may bring a Side Deck for use between duels."
+    },
+    {
+      "work": "Magic: The Gathering",
+      "kind": "game",
+      "year": 1993,
+      "how": "Tournament players bring up to fifteen extra cards in constructed formats."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Magic: The Gathering Comprehensive Rules",
+      "url": "https://media.wizards.com/2018/downloads/MagicCompRules%2020180810.pdf",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Sideboard (cards)",
+      "url": "https://en.wikipedia.org/wiki/Sideboard_(cards)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Complete Guide to Control Decks in Magic: the Gathering - Draftsim",
+      "url": "https://draftsim.com/mtg-control-deck/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game Balance Concepts | A continued experiment in game design and teaching",
+      "url": "https://gamebalanceconcepts.wordpress.com/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "List of Magic slang (MTG Wiki)",
+      "url": "https://mtg.wiki/page/List_of_Magic_slang",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

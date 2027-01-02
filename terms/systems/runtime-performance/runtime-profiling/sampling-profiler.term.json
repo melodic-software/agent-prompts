@@ -1,0 +1,31 @@
+{
+  "term": "Sampling profiler",
+  "aka": ["statistical profiler"],
+  "meaning": "A tool that finds what makes a program slow by peeking at it many times a second and counting what it was doing each time, barely slowing it down.",
+  "definition": "Profiler that records the call stack at intervals to estimate where time is spent.",
+  "phrases": [
+    "tool that peeks at my running program to see where time goes",
+    "find slow code without the measuring itself slowing everything down",
+    "which functions are busiest on our live server, with little extra load",
+    "what eats the cpu in production, i can't add timers or slow it down",
+    "py-spy looking at my running python process a hundred times a second",
+    "i pause the debugger ten times and it's nearly always in the same function",
+    "periodic stack snapshots, low overhead",
+    "boss looks into the workshop every minute and notes who does what, but for code"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Accurately Profiling Direct3D API Calls",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/direct3d9/accurately-profiling-direct3d-api-calls",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Statistical profiler",
+      "url": "https://en.wikipedia.org/wiki/Statistical_profiler",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

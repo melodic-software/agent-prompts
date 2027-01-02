@@ -1,0 +1,31 @@
+{
+  "term": "Thread-local storage",
+  "aka": ["TLS"],
+  "meaning": "A variable has one name everywhere in the code, but every worker gets its own private copy, so what one writes there the others never see.",
+  "definition": "Storage class giving each thread its own instance of a variable under a shared name.",
+  "phrases": [
+    "same variable name but every thread has its own value",
+    "global variable that threads do not overwrite for each other",
+    "keep the current user for each request without passing it everywhere",
+    "my static field gets mixed up between two web requests handled at the same moment",
+    "errno in c looks like one global but every thread sees its own error number",
+    "i set x to 5 in one thread and the other thread still prints zero",
+    "per thread global variable",
+    "all pupils have a drawer labelled pencils, but each one opens only their own"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "LLVM Language Reference Manual",
+      "url": "https://llvm.org/docs/LangRef.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Thread-local storage",
+      "url": "https://en.wikipedia.org/wiki/Thread-local_storage",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

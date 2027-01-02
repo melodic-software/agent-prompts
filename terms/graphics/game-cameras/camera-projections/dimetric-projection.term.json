@@ -1,0 +1,38 @@
+{
+  "term": "Dimetric projection",
+  "aka": [],
+  "meaning": "A box is shown slanted without shrinking in the distance; two of its three edge directions are shortened equally, the third by a different amount.",
+  "definition": "Axonometric projection foreshortening two axes equally and the third differently.",
+  "phrases": [
+    "slanted drawing where only two directions use the same scale",
+    "show the top of a box more strongly than its two sides",
+    "old strategy game looks slanted but its angles are not 30 degrees",
+    "want my tile map tilted flatter than usual, but left and right should stay alike",
+    "drawing class, width and height full, depth half, at 7 and 42 degrees",
+    "two faces of my cube look the same, the top one is squashed differently",
+    "two equal scales, third different",
+    "same ruler fits two edges of the sketched box, for the other edge i need another"
+  ],
+  "examples": [
+    {
+      "work": "SimCity 2000",
+      "kind": "game",
+      "year": 1993,
+      "how": "The slanted city view uses flat diamond tiles."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Axonometric projection",
+      "url": "https://en.wikipedia.org/wiki/Axonometric_projection",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Layman’s Guide To Projection in Videogames – Significant Bits",
+      "url": "https://significant-bits.com/a-laymans-guide-to-projection-in-videogames/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

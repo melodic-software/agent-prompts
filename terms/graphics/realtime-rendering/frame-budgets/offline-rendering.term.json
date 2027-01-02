@@ -1,0 +1,50 @@
+{
+  "term": "Offline rendering",
+  "aka": ["pre-rendering"],
+  "meaning": "Computer-made pictures are calculated in advance, with minutes or hours for each one, and later only played back, as in animated films.",
+  "definition": "Rendering ahead of playback, without real-time frame deadlines.",
+  "phrases": [
+    "spend hours on each picture because nobody needs to interact with it",
+    "how do animated films get light that no game can match",
+    "old adventure game with beautiful still backgrounds you cannot look around in",
+    "picture quality matters more than speed for my advert, it may cook all night",
+    "toy story frames each took hours on a room full of computers",
+    "pressed f12 in blender, went to bed, and in the morning there was one picture",
+    "slow high quality images calculated beforehand",
+    "like baking bread at night so it only has to be handed over in the morning"
+  ],
+  "examples": [
+    {
+      "work": "Final Fantasy VII",
+      "kind": "game",
+      "year": 1997,
+      "how": "Live characters walk over detailed backgrounds that were calculated beforehand."
+    },
+    {
+      "work": "Toy Story",
+      "kind": "film",
+      "year": 1995,
+      "how": "Every frame was calculated in advance on many computers."
+    },
+    {
+      "work": "Myst",
+      "kind": "game",
+      "year": 1993,
+      "how": "The player moves through an island of finished still pictures."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Improving the Realism of Real-Time Simulation of Fluids in Computer Games",
+      "url": "https://projekter.aau.dk/projekter/files/76946426/Thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pre-rendering",
+      "url": "https://en.wikipedia.org/wiki/Pre-rendering",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

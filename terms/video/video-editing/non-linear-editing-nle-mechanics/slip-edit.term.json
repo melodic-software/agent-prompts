@@ -1,0 +1,31 @@
+{
+  "term": "Slip edit",
+  "aka": ["slip", "slip trim"],
+  "meaning": "Keeping a clip's place and length in the video, but showing an earlier or later part of its recording inside that window.",
+  "definition": "Trim that changes which source frames a clip shows, keeping its timeline position and duration.",
+  "phrases": [
+    "clip has the right length but shows the wrong moment",
+    "show a later part of the recording without moving the clip",
+    "cutaway ends just before the smile, want the smile inside it",
+    "the shot sits perfectly but he blinks, i want other seconds from the same take",
+    "key y in premiere, the clip stays put but what's in it moves",
+    "the box doesn't move but the picture in the box does",
+    "same slot, different part of take",
+    "pulling a film strip along behind a window cut in cardboard, in my editor"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Perform slip edits in Premiere | Premiere",
+      "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/trim-clips/perform-slip-edits.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary - Apple Support",
+      "url": "https://support.apple.com/guide/final-cut-pro/ver90ba496f/10.6/mac/11.5.1",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

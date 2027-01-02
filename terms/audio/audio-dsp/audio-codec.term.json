@@ -1,0 +1,31 @@
+{
+  "term": "Audio codec",
+  "aka": [],
+  "meaning": "The method used to shrink sound files and unpack them again, trading size, quality and processing cost.",
+  "definition": "Software or hardware that encodes audio into compact data and decodes it for playback.",
+  "phrases": [
+    "which format should my game sounds be saved in",
+    "what makes an mp3 smaller than the original",
+    "sound files are too big for my app",
+    "method that compresses and unpacks audio",
+    "bluetooth headphones list different sound formats, what are they",
+    "pick between small files and clean quality",
+    "why does decoding music use so much processor",
+    "converting audio for web playback"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "FFmpeg Codecs Documentation",
+      "url": "https://ffmpeg.org/ffmpeg-codecs.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Definition of the Opus Audio Codec",
+      "url": "https://www.rfc-editor.org/rfc/rfc6716.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

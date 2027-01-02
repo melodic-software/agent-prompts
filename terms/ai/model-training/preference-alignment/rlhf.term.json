@@ -1,0 +1,43 @@
+{
+  "term": "RLHF",
+  "aka": ["reinforcement learning from human feedback"],
+  "meaning": "People rank an AI's answers, a judge program learns their taste, and the AI then practices by trial and reward to please that judge.",
+  "definition": "Alignment method that trains a reward model on human preferences, then optimizes a policy against it.",
+  "phrases": [
+    "how did chatbots become so polite and helpful",
+    "use people's rankings to train an AI through rewards",
+    "ChatGPT asks me which of two answers is better",
+    "people rate our bot's replies, how do i turn this into better behavior",
+    "workers sort four replies from best to worst, later the bot trains against a scorer",
+    "human rankings reward training chatbot",
+    "dog training with treats, but people vote on which bark deserves one"
+  ],
+  "examples": [
+    {
+      "work": "ChatGPT",
+      "kind": "software",
+      "year": null,
+      "how": "Was trained with human rankings of answers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Scaling Laws for Reward Model Overoptimization",
+      "url": "https://arxiv.org/abs/2210.10760",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reinforcement learning from human feedback",
+      "url": "https://en.wikipedia.org/wiki/Reinforcement_learning_from_human_feedback",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reward Models - RLHF Book",
+      "url": "https://rlhfbook.com/c/05-reward-models",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

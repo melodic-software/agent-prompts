@@ -1,0 +1,31 @@
+{
+  "term": "Global value numbering",
+  "aka": ["GVN"],
+  "meaning": "Each calculation in a function gets an identity tag; those certain to give equal results share a tag, even under different names, so repeats are replaced by the first result.",
+  "definition": "Optimization assigning equal numbers to provably equivalent values across a function to remove redundant computations.",
+  "phrases": [
+    "two differently named variables always hold the same result, why compute both",
+    "recognize equal calculations across a whole function and keep only one",
+    "compiler output shows my second identical formula simply disappeared",
+    "x = a + b and later y = b + a, does the compiler see they're equal",
+    "the llvm pass that finds equal results even when the names differ",
+    "each result gets a ticket, and the same ticket means no need to work it out again",
+    "spot equal results despite other names",
+    "twins with different name badges, and the compiler only feeds one of them"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "LLVM's Analysis and Transform Passes",
+      "url": "https://llvm.org/docs/Passes.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Global value numbering",
+      "url": "https://en.wikipedia.org/wiki/Global_value_numbering",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

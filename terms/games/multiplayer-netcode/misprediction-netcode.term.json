@@ -1,0 +1,31 @@
+{
+  "term": "Misprediction (netcode)",
+  "aka": ["prediction error"],
+  "meaning": "Your screen guessed what would happen before hearing from the server, guessed wrong, and has to correct itself.",
+  "definition": "Difference between a client's predicted state and the authoritative or actual one.",
+  "phrases": [
+    "my character snaps back a step in online play",
+    "the game guessed wrong about what the other player did",
+    "things jump after the server answers",
+    "predicted movement does not match the real result",
+    "why do opponents teleport when they change direction",
+    "my shot happened then got undone",
+    "local guess disagrees with the server",
+    "correction glitch in fighting games online"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Photon Fusion 2 | Features",
+      "url": "https://doc.photonengine.com/fusion/v2/addons/advanced-kcc/features",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Peeking into VALORANT's Netcode, Riot Games Technology",
+      "url": "https://technology.riotgames.com/news/peeking-valorants-netcode",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

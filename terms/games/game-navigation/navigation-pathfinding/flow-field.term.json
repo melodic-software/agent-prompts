@@ -1,0 +1,31 @@
+{
+  "term": "Flow field",
+  "aka": ["Flow field pathfinding"],
+  "meaning": "Every spot on the map has an arrow that shows which way to walk to one shared goal, so a huge army just follows the arrows.",
+  "definition": "Grid vector field giving every cell a direction toward a shared goal, computed once for all agents.",
+  "phrases": [
+    "hundreds of units going to one place make my game slow",
+    "arrows on every tile that show the way to the exit",
+    "strategy game armies that stream around obstacles like water",
+    "a thousand zombies run to one gate and working out each way is too slow",
+    "supreme commander 2 armies pour through each other like liquid",
+    "little arrows on the floor, each soldier goes where the one under him points",
+    "direction arrows per tile for crowds",
+    "leaves in a stream, the water tells each one where to go, but with soldiers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Crowd Pathfinding and Steering Using Flow Field Tiles (Game AI Pro)",
+      "url": "https://www.gameaipro.com/GameAIPro/GameAIPro_Chapter23_Crowd_Pathfinding_and_Steering_Using_Flow_Field_Tiles.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Flow Field Pathfinding for Tower Defense (Red Blob Games)",
+      "url": "https://www.redblobgames.com/pathfinding/tower-defense/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

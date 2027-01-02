@@ -1,0 +1,38 @@
+{
+  "term": "Image mask",
+  "aka": ["Mask", "Matte"],
+  "meaning": "A black-and-white shape laid over a picture that decides which parts show and which are hidden, without deleting anything, so the choice can be changed later.",
+  "definition": "Shape or grayscale image controlling which parts of another image are visible, nondestructively.",
+  "phrases": [
+    "hide part of a photo without erasing it, so I can bring it back",
+    "show a picture only inside the shape of a circle",
+    "paint black to hide and white to show parts of a layer",
+    "erased too much of my photo and can't get it back, there must be a safer way",
+    "photoshop's white rectangle next to the layer that you paint on with black",
+    "i scribbled gray on it and the photo got half see-through there",
+    "black white shape decides visibility",
+    "a stencil over the picture that i can cut differently any time"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Photoshop",
+      "kind": "software",
+      "year": null,
+      "how": "Layer masks hide parts of a layer without deleting them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Keying Node (Blender Manual)",
+      "url": "https://docs.blender.org/manual/en/4.2/compositing/types/keying/keying.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Matte (filmmaking)",
+      "url": "https://en.wikipedia.org/wiki/Matte_(filmmaking)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Text-to-video generation",
+  "aka": ["Text-to-video", "T2V"],
+  "meaning": "You type a description of a scene, and an AI makes a moving clip of it, with no camera and no starting picture.",
+  "definition": "Video generation conditioned only on a text prompt.",
+  "phrases": [
+    "type a sentence and get a short movie clip",
+    "I need footage of a whale over a city but can't film it",
+    "those clips online that someone made only by describing them",
+    "no camera, no actors, only an idea on paper, and i need a clip",
+    "openai's sora, the woman walking through neon tokyo",
+    "i write astronaut rides a horse and watch it happen as a little film",
+    "written idea becomes moving clip",
+    "can i tell the computer my dream and watch it on tv"
+  ],
+  "examples": [
+    {
+      "work": "Runway",
+      "kind": "software",
+      "year": null,
+      "how": "Offers clips generated from a prompt among its tools."
+    },
+    {
+      "work": "Sora",
+      "kind": "software",
+      "year": null,
+      "how": "Makes short clips from written descriptions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "OnlyFlow: Optical Flow based Motion Conditioning for Video Diffusion Models",
+      "url": "https://arxiv.org/html/2411.10501v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Text-to-video",
+      "url": "https://en.wikipedia.org/wiki/Text-to-video",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

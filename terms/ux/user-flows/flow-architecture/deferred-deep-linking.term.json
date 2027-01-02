@@ -1,0 +1,43 @@
+{
+  "term": "Deferred deep linking",
+  "aka": ["deferred deep link"],
+  "meaning": "Someone without the app taps a link to one product, installs the app from the store, and on first opening lands on that very product.",
+  "definition": "Deep linking that survives app installation, opening the linked content on first launch.",
+  "phrases": [
+    "after installing from a friend's link the app should open that same item",
+    "keep the original destination when people must visit the app store first",
+    "tapped a shared playlist, installed the music app, and landed on its home screen",
+    "we pay for ads about one shoe, and new app users land on the start page",
+    "branch.io or appsflyer thing that remembers the link through the app store",
+    "friend sends a recipe, i have to get the app first, then it opens exactly that recipe",
+    "link survives app install",
+    "like a cloakroom ticket for links: visit the store first, then get exactly my page"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What Is Deep Linking? Types and How It Works",
+      "url": "https://unity.com/glossary/deep-linking",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deferred deep linking",
+      "url": "https://en.wikipedia.org/wiki/Deferred_deep_linking",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deferred Deep Linking: How Does It Work?",
+      "url": "https://adapty.io/glossary/deferred-deep-linking/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Deferred Deep Linking and How Does It Work?",
+      "url": "https://www.appsflyer.com/glossary/deferred-deep-linking/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

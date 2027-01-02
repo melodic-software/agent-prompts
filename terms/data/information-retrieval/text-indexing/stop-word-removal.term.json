@@ -1,0 +1,37 @@
+{
+  "term": "Stop-word removal",
+  "aka": ["stopping", "stop-word filtering"],
+  "meaning": "Before text is searched or counted, very common little words like 'the' and 'of' are thrown out, because they match nearly everything.",
+  "definition": "Text analysis step that discards stop words before indexing or searching.",
+  "phrases": [
+    "throw out 'the' and 'and' before counting words",
+    "searching for the band 'The Who' finds nothing",
+    "clean up text so only meaningful words are left",
+    "my index gets bloated by 'and' and 'is', how do i keep them out",
+    "the old wordle word cloud site dropped 'and' and 'of' by itself",
+    "i typed 'to be or not to be' and it searched for nothing",
+    "delete filler words from text",
+    "telegram style: cross out every little word you don't want to pay for"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "AWS Glossary - AWS Glossary",
+      "url": "https://docs.aws.amazon.com/glossary/latest/reference/glos-chap.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Automatic subject indexing of text (IEKO)",
+      "url": "https://www.isko.org/cyclo/automatic.htm",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

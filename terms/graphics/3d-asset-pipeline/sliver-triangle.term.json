@@ -1,0 +1,43 @@
+{
+  "term": "Sliver triangle",
+  "aka": ["sliver"],
+  "meaning": "A long, needle-thin piece in a 3D surface that causes odd shading, flicker or errors.",
+  "definition": "Very thin, elongated triangle with at least one tiny angle, prone to precision and shading errors.",
+  "phrases": [
+    "long needle-like faces in my 3D model cause dark streaks",
+    "ugly shading after cutting a hole in a 3D shape",
+    "clean up extremely thin faces in an imported CAD model",
+    "my exported part shades strangely and the simulation complains about skinny faces",
+    "after a boolean in blender there are long splinter faces fanning out",
+    "i see tiny stretched faces like hairs where two corners nearly touch",
+    "very thin stretched face bad mesh",
+    "the spaghetti pointy bits in the model that make it look dirty"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Soft Bodies — physx 5.4.1 documentation",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.4.1/docs/SoftBodies.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Geometric Primitives - 3D Math Primer for Graphics and Game Development",
+      "url": "https://gamemath.com/book/geomprims.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "splashsurf: surface reconstruction for particle data",
+      "url": "https://github.com/InteractiveComputerGraphics/splashsurf",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

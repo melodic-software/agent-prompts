@@ -1,0 +1,38 @@
+{
+  "term": "Rack awareness",
+  "aka": [],
+  "meaning": "The system knows which computers stand in the same cabinet and puts copies of the data into different ones, so one failed cabinet does not take them all.",
+  "definition": "Placement of replicas and selection of sources according to nodes' physical rack locations.",
+  "phrases": [
+    "one power strip failed and all three copies were gone",
+    "spread copies so that they do not share one switch or cabinet",
+    "how does Hadoop decide which machines get the copies of a file",
+    "a single switch died and took every copy of our files with it",
+    "kafka has a broker.rack setting so that copies do not sit side by side",
+    "i tell the storage which cupboard each server is screwed into",
+    "copies in different server cabinets",
+    "never keep all your spare keys in the same drawer, but for server rooms"
+  ],
+  "examples": [
+    {
+      "work": "Apache Hadoop",
+      "kind": "software",
+      "year": null,
+      "how": "Spreads the copies of file blocks over more than one rack."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rack Awareness",
+      "url": "https://hadoop.apache.org/docs/stable/hadoop-project-dist/hadoop-common/RackAwareness.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Kafka Streams Architecture (Confluent)",
+      "url": "https://docs.confluent.io/platform/current/streams/architecture.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Stereo disparity",
+  "aka": ["Disparity", "Binocular disparity"],
+  "meaning": "How far the same thing shifts sideways between the left and the right eye's picture. Near things shift a lot, far things hardly at all.",
+  "definition": "Horizontal offset of a point between left and right views, larger for nearer points.",
+  "phrases": [
+    "my finger jumps sideways when I close one eye then the other",
+    "how many pixels an object moves between the left and right camera",
+    "why near things are doubled when I take off the 3D glasses",
+    "my 3d film hurts the eyes, are left and right picture too far apart",
+    "on view-master slides the front figure sits differently on each little picture",
+    "red and blue outlines are wide apart on the near tree, not on the hill",
+    "left right picture offset near far",
+    "why are there two thumbs when i look past my hand at the clock"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Binocular disparity",
+      "url": "https://en.wikipedia.org/wiki/Binocular_disparity",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Depth from Stereo",
+      "url": "https://github.com/IntelRealSense/librealsense/blob/master/doc/depth-from-stereo.md",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

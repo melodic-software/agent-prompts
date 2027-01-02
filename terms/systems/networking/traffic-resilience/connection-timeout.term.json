@@ -1,0 +1,37 @@
+{
+  "term": "Connection timeout",
+  "aka": ["connect timeout"],
+  "meaning": "How long a program keeps trying to reach another computer that does not respond at all before giving up, before anything has been requested.",
+  "definition": "Timeout on establishing a network connection, after which the client reports failure.",
+  "phrases": [
+    "app hangs for minutes when the other machine is switched off",
+    "give up quickly if the server cannot be reached at all",
+    "browser says the site took too long to respond",
+    "script should skip machines that are off rather than waiting two minutes each",
+    "curl setting to stop after five seconds if nobody picks up",
+    "it just spins, no error, and finally says nobody answered",
+    "seconds to wait for unreachable server",
+    "how many rings before i hang up when nobody comes to the phone"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Requests: Advanced Usage, Timeouts",
+      "url": "https://requests.readthedocs.io/en/latest/user/advanced/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Command-Line Reference",
+      "url": "https://bazel.build/reference/command-line-reference",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Timeouts, retries, and backoff with jitter",
+      "url": "https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

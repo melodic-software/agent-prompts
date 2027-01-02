@@ -1,0 +1,31 @@
+{
+  "term": "Digital signal processing",
+  "aka": ["DSP"],
+  "meaning": "Doing calculations on recorded sound or other measurements, stored as numbers, to clean, change or examine them.",
+  "definition": "Mathematical manipulation of sampled signals to filter, analyze or transform them.",
+  "phrases": [
+    "math a computer does to change recorded sound",
+    "how do headphones calculate away outside noise",
+    "write code that adds echo to my voice",
+    "my recordings have hiss and i want to write code removing it",
+    "like noise cancelling on airpods working out the opposite sound",
+    "a program multiplies and adds sample values and the sound changes",
+    "filter and analyze sampled signals mathematically",
+    "mechanic: the number crunching inside that box that cleans up the noise"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "F : Sound and Vibration Terms and Definitions",
+      "url": "https://www.acoustic-glossary.co.uk/definitions-f.htm",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

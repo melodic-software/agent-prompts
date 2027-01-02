@@ -1,0 +1,31 @@
+{
+  "term": "Light wrap",
+  "aka": [],
+  "meaning": "Let brightness and color from the new background spill softly over the rim of a cut-out person, so they seem to stand in that place.",
+  "definition": "Compositing technique that spills blurred background light onto foreground edges to integrate them.",
+  "phrases": [
+    "cut-out person in front of bright sky has hard, dark, pasted-looking edges",
+    "make background glow creep slightly over the outline of my subject",
+    "green screen actor does not seem to stand in the sunny window",
+    "bright window behind my host yet his contour stays crisp and dark like a paper doll",
+    "real photos against the sun, where the sky eats into the hair, i need that on my cutout",
+    "turned up a slider and the sunset started bleeding onto her shoulders",
+    "background glow over subject edges",
+    "puppet theater, the lamp behind should nibble at the puppet's rim, in a video"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Use the Green Screen Keyer effect in Final Cut Pro for Mac - Apple Support",
+      "url": "https://support.apple.com/guide/final-cut-pro/use-the-green-screen-keyer-effect-ver40b003bc/mac",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Boris FX Post-Production Blog",
+      "url": "https://borisfx.com/blog/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

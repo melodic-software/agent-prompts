@@ -1,0 +1,37 @@
+{
+  "term": "TERM environment variable",
+  "aka": ["TERM"],
+  "meaning": "A setting that holds the name of your kind of command window, so programs know which control codes for color, cursor movement and keys it understands.",
+  "definition": "Environment variable naming the terminal type, so programs send only supported control sequences.",
+  "phrases": [
+    "colors and arrow keys break after I connect to a server",
+    "tell programs what kind of command window I use",
+    "error says unknown terminal type over SSH",
+    "vim looks broken inside tmux until i export xterm-256color",
+    "tmux tells you to set it to screen-256color or tmux-256color",
+    "backspace prints weird ^? signs when i log in to the old machine",
+    "xterm-256color variable wrong value",
+    "a name tag that tells programs which screen they are talking to"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "term(7)",
+      "url": "https://man7.org/linux/man-pages/man7/term.7.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GoogleTest: Advanced Topics",
+      "url": "https://google.github.io/googletest/advanced.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Command Line Interface Guidelines",
+      "url": "https://clig.dev/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

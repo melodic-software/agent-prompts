@@ -1,0 +1,43 @@
+{
+  "term": "Single Ease Question",
+  "aka": ["SEQ"],
+  "meaning": "Right after trying something in a test, people are asked just one thing: how hard or easy was that, on a scale from one to seven?",
+  "definition": "One-item post-task questionnaire rating task difficulty on a seven-point scale.",
+  "phrases": [
+    "one quick question after each test task about how hard it was",
+    "measure how difficult each step felt without a long survey",
+    "seven point scale from very difficult to very easy",
+    "testers are tired of forms, may i ask just a single thing after each step",
+    "jeff sauro's seven point thing you ask right after a job in a test",
+    "i circled the five between very difficult and very easy, that was it",
+    "one item difficulty rating seven points",
+    "nurse asks how bad the pain is from one to ten, is there one for website chores"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "informational alert",
+      "url": "https://www.portland.gov/digital-services/playbook/discover/measure-parts-of-an-experience",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Measuring Perceived Usability (Nielsen Norman Group)",
+      "url": "https://www.nngroup.com/articles/measuring-perceived-usability/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Run a Single Ease Question (SEQ) test",
+      "url": "https://maze.co/templates/seq-test/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Discovering the Power of Single Ease Question (SEQ)",
+      "url": "https://blog.uxtweak.com/single-ease-question/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

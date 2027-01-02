@@ -1,0 +1,31 @@
+{
+  "term": "Concurrent marking",
+  "aka": [],
+  "meaning": "The automatic cleanup works out which objects are still in use while the program keeps running, so there is no long freeze for that search.",
+  "definition": "Marking of live objects by collector threads while application threads keep running.",
+  "phrases": [
+    "search for objects still in use without stopping the program",
+    "web page stutters while the browser looks for unused objects",
+    "find live objects on a helper thread while my code runs",
+    "finding what's still alive takes longer the more data i have, and users feel it",
+    "chrome's v8 looks through the javascript heap on side threads while the page runs",
+    "go trace shows a few gc workers busy while my own code keeps going",
+    "live object search in background",
+    "like taking stock in a shop without closing the doors"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Concurrent marking in V8",
+      "url": "https://v8.dev/blog/concurrent-marking",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Garbage-First (G1) Garbage Collector (Oracle)",
+      "url": "https://docs.oracle.com/en/java/javase/21/gctuning/garbage-first-g1-garbage-collector1.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

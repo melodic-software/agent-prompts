@@ -1,0 +1,31 @@
+{
+  "term": "A/A test",
+  "aka": ["A/A testing", "null test"],
+  "meaning": "You run a comparison in which both sides get exactly the same thing, to see whether your setup reports a difference that cannot exist.",
+  "definition": "Controlled experiment giving both groups the identical experience, to validate the experimentation system.",
+  "phrases": [
+    "both groups saw the same page, yet the tool shows a winner",
+    "can we trust our experiment software before we use it for real",
+    "compare the same build with itself to see how much results wobble",
+    "before i believe any numbers, i want proof the tool isn't making up winners",
+    "optimizely declared a winner although i had set up two identical pages",
+    "i split visitors in two, changed nothing, and the numbers still differ",
+    "identical versions, sanity check for tool",
+    "like weighing one apple on two scales to find out if the scales agree"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Controlled experiments on the web: survey and practical guide",
+      "url": "https://ai.stanford.edu/~ronnyk/2009controlledExperimentsOnTheWebSurvey.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Improving the Sensitivity of Online Controlled Experiments by Utilizing Pre-Experiment Data",
+      "url": "https://www.exp-platform.com/Documents/2013-02-CUPED-ImprovingSensitivityOfControlledExperiments.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "term": "Virtual memory",
+  "aka": [],
+  "meaning": "Every program thinks it has a large private stretch of memory, while the system maps it onto real chips and disk behind the scenes.",
+  "definition": "Memory management giving each process its own address space, mapped onto physical memory and disk.",
+  "phrases": [
+    "programs use more memory than my computer actually has",
+    "why can two processes use the same address safely",
+    "task manager shows huge committed numbers compared to real RAM",
+    "Windows setting for a paging file size",
+    "each app gets its own pretend memory space",
+    "disk is used when RAM runs out",
+    "operating systems class with page tables",
+    "fake RAM on the hard drive"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "A Guide to the Go Garbage Collector",
+      "url": "https://go.dev/doc/gc-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Anonymous RPC",
+      "url": "https://static.usenix.org/publications/library/proceedings/cinci93/full_papers/yarvin.txt",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Copy-on-write",
+      "url": "https://en.wikipedia.org/wiki/Copy-on-write",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memory Management Reference: Glossary R",
+      "url": "https://www.memorymanagement.org/glossary/r.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Virtual Memory? | IBM",
+      "url": "https://www.ibm.com/think/topics/virtual-memory",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

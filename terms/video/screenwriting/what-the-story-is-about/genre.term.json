@@ -1,0 +1,50 @@
+{
+  "term": "Genre",
+  "aka": ["story genre"],
+  "meaning": "The kind of story it is, such as western, horror or romantic comedy, which tells people roughly what to expect before they watch.",
+  "definition": "Category of stories sharing conventions of setting, character, plot, tone or theme.",
+  "phrases": [
+    "what do you call categories like horror, western and romantic comedy",
+    "nobody can tell what kind of movie my script is supposed to be",
+    "the labels a streaming service uses to group films by type",
+    "the festival form wants me to tick what type of film mine is",
+    "every shelf at the old blockbuster store had a sign like action or drama",
+    "i love films where detectives solve murders, what do you call such a sort",
+    "sort of story, crime or fantasy",
+    "music has rock, jazz and pop, what is that with films"
+  ],
+  "examples": [
+    {
+      "work": "Scream",
+      "kind": "film",
+      "year": 1996,
+      "how": "Characters discuss the rules of horror films while living through one."
+    },
+    {
+      "work": "Blazing Saddles",
+      "kind": "film",
+      "year": 1974,
+      "how": "Makes fun of the familiar elements of westerns."
+    },
+    {
+      "work": "Netflix",
+      "kind": "website",
+      "year": null,
+      "how": "Groups films and series into rows by type."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Film genre",
+      "url": "https://en.wikipedia.org/wiki/Film_genre",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "David Bordwell's website on cinema click for CV",
+      "url": "https://davidbordwell.net/blog/category/film-technique-widescreen/page/2",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

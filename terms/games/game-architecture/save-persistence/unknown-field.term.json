@@ -1,0 +1,37 @@
+{
+  "term": "Unknown field",
+  "aka": [],
+  "meaning": "An older program receives a piece of data that its own description of the format does not list, usually because a newer program added it.",
+  "definition": "Field present in received data but absent from the reader's schema, often from a newer version.",
+  "phrases": [
+    "an old app version opens a file with entries it has never heard of",
+    "keep extra data from newer versions when an older one saves",
+    "does an older program crash if the message contains something new",
+    "half our phones run last year's app and the server already sends a new entry",
+    "kubectl warns about an entry in my yaml that it does not recognize",
+    "my program ticks off everything it knows and one leftover has no name",
+    "unrecognized data from newer version",
+    "form has a box i have never seen, ignore it or pass it on"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Protocol Buffers: Language Guide (proto 3)",
+      "url": "https://protobuf.dev/programming-guides/proto3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Event Sourcing pattern",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/event-sourcing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Kubernetes API Concepts",
+      "url": "https://kubernetes.io/docs/reference/using-api/api-concepts/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

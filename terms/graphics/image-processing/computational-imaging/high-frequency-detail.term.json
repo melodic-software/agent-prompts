@@ -1,0 +1,31 @@
+{
+  "term": "High-frequency detail",
+  "aka": ["High frequencies"],
+  "meaning": "The finest parts of a picture, where brightness changes within a few dots: pores, hairs, grain, fabric threads, crisp edges; the first things to vanish when it is softened.",
+  "definition": "Image content with high spatial frequencies, where intensity changes rapidly, such as edges, texture and noise.",
+  "phrases": [
+    "pores and hairs disappear after smoothing a portrait",
+    "keep skin texture but even out the blotchy color",
+    "enlarged photo has the right shapes but no fine texture",
+    "the app made my face smooth as wax, i want the pores and little hairs back",
+    "fur and grass turn to mush first when i upload to youtube",
+    "tiny threads in the sweater are there in one photo and gone in the other",
+    "finest texture pores hair grain",
+    "in music it would be the hiss and cymbals, what is that in a picture"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "darktable 5.8 user manual - diffuse or sharpen",
+      "url": "https://docs.darktable.org/usermanual/5.8/en/module-reference/processing-modules/diffuse/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Frequency Filter - HIPR2, University of Edinburgh",
+      "url": "https://homepages.inf.ed.ac.uk/rbf/HIPR2/freqfilt.htm",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

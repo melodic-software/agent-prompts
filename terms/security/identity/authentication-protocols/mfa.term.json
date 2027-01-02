@@ -1,0 +1,44 @@
+{
+  "term": "MFA",
+  "aka": ["Multi-factor authentication"],
+  "meaning": "After the password, the site also wants a second, different kind of proof, such as a code from your phone, a fingerprint or a small key.",
+  "definition": "Authentication requiring two or more distinct factors: knowledge, possession or inherence.",
+  "phrases": [
+    "Site wants a code from my phone after the correct password",
+    "Protect accounts even when someone has stolen the password",
+    "Bank login needs my password and then a tap in its app",
+    "insurance company says our office logins need something on top of the password",
+    "steam wants the five letter code from my phone on a new pc",
+    "i type my password, then my phone buzzes and i have to copy six numbers",
+    "password plus phone code login",
+    "castle with two gates: first say the secret word, then show your ring"
+  ],
+  "examples": [
+    {
+      "work": "Steam",
+      "kind": "software",
+      "year": null,
+      "how": "Steam Guard asks for a code or confirmation besides the password."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Web Authentication Level 2, W3C",
+      "url": "https://www.w3.org/TR/webauthn-2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PCI SSC Glossary",
+      "url": "https://www.pcisecuritystandards.org/glossary/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Multi-factor authentication",
+      "url": "https://en.wikipedia.org/wiki/Multi-factor_authentication",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

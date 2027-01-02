@@ -1,0 +1,61 @@
+{
+  "term": "Matchmaking",
+  "aka": [],
+  "meaning": "You press play online and the game itself finds suitable opponents and teammates, ideally about as good as you.",
+  "definition": "Automatic grouping of waiting players into matches by skill, connection quality and other criteria.",
+  "phrases": [
+    "game automatically finds opponents as good as me",
+    "put online players of similar skill together",
+    "why am I always placed against much better players",
+    "my opponents crush me, i want fairer fights online",
+    "pressing find match in overwatch and waiting in a queue",
+    "a spinning searching icon, then ten strangers appear with similar ranks",
+    "automatic opponent pairing by skill",
+    "the computer picks who plays who, like a pe teacher making teams"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Matchmaking - PlayFab | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/gaming/playfab/multiplayer/matchmaking",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Play With Friends",
+      "url": "https://developers.facebook.com/documentation/games/retain/play-with-friends.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deterministic and Synchronous Computation Between Client and Server in Mobile Games",
+      "url": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/783d7d7c-8168-451b-a7e9-8de5a67db5a4/content",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of video game terms",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What I've learned about designing multiplayer games so far",
+      "url": "https://www.gamedeveloper.com/design/what-i-ve-learned-about-designing-multiplayer-games-so-far",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Queuing and Matchmaking | League of Legends Wiki",
+      "url": "https://wiki.leagueoflegends.com/en-us/Matchmaking",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Battleground - Warcraft Wiki - Your wiki guide to the World of Warcraft",
+      "url": "https://warcraft.wiki.gg/wiki/BGs",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

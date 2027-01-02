@@ -1,0 +1,38 @@
+{
+  "term": "Call-by-value",
+  "aka": ["CBV"],
+  "meaning": "What you hand over is worked out first, and the receiver gets its own copy of the result, so giving its copy something new leaves your original as it was.",
+  "definition": "Evaluation strategy that evaluates arguments before the call and passes the resulting values.",
+  "phrases": [
+    "changing the number inside the function does not change mine outside",
+    "are arguments calculated before the function starts",
+    "why did my swap function in C not swap anything",
+    "my function sets the score to zero but outside it is still 50",
+    "in java i set the parameter to 10 inside the method and my int stays 5",
+    "i gave x to the function, wrote x = 9 in there, and afterwards x was still old",
+    "function works on its own copy",
+    "they scribbled all over the photocopy, my own form is still clean, is that so in programs"
+  ],
+  "examples": [
+    {
+      "work": "Java",
+      "kind": "software",
+      "year": null,
+      "how": "Parameters receive copies of values, including copies of object references."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Stlc - Software Foundations",
+      "url": "https://softwarefoundations.cis.upenn.edu/plf-current/Stlc.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Call by value",
+      "url": "https://en.wikipedia.org/wiki/Call_by_value",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

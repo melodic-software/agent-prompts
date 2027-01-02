@@ -1,0 +1,31 @@
+{
+  "term": "Page writeback",
+  "aka": ["Dirty page writeback", "Writeback"],
+  "meaning": "Saved changes first stay in memory, and the system copies them to the disk a little later in the background.",
+  "definition": "Writing of dirty pages in the page cache to storage, usually deferred.",
+  "phrases": [
+    "Copying to a USB stick seems finished, but ejecting takes minutes",
+    "Control when changed file data really reaches the disk",
+    "Linux freezes for seconds while it catches up on writing files",
+    "app says saved, then power fails and the file is empty, when does it reach disk",
+    "the dirty_ratio number in linux tuning guides, what starts when it is reached",
+    "copy window says done but the light on the stick keeps blinking",
+    "changed data goes to disk later",
+    "waiter keeps my orders in his head and goes to the kitchen later, saving files too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Documentation for /proc/sys/vm/ (Linux kernel documentation)",
+      "url": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "No-I/O dirty throttling, LWN.net",
+      "url": "https://lwn.net/Articles/456904/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

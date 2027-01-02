@@ -1,0 +1,37 @@
+{
+  "term": "Optical flow retiming",
+  "aka": ["optical flow"],
+  "meaning": "Ordinary footage is slowed down smoothly: the computer follows how things move and invents the missing frames, which sometimes look wobbly or melted.",
+  "definition": "Retiming that estimates motion between frames and synthesizes new in-between frames from it.",
+  "phrases": [
+    "make normal footage into smooth slow motion without stutter",
+    "edges wobble and melt around moving legs in my slowed video",
+    "computer invents new frames between the real ones",
+    "i only filmed at 25 but want the splash to run slow like honey",
+    "twixtor makes skateboard tricks super slow out of normal video",
+    "the ball glides slowly, but the fence behind it goes like jelly",
+    "computed in-between frames slow motion",
+    "cartoonists draw the pictures in between, can the computer do that with real film"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Boris FX Post-Production Blog",
+      "url": "https://borisfx.com/blog/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Apply time interpolation methods in Premiere | Premiere",
+      "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/change-clip-speed/apply-time-interpolation-methods-to-adjust-clip-speed.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to Edit Slow-Motion Video | Frame Rates and Optical Flow | FilmDaft",
+      "url": "https://filmdaft.com/guide-how-to-edit-awesome-slow-motion-video-with-video-examples/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Data grid",
+  "aka": ["interactive grid"],
+  "meaning": "Inside a web page there is something like a spreadsheet: I move from cell to cell with the arrow keys and change values right there.",
+  "definition": "Interactive, keyboard-navigable grid of cells, often supporting editing, sorting and column resizing.",
+  "phrases": [
+    "spreadsheet-like area in a web app where I type into cells",
+    "move between cells with arrow keys and edit them in place",
+    "our stock software should let staff edit rows like in Excel",
+    "staff should correct stock numbers right in the browser, without a form for each one",
+    "like google sheets or airtable, but built into our own web page",
+    "i press the down arrow, type a number, press enter, and the next square lights up",
+    "excel-like cells inside website",
+    "battleship board where you can type into each square, on a web page"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Grid (Interactive Tabular Data and Layout Containers) Pattern",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/grid/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Row grouping, MUI X",
+      "url": "https://mui.com/x/react-data-grid/row-grouping/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "term": "Index buffer",
+  "aka": ["element buffer"],
+  "meaning": "A list of numbers that says which corner points form each triangle, so shared corners are stored only once.",
+  "definition": "GPU buffer of vertex indices that lets primitives share vertices.",
+  "phrases": [
+    "avoid storing the same corner point twice",
+    "list of numbers that says which points form each triangle",
+    "draw a cube with 8 points instead of 36",
+    "my model file takes too much memory because the corners repeat",
+    "the ebo thing in the learnopengl rectangle tutorial",
+    "i draw a square and list 0 1 2 2 3 0 to join the corners",
+    "reuse corner points by numbers list",
+    "like connect the dots where you write which dot numbers make each shape"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Vulkan specification: Acceleration Structures",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/accelstructures.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Geometry — physx 5.4.1 documentation",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.4.1/docs/Geometry.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "meshoptimizer documentation",
+      "url": "https://github.com/zeux/meshoptimizer",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

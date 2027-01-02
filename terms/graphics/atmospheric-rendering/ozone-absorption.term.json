@@ -1,0 +1,37 @@
+{
+  "term": "Ozone absorption",
+  "aka": [],
+  "meaning": "A high layer of gas that soaks up some colors, keeping the overhead sky deep blue around sunset.",
+  "definition": "Atmosphere model term for ozone absorbing green to red light, deepening blue skies at twilight.",
+  "phrases": [
+    "twilight sky looks yellowish green instead of deep blue",
+    "realistic blue overhead after sunset in my sky shader",
+    "extra gas layer in atmosphere rendering that removes orange",
+    "sky colors at dusk are wrong compared with photos",
+    "Hillaire sky parameters, the third one besides air and haze",
+    "purple blue evening sky physics",
+    "the high gas that tints the sky at blue hour",
+    "missing component in my planet atmosphere shader"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Sky Atmosphere Component in Unreal Engine | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/sky-atmosphere-component-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "A Fitted Radiance and Attenuation Model for Realistic Atmospheres",
+      "url": "https://cgg.mff.cuni.cz/wp-content/uploads/2021/05/atmo_model.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "A Physically-Based Spatio-Temporal Sky Model",
+      "url": "https://graphics.unizar.es/papers/Guimera2018spatio.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    }
+  ]
+}

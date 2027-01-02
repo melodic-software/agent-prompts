@@ -1,0 +1,37 @@
+{
+  "term": "Donut chart",
+  "aka": ["doughnut chart", "ring chart"],
+  "meaning": "A circle divided into shares of a total, but with a hole in the middle, where often one big number stands.",
+  "definition": "Pie chart with a hollow center, showing parts of a whole as ring segments.",
+  "phrases": [
+    "round graph with a hole and a number in the center",
+    "show shares of a budget as a ring with the total inside",
+    "colored ring in my phone that shows what fills the storage",
+    "the middle of my cake chart is wasted, i want to write the sum there",
+    "Digital Wellbeing on Android has a colored circle of my apps with today's hours inside",
+    "it looks like a tire with differently colored pieces",
+    "cake chart with empty middle",
+    "mama, the graph that looks like a bagel with colors"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Animated Transitions in Statistical Data Graphics (Heer and Robertson, 2007)",
+      "url": "https://vis.stanford.edu/files/2007-AnimatedTransitions-InfoVis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Donut chart",
+      "url": "https://en.wikipedia.org/wiki/Donut_chart",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dashboards: Making Charts and Graphs Easier to Understand",
+      "url": "https://www.nngroup.com/articles/dashboards-preattentive/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

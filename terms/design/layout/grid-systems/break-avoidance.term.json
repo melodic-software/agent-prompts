@@ -1,0 +1,25 @@
+{
+  "term": "Break avoidance",
+  "aka": [],
+  "meaning": "A picture with its caption, a small table or a box is kept whole and moves to the next page or column instead of being cut in two.",
+  "definition": "CSS fragmentation control that discourages breaks inside or between boxes.",
+  "phrases": [
+    "My table is cut in half between two printed pages",
+    "I want a heading to stay on the same page as its text",
+    "Cards are split across two columns in my web page",
+    "printed invoice has the total on one sheet and its label on the next",
+    "word has a tick box keep lines together, i want that for my web page",
+    "i print and the photo is on page two, its caption on page three",
+    "do not split box across pages",
+    "movers never saw a sofa in half to fill the truck, it waits for the next one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "> Documentation index: https://developer.chrome.com/docs/chromium/llms.txt",
+      "url": "https://developer.chrome.com/docs/chromium/renderingng-fragmentation.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Karplus-Strong synthesis",
+  "aka": ["Karplus-Strong algorithm", "Karplus-Strong"],
+  "meaning": "A short burst of noise goes round in a tiny loop that softens it each time, and out comes a surprisingly real plucked string.",
+  "definition": "Physical modeling synthesis of plucked strings: a noise burst recirculates through a filtered delay line.",
+  "phrases": [
+    "Make a guitar-like pluck in code with only a few lines",
+    "Noise burst that turns into a plucked string, how does that work?",
+    "Simple school programming project that sounds like a harp or guitar",
+    "my tiny game needs a banjo sound but there is no room for sound files",
+    "the princeton guitar hero homework where random numbers turn into a string",
+    "i fill a short list with random numbers, keep averaging neighbors, and hear a harp",
+    "looped random noise becomes string",
+    "how can a shhh go round in circles and come out as a pling"
+  ],
+  "examples": [
+    {
+      "work": "Silicon Valley Breakdown",
+      "kind": "music",
+      "year": 1982,
+      "how": "David Jaffe's tape piece is built from such computer-made plucked strings."
+    }
+  ],
+  "sources": [
+    {
+      "title": "physmodels - Faust Libraries",
+      "url": "https://faustlibraries.grame.fr/libs/physmodels/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "9 Digital Signal Processing",
+      "url": "https://www.tonmeister.ca/main/textbook/intro_to_sound_recordingch10.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Synthesis Chapter Four: Filters",
+      "url": "https://cmtext.com/synthesis/chapter4_filters.php",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Karplus-Strong algorithm",
+      "url": "https://en.wikipedia.org/wiki/Karplus-Strong_algorithm",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

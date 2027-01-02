@@ -1,0 +1,31 @@
+{
+  "term": "DTO",
+  "aka": ["Data transfer object"],
+  "meaning": "A plain bundle of values with no behavior, made only to carry information in one trip from one program or layer to another.",
+  "definition": "Behaviorless object that carries data between processes or layers.",
+  "phrases": [
+    "simple object that only carries values between server and app",
+    "send everything in one call instead of many small ones",
+    "my API exposes internal objects including the password field",
+    "renaming a database column broke the phone app, i want a separate shape for sending",
+    "a java record with nothing but fields that jackson turns into json",
+    "a class with only fields, filled on one side and unpacked on the other",
+    "plain fields class for api response",
+    "an envelope cannot do anything, it just carries the letter"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Data transfer object",
+      "url": "https://en.wikipedia.org/wiki/Data_transfer_object",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data Transfer Object",
+      "url": "https://martinfowler.com/eaaCatalog/dataTransferObject.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

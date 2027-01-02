@@ -1,0 +1,31 @@
+{
+  "term": "Printer lights",
+  "aka": [],
+  "meaning": "I want to shift a whole movie picture brighter, darker or toward red, green or blue in small, equal, numbered steps, as film labs did when copying negatives.",
+  "definition": "Red, green and blue exposure settings, in points, for printing film negative; emulated in digital grading.",
+  "phrases": [
+    "make a shot slightly warmer in fixed repeatable steps",
+    "add the same amount of red to shadows and highlights alike",
+    "how film labs adjusted color before computers",
+    "i want to tell my assistant plus two red, minus one blue, and get exactly that",
+    "number pad keys in davinci resolve that add a tiny bit of red, green or blue",
+    "each key press makes the whole picture one notch greener or darker",
+    "film lab color steps points",
+    "semitones on a piano, but for making a film redder or bluer"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Color grading",
+      "url": "https://en.wikipedia.org/wiki/Color_grading",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

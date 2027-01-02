@@ -1,0 +1,49 @@
+{
+  "term": "Time step",
+  "aka": ["dt"],
+  "meaning": "How big a slice of time the simulation jumps forward each time it recalculates; big jumps are faster but can break things.",
+  "definition": "Interval of simulated time by which a simulation advances in one update.",
+  "phrases": [
+    "simulation explodes when I make it skip further ahead",
+    "how much time passes between each physics calculation",
+    "fast objects jump through walls between updates",
+    "the dt number in a physics loop, what is it",
+    "slow the calculation into smaller jumps for stability",
+    "water simulation goes crazy when the computer lags",
+    "setting for how far forward each calculation moves",
+    "results change depending on how often I update the math"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "MuJoCo documentation: Computation",
+      "url": "https://mujoco.readthedocs.io/en/stable/computation/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Physics-Based Simulation",
+      "url": "https://phys-sim-book.github.io/print.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Stable Proportional-Derivative Controllers",
+      "url": "https://www.cc.gatech.edu/~turk/my_papers/stable_pd.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Update Method · Sequencing Patterns · Game Programming Patterns",
+      "url": "https://gameprogrammingpatterns.com/update-method.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems, Chapter 38: Fast Fluid Dynamics Simulation on the GPU",
+      "url": "https://developer.nvidia.com/gpugems/gpugems/part-vi-beyond-triangles/chapter-38-fast-fluid-dynamics-simulation-gpu",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

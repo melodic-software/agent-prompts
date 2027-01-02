@@ -1,0 +1,31 @@
+{
+  "term": "EV100",
+  "aka": ["Exposure value at ISO 100"],
+  "meaning": "A single number for how bright a scene is, worked out for one agreed standard sensitivity, so night scenes, rooms and sunlight can be compared.",
+  "definition": "Exposure value referenced to ISO 100, also used to state scene brightness.",
+  "phrases": [
+    "number for scene brightness that is about 15 in full sun",
+    "set realistic brightness for sun and lamps in my game engine",
+    "light meter number that ignores which sensitivity my camera uses",
+    "my game's street lamps look brighter than the noon sun, which values are realistic",
+    "the minimum and maximum brightness numbers in unreal's eye adaptation settings",
+    "table says candle 4, office 8, sunny beach 15, what scale is that",
+    "scene brightness scale fixed sensitivity",
+    "i plan office lights in lux, what number do render people use instead"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Auto Exposure in Unreal Engine | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/auto-exposure-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Physical light and camera units - Godot documentation",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/physical_light_and_camera_units.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

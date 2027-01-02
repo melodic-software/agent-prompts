@@ -1,0 +1,31 @@
+{
+  "term": "Service time",
+  "aka": [],
+  "meaning": "How long the actual work on one request takes once its turn has come, leaving out all the time it stood in line before.",
+  "definition": "Time a server spends actively processing one request, excluding queueing delay.",
+  "phrases": [
+    "how long one request takes once it is finally being handled",
+    "split slow responses into waiting in line and real work",
+    "checkout line is long but each customer only takes a minute",
+    "leaving the wait aside, how many ms does my database really need for one query",
+    "old iostat column svctm, how long the disk itself is busy with a request",
+    "from the moment the cashier scans my first item until i have paid",
+    "pure processing duration without waiting",
+    "a haircut takes twenty minutes however full the barbershop is, those twenty minutes"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Queueing theory",
+      "url": "https://en.wikipedia.org/wiki/Queueing_theory",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "On Coordinated Omission",
+      "url": "https://www.scylladb.com/2021/04/22/on-coordinated-omission/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

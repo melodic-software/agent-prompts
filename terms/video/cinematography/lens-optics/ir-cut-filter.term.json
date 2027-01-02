@@ -1,0 +1,44 @@
+{
+  "term": "IR-cut filter",
+  "aka": ["infrared cut-off filter", "hot mirror"],
+  "meaning": "A thin glass in front of the camera's chip keeps out invisible heat-side light that would turn black cloth brownish or purple.",
+  "definition": "Filter that passes visible light but blocks infrared, which sensors record and eyes cannot see.",
+  "phrases": [
+    "black jacket looks brownish purple on camera",
+    "block the invisible light that spoils my video's colors",
+    "why does a security camera click when it switches to night view",
+    "tuxedos come out wine colored as soon as i use very dark glass",
+    "raspberry pi night camera makes the lawn pink by day, which part is missing",
+    "the tv remote blinks on one camera's screen but not on the other, why",
+    "glass against heat rays, camera chip",
+    "mechanic, black car seats look brown in my videos, is there a part for that"
+  ],
+  "examples": [
+    {
+      "work": "Leica M8",
+      "kind": "device",
+      "year": null,
+      "how": "Its weak infrared blocking turned some black fabrics purple"
+    }
+  ],
+  "sources": [
+    {
+      "title": "2025 Fall G8 SD2 Design Doc",
+      "url": "https://creol.ucf.edu/wp-content/uploads/sites/2/2025/12/2025_Fall_G8_SD2_Design_Doc.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Infrared cut-off filter",
+      "url": "https://en.wikipedia.org/wiki/Infrared_cut-off_filter",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Variable ND Filter | Variable vs Fixed vs Internal ND | FilmDaft",
+      "url": "https://filmdaft.com/what-is-a-variable-nd-filter-a-guide-for-filmmakers/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

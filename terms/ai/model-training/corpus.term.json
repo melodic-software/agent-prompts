@@ -1,0 +1,37 @@
+{
+  "term": "Corpus",
+  "aka": [],
+  "meaning": "A large gathered body of documents or examples that a system learns from, searches or is fed.",
+  "definition": "Body of texts or other samples collected for training, retrieval, analysis or testing.",
+  "phrases": [
+    "the big pile of text a model learns from",
+    "what do you call all the documents my chatbot searches",
+    "collection of example files fed to a testing tool",
+    "body of writing used to study language",
+    "set of sample inputs we keep and grow",
+    "all our articles gathered for the search system",
+    "copus or corpse of data, linguistics word",
+    "large set of writing collected for analysis"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sampling-Bias-Corrected Neural Modeling for Large Corpus Item Recommendations",
+      "url": "https://research.google/pubs/sampling-bias-corrected-neural-modeling-for-large-corpus-item-recommendations/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Text segmentation",
+      "url": "https://en.wikipedia.org/wiki/Text_segmentation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Round-robin sampling",
+  "aka": ["round robin", "round-robin playback"],
+  "meaning": "Several recordings of the same note or hit take turns in a fixed order, so quick repeats do not sound like one copied recording.",
+  "definition": "Cycling through alternate samples of the same note or hit on successive triggers.",
+  "phrases": [
+    "fast drum rolls on my keyboard sound like a machine gun",
+    "rotate through four recordings of the same snare hit",
+    "virtual violin where repeating one key sounds slightly different each time",
+    "my sampled snare sounds fake when i play sixteen hits fast",
+    "kontakt drums that go through several takes when i hammer one pad",
+    "i press the same key and it goes take one, take two, take three, take one",
+    "alternate samples for repeated notes",
+    "four bakers serve one customer each and then start over, but with drum hits"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "seq_position, SFZ Format",
+      "url": "https://sfzformat.com/opcodes/seq_position/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The More You Bow - String bowing techniques explained",
+      "url": "https://www.timusic.net/debreved/guide-to-a-good-bow-job/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "10 Great Brass Sample Libraries — Pro Audio Files",
+      "url": "https://theproaudiofiles.com/brass-libraries/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Partition offset",
+  "aka": ["message offset", "offset"],
+  "meaning": "The running number that each message gets within its lane of a stored stream, which shows its place there and lets a reader say how far it has got.",
+  "definition": "Sequential number identifying a message's position within a partition.",
+  "phrases": [
+    "what is the number next to each message in Kafka",
+    "start reading the stream again from one exact message",
+    "tell how many messages my reader still has ahead of it",
+    "i need to jump straight to record 48213 in the stream to look at it",
+    "kafka tool shows partition 2 and then a number that keeps climbing, what is it",
+    "every new record is counted one higher than the last one in its shard",
+    "sequential position number of stream record",
+    "like page numbers, but each of the six notebooks counts from zero by itself"
+  ],
+  "examples": [
+    {
+      "work": "Apache Kafka",
+      "kind": "software",
+      "year": null,
+      "how": "Every record in a partition has an offset."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Features and terminology in Azure Event Hubs",
+      "url": "https://learn.microsoft.com/en-us/azure/event-hubs/event-hubs-features",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Questioning the Lambda Architecture",
+      "url": "https://www.oreilly.com/radar/questioning-the-lambda-architecture/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

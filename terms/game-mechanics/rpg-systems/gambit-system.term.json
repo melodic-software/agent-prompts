@@ -1,0 +1,51 @@
+{
+  "term": "Gambit system",
+  "aka": ["gambits"],
+  "meaning": "You write each teammate a ranked list of if-then orders, such as heal anyone below half health, and they then fight by themselves accordingly.",
+  "definition": "Party AI control using prioritized condition-action lists for each ally in combat, as in Final Fantasy XII.",
+  "phrases": [
+    "make my healer automatically heal anyone below half health",
+    "let players set rules for what teammates do in a fight",
+    "the list of conditions for party members in Final Fantasy XII",
+    "i'm tired of telling each teammate every single move",
+    "dragon age origins screen where i tell friends when to drink a potion",
+    "first line says ally under half, cure, second line says nearest foe, attack",
+    "if then orders party members list",
+    "programming my priest like a washing machine"
+  ],
+  "examples": [
+    {
+      "work": "Dragon Age: Origins",
+      "kind": "game",
+      "year": 2009,
+      "how": "Companions follow ordered lists of conditions and actions"
+    },
+    {
+      "work": "Final Fantasy XII",
+      "kind": "game",
+      "year": 2006,
+      "how": "Party members act on ranked lists of targets and actions"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Do More With Less - Accessible Games",
+      "url": "https://accessible.games/accessible-player-experiences/access-patterns/do-more-with-less/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Exploring the Design of Companions in Video Games",
+      "url": "https://www.medien.informatik.uni-muenchen.de/pubdb/publications/pub/bouquet2018mindtrek/bouquet2018mindtrek.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Final Fantasy XII",
+      "url": "https://en.wikipedia.org/wiki/Final_Fantasy_XII",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

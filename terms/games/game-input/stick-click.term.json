@@ -1,0 +1,31 @@
+{
+  "term": "Stick click",
+  "aka": ["L3/R3", "thumbstick button"],
+  "meaning": "Pushing a controller thumb stick straight down until it clicks.",
+  "definition": "Button activated by pressing an analog stick down into the controller.",
+  "phrases": [
+    "press the little joystick in to sprint",
+    "what button is pushing down on the thumbstick",
+    "the control prompt shows L3, what is that",
+    "crouch by pressing in the right stick",
+    "I keep accidentally activating it while aiming",
+    "the joysticks on my gamepad also push in",
+    "extra button hidden under the thumb controls",
+    "game says click the stick to mark enemies"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DualSense",
+      "url": "https://en.wikipedia.org/wiki/DualSense",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Avoid / provide alternatives to requiring buttons to be held down",
+      "url": "https://gameaccessibilityguidelines.com/avoid-provide-alternatives-to-requiring-buttons-to-be-held-down/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

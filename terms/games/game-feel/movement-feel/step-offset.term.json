@@ -1,0 +1,31 @@
+{
+  "term": "Step offset",
+  "aka": ["step height"],
+  "meaning": "The greatest height of a curb or stair that a game character walks onto by itself, without a jump; anything higher stops them.",
+  "definition": "Maximum ledge height a character controller climbs automatically while walking; taller ledges block movement.",
+  "phrases": [
+    "character gets stuck on tiny curbs and door sills",
+    "player should walk up stairs without jumping",
+    "setting for how high a ledge my character climbs automatically",
+    "my player has to hop over every doormat, he should just walk onto it",
+    "in minecraft you walk up half slabs but must jump for full blocks",
+    "ankle high he just walks up, knee high he stops",
+    "maximum curb height without jumping",
+    "wheelchair user: how tall a doorstep does a game person get over by himself"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CharacterController.stepOffset (Unity Scripting API)",
+      "url": "https://docs.unity3d.com/ScriptReference/CharacterController-stepOffset.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Character Controllers (NVIDIA PhysX documentation)",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.1.0/docs/CharacterControllers.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

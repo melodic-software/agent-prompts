@@ -1,0 +1,38 @@
+{
+  "term": "Character limit",
+  "aka": ["character cap"],
+  "meaning": "A text field or dialogue box accepts only so many letters, so writers and translators must fit their wording into that number.",
+  "definition": "Maximum number of characters that a field, database, layout or platform allows in a text.",
+  "phrases": [
+    "the box will not let me type any more letters",
+    "tell translators how long a button label may be",
+    "my post is too long and the counter turned red",
+    "the german sentence is far too long for the speech bubble in our game",
+    "twitter would only let me write 280",
+    "i keep typing and a small number counts down to zero",
+    "maximum letters allowed in field",
+    "like a telegram in the old days, you only get so much room"
+  ],
+  "examples": [
+    {
+      "work": "Twitter",
+      "kind": "website",
+      "year": null,
+      "how": "Made short posts with a fixed maximum length famous"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Character count",
+      "url": "https://design-system.service.gov.uk/components/character-count/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Character limit",
+      "url": "https://en.wikipedia.org/wiki/Character_limit",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

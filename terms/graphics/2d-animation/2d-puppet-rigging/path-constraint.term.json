@@ -1,0 +1,25 @@
+{
+  "term": "Path constraint",
+  "aka": [],
+  "meaning": "In a flat jointed figure, a tail, snake or rope is made to follow a curved line; reshape that line, and the whole chain bends with it.",
+  "definition": "Rigging constraint that positions and rotates a bone chain along an editable path.",
+  "phrases": [
+    "make a drawn tail follow a curve I can bend",
+    "snake body should slide along a drawn line in my animation",
+    "posing every joint of a long 2D tentacle takes forever",
+    "the elephant trunk has fifteen joints, i want to bend it with one curve",
+    "long dragon at chinese new year, whole body bends along one wavy line",
+    "i drag a curvy line and the chain of bones lies down on it",
+    "chain of joints follows curve",
+    "plumbers bend the pipe and the hose inside goes along, can a drawn tail"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Path constraints - Spine User Guide",
+      "url": "https://esotericsoftware.com/spine-path-constraints",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

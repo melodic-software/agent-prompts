@@ -1,0 +1,37 @@
+{
+  "term": "Narrow phase",
+  "aka": ["narrow-phase collision detection"],
+  "meaning": "The second, exact check in a game's bump detection: only for pairs that are already known to be close, it finds out whether and where they really touch.",
+  "definition": "Phase of collision detection that tests candidate pairs with exact shapes and generates contact manifolds.",
+  "phrases": [
+    "exact check after the quick search for nearby objects",
+    "find the precise contact points of two nearby objects",
+    "boxes around objects cross, but do the real shapes touch",
+    "my rough check says maybe, now i need a definite yes or no with hit spots",
+    "the stage in bullet that takes candidate pairs and picks the sphere-box or box-box routine",
+    "first it guesses who is near, then it looks closely at those two only",
+    "precise second stage touching test",
+    "triage nurse picks a few, then the doctor looks closely, what is the second part in games"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Simulation Islands (Box2D blog)",
+      "url": "https://box2d.org/posts/2023/10/simulation-islands/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MuJoCo documentation: Computation",
+      "url": "https://mujoco.readthedocs.io/en/stable/computation/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Collision detection",
+      "url": "https://en.wikipedia.org/wiki/Collision_detection",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

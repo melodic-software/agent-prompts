@@ -1,0 +1,50 @@
+{
+  "term": "Generalized algebraic data type",
+  "aka": ["GADT"],
+  "meaning": "Each way of building a value can fix a more exact kind for the result, so when I check how it was built, the compiler learns that kind.",
+  "definition": "Algebraic data type whose constructors refine the result type, recovered by pattern matching.",
+  "phrases": [
+    "write an expression tree where adding a number to true cannot even be built",
+    "each case of my data type should return a more specific type",
+    "OCaml or Haskell type whose constructors each state their own result type",
+    "my little calculator language still lets me write if 3 then, i want that impossible",
+    "haskell's data expr a where, each line ends in expr int or expr bool",
+    "i match on the number case and suddenly the compiler knows that a is int",
+    "each constructor sets its result type",
+    "the block came through the star hole, so it must be a star, but with types"
+  ],
+  "examples": [
+    {
+      "work": "Haskell",
+      "kind": "software",
+      "year": null,
+      "how": "Available as a language extension of the GHC compiler."
+    },
+    {
+      "work": "OCaml",
+      "kind": "software",
+      "year": null,
+      "how": "Constructors can declare their own exact result type."
+    },
+    {
+      "work": "Scala",
+      "kind": "software",
+      "year": null,
+      "how": "Enum cases can extend the type with specific type arguments."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Generalized algebraic datatypes, OCaml manual",
+      "url": "https://ocaml.org/manual/5.2/gadts.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Generalized algebraic data type",
+      "url": "https://en.wikipedia.org/wiki/Generalized_algebraic_data_type",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

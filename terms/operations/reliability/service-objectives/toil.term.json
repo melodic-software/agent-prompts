@@ -1,0 +1,37 @@
+{
+  "term": "Toil",
+  "aka": [],
+  "meaning": "Repetitive manual chores needed to keep a service running, which a machine could do, which improve nothing lastingly and which grow as the service grows.",
+  "definition": "Manual, repetitive, automatable operational work without enduring value that scales with service growth.",
+  "phrases": [
+    "I spend all day restarting servers and resetting passwords by hand",
+    "boring routine work is eating up the time for improvements",
+    "more customers means more of the same manual work for us",
+    "my team builds nothing new because we click through the same fixes every day",
+    "google says its reliability engineers should spend at most half their hours on this",
+    "ticket comes in, i type the same three commands, close it, next ticket",
+    "boring recurring operations work, automate",
+    "washing dishes every evening and tomorrow they are dirty again, but with servers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Site Reliability Engineering: Eliminating Toil",
+      "url": "https://sre.google/sre-book/eliminating-toil/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is Site Reliability Engineering (SRE)? | Atlassian",
+      "url": "https://www.atlassian.com/incident-management/devops/sre",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "4 Pillars Of DevOps Culture And Its Macro And Micro Benefits | Octopus",
+      "url": "https://octopus.com/devops/culture/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

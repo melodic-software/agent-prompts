@@ -1,0 +1,38 @@
+{
+  "term": "Interactive lighting",
+  "aka": ["interactive light"],
+  "meaning": "Light on the actors flickers and changes color in step with the fire, explosion or screen that they face, so they seem truly there.",
+  "definition": "Light changing on actors and set to match an effect or background plate, usually done on set.",
+  "phrases": [
+    "actor beside a fake explosion looks pasted in",
+    "make firelight flicker on faces when the fire is added later",
+    "how spaceship lights sweep across the astronaut's face in Gravity",
+    "my green screen actor stares at lava but his face stays cold and gray",
+    "the mandalorian, his helmet mirrors the desert sky from giant screens around him",
+    "someone waves a lamp with orange foil and it looks like he sits at a burning car",
+    "face brightens together with explosion",
+    "stage actors' faces should flash every time our pretend thunder strikes"
+  ],
+  "examples": [
+    {
+      "work": "The Mandalorian",
+      "kind": "series",
+      "year": 2019,
+      "how": "LED walls light actors with the landscape shown on them"
+    }
+  ],
+  "sources": [
+    {
+      "title": "On-set virtual production",
+      "url": "https://en.wikipedia.org/wiki/On-set_virtual_production",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Background Artist | Animation, VFX and Matte Painting Roles | FilmDaft",
+      "url": "https://filmdaft.com/what-is-a-background-artist-roles-in-animation-film-explained/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

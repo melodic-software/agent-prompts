@@ -1,0 +1,49 @@
+{
+  "term": "Linear blend skinning",
+  "aka": ["LBS", "Skeletal subspace deformation"],
+  "meaning": "The usual, fast way to make a 3D character's skin follow its bones: each skin point moves by a weighted average of nearby bones, but twisted wrists pinch thin.",
+  "definition": "Skinning method moving each vertex by the weighted average of its bone transforms.",
+  "phrases": [
+    "how does the skin of a game character follow its bones",
+    "forearm of my 3D model collapses when the wrist twists",
+    "cheapest way to bend a character's body in a game",
+    "phone game with hundreds of people, simplest bone method even if wrists pinch",
+    "classic linear in maya's bind settings, is that the one with thin twisted arms",
+    "each dot of the surface listens a bit to this bone, a bit to that",
+    "bone percentages move skin points",
+    "like a school mark: seventy percent upper arm, thirty percent forearm, there goes the skin"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "glTF 2.0 Specification",
+      "url": "https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dem Bones Skinning Converter",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/kinefx--dembones_skinningconverter.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Surfel-based Gaussian Inverse Rendering for Fast and Relightable Dynamic Human Reconstruction from Monocular Videos",
+      "url": "https://arxiv.org/html/2407.15212v3",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Skeletal animation",
+      "url": "https://en.wikipedia.org/wiki/Skeletal_animation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Direct Skinning Methods and Deformation Primitives",
+      "url": "https://skinning.org/direct-methods.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

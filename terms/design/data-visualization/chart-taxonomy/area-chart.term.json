@@ -1,0 +1,38 @@
+{
+  "term": "Area chart",
+  "aka": ["area graph"],
+  "meaning": "A line that goes up and down over time with the space under it filled in with color, so the amount looks like a solid hill.",
+  "definition": "Line chart with the region between line and baseline filled, emphasizing magnitude.",
+  "phrases": [
+    "line graph where everything under the line is colored in",
+    "show total energy use over the year as a filled shape",
+    "graph that looks like a mountain range in my stats",
+    "a thin line looks too weak for our water usage, i want it to feel like volume",
+    "windows task manager shows cpu use as a line with blue below it",
+    "i see a coloured hill that rises and falls from january to december",
+    "curve filled down to the baseline",
+    "a skyline cut from coloured paper, flat at the bottom and wavy on top"
+  ],
+  "examples": [
+    {
+      "work": "The Commercial and Political Atlas",
+      "kind": "book",
+      "year": 1786,
+      "how": "Shades the space between import and export lines to show trade balances."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Area chart",
+      "url": "https://en.wikipedia.org/wiki/Area_chart",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Area Chart | Data Viz Project",
+      "url": "https://datavizproject.com/data-type/area-chart/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

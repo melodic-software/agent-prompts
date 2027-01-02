@@ -1,0 +1,50 @@
+{
+  "term": "Code signing",
+  "aka": [],
+  "meaning": "The maker seals an app with a personal certificate, so that your computer can tell who published it and whether anyone changed it since.",
+  "definition": "Digital signing of executables and scripts to authenticate their publisher and detect later alteration.",
+  "phrases": [
+    "Windows says unknown publisher when people start my program",
+    "get rid of the unidentified developer warning for my Mac app",
+    "how does my phone know an app update is from the same maker",
+    "customers get scared by a blue warning window when they open our installer",
+    "windows 11 yes or no box names the company, how do we get there",
+    "i right-click an exe and one tab shows a company name and a date",
+    "certificate for my exe installer",
+    "game boxes have a holographic sticker so you know they're real, what do programs have"
+  ],
+  "examples": [
+    {
+      "work": "Stuxnet",
+      "kind": "event",
+      "year": 2010,
+      "how": "The worm's drivers carried valid signatures made with stolen certificates."
+    },
+    {
+      "work": "macOS",
+      "kind": "software",
+      "year": null,
+      "how": "Gatekeeper checks the developer's signature on downloaded apps."
+    },
+    {
+      "work": "Windows",
+      "kind": "software",
+      "year": null,
+      "how": "Shows the verified publisher, or warns that the publisher is unknown."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Exporting for macOS — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_macos.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Code signing",
+      "url": "https://en.wikipedia.org/wiki/Code_signing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

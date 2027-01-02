@@ -1,0 +1,50 @@
+{
+  "term": "Hybrid log-gamma",
+  "aka": ["HLG", "ARIB STD-B67"],
+  "meaning": "A way to broadcast extra-bright television so that the same signal also looks fine on older sets, without extra data about the picture.",
+  "definition": "BBC and NHK HDR transfer function, gamma-like in darker tones and logarithmic in highlights, backward compatible with SDR.",
+  "phrases": [
+    "one TV signal that works on both old and new extra-bright televisions",
+    "I want to stream a live football match in extra brightness without extra data",
+    "brightness format by the British and Japanese public broadcasters",
+    "our club streams matches live, half the viewers have old televisions, all should get a good picture",
+    "blue planet ii in 4k on bbc iplayer, which extra bright format was that",
+    "sony camera menu has three letters with 1, 2 or 3, clips look fine unedited",
+    "extra bright live tv, no metadata",
+    "half old curve and half new curve, like a car with two engines, for broadcasting"
+  ],
+  "examples": [
+    {
+      "work": "Rec. 2100",
+      "kind": "standard",
+      "year": 2016,
+      "how": "Includes it as one of two curves for HDR television."
+    },
+    {
+      "work": "BBC iPlayer",
+      "kind": "software",
+      "year": null,
+      "how": "Streams some programs in this format."
+    }
+  ],
+  "sources": [
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "x265 command line options",
+      "url": "https://x265.readthedocs.io/en/master/cli.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hybrid log-gamma",
+      "url": "https://en.wikipedia.org/wiki/Hybrid_log-gamma",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

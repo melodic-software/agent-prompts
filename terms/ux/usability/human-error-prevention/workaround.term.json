@@ -1,0 +1,38 @@
+{
+  "term": "Workaround",
+  "aka": [],
+  "meaning": "The proper way does not work or is too clumsy, so people get the job done by a detour of their own, while the real problem stays.",
+  "definition": "Temporary bypass of a system's problem or limitation, leaving its root cause unresolved.",
+  "phrases": [
+    "staff keep a secret spreadsheet because the official system is too slow",
+    "temporary trick to get it done until the real problem is fixed",
+    "sticky notes with codes all around the screen at the office",
+    "printing is broken, so everybody mails the file to themselves and prints at home",
+    "apollo 13 crew making a square filter fit a round hole with tape and hoses",
+    "if i open it twice and cancel the first one, then it works",
+    "detour until properly repaired",
+    "farmer: the gate latch is broken, so there's a rope round it since spring"
+  ],
+  "examples": [
+    {
+      "work": "Apollo 13",
+      "kind": "film",
+      "year": 1995,
+      "how": "Engineers improvise an adapter so that unsuitable air filters fit."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Workaround",
+      "url": "https://en.wikipedia.org/wiki/Workaround",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Feature Parity (martinfowler.com)",
+      "url": "https://martinfowler.com/articles/patterns-legacy-displacement/feature-parity.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "term": "Steensgaard's analysis",
+  "aka": [
+    "Unification-based points-to analysis",
+    "Steensgaard-style pointer analysis",
+    "Equality-based points-to analysis"
+  ],
+  "meaning": "The very fast but rough way to find what each stored address may refer to: whenever one address is copied to another, both are merged into one group.",
+  "definition": "Flow-insensitive points-to analysis that unifies the targets of each assignment, running in almost linear time.",
+  "phrases": [
+    "fast way to trace addresses through millions of lines of C",
+    "want rough memory target sets in nearly linear time",
+    "method that lumps two variables together after p = q",
+    "precise pointer tool needs days for our kernel, i'll take a sloppy answer in minutes",
+    "the microsoft guy's 1996 paper on pointers that uses union find",
+    "after a = b the lecture puts a circle around both and treats them as one thing",
+    "union find pointer grouping, almost linear",
+    "the other danish name for pointers, not andersen, the quick sloppy one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Static Program Analysis, Møller and Schwartzbach",
+      "url": "https://cs.au.dk/~amoeller/spa/spa.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Program Analysis",
+      "url": "https://cmu-program-analysis.github.io/2024/resources/program-analysis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

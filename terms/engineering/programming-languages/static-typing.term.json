@@ -1,0 +1,49 @@
+{
+  "term": "Static typing",
+  "aka": [],
+  "meaning": "The computer checks before running that you are not mixing up kinds of things, such as text and numbers.",
+  "definition": "Type discipline in which the types of expressions are checked before the program runs.",
+  "phrases": [
+    "editor underlines my mistake before I even run it",
+    "I want to catch wrong kinds of values before running",
+    "why must I declare int or String in Java",
+    "code will not compile because a number got text",
+    "language that checks variable kinds ahead of time",
+    "would switching to TypeScript stop these crashes",
+    "strict variables that cannot change what they hold",
+    "safer language for a big project with fewer runtime surprises"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Static typing in GDScript — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/static_typing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reading 1: Static Checking",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/01-static-checking/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Well-typed programs can't be blamed",
+      "url": "https://homepages.inf.ed.ac.uk/wadler/papers/blame/blame.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Existential type",
+      "url": "https://en.wikipedia.org/wiki/Existential_type",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "str from FOLDOC",
+      "url": "https://foldoc.org/str",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

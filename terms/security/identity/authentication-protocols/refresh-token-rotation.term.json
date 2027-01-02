@@ -1,0 +1,31 @@
+{
+  "term": "Refresh token rotation",
+  "aka": [],
+  "meaning": "Each time an app renews its access, the long-lasting renewal secret is itself swapped for a new one, and the old secret stops working.",
+  "definition": "Issuing a new refresh token on every use and invalidating the previous one.",
+  "phrases": [
+    "Make the app's renewal secret work only once",
+    "Limit the harm if someone copies the long-lasting secret from a browser app",
+    "Our login server hands back a different renewal code every time",
+    "stolen long term secret worked for weeks, should be used up after one go",
+    "like a garage remote with rolling codes, the old one is dead once it's used",
+    "new access token comes with a new second token, and the old one fails",
+    "one time renewal secret, always replaced",
+    "i hand in my bus card and get today's ticket plus a fresh card"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Refresh Token Rotation, Auth0 Docs",
+      "url": "https://auth0.com/docs/secure/tokens/refresh-tokens/refresh-token-rotation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RFC 9700: Best Current Practice for OAuth 2.0 Security",
+      "url": "https://www.rfc-editor.org/rfc/rfc9700",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

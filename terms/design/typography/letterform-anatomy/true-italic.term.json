@@ -1,0 +1,31 @@
+{
+  "term": "True italic",
+  "aka": ["italic", "cursive italic"],
+  "meaning": "The leaning version of a typeface where letters are redrawn with a handwritten flow, so the a and e change shape instead of the upright ones just being tilted.",
+  "definition": "Separately drawn slanted companion to roman, with cursive letterforms distinct from oblique type.",
+  "phrases": [
+    "leaning letters where the a turns into a handwritten single-story a",
+    "I want properly drawn slanted letters, not the normal ones pushed over",
+    "book titles in a novel set in flowing, leaning letters",
+    "only bought the regular font, do i need the separate leaning one the designer drew",
+    "in times new roman the leaning a and f look like other letters altogether",
+    "when it leans, the f suddenly gets a tail and the e goes rounder",
+    "redrawn cursive companion of font",
+    "not the same dancer bending over, but another dancer with her own moves"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Fonts Module Level 4 (W3C)",
+      "url": "https://www.w3.org/TR/css-fonts-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Italic type",
+      "url": "https://en.wikipedia.org/wiki/Italic_type",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

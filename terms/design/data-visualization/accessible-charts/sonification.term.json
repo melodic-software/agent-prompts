@@ -1,0 +1,38 @@
+{
+  "term": "Sonification",
+  "aka": ["data sonification"],
+  "meaning": "Turning numbers into sounds that are not speech, so that you hear a rise as a higher note or a faster beat.",
+  "definition": "Use of non-speech audio to convey data or information.",
+  "phrases": [
+    "hear a graph go up and down as notes",
+    "how can blind people follow a chart by listening",
+    "machine that clicks faster near something radioactive, making data audible",
+    "i want to listen to my data instead of staring at it",
+    "NASA turned telescope pictures of the galaxy into music",
+    "i hear plinking and it's supposed to be the temperature of the last 100 years",
+    "turn data into sound",
+    "i play piano, can i make a melody out of earthquake numbers"
+  ],
+  "examples": [
+    {
+      "work": "Geiger counter",
+      "kind": "device",
+      "year": null,
+      "how": "Clicks come faster as radiation increases."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sonification",
+      "url": "https://en.wikipedia.org/wiki/Sonification",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Sonification Handbook, chapter 15: Parameter Mapping Sonification",
+      "url": "https://sonification.de/handbook/chapters/chapter15/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

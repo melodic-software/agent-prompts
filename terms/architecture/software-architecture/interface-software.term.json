@@ -1,0 +1,31 @@
+{
+  "term": "Interface (software)",
+  "aka": ["software interface"],
+  "meaning": "The agreed list of things one piece of a program lets others ask of it, without showing how it does them inside.",
+  "definition": "Boundary contract defining the operations a software component offers while hiding its implementation.",
+  "phrases": [
+    "agreed way for two parts of a program to talk to each other",
+    "swap out a piece of code without breaking everything that uses it",
+    "two teams build separate parts and must agree how they connect",
+    "i want to change databases later without rewriting the whole app",
+    "like a wall socket, any plug fits without knowing the wiring",
+    "a file listing function names and inputs with no bodies",
+    "contract between code parts hidden implementation",
+    "like a restaurant menu for one bit of code talking to another"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "REL04-BP02 Implement loosely coupled dependencies - AWS Well-Architected Framework",
+      "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/rel04-bp02.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Behavior Trees in Robotics and AI: An Introduction",
+      "url": "https://arxiv.org/pdf/1709.00084",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

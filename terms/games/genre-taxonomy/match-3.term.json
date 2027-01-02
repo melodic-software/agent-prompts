@@ -1,0 +1,63 @@
+{
+  "term": "Match-3",
+  "aka": ["match-three game", "match-3 game", "match-three", "match-3 puzzle"],
+  "meaning": "You swap two neighboring candies or gems so that several of the same color line up; they vanish, and new ones fall from above.",
+  "definition": "Tile-matching game of lining up three or more identical pieces, which clear and cascade.",
+  "phrases": [
+    "game where you swap candies to line up the same color",
+    "I want chain reactions when pieces vanish and others fall",
+    "phone puzzle with jewels and a limited number of moves",
+    "waiting room, five minutes, i want to make bright stones burst",
+    "candy crush, my aunt is on level four thousand",
+    "i push the blue one to the side, three blue ones, pling, everything slides down",
+    "swap jewels, three in a row",
+    "tic tac toe with sweets that explode, and i have no lives left until tomorrow"
+  ],
+  "examples": [
+    {
+      "work": "Candy Crush Saga",
+      "kind": "game",
+      "year": 2012,
+      "how": "You swap candies to meet level goals in limited moves."
+    },
+    {
+      "work": "Bejeweled",
+      "kind": "game",
+      "year": 2001,
+      "how": "You swap neighboring gems to form lines of equal gems."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Photon Fusion 2 | Forecast Physics 2D Sample in Unity",
+      "url": "https://doc.photonengine.com/fusion/v2/technical-samples/fusion-forecast-physics-2d",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Match-three game",
+      "url": "https://en.wikipedia.org/wiki/Match-three_game",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Future of Match 3 – What You Need to Know – PART I",
+      "url": "https://www.gamerefinery.com/the-future-of-match-3-what-you-need-to-know-part-i/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Metrics That Make for a Great Match 3 Game",
+      "url": "https://www.gameanalytics.com/blog/match-3-games-metrics-guide",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The DNA of Candy Crush Saga and Other Successful Match-3 Games",
+      "url": "https://www.gamedeveloper.com/business/the-dna-of-candy-crush-saga-and-other-successful-match-3-games",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

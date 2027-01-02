@@ -1,0 +1,38 @@
+{
+  "term": "Leading",
+  "aka": ["line spacing", "line height", "interline spacing"],
+  "meaning": "The rows of a paragraph sit too close together or too far apart, and I want to change the vertical distance between them.",
+  "definition": "Vertical distance between successive lines of type, commonly measured baseline to baseline.",
+  "phrases": [
+    "rows of text are so cramped that I lose my place",
+    "give my paragraphs more air between the rows",
+    "teacher wants the essay double spaced",
+    "i keep reading the same line twice because they're packed like sardines",
+    "word offers 1.0, 1.15 and 1.5 in a little dropdown, what does that change",
+    "the bottom of one line almost bumps into the top of the next",
+    "space between lines of text",
+    "double-decker bus: the lower deck of my text needs more headroom"
+  ],
+  "examples": [
+    {
+      "work": "Adobe InDesign",
+      "kind": "software",
+      "year": null,
+      "how": "Has a setting of this name for each piece of text."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Ruby Annotation Layout Module",
+      "url": "https://www.w3.org/TR/css-ruby-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Leading",
+      "url": "https://en.wikipedia.org/wiki/Leading",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

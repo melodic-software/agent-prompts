@@ -1,0 +1,38 @@
+{
+  "term": "Atmospheric scattering",
+  "aka": [],
+  "meaning": "Why a clear sky is blue at noon and red at sunset, and far mountains turn pale and bluish: sunlight is bounced around by the air itself.",
+  "definition": "Redirection of sunlight by air molecules and aerosols, coloring skies, sunsets and distant scenery.",
+  "phrases": [
+    "sky should turn orange by itself when the sun goes down",
+    "make far mountains look bluish and pale like in real life",
+    "planet seen from space with a thin glowing blue edge",
+    "my game planet looks like a bare ball without any air around it",
+    "dawn colors and hazy blue far-off peaks in microsoft flight simulator",
+    "the further away the hills are, the more they look like the sky",
+    "sunlight through air sky colors",
+    "for my watercolors, why do far hills need more blue and less contrast"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft Flight Simulator",
+      "kind": "game",
+      "year": 2020,
+      "how": "Sky and distant land change color with sun position and altitude."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Physically Based Sky, Unity High Definition Render Pipeline",
+      "url": "https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@14.0/manual/Override-Physically-Based-Sky.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems 2, Chapter 16: Accurate Atmospheric Scattering",
+      "url": "https://developer.nvidia.com/gpugems/gpugems2/part-ii-shading-lighting-and-shadows/chapter-16-accurate-atmospheric-scattering",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Edge case",
+  "aka": [],
+  "meaning": "Something works for everybody until one rare, extreme situation comes along that nobody thought of, such as a name with one letter or a birthday on February 29.",
+  "definition": "Problem or situation at an extreme of an operating parameter, where ordinary logic often fails.",
+  "phrases": [
+    "app works for everyone except people born on February 29",
+    "find the weird rare situations that could break my program",
+    "game goes haywire after an absurdly high level nobody was expected to reach",
+    "customer with a sixty letter surname broke our form, how to catch such oddballs",
+    "the man with the licence plate null who got everyone's parking fines",
+    "it only goes wrong when the file has exactly one line in it",
+    "unusual extreme value breaks program",
+    "what if someone is 200 years old, does the game still let them play"
+  ],
+  "examples": [
+    {
+      "work": "Pac-Man",
+      "kind": "game",
+      "year": 1980,
+      "how": "Level 256 is garbled because the level counter overflows."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Making retries safe with idempotent APIs",
+      "url": "https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Edge case",
+      "url": "https://en.wikipedia.org/wiki/Edge_case",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Practical Test Pyramid",
+      "url": "https://martinfowler.com/articles/practical-test-pyramid.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

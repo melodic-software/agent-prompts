@@ -1,0 +1,31 @@
+{
+  "term": "gRPC deadline",
+  "aka": ["Deadline"],
+  "meaning": "When one service calls another, the caller states the moment after which it no longer wants the answer, and everyone further down the chain stops working then too.",
+  "definition": "Point in time after which a gRPC client stops waiting and the call fails.",
+  "phrases": [
+    "services keep working on requests whose caller gave up long ago",
+    "want a remote call to fail if no answer arrives by a set moment",
+    "microservice call chain hangs forever when one backend is slow",
+    "pass on only what is left of the two seconds to the next server in line",
+    "google cloud call ends with status 4 because it took too long",
+    "i set two seconds and now slow calls between our programs break off everywhere at once",
+    "remaining time passed between services",
+    "soup not out by eight, then waiter and whole kitchen should drop the order"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "gRPC: Deadlines",
+      "url": "https://grpc.io/docs/guides/deadlines/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Addressing Cascading Failures (Google SRE Book)",
+      "url": "https://sre.google/sre-book/addressing-cascading-failures/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

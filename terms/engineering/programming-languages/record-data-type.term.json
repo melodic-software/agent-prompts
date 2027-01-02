@@ -1,0 +1,49 @@
+{
+  "term": "Record (data type)",
+  "aka": ["record", "struct"],
+  "meaning": "Several pieces of information about one thing kept together under labels, like a form with name, age and address.",
+  "definition": "Composite data type that groups a fixed set of named fields, possibly of different types.",
+  "phrases": [
+    "keep name, age and address together in one value",
+    "return several labeled values from a function",
+    "simple class with only data and no actions",
+    "i keep passing five related values around and want them bundled",
+    "a contact card in a phone with fields for each detail",
+    "curly braces listing labels, then you use person dot age",
+    "named fields grouped into one value",
+    "like one row of a spreadsheet held in a variable"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Bazel: Rules",
+      "url": "https://bazel.build/extending/rules",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Photon Fusion 2 | INetworkStruct — Custom Networked Types",
+      "url": "https://doc.photonengine.com/fusion/v2/manual/fusion-types/inetworkstruct",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "C# API differences to GDScript — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/c_sharp_differences.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Static Program Analysis, Møller and Schwartzbach",
+      "url": "https://cs.au.dk/~amoeller/spa/spa.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

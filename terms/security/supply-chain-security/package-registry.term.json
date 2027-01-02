@@ -1,0 +1,43 @@
+{
+  "term": "Package registry",
+  "aka": ["package repository"],
+  "meaning": "The online store where programming libraries are published and fetched from.",
+  "definition": "Service that stores and distributes versioned software packages for package managers to download.",
+  "phrases": [
+    "Where does install actually download libraries from?",
+    "publish my library so others can install it",
+    "npm or PyPI is an example of what?",
+    "the online library catalog for code",
+    "we need a place to host our shared modules",
+    "download fails because the server for libraries is down",
+    "public index of packages for a language",
+    "where do version numbers of a library live"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "npm Docs: registry",
+      "url": "https://docs.npmjs.com/cli/v10/using-npm/registry",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Job artifacts",
+      "url": "https://docs.gitlab.com/ci/jobs/job_artifacts/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary • Unity 6.7 User Manual • 6000.7 • Unity Editor",
+      "url": "https://docs.unity.com/en-us/engine/6000.7/manual/glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Package manager",
+      "url": "https://en.wikipedia.org/wiki/Package_manager",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

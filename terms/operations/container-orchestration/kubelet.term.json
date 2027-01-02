@@ -1,0 +1,37 @@
+{
+  "term": "kubelet",
+  "aka": [],
+  "meaning": "The small worker on each machine that runs its assigned programs and reports their health.",
+  "definition": "Node agent that starts and monitors the containers of the pods assigned to its machine.",
+  "phrases": [
+    "the agent on each node that runs the containers",
+    "machine shows not ready and stopped reporting",
+    "what actually starts pods on a server",
+    "which part restarts a failed health check",
+    "local helper that takes orders from the control plane",
+    "node logs mention something evicting my pods",
+    "program on every worker that reports status",
+    "the little kube thing on each computer"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Disruption: Karpenter documentation",
+      "url": "https://karpenter.sh/docs/concepts/disruption/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Persistence, Tactic TA0003 (MITRE ATT&CK)",
+      "url": "https://attack.mitre.org/tactics/TA0003/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Kubernetes",
+      "url": "https://en.wikipedia.org/wiki/Kubernetes",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

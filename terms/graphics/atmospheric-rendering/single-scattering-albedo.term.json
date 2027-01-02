@@ -1,0 +1,37 @@
+{
+  "term": "Single-scattering albedo",
+  "aka": ["scattering albedo"],
+  "meaning": "Of the light that hits particles, the share that bounces on rather than being soaked up: white cloud versus black smoke.",
+  "definition": "Ratio of scattering coefficient to extinction coefficient in a medium, from 0 to 1.",
+  "phrases": [
+    "one number for white steam versus black soot",
+    "share of light bounced versus absorbed in a volume",
+    "smoke color setting between 0 and 1",
+    "clouds render grey, should be nearly pure white",
+    "volume shader color that is not surface color",
+    "how bright can a medium be for each hit",
+    "sooty or milky fog control",
+    "ratio used when path tracing decides absorb or bounce"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "OpenPBR Surface specification",
+      "url": "https://academysoftwarefoundation.github.io/OpenPBR/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Underwater Spectral Recovery via Multi-View Hyperspectral Imaging",
+      "url": "https://arxiv.org/pdf/2611.27822",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Real-time rendering of underwater scenes based on data and an approximation to multiple scattering",
+      "url": "https://zaguan.unizar.es/record/128657/files/TAZ-TFM-2022-1369.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Terrain set",
+  "aka": [],
+  "meaning": "You label your map pictures as grass, sand or water once, then paint areas and the editor joins them neatly.",
+  "definition": "Tileset grouping of terrains, with tiles labeled by edges or corners, used for terrain autotiling.",
+  "phrases": [
+    "paint grass over sand and have borders fill in automatically",
+    "Godot asks me to set up bits for ground types",
+    "label tiles so the editor knows which ones connect",
+    "brush for painting ground instead of single squares",
+    "Tiled terrain brush setup for water and shore",
+    "transitions between two floor types choose themselves when painting",
+    "mark the corners of each picture with which ground it is",
+    "group of ground kinds that blend into each other in editor"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Using TileSets — Godot Engine (4.0) documentation in English",
+      "url": "https://docs.godotengine.org/en/4.0/tutorials/2d/using_tilesets.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using Terrains, Tiled documentation",
+      "url": "https://doc.mapeditor.org/en/stable/manual/terrain/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

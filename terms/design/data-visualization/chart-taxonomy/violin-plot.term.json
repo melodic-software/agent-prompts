@@ -1,0 +1,38 @@
+{
+  "term": "Violin plot",
+  "aka": [],
+  "meaning": "A chart with a smooth, mirrored blob for each group, wide where many values lie and thin where there are few.",
+  "definition": "Distribution plot showing each group as a mirrored kernel density shape.",
+  "phrases": [
+    "graph that looks like vases or string instruments standing in a row",
+    "compare how salaries are spread in several groups, not just averages",
+    "science paper figure with symmetrical bulging shapes",
+    "box drawings hide that my group has two peaks, i want to see the whole shape",
+    "seaborn picture of restaurant bills with one bulging figure per weekday",
+    "a row of fat and thin blobs, left half the same as the right",
+    "mirrored bulges showing spread",
+    "as a potter i see jugs in this graph, what does a fat belly mean"
+  ],
+  "examples": [
+    {
+      "work": "seaborn",
+      "kind": "software",
+      "year": null,
+      "how": "Has a ready function for this chart."
+    }
+  ],
+  "sources": [
+    {
+      "title": "seaborn.violinplot - seaborn",
+      "url": "https://seaborn.pydata.org/generated/seaborn.violinplot.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Violin plot",
+      "url": "https://en.wikipedia.org/wiki/Violin_plot",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Device loss",
+  "aka": ["device lost", "lost device", "context loss"],
+  "meaning": "The connection to the graphics card suddenly breaks while a program runs, after a crash, a driver update or a hang, and everything the program had stored there is gone.",
+  "definition": "Failure that permanently invalidates a GPU device, along with every buffer, texture and pipeline created from it.",
+  "phrases": [
+    "my web page canvas goes black after the computer wakes up",
+    "game crashes with a message that the graphics card was removed",
+    "all my textures vanished after the graphics driver restarted",
+    "everything my app uploaded to the video card is suddenly gone after sleep mode",
+    "apex legends closes with dxgi_error_device_hung",
+    "screen freezes, goes black for a second, and then the program only shows errors",
+    "graphics driver reset app broken",
+    "the picture machine in my computer fainted and forgot everything"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "WebGPU",
+      "url": "https://www.w3.org/TR/webgpu/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WebGPU Device Loss best practices",
+      "url": "https://toji.dev/webgpu-best-practices/device-loss.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

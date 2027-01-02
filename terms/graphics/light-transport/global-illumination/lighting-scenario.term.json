@@ -1,0 +1,31 @@
+{
+  "term": "Lighting scenario",
+  "aka": ["Baked lighting scenario"],
+  "meaning": "Prepare the same game level's light several times in advance, such as day, night or power cut, and switch between these saved versions during play.",
+  "definition": "Stored set of baked lighting for a level, swappable or blendable at runtime.",
+  "phrases": [
+    "switch my level from day to night without calculating light live",
+    "save several sets of precalculated light for one level",
+    "room in a game that changes its light when power fails",
+    "my saved light only fits daytime, i need a second set for when the generator dies",
+    "the same school level visited in the afternoon and again at midnight, both lit beforehand",
+    "i press a button and the entire map jumps from sunset to night at once",
+    "swap stored light day night",
+    "two finished light setups for one stage, and i only flip between them"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Bake different lighting setups with Lighting Scenarios, Unity",
+      "url": "https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@17.0/manual/probevolumes-bakedifferentlightingsetups.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "In-Camera VFX Best Practices in Unreal Engine | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/incamera-vfx-best-practices-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Data inventory",
+  "aka": ["Personal data inventory"],
+  "meaning": "A kept-up-to-date list of which personal details an organization holds, in which systems, why, and who is responsible.",
+  "definition": "Maintained register of personal data holdings, recording location, purpose, owner, sensitivity and retention.",
+  "phrases": [
+    "make a list of all customer details we store and where",
+    "we do not even know what personal details our company holds",
+    "new compliance officer wants an overview of everything stored about people",
+    "a customer asks what we have on him and each department finds something else",
+    "stocktaking night as in a supermarket, only we count the files about people",
+    "spreadsheet with columns for what, where, why and who looks after it",
+    "list every system holding names",
+    "library card for every folder about people, with its shelf and its keeper"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "General Data Protection Regulation",
+      "url": "https://en.wikipedia.org/wiki/General_Data_Protection_Regulation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Your Data Privacy Terminology Cheat Sheet | Osano",
+      "url": "https://www.osano.com/articles/data-privacy-terms",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

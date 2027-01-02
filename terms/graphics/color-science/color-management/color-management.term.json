@@ -1,0 +1,31 @@
+{
+  "term": "Color management",
+  "aka": [],
+  "meaning": "Making a photo look the same on the camera, the screen and the print by telling every device what its color numbers really mean and translating between them.",
+  "definition": "Controlled conversion of color between devices and color spaces, typically through ICC profiles or OCIO configs.",
+  "phrases": [
+    "my photo looks different on my phone, my laptop and on paper",
+    "I want prints that match what I see on my monitor",
+    "picture looks too vivid in one browser and normal in another",
+    "customer complains that mug, website and poster show three different reds of our logo",
+    "photoshop warns that the file's color setting differs from mine, what is that all for",
+    "same picture open in two programs beside each other, one is pinker",
+    "same photo colors on every device",
+    "interpreters between camera, screen and printer so all of them mean the same red"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "A Standard Default Color Space for the Internet: sRGB (W3C)",
+      "url": "https://www.w3.org/Graphics/Color/sRGB.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Color management",
+      "url": "https://en.wikipedia.org/wiki/Color_management",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

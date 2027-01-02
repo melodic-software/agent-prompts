@@ -1,0 +1,37 @@
+{
+  "term": "Monotonic clock",
+  "aka": [],
+  "meaning": "A time source in a computer that only ever runs forward, for measuring how long something took even if somebody changes the time of day.",
+  "definition": "Clock that never goes backward, meaningful only for measuring elapsed time, not time of day.",
+  "phrases": [
+    "my stopwatch code shows a negative duration",
+    "measure elapsed time so that changing the date does not break it",
+    "a wait lasted an hour too long after the computer corrected its time",
+    "the countdown in my game jumped when the pc corrected its time",
+    "since version 1.9 go keeps a second hidden time just for measuring durations",
+    "the number starts at boot, means no date at all and only gets bigger",
+    "measure duration ignore date changes",
+    "i want an egg timer, not a wall clock that somebody can turn back"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "time: Time access and conversions",
+      "url": "https://docs.python.org/3/library/time.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "time package - time - Go Packages",
+      "url": "https://pkg.go.dev/time",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

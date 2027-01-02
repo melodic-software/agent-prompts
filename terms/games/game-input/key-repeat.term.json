@@ -1,0 +1,31 @@
+{
+  "term": "Key repeat",
+  "aka": ["auto-repeat", "typematic"],
+  "meaning": "Holding a key makes it fire again and again after a short pause.",
+  "definition": "Repeated key press signals generated while a key is held down.",
+  "phrases": [
+    "holding a letter types it many times",
+    "menu cursor races down when I hold the arrow",
+    "my game fires the action repeatedly while the key is held",
+    "short pause then it keeps going on its own",
+    "setting for delay before a held key starts repeating",
+    "one press should count only once",
+    "scroll through a long list by keeping the button down",
+    "why do I get aaaaaaa"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Android NDK reference: Input",
+      "url": "https://developer.android.com/ndk/reference/group/input",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Scancode",
+      "url": "https://en.wikipedia.org/wiki/Scancode",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

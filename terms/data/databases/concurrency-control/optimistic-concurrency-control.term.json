@@ -1,0 +1,44 @@
+{
+  "term": "Optimistic concurrency control",
+  "aka": ["OCC", "optimistic locking", "Optimistic concurrency"],
+  "meaning": "Let everyone edit the same record freely without reserving it, and only when saving check whether someone else changed it meanwhile; if so, refuse and make them try again.",
+  "definition": "Concurrency control that proceeds without locks and validates at commit, aborting on conflict.",
+  "phrases": [
+    "my save was rejected because someone else changed the record first",
+    "let two people edit the same thing without blocking or silently overwriting each other",
+    "wiki says somebody else edited the page while I was writing",
+    "conflicts are rare, so nobody should have to wait, just tell the loser at the end",
+    "like git refusing my push because a colleague pushed first",
+    "got a 409, had to reload the record and submit once more",
+    "compare version before save, retry",
+    "write freely, and only at hand in the teacher looks whether your question sheet was replaced"
+  ],
+  "examples": [
+    {
+      "work": "Kubernetes",
+      "kind": "software",
+      "year": null,
+      "how": "Updates carrying an outdated resource version are refused with a conflict."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Active Record Query Interface, Rails Guides",
+      "url": "https://guides.rubyonrails.org/active_record_querying.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hibernate ORM User Guide",
+      "url": "https://docs.jboss.org/hibernate/orm/current/userguide/html_single/Hibernate_User_Guide.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Optimistic concurrency control",
+      "url": "https://en.wikipedia.org/wiki/Optimistic_concurrency_control",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "term": "Quest chain",
+  "aka": ["Questline"],
+  "meaning": "Finishing one task for a character opens the next, and together these tasks tell one longer story with a bigger reward at the end.",
+  "definition": "Series of linked quests, each unlocking the next, usually telling one continuous story.",
+  "phrases": [
+    "finishing one task opens the next from the same character",
+    "link several tasks into one longer story with a big reward",
+    "the long series of guild jobs in Skyrim",
+    "prize feels too small after seven errands in a row for the same blacksmith",
+    "world of warcraft, each errand giver hands me the next part of the tale",
+    "i brought her the flowers and now she wants me to do something else",
+    "series of connected missions big prize",
+    "treasure hunt where every note sends you to the next note, in a game"
+  ],
+  "examples": [
+    {
+      "work": "Final Fantasy XIV: A Realm Reborn",
+      "kind": "game",
+      "year": 2013,
+      "how": "The main story is one long series of linked quests."
+    },
+    {
+      "work": "World of Warcraft",
+      "kind": "game",
+      "year": 2004,
+      "how": "Many quests open a follow-up from the same giver."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Quest chain",
+      "url": "https://en.wikipedia.org/wiki/Quest_chain",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Narrative Design in Elden Ring",
+      "url": "https://gamedeveloper.com/blogs/narrative-design-in-elden-ring",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Skyrim:Lycanthropy - UESP",
+      "url": "https://en.uesp.net/wiki/Skyrim:Lycanthropy",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

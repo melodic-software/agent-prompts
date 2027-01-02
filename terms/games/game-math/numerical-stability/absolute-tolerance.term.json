@@ -1,0 +1,31 @@
+{
+  "term": "Absolute tolerance",
+  "aka": ["Absolute epsilon"],
+  "meaning": "Two numbers count as equal if they differ by less than one fixed small amount, and that amount stays the same however large or small the numbers are.",
+  "definition": "Tolerance of fixed size for comparing numbers, independent of their magnitude.",
+  "phrases": [
+    "treat two positions as the same if they are within a millimeter",
+    "my equal check works near zero but fails for huge numbers",
+    "fixed margin for comparing decimal numbers in code",
+    "i want to accept any answer that is off by at most 0.01",
+    "like a drilled hole on a blueprint that may be 0.1 mm off, whatever its size",
+    "i subtract both numbers and check that the rest is below 0.001",
+    "same fixed allowance for all sizes",
+    "baker, five grams too much or too little is fine, for a bun or a cake"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "math: Mathematical functions",
+      "url": "https://docs.python.org/3/library/math.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Comparing Floating Point Numbers, 2012 Edition",
+      "url": "https://randomascii.wordpress.com/2012/02/25/comparing-floating-point-numbers-2012-edition/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

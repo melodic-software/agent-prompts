@@ -1,0 +1,31 @@
+{
+  "term": "T-way testing",
+  "aka": ["t-wise testing"],
+  "meaning": "There are too many settings to try every mix, so use a small set of trials in which every group of two, three or more choices occurs together.",
+  "definition": "Combinatorial testing that covers every value combination of any t parameters.",
+  "phrases": [
+    "too many combinations of browser, language and plan to try all",
+    "fault only appears when three settings meet",
+    "fewest trials so that every triple of options occurs once",
+    "bug needed dark mode, german and offline at once, trying two missed it",
+    "nist's free acts tool that makes small tables where any three settings meet",
+    "i choose a strength of three and get forty runs instead of thousands",
+    "any three options together covering table",
+    "mix app settings like ice cream, any three flavours share a cup once"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "NIST: Combinatorial Testing",
+      "url": "https://csrc.nist.gov/projects/automated-combinatorial-testing-for-software",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "All-pairs testing",
+      "url": "https://en.wikipedia.org/wiki/All-pairs_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

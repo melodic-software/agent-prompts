@@ -1,0 +1,50 @@
+{
+  "term": "Output randomness",
+  "aka": ["output luck", "post-luck"],
+  "meaning": "You decide first, and only then does luck say whether it works, like a shot with a ninety percent chance that still misses.",
+  "definition": "Randomness resolved after a player's decision, determining its result, such as a hit roll.",
+  "phrases": [
+    "I missed a 95 percent shot and lost everything",
+    "dice decide after I already chose my move, feels unfair",
+    "luck that strikes after the decision instead of before it",
+    "testers throw the mouse when their perfect plan fails because of a hidden roll",
+    "in risk i attack with a huge army and then the dice wipe me out",
+    "i click attack and only afterwards it says miss",
+    "choose first, chance decides after",
+    "we plan the picnic and then the sky has its say, is that good in a game"
+  ],
+  "examples": [
+    {
+      "work": "Dungeons & Dragons",
+      "kind": "game",
+      "year": 1974,
+      "how": "A twenty-sided die decides whether a declared attack hits."
+    },
+    {
+      "work": "XCOM: Enemy Unknown",
+      "kind": "game",
+      "year": 2012,
+      "how": "Shots show a hit chance and can still miss."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Criteria for Strategy Game Design",
+      "url": "https://gamedeveloper.com/design/criteria-for-strategy-game-design",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Input-Output Randomness (Part 2) - Skeleton Code Machine",
+      "url": "https://www.skeletoncodemachine.com/p/input-output-randomness-part-2",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Why Did the Anthem Game Fail? (9 Reasons Explained)",
+      "url": "https://gamedesignskills.com/?p=30870",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

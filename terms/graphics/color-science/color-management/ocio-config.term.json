@@ -1,0 +1,37 @@
+{
+  "term": "OCIO config",
+  "aka": ["OpenColorIO config"],
+  "meaning": "The settings file that a film or effects studio shares, so that every program knows the same color spaces, conversions and monitor views.",
+  "definition": "OpenColorIO configuration file defining color spaces, roles, displays, views and looks shared across applications.",
+  "phrases": [
+    "same shot looks different in Maya, Nuke and Blender",
+    "one file so all our programs convert colors the same way",
+    "studio sent me a .ocio file, what is it for",
+    "freelancers keep sending shots with other colors, i want to hand everyone one setup",
+    "folder inside blender that decides the color menus, swapped for the aces one",
+    "after pointing nuke to this text file, all my color menus show new names",
+    "shared studio color rules file",
+    "house rules for color, pinned on the door for every program"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "OpenColorIO documentation: Overview",
+      "url": "https://opencolorio.readthedocs.io/en/latest/concepts/overview/overview.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Color Management - Blender 4.5 LTS Manual",
+      "url": "https://docs.blender.org/manual/en/4.5/render/color_management.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OCIO, Display Transforms and Misconceptions",
+      "url": "https://chrisbrejon.com/articles/ocio-display-transforms-and-misconceptions/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

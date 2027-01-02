@@ -1,0 +1,37 @@
+{
+  "term": "Spacing token",
+  "aka": ["space token"],
+  "meaning": "A named size for gaps and padding that everyone reuses, instead of typing random numbers each time.",
+  "definition": "Design token holding one named spacing value for padding, margins or gaps.",
+  "phrases": [
+    "named sizes for gaps like small medium large",
+    "stop developers typing random pixel margins",
+    "change all padding in the app from one place",
+    "variables for spacing shared by design and code",
+    "design file and website use different gap numbers",
+    "what is space underscore four in a style guide",
+    "consistent breathing room values across components",
+    "reusable names for distances between elements"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Design tokens | Codex",
+      "url": "https://doc.wikimedia.org/codex/v0.4.0/design-tokens/overview.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Spacing: Carbon Design System",
+      "url": "https://carbondesignsystem.com/elements/spacing/overview/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design Tokens Resolver Module",
+      "url": "https://www.designtokens.org/tr/2025.10/resolver/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

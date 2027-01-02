@@ -1,0 +1,51 @@
+{
+  "term": "Minigame",
+  "aka": [],
+  "meaning": "A tiny extra contest or activity with its own simple rules, tucked inside a bigger game, such as cards at an inn or a fishing challenge.",
+  "definition": "Short, self-contained game within a larger game, optional or required for progress.",
+  "phrases": [
+    "little card game you can play inside the big game",
+    "I want small side activities as a break from the main story",
+    "the short contests after each turn in Mario Party",
+    "our long adventure needs some quick distraction that players can skip",
+    "playing gwent at the tavern in witcher 3 instead of saving the world",
+    "i talked to a farmer and suddenly i was throwing darts for a prize",
+    "optional bonus activity inside main game",
+    "like the bouncy castle at a wedding, a little fun next to the real thing"
+  ],
+  "examples": [
+    {
+      "work": "Mario Party Superstars",
+      "kind": "game",
+      "year": 2021,
+      "how": "Every round on the board ends in a short contest for coins."
+    },
+    {
+      "work": "The Witcher 3: Wild Hunt",
+      "kind": "game",
+      "year": 2015,
+      "how": "Merchants and innkeepers play the card game Gwent with you."
+    },
+    {
+      "work": "Final Fantasy VII",
+      "kind": "game",
+      "year": 1997,
+      "how": "An amusement park offers motorbike, snowboard and racing games."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fishing Zone Device Design Examples in Fortnite | Fortnite Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/fortnite/fishing-zone-device-design-examples-in-fortnite",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Minigame",
+      "url": "https://en.wikipedia.org/wiki/Minigame",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

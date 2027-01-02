@@ -1,0 +1,31 @@
+{
+  "term": "DDIM",
+  "aka": ["Denoising diffusion implicit models", "DDIM sampling"],
+  "meaning": "A way for an image AI to skip most of its cleanup steps without retraining, adding no fresh randomness, so the same starting static always gives the same picture.",
+  "definition": "Non-Markovian diffusion sampler, deterministic at zero stochasticity, that skips timesteps without retraining.",
+  "phrases": [
+    "image model needs a thousand steps, can I skip most of them",
+    "I want the same starting static to give the same picture",
+    "turn a real photo back into its starting static to edit it",
+    "same seed should give the same result, and i only have time for 50 rounds",
+    "the choice in early stable diffusion with 50 steps that never added surprises",
+    "i ran it twice from the same noise and both pictures match exactly",
+    "skip steps, no new randomness",
+    "like taking the stairs twenty at a time and always landing on the same floor"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DDIMScheduler",
+      "url": "https://huggingface.co/docs/diffusers/api/schedulers/ddim",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Diffusion model",
+      "url": "https://en.wikipedia.org/wiki/Diffusion_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

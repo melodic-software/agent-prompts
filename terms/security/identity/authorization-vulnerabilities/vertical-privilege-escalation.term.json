@@ -1,0 +1,38 @@
+{
+  "term": "Vertical privilege escalation",
+  "aka": [],
+  "meaning": "An ordinary user manages to do things reserved for administrators, such as deleting other accounts, by exploiting a flaw.",
+  "definition": "Privilege escalation from a lower-privileged account to higher-privileged functions, such as administrator.",
+  "phrases": [
+    "Normal user can open the admin page by typing its address",
+    "A simple account was able to give itself administrator rights",
+    "Test whether ordinary users can call functions meant for managers",
+    "a trainee account managed to reset the director's password, how did that get past us",
+    "jailbreaking an iphone, going from normal app to full control of the system",
+    "logged in as guest, ran some script i found, and now the prompt says root",
+    "normal account gains admin powers",
+    "a private finds the general's jacket and starts giving orders"
+  ],
+  "examples": [
+    {
+      "work": "Dirty COW",
+      "kind": "event",
+      "year": 2016,
+      "how": "Linux flaw that let ordinary local users gain full control"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Privilege escalation",
+      "url": "https://en.wikipedia.org/wiki/Privilege_escalation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Access control vulnerabilities and privilege escalation, PortSwigger",
+      "url": "https://portswigger.net/web-security/access-control",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

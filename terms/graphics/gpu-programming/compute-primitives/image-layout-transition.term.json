@@ -1,0 +1,31 @@
+{
+  "term": "Image layout transition",
+  "aka": ["layout transition", "resource state transition"],
+  "meaning": "Telling the graphics chip that a picture it just drew into will now be read or shown, so it can rearrange how it is stored.",
+  "definition": "Barrier operation that changes how an image is arranged in memory to suit its next use.",
+  "phrases": [
+    "picture shows garbage blocks when I use it after drawing into it",
+    "prepare a finished drawing so the next step can read it",
+    "warning that my picture is in the wrong state for showing",
+    "the image i rendered to must now be used as a texture and the debug messages complain",
+    "undefined, then transfer destination, then shader read only, from the vulkan tutorial's image chapter",
+    "colorful scrambled tiles on one card, while the same picture is fine on another",
+    "change image state before reading vulkan",
+    "turning the stage from rehearsal setup to audience setup before the doors open"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Vulkan Specification: Synchronization and Cache Control",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/synchronization.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Yet another blog explaining Vulkan synchronization",
+      "url": "https://themaister.net/blog/2019/08/14/yet-another-blog-explaining-vulkan-synchronization/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

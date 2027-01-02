@@ -1,0 +1,31 @@
+{
+  "term": "Sort-merge join",
+  "aka": ["merge join"],
+  "meaning": "To match rows of two big tables, both are first put in the same order, then walked through side by side like closing a zipper.",
+  "definition": "Join algorithm that sorts both inputs on the join key, then merges them in parallel.",
+  "phrases": [
+    "query plan orders both tables first and then walks them in parallel",
+    "match two huge tables that are already in order by customer number",
+    "what does Merge Cond mean in a Postgres query plan",
+    "combining two enormous tables runs out of memory, can it be done from ordered lists",
+    "spark plan says exchange, then sort, then combine for my two big tables",
+    "two ordered lists, one finger on each, moving down to find equal numbers",
+    "match two ordered tables in one pass",
+    "two card stacks in number order, flip from both and keep the pairs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "PostgreSQL documentation: Planner/Optimizer",
+      "url": "https://www.postgresql.org/docs/current/planner-optimizer.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sort-merge join",
+      "url": "https://en.wikipedia.org/wiki/Sort-merge_join",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

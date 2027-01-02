@@ -1,0 +1,31 @@
+{
+  "term": "Idempotency key",
+  "aka": ["Idempotency token"],
+  "meaning": "The sender puts a unique label on an order or payment, so if the same request is sent again after a lost connection, it is carried out only once.",
+  "definition": "Client-generated unique value that lets a server recognize retries and perform an operation only once.",
+  "phrases": [
+    "customer got charged twice because the app resent the payment",
+    "connection dropped while ordering, how can I safely send it again",
+    "double click on the pay button in a web shop creates two orders",
+    "train went into a tunnel while i was paying, now i am scared to tap again",
+    "stripe tells me to attach a random uuid to every charge, why",
+    "my program makes up a random code and sticks it on before sending the order",
+    "unique code against duplicate payment",
+    "grandpa pressed buy three times, he should still get only one blender"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Idempotency-Key HTTP Header Field (IETF draft)",
+      "url": "https://datatracker.ietf.org/doc/draft-ietf-httpapi-idempotency-key-header/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Idempotent requests",
+      "url": "https://docs.stripe.com/api/idempotent_requests",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

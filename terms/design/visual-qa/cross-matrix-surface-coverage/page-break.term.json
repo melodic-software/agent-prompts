@@ -1,0 +1,38 @@
+{
+  "term": "Page break",
+  "aka": [],
+  "meaning": "The place in a document where one sheet ends and the text goes on at the top of the next, set by hand or automatically.",
+  "definition": "Point where content ends on one page and continues on the next, forced or automatic.",
+  "phrases": [
+    "start a new chapter on a fresh sheet of paper",
+    "table gets split over two sheets when I print it",
+    "stop a heading from being left alone at the bottom when printing",
+    "cover letter and cv in one file, the cv must always begin on its own",
+    "pressed ctrl+enter in word and my text jumped far down",
+    "there's a dotted line across my document and everything after it prints separately",
+    "force text onto next page",
+    "how do i tell the computer to take a new sheet now, asks grandpa"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft Word",
+      "kind": "software",
+      "year": null,
+      "how": "A command sends the following text to the next sheet."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Fragmentation Module Level 3 (W3C)",
+      "url": "https://www.w3.org/TR/css-break-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Page break",
+      "url": "https://en.wikipedia.org/wiki/Page_break",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

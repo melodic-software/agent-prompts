@@ -1,0 +1,31 @@
+{
+  "term": "Enterprise data warehouse bus matrix",
+  "aka": ["Bus matrix", "Enterprise bus matrix"],
+  "meaning": "A planning grid with the company's activities, like orders and shipping, down the side and shared subjects, like customer and product, across the top, with crosses where they meet.",
+  "definition": "Dimensional modeling planning grid mapping business processes against conformed dimensions.",
+  "phrases": [
+    "one-page overview of which departments share which data",
+    "plan a company data store piece by piece so that parts fit together",
+    "grid with business activities as rows and customer, product, date as columns",
+    "which report project comes first and which lists do the others need too",
+    "software plans get compared with check marks, do that for departments and shared data",
+    "boss put a sheet with lots of x marks on the wall to plan our warehouse",
+    "check mark chart for planning warehouse",
+    "cleaning rota, tasks on the left, names on top, but for the company's data"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Enterprise Data Warehouse Bus Architecture – Kimball Group",
+      "url": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/kimball-data-warehouse-bus-architecture/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Enterprise bus matrix",
+      "url": "https://en.wikipedia.org/wiki/Enterprise_bus_matrix",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

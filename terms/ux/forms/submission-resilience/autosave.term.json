@@ -1,0 +1,39 @@
+{
+  "term": "Autosave",
+  "aka": ["Automatic saving"],
+  "meaning": "Your work or progress is stored every so often without you doing anything, so a crash or closed window costs almost nothing.",
+  "definition": "Automatic saving of work or game progress at intervals, after changes or at checkpoints.",
+  "phrases": [
+    "the power went out but my text was still there",
+    "store people's work in the background so they never lose it",
+    "little spinning icon in the corner after I enter a new area",
+    "i forget to press ctrl s and lose an hour of work each time",
+    "google docs just says saved to drive, there is no button at all",
+    "i closed the window without thinking and everything was still there",
+    "stores work by itself regularly",
+    "the game remembers where i was even though mom pulled the plug"
+  ],
+  "examples": [
+    {
+      "work": "Google Docs",
+      "kind": "software",
+      "year": null,
+      "how": "Changes to a document are stored while the user types."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Xbox Accessibility Guideline 108: Game difficulty options",
+      "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/108",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Autosave",
+      "url": "https://en.wikipedia.org/wiki/Autosave",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

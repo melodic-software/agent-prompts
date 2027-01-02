@@ -1,0 +1,49 @@
+{
+  "term": "JPEG",
+  "aka": ["JPG"],
+  "meaning": "The most common kind of photo file: small because it throws away fine detail, so strong shrinking leaves small square blocks, and see-through areas are impossible.",
+  "definition": "Lossy compression standard for photographic images, based on block DCT and chroma subsampling.",
+  "phrases": [
+    "ordinary photo file from a camera that shows little squares when squeezed",
+    "which file type makes photos small enough for any website",
+    "saved my logo as a photo file and got smudges around letters",
+    "saved my see-through logo for the web and it got a white box and crumbs",
+    "whatsapp turns every picture i send into this type with fuzz around the letters",
+    "little squares show up when i save my camera picture too small",
+    "most common photo file type",
+    "what is the jay peg thing the school wants my photo in"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Shoot RAW vs. JPEG: Which format should you choose? | Adobe",
+      "url": "https://www.adobe.com/creativecloud/photography/discover/raw-vs-jpeg.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Image forgery detection: a survey, Hany Farid",
+      "url": "https://farid.berkeley.edu/downloads/publications/spm09.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "JPEG",
+      "url": "https://en.wikipedia.org/wiki/JPEG",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "JPEG Definition - What is the JPEG image format?",
+      "url": "https://techterms.com/definition/jpeg",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Joint Photographic Experts Group from FOLDOC",
+      "url": "https://foldoc.org/jpeg",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

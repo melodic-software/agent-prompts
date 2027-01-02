@@ -1,0 +1,32 @@
+{
+  "term": "Death save",
+  "aka": ["death saving throw"],
+  "meaning": "Your hero lies unconscious at zero health and rolls a die each turn: three good rolls and they hold on, three bad ones and they are gone.",
+  "definition": "Dungeons & Dragons saving throw by a dying character, repeated each turn until stabilization or death.",
+  "phrases": [
+    "my character is down and I roll to see if I live",
+    "three successes or three failures while lying on the floor",
+    "the tense roll in Baldur's Gate 3 when someone is down",
+    "our cleric can't reach me, how long do i have before i'm gone for good",
+    "critical role moment where someone at zero rolls and the whole table goes silent",
+    "i am on the floor and only get to roll one die, nothing else",
+    "zero health roll die survive",
+    "three strikes and you're out, but three good ones and you stay alive"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "System Reference Document 5.2.1",
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dungeons & Dragons gameplay",
+      "url": "https://en.wikipedia.org/wiki/Dungeons_%26_Dragons_gameplay",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

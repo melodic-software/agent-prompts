@@ -1,0 +1,38 @@
+{
+  "term": "Lens undistortion",
+  "aka": ["undistort", "lens distortion removal"],
+  "meaning": "Straighten footage in which the camera glass made straight things curve, such as walls bulging near the border, so that flat or 3D elements can be lined up.",
+  "definition": "Removal of lens distortion, so that straight lines in reality are straight in the image.",
+  "phrases": [
+    "walls in my wide-angle video bulge outward, make them straight",
+    "straighten the fisheye look of my action camera footage",
+    "3D objects fit in the center but not near the border",
+    "need the door frame in my shot ruler straight before i draw anything over it",
+    "gopro's linear setting, but for a clip i already filmed the wide way",
+    "clicked a lens profile and the barrel-shaped hall snapped flat",
+    "flatten curved wide angle footage",
+    "iron the picture flat, the house looks pregnant"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Lightroom",
+      "kind": "software",
+      "year": null,
+      "how": "Lens profiles straighten lines that particular lenses bend."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Camera Calibration, OpenCV documentation",
+      "url": "https://docs.opencv.org/4.x/dc/dbb/tutorial_py_calibration.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Accounting for Lens Distortion",
+      "url": "https://learn.foundry.com/nuke/17.1/content/comp_environment/cameratracker/lens_distortion.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

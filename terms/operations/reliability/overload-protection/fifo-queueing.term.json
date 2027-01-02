@@ -1,0 +1,38 @@
+{
+  "term": "FIFO queueing",
+  "aka": ["first in, first out"],
+  "meaning": "Waiting requests are served strictly in the order in which they arrived, like a line at a bakery. Whoever has waited longest is next.",
+  "definition": "Queueing discipline that serves the oldest item first.",
+  "phrases": [
+    "serve requests in the order they came in",
+    "oldest job in the waiting line should be handled next",
+    "under heavy load everyone waits so long that they have already left",
+    "customers complain that later orders get finished before theirs",
+    "office printer prints whatever was sent earliest, then the one after it",
+    "i put messages in at one end and they come out in the same sequence",
+    "process tasks by arrival, no skipping",
+    "no cutting, i was here before you, but for computers"
+  ],
+  "examples": [
+    {
+      "work": "Amazon SQS",
+      "kind": "software",
+      "year": null,
+      "how": "Offers a queue type that keeps messages in order."
+    }
+  ],
+  "sources": [
+    {
+      "title": "First in, first out (computing)",
+      "url": "https://en.wikipedia.org/wiki/First_in,_first_out_(computing)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Addressing Cascading Failures (Google SRE Book)",
+      "url": "https://sre.google/sre-book/addressing-cascading-failures/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

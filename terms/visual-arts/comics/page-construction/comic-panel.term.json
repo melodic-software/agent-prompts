@@ -1,0 +1,50 @@
+{
+  "term": "Comic panel",
+  "aka": ["panel"],
+  "meaning": "One single picture in a comic, usually in its own box, that shows one piece of the story before your eye moves on to the next.",
+  "definition": "Single drawing in a comic's sequence, usually framed, depicting one moment or part of a scene.",
+  "phrases": [
+    "what are the separate boxes on a comic page called",
+    "split my story into single pictures in boxes",
+    "game where the hero jumps from one comic box to the next",
+    "how many pictures can one comic page take before it gets crowded",
+    "xkcd usually has three or four of them in a row",
+    "i draw a rectangle, put one moment in it, then draw the next rectangle",
+    "one moment one box comic",
+    "the little windows on a comic page, each with something else inside"
+  ],
+  "examples": [
+    {
+      "work": "Framed",
+      "kind": "game",
+      "year": 2014,
+      "how": "Players rearrange the boxes of a noir comic to change the story."
+    },
+    {
+      "work": "Comix Zone",
+      "kind": "game",
+      "year": 1995,
+      "how": "The hero fights his way from box to box on comic pages."
+    },
+    {
+      "work": "Watchmen",
+      "kind": "comic",
+      "year": 1986,
+      "how": "Most pages are built on a regular grid of nine boxes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "What is a comic strip?",
+      "url": "https://www.adobe.com/uk/products/firefly/discover/how-to-make-a-comic-strip.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Comic panel",
+      "url": "https://en.wikipedia.org/wiki/Comic_panel",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

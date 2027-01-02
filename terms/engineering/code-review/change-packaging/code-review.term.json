@@ -1,0 +1,38 @@
+{
+  "term": "Code review",
+  "aka": ["Peer code review"],
+  "meaning": "Before a programmer's work becomes part of the product, a colleague reads it, asks questions and points out mistakes or better ways to do it.",
+  "definition": "Examination of a code change by someone other than its author, usually before merge.",
+  "phrases": [
+    "I want a colleague to read what I programmed before it goes live",
+    "how do teams catch mistakes in each other's programming by reading",
+    "on GitHub someone must look at my work before it is merged",
+    "i program alone and keep shipping silly mistakes that a second person would have seen",
+    "pull request page on github where a workmate reads my change and leaves remarks",
+    "a workmate goes through my lines and asks why did you do it this way",
+    "second programmer reads my work",
+    "teacher corrects my essay with a red pen before it is printed, but for programmers"
+  ],
+  "examples": [
+    {
+      "work": "GitHub",
+      "kind": "software",
+      "year": null,
+      "how": "Colleagues comment on and approve proposed changes in pull requests."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Introduction to code review, Google Engineering Practices",
+      "url": "https://google.github.io/eng-practices/review/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Code review",
+      "url": "https://en.wikipedia.org/wiki/Code_review",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

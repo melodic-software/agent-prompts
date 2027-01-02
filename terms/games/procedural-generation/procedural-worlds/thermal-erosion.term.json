@@ -1,0 +1,31 @@
+{
+  "term": "Thermal erosion",
+  "aka": ["Thermal weathering"],
+  "meaning": "On a computer-made landscape, loose material slides off slopes that are too steep and gathers at the foot, so sharp cliffs soften into even piles of rubble.",
+  "definition": "Terrain erosion simulation moving material downhill wherever slope exceeds the talus angle.",
+  "phrases": [
+    "generated mountains have unnaturally sharp spikes and steep walls",
+    "make rubble slide down and collect below cliffs",
+    "landscape program setting that crumbles slopes without using water",
+    "my desert mountains need gravel piled at the bottom, but it never rains there",
+    "the loose stone slopes we slid down while hiking, i want those on my 3d mountain",
+    "steep walls slowly crumble and little heaps form under them",
+    "loose rock sliding down steep sides",
+    "when i pour dry sand it slides until the heap is flat enough, same for my mountain"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "HeightField Erode (Houdini documentation)",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/heightfield_erode.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Realtime Procedural Terrain Generation",
+      "url": "https://web.mit.edu/cesium/Public/terrain.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

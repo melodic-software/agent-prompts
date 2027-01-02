@@ -1,0 +1,31 @@
+{
+  "term": "Developer experience",
+  "aka": ["DX", "DevEx"],
+  "meaning": "How pleasant or frustrating it is for programmers to do their daily work with the tools, instructions and processes they are given.",
+  "definition": "Developers' perceptions, feelings and thoughts about their tools, code, documentation and processes.",
+  "phrases": [
+    "our programmers are annoyed by slow tools and confusing instructions",
+    "make our library nicer to work with for the people who program with it",
+    "why does building on one company's platform feel so much nicer than another's",
+    "good programmers keep leaving because working here with our tools is a pain",
+    "stripe's instructions and examples are a joy, how do we get our service that good",
+    "i'm new to coding and this tool explains my mistakes kindly, the other one just shouts",
+    "how programmers feel about their tools",
+    "cooks need a good kitchen, what do you call it when software people have one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Developer experience",
+      "url": "https://en.wikipedia.org/wiki/Developer_experience",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Local-first software: You own your data, in spite of the cloud",
+      "url": "https://www.inkandswitch.com/essay/local-first/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

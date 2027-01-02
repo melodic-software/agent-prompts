@@ -1,0 +1,31 @@
+{
+  "term": "Counterexample",
+  "aka": ["falsifying example"],
+  "meaning": "I claimed that something always holds, and the tool showed me one specific case where it does not.",
+  "definition": "Specific case that disproves a claim; in property-based testing, an input falsifying the property.",
+  "phrases": [
+    "one single case that proves my rule is wrong",
+    "find an input for which my claim about the code fails",
+    "testing tool printed the exact values that broke my rule",
+    "i believe the discount is never negative, show me when it is",
+    "everyone said all swans are white, then a black one came along, what's that called",
+    "the test stops and says x is 0, y is minus 1, there it goes wrong",
+    "one example that disproves claim",
+    "lawyer here, i need the one exception that ruins a rule claiming always"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Test.QuickCheck",
+      "url": "https://hackage.haskell.org/package/QuickCheck/docs/Test-QuickCheck.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Counterexample",
+      "url": "https://en.wikipedia.org/wiki/Counterexample",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

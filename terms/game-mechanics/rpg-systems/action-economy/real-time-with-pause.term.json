@@ -1,0 +1,50 @@
+{
+  "term": "Real-time with pause",
+  "aka": ["Active pause", "pausable real-time", "RTwP", "tactical pause"],
+  "meaning": "The fight runs continuously, but you can freeze it whenever you like, give everyone orders calmly, and then let it continue.",
+  "definition": "Continuous real-time combat that players can pause at will to survey and issue orders.",
+  "phrases": [
+    "freeze the battle, give everyone orders, then let it run again",
+    "combat without turns that still gives me time to think",
+    "pressing space to stop the fight in Baldur's Gate",
+    "fight is too hectic, i want to stop time and tell each of the six what to do",
+    "dragon age origins, hit space, tell everybody what to do, go on",
+    "all stand still like statues, i click orders, then they run off again",
+    "stop time give orders continue fight",
+    "like a football coach who may halt the match as often as he wants"
+  ],
+  "examples": [
+    {
+      "work": "Pillars of Eternity",
+      "kind": "game",
+      "year": 2015,
+      "how": "Group combat runs live and can be frozen for orders."
+    },
+    {
+      "work": "Dragon Age: Origins",
+      "kind": "game",
+      "year": 2009,
+      "how": "Players stop the fight to direct each companion."
+    },
+    {
+      "work": "Baldur's Gate",
+      "kind": "game",
+      "year": 1998,
+      "how": "Six adventurers fight live while the player can stop at will."
+    }
+  ],
+  "sources": [
+    {
+      "title": "A Study and Implementation of Turn-Based Combat Systems in Role-Playing Games",
+      "url": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/9eb57411-982e-4e64-ad57-377a5eb78f19/content",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Real-time with pause",
+      "url": "https://en.wikipedia.org/wiki/Real-time_with_pause",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

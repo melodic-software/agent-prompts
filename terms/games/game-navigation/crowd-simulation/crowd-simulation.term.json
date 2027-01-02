@@ -1,0 +1,31 @@
+{
+  "term": "Crowd simulation",
+  "aka": [],
+  "meaning": "Hundreds or thousands of computer figures walk, react and avoid each other by themselves, so that nobody has to move each one by hand.",
+  "definition": "Computer simulation of the movement and reactions of many agents at once.",
+  "phrases": [
+    "how do films make huge armies fight without animating every soldier",
+    "fill my city with thousands of people who walk around by themselves",
+    "theme park game where every visitor chooses their own way",
+    "my stadium needs thousands of spectators who stream out of the exits without my help",
+    "orc army at helm's deep in lord of the rings, did somebody move each one",
+    "so many little people on the screen and each walks its own way",
+    "many computer people walking by themselves",
+    "fire marshal wants to test on a computer how fast a thousand visitors get out"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Photon Quantum 3 | Navigation SDK Overview",
+      "url": "https://doc.photonengine.com/quantum/v3/addons/navigation-sdk/overview",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Crowd simulation",
+      "url": "https://en.wikipedia.org/wiki/Crowd_simulation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

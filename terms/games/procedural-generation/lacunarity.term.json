@@ -1,0 +1,43 @@
+{
+  "term": "Lacunarity",
+  "aka": [],
+  "meaning": "The number that decides how much finer and busier each added layer of random detail is than the one before.",
+  "definition": "Fractal noise setting that multiplies the frequency from one octave to the next.",
+  "phrases": [
+    "setting for how much smaller each noise layer gets",
+    "my random mountains need finer detail between layers",
+    "number that changes the gaps between detail sizes",
+    "slider next to octaves that makes bumps tinier",
+    "how fast detail gets denser in generated ground",
+    "knob for spacing of the layers in fractal landscape",
+    "weird word in noise settings, usually set to 2",
+    "odd Latin-sounding option in my terrain generator, what is it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Fracturing Geometry Collections User Guide | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/fracturing-geometry-collections-user-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "libnoise: noise::module::Billow",
+      "url": "https://libnoise.sourceforge.net/docs/classnoise_1_1module_1_1Billow.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pyro Disturbance",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/cop/pyro_disturbance.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Book of Shaders: Fractal Brownian Motion",
+      "url": "https://thebookofshaders.com/13/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

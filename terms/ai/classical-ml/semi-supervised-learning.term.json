@@ -1,0 +1,49 @@
+{
+  "term": "Semi-supervised learning",
+  "aka": [],
+  "meaning": "Teaching a program with a few examples that have the right answer attached and a great many that do not.",
+  "definition": "Machine learning that combines a small amount of labeled data with a large amount of unlabeled data.",
+  "phrases": [
+    "only a few of my thousands of photos are tagged, still train",
+    "use untagged data together with a handful of tagged examples",
+    "labeling everything is too expensive, how to train anyway",
+    "i labelled two hundred x-rays and have fifty thousand unlabelled ones lying around",
+    "how a phone photo app names a face once and then finds the rest",
+    "a few dots have colours, many are grey, and the colours spread to neighbours",
+    "few labels plus lots of raw data",
+    "like a class where the teacher marks only some worksheets and pupils work out the rest"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary - Hugging Face Transformers",
+      "url": "https://huggingface.co/docs/transformers/glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SimVQA: Exploring Simulated Environments for Visual Question Answering",
+      "url": "https://arxiv.org/pdf/2203.17219.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SimVQA: Exploring Simulated Environments for Visual Question Answering",
+      "url": "https://par.nsf.gov/servlets/purl/10396871",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Keyword (IEKO)",
+      "url": "https://www.isko.org/cyclo/keyword.htm",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

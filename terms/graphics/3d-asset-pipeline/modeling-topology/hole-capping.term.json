@@ -1,0 +1,31 @@
+{
+  "term": "Hole capping",
+  "aka": ["cap", "capping", "cap holes"],
+  "meaning": "After slicing a hollow 3D model in two, the open ends are closed with new surface, so that it looks solid inside.",
+  "definition": "Mesh operation closing an opening, such as a cut, with new faces along its boundary loop.",
+  "phrases": [
+    "sliced my model and it is hollow inside, close the opening",
+    "cut fruit in my game should show flesh, not an empty shell",
+    "put a lid on the open end of a 3D tube",
+    "after i cut the log in my game you look right into an empty tube",
+    "fruit ninja melons are red inside after the cut, mine are just a skin",
+    "i sawed my model and there is a gap where i see the back of the skin",
+    "close opening after cutting model",
+    "how does a plumber seal the end of a cut pipe, but in 3d"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "PolyCap - Houdini Documentation",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/polycap.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GUID 2E29CF46 E31C 44E3 BD3D 747B92C17283",
+      "url": "https://help.autodesk.com/cloudhelp/2015/ENU/3DSMax/files/GUID-2E29CF46-E31C-44E3-BD3D-747B92C17283.htm",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

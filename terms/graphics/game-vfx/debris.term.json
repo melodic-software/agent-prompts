@@ -1,0 +1,31 @@
+{
+  "term": "Debris",
+  "aka": [],
+  "meaning": "The chunks, splinters and bits that fly out and fall when something is hit or blows up.",
+  "definition": "Fragments thrown by an impact, explosion or collapse, made as particles or simulated rigid bodies.",
+  "phrases": [
+    "bits of rock flying out when a wall is hit",
+    "explosion looks empty without chunks flying",
+    "add splinters when the crate breaks",
+    "small pieces that scatter and fall to the floor",
+    "bullet impact should spit little fragments",
+    "collapsing building needs loose bits raining down",
+    "what artists call the flying junk in a blast",
+    "beginner: broken crumbs effect"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Shelf tools",
+      "url": "https://www.sidefx.com/docs/houdini/shelf/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Real Time Dynamic Fracture with Volumetric Approximate Convex Decompositions",
+      "url": "https://matthias-research.github.io/pages/publications/fractureSG2013.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

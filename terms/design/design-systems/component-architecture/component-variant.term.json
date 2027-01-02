@@ -1,0 +1,31 @@
+{
+  "term": "Component variant",
+  "aka": ["variant"],
+  "meaning": "The same button comes in several official versions, such as filled, outlined or small, and you choose one from a fixed list.",
+  "definition": "Predefined version of a UI component differing in appearance, size or emphasis but sharing purpose.",
+  "phrases": [
+    "our button exists as filled, outlined and text only, what are those called",
+    "offer a strong and a quiet version of the same button",
+    "the property menus that switch a button's look in Figma",
+    "cancel and save look equally important, i want an approved calmer look for one",
+    "bootstrap's primary, secondary, danger and outline buttons",
+    "in the dropdown i can choose between solid, ghost and link for my button",
+    "button types primary secondary ghost",
+    "the same jacket in the catalog in three cuts, but for our buttons"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Create and use variants – Figma",
+      "url": "https://help.figma.com/hc/en-us/articles/360056440594-Create-and-use-variants",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Variants – cva",
+      "url": "https://cva.style/docs/getting-started/variants",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

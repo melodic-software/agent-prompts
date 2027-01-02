@@ -1,0 +1,31 @@
+{
+  "term": "Crossfade",
+  "aka": ["crossfading"],
+  "meaning": "One song or sound fades away while the next fades in over it, so there is no gap or sudden jump.",
+  "definition": "Overlapping transition in which one signal fades out while another fades in.",
+  "phrases": [
+    "one song melts into the next without a pause",
+    "join two recordings without a click or gap",
+    "the slider a DJ moves between two records",
+    "awkward silence between songs at my party, i want them to overlap",
+    "spotify setting with seconds so tracks blend into each other",
+    "i push two sound clips over each other and an x shape appears",
+    "overlap end and start of songs",
+    "film cutter wants the soft dissolve from one picture to the next, for the sound"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Fade and Crossfade - Audacity Manual",
+      "url": "https://manual.audacityteam.org/man/fade_and_crossfade.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Crossfade (audio engineering)",
+      "url": "https://en.wikipedia.org/wiki/Crossfade_(audio_engineering)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

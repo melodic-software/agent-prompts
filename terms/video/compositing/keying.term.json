@@ -1,0 +1,49 @@
+{
+  "term": "Keying",
+  "aka": ["pulling a key"],
+  "meaning": "Making parts of a picture see-through automatically by their color or brightness, so something else shows behind.",
+  "definition": "Extraction of a matte from an image by color, brightness or other pixel values.",
+  "phrases": [
+    "remove the background of my video by color",
+    "cut out a person filmed in front of a plain wall",
+    "make all the dark parts transparent",
+    "how do weather presenters stand on a map",
+    "compositor says pull one from this plate",
+    "automatic cutout without drawing around each frame",
+    "select pixels by brightness to make a mask",
+    "green wall disappears and a new scene appears"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Image-Based Keying",
+      "url": "https://learn.foundry.com/nuke/17.1/content/tutorials/written_tutorials/tutorial3/image_based_keying.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Modern effects | Premiere",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-video-effects/types-of-effects/effects.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Chroma Key",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/cop/chromakey.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Use the Green Screen Keyer effect in Final Cut Pro for Mac - Apple Support",
+      "url": "https://support.apple.com/guide/final-cut-pro/use-the-green-screen-keyer-effect-ver40b003bc/mac",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Superimposition in Film | 6 Examples and How It's Made | FilmDaft",
+      "url": "https://filmdaft.com/what-is-superimposition-in-film-definition-technology-and-film-examples/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

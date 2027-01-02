@@ -1,0 +1,57 @@
+{
+  "term": "Grappling hook",
+  "aka": ["grapple", "grapple hook"],
+  "meaning": "The character shoots out a line that catches a distant point, then swings from it or gets pulled over to it.",
+  "definition": "Traversal tool firing a line at an anchor point to swing or reel toward it.",
+  "phrases": [
+    "my guy fires a rope at the ceiling and swings across the gap",
+    "I want players to shoot a cable and pull themselves up to rooftops",
+    "game where a mechanical arm shoots out because you cannot jump",
+    "player needs to reach balconies without stairs, maybe by throwing a line with claws",
+    "batman fires a gadget at a roof edge and gets yanked up there",
+    "i aim at a ring far away, press a button and zip over to it",
+    "shoot claw rope pull up building",
+    "pirates throw that metal claw on a rope onto other ships, i want that for climbing"
+  ],
+  "examples": [
+    {
+      "work": "Sekiro: Shadows Die Twice",
+      "kind": "game",
+      "year": 2019,
+      "how": "The hero pulls himself up to roofs and branches with a prosthetic arm."
+    },
+    {
+      "work": "Titanfall 2",
+      "kind": "game",
+      "year": 2016,
+      "how": "Pilots can fire a line to swing around corners and reach roofs."
+    },
+    {
+      "work": "Just Cause 2",
+      "kind": "game",
+      "year": 2010,
+      "how": "The hero reels himself to buildings and vehicles with a wrist-mounted line."
+    },
+    {
+      "work": "Bionic Commando",
+      "kind": "game",
+      "year": 1987,
+      "how": "The hero cannot jump and swings through levels with an extending arm."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Swinging Through History: Rope Mechanics in 2D games",
+      "url": "https://dl.digra.org/index.php/dl/article/download/2861/2845/2904",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Platform game",
+      "url": "https://en.wikipedia.org/wiki/Platform_game",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

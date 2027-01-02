@@ -1,0 +1,49 @@
+{
+  "term": "Inheritance (programming)",
+  "aka": ["inheritance"],
+  "meaning": "Making a new kind of thing in code from an existing one, so it gets everything the old one has and you add differences.",
+  "definition": "Object-oriented mechanism by which a class acquires members of another class and can extend or override them.",
+  "phrases": [
+    "make a new class that gets everything from another",
+    "dog and cat should share the code from animal",
+    "what does extends mean in code",
+    "i am repeating the same fields in several similar classes",
+    "game where goblin and orc are both built on a base enemy",
+    "class dog then in brackets or after a colon the word animal",
+    "child class reuses parent class code",
+    "like a kid getting mum's eyes but also having own haircut"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Halfedge Data Structures - CGAL",
+      "url": "https://doc.cgal.org/latest/HalfedgeDS/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Type Compatibility - TypeScript documentation",
+      "url": "https://www.typescriptlang.org/docs/handbook/type-compatibility.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Photon Quantum 3 | Assets in Simulation - Data Asset Classes",
+      "url": "https://doc.photonengine.com/quantum/v3/manual/assets/assets-simulation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Testing Graphical User Interfaces - The Fuzzing Book",
+      "url": "https://www.fuzzingbook.org/html/GUIFuzzer.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

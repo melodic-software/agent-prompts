@@ -1,0 +1,37 @@
+{
+  "term": "Oren-Nayar",
+  "aka": ["Oren-Nayar diffuse", "Oren-Nayar reflectance model"],
+  "meaning": "A formula for rough, dull things like clay, plaster or the full moon, which look flatter and stay brighter toward the edge than simple matte shading predicts.",
+  "definition": "Microfacet diffuse BRDF for rough matte surfaces, treating each facet as Lambertian.",
+  "phrases": [
+    "clay pot looks too dark toward the edges in my render",
+    "why does the full moon look like a flat disc",
+    "matte shading for plaster, sand and rough cloth",
+    "my terracotta flowerpot fades to black too early, should stay lighter near the outline",
+    "the roughness slider on blender's plain matte node, what math is behind it",
+    "lamp straight at a clay ball, its border is nearly as bright as its middle",
+    "dusty pottery shading from 1994",
+    "unglazed pots look flatter than glazed ones, can a potter calculate that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Time-Varying BRDFs",
+      "url": "https://cseweb.ucsd.edu/%7Eravir/tvcg.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Oren–Nayar reflectance model",
+      "url": "https://en.wikipedia.org/wiki/Oren%E2%80%93Nayar_reflectance_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems, Chapter 16: Real-Time Approximations to Subsurface Scattering",
+      "url": "https://developer.nvidia.com/gpugems/gpugems/part-iii-materials/chapter-16-real-time-approximations-subsurface-scattering",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

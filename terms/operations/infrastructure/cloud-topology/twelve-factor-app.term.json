@@ -1,0 +1,44 @@
+{
+  "term": "Twelve-factor app",
+  "aka": ["12-factor app", "twelve-factor methodology"],
+  "meaning": "A well-known checklist for building online programs that run the same everywhere: settings outside the code, nothing remembered on the server, logs as a stream, easy to copy.",
+  "definition": "Methodology of twelve factors for building portable, resilient software-as-a-service apps.",
+  "phrases": [
+    "rules for building a web program that is easy to run in the cloud",
+    "works on my machine but not on the server, is there a checklist",
+    "Heroku developers published a list of principles for web programs",
+    "passwords and addresses are baked into our code, how should a cloud program be set up properly",
+    "numbered web page by adam wiggins, config in the environment, disposable processes and so on",
+    "tutorial says use environment variables and never write to the local disk, from which list is that",
+    "cloud app rules, config, logs, processes",
+    "something like the ten commandments but for web servers, i think there were a dozen"
+  ],
+  "examples": [
+    {
+      "work": "Heroku",
+      "kind": "software",
+      "year": null,
+      "how": "The rules grew out of running many applications on this platform."
+    },
+    {
+      "work": "The Twelve-Factor App",
+      "kind": "website",
+      "year": null,
+      "how": "The original text with one page for each factor."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Twelve-Factor App",
+      "url": "https://12factor.net/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Twelve-factor app",
+      "url": "https://en.wikipedia.org/wiki/Twelve-factor_app",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

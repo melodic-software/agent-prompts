@@ -1,0 +1,37 @@
+{
+  "term": "Resampled importance sampling",
+  "aka": ["RIS"],
+  "meaning": "First draw many cheap random guesses about where light comes from, then keep one of them by lottery, favoring those that matter most, and calculate only that one fully.",
+  "definition": "Sampling that draws cheap candidates, then selects one by weight toward a better target distribution.",
+  "phrases": [
+    "draw many rough light guesses, then pick one good one by weight",
+    "choose rays in proportion to something I can evaluate but not draw from directly",
+    "the statistics step that ReSTIR builds on",
+    "i can rate each lamp roughly but have no direct way to draw the best one",
+    "like a casting, a hundred quick auditions, then a weighted draw decides who plays",
+    "i roll 32 rough picks, keep one, and multiply by a correction",
+    "many candidates weighted draw keep one",
+    "a raffle where promising cakes get more tickets, and i fully bake only the winner"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Neural Visibility Cache forReal-Time Light Sampling",
+      "url": "https://arxiv.org/html/2506.05930v2",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ReSTIR",
+      "url": "https://en.wikipedia.org/wiki/ReSTIR",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RTXPT/Docs/intro-sample.md at main · NVIDIA-RTX/RTXPT · GitHub",
+      "url": "https://github.com/NVIDIA-RTX/RTXPT/blob/main/Docs/intro-sample.md",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

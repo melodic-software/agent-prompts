@@ -1,0 +1,43 @@
+{
+  "term": "Border",
+  "aka": [],
+  "meaning": "The visible line running around a box, button or picture that separates it from what surrounds it.",
+  "definition": "Line or band drawn around an element box, between its padding and margin.",
+  "phrases": [
+    "put a thin line around my card",
+    "the edge around a box on a web page",
+    "frame around a button that can be colored and thick",
+    "why is there a line between padding and the outside space",
+    "draw a rectangle line around this section",
+    "only a line on the left side of a quote",
+    "dashed edge around the upload area",
+    "make the box edge thicker"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Overflow Module Level 4 (W3C)",
+      "url": "https://www.w3.org/TR/css-overflow-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bootstrap 3: Wells",
+      "url": "https://getbootstrap.com/docs/3.4/components/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Understanding and setting aspect ratios - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_box_sizing/Understanding_aspect-ratio",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cards: UI-Component Definition, Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/cards-component/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

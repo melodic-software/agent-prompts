@@ -1,0 +1,37 @@
+{
+  "term": "Gantt chart",
+  "aka": [],
+  "meaning": "A calendar picture with one horizontal bar per task, showing when each starts, ends and what waits on what.",
+  "definition": "Bar chart of a project schedule, showing tasks over time with their durations and dependencies.",
+  "phrases": [
+    "timeline with horizontal bars for each task",
+    "chart showing which job starts after which",
+    "how to draw my project schedule",
+    "bars across a calendar in planning software",
+    "visual plan with weeks along the top",
+    "see overlapping tasks and deadlines at once",
+    "gant or gantry chart for projects",
+    "staircase of bars manager shows in meetings"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Thru Put%20Planning%20Scheduling%20UserGuide",
+      "url": "https://docs.infor.com/thruput/7.0/en-us/useradminlist/Thru-Put%20Planning%20Scheduling%20UserGuide.pdf",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Gantt Chart | Data Viz Project",
+      "url": "https://datavizproject.com/data-type/gannt-chart/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Gantt Chart | Glossary | ProductPlan",
+      "url": "https://www.productplan.com/glossary/gantt-chart/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

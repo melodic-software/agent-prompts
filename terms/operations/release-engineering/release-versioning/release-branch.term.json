@@ -1,0 +1,31 @@
+{
+  "term": "Release branch",
+  "aka": [],
+  "meaning": "A separate line of the code is split off for the version about to ship. It gets only repairs, while new work goes on in the main line.",
+  "definition": "Branch cut for one release, stabilized and patched apart from ongoing development.",
+  "phrases": [
+    "repair version 4 while the team already works on version 5",
+    "keep new work out of the version we are about to ship",
+    "where do Chrome developers put repairs for a version already going out",
+    "we fix the last bugs for friday while others add things for summer, and it gets mixed up",
+    "kubernetes keeps a separate line of code per version and puts only repairs there",
+    "next to the main line there is one called 4.0 that takes only bug fixes",
+    "separate code line for version",
+    "this book is only proofread for print while the author already writes the next one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Patterns for Managing Source Code Branches",
+      "url": "https://martinfowler.com/articles/branching-patterns.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Branch for release",
+      "url": "https://trunkbaseddevelopment.com/branch-for-release/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Puzzle skip",
+  "aka": ["Skip puzzle", "Skip puzzle option"],
+  "meaning": "I am stuck on a brain teaser in an action game and just want to get past it and go on with the story.",
+  "definition": "Option that marks a puzzle solved so the player can progress without solving it.",
+  "phrases": [
+    "stuck on a riddle and want to move on",
+    "let players get past brain teasers they cannot solve",
+    "get past the circuit boards in Marvel's Spider-Man",
+    "i came for the fights, not for sliding tiles, let me through",
+    "ratchet and clank rift apart lets you jump over the clank riddles",
+    "i've been turning these pipes for an hour and nothing opens",
+    "bypass brain teaser, continue story",
+    "my little brother cries at the number riddle, can we just go on"
+  ],
+  "examples": [
+    {
+      "work": "Marvel's Spider-Man",
+      "kind": "game",
+      "year": 2018,
+      "how": "A setting lets players pass the laboratory puzzles."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Last of Us Part II accessibility options",
+      "url": "https://www.playstation.com/en-us/games/the-last-of-us-part-ii/accessibility/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bypass - Accessible Games",
+      "url": "https://accessible.games/accessible-player-experiences/challenge-patterns/bypass/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

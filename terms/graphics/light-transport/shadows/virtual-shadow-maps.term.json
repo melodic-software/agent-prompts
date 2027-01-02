@@ -1,0 +1,31 @@
+{
+  "term": "Virtual shadow maps",
+  "aka": ["VSM"],
+  "meaning": "One gigantic sheet for drawing the dark shapes that things cast, of which only the small tiles needed for the current view are filled, so edges stay crisp everywhere.",
+  "definition": "Very high-resolution shadow maps split into pages, allocated and rendered only where needed.",
+  "phrases": [
+    "crisp shadows both near and far without huge memory use",
+    "only draw the parts of the shadow picture that are visible",
+    "newer engine method for sharp shadows on very detailed models",
+    "shadows near me are fine but at the hill they turn to mush, more memory is no option",
+    "fortnite since chapter 4, shadows of single leaves and bricks look sharp",
+    "colored tiles cover my debug view, and only tiles where something moves get redrawn",
+    "huge tiled shadow picture unreal 5",
+    "one giant map of the world, but i only print the sheets you are looking at"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Virtual Shadow Maps in Unreal Engine",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/virtual-shadow-maps-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Infinity Nikki: Mysterious Shadow Drop | Simonschreibt.",
+      "url": "https://simonschreibt.de/gat/infinity-nikki-shadow/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Light probe",
+  "aka": ["irradiance probe"],
+  "meaning": "An invisible marker at one spot in a game level remembers the soft light arriving there, so that moving things passing by are lit to match.",
+  "definition": "Sample point storing incoming light from all directions, used to light nearby objects.",
+  "phrases": [
+    "moving objects look wrongly lit next to my prelit walls",
+    "save the light at single spots for characters walking past",
+    "little balls placed around a Unity level for lighting",
+    "my hero is gray and flat in a red hallway because he ignores the saved wall light",
+    "crates in half-life 2 turn darker when i carry them into a tunnel",
+    "i put a small yellow ball in the room and my character picks up the tint there",
+    "stored light spot for moving characters",
+    "a little nose in the air that smells how bright it is here and tells the characters"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Light Probes, Unity Manual",
+      "url": "https://docs.unity3d.com/Manual/LightProbes.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Light field probes final",
+      "url": "https://research.nvidia.com/sites/default/files/pubs/2017-02_Real-Time-Global-Illumination/light-field-probes-final.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fixed-function pipeline",
+      "url": "https://en.wikipedia.org/wiki/Fixed-function_pipeline",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "term": "Data source",
+  "aka": ["source system"],
+  "meaning": "Wherever the data originally comes from, such as an app’s database, a file or an outside feed.",
+  "definition": "System, file or feed from which a pipeline or application reads data.",
+  "phrases": [
+    "Where does this report's data come from originally?",
+    "The app or database we pull records from",
+    "List everything that feeds our pipeline",
+    "Dashboard tool asks me to add a connection first",
+    "the origin system of imported records",
+    "Upstream team changed their app and our numbers broke",
+    "Is it the website where I cite my data?",
+    "Configure which database the application reads from"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What is Change Data Capture? - Change Data Capture (CDC) Explained - AWS",
+      "url": "https://aws.amazon.com/what-is/change-data-capture/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Google Cloud: About data lineage",
+      "url": "https://cloud.google.com/dataplex/docs/about-data-lineage",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Towards a Design Framework for Data-Driven Game Streaming: A Multi-Stakeholder Approach",
+      "url": "https://par.nsf.gov/servlets/purl/10633174",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is An AI Gateway? | IBM",
+      "url": "https://www.ibm.com/think/topics/ai-gateway",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

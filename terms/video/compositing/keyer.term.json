@@ -1,0 +1,31 @@
+{
+  "term": "Keyer",
+  "aka": [],
+  "meaning": "The software block or box that looks at the picture, finds the backdrop and makes it see-through.",
+  "definition": "Software tool or hardware unit that performs keying to composite one image over another.",
+  "phrases": [
+    "the tool that removes the green background",
+    "node in my compositing software that makes a color transparent",
+    "box in a video mixer that cuts out the backdrop",
+    "which plugin takes out the blue screen behind actors",
+    "thing that creates a mask from a color automatically",
+    "my virtual studio needs the background removing unit",
+    "the green screen remover button thing",
+    "device that layers a weather presenter over a map"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "IBKGizmo (Foundry Nuke reference)",
+      "url": "https://learn.foundry.com/nuke/content/reference_guide/keyer_nodes/ibkgizmo.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Use the Green Screen Keyer effect in Final Cut Pro for Mac - Apple Support",
+      "url": "https://support.apple.com/guide/final-cut-pro/use-the-green-screen-keyer-effect-ver40b003bc/mac",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

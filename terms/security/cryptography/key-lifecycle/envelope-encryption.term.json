@@ -1,0 +1,31 @@
+{
+  "term": "Envelope encryption",
+  "aka": [],
+  "meaning": "Lock each file with its own key, then lock that small key with a master key and store the locked key right next to the file.",
+  "definition": "Key hierarchy in which a DEK encrypts data and a KEK wraps the DEK.",
+  "phrases": [
+    "store the locked key next to the file it opens",
+    "encrypt huge files without sending them to the cloud key service",
+    "cloud storage uses one key per file and a master key",
+    "cloud key service only takes 4 kilobytes but my file has ten gigabytes, what now",
+    "what amazon s3 does behind the scenes with two layers of keys",
+    "in our storage every file comes with its own small locked key attached",
+    "data key locked by master key",
+    "each suitcase has its own key, tied to the handle in a box only the boss opens"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Envelope encryption, Google Cloud KMS",
+      "url": "https://cloud.google.com/kms/docs/envelope-encryption",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Envelope encryption",
+      "url": "https://en.wikipedia.org/wiki/Envelope_encryption",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

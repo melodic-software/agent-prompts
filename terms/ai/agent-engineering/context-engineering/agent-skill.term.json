@@ -1,0 +1,31 @@
+{
+  "term": "Agent skill",
+  "aka": ["Skill"],
+  "meaning": "A folder of written know-how for one kind of job, which an AI assistant opens only when such a job comes up.",
+  "definition": "Reusable package of instructions, often with scripts and reference files, that an agent loads on demand.",
+  "phrases": [
+    "teach my AI assistant our way of making reports, once, for reuse",
+    "I keep pasting the same long instructions for the same kind of task",
+    "a folder with a markdown file that tells the assistant how to do something",
+    "everybody in my team asks differently, give the ai one shared manual per job",
+    "neo in the matrix gets kung fu loaded when he needs it, like my ai",
+    "i put a how-to file in a folder and the assistant finds it when needed",
+    "folder of instructions ai opens itself",
+    "recipe card box for a robot, it only takes out today's dish"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Agent Skills",
+      "url": "https://agentskills.io/home",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Equipping agents for the real world with Agent Skills (Anthropic)",
+      "url": "https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

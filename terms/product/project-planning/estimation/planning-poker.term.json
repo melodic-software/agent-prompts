@@ -1,0 +1,38 @@
+{
+  "term": "Planning poker",
+  "aka": ["Scrum poker"],
+  "meaning": "Everybody in the team secretly picks a card with a number for how big a task is. All cards turn over together, then the highest and lowest explain their choice.",
+  "definition": "Group estimation by secretly chosen cards, revealed together and discussed until estimates converge.",
+  "phrases": [
+    "team guessing game with numbered cards for how hard a task is",
+    "how do we stop everyone copying the senior person's guess",
+    "software team holding up cards with 1 2 3 5 8 13",
+    "quiet people in our estimating round never say what they think",
+    "mountain goat software sells the deck with 20, 40 and 100 on it",
+    "we lay cards face down, flip them, and the 2 and the 20 must argue",
+    "estimating card game story points",
+    "rock paper scissors, but for saying how much work something is"
+  ],
+  "examples": [
+    {
+      "work": "Agile Estimating and Planning",
+      "kind": "book",
+      "year": 2005,
+      "how": "Mike Cohn's book made the method widely known."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Planning poker",
+      "url": "https://en.wikipedia.org/wiki/Planning_poker",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Definition of done",
+      "url": "https://agilealliance.org/glossary/definition-of-done/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

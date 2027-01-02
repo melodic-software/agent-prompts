@@ -1,0 +1,37 @@
+{
+  "term": "Image convolution",
+  "aka": ["2D convolution", "kernel filtering"],
+  "meaning": "Changing each dot of a picture by mixing it with the dots around it, using a small grid of numbers.",
+  "definition": "Image filtering that computes each pixel as a kernel-weighted sum of its neighbors.",
+  "phrases": [
+    "small grid of numbers that blurs or sharpens a picture",
+    "how do blur and edge effects work in photo apps",
+    "mix every pixel with its neighbors",
+    "i want to write my own blur filter instead of using a library",
+    "the custom filter box in photoshop where you type numbers into a grid",
+    "a three by three table slides across the image and edges pop out",
+    "neighbour weighted filter blur sharpen",
+    "every dot asks its neighbours and takes a weighted average, like gossip"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Vulkan specification: Image operations",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/textures.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OpenCV: Morphological Transformations",
+      "url": "https://docs.opencv.org/4.x/d9/d61/tutorial_py_morphological_ops.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Anycast",
+  "aka": ["IP anycast", "anycast routing"],
+  "meaning": "Many machines around the world share one and the same internet address, and each visitor automatically ends up at a nearby one.",
+  "definition": "Addressing method in which multiple sites advertise one IP address and routing delivers to the topologically nearest.",
+  "phrases": [
+    "same address answers from a different city depending on where I am",
+    "one address for servers on every continent",
+    "how can a public name lookup service be fast everywhere",
+    "want a single ip that sends people to the closest of our data centers",
+    "how can 8.8.8.8 answer within a few milliseconds all over the planet",
+    "i ping the same number from japan and from spain and both are super quick",
+    "one ip many locations nearest wins",
+    "emergency number, same digits everywhere but the nearest station picks up"
+  ],
+  "examples": [
+    {
+      "work": "Google Public DNS",
+      "kind": "website",
+      "year": null,
+      "how": "The same addresses lead to servers in many locations."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 4786: Operation of Anycast Services",
+      "url": "https://www.rfc-editor.org/rfc/rfc4786",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Anycast",
+      "url": "https://en.wikipedia.org/wiki/Anycast",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

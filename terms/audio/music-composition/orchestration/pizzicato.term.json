@@ -1,0 +1,44 @@
+{
+  "term": "Pizzicato",
+  "aka": ["pizz."],
+  "meaning": "Players of violins, cellos and similar instruments pluck the strings with a finger instead of using the bow, giving short, dry, bouncy notes.",
+  "definition": "Bowed-string technique of plucking the strings with a finger.",
+  "phrases": [
+    "violins make short plucky sounds instead of long smooth ones",
+    "want light tiptoe string sounds for a sneaking scene",
+    "violinist puts down the bow and picks the strings with a finger",
+    "bowed strings are too heavy for my sneaky cat, i want little plinks",
+    "plink plank plunk by leroy anderson, all the bows stay in the lap",
+    "the violinist plays it like a tiny guitar",
+    "plucked violin strings",
+    "it says pizza something over my cello notes, what should i do"
+  ],
+  "examples": [
+    {
+      "work": "Simple Symphony (Britten)",
+      "kind": "music",
+      "year": 1934,
+      "how": "The second movement is plucked by the whole string orchestra."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pizzicato",
+      "url": "https://en.wikipedia.org/wiki/Pizzicato",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LilyPond Music Glossary",
+      "url": "https://lilypond.org/doc/v2.24/Documentation/music-glossary-big-page.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pizzicato",
+      "url": "https://www.timusic.net/debreved/its-the-pizz/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

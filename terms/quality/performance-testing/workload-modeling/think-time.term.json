@@ -1,0 +1,38 @@
+{
+  "term": "Think time",
+  "aka": ["user think time"],
+  "meaning": "Real people pause to read a page before they click again. In your test, each pretend user should also wait a few seconds between steps.",
+  "definition": "Simulated user's pause between receiving a response and issuing the next request.",
+  "phrases": [
+    "fake users click nonstop, real people read first",
+    "add a human pause between clicks in my test",
+    "time a shopper spends reading before pressing the next button",
+    "my test buys a sofa in half a second, nobody does that",
+    "jmeter timer between two pages so the users don't race",
+    "page opens, user looks at it for eight seconds, then goes on",
+    "reading pause simulated visitors seconds",
+    "guests study the menu before they order, how do i build that into a website test"
+  ],
+  "examples": [
+    {
+      "work": "TPC-C",
+      "kind": "standard",
+      "year": 1992,
+      "how": "Requires simulated terminal operators to pause between transactions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Performance testing for SharePoint Server 2013 - SharePoint Server | Microsoft Learn",
+      "url": "https://learn.microsoft.com/sharepoint/administration/performance-testing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Open Versus Closed: A Cautionary Tale (paper)",
+      "url": "https://www.usenix.org/legacy/event/nsdi06/tech/full_papers/schroeder/schroeder.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

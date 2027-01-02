@@ -1,0 +1,38 @@
+{
+  "term": "OCSP",
+  "aka": ["Online Certificate Status Protocol"],
+  "meaning": "Before trusting a website's digital ID, the browser asks the office that issued it, online and for that one ID, whether it has been cancelled.",
+  "definition": "Protocol querying a certificate authority's responder for one certificate's status: good, revoked or unknown.",
+  "phrases": [
+    "how does a browser ask live whether one website certificate was cancelled",
+    "check whether a single certificate is still good without downloading a whole list",
+    "Mac opened apps slowly because it was asking a server about developer certificates",
+    "our firewall blocks an address of the certificate company and now pages load slowly",
+    "firefox setting: query responder servers to confirm the current validity of certificates",
+    "browser makes a tiny extra request to the issuer and gets back good, revoked or unknown",
+    "live status request one certificate",
+    "the shop phones the bank to ask whether this one card is blocked"
+  ],
+  "examples": [
+    {
+      "work": "RFC 6960",
+      "kind": "standard",
+      "year": 2013,
+      "how": "Defines the question, the signed answer and its three statuses."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 6960: X.509 Internet Public Key Infrastructure Online Certificate Status Protocol - OCSP",
+      "url": "https://www.rfc-editor.org/rfc/rfc6960.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Online Certificate Status Protocol",
+      "url": "https://en.wikipedia.org/wiki/Online_Certificate_Status_Protocol",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

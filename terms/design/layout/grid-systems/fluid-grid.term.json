@@ -1,0 +1,44 @@
+{
+  "term": "Fluid grid",
+  "aka": ["fluid column grid"],
+  "meaning": "Page columns that get wider or narrower together with the browser window, because their widths are shares of the available space and not set sizes.",
+  "definition": "Layout grid with proportional column widths that stretch and shrink with the viewport.",
+  "phrases": [
+    "columns stretch and shrink as I drag the browser window",
+    "make my page columns use percentages instead of pixels",
+    "photo gallery page whose pictures grow with the window",
+    "my site leaves blanks on other monitors, the columns should share the room",
+    "ethan marcotte's old article, divide target by context to get percentages",
+    "i make the window narrower and all the strips get thinner together",
+    "columns in percent of window",
+    "a page that squeezes and opens like my accordion, all folds alike"
+  ],
+  "examples": [
+    {
+      "work": "Responsive Web Design",
+      "kind": "book",
+      "year": 2011,
+      "how": "Ethan Marcotte presents proportional columns as one of three core ingredients."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mobile-first design",
+      "url": "https://en.wikipedia.org/wiki/Mobile-first_design",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Responsive web design",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Responsive_Design",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fluid Grids, A List Apart",
+      "url": "https://alistapart.com/article/fluidgrids/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

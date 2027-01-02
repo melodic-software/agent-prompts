@@ -1,0 +1,37 @@
+{
+  "term": "Window trigger",
+  "aka": ["Trigger"],
+  "meaning": "A rule decides when the result for a time slot is sent out: when it seems complete, every minute as a preview, or again when stragglers arrive.",
+  "definition": "Rule that determines when a window's contents are evaluated and a window pane emitted.",
+  "phrases": [
+    "show a preview of the hourly total every minute",
+    "decide when a live total is ready to be sent out",
+    "send the count again when a late event comes in",
+    "waiting a full hour for the first number is too long, show me something earlier",
+    "in beam i can ask for a result after 100 records or after one minute",
+    "the hourly number pops out early whenever 500 events have come in",
+    "rule for when to send totals",
+    "the oven bell that says take the cookies out now, but for hourly totals"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Apache Beam Programming Guide",
+      "url": "https://beam.apache.org/documentation/programming-guide/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Dataflow Model (VLDB 2015)",
+      "url": "https://www.vldb.org/pvldb/vol8/p1792-Akidau.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Streaming 102: The world beyond batch",
+      "url": "https://www.oreilly.com/radar/the-world-beyond-batch-streaming-102/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

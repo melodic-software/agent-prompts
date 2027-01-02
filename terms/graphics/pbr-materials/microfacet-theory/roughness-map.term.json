@@ -1,0 +1,31 @@
+{
+  "term": "Roughness map",
+  "aka": [],
+  "meaning": "A gray picture laid over a computer model that sets, spot by spot, where it is polished (dark) and where it is dull (bright).",
+  "definition": "Texture setting roughness per point of a surface.",
+  "phrases": [
+    "fingerprints on glass should only show up in the shine",
+    "gray image that decides where my model is polished or dull",
+    "worn handle should shine more than the rest of the tool",
+    "greasy hand marks on my fridge door should gleam differently than the rest",
+    "bowling lane where the oiled part mirrors and the end does not, one gray image",
+    "where i paint black it mirrors, where i paint white it goes chalky",
+    "smudges visible only in reflection",
+    "dried drops on a wine glass that waiters only notice against the lamp"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Video Game Graphics and Players’ Perception of Subjective Realism",
+      "url": "https://eprints.bournemouth.ac.uk/35717/8/NESTOROVA%2C%20Viktoria_M.Res._2020.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LearnOpenGL: PBR Theory",
+      "url": "https://learnopengl.com/PBR/Theory",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

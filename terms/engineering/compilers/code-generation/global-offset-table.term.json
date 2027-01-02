@@ -1,0 +1,37 @@
+{
+  "term": "Global offset table",
+  "aka": ["GOT"],
+  "meaning": "A lookup list inside a loaded program that holds the real memory locations of outside variables and functions, filled in at startup, so the code itself need not be changed.",
+  "definition": "Table of run-time addresses through which position-independent code reaches external symbols.",
+  "phrases": [
+    "how does library code find a variable when its load address varies",
+    "what do relocations at program start fill in with addresses",
+    "attacker overwrote a function address in a table of an ELF program",
+    "my shared library in assembler needs the address of an outside variable",
+    "ghidra shows calls through a .plt stub into some list of addresses, what is it",
+    "in the assembly there is gotpcrel behind a variable name, what does it look up",
+    "elf table of addresses position independent",
+    "hotel desk list: which guest sleeps in which room tonight, for program addresses"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "GCC Wiki: Visibility",
+      "url": "https://gcc.gnu.org/wiki/Visibility",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Global Offset Table",
+      "url": "https://en.wikipedia.org/wiki/Global_Offset_Table",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "All about Procedure Linkage Table",
+      "url": "https://maskray.me/blog/2021-09-19-all-about-procedure-linkage-table",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

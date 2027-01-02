@@ -1,0 +1,38 @@
+{
+  "term": "DNS-based service discovery",
+  "aka": ["DNS-SD"],
+  "meaning": "Programs find printers or other services by asking the internet's ordinary name lookup system which ones of a kind exist, and at which address and port.",
+  "definition": "Service discovery that uses standard DNS PTR, SRV and TXT records to browse service instances.",
+  "phrases": [
+    "my laptop finds the office printer without anyone typing its address",
+    "let apps look up available services through normal name records",
+    "how does a phone list the speakers and printers on home Wi-Fi",
+    "users should pick our device from a list rather than typing an ip",
+    "how does airprint make the printer show up on my iphone",
+    "names ending in _tcp.local pop up in my network scan",
+    "find printers through name records",
+    "yellow pages for gadgets, ask for printers and get names with door numbers"
+  ],
+  "examples": [
+    {
+      "work": "Apple Bonjour",
+      "kind": "software",
+      "year": null,
+      "how": "Finds printers and other devices on the local network."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 6763: DNS-Based Service Discovery",
+      "url": "https://www.rfc-editor.org/rfc/rfc6763.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "mDNS Primer",
+      "url": "https://fabiensanglard.net/mdns/index.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

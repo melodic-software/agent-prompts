@@ -1,0 +1,37 @@
+{
+  "term": "Smooth shading",
+  "aka": [],
+  "meaning": "A ball built from flat pieces looks perfectly round, because light turns into shade gradually across it and no edges between the pieces are visible.",
+  "definition": "Shading that interpolates colors or normals across polygons, making faceted geometry appear curved.",
+  "phrases": [
+    "my 3D ball shows flat facets, I want it to look round",
+    "light should fade gently over the model without visible edges",
+    "button in Blender that makes a blocky model look round",
+    "cylinder shows every strip, i want it to look like a real pipe without more triangles",
+    "mario 64's mario looks round though he is only a few flat pieces",
+    "right clicked the ball, chose something, and the facets were gone",
+    "blend light across flat faces",
+    "like sanding the edges off a disco ball, but only with light"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Interactive Artistic Rendering",
+      "url": "https://www.cs.princeton.edu/courses/archive/fall00/cs597b/papers/kaplan00.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Smooth shading",
+      "url": "https://en.wikipedia.org/wiki/Smooth_shading",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Introduction to Shading, Scratchapixel",
+      "url": "https://www.scratchapixel.com/lessons/3d-basic-rendering/introduction-to-shading/shading-normals.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

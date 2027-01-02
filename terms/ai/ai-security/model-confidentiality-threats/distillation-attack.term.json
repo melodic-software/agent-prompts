@@ -1,0 +1,31 @@
+{
+  "term": "Distillation attack",
+  "aka": ["Adversarial distillation"],
+  "meaning": "A rival secretly asks our chatbot huge numbers of questions, often through fake accounts, and uses the answers to teach its own AI the same skills cheaply.",
+  "definition": "Model extraction by illicit distillation: training a rival model on a target's outputs harvested in violation of its terms.",
+  "phrases": [
+    "competitor is training its model on our chatbot's answers without permission",
+    "spot fake accounts harvesting answers to build a copycat AI",
+    "thousands of accounts ask our AI service similar step-by-step reasoning questions",
+    "someone is milking our bot day and night to raise a cheap clone",
+    "openai said deepseek learned from chatgpt's answers, what's that trick called",
+    "hundreds of brand new accounts all ask long homework questions around the clock",
+    "rival trains on our bot's replies",
+    "he wrote down the master's every answer and then opened his own shop, robot version"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Detecting and preventing distillation attacks",
+      "url": "https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distillation attack",
+      "url": "https://en.wikipedia.org/wiki/Distillation_attack",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

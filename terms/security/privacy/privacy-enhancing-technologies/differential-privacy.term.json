@@ -1,0 +1,44 @@
+{
+  "term": "Differential privacy",
+  "aka": [],
+  "meaning": "A mathematical promise that published statistics look almost the same whether or not any one person's record was included, thanks to carefully measured randomness.",
+  "definition": "Mathematical privacy guarantee that output barely depends on any one individual's record.",
+  "phrases": [
+    "publish statistics so nobody can tell whether I was included",
+    "how much random noise must we add to protect each person",
+    "census figures were deliberately blurred to protect residents",
+    "someone could compare our weekly figures to find out about one person",
+    "apple learns which emoji are popular without knowing who typed what",
+    "two results, one with me and one without me, look practically the same",
+    "math guarantee random noise statistics",
+    "nobody in the audience can hear whether one singer of the choir is missing"
+  ],
+  "examples": [
+    {
+      "work": "2020 United States census",
+      "kind": "event",
+      "year": 2020,
+      "how": "Published tables were protected with differential privacy."
+    },
+    {
+      "work": "Calibrating Noise to Sensitivity in Private Data Analysis",
+      "kind": "paper",
+      "year": 2006,
+      "how": "Foundational paper that introduced the approach."
+    }
+  ],
+  "sources": [
+    {
+      "title": "De-Identification of Personal Information",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ir/2015/NIST.IR.8053.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Differential privacy",
+      "url": "https://en.wikipedia.org/wiki/Differential_privacy",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Angle of repose",
+  "aka": ["Talus angle"],
+  "meaning": "Poured sand or gravel always forms a cone with the same slope; add more and it slides down until that steepness returns.",
+  "definition": "Steepest angle to the horizontal at which a pile of granular material stays at rest.",
+  "phrases": [
+    "why does a sand pile never get steeper than a certain slope",
+    "make piles of gravel slide down when they get too steep",
+    "sand in an hourglass always makes the same cone",
+    "dirt heaps in my game stand straight as walls, when should they start to slip",
+    "minecraft sand stacks straight up, what would real sand do",
+    "i pour sugar on the table and the little hill has the same slant every time",
+    "steepest slope loose material pile degrees",
+    "farmer here, how wide gets my heap of grain if i pour it five meters high"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Realtime Procedural Terrain Generation",
+      "url": "https://web.mit.edu/cesium/Public/terrain.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Angle of repose",
+      "url": "https://en.wikipedia.org/wiki/Angle_of_repose",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

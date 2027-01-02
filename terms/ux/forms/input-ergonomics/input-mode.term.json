@@ -1,0 +1,31 @@
+{
+  "term": "Input mode",
+  "aka": ["inputmode", "inputmode attribute"],
+  "meaning": "On my phone, tapping the box for a code brings up big number keys instead of the full letter keyboard.",
+  "definition": "HTML global attribute hinting which virtual keyboard to display for editable content.",
+  "phrases": [
+    "phone shows letters when I need to type a number code",
+    "want big digit keys to open when someone taps the amount box",
+    "banking page on my phone opens a number pad for the security code",
+    "pick which on-screen keyboard pops up for each box on my page",
+    "iphone keyboard gets a .com key when i fill in a web address",
+    "when i tap the email box the phone keys suddenly have an @ on them",
+    "html choose phone keyboard type",
+    "why does my tablet give me one letter board for money and another for email"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Text input (GOV.UK Design System)",
+      "url": "https://design-system.service.gov.uk/components/text-input/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "inputmode global attribute (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/inputmode",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

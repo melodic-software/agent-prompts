@@ -1,0 +1,55 @@
+{
+  "term": "GIF",
+  "aka": ["Graphics Interchange Format"],
+  "meaning": "A picture file that can play a short, silent, endlessly repeating clip, but only with few colors.",
+  "definition": "Raster image format with 256-color palettes, lossless compression and simple animation.",
+  "phrases": [
+    "short silent clip that repeats forever in a chat",
+    "moving picture file that plays without pressing play",
+    "my little looping picture has grainy colors",
+    "i want to send a funny reaction that loops without any sound",
+    "the dancing baby and under construction signs on old websites",
+    "a tiny animation plays over and over and looks dotty in gradients",
+    "looping animated picture 256 colours",
+    "the moving meme thing mum calls a little video without noise"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "GIF89a Specification (W3C copy)",
+      "url": "https://www.w3.org/Graphics/GIF/spec-gif89a.txt",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "> Documentation index: https://web.dev/articles/llms.txt",
+      "url": "https://web.dev/articles/high-dpi.md",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Deep Learning, Machine Learning - Digital Signal and Image Processing: From Theory to Application",
+      "url": "https://arxiv.org/pdf/2410.20304",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "WebP",
+      "url": "https://en.wikipedia.org/wiki/WebP",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "JPEG Definition - What is the JPEG image format?",
+      "url": "https://techterms.com/definition/jpeg",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Web accessibility for seizures and physical reactions - Accessibility | MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/Guides/Seizure_disorders",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

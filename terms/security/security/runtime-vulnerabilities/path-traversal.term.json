@@ -1,0 +1,31 @@
+{
+  "term": "Path traversal",
+  "aka": ["directory traversal", "dot-dot-slash attack"],
+  "meaning": "By putting two dots and a slash into a file name in a web address, a visitor climbs out of the intended folder and reads private files elsewhere.",
+  "definition": "Attack using sequences such as \"../\" in file paths to reach files outside the intended directory.",
+  "phrases": [
+    "visitor changed the file name in the link and opened private files",
+    "keep downloads inside one folder whatever name is asked for",
+    "web address full of dots and slashes in our visitor log",
+    "our download script takes a file name and someone fetched the password file with it",
+    "apache 2.4.49 in 2021 gave out files from outside the web folder",
+    "i put ../../ in front of the picture name and saw a system file",
+    "dots and slashes escape download folder",
+    "i asked the librarian for shelf three, two steps back, and into the staff room"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CWE-22: Path Traversal",
+      "url": "https://cwe.mitre.org/data/definitions/22.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Path Traversal (OWASP)",
+      "url": "https://owasp.org/www-community/attacks/Path_Traversal",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

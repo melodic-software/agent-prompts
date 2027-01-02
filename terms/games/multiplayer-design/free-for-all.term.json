@@ -1,0 +1,57 @@
+{
+  "term": "Free-for-all",
+  "aka": ["FFA"],
+  "meaning": "There are no teams at all: every player fights for themselves, and everybody else in the match is an enemy.",
+  "definition": "Match format without teams, each of three or more players competing against all others.",
+  "phrases": [
+    "mode without teams where everyone is my enemy",
+    "I want each person to fight alone against all others",
+    "Quake match where everybody shoots everybody",
+    "we are five friends and can't split evenly, so everybody against everybody",
+    "GoldenEye on the N64, four of us on the sofa all hunting each other",
+    "no blue or red, anyone I see I have to shoot",
+    "every man for himself shooter mode",
+    "the game where nobody is on my side and all of them are baddies"
+  ],
+  "examples": [
+    {
+      "work": "Call of Duty 4: Modern Warfare",
+      "kind": "game",
+      "year": 2007,
+      "how": "A mode without teams in which each player scores alone"
+    },
+    {
+      "work": "Quake III Arena",
+      "kind": "game",
+      "year": 1999,
+      "how": "The basic mode pits every player against all others"
+    },
+    {
+      "work": "Super Smash Bros.",
+      "kind": "game",
+      "year": 1999,
+      "how": "Up to four fighters can all battle one another"
+    }
+  ],
+  "sources": [
+    {
+      "title": "free-for-all",
+      "url": "https://dev.epicgames.com/documentation/fortnite/freeforall?lang=en-US",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Quake III Arena",
+      "url": "https://en.wikipedia.org/wiki/Quake_III_Arena",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Free For All",
+      "url": "https://www.halopedia.org/Free-For-All",
+      "kind": "community",
+      "checked": "2027-01-02"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

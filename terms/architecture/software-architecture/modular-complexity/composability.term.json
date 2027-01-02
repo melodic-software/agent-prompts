@@ -1,0 +1,38 @@
+{
+  "term": "Composability",
+  "aka": [],
+  "meaning": "How easily small, independent parts can be joined in new combinations that their makers never planned, like toy bricks.",
+  "definition": "Quality attribute: components can be selected and assembled in various combinations to meet differing requirements.",
+  "phrases": [
+    "I want parts that snap together in any combination",
+    "my tools work alone but cannot be chained with each other",
+    "why can command line tools be chained so freely",
+    "our features work alone but customers cannot mix them the way they want",
+    "minecraft redstone parts end up as calculators that nobody at mojang planned",
+    "i plug the output of one thing into any other thing and it just works",
+    "mix and match parts freely",
+    "like cooking with basics, any ingredient goes with any other, the word for that in programs"
+  ],
+  "examples": [
+    {
+      "work": "Unix",
+      "kind": "software",
+      "year": null,
+      "how": "Small tools are chained through pipes to do larger jobs."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Composability",
+      "url": "https://en.wikipedia.org/wiki/Composability",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Malleable software (Ink & Switch)",
+      "url": "https://www.inkandswitch.com/essay/malleable-software/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

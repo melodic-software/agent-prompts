@@ -1,0 +1,37 @@
+{
+  "term": "Missing data",
+  "aka": ["missing values"],
+  "meaning": "Some readings were never taken or got lost, so there are holes in the table where numbers should be.",
+  "definition": "Absent observations in a dataset, to be shown as unknown rather than zero.",
+  "phrases": [
+    "line drops to the bottom on days when nobody measured anything",
+    "how do I show that we have no number here, not nothing",
+    "gray countries on a world map that reported no figures",
+    "the thermometer was broken for a week, what do i draw for those days",
+    "Grafana leaves a gap in the curve when the server sent nothing",
+    "some boxes in my sheet are empty and the line just stops",
+    "empty cells, nobody measured",
+    "we forgot to write down three blood pressures, can i still make the patient's graph"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Monotonic Constraints - scikit-learn",
+      "url": "https://scikit-learn.org/stable/auto_examples/ensemble/plot_monotonic_constraints.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "3D Tiles Specification, Open Geospatial Consortium",
+      "url": "https://docs.ogc.org/cs/22-025r4/22-025r4.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Missing data",
+      "url": "https://en.wikipedia.org/wiki/Missing_data",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

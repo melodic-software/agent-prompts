@@ -1,0 +1,31 @@
+{
+  "term": "Half-open connection",
+  "aka": ["TCP half-open connection"],
+  "meaning": "One side crashed or lost power, but the other side still believes they are connected and waits for a partner that is no longer there.",
+  "definition": "TCP connection that one endpoint has closed or lost while the other still considers it established.",
+  "phrases": [
+    "server still shows a player online after their computer lost power",
+    "detect that the other side vanished without saying goodbye",
+    "pulled the network cable and the program never noticed",
+    "database keeps hundreds of sessions from laptops that were simply shut",
+    "ssh window froze after my laptop slept, yet the server still lists me as logged in",
+    "i type and nothing comes back but it also doesn't say disconnected",
+    "dead peer, other side still waiting",
+    "still talking into the tin can phone though my friend went home"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 9293: Transmission Control Protocol",
+      "url": "https://www.rfc-editor.org/rfc/rfc9293.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Half-open connection",
+      "url": "https://en.wikipedia.org/wiki/Half-open_connection",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Idle period",
+  "aka": [],
+  "meaning": "The short spare moment when the browser has finished drawing and has nothing urgent to do, so unimportant jobs can be slipped in.",
+  "definition": "Time when the main thread has no urgent work and may run idle callbacks.",
+  "phrases": [
+    "run unimportant work only when the browser has nothing to do",
+    "how much spare time is left before the next frame",
+    "send statistics without making scrolling stutter",
+    "warm up the next page's data but never at the cost of a stutter",
+    "requestidlecallback in chrome offers me up to 50 milliseconds, when does that slot come",
+    "frame is ready after six of sixteen milliseconds, what happens in the other ten",
+    "spare time between two frames",
+    "i sweep the barber shop when the chair is empty, when can my page sweep"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "requestIdleCallback()",
+      "url": "https://www.w3.org/TR/requestidlecallback/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Background Tasks API - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Background_Tasks_API",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

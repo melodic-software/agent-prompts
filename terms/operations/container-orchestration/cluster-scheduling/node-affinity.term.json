@@ -1,0 +1,31 @@
+{
+  "term": "Node affinity",
+  "aka": [],
+  "meaning": "A program states what kind of machine it must or would rather run on, for example one with fast disks or in a certain region.",
+  "definition": "Scheduling rule requiring or preferring nodes with particular labels.",
+  "phrases": [
+    "make my program run only on servers with an SSD",
+    "prefer machines in one zone but accept others if full",
+    "video encoding job keeps landing on servers without the right processor",
+    "my database pod needs the nvme machines, the label is there, how do i say so",
+    "endless kubernetes word required during scheduling ignored during execution, with disktype ssd",
+    "i put a label on my nodes and my pod asks for it, or at least prefers it",
+    "pod wants certain node label",
+    "camper looks for a pitch with electricity, shade would be nice but is not a must"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Assigning Pods to Nodes",
+      "url": "https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tenant Isolation: Amazon EKS Best Practices",
+      "url": "https://docs.aws.amazon.com/eks/latest/best-practices/tenant-isolation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

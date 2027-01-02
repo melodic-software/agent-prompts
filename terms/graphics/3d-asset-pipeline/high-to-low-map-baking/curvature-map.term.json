@@ -1,0 +1,37 @@
+{
+  "term": "Curvature map",
+  "aka": [],
+  "meaning": "A gray picture of a model that is bright where the surface bulges or has an edge and dark where it dips, often used to place worn paint.",
+  "definition": "Texture map of surface convexity and concavity, typically used to mask edge wear and crevice dirt.",
+  "phrases": [
+    "scratch the paint only along the outer edges of my model",
+    "gray image with white edges, black grooves and gray flat areas",
+    "how artists get chipped edges on game weapons so quickly",
+    "need a mask that finds all outer corners of my crate so the paint can chip there",
+    "substance painter makes this grey picture so bare metal shows on worn corners",
+    "my armor turned grey with bright lines along every ridge",
+    "grey image finds ridges and grooves",
+    "where would a door get rubbed bare first, as a picture for the computer"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Bake Geometry Textures",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/cop/bakegeometrytextures-2.0.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Marmoset: Toolbag Baking Tutorial",
+      "url": "https://marmoset.co/posts/toolbag-baking-tutorial/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Curvature map",
+      "url": "https://wiki.polycount.com/wiki/Curvature_map",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

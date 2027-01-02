@@ -1,0 +1,44 @@
+{
+  "term": "Heartbeat",
+  "aka": ["Heartbeat message"],
+  "meaning": "A computer sends a tiny \"I am still here\" message at regular intervals; when the messages stop, the others assume that it has died.",
+  "definition": "Small periodic message signaling that a node, process or connection is still alive.",
+  "phrases": [
+    "small message that a server sends every few seconds just to show it lives",
+    "notice quickly when a machine dies without asking it all the time",
+    "log is full of tiny regular messages that carry no real data",
+    "i only learn from angry customers that a machine has been dead for an hour",
+    "kubernetes marks my node as not ready because it stopped reporting in",
+    "every five seconds a tiny line comes in: still alive, still alive",
+    "regular alive signal between servers",
+    "on a night hike we shout 'here' every minute so nobody gets lost"
+  ],
+  "examples": [
+    {
+      "work": "Kubernetes",
+      "kind": "software",
+      "year": null,
+      "how": "Nodes report regularly to the control plane that they are alive."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Debezium connector for PostgreSQL - Debezium Documentation",
+      "url": "https://debezium.io/documentation/reference/stable/connectors/postgresql.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "In Search of an Understandable Consensus Algorithm (Extended Version)",
+      "url": "https://raft.github.io/raft.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Heartbeat (computing)",
+      "url": "https://en.wikipedia.org/wiki/Heartbeat_(computing)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

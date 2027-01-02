@@ -1,0 +1,31 @@
+{
+  "term": "Continuous delivery",
+  "aka": ["CD"],
+  "meaning": "Every change is built and tested so that the software could go live at any moment, but a person still decides when to press the button.",
+  "definition": "Software delivery discipline that keeps software releasable to production at any time.",
+  "phrases": [
+    "always be ready to publish, but let the business choose the moment",
+    "every release is a stressful weekend, want it to be routine",
+    "software is always tested and ready, someone only has to click publish",
+    "we could ship any day, but everyone is afraid because it takes so much handwork",
+    "book by jez humble and david farley about being able to release any time",
+    "every evening a finished, tested package is waiting, and the boss clicks when he likes",
+    "always releasable, human triggers launch",
+    "the dish is always ready in the kitchen and the waiter decides when to carry it out"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Continuous delivery",
+      "url": "https://en.wikipedia.org/wiki/Continuous_delivery",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Martin Fowler: Continuous Delivery",
+      "url": "https://martinfowler.com/bliki/ContinuousDelivery.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

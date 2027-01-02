@@ -1,0 +1,49 @@
+{
+  "term": "Painter's algorithm",
+  "aka": ["depth-sort algorithm"],
+  "meaning": "The farthest things are drawn first and nearer ones on top of them, so that the near ones cover the far ones, as with layers of oil paint.",
+  "definition": "Hidden-surface method that sorts geometry by depth and draws back to front.",
+  "phrases": [
+    "draw the background first and closer things over it",
+    "character shows in front of the tree when he should be behind it",
+    "three shapes that overlap in a circle cannot be layered correctly",
+    "no depth memory on my tiny console, so i need to sort things before drawing",
+    "bob ross does the sky, then the mountain, then the happy little tree over it",
+    "i draw the house after the hill and then it hides the hill",
+    "back to front drawing order",
+    "when i glue paper animals on cardboard, the one in front has to go on last"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Painterly Rendering for Animation",
+      "url": "https://www.cs.princeton.edu/courses/archive/fall00/cs597b/papers/meier96.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Virtual Reality",
+      "url": "https://lavalle.pl/vr/vrbooka4.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Painter's algorithm",
+      "url": "https://en.wikipedia.org/wiki/Painter's_algorithm",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Binding of Isaac – Composition | Simonschreibt.",
+      "url": "https://simonschreibt.de/gat/binding-of-isaac-composition/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Lou's Pseudo 3d Page",
+      "url": "https://www.extentofthejam.com/pseudo/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

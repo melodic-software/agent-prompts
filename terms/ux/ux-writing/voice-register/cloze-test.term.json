@@ -1,0 +1,38 @@
+{
+  "term": "Cloze test",
+  "aka": ["cloze deletion test"],
+  "meaning": "To see whether people understand a text, you blank out every few words and let them guess what is missing.",
+  "definition": "Comprehension test in which readers fill in words deleted from a text.",
+  "phrases": [
+    "language exercise where you fill in the missing words of a paragraph",
+    "how to check whether readers can follow our text by leaving out words",
+    "at school we had a story with every sixth word removed",
+    "how do i find out if our leaflet is too hard, with just paper and gaps",
+    "like mad libs, only there is one right word for each gap",
+    "there are lines where words should be, and i write in what fits",
+    "gaps in text to fill in",
+    "language teacher: i white out each seventh word and count the right answers"
+  ],
+  "examples": [
+    {
+      "work": "Anki",
+      "kind": "software",
+      "year": null,
+      "how": "Offers flashcards that hide a word in a sentence for recall."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cloze test",
+      "url": "https://en.wikipedia.org/wiki/Cloze_test",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cloze Test for Reading Comprehension - Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/cloze-test-reading-comprehension/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

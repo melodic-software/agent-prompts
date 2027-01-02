@@ -1,0 +1,31 @@
+{
+  "term": "Data mesh",
+  "aka": [],
+  "meaning": "Instead of one central data team, each business area offers its own well-kept datasets to all others, on a common platform and under shared rules.",
+  "definition": "Decentralized sociotechnical data architecture built on domain ownership, data as a product, self-serve platform and federated computational governance.",
+  "phrases": [
+    "our one data team cannot keep up with the whole company",
+    "organize data by business area but with common rules and tools",
+    "big company wants departments to share datasets directly with each other",
+    "forty departments and one tiny warehouse team, how do we reorganize so everyone can publish",
+    "thoughtworks article about breaking up the giant central lake into parts run by departments",
+    "each department puts its tables in a common shop window and follows the same house rules",
+    "decentralized analytics, many departments publishing",
+    "it's called something like net or web, departments swap information without a head office"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Data mesh",
+      "url": "https://en.wikipedia.org/wiki/Data_mesh",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data Mesh Principles and Logical Architecture - Martin Fowler",
+      "url": "https://martinfowler.com/articles/data-mesh-principles.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

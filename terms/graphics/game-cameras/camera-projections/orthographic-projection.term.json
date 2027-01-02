@@ -1,0 +1,31 @@
+{
+  "term": "Orthographic projection",
+  "aka": ["ortho projection", "orthographic view"],
+  "meaning": "A picture without the effect of distance: faraway things look exactly as large as near ones, and parallel edges never run together.",
+  "definition": "Parallel projection with projectors perpendicular to the picture plane, so distance does not affect size.",
+  "phrases": [
+    "3D scene where distant things do not get smaller",
+    "make a 3D game look flat like a floor plan",
+    "exact front, top and side pictures of a part for a workshop",
+    "my far houses shrink and i want them all drawn the same size",
+    "blender, pressing numpad 5 and the grid lines stop running together",
+    "i move the box further back and it does not get any smaller",
+    "no shrinking with distance, parallel lines",
+    "architect needs the house front drawn so it can be measured with a ruler"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Mathematical Topics",
+      "url": "https://gamemath.com/book/graphics.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Orthographic projection",
+      "url": "https://en.wikipedia.org/wiki/Orthographic_projection",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

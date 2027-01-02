@@ -1,0 +1,37 @@
+{
+  "term": "Pinhole camera model",
+  "aka": ["pinhole camera"],
+  "meaning": "A much simplified description of how a picture forms: light passes through one tiny point, without a lens, onto a flat surface.",
+  "definition": "Idealized lensless camera model projecting 3D points through one point onto an image plane.",
+  "phrases": [
+    "simple math for where a 3D point lands in a photo",
+    "explain picture taking as if there were only a tiny hole",
+    "work out from a phone photo where the phone stood",
+    "i need a formula that turns positions in a room into spots on the photo",
+    "opencv calibration gives focal length and center point, what theory is behind it",
+    "i poked a hole in a shoebox and the street shows up upside down",
+    "light through tiny hole, image math",
+    "art teacher with a dark box wants the geometry behind it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Stochastic Progressive Photon Mapping, Physically Based Rendering",
+      "url": "https://pbr-book.org/3ed-2018/Light_Transport_III_Bidirectional_Methods/Stochastic_Progressive_Photon_Mapping",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pinhole camera model",
+      "url": "https://en.wikipedia.org/wiki/Pinhole_camera_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Chapter 23. Depth of Field: A Survey of Techniques | NVIDIA Developer",
+      "url": "https://developer.nvidia.com/gpugems/gpugems/part-iv-image-processing/chapter-23-depth-field-survey-techniques",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

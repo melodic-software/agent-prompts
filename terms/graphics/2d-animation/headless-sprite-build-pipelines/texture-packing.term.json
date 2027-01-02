@@ -1,0 +1,43 @@
+{
+  "term": "Texture packing",
+  "aka": ["sprite packing", "atlas packing"],
+  "meaning": "Arranging many small pictures automatically on one larger image so that as little space as possible is wasted.",
+  "definition": "Arrangement of many images into one or a few texture atlases, recording each position.",
+  "phrases": [
+    "tool that puts all my game pictures onto one sheet automatically",
+    "squeeze many images of different sizes into one with little empty space",
+    "how do I combine a folder of icons when building my game",
+    "i do not want to place two hundred icons by hand on one canvas",
+    "pack preview button in unity that lays out my pictures by itself",
+    "i drag a folder in and it spits out one png plus a list of positions",
+    "auto arrange icons, least space",
+    "filling a suitcase so tightly that nothing rattles, but with game pictures"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Meshes, Spine User Guide",
+      "url": "https://esotericsoftware.com/spine-meshes",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Version: Unity 6.0 (6000.0)",
+      "url": "https://docs.unity3d.com/cn/6000.0/ScriptReference/Texture2D.PackTextures.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Irregular Packing for Mobile Game Texture Atlases",
+      "url": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/60bf6cb6-bb84-4923-a2a4-b4352983d691/content",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "atlas.rs",
+      "url": "https://docs.rs/astrelis-render/0.2.0/src/astrelis_render/atlas.rs.html",
+      "kind": "community",
+      "checked": "2027-01-02"
+    }
+  ]
+}

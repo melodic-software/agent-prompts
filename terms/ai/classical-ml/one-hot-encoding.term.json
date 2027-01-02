@@ -1,0 +1,37 @@
+{
+  "term": "One-hot encoding",
+  "aka": ["One-hot"],
+  "meaning": "Turning a choice like red, green or blue into separate yes-or-no columns, with exactly one marked yes.",
+  "definition": "Encoding of a category as a binary vector with a single one marking its value.",
+  "phrases": [
+    "My model cannot read text categories like country names",
+    "turn colors into columns of zeros and ones",
+    "how to feed a dropdown choice into math",
+    "dummy columns for each option",
+    "do not want the computer thinking blue is bigger than red",
+    "convert labels into numbers without fake order",
+    "a list with a single 1 and the rest 0",
+    "table exploded into hundreds of yes no columns"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Time-related feature engineering, scikit-learn",
+      "url": "https://scikit-learn.org/stable/auto_examples/applications/plot_cyclical_feature_engineering.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "XGBoost: A Scalable Tree Boosting System (HTML)",
+      "url": "https://ar5iv.labs.arxiv.org/html/1603.02754",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is Logistic Regression? | IBM",
+      "url": "https://www.ibm.com/think/topics/logistic-regression",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

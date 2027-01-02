@@ -1,0 +1,37 @@
+{
+  "term": "Continuous deployment",
+  "aka": ["CD"],
+  "meaning": "Every change that passes all automatic checks goes live to users right away, many times a day, and nobody has to approve or press anything.",
+  "definition": "Practice of releasing every change that passes the deployment pipeline to production without manual approval.",
+  "phrases": [
+    "code goes live by itself minutes after the tests pass",
+    "remove the last manual approval before changes reach users",
+    "new developer's change was live on the website on the first day",
+    "i don't want to wait for anybody once my tests are green, just put it online",
+    "netlify puts my page online every time i push to main",
+    "i saved my change, got a coffee, and when i came back customers were already using it",
+    "every commit straight to users",
+    "no boss, no button, the computer sends every fix to the customers alone"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Automating safe, hands-off deployments",
+      "url": "https://aws.amazon.com/builders-library/automating-safe-hands-off-deployments/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Continuous deployment",
+      "url": "https://en.wikipedia.org/wiki/Continuous_deployment",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Continuous Integration, Martin Fowler",
+      "url": "https://martinfowler.com/articles/continuousIntegration.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

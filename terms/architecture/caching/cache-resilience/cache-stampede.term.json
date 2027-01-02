@@ -1,0 +1,37 @@
+{
+  "term": "Cache stampede",
+  "aka": ["thundering herd", "dogpiling", "dogpile effect"],
+  "meaning": "The saved copy of one very popular item runs out, and suddenly hundreds of requests all try to rebuild the same thing at once, overloading the system.",
+  "definition": "Overload when concurrent misses on an expired popular entry all recompute or refetch it at once.",
+  "phrases": [
+    "database spikes every time the popular home page entry runs out",
+    "only one request should rebuild the entry, not all of them",
+    "site freezes for seconds each hour when the front page is recalculated",
+    "every hour on the hour our ranking gets recomputed fifty times in parallel",
+    "facebook's 2010 outage, where every client ran to the database to repair one value",
+    "one number on the home page lapses and for a few seconds the server load jumps to 100",
+    "many rebuild the same expired entry",
+    "one cookie jar is empty and all the kids run to the kitchen together"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Request collapsing (Fastly Documentation)",
+      "url": "https://www.fastly.com/documentation/guides/concepts/edge-state/cache/request-collapsing/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Scaling Memcache at Facebook - USENIX NSDI 2013",
+      "url": "https://www.usenix.org/system/files/conference/nsdi13/nsdi13-final170_update.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cache stampede",
+      "url": "https://en.wikipedia.org/wiki/Cache_stampede",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

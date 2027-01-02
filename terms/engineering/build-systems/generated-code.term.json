@@ -1,0 +1,37 @@
+{
+  "term": "Generated code",
+  "aka": ["generated source"],
+  "meaning": "Code that a program writes for you, which you are not supposed to edit because it gets overwritten.",
+  "definition": "Source code written by a tool from a specification or schema rather than by hand.",
+  "phrases": [
+    "file says do not edit, created automatically",
+    "code a tool writes from my API description",
+    "my manual changes vanish after every build",
+    "should I commit files a program made for me",
+    "classes produced from a proto or schema file",
+    "machine written source in the output folder",
+    "exclude auto written files from code review",
+    "source nobody typed by hand"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Breaking change detection - Buf Docs",
+      "url": "https://buf.build/docs/breaking/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dafny Reference Manual",
+      "url": "https://dafny.org/latest/DafnyRef/DafnyRef",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Attribute Expression",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/attribexpression.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

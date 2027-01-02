@@ -1,0 +1,44 @@
+{
+  "term": "Envelope follower",
+  "aka": ["envelope detector"],
+  "meaning": "Something traces how loud a sound is from moment to moment and uses that rising and falling line to steer something else, such as brightness or a light.",
+  "definition": "Circuit or algorithm that derives a smooth control signal from a signal's amplitude envelope.",
+  "phrases": [
+    "Guitar tone opens up when I pick harder, how is that done?",
+    "Make a light or animation rise and fall with the music's loudness",
+    "Funky keyboard sound that says wah with every hard key press",
+    "my synth should get brighter only when the drummer hits hard",
+    "stevie wonder's keyboard in higher ground quacks more the harder he plays",
+    "a line draws the outline of my beat and then moves another knob for me",
+    "loudness curve moves another knob",
+    "the puppet's mouth should open wider when the voice gets louder"
+  ],
+  "examples": [
+    {
+      "work": "Korg MS-20",
+      "kind": "device",
+      "year": null,
+      "how": "Its external input section turns incoming sound into a control signal."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Live Audio Effect Reference (Ableton Reference Manual)",
+      "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Audio Synesthesia in Unreal Engine | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/audio-synesthesia-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Envelope follower",
+      "url": "https://en.wikipedia.org/wiki/Envelope_follower",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

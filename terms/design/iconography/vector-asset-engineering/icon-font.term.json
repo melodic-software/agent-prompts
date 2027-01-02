@@ -1,0 +1,50 @@
+{
+  "term": "Icon font",
+  "aka": ["symbol font"],
+  "meaning": "A typeface that contains small pictures instead of letters, so a web page can show, color and resize its symbols like text.",
+  "definition": "Font whose glyphs are icons, sized and colored through text styling.",
+  "phrases": [
+    "web page shows empty boxes where the button symbols should be",
+    "use little symbols on my site that change color like text",
+    "a typeface where typing a letter gives a picture of a phone",
+    "want to type a shopping cart or phone picture as if it were a letter",
+    "wingdings in word, where typing a j gives me a smiley face",
+    "my menu shows weird squares until the letters file finishes loading",
+    "letters that are really pictures",
+    "old typesetter asks for a drawer of type with arrows and houses instead of abc"
+  ],
+  "examples": [
+    {
+      "work": "Font Awesome",
+      "kind": "software",
+      "year": null,
+      "how": "Delivers its icons as web fonts, among other formats."
+    },
+    {
+      "work": "Wingdings",
+      "kind": "software",
+      "year": null,
+      "how": "Typing letters produces hands, arrows and other small symbols."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Material Icons guide, Google Fonts",
+      "url": "https://developers.google.com/fonts/docs/material_icons",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS Fonts Module Level 4 (W3C)",
+      "url": "https://www.w3.org/TR/css-fonts-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Icon System with SVG Sprites",
+      "url": "https://css-tricks.com/svg-sprites-use-better-icon-fonts/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

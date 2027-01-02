@@ -1,0 +1,49 @@
+{
+  "term": "Coordinate system",
+  "aka": ["coordinate space", "coordinate frame"],
+  "meaning": "The agreed starting point and directions that give numbers their meaning as places, such as which way is up or forward.",
+  "definition": "Origin and set of axes against which positions and directions are expressed as numbers.",
+  "phrases": [
+    "What do the x, y and z numbers measure from?",
+    "My model imports lying on its side and in the wrong place",
+    "Same point has different numbers for the object and the world",
+    "How do I define where zero is and which way is up?",
+    "Screen counts downward but my game counts upward",
+    "Convert a position from one object's view to another's",
+    "Grid with axes used to say where things are",
+    "Explain why two programs disagree about directions"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Coordinate systems",
+      "url": "https://learn.microsoft.com/en-us/windows/mixed-reality/design/coordinate-systems",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "W3C: SVG 2, Painting",
+      "url": "https://www.w3.org/TR/SVG2/painting.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "dyn4j: GJK (Gilbert-Johnson-Keerthi)",
+      "url": "https://dyn4j.org/2010/04/gjk-gilbert-johnson-keerthi/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Vectors - 3D Math Primer for Graphics and Game Development",
+      "url": "https://gamemath.com/book/vectors.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cartesian coordinate system",
+      "url": "https://en.wikipedia.org/wiki/Cartesian_coordinate_system",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

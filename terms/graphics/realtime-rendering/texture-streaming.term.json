@@ -1,0 +1,37 @@
+{
+  "term": "Texture streaming",
+  "aka": [],
+  "meaning": "Surface pictures are loaded in sharper or rougher versions while you play, depending on what is near, to save memory.",
+  "definition": "Loading and evicting texture mip levels at run time according to what the view needs.",
+  "phrases": [
+    "walls look blurry for a second and then sharpen",
+    "surfaces pop into focus after I teleport",
+    "open world runs out of graphics memory from all the images",
+    "load sharp surface images only when the player gets close",
+    "muddy ground that slowly becomes detailed",
+    "how do big games fit so many pictures in video memory",
+    "blurry signs right after loading a level",
+    "loading pictures for surfaces on the fly while playing"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Texture streaming — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/rendering/texture_streaming.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Texture Streaming Overview (Unreal Engine)",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/texture-streaming-overview-for-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Texture mapping",
+      "url": "https://en.wikipedia.org/wiki/Texture_mapping",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

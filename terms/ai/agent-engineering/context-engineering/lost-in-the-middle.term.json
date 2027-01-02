@@ -1,0 +1,36 @@
+{
+  "term": "Lost in the middle",
+  "aka": ["Lost-in-the-middle effect", "lost-in-the-middle problem"],
+  "meaning": "When you give the AI a very long text, it uses what stands at the start and the end but overlooks facts placed halfway.",
+  "definition": "Positional weakness of language models: information mid-context is used less than information at either end.",
+  "phrases": [
+    "AI missed a fact on page fifty but knew the first and last pages",
+    "where should I put the important part in a very long prompt",
+    "gave a chatbot twenty documents and it ignored the tenth one",
+    "contract clause on page 40 of 80 gets ignored, should it move to the top",
+    "i hid a sentence in the centre of the text and it never noticed",
+    "ai forgets centre of long text",
+    "like a sandwich where the ai eats only the bread and leaves the filling"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Machine Learning Glossary - Google",
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Context rot",
+      "url": "https://en.wikipedia.org/wiki/Context_rot",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Chunking Strategies for LLM Applications (Pinecone)",
+      "url": "https://www.pinecone.io/learn/chunking-strategies/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

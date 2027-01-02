@@ -1,0 +1,31 @@
+{
+  "term": "Window pane",
+  "aka": ["Pane"],
+  "meaning": "The count for one time slot is sent out several times, as early, final and late versions, and each of these deliveries is meant as a separate piece.",
+  "definition": "One of the successive results a window emits, each time its trigger fires.",
+  "phrases": [
+    "several results arrive for the same hour, which is which",
+    "tell early, on-time and late versions of one total apart",
+    "Apache Beam output that is numbered per time slot",
+    "i need to know whether this hourly number is the preview, the real one or a correction",
+    "beam tells me isfirst and islast for each result, first and last of what",
+    "for two o'clock i got three numbers, 10, 14 and 15, one after another",
+    "numbered deliveries for the same hour",
+    "not the glass one, more the early, main and late edition of the same newspaper"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Apache Beam Programming Guide",
+      "url": "https://beam.apache.org/documentation/programming-guide/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Dataflow Model (VLDB 2015)",
+      "url": "https://www.vldb.org/pvldb/vol8/p1792-Akidau.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

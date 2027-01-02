@@ -1,0 +1,31 @@
+{
+  "term": "Hot spare",
+  "aka": [],
+  "meaning": "An extra disk already plugged in and waiting, which takes over by itself the moment another disk dies.",
+  "definition": "Idle drive installed in an array that automatically takes over from a failed one.",
+  "phrases": [
+    "An extra disk that jumps in when one fails",
+    "I want the storage box to repair itself overnight",
+    "Idle drive sitting in the server doing nothing, why?",
+    "backup disk already plugged in and waiting",
+    "Nobody is on site to swap a dead drive on weekends",
+    "Setting up a disk array with a standby member",
+    "Is it a second backup that turns on when stuff breaks?",
+    "Shorten the time we run unprotected after a disk dies"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "mdadm(8) Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man8/mdadm.8.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "zpoolconcepts(7), OpenZFS",
+      "url": "https://openzfs.github.io/openzfs-docs/man/master/7/zpoolconcepts.7.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

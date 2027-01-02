@@ -1,0 +1,49 @@
+{
+  "term": "Abstract method",
+  "aka": [],
+  "meaning": "A general kind of thing in code promises an action, like finding an area, but each specific kind must say how.",
+  "definition": "Method declared without an implementation, which concrete subclasses must supply.",
+  "phrases": [
+    "force every subclass to write its own version",
+    "function in a parent class with no body",
+    "error says my class must implement something from its parent",
+    "i want the compiler to complain if a child class forgets a function",
+    "java says class must be declared abstract or implement area",
+    "i see a method signature ending in a semicolon with no braces",
+    "parent declares function child must implement",
+    "like a job description listing duties but not how each worker does them"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "GDScript reference — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_basics.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "InversionOfControl - Martin Fowler",
+      "url": "https://martinfowler.com/bliki/InversionOfControl.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Statistical Debugging, The Debugging Book",
+      "url": "https://www.debuggingbook.org/html/StatisticalDebugger.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Domain model purity and ORMs · Vladimir Khorikov",
+      "url": "https://khorikov.org/posts/2020-11-30-domain-model-purity-and-orms/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

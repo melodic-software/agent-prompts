@@ -1,0 +1,37 @@
+{
+  "term": "Oscillator",
+  "aka": ["audio oscillator"],
+  "meaning": "The part of a synthesizer that creates the raw repeating tone before anything else shapes it.",
+  "definition": "Synthesizer module or circuit that generates a repeating waveform at a set frequency.",
+  "phrases": [
+    "where a synth tone starts before any effects",
+    "choose between saw and square shapes",
+    "code a beep at a certain pitch",
+    "the raw buzzing source inside an electronic instrument",
+    "knobs for wave shape and tuning",
+    "generate a continuous hum from scratch",
+    "stack two detuned tone generators for a fat sound",
+    "web audio node that makes a pure tone"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Live Audio Effect Reference (Ableton Reference Manual)",
+      "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Synthesis Chapter Four: Analog Synthesis Concepts",
+      "url": "https://cmtext.com/synthesis/chapter4_synthesis_concepts.php",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Synthesizer",
+      "url": "https://en.wikipedia.org/wiki/Synthesizer",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

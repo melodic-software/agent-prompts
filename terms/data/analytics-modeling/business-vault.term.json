@@ -1,0 +1,31 @@
+{
+  "term": "Business vault",
+  "aka": [],
+  "meaning": "In one way of building a company’s central data store, the added layer holding business rules and calculations.",
+  "definition": "Data Vault layer that applies business rules and computed structures on top of the raw vault.",
+  "phrases": [
+    "Where do calculated rules go in a hubs-and-satellites warehouse?",
+    "Keep derived values separate from the untouched source history",
+    "Layer above the raw history where definitions get applied",
+    "Auditors need original data, analysts need cleaned versions",
+    "warehouse layer with company calculations before reports",
+    "Our hub and link model gets too hard to query",
+    "Is it the safe where the business secrets are stored?",
+    "Reconcile different customer definitions without editing loaded records"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Bridge tables – AutomateDV documentation",
+      "url": "https://automate-dv.readthedocs.io/en/latest/tutorial/tut_bridges/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data vault modeling",
+      "url": "https://en.wikipedia.org/wiki/Data_vault_modeling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

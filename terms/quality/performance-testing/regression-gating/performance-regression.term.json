@@ -1,0 +1,31 @@
+{
+  "term": "Performance regression",
+  "aka": [],
+  "meaning": "After an update everything still works correctly, but it has become slower or needs more memory than in the version before.",
+  "definition": "Degradation in speed or resource use after a change, with functional behavior still correct.",
+  "phrases": [
+    "the app got slower after the last update",
+    "find out whether our new version made things slower",
+    "game runs at fewer frames since the latest patch",
+    "nothing is broken since tuesday's release, it just takes twice as long",
+    "old iphone became sluggish after an ios update, what do developers call that",
+    "same button, same result, but since the new version i wait three seconds",
+    "new version slower than before",
+    "car came back from the garage and now drinks more fuel, my app did the same"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Software regression",
+      "url": "https://en.wikipedia.org/wiki/Software_regression",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Toward less-annoying background writeback",
+      "url": "https://lwn.net/Articles/682582/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

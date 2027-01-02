@@ -1,0 +1,38 @@
+{
+  "term": "Pseudonymization",
+  "aka": [],
+  "meaning": "Names in the records are swapped for made-up codes, and the list that says which code is whom is locked away separately, so someone could still trace them back.",
+  "definition": "Replacing identifiers with pseudonyms so reattribution requires separately kept additional information.",
+  "phrases": [
+    "replace patient names with codes but keep a separate key",
+    "we need to follow the same person over time without seeing their name",
+    "study files show participant 0417 instead of a name",
+    "we send lab samples out without names but must still be able to phone the patient",
+    "like james bond, the file says 007 and only headquarters knows who that is",
+    "my blood tube has only a number on it, the doctor keeps the list",
+    "replace names with codes, reversible key",
+    "everybody in class gets a secret animal name and the teacher locks the list away"
+  ],
+  "examples": [
+    {
+      "work": "General Data Protection Regulation",
+      "kind": "standard",
+      "year": 2016,
+      "how": "Defines the technique and recommends it as a safeguard."
+    }
+  ],
+  "sources": [
+    {
+      "title": "De-Identification of Personal Information",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ir/2015/NIST.IR.8053.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pseudonymization",
+      "url": "https://en.wikipedia.org/wiki/Pseudonymization",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

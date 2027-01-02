@@ -1,0 +1,43 @@
+{
+  "term": "Metadata",
+  "aka": [],
+  "meaning": "Information about a file or item rather than its content, like who made it, when, and what it is.",
+  "definition": "Structured data that describes other data or content, supporting its discovery, management and interpretation.",
+  "phrases": [
+    "Where is the date and camera info stored in a photo?",
+    "data that describes other data, what is the word?",
+    "tags and author details attached to files",
+    "I want to search my files by creator and type",
+    "the hidden details of a song like artist and album",
+    "extra file next to each asset with settings",
+    "labels that help a library find things",
+    "beginner: info about the info"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Voice Extensible Markup Language (VoiceXML) Version 2.0",
+      "url": "https://www.w3.org/TR/voicexml20/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data dictionary",
+      "url": "https://en.wikipedia.org/wiki/Data_dictionary",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Content Modelling: A Master Skill, A List Apart",
+      "url": "https://alistapart.com/article/content-modelling-a-master-skill/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

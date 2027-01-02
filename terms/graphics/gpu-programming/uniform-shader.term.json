@@ -1,0 +1,43 @@
+{
+  "term": "Uniform (shader)",
+  "aka": ["uniform", "shader uniform"],
+  "meaning": "A value the program hands to the graphics code that is the same for every pixel in one draw, like time or a color.",
+  "definition": "Shader input set by the application, constant across all invocations of a draw or dispatch.",
+  "phrases": [
+    "send a time value from my code into the shader",
+    "setting that is the same for every pixel in a draw",
+    "change the color of an effect from JavaScript",
+    "how does the program talk to the graphics card code",
+    "knob I tweak at runtime in a WebGL effect",
+    "global read-only variable in GLSL from outside",
+    "pass the mouse position into my visual effect",
+    "shader constant set by the application each frame"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Constant data in Vulkan",
+      "url": "https://docs.vulkan.org/samples/latest/samples/performance/constant_data/README.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Mathematical Topics",
+      "url": "https://gamemath.com/book/graphics.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Video Game Blurs (and how the best one works)",
+      "url": "https://blog.frost.kiwi/dual-kawase/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LearnOpenGL: Shaders",
+      "url": "https://learnopengl.com/Getting-started/Shaders",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

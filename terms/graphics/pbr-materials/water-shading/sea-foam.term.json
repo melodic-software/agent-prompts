@@ -1,0 +1,38 @@
+{
+  "term": "Sea foam",
+  "aka": ["Foam", "ocean foam"],
+  "meaning": "The white, bubbly froth that breaking waves leave on the ocean and along the beach, drifting in lacy patches before it fades.",
+  "definition": "Floating mass of bubbles formed where breaking waves churn air into seawater.",
+  "phrases": [
+    "white lacy patches left on the water after a wave breaks",
+    "add bubbly white froth around rocks in my ocean scene",
+    "my game sea looks like blue jelly without the white stuff",
+    "my waves crash on the beach and leave nothing behind, looks sterile",
+    "what the little mermaid turns into at the end of the old fairy tale",
+    "after the wave went back there were white bubbles on my feet",
+    "milky bubbles behind the surf",
+    "like the milk on a cappuccino, only on the ocean"
+  ],
+  "examples": [
+    {
+      "work": "The Great Wave off Kanagawa",
+      "kind": "artwork",
+      "year": 1831,
+      "how": "White froth ends in claw-like tips on the wave"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Attribute Transfer geometry node",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/attribtransfer.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sea foam",
+      "url": "https://en.wikipedia.org/wiki/Sea_foam",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "term": "Controller rumble",
+  "aka": ["Rumble", "controller vibration"],
+  "meaning": "The gamepad shakes in your hands when something explodes, crashes or hits you in the game.",
+  "definition": "Vibrotactile feedback from motors inside a gamepad, signaling in-game events.",
+  "phrases": [
+    "gamepad shakes when I get hit",
+    "how do I make the gamepad buzz when a bomb goes off",
+    "pad shaking in my hands during Star Fox 64",
+    "i play without sound at night, let me feel the crashes in my hands",
+    "psycho mantis made my pad wander across the floor in metal gear solid",
+    "the thing in my hands goes brrr when i crash the car",
+    "pad buzzes on crashes",
+    "why does the playstation remote purr like a cat when i get shot"
+  ],
+  "examples": [
+    {
+      "work": "Astro's Playroom",
+      "kind": "game",
+      "year": 2020,
+      "how": "Footsteps, rain and surfaces can be felt in the hands."
+    },
+    {
+      "work": "Metal Gear Solid",
+      "kind": "game",
+      "year": 1998,
+      "how": "Psycho Mantis appears to move the gamepad by making it shake."
+    },
+    {
+      "work": "Star Fox 64",
+      "kind": "game",
+      "year": 1997,
+      "how": "Came with an add-on that shook the gamepad on hits."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gamepad input | Documentation - Roblox Creator Hub",
+      "url": "https://create.roblox.com/docs/scripting/input/gamepad",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Haptic technology",
+      "url": "https://en.wikipedia.org/wiki/Haptic_technology",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

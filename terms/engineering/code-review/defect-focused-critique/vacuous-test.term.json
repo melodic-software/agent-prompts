@@ -1,0 +1,31 @@
+{
+  "term": "Vacuous test",
+  "aka": [],
+  "meaning": "A check that always passes because it verifies nothing that matters: even if you break the code on purpose, it stays green.",
+  "definition": "Test that cannot fail on the fault it claims to check, so passing proves nothing.",
+  "phrases": [
+    "I broke the code on purpose and the check still passes",
+    "find checks that can never fail",
+    "the AI assistant wrote checks that look fine but prove nothing",
+    "forgot to write what should come out, test has been green for a year",
+    "like a fire alarm without batteries, everybody feels safe, but it's a test",
+    "i deleted the whole function body and still everything is green",
+    "always green test proves nothing",
+    "a test like a teacher who gives everyone full marks, even for a blank sheet"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "- From: Tab Atkins Jr. via GitHub <sysbot+gh@w3.org>",
+      "url": "https://lists.w3.org/Archives/Public/public-css-archive/2019Mar/0275.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hacker Newsnew | past | comments | ask | show | jobs | submitlogin",
+      "url": "https://news.ycombinator.com/item?id=50258015",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

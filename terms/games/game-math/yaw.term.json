@@ -1,0 +1,43 @@
+{
+  "term": "Yaw",
+  "aka": ["heading"],
+  "meaning": "Turning left or right, like shaking your head no, without tilting up, down or sideways.",
+  "definition": "Rotation about the vertical axis, turning an object or camera left or right.",
+  "phrases": [
+    "turn the camera left and right, what is that rotation called",
+    "rotation around the up axis",
+    "shaking head no movement for a ship",
+    "plane nose swings sideways without banking",
+    "which of the three angles is turning",
+    "only let the player spin horizontally",
+    "compass direction the character faces as an angle",
+    "beginner: the side to side spin, not the tilt"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Rotation in Three Dimensions - 3D Math Primer for Graphics and Game Development",
+      "url": "https://gamemath.com/book/orient.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "YAW Definition & Meaning | Dictionary.com",
+      "url": "https://www.dictionary.com/browse/yaw",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Six degrees of freedom",
+      "url": "https://en.wikipedia.org/wiki/Six_degrees_of_freedom",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "YAW | English meaning - Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/yaw",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

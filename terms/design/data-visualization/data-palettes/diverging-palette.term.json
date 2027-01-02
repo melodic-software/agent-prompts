@@ -1,0 +1,38 @@
+{
+  "term": "Diverging palette",
+  "aka": ["diverging color scheme", "diverging colormap"],
+  "meaning": "Colors for numbers with a meaningful middle: pale in the center, and growing stronger in two different colors toward either end.",
+  "definition": "Color scale with two contrasting hues diverging from a neutral midpoint, for data with a meaningful center.",
+  "phrases": [
+    "colors that go from blue through white to red",
+    "show gains and losses on a map with a pale middle",
+    "the blue and red stripes that show how the climate got warmer",
+    "my map should make losses and wins look like opposites, with zero nearly invisible",
+    "US election maps from dark blue to pale to dark red, by size of the lead",
+    "two colors that both get lighter until they meet",
+    "two opposite colors, light middle",
+    "i mix paints: strong orange, cream, strong purple, for minus, nothing and plus"
+  ],
+  "examples": [
+    {
+      "work": "ColorBrewer",
+      "kind": "website",
+      "year": null,
+      "how": "Offers such color sets for maps as one of three types."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Choosing color palettes - seaborn",
+      "url": "https://seaborn.pydata.org/tutorial/color_palettes.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Heat map",
+      "url": "https://en.wikipedia.org/wiki/Heat_map",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

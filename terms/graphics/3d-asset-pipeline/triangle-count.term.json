@@ -1,0 +1,49 @@
+{
+  "term": "Triangle count",
+  "aka": ["polycount", "tri count"],
+  "meaning": "How many little three-cornered pieces a model or scene is made of, which tells how heavy it is to draw.",
+  "definition": "Number of triangles in a model or rendered frame, measuring geometric cost.",
+  "phrases": [
+    "how heavy is my 3D model for a mobile game",
+    "limit of detail per character before the game lags",
+    "number of three sided faces in my scene",
+    "what budget of polygons should a prop have",
+    "engine stats show millions of tris, is that bad",
+    "asset store lists how detailed each mesh is",
+    "AI generated model is way too dense to use",
+    "measure geometry complexity of an object"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary term",
+      "url": "https://unity.com/glossary/mesh-merging",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU optimization — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/performance/gpu_optimization.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Improved Persistent Grid Mapping",
+      "url": "https://www.cg.tuwien.ac.at/research/publications/2020/houska-2020-IPGM/houska-2020-IPGM-thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "A Primer On Efficient Rendering Algorithms & Clustered Shading",
+      "url": "https://www.aortiz.me/2018/12/21/CG.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gltfpack-sys 0.1.2",
+      "url": "https://docs.rs/crate/gltfpack-sys/latest/source/meshoptimizer/README.md",
+      "kind": "community",
+      "checked": "2027-01-02"
+    }
+  ]
+}

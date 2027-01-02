@@ -1,0 +1,31 @@
+{
+  "term": "Camera projection",
+  "aka": ["camera mapping", "camera projection mapping"],
+  "meaning": "A photo or painting is cast like a slide from a virtual viewpoint onto simple 3D shapes, so the view can move a little and the picture gains depth.",
+  "definition": "Projection of an image from a virtual camera onto simple 3D geometry as its texture.",
+  "phrases": [
+    "turn one photo into a scene the camera can move through",
+    "throw a painting onto simple 3D boxes so it looks real",
+    "still photograph stretches when the virtual view moves too far",
+    "i have one painted castle and the director wants a slow push-in around the tower",
+    "blender video where a hallway photo gets stuck onto plain boxes and you walk in",
+    "when i orbit too far the photo smears over the sides of my cubes",
+    "photo onto simple geometry virtual viewpoint",
+    "slide projector shines a house onto white boxes and then i step a bit to the side"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Matte painting",
+      "url": "https://en.wikipedia.org/wiki/Matte_painting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Background Artist | Animation, VFX and Matte Painting Roles | FilmDaft",
+      "url": "https://filmdaft.com/what-is-a-background-artist-roles-in-animation-film-explained/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

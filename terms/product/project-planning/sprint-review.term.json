@@ -1,0 +1,43 @@
+{
+  "term": "Sprint review",
+  "aka": ["sprint demo"],
+  "meaning": "The meeting after a work cycle where the team shows what got done and collects reactions about what next.",
+  "definition": "Scrum event at sprint end where the team and stakeholders inspect the result and adapt the backlog.",
+  "phrases": [
+    "showing stakeholders what we built these two weeks",
+    "demo meeting at the end of the cycle",
+    "get feedback on finished work from the client regularly",
+    "scrum meeting after the work period, not the reflection one",
+    "present completed tickets to the business",
+    "end of iteration show and tell",
+    "review what is done and decide what is next",
+    "fortnightly demo for managers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Scrum Guide",
+      "url": "https://scrumguides.org/scrum-guide.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Agile Ceremonies - Engineering Fundamentals Playbook",
+      "url": "https://microsoft.github.io/code-with-engineering-playbook/agile-development/ceremonies/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Requirements Gathering Techniques for Agile Product Teams",
+      "url": "https://www.jamasoftware.com/requirements-management-guide/requirements-gathering-and-management-processes/requirements-gathering-techniques-for-agile-product-teams/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Metrics for Understanding Flow",
+      "url": "https://agilealliance.org/wp-content/uploads/2015/12/ExperienceReport.2014.Power_.pdf",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

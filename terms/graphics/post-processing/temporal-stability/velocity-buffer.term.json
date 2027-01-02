@@ -1,0 +1,37 @@
+{
+  "term": "Velocity buffer",
+  "aka": ["motion vector buffer", "velocity texture"],
+  "meaning": "An extra hidden image that records, for every pixel, how far and in which direction its surface moved on screen since the last frame.",
+  "definition": "Render target storing each pixel's screen-space motion since the previous frame.",
+  "phrases": [
+    "store how far each pixel moved since the last frame",
+    "waving grass leaves trails because its movement is not recorded",
+    "colorful debug picture where moving things show their direction",
+    "edge smoothing smears my waving flag, it does not know where the cloth was",
+    "the picture nvidia's dlss needs that tells where each pixel came from",
+    "the screen is black and only gets color where something is moving",
+    "per pixel movement since last frame",
+    "a weather map with a little wind arrow for every dot of the game"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Per-Object Motion Blur, John Chapman",
+      "url": "https://john-chapman-graphics.blogspot.com/2013/01/per-object-motion-blur.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Temporal AA and the quest for the Holy Trail",
+      "url": "https://www.elopezr.com/temporal-aa-and-the-quest-for-the-holy-trail/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FidelityFX Super Resolution 2 documentation",
+      "url": "https://github.com/GPUOpen-Effects/FidelityFX-FSR2",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

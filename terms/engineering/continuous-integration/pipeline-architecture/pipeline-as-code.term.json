@@ -1,0 +1,31 @@
+{
+  "term": "Pipeline as code",
+  "aka": [],
+  "meaning": "The automatic build, test and release steps are written in a text file kept beside the program, so changes to them can be reviewed and undone, not clicked together.",
+  "definition": "Practice of defining build, test and deployment pipelines in version-controlled files alongside the code.",
+  "phrases": [
+    "nobody knows who changed the build steps on the server settings page",
+    "keep our build and release steps in a file next to the code",
+    "new project copy should bring its build and deploy setup along",
+    "server died and with it all the build jobs we had clicked together over years",
+    "jenkinsfile in the repository instead of forms on the jenkins web page",
+    "hidden .github folder with yml files that say what happens after i push",
+    "build steps file in repo versioned",
+    "the recipe is only in the chef's head, write it in the cookbook, for our releases"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Pipeline, Jenkins User Handbook",
+      "url": "https://www.jenkins.io/doc/book/pipeline/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "25 Great CI/CD Tools And How To Choose | Octopus",
+      "url": "https://octopus.com/devops/ci-cd/ci-cd-tools/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

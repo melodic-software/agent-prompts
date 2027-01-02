@@ -1,0 +1,31 @@
+{
+  "term": "All-reduce",
+  "aka": ["allreduce"],
+  "meaning": "Every computer in a group has its own numbers; they are added up across the group, and every computer ends up with the same total.",
+  "definition": "Collective operation reducing values across all ranks, such as by summation, and returning the result to all.",
+  "phrases": [
+    "graphics cards wait on each other while summing their results",
+    "add up numbers from all machines and give everyone the sum",
+    "how do copies of a model agree on one update after each batch",
+    "my eight gpus each have different gradients and must end up with the same average",
+    "horovod passes gradients around a ring to average them, what is that operation",
+    "i print the value before and after, now all machines show one big number",
+    "sum across nodes result everywhere",
+    "each shop counts its till, and then every shop knows the whole chain's takings"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Allreduce",
+      "url": "https://en.wikipedia.org/wiki/Allreduce",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MPI Reduce and Allreduce - MPI Tutorial",
+      "url": "https://mpitutorial.com/tutorials/mpi-reduce-and-allreduce/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

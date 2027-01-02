@@ -1,0 +1,37 @@
+{
+  "term": "Quality attribute",
+  "aka": [],
+  "meaning": "Not what the system does, but how well it does it: how fast, how secure, how easy to alter. I need the general word for such a property.",
+  "definition": "Measurable or testable property indicating how well a system satisfies stakeholders beyond its functional requirements.",
+  "phrases": [
+    "general word for things like speed, security and ease of repair",
+    "requirements that describe how good it must be, not its features",
+    "what do architects call the ilities of a system",
+    "our spec lists only features, what do we call the part about fast, safe and sturdy",
+    "car magazines rate comfort and safety, what are such things called for software",
+    "teacher says fast is not a function, so what is it then",
+    "how-well property, not what-it-does",
+    "is there a word for the adjectives of a program, not its verbs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Non-Functional Requirements Capture - Engineering Fundamentals Playbook",
+      "url": "https://microsoft.github.io/code-with-engineering-playbook/design/design-patterns/non-functional-requirements-capture-guide/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "List of system quality attributes",
+      "url": "https://en.wikipedia.org/wiki/List_of_system_quality_attributes",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is a User Requirement Specification (URS)? Guide",
+      "url": "https://www.jamasoftware.com/requirements-management-guide/writing-requirements/user-requirement-specification/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

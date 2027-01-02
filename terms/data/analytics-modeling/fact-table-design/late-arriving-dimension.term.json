@@ -1,0 +1,31 @@
+{
+  "term": "Late-arriving dimension",
+  "aka": ["Early-arriving fact"],
+  "meaning": "A sale is already recorded, but the details of the customer who bought have not reached the reporting system yet, so the sale points to nobody known.",
+  "definition": "Dimension data that reaches the warehouse after the facts referencing it.",
+  "phrases": [
+    "orders show up in reports before the customer details exist",
+    "how to load a sale when its customer is still unknown",
+    "new hire swipes a badge before HR has sent their details",
+    "loading job throws away sales because the new customer isn't in our list yet",
+    "a parcel comes for the new neighbor before anyone knows he moved in, with data",
+    "the sale is there, but under customer it says nothing until tomorrow",
+    "customer data comes after sale",
+    "the guest is already eating and reception still has no idea who he is"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Late Arriving Dimensions - Kimball Group",
+      "url": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/late-arriving-dimension/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Early-arriving fact",
+      "url": "https://en.wikipedia.org/wiki/Early-arriving_fact",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

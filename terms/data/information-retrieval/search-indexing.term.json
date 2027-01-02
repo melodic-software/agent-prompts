@@ -1,0 +1,31 @@
+{
+  "term": "Search indexing",
+  "aka": ["indexing"],
+  "meaning": "Reading all the content beforehand and organizing it so that searches answer instantly instead of scanning everything.",
+  "definition": "Processing of documents into index structures so that search queries find them quickly.",
+  "phrases": [
+    "New articles do not show up in site search yet",
+    "Prepare all files so searching them is instant",
+    "The background job after I add documents to search",
+    "Search scans every file each time and is slow",
+    "build the lookup before anyone searches",
+    "My computer churns the disk to make file search work",
+    "Is it adding page numbers to my documents?",
+    "Feed our product catalog into the search engine"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Chunk and vectorize by document layout (Azure AI Search)",
+      "url": "https://learn.microsoft.com/en-us/azure/search/search-how-to-semantic-chunking",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

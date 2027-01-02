@@ -1,0 +1,37 @@
+{
+  "term": "Lambda architecture",
+  "aka": [],
+  "meaning": "Two paths handle the same data: a slow one recalculates everything exactly, a fast one fills in the latest minutes, and queries combine both.",
+  "definition": "Architecture that runs batch and stream processing paths on the same data and merges their results.",
+  "phrases": [
+    "nightly exact recalculation plus a quick live estimate for today",
+    "same calculation has to be maintained in two separate systems",
+    "combine complete historical results with the last few minutes of data",
+    "live numbers are only roughly right, so each night we replace them with exact ones",
+    "the setup nathan marz described with a batch layer and a speed layer",
+    "our dashboard query glues last night's table to a small table with today's events",
+    "slow exact path plus fast path",
+    "not the amazon thing, the one with a slow road and a fast road for the same data"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Dataflow Model (VLDB 2015)",
+      "url": "https://www.vldb.org/pvldb/vol8/p1792-Akidau.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Lambda architecture",
+      "url": "https://en.wikipedia.org/wiki/Lambda_architecture",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Questioning the Lambda Architecture",
+      "url": "https://www.oreilly.com/radar/questioning-the-lambda-architecture/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

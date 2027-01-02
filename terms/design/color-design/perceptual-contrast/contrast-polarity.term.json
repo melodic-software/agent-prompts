@@ -1,0 +1,31 @@
+{
+  "term": "Contrast polarity",
+  "aka": ["Display polarity", "text polarity"],
+  "meaning": "Whether dark letters stand on a light background or light letters on a dark one, which changes how thick and how readable they look.",
+  "definition": "Direction of text-background luminance contrast: positive is dark on light, negative light on dark.",
+  "phrases": [
+    "is black on white easier to read than white on black",
+    "white letters on black look fatter than black on white",
+    "reading app where I can swap the page and letter brightness",
+    "for our airport display, should letters be bright on dark or the other way round",
+    "old dos screens glowed on black, windows made it like paper, which reads better",
+    "my letters are light and the page dark, my friend has it the opposite",
+    "dark letters or light letters reading",
+    "blackboard or whiteboard, which one can pupils at the back read better"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Dark Mode vs. Light Mode: Which Is Better?",
+      "url": "https://www.nngroup.com/articles/dark-mode/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Color and Contrast.com: Contrast polarity",
+      "url": "https://colorandcontrast.com/contrast-polarity/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

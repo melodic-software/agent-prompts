@@ -1,0 +1,37 @@
+{
+  "term": "Atomic write",
+  "aka": [],
+  "meaning": "Saving either happens completely or not at all: if the power fails halfway, you find the old data or the new data, never a mixture.",
+  "definition": "Write that persists entirely or not at all, even across crash or power loss; never torn.",
+  "phrases": [
+    "save game must never be half written when the console is switched off",
+    "how to make saving all or nothing",
+    "database page had half old and half new content after a power cut",
+    "customer pulled the plug and now his record is half new address, half old one",
+    "pokemon says don't switch off while saving, i want a save that survives that",
+    "after the crash it is simply as before, no broken in-between state",
+    "no half saved data ever",
+    "a contract counts when both have signed, half a signature is no contract"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Atomic Block Writes, Linux kernel documentation",
+      "url": "https://docs.kernel.org/filesystems/ext4/atomic_writes.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "fio documentation",
+      "url": "https://fio.readthedocs.io/en/latest/fio_doc.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A way to do atomic writes",
+      "url": "https://lwn.net/Articles/789600/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

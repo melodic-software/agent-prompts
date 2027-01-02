@@ -1,0 +1,50 @@
+{
+  "term": "Flow map",
+  "aka": [],
+  "meaning": "A picture whose colors are secretly arrows, telling the water or lava surface at each spot which way to drift, so it streams around rocks.",
+  "definition": "Texture of per-point flow vectors that distorts another texture's coordinates over time.",
+  "phrases": [
+    "river texture should stream around stones, not slide in one direction",
+    "image with red and green that steers how water moves",
+    "zombie game swamp where the water surface drifts around obstacles",
+    "my lava only slides straight down, i want it to curl around the pillars",
+    "the water in portal 2 that swirls along the walls",
+    "i comb over the water in the editor and it moves how i brushed",
+    "painted directions for moving water",
+    "wind arrows from a weather chart, saved as colors to push a river around"
+  ],
+  "examples": [
+    {
+      "work": "Portal 2",
+      "kind": "game",
+      "year": 2011,
+      "how": "Water surfaces drift along directions stored in a texture."
+    },
+    {
+      "work": "Left 4 Dead 2",
+      "kind": "game",
+      "year": 2009,
+      "how": "Swamp water flows around obstacles."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Catlike Coding: Texture Distortion",
+      "url": "https://catlikecoding.com/unity/tutorials/flow/texture-distortion/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "River 2k19 Edition | Simonschreibt.",
+      "url": "https://simonschreibt.de/gat/river/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Intro to Shader Graph | Cyanilux Shader Tutorials",
+      "url": "https://www.cyanilux.com/tutorials/intro-to-shader-graph",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

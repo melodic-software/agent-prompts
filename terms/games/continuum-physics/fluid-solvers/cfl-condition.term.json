@@ -1,0 +1,31 @@
+{
+  "term": "CFL condition",
+  "aka": ["Courant-Friedrichs-Lewy condition", "Courant condition"],
+  "meaning": "A speed limit for simulations on a grid: if the flow crosses more than about one cell per time step, the result can blow up.",
+  "definition": "Stability limit on a grid simulation's time step: information must not outrun the numerical scheme, often one cell.",
+  "phrases": [
+    "my fluid simulation explodes when the flow gets fast",
+    "how small must time steps be for my grid size",
+    "finer grid suddenly makes my wave simulation blow up",
+    "smoke turns into garbage numbers as soon as i set strong wind",
+    "houdini liquid option that adds substeps when drops jump too many voxels",
+    "i made the boxes smaller and now everything says nan",
+    "largest safe step for box size",
+    "weather man says wind must not hop over a whole square in one tick"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CFL condition",
+      "url": "https://en.wikipedia.org/wiki/CFL_condition",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sponsored Feature: Fluid Simulation for Video Games (Part 2)",
+      "url": "https://www.gamedeveloper.com/game-platforms/sponsored-feature-fluid-simulation-for-video-games-part-2-",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

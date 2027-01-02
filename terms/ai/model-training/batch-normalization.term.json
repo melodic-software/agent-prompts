@@ -1,0 +1,49 @@
+{
+  "term": "Batch normalization",
+  "aka": ["batch norm"],
+  "meaning": "A step inside a network that keeps the numbers in a steady range, based on the small group of examples being learned from together.",
+  "definition": "Neural network layer that normalizes activations using the statistics of each mini-batch.",
+  "phrases": [
+    "numbers inside my network drift and learning is unstable",
+    "rescale layer outputs using the current group of examples",
+    "network behaves differently in training than with one example",
+    "training blows up or crawls unless i pick a tiny learning rate",
+    "that bn layer you see after every convolution in resnet",
+    "a layer subtracts the average of the current examples and divides by the spread",
+    "rescale activations per batch, stable training",
+    "like grading on a curve for each small class, inside the network"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Train With Mixed Precision - NVIDIA",
+      "url": "https://docs.nvidia.com/deeplearning/performance/mixed-precision-training/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Predicting the Timing of Camera Movements From the Kinematics of Instruments in Robotic-Assisted Surgery",
+      "url": "https://arxiv.org/pdf/2109.11192v2",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DeepPhase: Periodic Autoencoders for Learning Motion Phase Manifolds",
+      "url": "https://i.cs.hku.hk/~taku/deepphase.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Deep Learning Tuning Playbook",
+      "url": "https://github.com/google-research/tuning_playbook",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

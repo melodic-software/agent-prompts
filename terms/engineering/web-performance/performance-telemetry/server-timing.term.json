@@ -1,0 +1,37 @@
+{
+  "term": "Server-Timing",
+  "aka": ["Server-Timing header", "Server Timing API"],
+  "meaning": "The website's computer attaches a small note to its answer that says how long its own inner steps took, such as the database, so the browser can show them.",
+  "definition": "HTTP response header listing server-side timing metrics, readable in developer tools and page scripts.",
+  "phrases": [
+    "page answer is slow but I cannot see why from the browser",
+    "show database and cache times next to the network times",
+    "find which backend step delays our checkout page",
+    "is it the database or the template, chrome only shows one long wait",
+    "chrome's network tab has extra rows for db and cache on some sites, how",
+    "i add a line to the response and the browser shows how long my sql took",
+    "response header backend step durations",
+    "the kitchen prints on the bill how long chopping, cooking and plating took"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Server Timing - W3C",
+      "url": "https://www.w3.org/TR/server-timing/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fetch Standard, WHATWG",
+      "url": "https://fetch.spec.whatwg.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Server-Timing header - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Server-Timing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "String interpolation",
+  "aka": ["variable interpolation", "variable substitution"],
+  "meaning": "A sentence has a gap that the program fills with the player's name, a number or an item when it shows the sentence.",
+  "definition": "Insertion of variable values into placeholders in a string at run time.",
+  "phrases": [
+    "message shows {name} in curly brackets instead of my actual name",
+    "put the player's name into a ready-made sentence automatically",
+    "game character greets me by the name I typed in",
+    "how do i get the score into the middle of my you-win sentence",
+    "works like mad libs, only the computer fills in the blanks",
+    "i write hello, dollar sign, name and it prints hello anna",
+    "insert value into text",
+    "mail merge as i know it from the office, but inside a program's messages"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "ES6 features in CloudScript - PlayFab | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/xbox/playfab/live-service-management/service-gateway/automation/cloudscript/es6-features-in-cloudscript",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "String interpolation",
+      "url": "https://en.wikipedia.org/wiki/String_interpolation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "term": "UI scaling",
+  "aka": ["UI scale"],
+  "meaning": "A setting lets you make the words, symbols and buttons on the screen larger or smaller without changing the game scene itself.",
+  "definition": "Resizing of interface elements, by setting or screen size, independently of the game view.",
+  "phrases": [
+    "the text in this game is far too small on my TV",
+    "let players enlarge the menus and symbols to suit their eyesight",
+    "everything on screen is tiny since I bought a 4K monitor",
+    "my dad can't read the item names without getting up from the couch",
+    "the minecraft option that makes hearts and boxes twice as big",
+    "i drag a slider and all the letters grow, the castle stays the same",
+    "bigger text and icons setting",
+    "reading glasses for the menu, but the landscape stays as it is",
+    "HUD scaling",
+    "UI scaling",
+    "resizable UI"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Canvas Scaler - Unity UI",
+      "url": "https://docs.unity3d.com/Packages/com.unity.ugui@1.0/manual/script-CanvasScaler.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Last of Us Part II accessibility options",
+      "url": "https://www.playstation.com/en-us/games/the-last-of-us-part-ii/accessibility/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

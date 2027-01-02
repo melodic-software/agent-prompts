@@ -1,0 +1,44 @@
+{
+  "term": "No-op",
+  "aka": ["No operation"],
+  "meaning": "A step that deliberately does nothing at all: the program accepts it, carries on, and everything is exactly as before.",
+  "definition": "Instruction or operation that has no effect on program state.",
+  "phrases": [
+    "the command ran fine but changed nothing",
+    "I need a placeholder that does nothing when it is called",
+    "processor instruction that just wastes a moment",
+    "the function insists on a callback but i have nothing to do there",
+    "python's pass, the line that just sits there",
+    "i ran the install a second time and it said nothing to do",
+    "instruction that does absolutely nothing",
+    "a light switch that isn't wired to anything, press it and all stays the same"
+  ],
+  "examples": [
+    {
+      "work": "jQuery",
+      "kind": "software",
+      "year": null,
+      "how": "Offers an empty function named noop for use as a default."
+    },
+    {
+      "work": "Python",
+      "kind": "software",
+      "year": null,
+      "how": "The pass statement does nothing where a statement is required."
+    }
+  ],
+  "sources": [
+    {
+      "title": "LLVM Language Reference Manual",
+      "url": "https://llvm.org/docs/LangRef.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "NOOP (code)",
+      "url": "https://en.wikipedia.org/wiki/NOOP_(code)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Target spacing",
+  "aka": [],
+  "meaning": "Buttons on a touchscreen sit far enough apart that a thick finger does not hit the one next to the one you wanted.",
+  "definition": "Gap between adjacent pointer or touch targets that prevents activating a neighbor by mistake.",
+  "phrases": [
+    "I keep hitting the wrong button because they sit so close together",
+    "how much room to leave between small icons on a phone",
+    "delete sits right beside save and my finger hits both",
+    "my dad has big hands and always calls the wrong person in his list",
+    "google's android rules said to leave a small gap, was it 8, around each button",
+    "i wanted yes and got no because they were touching each other",
+    "gap between touch buttons",
+    "like wall sockets too near each other for two fat plugs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Understanding Success Criterion 2.5.8: Target Size (Minimum)",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Eyes best practices",
+      "url": "https://developers.meta.com/vr/design/eyes-best-practices/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

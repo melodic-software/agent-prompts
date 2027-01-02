@@ -1,0 +1,31 @@
+{
+  "term": "Bagging",
+  "aka": ["Bootstrap aggregating", "Bootstrap aggregation"],
+  "meaning": "My model changes wildly with small changes in the data, so I want to train many copies, each on a random redraw of the rows, and average their answers.",
+  "definition": "Ensemble method that fits base learners on bootstrap samples and aggregates their predictions by voting or averaging.",
+  "phrases": [
+    "train many copies on random resamples and average the votes",
+    "one decision tree gives very different answers after small data changes",
+    "how to steady a jumpy model without collecting more data",
+    "predictions flip whenever a few customers are added, many voters would be calmer",
+    "the part of a random forest where every tree gets its own redrawn rows",
+    "i draw rows with replacement, fit again and again, then take the mean",
+    "many models, different row samples, vote",
+    "ask a hundred doctors who each saw different patients and take the majority"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Ensembles: gradient boosting, random forests, bagging, voting, stacking",
+      "url": "https://scikit-learn.org/stable/modules/ensemble.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bootstrap aggregating",
+      "url": "https://en.wikipedia.org/wiki/Bootstrap_aggregating",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

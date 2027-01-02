@@ -1,0 +1,38 @@
+{
+  "term": "Dashboard",
+  "aka": ["information dashboard"],
+  "meaning": "One screen that gathers the most important numbers and small charts for a job, so that a glance tells you how things stand.",
+  "definition": "Visual display of the most important information for a purpose, arranged for monitoring at a glance.",
+  "phrases": [
+    "one screen with all my important numbers at a glance",
+    "I want to see how the business is doing without opening five reports",
+    "the start page with charts and figures in an admin tool",
+    "every morning i collect figures from four programs, can't one page show them",
+    "like the instruments behind a car's steering wheel, but for my shop",
+    "i log in and see sales today, open orders and a little chart at once",
+    "key figures overview on one screen",
+    "a pilot's instrument board for my bakery: flour, orders, money"
+  ],
+  "examples": [
+    {
+      "work": "Grafana",
+      "kind": "software",
+      "year": null,
+      "how": "Teams arrange live charts of their systems on one page."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dashboard",
+      "url": "https://en.wikipedia.org/wiki/Dashboard",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dashboards: Making Charts and Graphs Easier to Understand",
+      "url": "https://www.nngroup.com/articles/dashboards-preattentive/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

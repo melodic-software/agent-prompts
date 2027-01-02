@@ -1,0 +1,31 @@
+{
+  "term": "over/under time",
+  "aka": ["over/under"],
+  "meaning": "A running figure that tells a live crew how many seconds too long or too short the whole show will end up compared with its planned finish.",
+  "definition": "Running difference between a show's planned and projected end: over means long, under means short.",
+  "phrases": [
+    "our live show is running long, how do we track by how much",
+    "want a number showing if we finish late or early",
+    "crew member keeps saying we are thirty seconds heavy during the newscast",
+    "guest talked too long, how many seconds must i cut from the rest",
+    "the oscars always run long, somebody backstage must see a number for that",
+    "small plus 0:45 in the corner turns red when we talk too much",
+    "show too long too short seconds",
+    "bus driver's display, two minutes late, one minute early, for a live show"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "08 06 Watch Playout Timing",
+      "url": "https://help.rossvideo.com/inception/mobile/v2.1/08-06_Watch_Playout_Timing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Viz Mosart User Guide",
+      "url": "https://docs.vizrt.com/viz-mosart-users-guide/5.5/Timing_Display.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

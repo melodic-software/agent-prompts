@@ -1,0 +1,49 @@
+{
+  "term": "SHA-256",
+  "aka": [],
+  "meaning": "The common way to compute a fixed-length fingerprint of any data, so changes can be detected.",
+  "definition": "SHA-2 cryptographic hash function with a 256-bit digest.",
+  "phrases": [
+    "the long hex string next to a download",
+    "how to check a file was not altered",
+    "fingerprint function used by bitcoin mining",
+    "make a unique 64 character id from content",
+    "which hash should I use instead of MD5",
+    "verify the installer matches the published value",
+    "turn any text into a fixed scramble I can compare",
+    "the checksum git is moving toward"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Foundation: Introducing Content Defined Chunking",
+      "url": "https://restic.net/blog/2015-09-12/restic-foundation1-cdc/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RFC 9380: Hashing to Elliptic Curves",
+      "url": "https://www.rfc-editor.org/rfc/rfc9380",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Image digests",
+      "url": "https://docs.docker.com/dhi/core-concepts/digests/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Architecture strategies for encryption - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/security/encryption",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SoK: A Defense-Oriented Evaluation of Software Supply Chain Security",
+      "url": "https://www.arxiv.org/pdf/2405.14993",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    }
+  ]
+}

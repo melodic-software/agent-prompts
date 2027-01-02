@@ -1,0 +1,25 @@
+{
+  "term": "Wind zone",
+  "aka": ["wind volume"],
+  "meaning": "An object placed in a level marks where air blows and how strongly, so nearby trees and particles sway there.",
+  "definition": "Engine object applying wind to foliage, particles or cloth, globally or within a volume.",
+  "phrases": [
+    "make trees sway only in this part of the level",
+    "place a gusty area that moves leaves and smoke",
+    "object in the editor that makes the forest move",
+    "all leaves in my level hang dead still, i want a breeze by the cliff",
+    "unity trees that only moved after i dropped one special object in",
+    "i put an arrow thing in the scene and the palm started waving",
+    "breeze object for level trees",
+    "like putting an invisible fan next to the bushes"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Unity Manual: Wind Zone",
+      "url": "https://docs.unity3d.com/2022.3/Documentation/Manual/class-WindZone.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

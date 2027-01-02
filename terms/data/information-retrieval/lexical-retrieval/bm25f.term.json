@@ -1,0 +1,31 @@
+{
+  "term": "BM25F",
+  "aka": [],
+  "meaning": "The well-known word-scoring formula, extended so that a hit in the title can count more than one in the body, with all parts combined before repeated words stop adding much.",
+  "definition": "BM25 variant for multi-field documents that combines weighted per-field term frequencies before term frequency saturation.",
+  "phrases": [
+    "words in the title should count more than words in the text",
+    "score title, body and link text together in one keyword formula",
+    "adding separate title and body scores overrates pages repeating one word",
+    "our product search adds one score for name and one for description, and it comes out wrong",
+    "elasticsearch has combined_fields, which treats title and body as one text with weights",
+    "i give the title weight 5 and the text weight 1, then everything goes into one formula",
+    "keyword scoring several fields, one saturation",
+    "the bm thing with the extra letter at the end, for title and text"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Okapi BM25",
+      "url": "https://en.wikipedia.org/wiki/Okapi_BM25",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

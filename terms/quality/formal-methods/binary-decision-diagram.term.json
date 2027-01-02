@@ -1,0 +1,31 @@
+{
+  "term": "Binary decision diagram",
+  "aka": ["BDD"],
+  "meaning": "A compact branching chart that answers a yes-or-no question by checking one switch at a time, sharing repeated parts.",
+  "definition": "Directed acyclic graph representing a Boolean function as successive tests of its variables.",
+  "phrases": [
+    "Compact graph for storing a huge truth table",
+    "Data structure to check two logic circuits are equal",
+    "Yes-no tree where identical branches are merged",
+    "How did chip verifiers store billions of states?",
+    "Represent a boolean formula so comparison is instant",
+    "Graph with zero and one leaves and variable nodes",
+    "squashed decision tree for true false logic",
+    "Why does variable order blow up my logic graph?"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Tutorial on Static Inference of Numeric Invariants by Abstract Interpretation",
+      "url": "https://hal.science/hal-01657536/document",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Directed acyclic graph",
+      "url": "https://en.wikipedia.org/wiki/Directed_acyclic_graph",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

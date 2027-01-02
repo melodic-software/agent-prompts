@@ -1,0 +1,37 @@
+{
+  "term": "Basic block",
+  "aka": [],
+  "meaning": "A straight run of instructions that always executes from first to last: nothing jumps into the middle, and nothing branches away before the end.",
+  "definition": "Straight-line instruction sequence with a single entry point and a single exit point.",
+  "phrases": [
+    "straight piece of code with no jumps in or out",
+    "what are the boxes in a disassembler's graph view called",
+    "split a function into pieces that always run from start to end",
+    "i want to count how often each stretch of code runs without counting every line",
+    "llvm listings have labels like entry: with a few lines under each",
+    "once the first line runs, all the lines below it run too, up to the jump",
+    "code chunk without any jumps",
+    "i drive trains, a stretch of track without switches, but in a program"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "LLVM Language Reference Manual",
+      "url": "https://llvm.org/docs/LangRef.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memory-Efficient Object-Oriented Programming on GPUs",
+      "url": "https://arxiv.org/pdf/1908.05845",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Basic block",
+      "url": "https://en.wikipedia.org/wiki/Basic_block",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

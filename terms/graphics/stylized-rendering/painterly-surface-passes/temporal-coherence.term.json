@@ -1,0 +1,31 @@
+{
+  "term": "Temporal coherence",
+  "aka": ["frame-to-frame coherence"],
+  "meaning": "In an animation that looks drawn or painted, strokes stay steady from one picture to the next instead of flickering, jumping or boiling.",
+  "definition": "Frame-to-frame stability of strokes and detail in animation, without flicker, popping or random change.",
+  "phrases": [
+    "brush strokes flicker in every frame of my video",
+    "keep the sketch lines stable while the camera moves",
+    "painted-looking animation that does not shimmer or jump",
+    "my hand-painted filter jitters from picture to picture and gives people headaches",
+    "loving vincent wobbles all over, i want my painted film to hold still",
+    "the lines crawl around like ants even when nothing in the scene moves",
+    "steady strokes across video frames",
+    "why does the crayon bear shiver when he walks, can he stop that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Painterly Rendering for Animation",
+      "url": "https://www.cs.princeton.edu/courses/archive/fall00/cs597b/papers/meier96.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Illustrative Rendering in Team Fortress 2",
+      "url": "https://steamcdn-a.akamaihd.net/apps/valve/2007/NPAR07_IllustrativeRenderingInTeamFortress2.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "term": "LQA",
+  "aka": [
+    "Localization testing",
+    "localization QA",
+    "localization quality assurance",
+    "linguistic quality assurance"
+  ],
+  "meaning": "Native speakers go through the finished foreign version of a game, looking for cut-off words, wrong tone, mistakes and things that could offend.",
+  "definition": "In-context testing of a localized product for linguistic, display and cultural defects before release.",
+  "phrases": [
+    "who checks the German version for cut-off and wrong words",
+    "have native speakers play our translated game and report mistakes",
+    "Arabic version looks broken although the translation itself was fine",
+    "reviews from korea call our text clumsy, who should have caught that before launch",
+    "silksong got angry reviews over its chinese wording, who tests that beforehand",
+    "my job is to play the german version and write down every odd sentence",
+    "native testers check translated game",
+    "like a food taster, but for the french version of our app"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Game testing",
+      "url": "https://en.wikipedia.org/wiki/Game_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is localization QA? Definition, benefits & best practices | SimpleLocalize",
+      "url": "https://simplelocalize.io/blog/posts/what-is-localization-qa/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

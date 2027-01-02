@@ -1,0 +1,31 @@
+{
+  "term": "Target leakage",
+  "aka": ["label leakage"],
+  "meaning": "The model looks brilliant in tests because one input secretly gives away the answer, and that information will not exist when a real prediction is needed.",
+  "definition": "Data leakage through features carrying target information that will be unavailable at prediction time.",
+  "phrases": [
+    "my model is 99 percent accurate, which seems too good",
+    "one column is only filled in after the outcome is known",
+    "great test scores but useless in real life, an input gives the answer away",
+    "my program foresees cancellations perfectly, but only because it sees the cancellation fee",
+    "kaggle whale sound contest where the length of the clip revealed the answer",
+    "one single column does all the work, the rest hardly matters, and the score is perfect",
+    "input that reveals the result",
+    "crime novel with the killer's name on the cover, my table has such a column"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Leakage (machine learning)",
+      "url": "https://en.wikipedia.org/wiki/Leakage_(machine_learning)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is data leakage in machine learning?, IBM",
+      "url": "https://www.ibm.com/think/topics/data-leakage-machine-learning",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

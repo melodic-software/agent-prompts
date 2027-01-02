@@ -1,0 +1,37 @@
+{
+  "term": "Lexical retrieval",
+  "aka": [],
+  "meaning": "A search that finds texts because they contain the words I typed, without understanding that other words can mean the same.",
+  "definition": "Retrieval that matches query terms to document terms and scores them by term statistics.",
+  "phrases": [
+    "searching \"car\" finds nothing that only says \"automobile\"",
+    "find the exact product code or name as it is written",
+    "a library catalog returns only titles with the very words I entered",
+    "engineers look for error e1042 and want pages with exactly that, nothing similar",
+    "ctrl f in my browser finds only the letters i type, same thing for a whole archive",
+    "i typed doctor and the page about physicians did not come up",
+    "plain word matching, no understanding",
+    "a search like a parrot, it knows my words but not what i mean"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Full-text search",
+      "url": "https://www.elastic.co/docs/solutions/search/full-text",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Retrieve and re-rank, Sentence Transformers documentation",
+      "url": "https://www.sbert.net/examples/sentence_transformer/applications/retrieve_rerank/README.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Semantic search",
+      "url": "https://en.wikipedia.org/wiki/Semantic_search",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

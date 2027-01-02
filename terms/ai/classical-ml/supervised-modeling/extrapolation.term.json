@@ -1,0 +1,37 @@
+{
+  "term": "Extrapolation",
+  "aka": [],
+  "meaning": "Guessing beyond the range you have ever measured by assuming that the known pattern simply continues, which can go badly wrong.",
+  "definition": "Estimation beyond the range of observed data by continuing the fitted pattern.",
+  "phrases": [
+    "our measurements stop at 30 degrees, what happens at 50",
+    "continue the line of the chart into years we have no numbers for",
+    "joke about a bride who will have dozens of husbands by next month",
+    "we have figures up to 10,000 visitors, can i trust the formula for a million",
+    "mark twain joking that the mississippi will one day be under two miles long",
+    "i drag the corner in excel past my last row and it makes up numbers",
+    "predict outside the measured range",
+    "baby doubled her weight in five months, so at ten she weighs as much as a whale"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Preprocessing data, scikit-learn",
+      "url": "https://scikit-learn.org/stable/modules/preprocessing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Secret Sharer: Evaluating and Testing Unintended Memorization in Neural Networks",
+      "url": "https://arxiv.org/pdf/1802.08232",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Extrapolation",
+      "url": "https://en.wikipedia.org/wiki/Extrapolation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

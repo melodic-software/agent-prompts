@@ -1,0 +1,34 @@
+{
+  "term": "Split view",
+  "aka": ["Split pane", "splitter layout", "Split-screen layout"],
+  "meaning": "Two working areas stand side by side in one window, both visible at once, often with a divider between them that I can drag.",
+  "definition": "Layout dividing a window into side-by-side or stacked panes, often with a draggable divider.",
+  "phrases": [
+    "two documents next to each other in one window",
+    "drag the line in the middle to make one half bigger",
+    "code on the left and the live result on the right",
+    "i keep switching windows to compare two texts, i want to see both",
+    "ipad with safari on one half and my notes on the other",
+    "the window is cut in two and i can work in both parts",
+    "two halves one window draggable line",
+    "like a desk with two open books, but in a single program",
+    "split view",
+    "split pane",
+    "split screen"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "How to Use Split Panes",
+      "url": "https://docs.oracle.com/javase/tutorial/uiswing/components/splitpane.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Agent teams (Claude Code documentation)",
+      "url": "https://code.claude.com/docs/en/agent-teams",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "CSS color mixing",
+  "aka": ["color-mix()"],
+  "meaning": "Letting the web page itself blend two colors in chosen amounts, for example a brand blue with some white for a lighter button.",
+  "definition": "CSS function mixing two colors in a stated interpolation color space and proportions.",
+  "phrases": [
+    "blend two colors directly in my stylesheet",
+    "get a lighter hover shade without typing a new color code",
+    "web framework that makes any color partly transparent in the stylesheet",
+    "i keep hand-picking lighter versions of my brand hex, can the browser work them out",
+    "sass had a mix function, can plain stylesheets do that now",
+    "i write two colors and a percent in my stylesheet and get one in between",
+    "blend two colors percent css",
+    "two parts blue, one part white, shaken by the web page like a cocktail"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Color Module Level 5",
+      "url": "https://www.w3.org/TR/css-color-5/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "color-mix()",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/color_value/color-mix",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

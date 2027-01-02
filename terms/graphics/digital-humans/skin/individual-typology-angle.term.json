@@ -1,0 +1,31 @@
+{
+  "term": "Individual typology angle",
+  "aka": ["ITA"],
+  "meaning": "A single number, calculated from measured lightness and yellowness, that says how light or dark someone's complexion is, without asking how they tan.",
+  "definition": "Colorimetric skin tone measure in degrees, computed from CIELAB L* and b*; higher means lighter.",
+  "phrases": [
+    "calculate how light or dark skin is from a color measurement",
+    "objective number for complexion instead of picking a shade by eye",
+    "check if my face photos cover light and dark people equally",
+    "sort our volunteers by measured complexion and not by their own opinion",
+    "my nix color sensor gives three values for my arm, i want one in degrees",
+    "they pressed a little device on my arm and it said 45 degrees, light",
+    "degrees value, measured skin color",
+    "paint shops meter a wall and get a figure, can you meter an arm"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Colorimetric skin tone scale for improved accuracy and reduced perceptual bias of human skin tone annotations",
+      "url": "https://arxiv.org/pdf/2410.21005v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "De-biasing Facial Albedo Estimation via Visual-Textual Cues",
+      "url": "https://jair.org/index.php/jair/article/download/17875/27327/57245",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

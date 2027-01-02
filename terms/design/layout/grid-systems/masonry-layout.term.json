@@ -1,0 +1,31 @@
+{
+  "term": "Masonry layout",
+  "aka": ["waterfall layout", "grid lanes"],
+  "meaning": "Pictures of different heights sit in columns of equal width, each tucked right below the one above, so there are no gaps and no straight rows.",
+  "definition": "Layout with uniform tracks in one axis, packing each item into the shortest column.",
+  "phrases": [
+    "picture wall with uneven heights but no gaps",
+    "fit photos of different heights together like bricks",
+    "idea board website where pictures are packed in staggered columns",
+    "my photo gallery has ugly holes because some pictures are tall and others flat",
+    "pinterest home page where the pins hang under each other without holes",
+    "pictures of all lengths hang in strips and the rows never line up",
+    "uneven photo columns without holes",
+    "tetris wall of photos where each one drops into the next free spot"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Grid Layout Module Level 3, W3C",
+      "url": "https://www.w3.org/TR/css-grid-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Masonry layout, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout/Masonry_layout",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "term": "Python (programming language)",
+  "aka": ["Python"],
+  "meaning": "A popular, easy-to-read coding language that uses spaces at the start of lines to group code, common in science and AI.",
+  "definition": "High-level, dynamically typed, general-purpose programming language that marks code blocks by indentation.",
+  "phrases": [
+    "beginner coding language where spaces at line start matter",
+    "language most people use for AI and data",
+    "coding language named after a British comedy group",
+    "i want an easy first language to automate boring chores",
+    "what jupyter notebooks and most machine learning tutorials use",
+    "no curly brackets, just indented lines and print()",
+    "easy readable indented scripting language",
+    "the snake one my kid is learning at school"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Type system concepts, Python typing specification",
+      "url": "https://typing.python.org/en/latest/spec/concepts.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Python scripting",
+      "url": "https://www.sidefx.com/docs/houdini/hom/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Python Engine for Teaching Artificial Intelligence in Games",
+      "url": "https://arxiv.org/pdf/1511.07714",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reading 1: Static Checking",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/01-static-checking/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Introduction to Software Testing - The Fuzzing Book",
+      "url": "https://www.fuzzingbook.org/html/Intro_Testing.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Introduction to Debugging, The Debugging Book",
+      "url": "https://www.debuggingbook.org/html/Intro_Debugging.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Software supply chain",
+  "aka": ["supply chain"],
+  "meaning": "Everything and everyone that a program passes through or is made from before it reaches its users.",
+  "definition": "All code, dependencies, tools, people and processes involved in producing and delivering software.",
+  "phrases": [
+    "A hacked library affected thousands of companies, what area is that?",
+    "everything our app is built from, including other people's code",
+    "securing the path from source code to customer",
+    "where could someone tamper before users get the software",
+    "risk from third party code and build tools",
+    "government order about knowing what is inside software",
+    "news about a poisoned update from a vendor",
+    "like factory suppliers but for programs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "SoK: A Defense-Oriented Evaluation of Software Supply Chain Security",
+      "url": "https://arxiv.org/html/2405.14993v2",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Software bill of materials",
+      "url": "https://en.wikipedia.org/wiki/Software_bill_of_materials",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is CI/CD? Complete 2026 Guide | Octopus",
+      "url": "https://octopus.com/devops/ci-cd/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

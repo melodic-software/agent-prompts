@@ -1,0 +1,37 @@
+{
+  "term": "System font",
+  "aka": ["native font"],
+  "meaning": "Lettering that already comes with the phone or computer, so a website or app can use it at once without downloading anything.",
+  "definition": "Font installed with the operating system, especially its user interface default.",
+  "phrases": [
+    "use the lettering that is already on the phone",
+    "website text should appear at once without downloading lettering",
+    "app looks like it belongs to the device it runs on",
+    "font files make my page slow, can i just use what every phone has built in",
+    "github text looks like mac on a mac and like windows on windows",
+    "same website, but the letters on my laptop and on my friend's iphone aren't the same",
+    "preinstalled device lettering no download",
+    "cook with what's already in the fridge, but for letters on a website"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "font best practices",
+      "url": "https://web.dev/articles/font-best-practices?hl=nl",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS Fonts Module Level 4 (W3C)",
+      "url": "https://www.w3.org/TR/css-fonts-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "System Font Stack",
+      "url": "https://css-tricks.com/snippets/css/system-font-stack/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

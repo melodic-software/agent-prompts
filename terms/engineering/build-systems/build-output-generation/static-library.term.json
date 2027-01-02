@@ -1,0 +1,44 @@
+{
+  "term": "Static library",
+  "aka": ["static archive", "archive library"],
+  "meaning": "A bundle of ready-compiled code whose needed parts are copied into your program while it is built, so the finished program runs without that bundle.",
+  "definition": "Archive of object files from which the linker copies needed code into a program.",
+  "phrases": [
+    "put all needed code into one program file with nothing to install",
+    "what is a .a file and why is it not needed at runtime",
+    "program got bigger because the library was copied into it",
+    "customers do not have my math library, i want it baked into the exe",
+    "arduino always makes a core.a file, what is that",
+    "packed my .o files together with ar, what do i have now",
+    "library code copied into executable",
+    "photocopy the pages i need into my own notebook and leave the big book at home, for programs"
+  ],
+  "examples": [
+    {
+      "work": "CMake",
+      "kind": "software",
+      "year": null,
+      "how": "Builds one when a library is declared as STATIC."
+    },
+    {
+      "work": "musl",
+      "kind": "software",
+      "year": null,
+      "how": "A C library often copied whole into self-contained Linux programs."
+    }
+  ],
+  "sources": [
+    {
+      "title": "GCC: Options for Linking",
+      "url": "https://gcc.gnu.org/onlinedocs/gcc/Link-Options.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Static library",
+      "url": "https://en.wikipedia.org/wiki/Static_library",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Cache invalidation",
+  "aka": ["invalidation"],
+  "meaning": "The original has been altered, so the saved copies made earlier must be removed or marked as no longer valid, or people keep seeing the old version.",
+  "definition": "Removing or marking stale the cached entries whose source data has changed.",
+  "phrases": [
+    "price was updated but the shop still shows the old one",
+    "get rid of saved copies as soon as the original is edited",
+    "changed my profile picture, yet the old one still appears everywhere",
+    "editor fixes a text and readers still call about the mistake",
+    "one of the two hard things in computer science, next to naming things",
+    "deleted my post and it was still there for others until the next day",
+    "stored copy outdated after edit",
+    "once the cook changes a price, all the printed menus must be collected"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Redis: Cache invalidation",
+      "url": "https://redis.io/glossary/cache-invalidation/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Virtual Shadow Maps in Unreal Engine",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/virtual-shadow-maps-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cache invalidation",
+      "url": "https://en.wikipedia.org/wiki/Cache_invalidation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

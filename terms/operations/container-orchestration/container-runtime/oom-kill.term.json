@@ -1,0 +1,31 @@
+{
+  "term": "OOM kill",
+  "aka": ["out-of-memory kill"],
+  "meaning": "One program suddenly disappears without an error message of its own, because it or the machine used too much memory and the system ended it by force.",
+  "definition": "Forced termination of a process because the system or its cgroup ran out of memory.",
+  "phrases": [
+    "My container keeps restarting with exit code 137",
+    "Find out why my process vanished without a crash message",
+    "Kubernetes stopped my app although the code has no error",
+    "my machine learning training prints killed after an hour and stops, no other text",
+    "google colab says my session crashed after using all available ram",
+    "terminal only says killed and i did not press anything",
+    "program ended by force, ram full",
+    "did the computer kick my program out because it ate too much memory"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Assign Memory Resources to Containers and Pods - Kubernetes",
+      "url": "https://kubernetes.io/docs/tasks/configure-pod-container/assign-memory-resource/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Control group v2",
+      "url": "https://www.kernel.org/doc/html/latest/admin-guide/cgroup-v2.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

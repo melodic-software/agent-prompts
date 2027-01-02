@@ -1,0 +1,43 @@
+{
+  "term": "Browser cache",
+  "aka": [],
+  "meaning": "Copies of web page files saved on your own computer so they load faster next time.",
+  "definition": "Private HTTP cache that a browser keeps on the user's device to reuse fetched responses.",
+  "phrases": [
+    "I changed my site but still see the old version",
+    "why does a second visit load much faster",
+    "do a hard refresh to get new styles",
+    "saved website files taking up space on my phone",
+    "clear stored pages to fix a broken site",
+    "images are remembered locally between visits",
+    "users keep getting outdated scripts after release",
+    "control how long visitors keep files"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Cache Definition - Examples of different types of caches",
+      "url": "https://techterms.com/definition/cache",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "HTTP cookie",
+      "url": "https://en.wikipedia.org/wiki/HTTP_cookie",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cache-Control header (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cache-Control",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Session Management Cheat Sheet, OWASP",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

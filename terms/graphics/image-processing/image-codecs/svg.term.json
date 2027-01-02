@@ -1,0 +1,38 @@
+{
+  "term": "SVG",
+  "aka": ["Scalable Vector Graphics"],
+  "meaning": "A web picture file that holds drawing instructions as readable text, such as circles and curves, so logos and icons stay sharp at any size.",
+  "definition": "W3C XML-based format for two-dimensional vector graphics.",
+  "phrases": [
+    "logo file for my website that stays sharp at any size",
+    "picture file I can open in a text editor and recolor",
+    "icon format that works with web page styles and animation",
+    "one file of our emblem for a pen and for a truck",
+    "the flags and maps on wikipedia that i can zoom into forever",
+    "opened the icon in notepad and found words like circle and path",
+    "drawing as code for icons",
+    "which file does my cricut want so the knife follows the lines"
+  ],
+  "examples": [
+    {
+      "work": "Inkscape",
+      "kind": "software",
+      "year": null,
+      "how": "The free drawing program uses it as its own file format."
+    }
+  ],
+  "sources": [
+    {
+      "title": "SVG",
+      "url": "https://en.wikipedia.org/wiki/SVG",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SVG: Scalable Vector Graphics (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/SVG",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

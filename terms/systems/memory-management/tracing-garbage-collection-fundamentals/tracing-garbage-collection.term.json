@@ -1,0 +1,38 @@
+{
+  "term": "Tracing garbage collection",
+  "aka": ["tracing GC", "tracing collection"],
+  "meaning": "Automatic memory cleanup that follows links from what the program currently uses, keeps everything it can reach and throws away the rest.",
+  "definition": "Garbage collection that finds live objects by following references from roots and reclaims the rest.",
+  "phrases": [
+    "cleanup that also removes things that only point at each other",
+    "how does a language find out by itself what is no longer needed",
+    "Java deletes unused objects without me doing anything, how",
+    "i do not want to count users, i want to follow links and drop the unreachable",
+    "javascript in the browser throws away everything the page can no longer get to",
+    "i cut the only way to my list and java deleted everything behind it too",
+    "follow links, discard unreachable objects",
+    "detective follows the strings on his wall, photos without any string go in the bin"
+  ],
+  "examples": [
+    {
+      "work": "Java",
+      "kind": "software",
+      "year": null,
+      "how": "Objects are reclaimed automatically once the program cannot reach them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Memory Management Reference: Glossary T",
+      "url": "https://www.memorymanagement.org/glossary/t.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tracing garbage collection",
+      "url": "https://en.wikipedia.org/wiki/Tracing_garbage_collection",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

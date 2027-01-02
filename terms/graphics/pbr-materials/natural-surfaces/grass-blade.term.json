@@ -1,0 +1,37 @@
+{
+  "term": "Grass blade",
+  "aka": ["blade of grass"],
+  "meaning": "One single thin green stalk of a meadow, in a game often just a narrow curved strip that is repeated thousands of times.",
+  "definition": "Single grass leaf asset, usually a narrow curved triangle strip, instanced in large numbers.",
+  "phrases": [
+    "meadow where each stalk bends separately in the wind",
+    "make a lawn from real thin shapes instead of crossed pictures",
+    "samurai game with fields of swaying green and white stalks",
+    "how many triangles should one stalk of my lawn have",
+    "link wades through thin green stalks in breath of the wild, how is one made",
+    "up close i can count the single green strips on the ground",
+    "single stalk mesh curved strip meadow",
+    "my rabbit would like to eat just one of the green things in that game"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Procedural grass rendering – Mesh shaders on AMD RDNA™ graphics cards - AMD GPUOpen",
+      "url": "https://gpuopen.com/learn/mesh_shaders/mesh_shaders-procedural_grass_rendering/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Interaktives Gras Rendering in Echtzeit unter Verwendung moderner OpenGL Methoden",
+      "url": "https://www.cg.tuwien.ac.at/research/publications/2016/JAHRMANN-2016-IGR/JAHRMANN-2016-IGR-thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems: Rendering Countless Blades of Waving Grass",
+      "url": "https://developer.nvidia.com/gpugems/gpugems/part-i-natural-effects/chapter-7-rendering-countless-blades-waving-grass",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

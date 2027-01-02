@@ -1,0 +1,38 @@
+{
+  "term": "Baseline JIT",
+  "aka": ["Baseline compiler"],
+  "meaning": "While a program runs, a quick first translator turns its code into simple, unpolished machine instructions, so it speeds up early, before a slower translator perfects the busiest parts.",
+  "definition": "Fast first-tier JIT compiler translating bytecode to machine code with little or no optimization.",
+  "phrases": [
+    "quick first translation to machine code before the heavy optimizer starts",
+    "script runs too slowly until the big optimizer has finished its work",
+    "which browser engine stage makes simple machine code almost immediately",
+    "my page scripts crawl in the first second, i'd take sloppy machine code right away",
+    "v8 has sparkplug for this, between ignition and the heavy stages",
+    "the profiler first says interpreted, then simple compiled, then the fancy one",
+    "cheap first compile step, scripts",
+    "hand in a rough draft now, the clean copy can wait, for running scripts"
+  ],
+  "examples": [
+    {
+      "work": "V8",
+      "kind": "software",
+      "year": null,
+      "how": "Its Sparkplug compiler quickly turns bytecode into unoptimized machine code."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Maglev - V8's Fastest Optimizing JIT (V8 blog)",
+      "url": "https://v8.dev/blog/maglev",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Baseline Interpreter: a faster JS interpreter in Firefox 70",
+      "url": "https://hacks.mozilla.org/2019/08/the-baseline-interpreter-a-faster-js-interpreter-in-firefox-70/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

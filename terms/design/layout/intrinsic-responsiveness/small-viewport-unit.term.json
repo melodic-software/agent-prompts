@@ -1,0 +1,31 @@
+{
+  "term": "Small viewport unit",
+  "aka": ["small viewport-percentage unit"],
+  "meaning": "A full-screen section on a phone should fit even while the browser's address bar is showing, so its bottom button is never cut off.",
+  "definition": "CSS viewport-percentage unit measured with retractable browser toolbars shown.",
+  "phrases": [
+    "button at the bottom is hidden behind the phone browser's address bar",
+    "make a section exactly as tall as the screen with browser bars showing",
+    "welcome screen on my phone is slightly too tall until I scroll",
+    "start button of my mobile page is cut off until people scroll",
+    "iphone safari makes my 100vh start page too tall at the bottom",
+    "the first screen should fit completely while the web address is still visible",
+    "shortest phone screen height css",
+    "how tall is the hole i look through while the phone browser shows its bars"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The large, small, and dynamic viewport units",
+      "url": "https://web.dev/blog/viewport-units",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS Values and Units Module Level 4 (W3C)",
+      "url": "https://www.w3.org/TR/css-values-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

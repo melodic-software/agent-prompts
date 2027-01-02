@@ -1,0 +1,31 @@
+{
+  "term": "Source span",
+  "aka": ["source range"],
+  "meaning": "Each piece of code remembers exactly where in the file it began and ended, so a message can later underline just those characters.",
+  "definition": "Start and end source locations of a token, AST node or diagnostic.",
+  "phrases": [
+    "my language's errors only give a line number, I want exact characters",
+    "remember start and end position of each piece of code",
+    "editor puts the squiggle under precisely the wrong word, how does it know",
+    "my parser forgot where each word came from and now i can't point at mistakes",
+    "gcc prints little ^~~~ marks under just the bad part, where does it get that from",
+    "every word my program reads has two numbers stuck to it, like 14 and 19",
+    "token start offset end offset",
+    "librarian here, like citing page and line where a quote starts and stops, for code"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Clang CFE Internals Manual",
+      "url": "https://clang.llvm.org/docs/InternalsManual.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "terraform validate command reference",
+      "url": "https://developer.hashicorp.com/terraform/cli/commands/validate",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

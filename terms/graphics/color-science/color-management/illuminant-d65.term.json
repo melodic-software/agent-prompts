@@ -1,0 +1,37 @@
+{
+  "term": "Illuminant D65",
+  "aka": ["D65", "CIE standard illuminant D65"],
+  "meaning": "The agreed recipe of average daylight, wavelength by wavelength, used to calculate and judge how colored things look by day.",
+  "definition": "CIE standard illuminant defining the spectral power distribution of average daylight, about 6504 K correlated color temperature.",
+  "phrases": [
+    "my monitor white looks too yellow or too blue",
+    "what white should I set my TV to for movies",
+    "white setting for web and video work in the monitor menu",
+    "bought a light strip to put behind my tv, which white should it be",
+    "which real-life white is meant by ffffff in photoshop",
+    "the screen has a 6500 choice, looks cold at first and then normal",
+    "standard screen white 6500 kelvin",
+    "painter looking for the shade of an overcast midday sky, as monitors use it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Color Management - Blender 4.5 LTS Manual",
+      "url": "https://docs.blender.org/manual/en/4.5/render/color_management.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Physically Based Rendering in Filament",
+      "url": "https://google.github.io/filament/Filament.md.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Illuminant D65",
+      "url": "https://en.wikipedia.org/wiki/Illuminant_D65",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

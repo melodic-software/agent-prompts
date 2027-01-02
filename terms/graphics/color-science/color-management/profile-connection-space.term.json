@@ -1,0 +1,31 @@
+{
+  "term": "Profile connection space",
+  "aka": ["PCS"],
+  "meaning": "A neutral middle language for color: each camera, screen or printer only needs a translation to and from it, instead of one for every other device.",
+  "definition": "Device-independent space, CIE XYZ or CIELAB, through which ICC profiles convert color between devices.",
+  "phrases": [
+    "how does my computer translate colors from any camera to any printer",
+    "avoid making a separate color translation for every pair of devices",
+    "what sits in the middle when a photo is converted for printing",
+    "twenty cameras and thirty printers, do i really need six hundred conversion tables",
+    "i opened my printer's icc file in a viewer and it says lab next to cmyk, why",
+    "scan goes in, some in-between stage, then ink comes out, what is that stage",
+    "neutral hub between device colors",
+    "like flights that all change planes in frankfurt, but for color conversion"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Color Module Level 4",
+      "url": "https://www.w3.org/TR/css-color-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Profile connection space",
+      "url": "https://en.wikipedia.org/wiki/Profile_connection_space",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

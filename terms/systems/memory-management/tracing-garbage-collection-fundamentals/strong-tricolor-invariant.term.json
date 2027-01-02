@@ -1,0 +1,31 @@
+{
+  "term": "Strong tricolor invariant",
+  "aka": [],
+  "meaning": "A strict rule for cleanup during running work: an item that is completely checked may never point directly to one that has not been seen yet.",
+  "definition": "Marking invariant: no black object refers directly to a white object.",
+  "phrases": [
+    "rule so that finished items never link straight to unseen ones",
+    "running program hides an object from cleanup, which strict rule prevents it",
+    "what must hold when a checked object gets a new link during cleanup",
+    "prove that my running cleanup never loses a live object, which strict condition do i need",
+    "go's older cleanup made sure a black object never got a link to a white one",
+    "i paint finished nodes black, and they must not have arrows to white ones",
+    "no black to white pointers ever",
+    "board game rule: a finished square may never touch a square nobody has visited"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Concurrent marking in V8",
+      "url": "https://v8.dev/blog/concurrent-marking",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memory Management Reference: Glossary S",
+      "url": "https://www.memorymanagement.org/glossary/s.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}
