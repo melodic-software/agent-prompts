@@ -3,6 +3,7 @@ __pycache__/
 web/dist/
 web/public/catalog.json
 web/public/terms.json
+web/public/terms/
 web/src/generated/manifest.json
 *.tsbuildinfo
 .claude/worktrees/
