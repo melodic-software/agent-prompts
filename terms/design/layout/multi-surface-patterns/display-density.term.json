@@ -1,0 +1,37 @@
+{
+  "term": "Display density",
+  "aka": ["density mode", "UI density", "density", "density setting"],
+  "meaning": "A choice in an app that makes all rows, buttons and gaps tighter or roomier, so you decide how much fits on the screen.",
+  "definition": "Tightness of interface spacing and sizing, often a user setting for padding, row height and control size.",
+  "phrases": [
+    "where can I change how tightly the rows are packed",
+    "I want users to choose between tight and roomy spacing",
+    "inbox setting that changes the space between messages",
+    "some colleagues want big airy lists, others want everything on one page, let them choose",
+    "gmail quick settings with three little pictures of tight and loose lists",
+    "i found a menu with three choices and the gaps between lines grow or shrink",
+    "user setting row height and spacing",
+    "like line spacing in a letter, but for the whole program"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Content density - Cloudscape Design System",
+      "url": "https://cloudscape.design/foundation/visual-foundation/content-density/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Understanding Success Criterion 2.5.8: Target Size (Minimum)",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "egui_sauge 1.2.0 - Docs.rs",
+      "url": "https://docs.rs/crate/egui_sauge/1.2.0/source/src/theme/density.rs",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

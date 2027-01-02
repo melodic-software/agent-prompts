@@ -1,0 +1,31 @@
+{
+  "term": "Reference documentation",
+  "aka": ["Reference", "Technical reference", "Reference guide"],
+  "meaning": "Dry, complete pages where you look up exact facts about every command, setting or function, like a dictionary, without lessons or advice.",
+  "definition": "Documentation type that describes a product accurately and completely, structured for looking up facts.",
+  "phrases": [
+    "where are all options of this command listed with their exact meaning",
+    "I know the basics and only need the allowed values",
+    "pages on MDN that describe each CSS property in the same layout",
+    "forgot the exact spelling of that flag and don't want to read a whole lesson",
+    "typing man ls in the terminal and getting every switch explained",
+    "long boring page with a table, name, type, default",
+    "complete lookup of all settings",
+    "i'm a pharmacist, i open the drug handbook only for the dose, where's yours"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Open Policy Agent documentation",
+      "url": "https://www.openpolicyagent.org/docs/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reference - Diátaxis",
+      "url": "https://diataxis.fr/reference/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Partial redundancy elimination",
+  "aka": ["PRE"],
+  "meaning": "A calculation is repeated only if the program came along certain branches; a copy is added to the other branches, so it never has to be redone after they meet.",
+  "definition": "Optimization removing expressions redundant on some paths by inserting them on the remaining paths.",
+  "phrases": [
+    "value is computed twice, but only when one if-branch was taken",
+    "avoid repeating a calculation that only some branches have already done",
+    "compiler output added a calculation to the else branch I never wrote",
+    "one branch already worked out a*b, and after the if it's done once more",
+    "the 1979 morel and renvoise idea about work that is double on some routes",
+    "coming through the left side it's calculated double, through the right side once",
+    "sum done double on some paths",
+    "whoever passes the bakery brings bread, so the others must too, then nobody goes out later"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Options That Control Optimization (GCC)",
+      "url": "https://gcc.gnu.org/onlinedocs/gcc/Optimize-Options.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Partial-redundancy elimination",
+      "url": "https://en.wikipedia.org/wiki/Partial-redundancy_elimination",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

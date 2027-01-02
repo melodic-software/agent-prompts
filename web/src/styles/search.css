@@ -283,6 +283,10 @@
   color: var(--deep);
 }
 
+.search-summary ~ :is(p, h4) {
+  margin-top: var(--space-2);
+}
+
 @media (width < 860px) {
   .window.search-window {
     height: calc(100dvh - 24px);
