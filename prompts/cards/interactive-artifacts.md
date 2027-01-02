@@ -1,0 +1,1 @@
+Make every page for me a crafted, interactive experience: its own art direction, purposeful motion, direct manipulation, progressive disclosure. Compare options side by side and let me choose on the page. Keep a page plain only when I ask for it.
