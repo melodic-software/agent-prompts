@@ -5,15 +5,10 @@ shopt -s inherit_errexit
 readonly EXIT_OK=0 EXIT_FAIL=1 EXIT_USAGE=2
 SCRIPT_DIR="$(dirname -- "$(readlink -f -- "${BASH_SOURCE[0]}")")"
 readonly SCRIPT_DIR
-# shellcheck source=lib/check-common.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
 source "$SCRIPT_DIR/lib/check-common.sh"
-# shellcheck source=lib/check-starters.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
 source "$SCRIPT_DIR/lib/check-starters.sh"
-# shellcheck source=lib/check-kernel.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
 source "$SCRIPT_DIR/lib/check-kernel.sh"
-# shellcheck source=lib/check-copies.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
 source "$SCRIPT_DIR/lib/check-copies.sh"
-# shellcheck source=lib/check-isolation.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
 source "$SCRIPT_DIR/lib/check-isolation.sh"
 
 readonly ROOT_MAX_LINES=150 ROOT_TARGET_LINES=120 SPOKE_MAX_LINES=500 TOC_REQUIRED_LINES=100 TOC_REQUIRED_BYTES=4500 TOC_MIN_H2=3 ADAPTER_TARGET_LINES=100 TOC_SCAN_LINES=40 TOC_MIN_LINKS=3
@@ -213,12 +208,16 @@ reject_backtick_spoke_chains() {
 }
 
 collect_md_files() {
-  local base_dir="$1" f rel
-  find "$base_dir" -type f -name '*.md' | LC_ALL=C sort | while IFS= read -r f; do
+  local -n _cmf_files="$1"
+  local base_dir="$2" f rel
+  local -a found=()
+  list_paths found find "$base_dir" -type f -name '*.md'
+  _cmf_files=()
+  for f in "${found[@]}"; do
     rel="${f#"$base_dir"/}"
     case "$rel" in
       node_modules/* | */node_modules/* | .git/* | */.git/* | vendor/* | */vendor/* | CHANGELOG.md | */CHANGELOG.md) continue ;;
-      *) printf '%s\n' "$f" ;;
+      *) _cmf_files+=("$f") ;;
     esac
   done
 }
@@ -394,11 +393,11 @@ resolve_raw_base_url() {
 }
 
 collect_inventory() {
-  mapfile -t PROMPTS_MD < <(collect_md_files "$PROMPTS_DIR")
-  if [[ -n "$ADAPTERS_DIR" ]]; then mapfile -t ADAPTER_MD < <(collect_md_files "$ADAPTERS_DIR"); fi
-  if [[ -n "$STARTERS_DIR" ]]; then mapfile -t STARTER_MD < <(collect_md_files "$STARTERS_DIR"); fi
-  if [[ -n "$TASKS_DIR" ]]; then mapfile -t TASK_MD < <(collect_md_files "$TASKS_DIR"); fi
-  if [[ -n "$GUIDES_DIR" ]]; then mapfile -t GUIDE_MD < <(collect_md_files "$GUIDES_DIR"); fi
+  collect_md_files PROMPTS_MD "$PROMPTS_DIR"
+  if [[ -n "$ADAPTERS_DIR" ]]; then collect_md_files ADAPTER_MD "$ADAPTERS_DIR"; fi
+  if [[ -n "$STARTERS_DIR" ]]; then collect_md_files STARTER_MD "$STARTERS_DIR"; fi
+  if [[ -n "$TASKS_DIR" ]]; then collect_md_files TASK_MD "$TASKS_DIR"; fi
+  if [[ -n "$GUIDES_DIR" ]]; then collect_md_files GUIDE_MD "$GUIDES_DIR"; fi
   ALL_MD=("${PROMPTS_MD[@]}" "${ADAPTER_MD[@]}" "${STARTER_MD[@]}" "${TASK_MD[@]}")
 }
 
@@ -411,10 +410,11 @@ validate_no_nested_siblings() {
 
 validate_no_symlinks() {
   local link
-  while IFS= read -r link; do
-    [[ -n "$link" ]] || continue
+  local -a links=()
+  list_paths links find "$PROMPTS_DIR" ${ADAPTERS_DIR:+"$ADAPTERS_DIR"} ${STARTERS_DIR:+"$STARTERS_DIR"} ${TASKS_DIR:+"$TASKS_DIR"} ${GUIDES_DIR:+"$GUIDES_DIR"} -type l
+  for link in "${links[@]}"; do
     fail "symlink skips every content check: $link (Fix: commit the file itself)"
-  done < <(find "$PROMPTS_DIR" ${ADAPTERS_DIR:+"$ADAPTERS_DIR"} ${STARTERS_DIR:+"$STARTERS_DIR"} ${TASKS_DIR:+"$TASKS_DIR"} ${GUIDES_DIR:+"$GUIDES_DIR"} -type l | LC_ALL=C sort)
+  done
 }
 
 parent_prefix_to_repo_root_var() {
@@ -746,7 +746,7 @@ verify_slice_member_linked() {
 validate_task_file_layout() {
   local f rel slice_slug rest hslug
   local -a all_task_files=()
-  mapfile -t all_task_files < <(find "$TASKS_DIR" -type f | LC_ALL=C sort)
+  list_paths all_task_files find "$TASKS_DIR" -type f
   for f in "${all_task_files[@]}"; do
     rel="${f#"$TASKS_DIR"/}"
     [[ "$rel" == "$CATALOG_FILENAME" ]] && continue
@@ -827,7 +827,7 @@ validate_tasks() {
   if [[ -f "$tasks_readme" ]]; then validate_task_catalog_metadata "$tasks_readme"; fi
   validate_task_file_layout
   local -a task_slice_dirs=()
-  mapfile -t task_slice_dirs < <(find "$TASKS_DIR" -mindepth 1 -maxdepth 1 -type d | LC_ALL=C sort)
+  list_paths task_slice_dirs find "$TASKS_DIR" -mindepth 1 -maxdepth 1 -type d
   for slice_dir in "${task_slice_dirs[@]}"; do
     if [[ ! "${slice_dir#"$TASKS_DIR"/}" =~ $TASK_SLUG_RE ]]; then
       fail "invalid task slice directory (expected lowercase hyphenated <slug>): $slice_dir"

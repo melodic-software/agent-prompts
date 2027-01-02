@@ -17,6 +17,19 @@ fail_chain() {
   fail "$@"
 }
 
+list_paths() {
+  local -n _lp_paths="$1"
+  shift
+  local _lp_output _lp_status=0
+  _lp_output="$("$@" | LC_ALL=C sort)" || _lp_status=$?
+  if ((_lp_status != 0)); then
+    echo "FAIL: cannot list paths (exit status ${_lp_status}): $* | sort" >&2
+    exit 1
+  fi
+  _lp_paths=()
+  if [[ -n "$_lp_output" ]]; then mapfile -t _lp_paths <<<"$_lp_output"; fi
+}
+
 normalize_path_var() {
   local raw="$1"
   if [[ "$raw" != *..* && "$raw" != *//* && "$raw" != */./* && "$raw" != ./* && "$raw" != */. && "$raw" != "." ]]; then

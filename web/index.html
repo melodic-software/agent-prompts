@@ -34,7 +34,9 @@
             window.matchMedia("(prefers-color-scheme: dark)").matches);
         document.documentElement.dataset.theme = dark ? "dark" : "light";
         document.documentElement.dataset.themeMode = mode;
-      } catch (_) {}
+      } catch (error) {
+        console.warn("The saved theme could not be applied.", error);
+      }
     })();
     </script>
   </head>

@@ -7,7 +7,7 @@ export { extractReadPathsFromShellCommand } from "../transcript-paths.mjs";
 export const DEFAULT_TIMEOUT_MS = 300_000;
 export const MAX_TIMEOUT_MS = 2_147_483_647;
 
-const MAX_CAPTURE_BYTES = 16 * 1024 * 1024;
+export const MAX_CAPTURE_BYTES = 16 * 1024 * 1024;
 const KILL_GRACE_MS = 5_000;
 const ERROR_DETAIL_CHARS = 2_000;
 const CLOSED_STDIN_STDIO = Object.freeze(["ignore", "pipe", "pipe"]);
