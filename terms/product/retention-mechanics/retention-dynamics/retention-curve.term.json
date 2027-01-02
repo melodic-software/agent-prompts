@@ -1,0 +1,43 @@
+{
+  "term": "Retention curve",
+  "aka": ["user retention curve"],
+  "meaning": "A line chart that starts with everyone who joined at the same time and falls day by day, showing what share still uses the product.",
+  "definition": "Line chart of the share of a cohort still active after each period.",
+  "phrases": [
+    "line chart that starts at 100 percent and drops every day",
+    "see how quickly new sign-ups stop using our app",
+    "graph of how many people are still active after each week",
+    "i need to see on which day after joining most folks drop out",
+    "google analytics report with the line sloping down from day 0 to day 42",
+    "graph like a playground slide, everybody at the top left, fewer with each day",
+    "day by day drop-off graph",
+    "how many kids still come to choir after week one, two, three, drawn as a line"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Retention report",
+      "url": "https://docs.mixpanel.com/docs/reports/retention",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "interpreting retention curves",
+      "url": "https://documentation.onesignal.com/docs/en/interpreting-retention-curves",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Use retention curves to forecast long-term engagement",
+      "url": "https://amplitude.com/explore/analytics/retention-curve",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "WHAT IS RETENTION?",
+      "url": "https://articles.sequoiacap.com/retention",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

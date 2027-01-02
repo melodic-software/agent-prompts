@@ -13,20 +13,7 @@
     "keyword scoring several fields, one saturation",
     "the bm thing with the extra letter at the end, for title and text"
   ],
-  "examples": [
-    {
-      "work": "Simple BM25 Extension to Multiple Weighted Fields",
-      "kind": "paper",
-      "year": 2004,
-      "how": "Proposes combining weighted field counts before applying the scoring curve."
-    },
-    {
-      "work": "Apache Lucene",
-      "kind": "software",
-      "year": null,
-      "how": "Offers a query type that scores several fields together this way."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Search Engines: Information Retrieval in Practice",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Okapi BM25, Wikipedia",
+      "title": "Okapi BM25",
       "url": "https://en.wikipedia.org/wiki/Okapi_BM25",
       "kind": "reference",
       "checked": "2027-01-01"

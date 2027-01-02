@@ -13,20 +13,7 @@
     "word to document list, fast lookup",
     "that upside down list search engines use, word first and then the pages"
   ],
-  "examples": [
-    {
-      "work": "Introduction to Information Retrieval",
-      "kind": "book",
-      "year": 2008,
-      "how": "Explains the structure in its first chapter."
-    },
-    {
-      "work": "Apache Lucene",
-      "kind": "software",
-      "year": null,
-      "how": "Stores searchable text this way."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "doc_values, Elasticsearch documentation",

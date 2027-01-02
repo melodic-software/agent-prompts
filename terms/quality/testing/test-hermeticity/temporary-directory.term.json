@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Linux",
-      "kind": "software",
-      "year": null,
-      "how": "Uses the folder /tmp for short-lived files."
-    },
-    {
-      "work": "pytest",
-      "kind": "software",
-      "year": null,
-      "how": "Can hand each test its own fresh folder."
-    },
-    {
       "work": "Windows",
       "kind": "software",
       "year": null,
@@ -41,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Temporary directory (Wikipedia)",
+      "title": "Temporary directory",
       "url": "https://en.wikipedia.org/wiki/Temporary_directory",
       "kind": "reference",
       "checked": "2027-01-01"

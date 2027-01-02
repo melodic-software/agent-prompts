@@ -19,12 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Organizations use it to store and share such traces."
-    },
-    {
-      "work": "VirusTotal",
-      "kind": "website",
-      "year": null,
-      "how": "People look up suspicious files, domains and addresses there."
     }
   ],
   "sources": [
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Indicator of compromise (Wikipedia)",
+      "title": "Indicator of compromise",
       "url": "https://en.wikipedia.org/wiki/Indicator_of_compromise",
       "kind": "reference",
       "checked": "2027-01-01"

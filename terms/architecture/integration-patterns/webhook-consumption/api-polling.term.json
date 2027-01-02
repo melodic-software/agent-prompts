@@ -1,0 +1,49 @@
+{
+  "term": "API polling",
+  "aka": ["polling"],
+  "meaning": "My program keeps asking another service every few seconds or minutes whether there is anything new, and most of the time the answer is no.",
+  "definition": "Repeated requests to another system's API to detect changes in data or status.",
+  "phrases": [
+    "script asks the server every minute and mostly gets nothing new",
+    "how to find changes when the other service cannot notify me",
+    "checking again and again whether my video export is finished",
+    "our program burns through the daily call limit just by asking if something is new",
+    "like donkey in shrek asking are we there yet every few seconds",
+    "the network tab shows the same request again every five seconds",
+    "repeat request every minute, check changes",
+    "kid runs to the mailbox every ten minutes to see if the letter came"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Asynchronous Request-Reply pattern - Azure Architecture Center",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/async-request-reply",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Table of contents",
+      "url": "https://merge.dev/blog/api-polling-examples",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "docs.ripple.com",
+      "url": "https://docs.ripple.com/products/payments-direct-2/api-docs/payment-monitoring/polling",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Polling External Services",
+      "url": "https://docs.temporal.io/design-patterns/polling",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "rest api polling",
+      "url": "https://docs.newrelic.com/docs/workflow-automation/workflow-examples/integrations/rest-api-polling.md",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

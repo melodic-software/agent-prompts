@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Silicon Valley",
-      "kind": "series",
-      "year": 2014,
-      "how": "The first episode of this startup comedy carries the term as its title."
-    },
-    {
       "work": "The Lean Startup",
       "kind": "book",
       "year": 2011,
@@ -29,21 +23,21 @@
   ],
   "sources": [
     {
+      "title": "Working in small batches",
+      "url": "https://dora.dev/capabilities/working-in-small-batches/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
       "title": "Release on Demand",
       "url": "https://framework.scaledagile.com/release-on-demand/",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "Minimum viable product (Wikipedia)",
+      "title": "Minimum viable product",
       "url": "https://en.wikipedia.org/wiki/Minimum_viable_product",
       "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Working in small batches",
-      "url": "https://dora.dev/capabilities/working-in-small-batches/",
-      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

@@ -13,14 +13,7 @@
     "old offline script replaced, cleanup moment",
     "night shift takes over and first clears out what the day shift left in the fridge"
   ],
-  "examples": [
-    {
-      "work": "Workbox",
-      "kind": "software",
-      "year": null,
-      "how": "Library that can remove outdated caches at this stage."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "The service worker lifecycle",

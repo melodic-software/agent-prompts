@@ -13,20 +13,7 @@
     "formula for comparing number lists",
     "as the crow flies or by compass direction, when do i call two places near"
   ],
-  "examples": [
-    {
-      "work": "Faiss",
-      "kind": "software",
-      "year": null,
-      "how": "Compares vectors by straight-line distance or inner product."
-    },
-    {
-      "work": "Pinecone",
-      "kind": "software",
-      "year": null,
-      "how": "Asks for a comparison formula when a vector index is created."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Search Engines: Information Retrieval in Practice",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Similarity measure - Wikipedia",
+      "title": "Similarity measure",
       "url": "https://en.wikipedia.org/wiki/Similarity_measure",
       "kind": "reference",
       "checked": "2027-01-01"

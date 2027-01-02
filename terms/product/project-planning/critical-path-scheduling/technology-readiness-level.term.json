@@ -1,0 +1,44 @@
+{
+  "term": "Technology readiness level",
+  "aka": ["TRL"],
+  "meaning": "A scale from one to nine that tells how mature an invention is, from a mere idea to something proven in real use.",
+  "definition": "Nine-level scale of technology maturity, from basic principles observed to proven in operation.",
+  "phrases": [
+    "number from 1 to 9 for how proven an invention is",
+    "judge if this new tech is mature enough to rely on",
+    "space agency scale for how far along new equipment is",
+    "investor asks how far along our gadget is, lab toy or ready to sell",
+    "nasa's ladder from basic idea up to flown on a real mission",
+    "grant form wants me to put a digit for how finished my invention is",
+    "invention maturity rating one to nine",
+    "farmer wondering if that picking robot is proven in fields or just a lab thing"
+  ],
+  "examples": [
+    {
+      "work": "ISO 16290",
+      "kind": "standard",
+      "year": 2013,
+      "how": "Defines the nine levels and their criteria for space systems."
+    }
+  ],
+  "sources": [
+    {
+      "title": "nasa.gov",
+      "url": "https://www.nasa.gov/reference/system-engineering-handbook-appendix/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "technav.ieee.org",
+      "url": "https://technav.ieee.org/topic/research-and-development-management/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Technology readiness level",
+      "url": "https://en.wikipedia.org/wiki/Technology_readiness_level",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

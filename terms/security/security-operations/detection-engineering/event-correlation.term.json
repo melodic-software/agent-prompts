@@ -13,20 +13,7 @@
     "link related logs across systems",
     "nurse here, many small symptoms but one illness, how do you spot that with hacked computers"
   ],
-  "examples": [
-    {
-      "work": "Splunk Enterprise Security",
-      "kind": "software",
-      "year": null,
-      "how": "Searches across several data sources to raise security findings."
-    },
-    {
-      "work": "Wazuh",
-      "kind": "software",
-      "year": null,
-      "how": "Rules can combine several related events into one alert."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Computer Security Incident Handling Guide (NIST SP 800-61 Rev. 2)",

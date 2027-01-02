@@ -13,26 +13,7 @@
     "connect two apps, permission screen",
     "that oath thing an app has to swear before it gets my data"
   ],
-  "examples": [
-    {
-      "work": "RFC 6749: The OAuth 2.0 Authorization Framework",
-      "kind": "standard",
-      "year": 2012,
-      "how": "Defines version 2.0 of the framework."
-    },
-    {
-      "work": "GitHub",
-      "kind": "website",
-      "year": null,
-      "how": "Shows an approval page when an app requests account access."
-    },
-    {
-      "work": "Spotify",
-      "kind": "software",
-      "year": null,
-      "how": "Asks users to approve what a connected app may do."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 6749: The OAuth 2.0 Authorization Framework",

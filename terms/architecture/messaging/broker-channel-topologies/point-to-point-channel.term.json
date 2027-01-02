@@ -1,0 +1,38 @@
+{
+  "term": "Point-to-point channel",
+  "aka": ["point-to-point queue"],
+  "meaning": "Messages go into one line, and each is handled by exactly one receiver, even if several are waiting, like one task given to one worker.",
+  "definition": "Message channel on which each message is consumed by exactly one receiver.",
+  "phrases": [
+    "two workers both handle the same job, only one should",
+    "send a task so that only one of many workers gets it",
+    "each order from the web shop should be packed only once",
+    "three printers are listening but the label must come out of just one",
+    "java jms has two kinds of destination, which one reaches only a single receiver",
+    "i start two workers and they get different jobs, never the same",
+    "one message only one consumer",
+    "taxi dispatcher calls out a ride and a single driver takes it"
+  ],
+  "examples": [
+    {
+      "work": "Jakarta Messaging",
+      "kind": "software",
+      "year": null,
+      "how": "Queues provide this style; topics provide publish-subscribe."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Point-to-Point Channel - Enterprise Integration Patterns",
+      "url": "https://www.enterpriseintegrationpatterns.com/patterns/messaging/PointToPointChannel.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "sre.google",
+      "url": "https://sre.google/sre-book/managing-critical-state/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

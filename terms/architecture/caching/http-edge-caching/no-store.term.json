@@ -13,14 +13,7 @@
     "never write response to disk",
     "read this letter and burn it, do not put it in any drawer, for web pages"
   ],
-  "examples": [
-    {
-      "work": "RFC 9111: HTTP Caching",
-      "kind": "standard",
-      "year": 2022,
-      "how": "Defines the directive and warns that it does not ensure privacy."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 9111: HTTP Caching",

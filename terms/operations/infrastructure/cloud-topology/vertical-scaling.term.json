@@ -13,20 +13,7 @@
     "bigger machine instead of more machines",
     "put a stronger horse in front of the cart, not a second horse"
   ],
-  "examples": [
-    {
-      "work": "Designing Data-Intensive Applications",
-      "kind": "book",
-      "year": 2017,
-      "how": "Compares moving to a stronger machine with spreading load over several."
-    },
-    {
-      "work": "Amazon RDS",
-      "kind": "software",
-      "year": null,
-      "how": "A database can be moved to a larger or smaller instance class."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Kubernetes documentation: Horizontal Pod Autoscaling",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Scalability (Wikipedia)",
+      "title": "Scalability",
       "url": "https://en.wikipedia.org/wiki/Scalability",
       "kind": "reference",
       "checked": "2027-01-01"

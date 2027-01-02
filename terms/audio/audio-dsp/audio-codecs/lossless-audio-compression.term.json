@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "FLAC (RFC 9639)",
-      "kind": "standard",
-      "year": 2024,
-      "how": "The internet standard for the widely used free lossless format."
-    },
-    {
-      "work": "Apple Music",
-      "kind": "software",
-      "year": null,
-      "how": "Offers its catalog in the lossless ALAC format."
-    },
-    {
       "work": "Bandcamp",
       "kind": "website",
       "year": null,
@@ -41,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Lossless audio compression - Wikipedia",
+      "title": "Lossless audio compression",
       "url": "https://en.wikipedia.org/wiki/Lossless_audio_compression",
       "kind": "reference",
       "checked": "2027-01-01"

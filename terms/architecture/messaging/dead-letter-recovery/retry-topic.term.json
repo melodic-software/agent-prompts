@@ -13,14 +13,7 @@
     "delayed side stream for failures kafka",
     "naughty step for messages, sit there a bit and then have another go"
   ],
-  "examples": [
-    {
-      "work": "Spring for Apache Kafka",
-      "kind": "software",
-      "year": null,
-      "how": "Can create retry topics and a dead-letter topic for a listener."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "How the Pattern Works - Spring for Apache Kafka",

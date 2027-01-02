@@ -1,0 +1,45 @@
+{
+  "term": "Digital badge",
+  "aka": ["Badge"],
+  "meaning": "After finishing an online course I got a small round picture for my profile, and clicking it shows who gave it to me and what for.",
+  "definition": "Online image certifying an accomplishment, skill or status, often with metadata on issuer and criteria.",
+  "phrases": [
+    "small icon on my profile proves I finished the course",
+    "give learners an online picture that proves a skill",
+    "round icons under a user's name on a question site",
+    "i finished a training and want recruiters on linkedin to be able to check it",
+    "credly sent me a clickable emblem for my aws exam",
+    "a little medal picture landed in my mail after the last lesson",
+    "clickable course proof icon for profile",
+    "scout patch for the sleeve, but on the internet"
+  ],
+  "examples": [
+    {
+      "work": "Khan Academy",
+      "kind": "website",
+      "year": null,
+      "how": "Learners collect marks on their profile for learning activity."
+    },
+    {
+      "work": "Stack Overflow",
+      "kind": "website",
+      "year": null,
+      "how": "Users earn bronze, silver and gold marks for helpful activity."
+    }
+  ],
+  "sources": [
+    {
+      "title": "2018 Book GeogamesAndGeoplay",
+      "url": "https://ccl.northwestern.edu/2018/2018_Book_GeogamesAndGeoplay.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Digital badge",
+      "url": "https://en.wikipedia.org/wiki/Digital_badge",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

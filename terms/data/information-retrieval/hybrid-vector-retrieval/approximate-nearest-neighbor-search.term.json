@@ -13,29 +13,10 @@
     "fast similarity lookup, good enough matches",
     "i cast extras, quickly find a face close enough among millions without seeing them all"
   ],
-  "examples": [
-    {
-      "work": "DiskANN",
-      "kind": "paper",
-      "year": 2019,
-      "how": "Searches a billion points on one machine with a solid-state drive."
-    },
-    {
-      "work": "Faiss",
-      "kind": "software",
-      "year": null,
-      "how": "Library offering many index types for fast similarity search."
-    },
-    {
-      "work": "pgvector",
-      "kind": "software",
-      "year": null,
-      "how": "Adds approximate vector indexes to the PostgreSQL database."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Nearest neighbor search, Wikipedia",
+      "title": "Approximate nearest neighbor search",
       "url": "https://en.wikipedia.org/wiki/Approximate_nearest_neighbor_search",
       "kind": "reference",
       "checked": "2027-01-01"

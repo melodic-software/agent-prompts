@@ -13,20 +13,7 @@
     "signed claim about one file",
     "notary asking: can someone vouch under his name that this very program was examined"
   ],
-  "examples": [
-    {
-      "work": "GitHub Actions",
-      "kind": "software",
-      "year": null,
-      "how": "Workflows can create signed statements about the files that they build."
-    },
-    {
-      "work": "Python Package Index",
-      "kind": "website",
-      "year": null,
-      "how": "Shows signed statements about where uploaded files were published from."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "SLSA: Software attestations",

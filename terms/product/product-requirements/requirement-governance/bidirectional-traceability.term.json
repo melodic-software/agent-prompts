@@ -1,0 +1,38 @@
+{
+  "term": "Bidirectional traceability",
+  "aka": ["bidirectional requirements traceability"],
+  "meaning": "Links that work both ways: from every written need to the design, code and test that fulfil it, and from any piece of code back to its need.",
+  "definition": "Requirements traceability in both directions: forward to design, code and tests, and backward to requirements.",
+  "phrases": [
+    "find which code covers a need and why that code exists",
+    "auditor wants links from specs to tests and back again",
+    "safety software rules about linking every line to a documented reason",
+    "inspector asks why this line of code exists and i have no answer",
+    "airplane software standard do-178c wants links up and down between specs, code and tests",
+    "i click a need and see its tests, then back from test to need",
+    "links forward backward spec to code",
+    "family tree where you find the grandchildren and also the grandparents, but for project papers"
+  ],
+  "examples": [
+    {
+      "work": "DO-178C",
+      "kind": "standard",
+      "year": 2011,
+      "how": "Airborne software guidance asks for two-way trace data between requirements, code and tests."
+    }
+  ],
+  "sources": [
+    {
+      "title": "SWE-052 - Bidirectional Traceability, NASA Software Engineering Handbook",
+      "url": "https://swehb.nasa.gov/display/SWEHBVC/SWE-052+-+Bidirectional+Traceability",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "jamasoftware.com",
+      "url": "https://www.jamasoftware.com/requirements-management-guide/requirements-traceability/what-is-traceability/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

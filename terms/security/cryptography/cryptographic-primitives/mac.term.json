@@ -13,20 +13,7 @@
     "shared secret tag detects tampering",
     "a mark on each note that only we two know how to draw"
   ],
-  "examples": [
-    {
-      "work": "NIST SP 800-38B",
-      "kind": "standard",
-      "year": 2005,
-      "how": "Specifies CMAC, a version built from a block cipher."
-    },
-    {
-      "work": "EMV payment card",
-      "kind": "device",
-      "year": null,
-      "how": "The chip creates such a code for each transaction."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 4271: A Border Gateway Protocol 4 (BGP-4)",

@@ -13,20 +13,7 @@
     "package upload without stored password",
     "the gate knows our delivery van and lends it a ten minute badge, for code uploads"
   ],
-  "examples": [
-    {
-      "work": "npm",
-      "kind": "software",
-      "year": null,
-      "how": "Lets package owners authorize a build workflow to publish without a stored token."
-    },
-    {
-      "work": "Python Package Index",
-      "kind": "website",
-      "year": null,
-      "how": "Project owners can name a workflow that may upload without a stored token."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "PyPI Docs: Trusted Publishers",

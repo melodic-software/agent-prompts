@@ -13,20 +13,7 @@
     "access token useless without matching key",
     "a coupon with my photo on it, so my sister can't use it"
   ],
-  "examples": [
-    {
-      "work": "Best Current Practice for OAuth 2.0 Security (RFC 9700)",
-      "kind": "standard",
-      "year": 2025,
-      "how": "Recommends such tokens against misuse of stolen ones"
-    },
-    {
-      "work": "OAuth 2.0 Demonstrating Proof of Possession (RFC 9449)",
-      "kind": "standard",
-      "year": 2023,
-      "how": "Defines one way to bind tokens to a client's key"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 9700: Best Current Practice for OAuth 2.0 Security",

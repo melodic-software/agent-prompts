@@ -13,14 +13,7 @@
     "total allowed leakage across noisy queries",
     "like pocket money for secrets, every answer spends some until none is left"
   ],
-  "examples": [
-    {
-      "work": "2020 United States census",
-      "kind": "event",
-      "year": 2020,
-      "how": "The published statistics were protected under a fixed total of privacy loss."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "The Secret Sharer: Evaluating and Testing Unintended Memorization in Neural Networks",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Differential privacy (Wikipedia)",
+      "title": "Differential privacy",
       "url": "https://en.wikipedia.org/wiki/Differential_privacy",
       "kind": "reference",
       "checked": "2027-01-01"

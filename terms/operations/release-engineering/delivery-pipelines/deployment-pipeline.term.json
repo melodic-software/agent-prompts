@@ -13,29 +13,10 @@
     "build test publish stages automatic",
     "assembly line in a car factory, what do people who make programs have"
   ],
-  "examples": [
-    {
-      "work": "Continuous Delivery",
-      "kind": "book",
-      "year": 2010,
-      "how": "Makes this automated path the central pattern of the book."
-    },
-    {
-      "work": "GitLab CI/CD",
-      "kind": "software",
-      "year": null,
-      "how": "Shows each change as a row of stages with pass or fail."
-    },
-    {
-      "work": "Jenkins",
-      "kind": "software",
-      "year": null,
-      "how": "Runs build, test and deploy stages defined in a file."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Wikipedia: Continuous delivery",
+      "title": "Continuous delivery",
       "url": "https://en.wikipedia.org/wiki/Continuous_delivery",
       "kind": "reference",
       "checked": "2027-01-01"

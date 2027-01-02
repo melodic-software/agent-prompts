@@ -1,0 +1,31 @@
+{
+  "term": "Incident state document",
+  "aka": ["live incident state document", "incident document"],
+  "meaning": "During the outage we need one shared page, always current, showing what is broken, who does what, and which temporary changes must be undone.",
+  "definition": "Live shared record of an incident's impact, roles, actions and open issues.",
+  "phrases": [
+    "everybody who joins the outage call asks the same questions again",
+    "one page that always shows where we stand with the outage",
+    "company let the public read its working notes during an outage",
+    "i joined late and need to see where things are without disturbing anyone",
+    "that shared google doc everyone types in at once while the site is down",
+    "top says what is broken, below are names, tasks and things to switch back later",
+    "live shared notes, ongoing outage, overview",
+    "the whiteboard on my hospital ward is always up to date, same for server trouble"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Managing Incidents, Site Reliability Engineering",
+      "url": "https://sre.google/sre-book/managing-incidents/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "atlassian.com",
+      "url": "https://www.atlassian.com/incident-management/handbook/incident-response",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

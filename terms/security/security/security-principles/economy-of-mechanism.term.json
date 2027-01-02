@@ -23,16 +23,46 @@
   ],
   "sources": [
     {
+      "title": "Design Principles for Secure Coding",
+      "url": "https://docs.oracle.com/en/operating-systems/oracle-linux/8/security/security-DesignPrinciplesforSecureCoding.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
       "title": "The Protection of Information in Computer Systems, University of Virginia copy",
       "url": "https://www.cs.virginia.edu/~evans/cs551/saltzer/",
       "kind": "academic",
       "checked": "2027-01-01"
     },
     {
-      "title": "The Protection of Information in Computer Systems",
-      "url": "https://web.mit.edu/Saltzer/www/publications/protection/Basic.html",
+      "title": "Principles of Security",
+      "url": "https://www.cs.cornell.edu/courses/cs5430/2015sp/notes/principles.php",
       "kind": "academic",
-      "checked": "2027-01-01"
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "DWagner DesignPrinciples",
+      "url": "https://home.uncg.edu/cmp/faculty/srtate/495.s15/DWagner-DesignPrinciples.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "design principles",
+      "url": "https://personal.utdallas.edu/~muratk/courses/dbsec09s_files/design-principles.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "lec2 principles",
+      "url": "https://homes.luddy.indiana.edu/yh33/Teaching/I433-2016/lec2-principles.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "essential secure design principles for developers",
+      "url": "https://freecodecamp.org/news/essential-secure-design-principles-for-developers",
+      "kind": "trade",
+      "checked": "2027-01-02"
     }
   ]
 }

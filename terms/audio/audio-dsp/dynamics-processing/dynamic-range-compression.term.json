@@ -13,26 +13,7 @@
     "even out loud and quiet singing",
     "like a teacher who hushes only the noisy kids so you can hear the shy ones"
   ],
-  "examples": [
-    {
-      "work": "Web Audio API",
-      "kind": "standard",
-      "year": 2021,
-      "how": "Includes a ready-made node that evens out levels in the browser."
-    },
-    {
-      "work": "One More Time",
-      "kind": "music",
-      "year": 2000,
-      "how": "Daft Punk's track audibly pumps as the level ducks around the beat."
-    },
-    {
-      "work": "Teletronix LA-2A",
-      "kind": "device",
-      "year": null,
-      "how": "Classic studio unit known for gently leveling vocals."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Live Audio Effect Reference (Ableton Reference Manual)",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Dynamic range compression (Wikipedia)",
+      "title": "Dynamic range compression",
       "url": "https://en.wikipedia.org/wiki/Dynamic_range_compression",
       "kind": "reference",
       "checked": "2027-01-01"

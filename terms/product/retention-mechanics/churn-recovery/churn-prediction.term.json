@@ -1,0 +1,49 @@
+{
+  "term": "Churn prediction",
+  "aka": ["churn modeling", "churn risk modeling"],
+  "meaning": "Working out from past records which customers will probably leave soon, so that someone can help them before they do.",
+  "definition": "Modeling historical customer data to estimate each current customer's likelihood of churning.",
+  "phrases": [
+    "can we tell which customers are about to leave",
+    "want a list of subscribers likely to quit next month",
+    "phone company called with an offer just before I wanted to switch",
+    "by the time clients tell us they are going it is too late",
+    "kaggle exercise with telecom customers, guess who switches provider",
+    "list of clients with a likelihood of quitting next to each name",
+    "guess who will cancel next",
+    "teacher can tell in october which pupils will drop the course by easter"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "churn prediction",
+      "url": "https://docs.nvidia.com/sdgm/research/applications/churn-prediction",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Customer attrition",
+      "url": "https://en.wikipedia.org/wiki/Customer_attrition",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "# What Is Churn Prediction: Complete Guide",
+      "url": "https://amplitude.com/explore/analytics/churn-prediction.md",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Customer Retention",
+      "url": "https://pwc.com/hu/en/szolgaltatasok/technologiai_tanacsadas/data_analytics/business_analytical_solutions/ugyfelmegtartas.html",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "www.airship.com",
+      "url": "https://www.airship.com/?p=15491",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -13,20 +13,7 @@
     "doubled sound, tiny offset, hollow tone",
     "why does the fountain's hiss get a strange note when i walk toward the wall"
   ],
-  "examples": [
-    {
-      "work": "Natural Sounding Artificial Reverberation",
-      "kind": "paper",
-      "year": 1962,
-      "how": "Schroeder combines several in parallel to imitate the reverberation of a room."
-    },
-    {
-      "work": "Freeverb",
-      "kind": "software",
-      "year": null,
-      "how": "Runs a group of them in parallel to create its reverb tail."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Comb Filters - Physical Audio Signal Processing, Julius O. Smith III",

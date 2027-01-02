@@ -13,20 +13,7 @@
     "five coefficient tone knob code",
     "one base dough of sound for bass cut and treble boost alike"
   ],
-  "examples": [
-    {
-      "work": "Web Audio API",
-      "kind": "standard",
-      "year": 2021,
-      "how": "Provides it as a ready-made filter node for web pages."
-    },
-    {
-      "work": "Equalizer APO",
-      "kind": "software",
-      "year": null,
-      "how": "Windows equalizer that builds its bands from such filters."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "FFmpeg filters documentation",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Digital biquad filter - Wikipedia",
+      "title": "Digital biquad filter",
       "url": "https://en.wikipedia.org/wiki/Digital_biquad_filter",
       "kind": "reference",
       "checked": "2027-01-01"

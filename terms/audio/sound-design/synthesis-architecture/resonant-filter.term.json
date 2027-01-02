@@ -13,26 +13,7 @@
     "squelchy whistling synth knob",
     "a machine that says wow wow like a frog when you twist it"
   ],
-  "examples": [
-    {
-      "work": "Acid Tracks (Phuture)",
-      "kind": "music",
-      "year": 1987,
-      "how": "The squelching bass line comes from sweeping a resonant synthesizer filter."
-    },
-    {
-      "work": "Minimoog",
-      "kind": "device",
-      "year": null,
-      "how": "Its low-pass filter has an emphasis knob for resonance."
-    },
-    {
-      "work": "Roland TB-303",
-      "kind": "device",
-      "year": null,
-      "how": "Its cutoff and resonance knobs create the typical acid bass."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Live Audio Effect Reference (Ableton Reference Manual)",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Equalization (audio) - Wikipedia",
+      "title": "Equalization (audio)",
       "url": "https://en.wikipedia.org/wiki/Equalization_(audio)",
       "kind": "reference",
       "checked": "2027-01-01"

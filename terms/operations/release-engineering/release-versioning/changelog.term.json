@@ -13,20 +13,7 @@
     "version history file added fixed removed",
     "a ship has a logbook, where does a computer program keep its own"
   ],
-  "examples": [
-    {
-      "work": "Keep a Changelog",
-      "kind": "website",
-      "year": null,
-      "how": "Proposes a widely used format for such files."
-    },
-    {
-      "work": "Node.js",
-      "kind": "software",
-      "year": null,
-      "how": "Keeps its version history in files of the repository."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Keep a Changelog",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: Changelog",
+      "title": "Changelog",
       "url": "https://en.wikipedia.org/wiki/Changelog",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,26 +13,7 @@
     "tamper proof key box data centre",
     "a safe with a hand inside that stamps your papers but never gives out the stamp"
   ],
-  "examples": [
-    {
-      "work": "DNSSEC root key ceremony",
-      "kind": "event",
-      "year": 2010,
-      "how": "Officials operate such devices, which hold the internet root signing key."
-    },
-    {
-      "work": "AWS CloudHSM",
-      "kind": "software",
-      "year": null,
-      "how": "Rents out dedicated devices of this kind in the cloud."
-    },
-    {
-      "work": "YubiHSM",
-      "kind": "device",
-      "year": null,
-      "how": "Tiny version that plugs into a USB port of a server."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Hardware security module",

@@ -13,20 +13,7 @@
     "order of values in function call",
     "american writes month first, i write day first, same mess with my function's inputs"
   ],
-  "examples": [
-    {
-      "work": "Fundamentals of Software Architecture",
-      "kind": "book",
-      "year": 2020,
-      "how": "Lists it among the static kinds, with the order of parameters."
-    },
-    {
-      "work": "What Every Programmer Should Know About Object-Oriented Design",
-      "kind": "book",
-      "year": 1995,
-      "how": "Describes it among the kinds that are visible in code."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Connascence",

@@ -13,20 +13,7 @@
     "opposite action after later failure",
     "accountant: never erase, write a reverse entry, how do programs do that across systems"
   ],
-  "examples": [
-    {
-      "work": "Microservices Patterns",
-      "kind": "book",
-      "year": 2018,
-      "how": "Explains how sagas undo earlier steps with them."
-    },
-    {
-      "work": "Sagas",
-      "kind": "paper",
-      "year": 1987,
-      "how": "Pairs each step of a long transaction with one that undoes it."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Compensating Transaction pattern (Azure Architecture Center)",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Compensating transaction (Wikipedia)",
+      "title": "Compensating transaction",
       "url": "https://en.wikipedia.org/wiki/Compensating_transaction",
       "kind": "reference",
       "checked": "2027-01-01"

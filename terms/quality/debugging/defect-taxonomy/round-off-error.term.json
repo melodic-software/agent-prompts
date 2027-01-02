@@ -13,20 +13,7 @@
     "tiny decimal mistakes add up",
     "carpenter: every board a hair short, shelf a thumb short, same with my sums"
   ],
-  "examples": [
-    {
-      "work": "Office Space",
-      "kind": "film",
-      "year": 1999,
-      "how": "Programmers plan to collect the fractions of cents lost in rounding."
-    },
-    {
-      "work": "Patriot missile failure at Dhahran",
-      "kind": "event",
-      "year": 1991,
-      "how": "A tiny timing error grew over about 100 hours of running."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "What Every Computer Scientist Should Know About Floating-Point Arithmetic",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: Round-off error",
+      "title": "Round-off error",
       "url": "https://en.wikipedia.org/wiki/Round-off_error",
       "kind": "reference",
       "checked": "2027-01-01"

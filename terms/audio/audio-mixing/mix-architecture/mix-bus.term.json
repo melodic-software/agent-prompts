@@ -1,0 +1,37 @@
+{
+  "term": "Mix bus",
+  "aka": ["master bus", "stereo bus", "2-bus"],
+  "meaning": "The last shared path where all the instruments and voices of a song come together as one left-and-right signal before it is saved, so one effect there changes everything.",
+  "definition": "Final stereo bus summing all tracks and submixes, whose processing affects the whole mix.",
+  "phrases": [
+    "put one effect on the whole song instead of every track",
+    "where do all my tracks come together before export",
+    "everything together is too loud and distorts at the very end",
+    "every single track is green but the last one is red",
+    "the strip at the far right in ableton that everything runs through",
+    "i lower one slider and the complete band gets quieter",
+    "one channel for the entire song",
+    "all rivers join before the sea, what is that last river called for music tracks"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "docs.godotengine.org",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/audio/audio_effects.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Audio bus",
+      "url": "https://en.wikipedia.org/wiki/Audio_bus",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "masteringbox.com",
+      "url": "https://www.masteringbox.com/learn/audio-gain",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

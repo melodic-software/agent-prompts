@@ -13,20 +13,7 @@
     "business concepts and rules as classes",
     "a toy railway of our company, small and simple, but it works the same way"
   ],
-  "examples": [
-    {
-      "work": "Domain-Driven Design",
-      "kind": "book",
-      "year": 2003,
-      "how": "Makes it the heart of software design"
-    },
-    {
-      "work": "Patterns of Enterprise Application Architecture",
-      "kind": "book",
-      "year": 2002,
-      "how": "Describes it as a pattern for organizing business logic"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Design a microservice domain model",

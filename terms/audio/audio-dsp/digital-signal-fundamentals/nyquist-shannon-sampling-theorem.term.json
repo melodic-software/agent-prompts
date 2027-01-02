@@ -13,14 +13,7 @@
     "measure twice per wiggle rule",
     "how often must i look at something swinging to know exactly how it swings"
   ],
-  "examples": [
-    {
-      "work": "Communication in the Presence of Noise",
-      "kind": "paper",
-      "year": 1949,
-      "how": "Claude Shannon states and proves the theorem here."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Physically Based Rendering: Sampling Theory",
@@ -35,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Nyquist-Shannon sampling theorem - Wikipedia",
+      "title": "Nyquist-Shannon sampling theorem",
       "url": "https://en.wikipedia.org/wiki/Nyquist-Shannon_sampling_theorem",
       "kind": "reference",
       "checked": "2027-01-01"

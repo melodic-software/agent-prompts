@@ -13,14 +13,7 @@
     "always ask server before reuse",
     "you may keep the key, but knock and ask every time before you use it"
   ],
-  "examples": [
-    {
-      "work": "RFC 9111: HTTP Caching",
-      "kind": "standard",
-      "year": 2022,
-      "how": "Defines the directive for both requests and responses."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 9111: HTTP Caching",

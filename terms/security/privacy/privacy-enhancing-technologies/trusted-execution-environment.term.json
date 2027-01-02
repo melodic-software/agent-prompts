@@ -1,0 +1,44 @@
+{
+  "term": "Trusted execution environment",
+  "aka": ["TEE", "Hardware enclave"],
+  "meaning": "A sealed-off area inside a computer's processor where programs work on secrets, hidden even from the operating system and from whoever owns the machine.",
+  "definition": "Hardware-isolated processor area keeping code and data confidential and intact, even from a compromised operating system.",
+  "phrases": [
+    "process patient data on a rented server without the host seeing it",
+    "where does my phone check fingerprints so apps cannot read them",
+    "protected part of a chip that even the administrator cannot look into",
+    "our partner must compute with our figures but not even his admin may look",
+    "locked part of intel processors that pc players needed for 4k blu-ray discs",
+    "i rent a machine and it shows a certificate that nobody outside the chip can peek",
+    "sealed processor area hides running data",
+    "the cook works in a locked kitchen and even the restaurant owner cannot see the recipe"
+  ],
+  "examples": [
+    {
+      "work": "Android",
+      "kind": "software",
+      "year": null,
+      "how": "Many phones handle fingerprints and keys in a protected area."
+    }
+  ],
+  "sources": [
+    {
+      "title": "learn.microsoft.com",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/security/encryption",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "docs.cloud.google.com",
+      "url": "https://docs.cloud.google.com/kubernetes-engine/docs/concepts/hypercluster-overview",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Trusted execution environment",
+      "url": "https://en.wikipedia.org/wiki/Trusted_execution_environment",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

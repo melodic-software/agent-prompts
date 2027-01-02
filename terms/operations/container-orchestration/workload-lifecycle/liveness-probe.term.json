@@ -13,20 +13,7 @@
     "health check fails, container gets killed",
     "poke the sleeping guard now and then, and if he doesn't move, get a fresh one"
   ],
-  "examples": [
-    {
-      "work": "Kubernetes: Up and Running",
-      "kind": "book",
-      "year": 2017,
-      "how": "Introduces it as a health check for hung applications."
-    },
-    {
-      "work": "Kubernetes",
-      "kind": "software",
-      "year": null,
-      "how": "Runs this check on each machine for containers that define it."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Liveness, Readiness, and Startup Probes",

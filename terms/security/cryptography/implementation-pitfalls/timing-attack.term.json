@@ -13,20 +13,7 @@
     "response delay leaks secret",
     "mum takes longer to say no when i'm close to where the presents are hidden"
   ],
-  "examples": [
-    {
-      "work": "Remote Timing Attacks Are Practical",
-      "kind": "paper",
-      "year": 2003,
-      "how": "Shows that a web server's private key can be extracted over a network."
-    },
-    {
-      "work": "Timing Attacks on Implementations of Diffie-Hellman, RSA, DSS, and Other Systems",
-      "kind": "paper",
-      "year": 1996,
-      "how": "Paul Kocher shows that measured durations can reveal secret keys."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Why Constant-Time Crypto?",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Timing attack, Wikipedia",
+      "title": "Timing attack",
       "url": "https://en.wikipedia.org/wiki/Timing_attack",
       "kind": "reference",
       "checked": "2027-01-01"

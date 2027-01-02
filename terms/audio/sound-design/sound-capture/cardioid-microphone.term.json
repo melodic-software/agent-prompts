@@ -1,0 +1,50 @@
+{
+  "term": "Cardioid microphone",
+  "aka": ["cardioid"],
+  "meaning": "Something that records well whoever sings into its front, but hardly hears what is behind it, such as the loudspeakers facing the singer.",
+  "definition": "Directional microphone with a heart-shaped polar pattern, most sensitive in front and rejecting the rear.",
+  "phrases": [
+    "record my voice but not the noise behind the mic",
+    "which stage mic does not howl from the speakers in front",
+    "the heart-shaped symbol printed on my microphone",
+    "the floor speaker squeals into her mic, which kind hardly hears its rear",
+    "blue yeti setting with the little heart for one person sitting in front",
+    "i talk at the front and it is loud, from the back almost nothing",
+    "mic hears front, ignores behind",
+    "a mic that is deaf at the back, like my husband during football"
+  ],
+  "examples": [
+    {
+      "work": "Shure SM58",
+      "kind": "device",
+      "year": null,
+      "how": "The common stage vocal microphone hears mainly from the front."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cardioid microphone",
+      "url": "https://en.wikipedia.org/wiki/Cardioid_microphone",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "masteringbox.com",
+      "url": "https://www.masteringbox.com/learn/microphone-polar-patterns",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "teachmeaudio.com",
+      "url": "https://www.teachmeaudio.com/recording/microphones/directionality",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "filmdaft.com",
+      "url": "https://filmdaft.com/budget-on-camera-shotgun-microphones/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

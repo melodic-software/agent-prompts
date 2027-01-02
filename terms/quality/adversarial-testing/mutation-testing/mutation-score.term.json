@@ -13,20 +13,7 @@
     "percent of planted errors found",
     "school grade for my tests, how many of the hidden mistakes did they spot"
   ],
-  "examples": [
-    {
-      "work": "PIT",
-      "kind": "software",
-      "year": null,
-      "how": "Its report shows the percentage beside ordinary line coverage."
-    },
-    {
-      "work": "Stryker Mutator",
-      "kind": "software",
-      "year": null,
-      "how": "Shows the score for each file and the whole project."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Mutant states and metrics - Stryker Mutator",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Mutation testing (Wikipedia)",
+      "title": "Mutation testing",
       "url": "https://en.wikipedia.org/wiki/Mutation_testing",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "AWS Key Management Service",
-      "kind": "software",
-      "year": null,
-      "how": "Applications encrypt and sign with keys that stay inside the service."
-    },
-    {
       "work": "Azure Key Vault",
       "kind": "software",
       "year": null,
       "how": "Stores keys, secrets and certificates for cloud applications."
-    },
-    {
-      "work": "Google Cloud KMS",
-      "kind": "software",
-      "year": null,
-      "how": "Manages keys for cloud data, including their permissions and versions."
     }
   ],
   "sources": [

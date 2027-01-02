@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "A Philosophy of Software Design",
-      "kind": "book",
-      "year": 2018,
-      "how": "Explains how to shape modules with simple interfaces."
-    },
-    {
-      "work": "On the Criteria To Be Used in Decomposing Systems into Modules",
-      "kind": "paper",
-      "year": 1972,
-      "how": "David Parnas argues for dividing programs by hidden design decisions."
-    },
-    {
       "work": "Python",
       "kind": "software",
       "year": null,
@@ -35,7 +23,7 @@
   ],
   "sources": [
     {
-      "title": "Modular programming – Wikipedia",
+      "title": "Modular programming",
       "url": "https://en.wikipedia.org/wiki/Modular_programming",
       "kind": "reference",
       "checked": "2027-01-01"

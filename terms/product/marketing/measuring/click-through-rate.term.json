@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "Google Ads",
-      "kind": "software",
-      "year": null,
-      "how": "Reports the percentage of showings that led to a click."
-    },
-    {
       "work": "Google Search Console",
       "kind": "software",
       "year": null,
       "how": "Shows site owners how often searchers click their results."
-    },
-    {
-      "work": "YouTube Studio",
-      "kind": "software",
-      "year": null,
-      "how": "Shows how often viewers open a video after seeing its picture."
     }
   ],
   "sources": [
@@ -47,7 +35,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Click-through rate (Wikipedia)",
+      "title": "Click-through rate",
       "url": "https://en.wikipedia.org/wiki/Click-through_rate",
       "kind": "reference",
       "checked": "2027-01-01"

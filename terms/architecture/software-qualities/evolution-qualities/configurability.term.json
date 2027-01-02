@@ -13,20 +13,7 @@
     "admin changes behavior through settings",
     "a dial on the program so the caretaker can turn it himself, without calling the maker"
   ],
-  "examples": [
-    {
-      "work": "Firefox",
-      "kind": "software",
-      "year": null,
-      "how": "An advanced page exposes a long list of internal preferences"
-    },
-    {
-      "work": "NGINX",
-      "kind": "software",
-      "year": null,
-      "how": "Administrators control its behavior through text configuration files"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 1122: Requirements for Internet Hosts",

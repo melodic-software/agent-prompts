@@ -13,20 +13,7 @@
     "hacker techniques matrix with numbers",
     "is there an encyclopedia of burglar tricks, but for people who break into computers"
   ],
-  "examples": [
-    {
-      "work": "Atomic Red Team",
-      "kind": "software",
-      "year": null,
-      "how": "Offers small tests, each matched to one technique."
-    },
-    {
-      "work": "MITRE ATT&CK website",
-      "kind": "website",
-      "year": null,
-      "how": "Shows the full table, with groups, software and examples."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "MITRE ATT&CK",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "ATT&CK (Wikipedia)",
+      "title": "ATT&CK",
       "url": "https://en.wikipedia.org/wiki/ATT%26CK",
       "kind": "reference",
       "checked": "2027-01-01"

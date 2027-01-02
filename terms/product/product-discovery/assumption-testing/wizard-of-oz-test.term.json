@@ -13,21 +13,14 @@
     "secret human plays the computer",
     "puppet theater for software, somebody pulls the strings and the audience doesn't know"
   ],
-  "examples": [
-    {
-      "work": "The Lean Startup",
-      "kind": "book",
-      "year": 2011,
-      "how": "Tells how the startup Aardvark had people behind its answer service."
-    },
-    {
-      "work": "The Wonderful Wizard of Oz",
-      "kind": "book",
-      "year": 1900,
-      "how": "Gave the name: a man behind a screen plays a mighty wizard."
-    }
-  ],
+  "examples": [],
   "sources": [
+    {
+      "title": "wizard of oz prototype",
+      "url": "https://www.entrepreneurship.zhaw.ch/en/resources/wizard-of-oz-prototype",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
     {
       "title": "The Wizard of Oz Method in UX (Nielsen Norman Group)",
       "url": "https://www.nngroup.com/articles/wizard-of-oz/",
@@ -35,10 +28,16 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Fake Door Testing (Learning Loop)",
-      "url": "https://learningloop.io/plays/fake-door-testing",
+      "title": "# Two MVPs every product manager should know, and how to tell them apart",
+      "url": "https://www.mindtheproduct.com/wizard-of-oz-vs-concierge-testing-behind-the-curtain-or-behind-the-desk.md",
       "kind": "trade",
-      "checked": "2027-01-01"
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Unmasking The Magic: The Wizard Of Oz Method For UX Research",
+      "url": "https://smashingmagazine.com/2025/07/unmasking-magic-wizard-oz-method-ux-research/",
+      "kind": "trade",
+      "checked": "2027-01-02"
     }
   ]
 }

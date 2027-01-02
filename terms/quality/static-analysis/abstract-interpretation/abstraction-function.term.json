@@ -13,20 +13,7 @@
     "set of values to best summary",
     "kids wear shoe size 30, 33 and 35, so i write 30 to 35 on the box"
   ],
-  "examples": [
-    {
-      "work": "Principles of Program Analysis",
-      "kind": "book",
-      "year": 1999,
-      "how": "Used to derive simplified analyses from exact ones."
-    },
-    {
-      "work": "Abstract Interpretation: A Unified Lattice Model (Cousot and Cousot)",
-      "kind": "paper",
-      "year": 1977,
-      "how": "One of the two mappings between exact and simplified values."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Static Program Analysis, Møller and Schwartzbach",

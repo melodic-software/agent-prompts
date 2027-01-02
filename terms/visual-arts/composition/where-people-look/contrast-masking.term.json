@@ -13,14 +13,7 @@
     "busy texture hides image errors",
     "i hang wallpaper, why do bad seams vanish on floral paper but not on plain"
   ],
-  "examples": [
-    {
-      "work": "Image Quality Assessment: From Error Visibility to Structural Similarity",
-      "kind": "paper",
-      "year": 2004,
-      "how": "Discusses masking in vision and presents the SSIM quality measure."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "x265 command line options",

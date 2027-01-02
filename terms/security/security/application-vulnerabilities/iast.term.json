@@ -13,17 +13,10 @@
     "sensor inside app finds holes testing",
     "like swallowing a tiny camera pill while the doctor lets you do your exercises"
   ],
-  "examples": [
-    {
-      "work": "Contrast Assess",
-      "kind": "software",
-      "year": null,
-      "how": "Places sensors in an application to report flaws during testing"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Interactive application security testing, Wikipedia",
+      "title": "Interactive application security testing",
       "url": "https://en.wikipedia.org/wiki/Interactive_application_security_testing",
       "kind": "reference",
       "checked": "2027-01-01"

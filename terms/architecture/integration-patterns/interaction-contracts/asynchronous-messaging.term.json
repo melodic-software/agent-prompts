@@ -13,20 +13,7 @@
     "programs exchange notes without waiting",
     "putting a letter in the mailbox instead of phoning, but between computers"
   ],
-  "examples": [
-    {
-      "work": "Enterprise Integration Patterns",
-      "kind": "book",
-      "year": 2003,
-      "how": "Presents messaging as the preferred style for connecting separate applications."
-    },
-    {
-      "work": "RabbitMQ",
-      "kind": "software",
-      "year": null,
-      "how": "Passes messages between programs that do not wait for each other."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Publisher-Subscriber pattern - Azure Architecture Center",

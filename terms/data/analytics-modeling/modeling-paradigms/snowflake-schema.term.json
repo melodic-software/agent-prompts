@@ -13,20 +13,7 @@
     "categories split into many small tables",
     "animal points to family, family points to order, and each has its own index box"
   ],
-  "examples": [
-    {
-      "work": "The Data Warehouse Toolkit",
-      "kind": "book",
-      "year": 1996,
-      "how": "Generally advises against splitting descriptions into many tables."
-    },
-    {
-      "work": "Power BI",
-      "kind": "software",
-      "year": null,
-      "how": "Modeling guidance compares split and flat dimension tables."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Attributes and attribute hierarchies – Microsoft Learn",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Snowflake schema - Wikipedia",
+      "title": "Snowflake schema",
       "url": "https://en.wikipedia.org/wiki/Snowflake_schema",
       "kind": "reference",
       "checked": "2027-01-01"

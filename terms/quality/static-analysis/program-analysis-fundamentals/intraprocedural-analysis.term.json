@@ -1,0 +1,37 @@
+{
+  "term": "Intraprocedural analysis",
+  "aka": ["Intraprocedural dataflow analysis"],
+  "meaning": "Checking each function entirely on its own, without looking inside the other functions it uses: fast, but blind to problems that span several.",
+  "definition": "Static analysis of one function body at a time, approximating the effects of its calls conservatively.",
+  "phrases": [
+    "quick check that looks at one function at a time",
+    "why does the checker miss bugs that cross two functions",
+    "fast enough to check while I type, one function only",
+    "need a code check that finishes in a second and doesn't dig through everything a method calls",
+    "java says my variable might not be set, though it never peeks into the method i call",
+    "the tool treats every call as a black box and only reads between these curly braces",
+    "check inside one method only",
+    "teacher who grades each page alone and never turns to the next one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Static Program Analysis, Møller and Schwartzbach",
+      "url": "https://cs.au.dk/~amoeller/spa/spa.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "cmu-program-analysis.github.io",
+      "url": "https://cmu-program-analysis.github.io/2024/resources/program-analysis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "docs.semgrep.dev",
+      "url": "https://docs.semgrep.dev/writing-rules/glossary",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

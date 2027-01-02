@@ -1,0 +1,37 @@
+{
+  "term": "Disaster recovery",
+  "aka": ["DR"],
+  "meaning": "The plans and preparations for getting computer systems and data running again after a fire, flood, attack or other catastrophe has wiped them out.",
+  "definition": "Restoration of IT systems and data after a severe disruption, including plans and procedures.",
+  "phrases": [
+    "data center burned down, how do we get our systems back",
+    "need a plan for restarting all our computers after an attack",
+    "shipping company had to rebuild its whole network after malware",
+    "hackers locked all our computers, where do we even start to get going again",
+    "ovh data center in strasbourg burned and websites had to be brought back from nothing",
+    "folder with phone numbers and steps for the day when the server room is gone",
+    "restart computer systems after catastrophe",
+    "the flood took all computers in the town hall, how does an office get running again"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "microsoft.github.io",
+      "url": "https://microsoft.github.io/code-with-engineering-playbook/design/design-patterns/non-functional-requirements-capture-guide/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Recovery Time Objective",
+      "url": "https://en.wikipedia.org/wiki/Recovery_Time_Objective",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "atlassian.com",
+      "url": "https://www.atlassian.com/incident-management/itsm/disaster-recovery",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

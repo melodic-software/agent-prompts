@@ -13,14 +13,7 @@
     "how output should follow input change",
     "as a cook i know twice the guests need twice the flour, recipe or not"
   ],
-  "examples": [
-    {
-      "work": "Metamorphic Testing: A New Approach for Generating Next Test Cases",
-      "kind": "paper",
-      "year": 1998,
-      "how": "Proposes deriving new tests from earlier ones through known relations."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "arxiv.org",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Metamorphic testing - Wikipedia",
+      "title": "Metamorphic testing",
       "url": "https://en.wikipedia.org/wiki/Metamorphic_testing",
       "kind": "reference",
       "checked": "2027-01-01"

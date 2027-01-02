@@ -13,26 +13,7 @@
     "phone unlock replaces website password",
     "the website gave my phone its own little key and my thumb turns it"
   ],
-  "examples": [
-    {
-      "work": "GitHub",
-      "kind": "website",
-      "year": null,
-      "how": "Accepts them in place of a password and second factor."
-    },
-    {
-      "work": "Google Account",
-      "kind": "website",
-      "year": null,
-      "how": "Lets people sign in by unlocking their device."
-    },
-    {
-      "work": "iCloud Keychain",
-      "kind": "software",
-      "year": null,
-      "how": "Stores these credentials and syncs them between Apple devices."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Passkeys",

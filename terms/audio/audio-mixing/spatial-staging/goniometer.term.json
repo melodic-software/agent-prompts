@@ -13,14 +13,7 @@
     "left right scribble display",
     "gonzo meter or something, draws the music as a glowing ball of wool"
   ],
-  "examples": [
-    {
-      "work": "Logic Pro",
-      "kind": "software",
-      "year": null,
-      "how": "Its MultiMeter plug-in includes this moving stereo display."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "FFmpeg filters documentation",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Goniometer (audio) (Wikipedia)",
+      "title": "Goniometer (audio)",
       "url": "https://en.wikipedia.org/wiki/Goniometer_(audio)",
       "kind": "reference",
       "checked": "2027-01-01"

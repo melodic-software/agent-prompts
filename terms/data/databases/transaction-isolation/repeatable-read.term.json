@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "SQL-92",
-      "kind": "standard",
-      "year": 1992,
-      "how": "Defines it as one of four isolation levels."
-    },
-    {
-      "work": "MySQL",
-      "kind": "software",
-      "year": null,
-      "how": "The default isolation level of its InnoDB engine."
-    },
-    {
       "work": "PostgreSQL",
       "kind": "software",
       "year": null,

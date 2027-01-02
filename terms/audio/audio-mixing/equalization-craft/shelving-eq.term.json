@@ -13,20 +13,7 @@
     "raise everything above a point",
     "bookcase equalizer or so, the one where the curve ends like a flat board"
   ],
-  "examples": [
-    {
-      "work": "FabFilter Pro-Q",
-      "kind": "software",
-      "year": null,
-      "how": "Low shelf and high shelf are among its filter shapes."
-    },
-    {
-      "work": "Pultec EQP-1A",
-      "kind": "device",
-      "year": null,
-      "how": "A classic studio equalizer that boosts or cuts the lows with a shelf."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Spectral Selection, Audacity Manual",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Shelving filter (Wikipedia)",
+      "title": "Shelving filter",
       "url": "https://en.wikipedia.org/wiki/Shelving_filter",
       "kind": "reference",
       "checked": "2027-01-01"

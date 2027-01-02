@@ -1,0 +1,31 @@
+{
+  "term": "Delay queue",
+  "aka": ["delayed queue"],
+  "meaning": "New messages are held back for a set time before any worker can see them, so the work starts a little later instead of at once.",
+  "definition": "Message queue that hides new messages from consumers for a set delay.",
+  "phrases": [
+    "job should start fifteen minutes after the customer signs up",
+    "hold every new message back for a minute before anyone gets it",
+    "cancel unpaid ticket orders half an hour after they were placed",
+    "reminder mail should go out one day after the cart was left",
+    "like undo send in gmail, the message waits some seconds before it really leaves",
+    "i put a job in and the workers cannot see it for a while",
+    "postpone message before workers see it",
+    "baker puts the dough on a shelf, nobody may touch it for the first half hour"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Amazon SQS delay queues",
+      "url": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-delay-queues.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Delayed Queues/Messages",
+      "url": "https://blueprints.launchpad.net/zaqar/+spec/delayed-queues",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

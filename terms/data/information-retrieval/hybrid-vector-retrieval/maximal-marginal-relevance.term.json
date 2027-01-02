@@ -13,20 +13,7 @@
     "relevant but different, no repeats",
     "like packing a suitcase, not five identical trousers although all of them fit"
   ],
-  "examples": [
-    {
-      "work": "The Use of MMR, Diversity-Based Reranking for Reordering Documents and Producing Summaries",
-      "kind": "paper",
-      "year": 1998,
-      "how": "Introduced the method."
-    },
-    {
-      "work": "LangChain",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as a way to pick retrieved passages."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "The Use of MMR, Diversity-Based Reranking for Reordering Documents and Producing Summaries",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Relevance (information retrieval) - Wikipedia",
+      "title": "Relevance (information retrieval)",
       "url": "https://en.wikipedia.org/wiki/Relevance_(information_retrieval)",
       "kind": "reference",
       "checked": "2027-01-01"

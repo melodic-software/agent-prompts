@@ -13,20 +13,7 @@
     "cut highs, keep bass, muffled",
     "make it sound like i am holding a pillow over my ears"
   ],
-  "examples": [
-    {
-      "work": "Daft Punk, \"Around the World\"",
-      "kind": "music",
-      "year": 1997,
-      "how": "The track starts muffled and then opens up to full brightness."
-    },
-    {
-      "work": "Minimoog",
-      "kind": "device",
-      "year": null,
-      "how": "Its ladder filter shapes the famous warm bass and lead sounds."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Live Audio Effect Reference (Ableton Reference Manual)",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Low-pass filter - Wikipedia",
+      "title": "Low-pass filter",
       "url": "https://en.wikipedia.org/wiki/Low-pass_filter",
       "kind": "reference",
       "checked": "2027-01-01"

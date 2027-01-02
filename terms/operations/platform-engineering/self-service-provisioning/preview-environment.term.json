@@ -13,26 +13,7 @@
     "clickable demo link per branch",
     "like a fitting room, try the new website on before we buy it"
   ],
-  "examples": [
-    {
-      "work": "GitLab",
-      "kind": "software",
-      "year": null,
-      "how": "Review apps run a merge request's version for reviewers."
-    },
-    {
-      "work": "Heroku",
-      "kind": "software",
-      "year": null,
-      "how": "Review apps start a disposable app for a pull request."
-    },
-    {
-      "work": "Vercel",
-      "kind": "software",
-      "year": null,
-      "how": "Pushing a branch creates a preview deployment with its own address."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "GitLab Docs: Review apps",

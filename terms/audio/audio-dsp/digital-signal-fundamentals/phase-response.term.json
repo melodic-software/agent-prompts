@@ -13,14 +13,7 @@
     "degrees over frequency curve",
     "same dance steps but some start a quarter turn later, a chart of that for tones"
   ],
-  "examples": [
-    {
-      "work": "Room EQ Wizard",
-      "kind": "software",
-      "year": null,
-      "how": "Shows the measured phase of a loudspeaker beside its level."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Web Audio API (W3C)",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Phase response - Wikipedia",
+      "title": "Phase response",
       "url": "https://en.wikipedia.org/wiki/Phase_response",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,30 +13,11 @@
     "random first block cbc encryption",
     "shuffle the cards a bit differently before each round and tell your partner how"
   ],
-  "examples": [
-    {
-      "work": "NIST SP 800-38A",
-      "kind": "standard",
-      "year": 2001,
-      "how": "Describes the cipher modes that need such a starting value."
-    },
-    {
-      "work": "WEP in IEEE 802.11",
-      "kind": "standard",
-      "year": 1997,
-      "how": "Its short starting values repeated, which helped attackers break Wi-Fi encryption."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 8446: The Transport Layer Security (TLS) Protocol Version 1.3",
       "url": "https://www.rfc-editor.org/rfc/rfc8446",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "HTTP Live Streaming 2nd Edition (IETF draft)",
-      "url": "https://datatracker.ietf.org/doc/html/draft-pantos-hls-rfc8216bis",
       "kind": "official",
       "checked": "2027-01-01"
     },

@@ -13,26 +13,7 @@
     "one code for whole request journey",
     "like the parcel tracking number that stays the same in every depot"
   ],
-  "examples": [
-    {
-      "work": "Trace Context",
-      "kind": "standard",
-      "year": 2020,
-      "how": "Defines it as a field that is passed along with each request."
-    },
-    {
-      "work": "Dapper, a Large-Scale Distributed Systems Tracing Infrastructure",
-      "kind": "paper",
-      "year": 2010,
-      "how": "All spans of a trace share one identifier."
-    },
-    {
-      "work": "Jaeger",
-      "kind": "software",
-      "year": null,
-      "how": "A trace can be looked up directly by its identifier."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Traces | OpenTelemetry",

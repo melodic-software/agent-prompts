@@ -1,0 +1,37 @@
+{
+  "term": "Optical compressor",
+  "aka": ["opto compressor", "electro-optical compressor"],
+  "meaning": "The studio device that evens out a singer's loud and quiet moments slowly and gently by means of a small light shining on a light-sensitive part.",
+  "definition": "Compressor whose gain reduction comes from a light source driving a photoresistor, giving smooth, program-dependent response.",
+  "phrases": [
+    "vintage studio box that smooths vocals using a light inside",
+    "gentle, slow volume smoothing for a singer or bass",
+    "old tube leveling device with only two big knobs",
+    "fast levelers make my ballad singer sound nervous, i need a lazy smooth one",
+    "why does the la-2a have a lamp inside",
+    "the needle drops quickly and then creeps back very slowly after she stops singing",
+    "lamp and light sensor volume smoother",
+    "a night light glows brighter when you sing louder and that turns you down, is that real"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "izotope.com",
+      "url": "https://izotope.com/community/blog/serial-compression-vocals",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Serial compression",
+      "url": "https://en.wikipedia.org/wiki/Serial_compression",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "theproaudiofiles.com",
+      "url": "https://theproaudiofiles.com/types-of-compressors/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

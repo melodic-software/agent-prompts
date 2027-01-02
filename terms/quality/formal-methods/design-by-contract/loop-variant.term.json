@@ -1,0 +1,38 @@
+{
+  "term": "Loop variant",
+  "aka": ["termination measure", "variant function"],
+  "meaning": "A number that gets smaller every time a repeated block of code runs and cannot fall forever, which proves that the repetition must stop.",
+  "definition": "Well-founded measure that strictly decreases each iteration, proving loop termination.",
+  "phrases": [
+    "prove that my while block cannot run forever",
+    "verifier asks for a value that decreases in each iteration",
+    "what shrinks every round and guarantees an end",
+    "program hangs for some inputs, i want to be sure the repeating part ends",
+    "dafny complains that the decreases expression might not decrease",
+    "i write down high minus low each round and see 16, 8, 4, 2, 1",
+    "decreasing number proves repetition stops",
+    "every breath blows out at least one candle, so it has to be over at some point"
+  ],
+  "examples": [
+    {
+      "work": "Dafny",
+      "kind": "software",
+      "year": null,
+      "how": "Programmers can state it in a clause that says what decreases."
+    }
+  ],
+  "sources": [
+    {
+      "title": "cmu-program-analysis.github.io",
+      "url": "https://cmu-program-analysis.github.io/2024/resources/program-analysis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Loop variant",
+      "url": "https://en.wikipedia.org/wiki/Loop_variant",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

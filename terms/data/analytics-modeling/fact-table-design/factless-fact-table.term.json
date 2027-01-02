@@ -13,15 +13,14 @@
     "event log without any amounts",
     "stamp card at the gym, just that i was there, no weights, no money"
   ],
-  "examples": [
-    {
-      "work": "The Data Warehouse Toolkit",
-      "kind": "book",
-      "year": 1996,
-      "how": "Uses student attendance as an example."
-    }
-  ],
+  "examples": [],
   "sources": [
+    {
+      "title": "Factless Fact Tables – Kimball Group",
+      "url": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/factless-fact-table/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
     {
       "title": "Understand star schema and the importance for Power BI - Microsoft Learn",
       "url": "https://learn.microsoft.com/en-us/power-bi/guidance/star-schema",
@@ -29,15 +28,9 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Fact table - Wikipedia",
+      "title": "Fact table",
       "url": "https://en.wikipedia.org/wiki/Fact_table",
       "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Factless Fact Tables – Kimball Group",
-      "url": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/factless-fact-table/",
-      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

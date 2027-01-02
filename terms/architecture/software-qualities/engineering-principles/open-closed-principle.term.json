@@ -15,27 +15,15 @@
   ],
   "examples": [
     {
-      "work": "Clean Architecture",
-      "kind": "book",
-      "year": 2017,
-      "how": "Robert C. Martin presents it as a driving force of architecture"
-    },
-    {
       "work": "Object-Oriented Software Construction",
       "kind": "book",
       "year": 1988,
       "how": "Bertrand Meyer introduced the principle in this book"
-    },
-    {
-      "work": "Visual Studio Code",
-      "kind": "software",
-      "year": null,
-      "how": "Extensions add languages and tools without editing the editor itself"
     }
   ],
   "sources": [
     {
-      "title": "Open–closed principle – Wikipedia",
+      "title": "Open-closed principle",
       "url": "https://en.wikipedia.org/wiki/Open-closed_principle",
       "kind": "reference",
       "checked": "2027-01-01"

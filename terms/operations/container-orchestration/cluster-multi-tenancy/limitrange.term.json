@@ -13,14 +13,7 @@
     "per container min max default, namespace",
     "canteen rule, nobody takes more than two scoops, and if you say nothing you get one"
   ],
-  "examples": [
-    {
-      "work": "Kubernetes",
-      "kind": "software",
-      "year": null,
-      "how": "Applies it whenever a pod is created in the namespace."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Limit Ranges",

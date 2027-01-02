@@ -19,12 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Allows one per table, by default on the primary key."
-    },
-    {
-      "work": "MySQL",
-      "kind": "software",
-      "year": null,
-      "how": "InnoDB stores each table in primary key order."
     }
   ],
   "sources": [

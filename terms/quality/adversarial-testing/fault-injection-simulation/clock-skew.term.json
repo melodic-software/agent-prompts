@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "Designing Data-Intensive Applications",
-      "kind": "book",
-      "year": 2017,
-      "how": "Shows how wrong clocks make last write wins lose data."
-    },
-    {
       "work": "CockroachDB",
       "kind": "software",
       "year": null,
       "how": "Requires server clocks to stay within a configured maximum offset."
-    },
-    {
-      "work": "Kerberos",
-      "kind": "software",
-      "year": null,
-      "how": "Rejects requests if the clocks of client and server differ too much."
     }
   ],
   "sources": [
@@ -47,7 +35,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Clock synchronization (Wikipedia)",
+      "title": "Clock synchronization",
       "url": "https://en.wikipedia.org/wiki/Clock_synchronization",
       "kind": "reference",
       "checked": "2027-01-01"

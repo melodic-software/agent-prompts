@@ -13,14 +13,7 @@
     "tone math reusing its own output",
     "like sourdough, a bit of the last batch always goes into the next, only with sound"
   ],
-  "examples": [
-    {
-      "work": "Web Audio API",
-      "kind": "standard",
-      "year": 2021,
-      "how": "Includes a node for general filters of this kind."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Web Audio API (W3C)",

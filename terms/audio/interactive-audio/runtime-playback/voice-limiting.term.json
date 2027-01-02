@@ -1,0 +1,38 @@
+{
+  "term": "Voice limiting",
+  "aka": ["polyphony limiting", "voice limit", "polyphony cap"],
+  "meaning": "There is a fixed maximum for how many noises or notes can be heard at once overall, so the device does not get overloaded.",
+  "definition": "Cap on the number of voices an audio engine or instrument plays simultaneously.",
+  "phrases": [
+    "sound crackles when hundreds of things happen at once",
+    "set a maximum for everything that plays at the same time",
+    "an old game console could only play a few notes together",
+    "my phone game stutters once too many things make noise, i need an overall cap",
+    "the game boy could only do four things at a time for all its music and effects",
+    "at some point nothing new can be heard because too much is already playing",
+    "total cap on all playing noises",
+    "a bus with 32 seats for noises, when it is full nobody else gets on"
+  ],
+  "examples": [
+    {
+      "work": "Super Nintendo Entertainment System",
+      "kind": "device",
+      "year": null,
+      "how": "Its sound chip plays at most eight voices at once."
+    }
+  ],
+  "sources": [
+    {
+      "title": "polyphony, SFZ Format",
+      "url": "https://sfzformat.com/opcodes/polyphony/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "docs.unity.com",
+      "url": "https://docs.unity.com/en-us/engine/6000.7/manual/audio/optimization/audio-threads/voice-count",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

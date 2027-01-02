@@ -13,14 +13,7 @@
     "evict lowest use count",
     "library sells off the books with the fewest loan stamps in them"
   ],
-  "examples": [
-    {
-      "work": "Redis",
-      "kind": "software",
-      "year": null,
-      "how": "Offers approximate versions among its eviction policies."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Redis: Key eviction",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: Least frequently used",
+      "title": "Least frequently used",
       "url": "https://en.wikipedia.org/wiki/Least_frequently_used",
       "kind": "reference",
       "checked": "2027-01-01"

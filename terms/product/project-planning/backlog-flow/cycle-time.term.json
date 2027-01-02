@@ -13,20 +13,7 @@
     "started to finished days per ticket",
     "from kneading until out of the oven, not from when the customer phoned"
   ],
-  "examples": [
-    {
-      "work": "The Kanban Guide",
-      "kind": "standard",
-      "year": 2020,
-      "how": "Names it as one of the four required measures of flow."
-    },
-    {
-      "work": "Jira",
-      "kind": "software",
-      "year": null,
-      "how": "Its control chart shows how long items took."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "The Kanban Guide",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "en.wikipedia.org",
+      "title": "Cycle time",
       "url": "https://en.wikipedia.org/wiki/Cycle_time",
       "kind": "reference",
       "checked": "2027-01-01"

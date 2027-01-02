@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Specification by Example",
-      "kind": "book",
-      "year": 2011,
-      "how": "Gojko Adzic describes the practice through case studies of teams."
-    },
-    {
       "work": "Cucumber",
       "kind": "software",
       "year": null,
@@ -35,7 +29,7 @@
   ],
   "sources": [
     {
-      "title": "Specification by example - Wikipedia",
+      "title": "Specification by example",
       "url": "https://en.wikipedia.org/wiki/Specification_by_example",
       "kind": "reference",
       "checked": "2027-01-01"

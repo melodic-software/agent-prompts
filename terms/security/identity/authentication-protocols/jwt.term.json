@@ -13,20 +13,7 @@
     "three part base64 login string dots",
     "is it pronounced jot? the dotted token thing from the login tutorial"
   ],
-  "examples": [
-    {
-      "work": "RFC 7519: JSON Web Token",
-      "kind": "standard",
-      "year": 2015,
-      "how": "Defines the format and its registered statements."
-    },
-    {
-      "work": "Kubernetes",
-      "kind": "software",
-      "year": null,
-      "how": "Service accounts prove who they are with such signed strings."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 7519: JSON Web Token (JWT)",

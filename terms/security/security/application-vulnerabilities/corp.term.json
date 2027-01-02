@@ -13,14 +13,7 @@
     "same-site header for images and files",
     "photo with a note on the back, only for our house, but for web files"
   ],
-  "examples": [
-    {
-      "work": "Firefox",
-      "kind": "software",
-      "year": null,
-      "how": "Blocks a file when its server's rule excludes the page that asks"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Fetch Standard, WHATWG",

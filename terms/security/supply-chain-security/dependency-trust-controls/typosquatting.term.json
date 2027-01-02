@@ -13,14 +13,7 @@
     "wrong letter library name malware",
     "street seller with adibas shoes, except it is code you download"
   ],
-  "examples": [
-    {
-      "work": "Backstabber's Knife Collection",
-      "kind": "paper",
-      "year": 2020,
-      "how": "Study of malicious packages, in which misleading names are a frequent trick."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "SLSA: Threats and mitigations",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: Typosquatting",
+      "title": "Typosquatting",
       "url": "https://en.wikipedia.org/wiki/Typosquatting",
       "kind": "reference",
       "checked": "2027-01-01"

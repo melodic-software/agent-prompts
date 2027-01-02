@@ -1,0 +1,31 @@
+{
+  "term": "Modal mu-calculus",
+  "aka": ["modal μ-calculus", "mu-calculus"],
+  "meaning": "A small but very powerful language for rules about how systems move between states, built from \"after some or every move\" plus definitions that refer to themselves.",
+  "definition": "Modal logic with least and greatest fixed-point operators, subsuming most temporal logics.",
+  "phrases": [
+    "logic with least and greatest fixed points for system behavior",
+    "one logic into which the other branching and linear time logics translate",
+    "formulas that refer to themselves to say \"forever\" or \"eventually\"",
+    "neither the until formulas nor the branching ones can express my property, i need something stronger",
+    "mcrl2 formulas that begin with mu x or nu x",
+    "greek letter in front of a variable, boxes and diamonds with action names inside",
+    "recursive formulas for transition graphs",
+    "assembler of rule languages, tiny, unreadable, but all the others can be turned into it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "mcrl2.org",
+      "url": "https://www.mcrl2.org/web/user_manual/fundamentals/a_dash_of_infinity.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Modal mu-calculus",
+      "url": "https://en.wikipedia.org/wiki/Modal_mu-calculus",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

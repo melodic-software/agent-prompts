@@ -13,20 +13,7 @@
     "build table, then probe table",
     "mail room, first label pigeonholes with staff names, then drop each letter in the right one"
   ],
-  "examples": [
-    {
-      "work": "Apache Spark",
-      "kind": "software",
-      "year": null,
-      "how": "Can join by sending a small table's hash table to all workers."
-    },
-    {
-      "work": "PostgreSQL",
-      "kind": "software",
-      "year": null,
-      "how": "Shows it in query plans as \"Hash Join\"."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "PostgreSQL documentation: Planner/Optimizer",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Hash join (Wikipedia)",
+      "title": "Hash join",
       "url": "https://en.wikipedia.org/wiki/Hash_join",
       "kind": "reference",
       "checked": "2027-01-01"

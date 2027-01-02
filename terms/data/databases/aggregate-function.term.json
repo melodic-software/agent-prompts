@@ -1,0 +1,37 @@
+{
+  "term": "Aggregate function",
+  "aka": [],
+  "meaning": "A calculation that turns many table lines into one number, such as the total, the average or how many there are.",
+  "definition": "Function that computes one summary value from a set of rows.",
+  "phrases": [
+    "get the total of a column for each customer",
+    "count how many orders per month in a table",
+    "one average number from thousands of lines",
+    "i need one total per region instead of every sale listed",
+    "excel style sum or average but inside a database query",
+    "i write count(*) with group by and get one line per group",
+    "sum count average over many rows",
+    "teacher wants the class average from the marks table"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GitHub - dbt-labs/dbt-utils: Utility functions for dbt projects. · GitHub",
+      "url": "https://github.com/dbt-labs/dbt-utils",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Scale | Vega-Lite",
+      "url": "https://vega.github.io/vega-lite/docs/scale.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

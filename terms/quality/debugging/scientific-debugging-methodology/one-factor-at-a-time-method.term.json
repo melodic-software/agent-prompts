@@ -1,0 +1,43 @@
+{
+  "term": "One-factor-at-a-time method",
+  "aka": ["OFAT", "one change at a time", "one-factor-at-a-time", "change one thing at a time"],
+  "meaning": "While hunting for the cause of a fault, you try a single tweak, look, and undo it before the next, so you know exactly which tweak mattered.",
+  "definition": "Procedure that changes a single factor per run, used in debugging to test one suspected cause.",
+  "phrases": [
+    "fixed the bug but I don't know which of my edits did it",
+    "how to find the cause of a fault step by step",
+    "swapping cables and settings at once while the Wi-Fi is broken",
+    "printer works again, but i fiddled with everything, so next time i'm stuck again",
+    "finding the bad bulb in a christmas light string by swapping them in turn",
+    "add-on off, restart, still broken, back on again, now the next one",
+    "troubleshooting, single tweak, then undo",
+    "mechanic: i swap the plug, listen, put the old one back, then try the coil"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "microsoft.github.io",
+      "url": "https://microsoft.github.io/code-with-engineering-playbook/automated-testing/performance-testing/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedesignconcepts.wordpress.com",
+      "url": "https://gamedesignconcepts.wordpress.com/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "One-factor-at-a-time method",
+      "url": "https://en.wikipedia.org/wiki/One-factor-at-a-time_method",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "kromatic.com",
+      "url": "https://kromatic.com/real-startup-book/5-out-of-the-box/ab-testing/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

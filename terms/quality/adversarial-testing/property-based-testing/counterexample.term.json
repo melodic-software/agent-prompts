@@ -13,20 +13,7 @@
     "one example that disproves claim",
     "lawyer here, i need the one exception that ruins a rule claiming always"
   ],
-  "examples": [
-    {
-      "work": "QuickCheck: A Lightweight Tool for Random Testing of Haskell Programs",
-      "kind": "paper",
-      "year": 2000,
-      "how": "The tool reports the input for which a stated rule fails."
-    },
-    {
-      "work": "Hypothesis",
-      "kind": "software",
-      "year": null,
-      "how": "It prints the simplest input found that fails the test."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Test.QuickCheck",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Counterexample - Wikipedia",
+      "title": "Counterexample",
       "url": "https://en.wikipedia.org/wiki/Counterexample",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -1,0 +1,31 @@
+{
+  "term": "GameDay",
+  "aka": ["game day"],
+  "meaning": "We pick a date, break part of our own system on purpose, and watch whether the staff, their tools and their instructions cope.",
+  "definition": "Planned exercise that injects or simulates failure to test systems, people and procedures.",
+  "phrases": [
+    "practice a real outage with the whole team before one happens",
+    "we never know if our emergency instructions work until something breaks",
+    "company switches off its own servers on a planned afternoon to practice",
+    "backups exist on paper, i want to really switch something off and see",
+    "the fire drill at school, bell rings on a planned day, only with servers",
+    "tuesday at ten we pull the plug on one database and everyone has to react",
+    "planned failure exercise, whole team",
+    "in the army we hold maneuvers before it gets serious, what do computer people do"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "AWS Well-Architected: Game day",
+      "url": "https://wa.aws.amazon.com/wellarchitected/2020-07-02T19-33-23/wat.concept.gameday.en.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "learn.microsoft.com",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/reliability/disaster-recovery",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

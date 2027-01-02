@@ -13,20 +13,7 @@
     "combine tiny files on a schedule",
     "pouring all the nearly empty shampoo bottles into one, but for table storage"
   ],
-  "examples": [
-    {
-      "work": "Apache Iceberg",
-      "kind": "software",
-      "year": null,
-      "how": "Provides a maintenance action that rewrites small data files."
-    },
-    {
-      "work": "Delta Lake",
-      "kind": "software",
-      "year": null,
-      "how": "Its OPTIMIZE command merges small files into larger ones."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Optimizations - Delta Lake Documentation",

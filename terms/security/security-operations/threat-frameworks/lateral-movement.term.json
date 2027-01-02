@@ -13,20 +13,7 @@
     "hacker hopping between internal computers",
     "burglar who goes from flat to flat once he's past the front door of the building"
   ],
-  "examples": [
-    {
-      "work": "Sandworm",
-      "kind": "book",
-      "year": 2019,
-      "how": "Describes how NotPetya spread between computers inside company networks."
-    },
-    {
-      "work": "MITRE ATT&CK",
-      "kind": "website",
-      "year": null,
-      "how": "Lists it as a tactic with its known techniques."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Lateral Movement, Tactic TA0008 (MITRE ATT&CK)",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Lateral movement (Wikipedia)",
+      "title": "Lateral movement (cybersecurity)",
       "url": "https://en.wikipedia.org/wiki/Lateral_movement_(cybersecurity)",
       "kind": "reference",
       "checked": "2027-01-01"

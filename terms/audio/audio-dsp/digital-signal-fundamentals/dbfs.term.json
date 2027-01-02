@@ -1,0 +1,43 @@
+{
+  "term": "dBFS",
+  "aka": ["decibels relative to full scale"],
+  "meaning": "The scale on the level meters of recording software, where zero at the top is the most a file can hold and everything else is a minus number.",
+  "definition": "Unit of digital signal level in decibels relative to full scale, the maximum being 0.",
+  "phrases": [
+    "why are the volume numbers in my editor all negative",
+    "what level should my recording hit, minus six or minus twelve",
+    "meter turns red at zero in my sound software",
+    "my podcast only reaches minus thirty on the display, is that too quiet",
+    "the bar in audacity runs from minus 60 up to 0, what are these units",
+    "the green bar climbs to 0 and then a little red light stays on",
+    "negative level numbers, zero is maximum",
+    "why does zero mean as loud as possible on the computer and not silent"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "izotope.com",
+      "url": "https://izotope.com/community/blog/what-are-lufs",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "tonmeister.ca",
+      "url": "https://www.tonmeister.ca/main/textbook/intro_to_sound_recordingch11.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DBFS",
+      "url": "https://en.wikipedia.org/wiki/DBFS",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "masteringbox.com",
+      "url": "https://www.masteringbox.com/learn/decibel",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

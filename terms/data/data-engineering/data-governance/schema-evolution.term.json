@@ -13,26 +13,7 @@
     "change table columns over time safely",
     "our questionnaire gets a new question every year, how do the earlier answers still fit in"
   ],
-  "examples": [
-    {
-      "work": "Designing Data-Intensive Applications",
-      "kind": "book",
-      "year": 2017,
-      "how": "A chapter on encoding explains how formats cope with changing fields."
-    },
-    {
-      "work": "Apache Avro",
-      "kind": "software",
-      "year": null,
-      "how": "Resolves differences between the writer's and the reader's schema."
-    },
-    {
-      "work": "Protocol Buffers",
-      "kind": "software",
-      "year": null,
-      "how": "Numbered fields let old and new programs exchange messages."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Schema Evolution and Compatibility for Schema Registry",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: Schema evolution",
+      "title": "Schema evolution",
       "url": "https://en.wikipedia.org/wiki/Schema_evolution",
       "kind": "reference",
       "checked": "2027-01-01"

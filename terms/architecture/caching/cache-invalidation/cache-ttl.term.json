@@ -13,20 +13,7 @@
     "seconds until stored value expires",
     "how many days do leftovers stay good in the fridge, except it is data"
   ],
-  "examples": [
-    {
-      "work": "RFC 1035: Domain Names",
-      "kind": "standard",
-      "year": 1987,
-      "how": "Gives each name record a time for which it may be cached."
-    },
-    {
-      "work": "Redis",
-      "kind": "software",
-      "year": null,
-      "how": "Keys can be given a time span after which they vanish."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Prompt caching (Claude documentation)",

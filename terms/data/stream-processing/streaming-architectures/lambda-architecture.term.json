@@ -13,20 +13,7 @@
     "slow exact path plus fast path",
     "not the amazon thing, the one with a slow road and a fast road for the same data"
   ],
-  "examples": [
-    {
-      "work": "Designing Data-Intensive Applications",
-      "kind": "book",
-      "year": 2017,
-      "how": "Discusses the design and its drawbacks."
-    },
-    {
-      "work": "Big Data",
-      "kind": "book",
-      "year": 2015,
-      "how": "Nathan Marz and James Warren build the book around this design."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "The Dataflow Model (VLDB 2015)",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Lambda architecture (Wikipedia)",
+      "title": "Lambda architecture",
       "url": "https://en.wikipedia.org/wiki/Lambda_architecture",
       "kind": "reference",
       "checked": "2027-01-01"

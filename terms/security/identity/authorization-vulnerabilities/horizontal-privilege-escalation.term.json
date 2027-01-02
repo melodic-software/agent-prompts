@@ -13,14 +13,7 @@
     "same level user reads other accounts",
     "mailman here, it's like my mailbox key opening every other box on the wall"
   ],
-  "examples": [
-    {
-      "work": "2011 Citigroup data breach",
-      "kind": "event",
-      "year": 2011,
-      "how": "Attackers reportedly changed account numbers in web addresses to see other customers."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Privilege escalation",

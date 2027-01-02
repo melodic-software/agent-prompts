@@ -1,0 +1,49 @@
+{
+  "term": "Virtual machine",
+  "aka": ["VM"],
+  "meaning": "A pretend computer that runs inside a real one, with its own separate system and programs.",
+  "definition": "Software-defined computer running its own operating system on hardware shared through a hypervisor.",
+  "phrases": [
+    "run Windows inside a window on my Mac",
+    "split one big server into several separate computers",
+    "try risky software in a separate system on my PC",
+    "need linux for class but cannot wipe my windows laptop",
+    "like parallels or virtualbox, a whole pc in a window",
+    "i see a desktop booting inside another desktop",
+    "fake computer inside computer software",
+    "my kid calls it a computer dreaming it is another computer"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Basic Principles Of Information Protection",
+      "url": "https://web.mit.edu/Saltzer/www/publications/protection/Basic.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Saltzer and Schroeder, The Protection of Information in Computer Systems",
+      "url": "https://www.cs.virginia.edu/~evans/cs551/saltzer/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Local-first software: You own your data, in spite of the cloud",
+      "url": "https://www.inkandswitch.com/essay/local-first/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AWS Glossary - AWS Glossary",
+      "url": "https://docs.aws.amazon.com/glossary/latest/reference/glos-chap.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Test naming convention",
+  "aka": ["test naming"],
+  "meaning": "An agreed pattern for what to call each check, so that its title alone tells which situation it covers and what should happen.",
+  "definition": "Agreed pattern for test names, often unit, scenario and expected behavior.",
+  "phrases": [
+    "a check called test7 failed and nobody knows what it means",
+    "how should I title my checks so failures explain themselves",
+    "our team titles checks like withdraw_overdrawn_isRejected",
+    "the report says testfoo2 failed, i want titles that tell me what went wrong",
+    "roy osherove's pattern, method, then situation, then what should happen, with underscores",
+    "all our tests start with should, then a whole sentence without spaces",
+    "consistent descriptive titles for tests",
+    "what do i write on the jar so everyone knows what's in that test"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Unit testing best practices - Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-best-practices",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "khorikov.org",
+      "url": "https://khorikov.org/posts/2021-02-25-test-naming-conventions/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Variance reduction",
+  "aka": [],
+  "meaning": "Results jump around so much that small gains stay hidden; you calm the numbers with extra information, instead of waiting for many more visitors.",
+  "definition": "Methods that remove explainable noise from experiment metrics, raising statistical power for the same sample size.",
+  "phrases": [
+    "get a clear test result without waiting for more traffic",
+    "a few huge spenders make my test results jump around",
+    "use what we knew about users before the test to sharpen results",
+    "our improvement is probably real but it drowns in noise and we can't get more users",
+    "microsoft bing trick that subtracts each person's past behavior to make tests quicker",
+    "the error bars are so wide that i can't see if anything changed",
+    "narrower error bars, same sample size",
+    "baker: every oven bakes differently, how do i even that out to compare two doughs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "microsoft.com",
+      "url": "https://www.microsoft.com/en-us/research/articles/deep-dive-into-variance-reduction/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Improving the Sensitivity of Online Controlled Experiments by Utilizing Pre-Experiment Data",
+      "url": "https://exp-platform.com/Documents/2013-02-CUPED-ImprovingSensitivityOfControlledExperiments.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "statsig.com",
+      "url": "https://www.statsig.com/glossary/cuped",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

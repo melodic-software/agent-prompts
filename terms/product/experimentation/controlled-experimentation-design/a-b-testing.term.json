@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Trustworthy Online Controlled Experiments",
-      "kind": "book",
-      "year": 2020,
-      "how": "A practical guide to running these experiments on websites and apps"
-    },
-    {
-      "work": "Firebase A/B Testing",
-      "kind": "software",
-      "year": null,
-      "how": "Lets app developers compare variants on groups of their users"
-    },
-    {
       "work": "Optimizely",
       "kind": "software",
       "year": null,
@@ -41,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "A/B testing - Wikipedia",
+      "title": "A/B testing",
       "url": "https://en.wikipedia.org/wiki/A/B_testing",
       "kind": "reference",
       "checked": "2027-01-01"

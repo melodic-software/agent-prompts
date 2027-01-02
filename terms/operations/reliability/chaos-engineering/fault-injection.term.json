@@ -13,20 +13,7 @@
     "simulate errors in test deliberately",
     "electrician here, i pull one wire and watch what the machine does, how do programmers do it"
   ],
-  "examples": [
-    {
-      "work": "Chaos Monkey",
-      "kind": "software",
-      "year": null,
-      "how": "Netflix's tool switches off running servers at random."
-    },
-    {
-      "work": "Jepsen",
-      "kind": "software",
-      "year": null,
-      "how": "Tests databases while it cuts their network connections."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CWE-476: NULL Pointer Dereference",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Fault injection (Wikipedia)",
+      "title": "Fault injection",
       "url": "https://en.wikipedia.org/wiki/Fault_injection",
       "kind": "reference",
       "checked": "2027-01-01"

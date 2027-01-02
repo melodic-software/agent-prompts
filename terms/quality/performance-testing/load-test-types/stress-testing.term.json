@@ -19,12 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Its torture test loads the processor heavily to reveal unstable computers."
-    },
-    {
-      "work": "stress-ng",
-      "kind": "software",
-      "year": null,
-      "how": "Loads many parts of a computer heavily on purpose."
     }
   ],
   "sources": [
@@ -38,12 +32,6 @@
       "title": "sre.google",
       "url": "https://sre.google/sre-book/testing-reliability/",
       "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "dev.to",
-      "url": "https://dev.to/gatling/stress-testing-how-to-push-software-beyond-its-limits-and-build-unbreakable-systems-2f5b",
-      "kind": "community",
       "checked": "2027-01-01"
     }
   ]

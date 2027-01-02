@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "CodeQL",
-      "kind": "software",
-      "year": null,
-      "how": "Offers taint tracking in its libraries for security queries."
-    },
-    {
       "work": "Perl",
       "kind": "software",
       "year": null,
       "how": "Its taint mode blocks unsafe use of outside data while running."
-    },
-    {
-      "work": "Pysa",
-      "kind": "software",
-      "year": null,
-      "how": "Follows untrusted data through Python code to dangerous functions."
     }
   ],
   "sources": [

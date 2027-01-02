@@ -13,14 +13,7 @@
     "who belongs to whom, ids only",
     "the strings between the pins on the detective's board, without the photos"
   ],
-  "examples": [
-    {
-      "work": "Building a Scalable Data Warehouse with Data Vault 2.0",
-      "kind": "book",
-      "year": 2015,
-      "how": "Explains links as one of the three basic table types."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Bridge tables – AutomateDV documentation",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Data vault modeling - Wikipedia",
+      "title": "Data vault modeling",
       "url": "https://en.wikipedia.org/wiki/Data_vault_modeling",
       "kind": "reference",
       "checked": "2027-01-01"

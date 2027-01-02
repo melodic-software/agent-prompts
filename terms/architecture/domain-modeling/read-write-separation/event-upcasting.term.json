@@ -13,20 +13,7 @@
     "old record transformed while loading",
     "someone reads old letters aloud in modern words, and the paper stays as it is"
   ],
-  "examples": [
-    {
-      "work": "Axon Framework",
-      "kind": "software",
-      "year": null,
-      "how": "Offers upcasters that convert old events while loading"
-    },
-    {
-      "work": "Marten",
-      "kind": "software",
-      "year": null,
-      "how": "Can transform old event data when it is read"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Events Versioning",

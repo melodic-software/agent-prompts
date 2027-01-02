@@ -13,20 +13,7 @@
     "exact results, no wrong numbers",
     "the butcher's scale has to show the true weight, and so should our program"
   ],
-  "examples": [
-    {
-      "work": "ISO/IEC 25010:2023",
-      "kind": "standard",
-      "year": 2023,
-      "how": "Lists it as one of three parts of functional suitability"
-    },
-    {
-      "work": "Intel Pentium processor",
-      "kind": "device",
-      "year": null,
-      "how": "Early chips returned slightly wrong results for certain divisions"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "LLMs-as-Judges: A Comprehensive Survey on LLM-based Evaluation Methods",

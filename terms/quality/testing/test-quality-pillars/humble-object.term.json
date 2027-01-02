@@ -13,20 +13,7 @@
     "move logic out of gui",
     "waiter class just carries plates, kitchen class does the cooking, why split it so"
   ],
-  "examples": [
-    {
-      "work": "Clean Architecture",
-      "kind": "book",
-      "year": 2017,
-      "how": "Uses the pattern to separate screens from the code that prepares their content."
-    },
-    {
-      "work": "xUnit Test Patterns",
-      "kind": "book",
-      "year": 2007,
-      "how": "Catalogs the pattern with variants for dialogs, threads and other awkward code."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Specification pattern",

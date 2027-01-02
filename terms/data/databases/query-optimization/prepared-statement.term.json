@@ -21,12 +21,6 @@
       "how": "Java programs use its PreparedStatement interface."
     },
     {
-      "work": "PHP Data Objects",
-      "kind": "software",
-      "year": null,
-      "how": "Its prepare and execute methods separate the query from the values."
-    },
-    {
       "work": "PostgreSQL",
       "kind": "software",
       "year": null,
@@ -41,7 +35,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Prepared statement (Wikipedia)",
+      "title": "Prepared statement",
       "url": "https://en.wikipedia.org/wiki/Prepared_statement",
       "kind": "reference",
       "checked": "2027-01-01"

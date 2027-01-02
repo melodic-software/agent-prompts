@@ -13,14 +13,7 @@
     "graded results order quality number",
     "as a teacher i give more marks for the best answer standing first than fifth"
   ],
-  "examples": [
-    {
-      "work": "Cumulated Gain-Based Evaluation of IR Techniques",
-      "kind": "paper",
-      "year": 2002,
-      "how": "Järvelin and Kekäläinen present the measure and its normalized form."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Distractor Generation in Multiple-Choice Tasks: A Survey of Methods, Datasets, and Evaluation",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Discounted cumulative gain",
+      "title": "Normalized discounted cumulative gain",
       "url": "https://en.wikipedia.org/wiki/Normalized_discounted_cumulative_gain",
       "kind": "reference",
       "checked": "2027-01-01"

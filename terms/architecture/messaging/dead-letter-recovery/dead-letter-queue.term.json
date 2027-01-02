@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Enterprise Integration Patterns",
-      "kind": "book",
-      "year": 2003,
-      "how": "Describes the dead letter channel as a pattern."
-    },
-    {
       "work": "Amazon SQS",
       "kind": "software",
       "year": null,
@@ -41,7 +35,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Dead letter queue (Wikipedia)",
+      "title": "Dead letter queue",
       "url": "https://en.wikipedia.org/wiki/Dead_letter_queue",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Oracle Database",
-      "kind": "software",
-      "year": null,
-      "how": "Shows it in execution plans as \"TABLE ACCESS FULL\"."
-    },
-    {
       "work": "PostgreSQL",
       "kind": "software",
       "year": null,
@@ -41,7 +35,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Full table scan (Wikipedia)",
+      "title": "Full table scan",
       "url": "https://en.wikipedia.org/wiki/Full_table_scan",
       "kind": "reference",
       "checked": "2027-01-01"

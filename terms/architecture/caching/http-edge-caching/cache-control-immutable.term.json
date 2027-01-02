@@ -13,14 +13,7 @@
     "skip recheck on reload header",
     "carved in stone, dear browser, so please stop asking me if it is still the same"
   ],
-  "examples": [
-    {
-      "work": "RFC 8246: HTTP Immutable Responses",
-      "kind": "standard",
-      "year": 2017,
-      "how": "Defines the directive."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 8246: HTTP Immutable Responses",

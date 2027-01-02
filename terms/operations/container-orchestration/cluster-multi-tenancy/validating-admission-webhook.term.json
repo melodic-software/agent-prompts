@@ -13,20 +13,7 @@
     "external yes no check on create",
     "customs officer may wave the suitcase through or stop it, but never repacks it"
   ],
-  "examples": [
-    {
-      "work": "Kubernetes",
-      "kind": "software",
-      "year": null,
-      "how": "Calls registered webhooks before it stores an object."
-    },
-    {
-      "work": "OPA Gatekeeper",
-      "kind": "software",
-      "year": null,
-      "how": "Checks Kubernetes objects against policies through an admission webhook."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Dynamic Admission Control",

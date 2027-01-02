@@ -13,17 +13,10 @@
     "javascript base object changed by input",
     "someone dented the cookie cutter and now every cookie has the same dent, in javascript"
   ],
-  "examples": [
-    {
-      "work": "jQuery",
-      "kind": "software",
-      "year": null,
-      "how": "Its deep copy function once let crafted data change the shared prototype."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Prototype pollution (Wikipedia)",
+      "title": "Prototype pollution",
       "url": "https://en.wikipedia.org/wiki/Prototype_pollution",
       "kind": "reference",
       "checked": "2027-01-01"

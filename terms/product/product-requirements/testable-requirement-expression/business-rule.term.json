@@ -29,21 +29,21 @@
   ],
   "sources": [
     {
+      "title": "Kimball Dimensional Modeling Techniques - Kimball Group",
+      "url": "https://www.kimballgroup.com/wp-content/uploads/2013/08/2013.09-Kimball-Dimensional-Modeling-Techniques11.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
       "title": "Use tactical DDD to design microservices",
       "url": "https://learn.microsoft.com/en-us/azure/architecture/microservices/model/tactical-ddd",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "Business rule - Wikipedia",
+      "title": "Business rule",
       "url": "https://en.wikipedia.org/wiki/Business_rule",
       "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Kimball Dimensional Modeling Techniques - Kimball Group",
-      "url": "https://www.kimballgroup.com/wp-content/uploads/2013/08/2013.09-Kimball-Dimensional-Modeling-Techniques11.pdf",
-      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

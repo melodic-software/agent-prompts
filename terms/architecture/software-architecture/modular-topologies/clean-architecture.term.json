@@ -1,0 +1,31 @@
+{
+  "term": "Clean architecture",
+  "aka": [],
+  "meaning": "A program built in rings: business rules sit in the middle and know nothing about the screen, database or framework in the outer rings.",
+  "definition": "Robert C. Martin's concentric-layer architecture, in which source code follows the dependency rule.",
+  "phrases": [
+    "keep business rules free of the database and web framework",
+    "swap the database without touching the core of our app",
+    "diagram of colored circles with all arrows pointing to the center",
+    "framework got outdated and our business rules are stuck inside it, which ring structure prevents that",
+    "uncle bob's picture with four rings, entities in the middle and web stuff outside",
+    "my android tutorial has folders domain, data and presentation, and domain imports nothing",
+    "rings, use cases inside, frameworks outside",
+    "tidy house style for programs, the valuables in the innermost room, gadgets by the door"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "pub.dev",
+      "url": "https://pub.dev/packages/local_first_sync",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hexagonal architecture (software)",
+      "url": "https://en.wikipedia.org/wiki/Hexagonal_architecture_(software)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

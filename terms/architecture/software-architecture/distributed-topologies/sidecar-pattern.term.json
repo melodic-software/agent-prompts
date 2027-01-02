@@ -13,20 +13,7 @@
     "extra container alongside app, same pod",
     "motorcycle with a little passenger seat bolted to it, but for server programs"
   ],
-  "examples": [
-    {
-      "work": "Dapr",
-      "kind": "software",
-      "year": null,
-      "how": "Offers building blocks to an application through a process beside it."
-    },
-    {
-      "work": "Istio",
-      "kind": "software",
-      "year": null,
-      "how": "In its classic mode, a proxy runs beside every service."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Sidecar pattern",

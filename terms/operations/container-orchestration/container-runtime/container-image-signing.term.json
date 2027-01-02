@@ -1,0 +1,31 @@
+{
+  "term": "Container image signing",
+  "aka": ["image signing"],
+  "meaning": "Our team puts a digital seal on every packaged server application that we publish, so that anyone who runs it can prove who made it and that nobody swapped it.",
+  "definition": "Artifact signing applied to a container image digest, verifiable by registries, clusters and users.",
+  "phrases": [
+    "only let Kubernetes run images that our own pipeline produced",
+    "someone could replace our image in the registry and nobody would notice",
+    "prove that a Docker image comes from the vendor before deploying it",
+    "a hacker with our docker hub password could upload a fake server app",
+    "red hat's container downloads carry a seal that podman can check before starting them",
+    "i run cosign on my pushed docker thing and it wants a key password",
+    "seal docker images, prove publisher",
+    "customs puts a lead seal on shipping boxes, do docker ones get that as well"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "kubernetes.io",
+      "url": "https://kubernetes.io/blog/2023/06/29/container-image-signature-verification/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "octopus.com",
+      "url": "https://octopus.com/devops/devops-approach/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

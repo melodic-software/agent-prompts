@@ -13,14 +13,7 @@
     "sorted document ids per word",
     "like a class register for a word: in which books was it present"
   ],
-  "examples": [
-    {
-      "work": "Apache Lucene",
-      "kind": "software",
-      "year": null,
-      "how": "Stores for every term the documents that contain it."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Search Engines: Information Retrieval in Practice",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "en.wikipedia.org",
+      "title": "Postings list",
       "url": "https://en.wikipedia.org/wiki/Postings_list",
       "kind": "reference",
       "checked": "2027-01-01"

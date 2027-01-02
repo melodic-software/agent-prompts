@@ -13,14 +13,7 @@
     "rows of input and expected output",
     "maths sheet with question column and answer column, the computer marks it downward"
   ],
-  "examples": [
-    {
-      "work": "Go standard library",
-      "kind": "software",
-      "year": null,
-      "how": "Many of its own tests loop over a list of cases."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Go Wiki: TableDrivenTests",

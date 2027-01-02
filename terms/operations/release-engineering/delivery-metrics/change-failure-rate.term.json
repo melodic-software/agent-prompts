@@ -13,31 +13,18 @@
     "share of releases causing trouble",
     "surgeons count operations that go wrong, what do programmers count"
   ],
-  "examples": [
-    {
-      "work": "Accelerate",
-      "kind": "book",
-      "year": 2018,
-      "how": "Uses it as one of four measures of software delivery."
-    },
-    {
-      "work": "DORA State of DevOps reports",
-      "kind": "website",
-      "year": null,
-      "how": "Compare teams by this and related delivery measures."
-    }
-  ],
+  "examples": [],
   "sources": [
+    {
+      "title": "DORA's software delivery performance metrics",
+      "url": "https://dora.dev/guides/dora-metrics/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
     {
       "title": "GitOps",
       "url": "https://en.wikipedia.org/wiki/GitOps",
       "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "DORA's software delivery performance metrics",
-      "url": "https://dora.dev/guides/dora-metrics/",
-      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

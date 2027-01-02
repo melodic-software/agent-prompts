@@ -13,20 +13,7 @@
     "how old are these numbers",
     "is there a best before date for tables, like on milk"
   ],
-  "examples": [
-    {
-      "work": "dbt",
-      "kind": "software",
-      "year": null,
-      "how": "It can check how old the source tables are and warn."
-    },
-    {
-      "work": "Monte Carlo",
-      "kind": "software",
-      "year": null,
-      "how": "It alerts people when a table is not updated as usual."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Source freshness, dbt documentation",

@@ -1,0 +1,37 @@
+{
+  "term": "Audio dither",
+  "aka": ["Dither", "dithering"],
+  "meaning": "Very faint hiss that is added on purpose before a recording is saved with fewer loudness steps, so that quiet fade-outs stay smooth instead of turning gritty.",
+  "definition": "Low-level noise added before bit depth reduction to decorrelate quantization error from the signal.",
+  "phrases": [
+    "should I add noise when exporting from 24 to 16 bit",
+    "reverb tail sounds gritty and breaks up at the very end",
+    "why would a mastering engineer add hiss to a finished song",
+    "the last second of my fade turns to gravel after i save for cd",
+    "those pow-r options in logic's bounce window, what are they for",
+    "i switch it on, hear a tiny fizz, and the ending gets smooth",
+    "tiny noise before lowering resolution",
+    "painters sprinkle fine dots to hide color steps, does sound have that too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "dpamicrophones.com",
+      "url": "https://www.dpamicrophones.com/dictionary/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dither",
+      "url": "https://en.wikipedia.org/wiki/Dither",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "masteringbox.com",
+      "url": "https://www.masteringbox.com/learn/audio-dithering",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

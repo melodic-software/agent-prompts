@@ -13,26 +13,7 @@
     "share of interfaces in package",
     "what part of this kitchen is recipe cards and what part is cooked food"
   ],
-  "examples": [
-    {
-      "work": "Clean Architecture",
-      "kind": "book",
-      "year": 2017,
-      "how": "Plots it against instability to judge components."
-    },
-    {
-      "work": "JDepend",
-      "kind": "software",
-      "year": null,
-      "how": "Calculates it for each Java package."
-    },
-    {
-      "work": "NDepend",
-      "kind": "software",
-      "year": null,
-      "how": "Reports it for each .NET assembly."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "ArchUnit User Guide",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Software package metrics - Wikipedia",
+      "title": "Software package metrics",
       "url": "https://en.wikipedia.org/wiki/Software_package_metrics",
       "kind": "reference",
       "checked": "2027-01-01"

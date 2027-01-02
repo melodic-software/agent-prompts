@@ -1,0 +1,31 @@
+{
+  "term": "Subtitle timing",
+  "aka": ["Subtitle synchronization", "subtitle spotting", "spotting", "cueing"],
+  "meaning": "Deciding exactly when each line of dialogue text appears and disappears at the bottom of the screen, so it matches the speech and can be read.",
+  "definition": "Setting each subtitle's in and out times to match speech, shot changes and reading speed.",
+  "phrases": [
+    "text at the bottom of the movie comes too late after the voice",
+    "make the words on screen appear exactly when the actor speaks",
+    "foreign series shows the punch line before the actor says it",
+    "captions vanish before i finish reading, how long should each one stay",
+    "on netflix the lines at the bottom change right when the camera cuts, how is that done",
+    "the words on the film are two seconds behind the mouths",
+    "when captions appear and disappear",
+    "as a drummer i come in on the beat, how do i land film text on the voice"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Timed Text Style Guide: Subtitle Timing Guidelines (Netflix)",
+      "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/360051554394-Timed-Text-Style-Guide-Subtitle-Timing-Guidelines",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Subtitle Guidelines - BBC",
+      "url": "https://www.bbc.co.uk/accessibility/forproducts/guides/subtitles/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

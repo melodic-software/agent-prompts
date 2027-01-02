@@ -13,14 +13,7 @@
     "shared proxies may store this response",
     "free newspaper on the train, read it and leave it for the next one, as a web setting"
   ],
-  "examples": [
-    {
-      "work": "RFC 9111: HTTP Caching",
-      "kind": "standard",
-      "year": 2022,
-      "how": "Defines the directive and its effect on shared caches."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 9111: HTTP Caching",

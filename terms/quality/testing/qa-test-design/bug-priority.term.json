@@ -13,20 +13,7 @@
     "repair order, urgent first",
     "i'm a plumber, a small drip at the mayor's goes before the flooded shed"
   ],
-  "examples": [
-    {
-      "work": "Bugzilla",
-      "kind": "software",
-      "year": null,
-      "how": "Bug reports have separate fields for priority and severity."
-    },
-    {
-      "work": "Jira",
-      "kind": "software",
-      "year": null,
-      "how": "Issues carry a priority that teams use to order work."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Understanding a Bug (Bugzilla)",

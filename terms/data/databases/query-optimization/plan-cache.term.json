@@ -13,20 +13,7 @@
     "reuse compiled query, no replanning",
     "like knowing the road to grandma's by heart, no studying the map each visit"
   ],
-  "examples": [
-    {
-      "work": "MongoDB",
-      "kind": "software",
-      "year": null,
-      "how": "Remembers the winning plan for each query shape."
-    },
-    {
-      "work": "SQL Server",
-      "kind": "software",
-      "year": null,
-      "how": "Keeps compiled plans in memory for reuse."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Microsoft Learn: Query processing architecture guide",

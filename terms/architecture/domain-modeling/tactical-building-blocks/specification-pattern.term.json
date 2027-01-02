@@ -13,20 +13,7 @@
     "reusable true or false rule objects",
     "bouncer's checks, old enough, on the list, not drunk, each on its own card"
   ],
-  "examples": [
-    {
-      "work": "Domain-Driven Design",
-      "kind": "book",
-      "year": 2003,
-      "how": "Explains it with overdue invoices and with packing chemicals into containers."
-    },
-    {
-      "work": "Spring Data JPA",
-      "kind": "software",
-      "year": null,
-      "how": "Developers combine reusable query conditions as objects."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Specification pattern",

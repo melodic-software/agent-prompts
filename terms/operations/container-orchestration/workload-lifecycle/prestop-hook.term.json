@@ -13,14 +13,7 @@
     "command ahead of sigterm, pod lifecycle",
     "before she goes home the shop assistant turns the sign on the door to closed"
   ],
-  "examples": [
-    {
-      "work": "Kubernetes",
-      "kind": "software",
-      "year": null,
-      "how": "Containers can declare an action to run before they are stopped."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Pod Lifecycle (Kubernetes documentation)",

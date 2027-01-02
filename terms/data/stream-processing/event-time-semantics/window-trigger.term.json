@@ -13,32 +13,7 @@
     "rule for when to send totals",
     "the oven bell that says take the cookies out now, but for hourly totals"
   ],
-  "examples": [
-    {
-      "work": "Streaming Systems",
-      "kind": "book",
-      "year": 2018,
-      "how": "Explains when results are sent out, with many diagrams."
-    },
-    {
-      "work": "The Dataflow Model",
-      "kind": "paper",
-      "year": 2015,
-      "how": "Presents it as the answer to when results are emitted."
-    },
-    {
-      "work": "Apache Beam",
-      "kind": "software",
-      "year": null,
-      "how": "Lets users combine early, on-time and late firings."
-    },
-    {
-      "work": "Apache Flink",
-      "kind": "software",
-      "year": null,
-      "how": "Each window type has a default one that users can replace."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Apache Beam Programming Guide",

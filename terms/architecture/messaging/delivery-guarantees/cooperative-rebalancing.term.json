@@ -13,20 +13,7 @@
     "partition handover without full stop",
     "new colleague takes over two of my customers, the others do not even notice"
   ],
-  "examples": [
-    {
-      "work": "Apache Kafka",
-      "kind": "software",
-      "year": null,
-      "how": "Consumers can keep reading partitions that do not move."
-    },
-    {
-      "work": "Kafka Streams",
-      "kind": "software",
-      "year": null,
-      "how": "Uses it to avoid stopping all tasks when instances change."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "KIP-429: Kafka Consumer Incremental Rebalance Protocol",

@@ -13,17 +13,10 @@
     "how many digits after 99 uptime",
     "boss wants five nineties of uptime, what does he mean"
   ],
-  "examples": [
-    {
-      "work": "Site Reliability Engineering",
-      "kind": "book",
-      "year": 2016,
-      "how": "Google's book uses it to discuss how reliable services should be."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Nines (engineering) (Wikipedia)",
+      "title": "Nines (engineering)",
       "url": "https://en.wikipedia.org/wiki/Nines_(engineering)",
       "kind": "reference",
       "checked": "2027-01-01"

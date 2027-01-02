@@ -13,29 +13,10 @@
     "scanner for third-party code risks",
     "x-ray for a ready meal that shows every bought-in ingredient and recall, for apps"
   ],
-  "examples": [
-    {
-      "work": "Dependabot",
-      "kind": "software",
-      "year": null,
-      "how": "Warns about vulnerable libraries in a project and proposes updates."
-    },
-    {
-      "work": "OWASP Dependency-Check",
-      "kind": "software",
-      "year": null,
-      "how": "Compares a project's libraries with a public database of known vulnerabilities."
-    },
-    {
-      "work": "Snyk",
-      "kind": "software",
-      "year": null,
-      "how": "Reports known vulnerabilities and licenses of a project's open source parts."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Wikipedia: Software composition analysis",
+      "title": "Software composition analysis",
       "url": "https://en.wikipedia.org/wiki/Software_composition_analysis",
       "kind": "reference",
       "checked": "2027-01-01"

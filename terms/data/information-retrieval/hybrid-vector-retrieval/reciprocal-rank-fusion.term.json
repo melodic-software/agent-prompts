@@ -13,26 +13,7 @@
     "hybrid search merging using places only",
     "like a sailing regatta where your finishing place in each race counts, not your time"
   ],
-  "examples": [
-    {
-      "work": "Reciprocal Rank Fusion outperforms Condorcet and individual Rank Learning Methods",
-      "kind": "paper",
-      "year": 2009,
-      "how": "Introduces the formula and tests it on shared research collections."
-    },
-    {
-      "work": "Azure AI Search",
-      "kind": "software",
-      "year": null,
-      "how": "Uses it to merge the results of hybrid queries."
-    },
-    {
-      "work": "Elasticsearch",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it to combine keyword and vector results."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Elasticsearch: Reciprocal rank fusion",

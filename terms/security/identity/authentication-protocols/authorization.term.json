@@ -13,24 +13,11 @@
     "who may do what after login",
     "everyone has a ticket, but only some may go backstage"
   ],
-  "examples": [
-    {
-      "work": "GitHub",
-      "kind": "website",
-      "year": null,
-      "how": "Repository roles decide who may read, change or administer a project."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "The Protection of Information in Computer Systems",
       "url": "https://web.mit.edu/Saltzer/www/publications/protection/Basic.html",
-      "kind": "academic",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "The Protection of Information in Computer Systems, University of Virginia copy",
-      "url": "https://www.cs.virginia.edu/~evans/cs551/saltzer/",
       "kind": "academic",
       "checked": "2027-01-01"
     },

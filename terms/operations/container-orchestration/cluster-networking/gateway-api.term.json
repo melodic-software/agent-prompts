@@ -13,26 +13,7 @@
     "ingress successor, httproute, gatewayclass",
     "landlord looks after the front door, tenants put their own name on the bell"
   ],
-  "examples": [
-    {
-      "work": "Envoy Gateway",
-      "kind": "software",
-      "year": null,
-      "how": "Implements these resources on top of the Envoy proxy."
-    },
-    {
-      "work": "Istio",
-      "kind": "software",
-      "year": null,
-      "how": "Accepts these resources to configure its traffic routing."
-    },
-    {
-      "work": "Kubernetes",
-      "kind": "software",
-      "year": null,
-      "how": "Its documentation presents it as the successor to Ingress."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Gateway API",

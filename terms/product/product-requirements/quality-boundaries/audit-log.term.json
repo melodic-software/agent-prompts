@@ -13,26 +13,7 @@
     "record who changed what when",
     "like the sign-out sheet for the chemicals cupboard, only for our files"
   ],
-  "examples": [
-    {
-      "work": "AWS CloudTrail",
-      "kind": "software",
-      "year": null,
-      "how": "Records account activity and calls to cloud services."
-    },
-    {
-      "work": "GitHub",
-      "kind": "website",
-      "year": null,
-      "how": "Organizations can review the actions their members performed."
-    },
-    {
-      "work": "Google Workspace",
-      "kind": "software",
-      "year": null,
-      "how": "Administrators can search records of user and administrator activity."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Audit trail",

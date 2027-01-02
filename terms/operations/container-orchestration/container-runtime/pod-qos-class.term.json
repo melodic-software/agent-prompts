@@ -13,14 +13,7 @@
     "three ranks from requests and limits",
     "first class, economy and standby, but for programs on a server"
   ],
-  "examples": [
-    {
-      "work": "Kubernetes",
-      "kind": "software",
-      "year": null,
-      "how": "Shows a QoS class in the status of every pod."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Pod Quality of Service Classes",

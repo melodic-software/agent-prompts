@@ -13,23 +13,10 @@
     "code parts easy to check separately",
     "i'm an electrician, does software have spots where i can hold my meter"
   ],
-  "examples": [
-    {
-      "work": "ISO/IEC 25010",
-      "kind": "standard",
-      "year": 2011,
-      "how": "Lists it as a part of maintainability."
-    },
-    {
-      "work": "Working Effectively with Legacy Code",
-      "kind": "book",
-      "year": 2004,
-      "how": "Shows how to bring old code under test by breaking dependencies."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Software testability (Wikipedia)",
+      "title": "Software testability",
       "url": "https://en.wikipedia.org/wiki/Software_testability",
       "kind": "reference",
       "checked": "2027-01-01"

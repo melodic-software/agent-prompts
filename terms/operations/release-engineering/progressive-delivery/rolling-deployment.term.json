@@ -13,20 +13,7 @@
     "replace servers one by one",
     "changing the tires while the bus keeps driving, one wheel at a time"
   ],
-  "examples": [
-    {
-      "work": "Amazon ECS",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as a way to replace running containers"
-    },
-    {
-      "work": "Kubernetes",
-      "kind": "software",
-      "year": null,
-      "how": "Replaces the running copies of an application gradually by default"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Rolling deployments",

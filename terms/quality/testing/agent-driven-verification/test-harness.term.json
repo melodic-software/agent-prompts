@@ -1,0 +1,31 @@
+{
+  "term": "Test harness",
+  "aka": ["automated test harness"],
+  "meaning": "The surrounding setup that starts a piece of software, feeds it input, watches what it does and records the results, so that checks run without a person.",
+  "definition": "Drivers, stubs, data and tools that execute the system under test and record results.",
+  "phrases": [
+    "need a rig that starts my app, feeds it input and records results",
+    "check one module although the rest of the program does not exist yet",
+    "a script that launches the game, presses buttons and saves what happened",
+    "i wrote a motor controller and have no motor, something must feed it signals",
+    "like a car strapped on a rolling road, revved and measured, for software",
+    "one script starts the thing, pokes it, writes down what came back",
+    "scaffold that runs code records output",
+    "straps and reins around a program to lead it through its paces"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Testing Harnesses",
+      "url": "https://www.cs.hmc.edu/~markk/cs121.f07/supp/testharness.html",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Test harness",
+      "url": "https://en.wikipedia.org/wiki/Test_harness",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

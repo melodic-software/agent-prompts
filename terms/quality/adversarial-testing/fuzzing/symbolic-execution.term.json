@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Symbolic Execution and Program Testing",
-      "kind": "paper",
-      "year": 1976,
-      "how": "James King's paper describes the technique and the EFFIGY system."
-    },
-    {
-      "work": "angr",
-      "kind": "software",
-      "year": null,
-      "how": "Explores program binaries with symbols in place of inputs."
-    },
-    {
       "work": "KLEE",
       "kind": "software",
       "year": null,

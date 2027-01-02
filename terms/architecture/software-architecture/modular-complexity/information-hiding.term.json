@@ -13,20 +13,7 @@
     "keep likely changes behind one wall",
     "like a cook whose guests see the menu, not the recipe, so he can change it"
   ],
-  "examples": [
-    {
-      "work": "A Philosophy of Software Design",
-      "kind": "book",
-      "year": 2018,
-      "how": "Treats it as the key technique for deep modules."
-    },
-    {
-      "work": "On the Criteria To Be Used in Decomposing Systems into Modules",
-      "kind": "paper",
-      "year": 1972,
-      "how": "David Parnas's paper that made the principle known."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 9110: HTTP Semantics",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Information hiding - Wikipedia",
+      "title": "Information hiding",
       "url": "https://en.wikipedia.org/wiki/Information_hiding",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Design Patterns",
-      "kind": "book",
-      "year": 1994,
-      "how": "Advises readers to encapsulate what varies."
-    },
-    {
       "work": "Java",
       "kind": "software",
       "year": null,
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Encapsulation (computer programming) - Wikipedia",
+      "title": "Encapsulation (computer programming)",
       "url": "https://en.wikipedia.org/wiki/Encapsulation_(computer_programming)",
       "kind": "reference",
       "checked": "2027-01-01"

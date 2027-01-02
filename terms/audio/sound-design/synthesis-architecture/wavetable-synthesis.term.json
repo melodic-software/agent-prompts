@@ -1,0 +1,38 @@
+{
+  "term": "Wavetable synthesis",
+  "aka": [],
+  "meaning": "An electronic instrument glides through a stored row of tiny wave shapes while a note is held, so its tone keeps changing, from soft to metallic.",
+  "definition": "Sound synthesis that loops single-cycle waveforms and interpolates between successive ones in a stored table.",
+  "phrases": [
+    "electronic note that keeps changing its character while I hold it",
+    "want a growling, moving bass for electronic music",
+    "what makes the sounds in Serum move and morph",
+    "my dubstep lead stays the same for the whole note, it should travel from hollow to nasty",
+    "ppg wave keyboard from eighties pop, glassy pads that shift by themselves",
+    "i see many little waves in a row in 3d and drag the position knob through them",
+    "scan through row of wave shapes",
+    "a flip book where every page is a slightly different buzz and i turn the pages"
+  ],
+  "examples": [
+    {
+      "work": "PPG Wave",
+      "kind": "device",
+      "year": null,
+      "how": "An early synthesizer that became known for scanning stored waves."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ableton.com",
+      "url": "https://www.ableton.com/en/live-manual/12/live-instrument-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wavetable synthesis",
+      "url": "https://en.wikipedia.org/wiki/Wavetable_synthesis",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

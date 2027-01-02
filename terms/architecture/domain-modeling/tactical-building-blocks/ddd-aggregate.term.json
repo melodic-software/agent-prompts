@@ -13,26 +13,7 @@
     "objects loaded and saved together",
     "a box of chocolates is sold as a whole, nobody gets a single piece"
   ],
-  "examples": [
-    {
-      "work": "Implementing Domain-Driven Design",
-      "kind": "book",
-      "year": 2013,
-      "how": "Gives rules for keeping them small."
-    },
-    {
-      "work": "Effective Aggregate Design",
-      "kind": "paper",
-      "year": 2011,
-      "how": "Argues for small ones in three essays."
-    },
-    {
-      "work": "Domain-Driven Design",
-      "kind": "book",
-      "year": 2003,
-      "how": "Introduces the pattern."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Use tactical DDD to design microservices",

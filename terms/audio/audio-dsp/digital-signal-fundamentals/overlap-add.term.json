@@ -1,0 +1,31 @@
+{
+  "term": "overlap-add",
+  "aka": ["OLA", "overlap-add method"],
+  "meaning": "A long sound is processed in short pieces that reach into each other; where they meet, the pieces are summed, so no seams are heard.",
+  "definition": "Block processing method that sums overlapping processed blocks into one continuous output signal.",
+  "phrases": [
+    "I process audio in chunks and hear a click at every border",
+    "put faded, overlapping pieces of sound back together without gaps",
+    "my frequency editing code works but the output pulses in volume",
+    "i edited my sound in slices, how do i glue them together without bumps",
+    "scipy has a function called oaconvolve, how does the oa trick join its chunks",
+    "the end of one chunk rings into the next, so i sum both parts there",
+    "sum chunk tails, no seams",
+    "lay strips partly over each other so you can't see the joint, for sound"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "cmtext.com",
+      "url": "https://cmtext.com/synthesis/chapter4_convolution.php",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "thewolfsound.com",
+      "url": "https://thewolfsound.com/fast-convolution-fft-based-overlap-add-overlap-save-partitioned/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

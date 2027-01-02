@@ -1,0 +1,62 @@
+{
+  "term": "Musical form",
+  "aka": [],
+  "meaning": "The overall plan of a piece: which parts come in which order, which return and which are new, such as first part, contrast, first part again.",
+  "definition": "Overall structure of a piece, defined by how sections repeat, contrast and vary.",
+  "phrases": [
+    "How is a piece of music divided into parts that return?",
+    "I have good ideas but no plan for the order of parts",
+    "What do letters like ABA mean for a piece of music?",
+    "i have a verse, a bridge and an ending, but how do i arrange them",
+    "bohemian rhapsody has no chorus, so how is it laid out",
+    "we drew coloured boxes for each part of the song at school",
+    "layout of sections in piece",
+    "architect looking for the floor plan of a symphony"
+  ],
+  "examples": [
+    {
+      "work": "Bohemian Rhapsody",
+      "kind": "music",
+      "year": 1975,
+      "how": "Contrasting sections follow one another without a recurring chorus."
+    },
+    {
+      "work": "Für Elise",
+      "kind": "music",
+      "year": 1867,
+      "how": "The famous opening returns between contrasting episodes."
+    },
+    {
+      "work": "Goldberg Variations",
+      "kind": "music",
+      "year": 1741,
+      "how": "An aria frames thirty variations."
+    }
+  ],
+  "sources": [
+    {
+      "title": "cde.ca.gov",
+      "url": "https://www.cde.ca.gov/be/st/ss/documents/caartsstandards.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "edu.gov.on.ca",
+      "url": "https://www.edu.gov.on.ca/eng/curriculum/elementary/arts18b09curr.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Musical form",
+      "url": "https://en.wikipedia.org/wiki/Musical_form",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "alanbelkinmusic.com",
+      "url": "https://alanbelkinmusic.com/wp-content/uploads/2024/09/PDF-InstructorSuggestions.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

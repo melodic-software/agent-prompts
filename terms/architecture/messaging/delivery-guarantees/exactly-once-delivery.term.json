@@ -13,20 +13,7 @@
     "no loss no duplicates guarantee network",
     "can the post swear that each letter comes one time, not zero, not two"
   ],
-  "examples": [
-    {
-      "work": "MQTT 3.1.1",
-      "kind": "standard",
-      "year": 2014,
-      "how": "Defines it between sender and receiver as quality of service level 2."
-    },
-    {
-      "work": "Google Cloud Pub/Sub",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as an option for pull subscriptions within a region."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Exactly-once delivery (Google Cloud Pub/Sub)",

@@ -13,14 +13,7 @@
     "frequency analysis slice by slice",
     "not one long exposure but a photo of the pitches every blink"
   ],
-  "examples": [
-    {
-      "work": "librosa",
-      "kind": "software",
-      "year": null,
-      "how": "Python library for audio analysis that offers it as a basic function."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Julius O. Smith III: Spectral Audio Signal Processing",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: Short-time Fourier transform",
+      "title": "Short-time Fourier transform",
       "url": "https://en.wikipedia.org/wiki/Short-time_Fourier_transform",
       "kind": "reference",
       "checked": "2027-01-01"

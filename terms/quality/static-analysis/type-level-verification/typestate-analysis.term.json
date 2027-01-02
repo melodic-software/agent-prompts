@@ -13,14 +13,7 @@
     "check order of method calls",
     "first coin, then button, then snack, can a program check that code keeps that order"
   ],
-  "examples": [
-    {
-      "work": "Typestate: A Programming Language Concept for Enhancing Software Reliability",
-      "kind": "paper",
-      "year": 1986,
-      "how": "Strom and Yemini introduce the idea of typestate."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "The Checker Framework Manual",

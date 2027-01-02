@@ -13,14 +13,7 @@
     "dots and slashes escape download folder",
     "i asked the librarian for shelf three, two steps back, and into the staff room"
   ],
-  "examples": [
-    {
-      "work": "Apache HTTP Server 2.4.49 flaw",
-      "kind": "event",
-      "year": 2021,
-      "how": "Crafted addresses reached files outside the website's folders."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CWE-22: Path Traversal",

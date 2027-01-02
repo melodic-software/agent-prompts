@@ -13,20 +13,7 @@
     "pod to pod firewall yaml",
     "wedding list of who is allowed to chat with whom, going by family badge"
   ],
-  "examples": [
-    {
-      "work": "Calico",
-      "kind": "software",
-      "year": null,
-      "how": "Enforces these rules and adds its own extended kinds."
-    },
-    {
-      "work": "Kubernetes",
-      "kind": "software",
-      "year": null,
-      "how": "Defines the object; a network plugin has to enforce it."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Network Policies",

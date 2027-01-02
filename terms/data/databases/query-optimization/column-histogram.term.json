@@ -13,20 +13,7 @@
     "value distribution buckets, skewed data, planner",
     "census style age groups with head counts, kept by the database for its own guessing"
   ],
-  "examples": [
-    {
-      "work": "Microsoft SQL Server",
-      "kind": "software",
-      "year": null,
-      "how": "Keeps one in each statistics object for its first column."
-    },
-    {
-      "work": "PostgreSQL",
-      "kind": "software",
-      "year": null,
-      "how": "Stores bucket boundaries per column when it analyzes a table."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "SQL Server: Statistics",

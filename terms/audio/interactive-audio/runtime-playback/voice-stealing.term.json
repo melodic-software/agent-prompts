@@ -1,0 +1,31 @@
+{
+  "term": "Voice stealing",
+  "aka": ["note stealing"],
+  "meaning": "When no more notes or noises fit in, a new one cuts off one that is still playing, such as the oldest or quietest.",
+  "definition": "Ending a playing voice to give it to a new sound because all voices are in use.",
+  "phrases": [
+    "held notes vanish when I press more keys on my synthesizer",
+    "let a new noise replace the quietest one still playing",
+    "old console music loses a part whenever I jump",
+    "the first notes of my long piano chord disappear when i keep playing with the pedal down",
+    "mega man's tune loses an instrument for a moment whenever i shoot",
+    "an explosion starts and the wind noise stops dead in the middle",
+    "new note kicks out the oldest",
+    "musical chairs for noises, the newcomer takes somebody's seat"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "ableton.com",
+      "url": "https://www.ableton.com/en/live-manual/12/live-instrument-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "dev.epicgames.com",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/sound-concurrency-reference-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

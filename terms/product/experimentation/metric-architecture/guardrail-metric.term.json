@@ -1,0 +1,37 @@
+{
+  "term": "Guardrail metric",
+  "aka": ["guardrail"],
+  "meaning": "While trying to improve one number, you also watch a few others that must not get worse, such as loading time or complaints, and stop the change if they do.",
+  "definition": "Metric an experiment is not meant to improve but must not degrade, such as latency or unsubscribes.",
+  "phrases": [
+    "signups improved but the page got slower and nobody noticed",
+    "numbers that must not drop while we test a new feature",
+    "new checkout sells more but refunds rise, how to catch that early",
+    "our winning test quietly broke something else, how do we get an alarm",
+    "airbnb holds back a launch when one of its other important numbers drops",
+    "the main number is green, but a red light warns that pages load slower",
+    "safety limits while testing changes",
+    "i want the soup hotter, but i watch that the bottom doesn't burn"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "microsoft.com",
+      "url": "https://www.microsoft.com/en-us/research/articles/how-to-evaluate-llms-a-complete-metric-framework/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Risk-Aware Product Decisions in A/B Tests with Multiple Metrics",
+      "url": "https://engineering.atspotify.com/2024/03/risk-aware-product-decisions-in-a-b-tests-with-multiple-metrics/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "statsig.com",
+      "url": "https://www.statsig.com/glossary/guardrail",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

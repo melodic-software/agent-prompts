@@ -13,20 +13,7 @@
     "automatic recording rate per endpoint",
     "birdwatcher: photograph every rare bird, but only each hundredth pigeon, adjusting as i go"
   ],
-  "examples": [
-    {
-      "work": "AWS X-Ray",
-      "kind": "software",
-      "year": null,
-      "how": "Offers sampling that raises its rate for a while when anomalies appear."
-    },
-    {
-      "work": "Jaeger",
-      "kind": "software",
-      "year": null,
-      "how": "Can recalculate sampling odds per service and operation from observed traffic."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Sampling (Jaeger documentation)",

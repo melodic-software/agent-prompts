@@ -19,18 +19,6 @@
       "kind": "standard",
       "year": 2010,
       "how": "European broadcast recommendation that states its maximum peak in this unit."
-    },
-    {
-      "work": "ITU-R BS.1770",
-      "kind": "standard",
-      "year": 2006,
-      "how": "Describes how true peak level is measured."
-    },
-    {
-      "work": "Youlean Loudness Meter",
-      "kind": "software",
-      "year": null,
-      "how": "Shows the true peak beside the loudness of a track."
     }
   ],
   "sources": [
@@ -41,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "dBFS - Wikipedia",
+      "title": "DBFS",
       "url": "https://en.wikipedia.org/wiki/DBFS",
       "kind": "reference",
       "checked": "2027-01-01"

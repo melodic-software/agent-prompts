@@ -1,0 +1,31 @@
+{
+  "term": "Capacity",
+  "aka": [],
+  "meaning": "The most that a system can hold or handle at once, such as users, stored records or requests, before it no longer meets its requirements.",
+  "definition": "Performance efficiency subcharacteristic: degree to which maximum limits, such as concurrent users, meet requirements.",
+  "phrases": [
+    "how many people can be logged in before our site gives up",
+    "find the upper limit of records our database can take",
+    "ticket site collapsed when too many fans arrived at the same time",
+    "before the big day i need a figure, how many orders per minute until we choke",
+    "zoom says the meeting is full at 100 people, what do you call that limit",
+    "it says the server is full and i am number 3000 in line",
+    "maximum users and records, system limit",
+    "how many people fit in the elevator before it beeps, but for our computers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "microsoft.github.io",
+      "url": "https://microsoft.github.io/code-with-engineering-playbook/design/design-patterns/non-functional-requirements-capture-guide/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ISO/IEC 25010 (ISO 25000 portal)",
+      "url": "https://iso25000.com/index.php/en/iso-25000-standards/iso-25010",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

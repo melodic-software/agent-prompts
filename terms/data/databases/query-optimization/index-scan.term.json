@@ -13,14 +13,7 @@
     "uses index, then fetches rows",
     "taxi driver looks up the street in the map register, gets square d4, drives there"
   ],
-  "examples": [
-    {
-      "work": "PostgreSQL",
-      "kind": "software",
-      "year": null,
-      "how": "Shows it in query plans as \"Index Scan\"."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Using EXPLAIN (PostgreSQL documentation)",

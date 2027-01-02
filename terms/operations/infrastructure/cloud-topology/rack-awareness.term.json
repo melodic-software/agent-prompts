@@ -19,12 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Spreads the copies of file blocks over more than one rack."
-    },
-    {
-      "work": "Apache Kafka",
-      "kind": "software",
-      "year": null,
-      "how": "Can spread the copies of a partition over different racks."
     }
   ],
   "sources": [

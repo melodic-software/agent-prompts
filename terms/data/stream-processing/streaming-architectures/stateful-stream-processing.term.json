@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "State Management in Apache Flink",
-      "kind": "paper",
-      "year": 2017,
-      "how": "Shows how an engine manages the memory of long-running jobs."
-    },
-    {
-      "work": "MillWheel: Fault-Tolerant Stream Processing at Internet Scale",
-      "kind": "paper",
-      "year": 2013,
-      "how": "Describes Google's framework with persistent state per key."
-    },
-    {
       "work": "Apache Flink",
       "kind": "software",
       "year": null,

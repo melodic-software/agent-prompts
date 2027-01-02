@@ -13,14 +13,7 @@
     "outage continues after trigger is gone",
     "somebody panics, breathes too fast and panics more from that, though the scare is long gone"
   ],
-  "examples": [
-    {
-      "work": "Metastable Failures in Distributed Systems",
-      "kind": "paper",
-      "year": 2021,
-      "how": "Names and describes this class of outage."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Metastable Failures in the Wild (USENIX OSDI 2022)",

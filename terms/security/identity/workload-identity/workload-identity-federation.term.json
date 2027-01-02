@@ -13,26 +13,7 @@
     "pipeline cloud login without stored key",
     "exchange student gets into our library with her home school's card, but for build robots"
   ],
-  "examples": [
-    {
-      "work": "GitHub Actions",
-      "kind": "software",
-      "year": null,
-      "how": "Jobs can exchange a signed token for cloud access"
-    },
-    {
-      "work": "Google Cloud",
-      "kind": "software",
-      "year": null,
-      "how": "Accepts identities from other clouds and build services"
-    },
-    {
-      "work": "PyPI",
-      "kind": "website",
-      "year": null,
-      "how": "Accepts package uploads from trusted build services without stored keys"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Workload Identity Federation, Google Cloud",

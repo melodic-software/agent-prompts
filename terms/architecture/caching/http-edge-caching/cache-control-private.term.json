@@ -13,14 +13,7 @@
     "only end user's browser may store",
     "postman may deliver this letter but not photocopy it for the neighbors"
   ],
-  "examples": [
-    {
-      "work": "RFC 9111: HTTP Caching",
-      "kind": "standard",
-      "year": 2022,
-      "how": "Defines the directive for responses meant for a single user."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 9111: HTTP Caching",

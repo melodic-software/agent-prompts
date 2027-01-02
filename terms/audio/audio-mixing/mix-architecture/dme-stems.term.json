@@ -1,0 +1,37 @@
+{
+  "term": "DME stems",
+  "aka": ["dialogue, music and effects stems", "D/M/E stems", "DM&E stems"],
+  "meaning": "The finished sound of a film delivered as three separate parts, speech, music and everything else, which together give the full soundtrack.",
+  "definition": "Separate dialogue, music and effects stems that sum to the full mix of a film or program.",
+  "phrases": [
+    "get the speech, score and sound effects as three separate files",
+    "TV channel wants the voices separate from everything else",
+    "re-edit a trailer without losing the score under the voices",
+    "the broadcaster wants three files, voices, score and noises, how do i deliver that",
+    "three volume sliders in a game menu, voices, music, effects, i need those as files for my movie",
+    "i mute one file and the actors are gone, mute the next and the violins are gone",
+    "finished film sound split in three",
+    "lawyer says we lost the rights to a song, can we swap it without touching voices or noises"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "support.apple.com",
+      "url": "https://support.apple.com/guide/final-cut-pro/ver90ba496f/10.6/mac/11.5.1",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "figma.com",
+      "url": "https://www.figma.com/resource-library/post-production-workflow/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "filmdaft.com",
+      "url": "https://filmdaft.com/post-production/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

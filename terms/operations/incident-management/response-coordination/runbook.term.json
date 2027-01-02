@@ -13,20 +13,7 @@
     "night alarm instructions, step by step",
     "i'm a cook, where's the recipe card for the server, the new guy needs it"
   ],
-  "examples": [
-    {
-      "work": "AWS Systems Manager",
-      "kind": "software",
-      "year": null,
-      "how": "Runs operational procedures stored as automation documents."
-    },
-    {
-      "work": "Azure Automation",
-      "kind": "software",
-      "year": null,
-      "how": "Runs scripted operational procedures on demand or on a schedule."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "docs.aws.amazon.com",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Runbook, Wikipedia",
+      "title": "Runbook",
       "url": "https://en.wikipedia.org/wiki/Runbook",
       "kind": "reference",
       "checked": "2027-01-01"

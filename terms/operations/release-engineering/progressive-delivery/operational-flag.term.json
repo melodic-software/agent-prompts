@@ -1,0 +1,31 @@
+{
+  "term": "Operational flag",
+  "aka": ["ops toggle", "ops flag"],
+  "meaning": "A switch lets the people who run the service turn down or turn off heavy extras while it is running, for example when too many visitors come.",
+  "definition": "Feature flag that operators use to control runtime behavior, such as disabling costly features under load.",
+  "phrases": [
+    "turn off expensive extras when the site gets too many visitors",
+    "let the people on duty change system behavior without a new version",
+    "shop hides recommendations on its busiest day to stay fast",
+    "when the servers sweat, the night shift should be able to switch off the costly search suggestions",
+    "netflix dialed down picture quality in 2020, our operators need a switch for that",
+    "too many visitors, so i flip pictures to low quality on the control page and the load drops",
+    "switch for operators during heavy load",
+    "captain closes the pool and the sauna when the generator is weak, how does a website do it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Feature Toggles (aka Feature Flags)",
+      "url": "https://martinfowler.com/articles/feature-toggles.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "statsig.com",
+      "url": "https://www.statsig.com/glossary/types-of-feature-flags",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

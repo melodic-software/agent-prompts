@@ -13,26 +13,7 @@
     "lowest isolation, no waiting, unsafe",
     "peeking over someone's shoulder while they are still scribbling and crossing out"
   ],
-  "examples": [
-    {
-      "work": "SQL-92",
-      "kind": "standard",
-      "year": 1992,
-      "how": "Defines it as the weakest of four isolation levels."
-    },
-    {
-      "work": "MySQL",
-      "kind": "software",
-      "year": null,
-      "how": "InnoDB offers it as its weakest isolation level."
-    },
-    {
-      "work": "SQL Server",
-      "kind": "software",
-      "year": null,
-      "how": "The NOLOCK table hint has the same effect for one table."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Microsoft Learn: Transaction locking and row versioning guide",

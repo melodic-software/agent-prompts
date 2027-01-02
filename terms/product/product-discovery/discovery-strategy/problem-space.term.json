@@ -1,0 +1,31 @@
+{
+  "term": "Problem space",
+  "aka": [],
+  "meaning": "Everything about customers' needs, troubles and situations, looked at on its own before anyone talks about features or how to build them.",
+  "definition": "Domain of customer needs, pains and context that a product could address, independent of any solution.",
+  "phrases": [
+    "our meetings jump to features before we understand what customers struggle with",
+    "what do you call the side that is only about needs, not ideas",
+    "keep a list of customer troubles apart from the list of features",
+    "we talk about buttons, and nobody can say what customers suffer from",
+    "nasa example where writing without gravity is the need and the pen comes later",
+    "left side of the board is only for troubles and wishes, no ideas allowed",
+    "needs only, no solutions yet",
+    "like a doctor who only listens to complaints and doesn't write a prescription yet"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "microsoft.com",
+      "url": "https://www.microsoft.com/en-us/research/articles/measurably-improve-your-product-by-combining-qualitative-and-quantitative-methods/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "kromatic.com",
+      "url": "https://kromatic.com/real-startup-book/3-generative-product-research/prioritization-games/card-sorting-features/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

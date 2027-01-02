@@ -13,14 +13,7 @@
     "forgotten open files sockets handles",
     "guests keep taking room keys and never return them, now the front desk has none"
   ],
-  "examples": [
-    {
-      "work": "Android Studio",
-      "kind": "software",
-      "year": null,
-      "how": "Its code checks warn when opened resources may never be closed."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "The Checker Framework Manual",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Resource leak (Wikipedia)",
+      "title": "Resource leak",
       "url": "https://en.wikipedia.org/wiki/Resource_leak",
       "kind": "reference",
       "checked": "2027-01-01"

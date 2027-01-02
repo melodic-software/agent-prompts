@@ -1,0 +1,31 @@
+{
+  "term": "Release flag",
+  "aka": ["release toggle"],
+  "meaning": "A temporary on-off switch in a program that keeps unfinished or unannounced work hidden from users, although its code is already live.",
+  "definition": "Temporary feature flag that hides unfinished or unannounced features in deployed code, decoupling deployment from release.",
+  "phrases": [
+    "put half-finished code live without anyone seeing it",
+    "turn on the new checkout on launch day without installing anything",
+    "our team merges daily but the new page must stay hidden",
+    "the new page is half done, but i don't want my work sitting apart for weeks",
+    "flickr hid half-finished parts of its site behind switches in the code",
+    "my code is online already, but nobody sees it until i set one value to true",
+    "temporary switch hides unfinished work",
+    "the statue already stands in the square under a cloth until the mayor pulls it off"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Release flags",
+      "url": "https://docs-prod.launchdarkly.com/home/flags/release",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Feature Toggles (aka Feature Flags)",
+      "url": "https://martinfowler.com/articles/feature-toggles.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

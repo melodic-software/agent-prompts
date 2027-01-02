@@ -13,20 +13,7 @@
     "bitmap of removed rows beside file",
     "crossing names off on a separate slip instead of reprinting the whole phone book"
   ],
-  "examples": [
-    {
-      "work": "Apache Iceberg",
-      "kind": "software",
-      "year": null,
-      "how": "Its table specification defines them for row-level deletes."
-    },
-    {
-      "work": "Delta Lake",
-      "kind": "software",
-      "year": null,
-      "how": "Can mark deleted rows in bitmaps instead of rewriting Parquet files."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "What are deletion vectors? - Delta Lake Documentation",

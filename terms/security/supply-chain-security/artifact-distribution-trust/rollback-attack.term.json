@@ -13,14 +13,7 @@
     "old signed version passed as new",
     "crook swaps my new door lock for last year's model, real brand, easy to pick"
   ],
-  "examples": [
-    {
-      "work": "A Look in the Mirror: Attacks on Package Managers",
-      "kind": "paper",
-      "year": 2008,
-      "how": "Shows how a malicious mirror can deliver outdated but correctly signed packages."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "The Update Framework Specification",
@@ -29,10 +22,10 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Security - The Update Framework",
-      "url": "https://theupdateframework.io/docs/security/",
-      "kind": "official",
-      "checked": "2027-01-01"
+      "title": "Trishank Karthik Kuppusamy, Vladimir Diaz and Justin Cappos",
+      "url": "https://cyber.nyu.edu/?p=1836",
+      "kind": "academic",
+      "checked": "2027-01-02"
     }
   ]
 }

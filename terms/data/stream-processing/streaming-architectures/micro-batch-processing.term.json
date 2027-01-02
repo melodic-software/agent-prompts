@@ -13,20 +13,7 @@
     "small chunks every second, nearly live",
     "an elevator that waits a moment to fill up instead of taking each person alone"
   ],
-  "examples": [
-    {
-      "work": "Discretized Streams: Fault-Tolerant Streaming Computation at Scale",
-      "kind": "paper",
-      "year": 2013,
-      "how": "Proposes streaming as a series of short, deterministic batch computations."
-    },
-    {
-      "work": "Apache Spark Structured Streaming",
-      "kind": "software",
-      "year": null,
-      "how": "Runs streaming queries as a series of small batch jobs by default."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Structured Streaming Programming Guide (Apache Spark)",

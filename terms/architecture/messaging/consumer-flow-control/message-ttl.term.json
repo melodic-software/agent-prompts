@@ -13,26 +13,7 @@
     "queued message expires after seconds",
     "best before date on the milk, but for notes waiting in a computer line"
   ],
-  "examples": [
-    {
-      "work": "Enterprise Integration Patterns",
-      "kind": "book",
-      "year": 2003,
-      "how": "Describes message expiration as a pattern."
-    },
-    {
-      "work": "Azure Service Bus",
-      "kind": "software",
-      "year": null,
-      "how": "Expired messages can be moved to the dead-letter queue."
-    },
-    {
-      "work": "RabbitMQ",
-      "kind": "software",
-      "year": null,
-      "how": "Time limits can be set for queues and for single messages."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Time-to-Live and Expiration (RabbitMQ)",

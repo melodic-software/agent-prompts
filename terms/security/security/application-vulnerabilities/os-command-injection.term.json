@@ -13,20 +13,7 @@
     "web form text reaches server shell",
     "i wrote 'and then unlock the door' after my pizza order and the house computer obeyed"
   ],
-  "examples": [
-    {
-      "work": "Shellshock",
-      "kind": "event",
-      "year": 2014,
-      "how": "Crafted web requests made the Bash shell run attackers' commands."
-    },
-    {
-      "work": "Damn Vulnerable Web Application",
-      "kind": "software",
-      "year": null,
-      "how": "A practice page pings an address and also runs what you add."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CWE-78: OS Command Injection",

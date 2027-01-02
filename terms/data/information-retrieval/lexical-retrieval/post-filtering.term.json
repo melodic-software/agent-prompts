@@ -13,20 +13,7 @@
     "remove unsuitable hits after searching",
     "like casting ten actors and only then asking who can ride a horse"
   ],
-  "examples": [
-    {
-      "work": "Azure AI Search",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as one mode for filters in vector queries."
-    },
-    {
-      "work": "Elasticsearch",
-      "kind": "software",
-      "year": null,
-      "how": "Can filter hits after the search while counts stay unaffected."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Azure AI Search: Filters in vector queries",

@@ -13,20 +13,7 @@
     "pod wants certain node label",
     "camper looks for a pitch with electricity, shade would be nice but is not a must"
   ],
-  "examples": [
-    {
-      "work": "Kubernetes Patterns",
-      "kind": "book",
-      "year": 2019,
-      "how": "Covers it among the ways to influence automated placement."
-    },
-    {
-      "work": "Kubernetes",
-      "kind": "software",
-      "year": null,
-      "how": "Pods can state required and preferred machine labels."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Assigning Pods to Nodes",

@@ -13,14 +13,7 @@
     "one time complete copy before streaming",
     "new colleague hears the whole story so far, from then on only the daily news"
   ],
-  "examples": [
-    {
-      "work": "Debezium",
-      "kind": "software",
-      "year": null,
-      "how": "By default copies existing rows on first start, then streams changes."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Debezium connector for PostgreSQL - Debezium Documentation",

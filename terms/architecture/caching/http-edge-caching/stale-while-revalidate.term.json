@@ -13,26 +13,7 @@
     "instant old page, refresh in background",
     "waiter brings yesterday's soup at once while the new pot is already cooking"
   ],
-  "examples": [
-    {
-      "work": "RFC 5861: HTTP Cache-Control Extensions for Stale Content",
-      "kind": "standard",
-      "year": 2010,
-      "how": "Defines the directive."
-    },
-    {
-      "work": "SWR",
-      "kind": "software",
-      "year": null,
-      "how": "This React library for data fetching is named after the pattern."
-    },
-    {
-      "work": "TanStack Query",
-      "kind": "software",
-      "year": null,
-      "how": "Shows cached data while it refetches in the background."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 5861: HTTP Cache-Control Extensions for Stale Content",

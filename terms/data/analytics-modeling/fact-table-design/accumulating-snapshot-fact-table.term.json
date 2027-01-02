@@ -13,25 +13,18 @@
     "order progress, one line, many dates",
     "patient sheet with arrived, examined, operated, sent home, all on one line"
   ],
-  "examples": [
-    {
-      "work": "The Data Warehouse Toolkit",
-      "kind": "book",
-      "year": 1996,
-      "how": "Presents it as one of the basic kinds of fact table."
-    }
-  ],
+  "examples": [],
   "sources": [
-    {
-      "title": "Fact table - Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Fact_table",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
     {
       "title": "Accumulating Snapshot Fact Tables – Kimball Group",
       "url": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/accumulating-snapshot-fact-table/",
-      "kind": "trade",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fact table",
+      "url": "https://en.wikipedia.org/wiki/Fact_table",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

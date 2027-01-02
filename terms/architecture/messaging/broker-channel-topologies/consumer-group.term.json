@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "Kafka: The Definitive Guide",
-      "kind": "book",
-      "year": 2017,
-      "how": "Explains how consumers in a group divide partitions."
-    },
-    {
       "work": "Apache Kafka",
       "kind": "software",
       "year": null,
       "how": "Consumers with the same group name share the partitions of a topic."
-    },
-    {
-      "work": "Redis Streams",
-      "kind": "software",
-      "year": null,
-      "how": "Offers groups of consumers that share the entries of a stream."
     }
   ],
   "sources": [

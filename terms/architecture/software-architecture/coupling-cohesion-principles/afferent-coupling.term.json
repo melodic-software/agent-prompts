@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Clean Architecture",
-      "kind": "book",
-      "year": 2017,
-      "how": "Called fan-in there, to calculate how stable a component is."
-    },
-    {
-      "work": "JDepend",
-      "kind": "software",
-      "year": null,
-      "how": "Lists it for each Java package."
-    },
-    {
       "work": "NDepend",
       "kind": "software",
       "year": null,
@@ -41,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Software package metrics - Wikipedia",
+      "title": "Software package metrics",
       "url": "https://en.wikipedia.org/wiki/Software_package_metrics",
       "kind": "reference",
       "checked": "2027-01-01"

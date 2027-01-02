@@ -13,14 +13,7 @@
     "one accountable owner per task",
     "two babysitters each thought the other had fed the baby, so pick one"
   ],
-  "examples": [
-    {
-      "work": "GitLab Handbook",
-      "kind": "website",
-      "year": null,
-      "how": "Explains how the company assigns one owner per project or decision."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Directly Responsible Individuals (DRI)",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Directly responsible individual",
+      "title": "Directly Responsible Individual",
       "url": "https://en.wikipedia.org/wiki/Directly_Responsible_Individual",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,14 +13,7 @@
     "many protective layers instead of one",
     "wear a belt and also suspenders, but for company computers"
   ],
-  "examples": [
-    {
-      "work": "NIST SP 800-53",
-      "kind": "standard",
-      "year": 2005,
-      "how": "Its catalog of safeguards includes this principle for system design"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Defense in depth, NIST glossary",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Defense in depth (computing), Wikipedia",
+      "title": "Defense in depth (computing)",
       "url": "https://en.wikipedia.org/wiki/Defense_in_depth_(computing)",
       "kind": "reference",
       "checked": "2027-01-01"

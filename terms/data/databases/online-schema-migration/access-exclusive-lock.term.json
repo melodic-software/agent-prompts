@@ -13,14 +13,7 @@
     "whole table closed, even reading",
     "closing the entire library, reading room too, just to move one shelf"
   ],
-  "examples": [
-    {
-      "work": "PostgreSQL",
-      "kind": "software",
-      "year": null,
-      "how": "Taken by DROP TABLE, TRUNCATE and many forms of ALTER TABLE."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "PostgreSQL documentation: Explicit Locking",

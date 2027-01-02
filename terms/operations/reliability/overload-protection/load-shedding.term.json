@@ -13,14 +13,7 @@
     "reject excess requests when overloaded",
     "power company cuts off a few districts so the entire grid does not go dark"
   ],
-  "examples": [
-    {
-      "work": "Envoy",
-      "kind": "software",
-      "year": null,
-      "how": "Its overload manager can refuse requests when resources run short."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Using load shedding to avoid overload (Amazon Builders' Library)",

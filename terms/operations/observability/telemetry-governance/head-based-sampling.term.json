@@ -13,20 +13,7 @@
     "keep percentage decided at first service",
     "doorman picks every hundredth guest for an interview on arrival, long before the party ends"
   ],
-  "examples": [
-    {
-      "work": "Dapper, a Large-Scale Distributed Systems Tracing Infrastructure",
-      "kind": "paper",
-      "year": 2010,
-      "how": "Google records only a small share of requests to keep the cost low."
-    },
-    {
-      "work": "OpenTelemetry",
-      "kind": "software",
-      "year": null,
-      "how": "Its SDKs can decide at the start of a trace whether to record it."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Sampling | OpenTelemetry",

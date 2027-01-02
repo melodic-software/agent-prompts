@@ -13,20 +13,7 @@
     "closed wall makes everything dull",
     "somebody put a pillow over the whole room next to mine"
   ],
-  "examples": [
-    {
-      "work": "Overwatch",
-      "kind": "game",
-      "year": 2016,
-      "how": "Sounds behind walls are muffled, so you can judge where enemies are."
-    },
-    {
-      "work": "Steam Audio",
-      "kind": "software",
-      "year": null,
-      "how": "Calculates how much scene geometry blocks each source."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Steam Audio: Steam Audio Source",

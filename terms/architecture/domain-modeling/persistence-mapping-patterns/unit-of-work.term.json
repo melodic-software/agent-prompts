@@ -13,29 +13,10 @@
     "track changes, then write once",
     "shopping basket for database edits, you only go to the till at the end"
   ],
-  "examples": [
-    {
-      "work": "Patterns of Enterprise Application Architecture",
-      "kind": "book",
-      "year": 2002,
-      "how": "Catalogs it among the object-relational behavioral patterns."
-    },
-    {
-      "work": "Entity Framework Core",
-      "kind": "software",
-      "year": null,
-      "how": "Its context tracks changed entities and saves them together."
-    },
-    {
-      "work": "SQLAlchemy",
-      "kind": "software",
-      "year": null,
-      "how": "Its session collects changes and flushes them to the database."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "en.wikipedia.org",
+      "title": "Unit of work",
       "url": "https://en.wikipedia.org/wiki/Unit_of_work",
       "kind": "reference",
       "checked": "2027-01-01"

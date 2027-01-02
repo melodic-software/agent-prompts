@@ -1,0 +1,44 @@
+{
+  "term": "Subtractive synthesis",
+  "aka": [],
+  "meaning": "Starting with a bright, buzzing electronic tone and carving away part of it with an adjustable filter until a warm bass or soft pad remains.",
+  "definition": "Sound synthesis that filters a harmonically rich oscillator signal, shaping it further with envelopes.",
+  "phrases": [
+    "how do old analog keyboards get that warm, round bass",
+    "want to turn a harsh buzz into a soft electronic tone",
+    "knob that makes an electronic note go from dull to bright",
+    "my keyboard preset is way too sharp and buzzy, what do i turn to make it mellow",
+    "first lesson on a minimoog: take the saw wave and close the filter",
+    "i turn the cutoff knob and the buzz gets rounder, like someone shutting a door on it",
+    "buzzy wave plus filter makes pad",
+    "a sculptor chips away at the block, here somebody chips away at a loud buzz"
+  ],
+  "examples": [
+    {
+      "work": "Minimoog",
+      "kind": "device",
+      "year": null,
+      "how": "Three oscillators pass through one filter whose movement shapes the tone."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ableton.com",
+      "url": "https://www.ableton.com/en/live-manual/12/live-instrument-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Subtractive synthesis",
+      "url": "https://en.wikipedia.org/wiki/Subtractive_synthesis",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "edmprod.com",
+      "url": "https://www.edmprod.com/electronic-music-production-glossary/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

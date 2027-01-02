@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Apache Atlas",
-      "kind": "software",
-      "year": null,
-      "how": "It shows how datasets were derived from one another."
-    },
-    {
-      "work": "dbt",
-      "kind": "software",
-      "year": null,
-      "how": "It draws a graph of how the models depend on each other."
-    },
-    {
       "work": "OpenLineage",
       "kind": "software",
       "year": null,
@@ -41,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: Data lineage",
+      "title": "Data lineage",
       "url": "https://en.wikipedia.org/wiki/Data_lineage",
       "kind": "reference",
       "checked": "2027-01-01"

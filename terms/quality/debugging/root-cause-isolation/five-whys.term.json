@@ -13,23 +13,10 @@
     "repeat question until deeper reason appears",
     "my four-year-old does it all day: but how come, but how come, but how come"
   ],
-  "examples": [
-    {
-      "work": "The Lean Startup",
-      "kind": "book",
-      "year": 2011,
-      "how": "Recommends the method to young companies for learning from problems."
-    },
-    {
-      "work": "Toyota Production System",
-      "kind": "book",
-      "year": 1978,
-      "how": "Taiichi Ohno explains it with a machine that stopped."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Five whys, Wikipedia",
+      "title": "Five whys",
       "url": "https://en.wikipedia.org/wiki/Five_whys",
       "kind": "reference",
       "checked": "2027-01-01"
@@ -38,12 +25,6 @@
       "title": "Atlassian: Incident postmortems",
       "url": "https://www.atlassian.com/incident-management/postmortem",
       "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>",
-      "url": "https://dev.to/feed/nickkeepkind",
-      "kind": "community",
       "checked": "2027-01-01"
     }
   ]

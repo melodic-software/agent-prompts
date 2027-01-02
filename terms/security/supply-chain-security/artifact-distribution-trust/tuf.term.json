@@ -13,20 +13,7 @@
     "hack-proof auto update blueprint",
     "at our bank vault, stamp and calendar have different keepers, do software updates too"
   ],
-  "examples": [
-    {
-      "work": "Survivable Key Compromise in Software Update Systems",
-      "kind": "paper",
-      "year": 2010,
-      "how": "The research paper in which the design was presented."
-    },
-    {
-      "work": "Sigstore",
-      "kind": "software",
-      "year": null,
-      "how": "Delivers its trusted keys to users by this framework."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "The Update Framework Specification",
@@ -36,12 +23,6 @@
     },
     {
       "title": "The Update Framework",
-      "url": "https://theupdateframework.io/",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "en.wikipedia.org",
       "url": "https://en.wikipedia.org/wiki/The_Update_Framework",
       "kind": "reference",
       "checked": "2027-01-01"

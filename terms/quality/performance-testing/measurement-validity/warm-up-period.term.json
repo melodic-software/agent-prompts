@@ -13,20 +13,7 @@
     "skip slow beginning of test",
     "singers hum a bit before the concert and nobody grades that, same for my program"
   ],
-  "examples": [
-    {
-      "work": "Virtual Machine Warmup Blows Hot and Cold",
-      "kind": "paper",
-      "year": 2017,
-      "how": "Studies how programs behave before they settle."
-    },
-    {
-      "work": "Java Microbenchmark Harness",
-      "kind": "software",
-      "year": null,
-      "how": "Runs separate rounds first and leaves them out of the result."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Virtual Machine Warmup Blows Hot and Cold",

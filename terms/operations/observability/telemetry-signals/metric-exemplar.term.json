@@ -13,26 +13,7 @@
     "sample request attached to chart point",
     "newspaper says rents rose and shows one real family as the case, same for a graph"
   ],
-  "examples": [
-    {
-      "work": "Grafana",
-      "kind": "software",
-      "year": null,
-      "how": "Shows them as marks on a chart that lead to traces."
-    },
-    {
-      "work": "OpenTelemetry",
-      "kind": "software",
-      "year": null,
-      "how": "Its metrics data model defines them."
-    },
-    {
-      "work": "Prometheus",
-      "kind": "software",
-      "year": null,
-      "how": "Can store them next to its time series."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Metrics Data Model, OpenTelemetry",

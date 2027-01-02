@@ -13,14 +13,7 @@
     "half the khz setting, pitch ceiling",
     "i record bats with 96,000 readings a second, how high a squeak still fits"
   ],
-  "examples": [
-    {
-      "work": "Compact Disc",
-      "kind": "device",
-      "year": null,
-      "how": "Sampling 44,100 times per second sets its limit at 22,050 hertz."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Web Audio API (W3C)",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Nyquist frequency - Wikipedia",
+      "title": "Nyquist frequency",
       "url": "https://en.wikipedia.org/wiki/Nyquist_frequency",
       "kind": "reference",
       "checked": "2027-01-01"

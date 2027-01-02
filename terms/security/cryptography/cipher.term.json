@@ -1,0 +1,37 @@
+{
+  "term": "Cipher",
+  "aka": [],
+  "meaning": "The exact recipe for turning readable text into secret text and back again.",
+  "definition": "Cryptographic algorithm for encryption and decryption with a key.",
+  "phrases": [
+    "secret code where each letter is shifted three places",
+    "recipe for scrambling a message and unscrambling it again",
+    "what is AES, the thing that does the actual scrambling",
+    "i want to pass notes in class that the teacher can't read",
+    "the caesar wheel or the german enigma machine's scrambling",
+    "letters come out jumbled and a keyword turns them back",
+    "algorithm to scramble text with key",
+    "is it a secret code or a zero, the word for the scrambling rule"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "2nd USENIX Conference on File and Storage Technologies — Technical Paper",
+      "url": "https://www.usenix.org/legacy/event/fast03/tech/full_papers/kallahalla/kallahalla_html/index.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "draft-pantos-hls-rfc8216bis-22",
+      "url": "https://datatracker.ietf.org/doc/html/draft-pantos-hls-rfc8216bis",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

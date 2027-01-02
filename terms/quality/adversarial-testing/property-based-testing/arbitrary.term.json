@@ -13,20 +13,7 @@
     "quickcheck setup for my own class",
     "like a cookie cutter for pretend customers that can also cut smaller ones"
   ],
-  "examples": [
-    {
-      "work": "fast-check",
-      "kind": "software",
-      "year": null,
-      "how": "Its building blocks for random test values carry this name."
-    },
-    {
-      "work": "QuickCheck",
-      "kind": "software",
-      "year": null,
-      "how": "A type class of this name supplies random values for each type."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Arbitraries | fast-check",

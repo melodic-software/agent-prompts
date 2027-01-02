@@ -13,14 +13,7 @@
     "plain fields class for api response",
     "an envelope cannot do anything, it just carries the letter"
   ],
-  "examples": [
-    {
-      "work": "Patterns of Enterprise Application Architecture",
-      "kind": "book",
-      "year": 2002,
-      "how": "Describes it as a pattern for remote calls"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Data transfer object",

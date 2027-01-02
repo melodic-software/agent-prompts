@@ -1,0 +1,31 @@
+{
+  "term": "Data warehouse",
+  "aka": ["DW", "DWH"],
+  "meaning": "One big company-wide collection of cleaned-up past records from all departments, kept apart from daily systems and used for reports.",
+  "definition": "Central store of integrated, historical data, organized for analysis and reporting.",
+  "phrases": [
+    "one place for company reports from all departments",
+    "reports slow down our live shop system",
+    "compare sales of the last ten years across all branches",
+    "analysts want years of history without hammering the checkout database",
+    "what snowflake or redshift is used for at big firms",
+    "every night a job copies yesterdays orders somewhere just for reporting",
+    "central historical store for company reporting",
+    "manager wants a giant archive room where all departments file old numbers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is a Data Lake? - Introduction to Data Lakes and Analytics - AWS",
+      "url": "https://aws.amazon.com/what-is/data-lake/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

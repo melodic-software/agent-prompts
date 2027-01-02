@@ -13,14 +13,7 @@
     "cdn seconds separate from browser seconds",
     "the shop may keep the cheese for a week, you at home only for a day"
   ],
-  "examples": [
-    {
-      "work": "RFC 9111: HTTP Caching",
-      "kind": "standard",
-      "year": 2022,
-      "how": "Defines the directive for shared caches."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 9111: HTTP Caching",

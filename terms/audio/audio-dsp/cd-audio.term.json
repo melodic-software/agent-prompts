@@ -1,0 +1,37 @@
+{
+  "term": "CD audio",
+  "aka": ["Compact disc digital audio", "CD-DA", "Red Book audio"],
+  "meaning": "The way music is stored on the shiny silver discs that were sold in shops, played by any disc player.",
+  "definition": "Optical disc audio format of two-channel 16-bit PCM at 44.1 kHz.",
+  "phrases": [
+    "how is music stored on shiny silver discs",
+    "burn a disc that plays in an old car stereo",
+    "old console games whose music plays from the disc itself",
+    "i want to make a mix disc for my dad's old stereo",
+    "like playstation games whose soundtrack plays in any stereo",
+    "my computer shows tracks with no normal files on the shiny disc",
+    "standard music disc 16 bit format",
+    "grandpa: the songs on those round mirrors from the record shop"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 9639: Free Lossless Audio Codec (FLAC)",
+      "url": "https://www.rfc-editor.org/rfc/rfc9639.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sega Saturn Architecture | A Practical Analysis",
+      "url": "https://www.copetti.org/writings/consoles/sega-saturn/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Audio sample rates in Premiere | Premiere",
+      "url": "https://helpx.adobe.com/premiere/desktop/organize-media/import-files/audio-sample-rates-in-premiere.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

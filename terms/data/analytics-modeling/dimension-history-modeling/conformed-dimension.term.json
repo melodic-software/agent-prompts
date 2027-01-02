@@ -13,31 +13,18 @@
     "same customer list for all departments",
     "both choirs need the same songbook, or else page twelve is a different song"
   ],
-  "examples": [
-    {
-      "work": "The Data Warehouse Lifecycle Toolkit",
-      "kind": "book",
-      "year": 1998,
-      "how": "Treats shared dimensions as the basis of an integrated warehouse."
-    },
-    {
-      "work": "The Data Warehouse Toolkit",
-      "kind": "book",
-      "year": 1996,
-      "how": "Uses shared dimensions to connect separate business processes."
-    }
-  ],
+  "examples": [],
   "sources": [
-    {
-      "title": "Dimension (data warehouse) - Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Dimension_(data_warehouse)",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
     {
       "title": "Conformed Dimensions – Kimball Group",
       "url": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/conformed-dimension/",
-      "kind": "trade",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dimension (data warehouse)",
+      "url": "https://en.wikipedia.org/wiki/Dimension_(data_warehouse)",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

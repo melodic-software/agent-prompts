@@ -1,0 +1,43 @@
+{
+  "term": "Functional requirement",
+  "aka": [],
+  "meaning": "A statement of something the product must be able to do, such as send a receipt or sort a list, not how fast, safe or reliable it must be.",
+  "definition": "Requirement specifying a behavior or function a system must perform, including its inputs and outputs.",
+  "phrases": [
+    "list of things the software must be able to do",
+    "how to describe what the app does, not how well",
+    "spec sentence like: the system shall send a confirmation email",
+    "developer asks me to write down every single thing the program should do",
+    "whatsapp has to send texts, photos and voice notes, name for that kind of sentence",
+    "i write: the app lets me add, rename and delete a photo",
+    "what the program must do",
+    "a toaster has to toast, being quiet is another matter, what's the first one called"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "microsoft.github.io",
+      "url": "https://microsoft.github.io/code-with-engineering-playbook/design/design-patterns/non-functional-requirements-capture-guide/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "2025 Fall G8 SD2 Design Doc",
+      "url": "https://creol.ucf.edu/wp-content/uploads/sites/2/2025/12/2025_Fall_G8_SD2_Design_Doc.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Functional requirement",
+      "url": "https://en.wikipedia.org/wiki/Functional_requirement",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "jamasoftware.com",
+      "url": "https://www.jamasoftware.com/requirements-management-guide/writing-requirements/functional-vs-non-functional-requirements/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

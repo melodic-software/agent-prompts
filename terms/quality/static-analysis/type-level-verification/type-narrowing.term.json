@@ -13,20 +13,7 @@
     "typeof check union inside branch",
     "playing guess who, each question leaves fewer people it could be, same with variables"
   ],
-  "examples": [
-    {
-      "work": "mypy",
-      "kind": "software",
-      "year": null,
-      "how": "An isinstance check gives a Python variable a more specific type."
-    },
-    {
-      "work": "TypeScript",
-      "kind": "software",
-      "year": null,
-      "how": "Checks such as typeof refine a variable's type within a branch."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Narrowing - TypeScript documentation",

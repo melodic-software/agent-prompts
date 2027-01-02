@@ -1,0 +1,44 @@
+{
+  "term": "De-essing",
+  "aka": ["de-esser", "sibilance control"],
+  "meaning": "Softening the sharp, hissing S and SH sounds in a recorded voice, without making the rest of the voice dull.",
+  "definition": "Dynamic processing that attenuates sibilance in a voice only when it exceeds a threshold.",
+  "phrases": [
+    "the S sounds in my voice recording hurt my ears",
+    "soften harsh S and SH without dulling the voice",
+    "podcast host whistles on every S",
+    "listeners complain about snake noises in my audiobook, how do i get rid of them",
+    "the fairlight effect in davinci resolve against piercing s letters",
+    "i put a plug-in on my voice and now sun, sea and shoe no longer sting",
+    "remove harsh s from vocals",
+    "dentist asks, patient whistles since the new crown, can the studio hide it on tape"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Audition",
+      "kind": "software",
+      "year": null,
+      "how": "Includes an effect for this among its tools for voice recordings."
+    }
+  ],
+  "sources": [
+    {
+      "title": "tonmeister.ca",
+      "url": "https://www.tonmeister.ca/main/textbook/intro_to_sound_recordingch7.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "De-essing",
+      "url": "https://en.wikipedia.org/wiki/De-essing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "masteringbox.com",
+      "url": "https://www.masteringbox.com/learn/vocal-processing-chain",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

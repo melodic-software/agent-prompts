@@ -1,0 +1,44 @@
+{
+  "term": "X/Y stereo",
+  "aka": ["XY"],
+  "meaning": "Two matching microphones set with their heads together and angled apart, one pointing left, one right, so the recording also works on a single speaker.",
+  "definition": "Coincident stereo technique with two directional microphones angled apart, relying on level differences.",
+  "phrases": [
+    "handheld recorder with two small crossed microphones on top",
+    "want two-channel sound that does not turn hollow on one speaker",
+    "two mics crossed above a drum kit with their heads touching",
+    "i have a single mic stand and need left and right without phase trouble",
+    "zoom h4n, the two little silver heads on top that point across each other",
+    "i hold both mics nose to nose, one looks left and the other looks right",
+    "two mics together angled ninety degrees",
+    "the microphones on this thing are cross-eyed, is that on purpose"
+  ],
+  "examples": [
+    {
+      "work": "Zoom H4n",
+      "kind": "device",
+      "year": null,
+      "how": "Two crossed microphones sit on top of the handheld recorder."
+    }
+  ],
+  "sources": [
+    {
+      "title": "dpamicrophones.com",
+      "url": "https://www.dpamicrophones.com/mic-university/audio-production/stereo-recording-techniques-and-setups/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "cmtext.com",
+      "url": "https://cmtext.com/studio/chapter2_mics5.php",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Stereophonic sound",
+      "url": "https://en.wikipedia.org/wiki/Stereophonic_sound",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,14 +13,7 @@
     "several different secrets per group",
     "if all five in the red team are thieves, guessing which one is pointless"
   ],
-  "examples": [
-    {
-      "work": "l-Diversity: Privacy Beyond k-Anonymity",
-      "kind": "paper",
-      "year": 2006,
-      "how": "The paper that introduced the rule, using a table of hospital patients."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "De-Identification of Personal Information",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "l-diversity (Wikipedia)",
+      "title": "L-diversity",
       "url": "https://en.wikipedia.org/wiki/L-diversity",
       "kind": "reference",
       "checked": "2027-01-01"

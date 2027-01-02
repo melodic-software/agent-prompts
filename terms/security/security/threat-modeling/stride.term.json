@@ -13,26 +13,7 @@
     "six attack types, first letters, microsoft",
     "the word that means taking a big step, for remembering what hackers can do"
   ],
-  "examples": [
-    {
-      "work": "Threat Modeling: Designing for Security",
-      "kind": "book",
-      "year": 2014,
-      "how": "Explains how to find threats with the six categories."
-    },
-    {
-      "work": "Elevation of Privilege",
-      "kind": "game",
-      "year": 2010,
-      "how": "A card game whose six suits are the threat categories."
-    },
-    {
-      "work": "Microsoft Threat Modeling Tool",
-      "kind": "software",
-      "year": null,
-      "how": "Sorts the threats it suggests for a diagram into the six categories."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Microsoft Threat Modeling Tool threats",

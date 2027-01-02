@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Kafka: a Distributed Messaging System for Log Processing",
-      "kind": "paper",
-      "year": 2011,
-      "how": "Describes how messages are addressed by their position in the log."
-    },
-    {
       "work": "Apache Kafka",
       "kind": "software",
       "year": null,

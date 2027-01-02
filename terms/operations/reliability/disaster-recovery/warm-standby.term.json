@@ -1,0 +1,31 @@
+{
+  "term": "Warm standby",
+  "aka": [],
+  "meaning": "In a second location a smaller but complete copy of the whole service is always running; after a disaster it is enlarged and takes over.",
+  "definition": "Disaster recovery strategy keeping a scaled-down but fully functional copy running, scaled up on failover.",
+  "phrases": [
+    "small working copy of everything in another region, always on",
+    "take over within minutes without paying for two full sites",
+    "second site already answers requests but cannot handle everyone yet",
+    "starting from nothing takes too long, a full twin costs too much, what is in between",
+    "third of the four disaster options in amazon's guide, the small one that already runs",
+    "backup site works when i open it, just with two machines instead of twenty",
+    "reduced running copy, grows in emergency",
+    "food truck is always open and could grow if the restaurant burns down"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Disaster recovery options in the cloud (AWS)",
+      "url": "https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-options-in-the-cloud.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "learn.microsoft.com",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/reliability/disaster-recovery",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

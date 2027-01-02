@@ -13,23 +13,10 @@
     "one entry point, all app actions",
     "the waiter passes my order to kitchen and bar, what's the waiter in a program"
   ],
-  "examples": [
-    {
-      "work": "Patterns of Enterprise Application Architecture",
-      "kind": "book",
-      "year": 2002,
-      "how": "Randy Stafford contributes it as one of the domain logic patterns."
-    },
-    {
-      "work": "Spring Framework",
-      "kind": "software",
-      "year": null,
-      "how": "Applications often mark the classes of this layer with their own annotation."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Multitier architecture - Wikipedia",
+      "title": "Multitier architecture",
       "url": "https://en.wikipedia.org/wiki/Multitier_architecture",
       "kind": "reference",
       "checked": "2027-01-01"

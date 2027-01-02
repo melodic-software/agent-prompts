@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "JSON-RPC 2.0 Specification",
-      "kind": "standard",
-      "year": 2010,
-      "how": "Defines such calls as small JSON messages."
-    },
-    {
-      "work": "Implementing Remote Procedure Calls",
-      "kind": "paper",
-      "year": 1984,
-      "how": "Birrell and Nelson describe an early working system."
-    },
-    {
       "work": "gRPC",
       "kind": "software",
       "year": null,

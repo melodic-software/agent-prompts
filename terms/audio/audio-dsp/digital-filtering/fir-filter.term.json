@@ -13,14 +13,7 @@
     "weighted average of recent samples only",
     "like a ten day average for temperature where some days count more, but done to sound"
   ],
-  "examples": [
-    {
-      "work": "CMSIS-DSP",
-      "kind": "software",
-      "year": null,
-      "how": "Offers tuned functions for this filter on small Arm processors."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "FFmpeg filters documentation",

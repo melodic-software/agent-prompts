@@ -19,18 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Deletes items after the time in a chosen attribute."
-    },
-    {
-      "work": "MongoDB",
-      "kind": "software",
-      "year": null,
-      "how": "A TTL index removes documents after a set period."
-    },
-    {
-      "work": "Redis",
-      "kind": "software",
-      "year": null,
-      "how": "The EXPIRE command gives a key a limited lifetime."
     }
   ],
   "sources": [

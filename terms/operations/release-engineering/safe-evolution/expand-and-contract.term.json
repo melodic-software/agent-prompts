@@ -13,14 +13,7 @@
     "add new, migrate, delete old",
     "build the new bridge next to the old one, move the cars, then tear the old one down"
   ],
-  "examples": [
-    {
-      "work": "Refactoring Databases",
-      "kind": "book",
-      "year": 2006,
-      "how": "Describes transition periods in which old and new database structures exist together."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Using the expand and contract pattern",

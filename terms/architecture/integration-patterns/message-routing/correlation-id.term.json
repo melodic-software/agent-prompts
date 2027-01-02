@@ -13,20 +13,7 @@
     "same number through all systems",
     "the parcel number that every depot scans, but for requests"
   ],
-  "examples": [
-    {
-      "work": "Enterprise Integration Patterns",
-      "kind": "book",
-      "year": 2003,
-      "how": "Describes matching a reply to the request that caused it"
-    },
-    {
-      "work": "RabbitMQ",
-      "kind": "software",
-      "year": null,
-      "how": "Messages have a property for matching replies to requests"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Correlation IDs - Microsoft Engineering Playbook",

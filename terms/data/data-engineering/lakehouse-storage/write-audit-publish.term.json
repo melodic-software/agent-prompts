@@ -13,14 +13,7 @@
     "hidden load, test, then release",
     "proofreader must sign before the page goes to print, same thing for tables"
   ],
-  "examples": [
-    {
-      "work": "Apache Iceberg",
-      "kind": "software",
-      "year": null,
-      "how": "Its documentation shows the pattern as a use of table branches."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Apache Iceberg: Branching and Tagging",

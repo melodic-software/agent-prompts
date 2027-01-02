@@ -13,14 +13,7 @@
     "conditions before next rollout stage",
     "airport security for software, nobody gets through without all the papers"
   ],
-  "examples": [
-    {
-      "work": "Azure Pipelines",
-      "kind": "software",
-      "year": null,
-      "how": "Checks external health signals before or after a release stage."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Microsoft Learn: Deployment gates in Azure Pipelines",

@@ -13,20 +13,7 @@
     "average over questions, all correct hits",
     "not the thing with streets on it, the three letter score for search lists"
   ],
-  "examples": [
-    {
-      "work": "Introduction to Information Retrieval",
-      "kind": "book",
-      "year": 2008,
-      "how": "Explains it in the chapter on evaluation."
-    },
-    {
-      "work": "trec_eval",
-      "kind": "software",
-      "year": null,
-      "how": "Reports it among its standard measures for ranked results."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "ir-measures: Measures",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Evaluation measures (information retrieval)",
+      "title": "Mean average precision",
       "url": "https://en.wikipedia.org/wiki/Mean_average_precision",
       "kind": "reference",
       "checked": "2027-01-01"

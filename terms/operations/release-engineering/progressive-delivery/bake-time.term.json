@@ -1,0 +1,37 @@
+{
+  "term": "Bake time",
+  "aka": ["soak time", "soak period", "bake period"],
+  "meaning": "After the new version reaches the first group of machines or users, we deliberately wait and watch before going to the next, because some problems show only after hours.",
+  "definition": "Waiting period between rollout stages during which the new version is monitored in production.",
+  "phrases": [
+    "how long should we wait before the update goes to the next group",
+    "memory leak appeared only hours after we had updated everywhere",
+    "rollout sits at one region until tomorrow although nothing seems wrong",
+    "we moved on to the next servers too fast and the problem only showed up at night",
+    "amazon ecs setting for how many minutes to watch the new version before finishing",
+    "the new version is on three servers and we just sit and look at graphs for a day",
+    "waiting period between rollout steps",
+    "i'm a cook, do you also let an update rest a while before serving it to more people"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Automating safe, hands-off deployments",
+      "url": "https://aws.amazon.com/builders-library/automating-safe-hands-off-deployments/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "docs.cloud.google.com",
+      "url": "https://docs.cloud.google.com/kubernetes-engine/docs/concepts/rollout-sequencing-custom-stages/about-rollout-sequencing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "learn.microsoft.com",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/operational-excellence/safe-deployments",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

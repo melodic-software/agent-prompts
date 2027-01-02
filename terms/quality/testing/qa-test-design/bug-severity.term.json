@@ -1,0 +1,49 @@
+{
+  "term": "Bug severity",
+  "aka": ["severity", "defect severity"],
+  "meaning": "The label on a reported fault that says how much harm it does when it strikes, from a cosmetic blemish to lost data, whatever the repair date.",
+  "definition": "Triage rating of a bug's impact on the product or its users.",
+  "phrases": [
+    "how do I rate a fault that wipes out saved work",
+    "scale from cosmetic flaw to total crash for our fault reports",
+    "tracker asks if the fault is critical, major or minor",
+    "one tester writes 'catastrophe' for a typo, we need fixed levels of damage",
+    "bugzilla field that goes from trivial up to blocker",
+    "does the app crash or is only the color wrong, i have to tick a box",
+    "how bad is the damage",
+    "scratch, broken leg or heart attack, what's that scale for software"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "defect severity",
+      "url": "https://medarbejdere.au.dk/strategi/itgovernance/test/mere-viden-om-test/testaktiviteter/defect-severity",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Software bug",
+      "url": "https://en.wikipedia.org/wiki/Software_bug",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bug Severity vs Priority in Testing",
+      "url": "https://www.browserstack.com/guide/bug-severity-vs-priority",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "bug severity priority testing",
+      "url": "https://www.perforce.com/blog/perfecto/bug-severity-priority-testing",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Understanding Bug Severity vs. Priority: Key Differences and Best Practices",
+      "url": "https://saucelabs.com/resources/blog/bug-severity-vs-priority",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

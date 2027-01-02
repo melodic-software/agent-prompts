@@ -13,14 +13,7 @@
     "remember that nothing was found",
     "shop has no strawberries today, so i do not ask again for an hour"
   ],
-  "examples": [
-    {
-      "work": "RFC 2308: Negative Caching of DNS Queries",
-      "kind": "standard",
-      "year": 1998,
-      "how": "Defines how resolvers remember that a name or record does not exist."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 2308: Negative Caching of DNS Queries",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: Negative cache",
+      "title": "Negative cache",
       "url": "https://en.wikipedia.org/wiki/Negative_cache",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,14 +13,7 @@
     "every commit straight to users",
     "no boss, no button, the computer sends every fix to the customers alone"
   ],
-  "examples": [
-    {
-      "work": "Etsy",
-      "kind": "website",
-      "year": null,
-      "how": "Its engineers became known for putting changes live many times a day."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Automating safe, hands-off deployments",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: Continuous deployment",
+      "title": "Continuous deployment",
       "url": "https://en.wikipedia.org/wiki/Continuous_deployment",
       "kind": "reference",
       "checked": "2027-01-01"

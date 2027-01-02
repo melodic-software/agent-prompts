@@ -13,14 +13,7 @@
     "any three options together covering table",
     "mix app settings like ice cream, any three flavours share a cup once"
   ],
-  "examples": [
-    {
-      "work": "NIST ACTS",
-      "kind": "software",
-      "year": null,
-      "how": "Generates compact test sets for a chosen group size."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "NIST: Combinatorial Testing",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "All-pairs testing (Wikipedia)",
+      "title": "All-pairs testing",
       "url": "https://en.wikipedia.org/wiki/All-pairs_testing",
       "kind": "reference",
       "checked": "2027-01-01"

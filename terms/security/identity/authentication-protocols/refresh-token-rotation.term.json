@@ -13,20 +13,7 @@
     "one time renewal secret, always replaced",
     "i hand in my bus card and get today's ticket plus a fresh card"
   ],
-  "examples": [
-    {
-      "work": "Best Current Practice for OAuth 2.0 Security (RFC 9700)",
-      "kind": "standard",
-      "year": 2025,
-      "how": "Names it as a protection for apps that cannot keep secrets"
-    },
-    {
-      "work": "Auth0",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as a setting for applications"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Refresh Token Rotation, Auth0 Docs",

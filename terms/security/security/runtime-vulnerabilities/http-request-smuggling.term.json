@@ -13,23 +13,10 @@
     "content-length transfer-encoding mismatch two servers",
     "two postmen cut the letter at different places, the rest sticks to the next letter"
   ],
-  "examples": [
-    {
-      "work": "HTTP Desync Attacks: Request Smuggling Reborn",
-      "kind": "paper",
-      "year": 2019,
-      "how": "Revived the attack and showed it against large websites"
-    },
-    {
-      "work": "HTTP Request Smuggling",
-      "kind": "paper",
-      "year": 2005,
-      "how": "First described the attack and gave it its name"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "HTTP request smuggling, Wikipedia",
+      "title": "HTTP request smuggling",
       "url": "https://en.wikipedia.org/wiki/HTTP_request_smuggling",
       "kind": "reference",
       "checked": "2027-01-01"

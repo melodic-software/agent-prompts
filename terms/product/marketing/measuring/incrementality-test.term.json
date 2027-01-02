@@ -1,0 +1,31 @@
+{
+  "term": "Incrementality test",
+  "aka": ["Lift test"],
+  "meaning": "You keep a commercial away from a randomly chosen group of people, show it to everyone else, and compare how much both groups buy.",
+  "definition": "Controlled experiment measuring an ad's causal lift by comparing exposed and holdout groups.",
+  "phrases": [
+    "how to prove that our commercials cause sales",
+    "compare people who saw the commercial with people who did not",
+    "switch off our commercials in some cities and watch the sales",
+    "my boss wants proof that the ads work, not just a report from the ad seller",
+    "a medicine trial with a sugar pill group, but for advertising",
+    "half of the customers get no ads for a month and then i count purchases",
+    "random group without ads, compare sales",
+    "i water one flower bed and not the other, can i try that with commercials"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Multi-touch attribution",
+      "url": "https://en.wikipedia.org/wiki/Multi-touch_attribution",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "appsflyer.com",
+      "url": "https://www.appsflyer.com/glossary/fractional-attribution/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

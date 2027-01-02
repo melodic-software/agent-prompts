@@ -1,0 +1,31 @@
+{
+  "term": "Change impact analysis",
+  "aka": ["impact analysis"],
+  "meaning": "Before saying yes to an alteration, working out everything else it would touch: other parts, cost, dates and tests.",
+  "definition": "Pre-approval assessment of a proposed change's effects on scope, cost, schedule and tests.",
+  "phrases": [
+    "what else breaks if we alter this one part",
+    "find every piece affected before we approve a modification",
+    "client wants a bigger window, what does that do to everything else",
+    "customer wants a new login page and i have no clue what that drags along",
+    "ibm doors flags linked requirements as suspect when one of them is edited",
+    "i go round every department and ask what my small tweak would mean for them",
+    "ripple effects of a requested modification",
+    "in jenga i look at what will wobble before i pull the piece"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Change impact analysis",
+      "url": "https://en.wikipedia.org/wiki/Change_impact_analysis",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "jamasoftware.com",
+      "url": "https://www.jamasoftware.com/requirements-management-guide/requirements-traceability/traceability-information-model/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,20 +13,7 @@
     "complete parts list for software",
     "my son has allergies and food has small print, does an app have that"
   ],
-  "examples": [
-    {
-      "work": "Cyber Resilience Act",
-      "kind": "standard",
-      "year": 2024,
-      "how": "This EU law requires manufacturers to draw one up for their digital products."
-    },
-    {
-      "work": "The Minimum Elements for a Software Bill of Materials",
-      "kind": "paper",
-      "year": 2021,
-      "how": "United States government report that says what such a list must contain."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CISA: Software Bill of Materials (SBOM)",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: Software bill of materials",
+      "title": "Software bill of materials",
       "url": "https://en.wikipedia.org/wiki/Software_bill_of_materials",
       "kind": "reference",
       "checked": "2027-01-01"

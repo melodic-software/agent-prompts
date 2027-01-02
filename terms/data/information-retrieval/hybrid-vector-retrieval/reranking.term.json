@@ -13,20 +13,7 @@
     "second pass sorts shortlist carefully",
     "like job applications: skim all the resumes, then interview the last ten properly"
   ],
-  "examples": [
-    {
-      "work": "Passage Re-ranking with BERT",
-      "kind": "paper",
-      "year": 2019,
-      "how": "Uses a language model to reorder passages found by a simpler search."
-    },
-    {
-      "work": "Cohere Rerank",
-      "kind": "software",
-      "year": null,
-      "how": "Takes a query and candidate documents and returns them reordered."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Introducing Contextual Retrieval (Anthropic)",

@@ -13,20 +13,7 @@
     "percent of rows matching a filter",
     "librarian: which catalog question narrows the shelf down the most"
   ],
-  "examples": [
-    {
-      "work": "Access Path Selection in a Relational Database Management System",
-      "kind": "paper",
-      "year": 1979,
-      "how": "Assigns a selectivity factor to each condition of a query."
-    },
-    {
-      "work": "PostgreSQL",
-      "kind": "software",
-      "year": null,
-      "how": "The planner estimates it for each condition from stored statistics."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "PostgreSQL documentation: Row Estimation Examples",

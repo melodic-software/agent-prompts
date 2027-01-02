@@ -13,14 +13,7 @@
     "unanswered alarm, automatic next call, order",
     "kindergarten tries mom, then dad, then grandma, i need that for server alarms"
   ],
-  "examples": [
-    {
-      "work": "PagerDuty",
-      "kind": "software",
-      "year": null,
-      "how": "Passes unanswered calls through levels of people set up in advance."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "PagerDuty Support: Escalation Policies",

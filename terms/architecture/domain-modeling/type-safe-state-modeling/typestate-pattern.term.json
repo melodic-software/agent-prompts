@@ -13,20 +13,7 @@
     "wrong call order compile error",
     "washing machine whose door handle vanishes while the drum is turning"
   ],
-  "examples": [
-    {
-      "work": "Typestate: A Programming Language Concept for Enhancing Software Reliability",
-      "kind": "paper",
-      "year": 1986,
-      "how": "Strom and Yemini introduce tracking an object's state at compile time."
-    },
-    {
-      "work": "The Embedded Rust Book",
-      "kind": "website",
-      "year": null,
-      "how": "Shows hardware pins whose configuration is part of their type."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Typestate Programming - The Embedded Rust Book",

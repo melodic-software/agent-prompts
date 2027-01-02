@@ -1,0 +1,44 @@
+{
+  "term": "Cohort analysis",
+  "aka": [],
+  "meaning": "A triangle-shaped table with one row per sign-up month, showing what share of each month's newcomers is still around one, two or three months later.",
+  "definition": "Behavioral analysis comparing cohorts, such as their retention, at the same age since their starting event.",
+  "phrases": [
+    "Do people who joined in March stay longer than those from January?",
+    "What is that staircase-shaped heat map of returning users called?",
+    "Our total looks stable, but are newer customers leaving faster?",
+    "we can't tell whether the customers we win now are better than last year's",
+    "google analytics table with blue squares fading to the right for each week",
+    "every row gets shorter and the colors get paler toward the right",
+    "table signup month against months stayed",
+    "of each year's new choir kids, how many still sing one, two, three years on"
+  ],
+  "examples": [
+    {
+      "work": "Google Analytics",
+      "kind": "software",
+      "year": null,
+      "how": "Includes a cohort exploration for groups with a shared start"
+    },
+    {
+      "work": "Mixpanel",
+      "kind": "software",
+      "year": null,
+      "how": "Shows retention of user groups by the period in which they started"
+    }
+  ],
+  "sources": [
+    {
+      "title": "You need to enable JavaScript to run this app. BytePlus",
+      "url": "https://docs.byteplus.com/en/docs/DataTester/Advanced-Analysis-Cohort-Analysis",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Cohort analysis",
+      "url": "https://en.wikipedia.org/wiki/Cohort_analysis",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

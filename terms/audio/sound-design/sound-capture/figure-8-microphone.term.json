@@ -1,0 +1,50 @@
+{
+  "term": "Figure-8 microphone",
+  "aka": ["figure-8", "bidirectional microphone"],
+  "meaning": "A device for capturing sound hears equally well in front and behind but almost nothing from its left and right sides.",
+  "definition": "Microphone with a bidirectional polar pattern, equally sensitive front and rear and rejecting the sides.",
+  "phrases": [
+    "one mic between two singers facing each other",
+    "how to block noise that comes from the side of the mic",
+    "two people share one mic across a radio drama table",
+    "guest sits opposite me, one mic in the middle, noisy fan beside us",
+    "john and paul sang into one mic from both sides at abbey road",
+    "from the front or the back i'm equally loud, from the side it's gone",
+    "hears front and back, deaf sideways",
+    "there is a snowman sign on my mic, what does it hear then"
+  ],
+  "examples": [
+    {
+      "work": "Neumann U 87",
+      "kind": "device",
+      "year": null,
+      "how": "A studio microphone with a switch that includes this pickup pattern."
+    }
+  ],
+  "sources": [
+    {
+      "title": "cmtext.com",
+      "url": "https://cmtext.com/studio/chapter2_mics4.php",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Microphone",
+      "url": "https://en.wikipedia.org/wiki/Microphone",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "filmdaft.com",
+      "url": "https://filmdaft.com/what-are-microphone-polar-patterns-definition/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "teachmeaudio.com",
+      "url": "https://www.teachmeaudio.com/glossary",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

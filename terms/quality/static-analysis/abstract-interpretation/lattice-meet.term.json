@@ -13,14 +13,7 @@
     "two true facts, keep the overlap",
     "finding a date that suits both calendars, same idea for what a variable can be"
   ],
-  "examples": [
-    {
-      "work": "Abstract Interpretation: A Unified Lattice Model for Static Analysis of Programs",
-      "kind": "paper",
-      "year": 1977,
-      "how": "Orders facts about programs in lattices that have joins and meets."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Static Program Analysis, Møller and Schwartzbach",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Join and meet",
+      "title": "Meet (mathematics)",
       "url": "https://en.wikipedia.org/wiki/Meet_(mathematics)",
       "kind": "reference",
       "checked": "2027-01-01"

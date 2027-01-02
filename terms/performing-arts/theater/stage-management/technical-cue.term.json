@@ -1,0 +1,38 @@
+{
+  "term": "Technical cue",
+  "aka": ["Cue"],
+  "meaning": "One planned, numbered change during a show, such as lights dimming or thunder sounding, that the crew starts at an exact moment.",
+  "definition": "Numbered, planned change of lighting, sound, scenery or video executed at an exact moment.",
+  "phrases": [
+    "the thunder must come exactly when the door opens",
+    "number every light and sound change in our show",
+    "the list of changes that the crew works through during a play",
+    "how do i write in the script that the phone must ring after his third line",
+    "in qlab, each entry in the list that fires a sound or a video",
+    "at the word midnight i push the button and the bell rings, that's my number twelve",
+    "numbered moment for sound or light",
+    "like a firework show, each rocket has its number and its second, but for plays"
+  ],
+  "examples": [
+    {
+      "work": "QLab",
+      "kind": "software",
+      "year": null,
+      "how": "Plays sound, video and light changes of a show from a list."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cue (theatrical)",
+      "url": "https://en.wikipedia.org/wiki/Cue_(theatrical)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "rundownstudio.app",
+      "url": "https://rundownstudio.app/blog/event-production-glossary/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

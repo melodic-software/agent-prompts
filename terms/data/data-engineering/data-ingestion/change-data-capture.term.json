@@ -13,26 +13,7 @@
     "live sync from postgres to elasticsearch",
     "a secretary who phones all branches the moment someone alters a page in the main ledger"
   ],
-  "examples": [
-    {
-      "work": "Designing Data-Intensive Applications",
-      "kind": "book",
-      "year": 2017,
-      "how": "The chapter on stream processing explains it and its uses."
-    },
-    {
-      "work": "AWS Database Migration Service",
-      "kind": "software",
-      "year": null,
-      "how": "It can keep copying ongoing changes after the first full load."
-    },
-    {
-      "work": "Debezium",
-      "kind": "software",
-      "year": null,
-      "how": "It reads database logs and publishes row changes as events."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "aws.amazon.com",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: Change data capture",
+      "title": "Change data capture",
       "url": "https://en.wikipedia.org/wiki/Change_data_capture",
       "kind": "reference",
       "checked": "2027-01-01"

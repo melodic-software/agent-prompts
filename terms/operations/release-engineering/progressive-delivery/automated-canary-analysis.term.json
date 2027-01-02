@@ -13,31 +13,12 @@
     "machine compares new and old release",
     "robot taster tries the new soup next to the old one and says serve or pour away"
   ],
-  "examples": [
-    {
-      "work": "Argo Rollouts",
-      "kind": "software",
-      "year": null,
-      "how": "Queries metrics during a rollout and aborts when they fail."
-    },
-    {
-      "work": "Kayenta",
-      "kind": "software",
-      "year": null,
-      "how": "Scores a new version against a baseline; built by Netflix and Google."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Google Cloud Blog: Introducing Kayenta",
       "url": "https://cloud.google.com/blog/products/gcp/introducing-kayenta-an-open-automated-canary-analysis-tool-from-google-and-netflix",
       "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Google SRE Workbook: Canarying Releases",
-      "url": "https://sre.google/workbook/canarying-releases/",
-      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

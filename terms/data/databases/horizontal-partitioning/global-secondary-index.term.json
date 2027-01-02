@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Designing Data-Intensive Applications",
-      "kind": "book",
-      "year": 2017,
-      "how": "Compares it with indexes that each partition keeps for itself."
-    },
-    {
       "work": "Amazon DynamoDB",
       "kind": "software",
       "year": null,

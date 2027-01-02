@@ -1,0 +1,37 @@
+{
+  "term": "floating-point audio",
+  "aka": ["float audio"],
+  "meaning": "Sound stored as numbers that can go far beyond the normal maximum, so something too loud inside the program can be turned down later without damage.",
+  "definition": "Digital audio with floating-point samples, giving vast headroom above full scale.",
+  "phrases": [
+    "Why can I rescue a too-loud track just by turning it down?",
+    "Which number type keeps peaks above the maximum safe while mixing?",
+    "Mixing program shows red on a channel, yet the export sounds clean",
+    "my interview went way over the top, which recording mode would have saved it",
+    "the zoom f3 has no volume knob and still never overloads, how",
+    "i pulled a bright red clip down and it was perfectly clean again",
+    "32 bit recording never overloads",
+    "i know raw photos where blown out skies can be rescued, is there that for sound"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "dpamicrophones.com",
+      "url": "https://www.dpamicrophones.com/mic-university/technology/32-bit-floating-point-and-other-conversions/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ableton.com",
+      "url": "https://www.ableton.com/en/live-manual/12/mixing/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "masteringbox.com",
+      "url": "https://www.masteringbox.com/learn/bit-depth",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

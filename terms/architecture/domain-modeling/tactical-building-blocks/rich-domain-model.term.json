@@ -13,20 +13,7 @@
     "classes with behavior, not just fields",
     "teacher says my objects are only bags of values and should do something themselves"
   ],
-  "examples": [
-    {
-      "work": "Implementing Domain-Driven Design",
-      "kind": "book",
-      "year": 2013,
-      "how": "Contrasts behavior-rich objects with mere data holders."
-    },
-    {
-      "work": "Patterns of Enterprise Application Architecture",
-      "kind": "book",
-      "year": 2002,
-      "how": "Describes objects that combine business data and behavior."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Design a microservice domain model",

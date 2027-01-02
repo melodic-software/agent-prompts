@@ -13,20 +13,7 @@
     "same checksum for two files impossible",
     "could two cheating kids ever arrange to have the same fingerprint"
   ],
-  "examples": [
-    {
-      "work": "The First Collision for Full SHA-1",
-      "kind": "paper",
-      "year": 2017,
-      "how": "Presents two different PDF files with the same SHA-1 hash."
-    },
-    {
-      "work": "Flame",
-      "kind": "event",
-      "year": 2012,
-      "how": "Malware that abused an MD5 weakness to forge a Microsoft certificate."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Collision resistance (NIST glossary)",

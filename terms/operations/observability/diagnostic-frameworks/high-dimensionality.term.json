@@ -13,20 +13,7 @@
     "many attributes per event, any combination",
     "a wine list with grape, slope, year, barrel and soil, so i can search any mix"
   ],
-  "examples": [
-    {
-      "work": "Observability Engineering",
-      "kind": "book",
-      "year": 2022,
-      "how": "Treats many fields per event as a basis for finding unknown problems."
-    },
-    {
-      "work": "Honeycomb",
-      "kind": "software",
-      "year": null,
-      "how": "Stores events with many fields and compares them across all fields."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "High cardinality, Honeycomb documentation",

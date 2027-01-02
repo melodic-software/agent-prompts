@@ -13,26 +13,7 @@
     "push facts through program until stable",
     "at each station i note which wagons may be attached, for every track the train could take"
   ],
-  "examples": [
-    {
-      "work": "Compilers: Principles, Techniques, and Tools",
-      "kind": "book",
-      "year": 1986,
-      "how": "The classic compiler textbook explains it for optimization."
-    },
-    {
-      "work": "A Unified Approach to Global Program Optimization (Kildall)",
-      "kind": "paper",
-      "year": 1973,
-      "how": "An early general framework for it."
-    },
-    {
-      "work": "CodeQL",
-      "kind": "software",
-      "year": null,
-      "how": "Queries follow values from where they enter to where they are used."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Data flow analysis: an informal introduction (Clang documentation)",

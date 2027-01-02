@@ -1,0 +1,44 @@
+{
+  "term": "Continuous fuzzing",
+  "aka": [],
+  "meaning": "I want servers that keep throwing strange random inputs at our newest code day and night, and report crashes by themselves, not just one run before release.",
+  "definition": "Fuzzing run as an ongoing service against the latest builds, reporting new crashes automatically.",
+  "phrases": [
+    "keep bombarding our code with random input around the clock",
+    "run crash hunting automatically on every new version",
+    "open source library gets automatic crash reports from Google machines",
+    "we attacked our parser once in may, and forty versions went out since then",
+    "after heartbleed google set up machines that never stop feeding garbage to software",
+    "the computer in the corner pokes our program all night and mails me its falls",
+    "nonstop garbage input testing in ci",
+    "like the ikea machine that sits down on a chair all day, but for our software"
+  ],
+  "examples": [
+    {
+      "work": "ClusterFuzz",
+      "kind": "software",
+      "year": null,
+      "how": "It runs fuzzers at scale and files the bugs found."
+    },
+    {
+      "work": "OSS-Fuzz",
+      "kind": "software",
+      "year": null,
+      "how": "Google's service does this for open source projects."
+    }
+  ],
+  "sources": [
+    {
+      "title": "google.github.io",
+      "url": "https://google.github.io/clusterfuzz/production-setup/setting-up-fuzzing-job/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fuzzing",
+      "url": "https://en.wikipedia.org/wiki/Fuzzing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

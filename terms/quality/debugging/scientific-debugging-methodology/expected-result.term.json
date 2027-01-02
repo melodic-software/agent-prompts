@@ -13,14 +13,7 @@
     "what should happen, test case column",
     "checking an app like a dish against the photo in the cookbook, what is the photo called"
   ],
-  "examples": [
-    {
-      "work": "Bugzilla",
-      "kind": "software",
-      "year": null,
-      "how": "Reports commonly state what should have happened beside what did."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Bug Writing Guidelines, Bugzilla",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "en.wikipedia.org",
+      "title": "Test case (software)",
       "url": "https://en.wikipedia.org/wiki/Test_case_(software)",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -1,0 +1,45 @@
+{
+  "term": "Audio stem",
+  "aka": ["Stem", "mix stem"],
+  "meaning": "A finished song split into a few ready-mixed parts, such as drums, bass, melody and singing, that together make up the full song.",
+  "definition": "Submix of one element group, such as drums or vocals, that sums with the others to the full mix.",
+  "phrases": [
+    "song split into separate vocals, drums and bass files",
+    "I need just the singing and the beat to make a remix",
+    "pulling the drums out of a song while the rest plays on",
+    "my drummer wants our song without the drums, what files do i ask for",
+    "rock band drops only the guitar out of the song when i miss a note",
+    "four files, i press play on all of them and it is the whole song again",
+    "finished song in four layers",
+    "a cake taken apart, only sponge, only cream, only fruit, but it is a song"
+  ],
+  "examples": [
+    {
+      "work": "Rock Band",
+      "kind": "game",
+      "year": 2007,
+      "how": "Instrument parts are separate, so a player's missed notes drop out of the song."
+    },
+    {
+      "work": "Stem Player",
+      "kind": "device",
+      "year": null,
+      "how": "Handheld player that lets listeners turn parts of a song up and down."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Audio stem",
+      "url": "https://en.wikipedia.org/wiki/Audio_stem",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "soundstripe.com",
+      "url": "https://www.soundstripe.com/blogs/what-is-a-sizzle-reel",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

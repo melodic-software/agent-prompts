@@ -13,26 +13,7 @@
     "events too old for finished hour",
     "votes that come by post after the election result was announced, do they still count"
   ],
-  "examples": [
-    {
-      "work": "Streaming Systems",
-      "kind": "book",
-      "year": 2018,
-      "how": "Explains how to correct results when they arrive."
-    },
-    {
-      "work": "Apache Beam",
-      "kind": "software",
-      "year": null,
-      "how": "Drops such records unless the pipeline allows extra time."
-    },
-    {
-      "work": "Apache Flink",
-      "kind": "software",
-      "year": null,
-      "how": "Can collect such records in a separate output."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Apache Beam Programming Guide",

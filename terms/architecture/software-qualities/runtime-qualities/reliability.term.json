@@ -13,29 +13,10 @@
     "keeps working, rarely breaks, every day",
     "our old milkman came every morning for thirty years, i want a program like him"
   ],
-  "examples": [
-    {
-      "work": "Designing Data-Intensive Applications",
-      "kind": "book",
-      "year": 2017,
-      "how": "Presents it as one of three main concerns for data systems."
-    },
-    {
-      "work": "Site Reliability Engineering",
-      "kind": "book",
-      "year": 2016,
-      "how": "Describes how Google keeps large services dependable."
-    },
-    {
-      "work": "ISO/IEC 25010",
-      "kind": "standard",
-      "year": 2011,
-      "how": "Lists it as a main characteristic of product quality."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Reliability, availability and serviceability (Wikipedia)",
+      "title": "Reliability, availability and serviceability",
       "url": "https://en.wikipedia.org/wiki/Reliability,_availability_and_serviceability",
       "kind": "reference",
       "checked": "2027-01-01"

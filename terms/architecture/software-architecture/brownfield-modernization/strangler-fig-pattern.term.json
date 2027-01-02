@@ -13,20 +13,7 @@
     "replace legacy piece by piece behind proxy",
     "renovating a house room by room while the family keeps living in it, but for programs"
   ],
-  "examples": [
-    {
-      "work": "Monolith to Microservices",
-      "kind": "book",
-      "year": 2019,
-      "how": "Sam Newman shows how to move functions out of an old system."
-    },
-    {
-      "work": "StranglerFigApplication",
-      "kind": "website",
-      "year": null,
-      "how": "Martin Fowler's article named the approach after an Australian tree."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Strangler Fig pattern",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "en.wikipedia.org",
+      "title": "Strangler fig pattern",
       "url": "https://en.wikipedia.org/wiki/Strangler_fig_pattern",
       "kind": "reference",
       "checked": "2027-01-01"

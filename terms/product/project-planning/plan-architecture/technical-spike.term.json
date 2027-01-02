@@ -1,0 +1,31 @@
+{
+  "term": "Technical spike",
+  "aka": ["Spike solution", "Spike"],
+  "meaning": "A short, throwaway coding experiment that answers one question, such as whether something can be built at all, before anyone promises a date.",
+  "definition": "Timeboxed investigation answering a technical question; its output is knowledge, its code usually discarded.",
+  "phrases": [
+    "we can't estimate this because nobody has tried the technology",
+    "spend two days testing if this library even works",
+    "quick hacky code just to learn something, then delete it",
+    "boss wants a date but we first need to find out if it's even possible",
+    "like the small-scale tests on mythbusters, but for a risky bit of code",
+    "i write a messy little program to see if it works, then throw it out",
+    "quick programming test before estimating",
+    "cook tries one spoonful of new sauce before putting it on the menu, for software"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "microsoft.github.io",
+      "url": "https://microsoft.github.io/code-with-engineering-playbook/design/design-reviews/recipes/engineering-feasibility-spikes/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Spike (software development)",
+      "url": "https://en.wikipedia.org/wiki/Spike_(software_development)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

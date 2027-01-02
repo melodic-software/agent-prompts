@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Separation Logic: A Logic for Shared Mutable Data Structures",
-      "kind": "paper",
-      "year": 2002,
-      "how": "John Reynolds sums up the logic and its rules for memory."
-    },
-    {
       "work": "Infer",
       "kind": "software",
       "year": null,

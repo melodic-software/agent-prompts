@@ -13,14 +13,7 @@
     "maximum hours offline after disaster",
     "no electricity in the bakery, by when must the ovens be hot again"
   ],
-  "examples": [
-    {
-      "work": "Disaster Recovery of Workloads on AWS",
-      "kind": "paper",
-      "year": 2021,
-      "how": "Compares recovery strategies by data loss and downtime."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Disaster recovery options in the cloud (AWS)",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Recovery time objective (Wikipedia)",
+      "title": "Recovery Time Objective",
       "url": "https://en.wikipedia.org/wiki/Recovery_Time_Objective",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -1,0 +1,68 @@
+{
+  "term": "Product analytics",
+  "aka": [],
+  "meaning": "Studying what people actually do inside an app, where they click, get stuck, stop or come back, to decide what to improve.",
+  "definition": "Collection and analysis of user behavior events in a digital product to guide improvement.",
+  "phrases": [
+    "find out where people give up in our app",
+    "which functions do our users really use every week",
+    "people sign up for our app but never come back",
+    "we built a new button and have no idea if anyone ever presses it",
+    "duolingo tests what keeps people coming back, i want such numbers for my app",
+    "i see a chart of taps per screen and how many came back the next day",
+    "track clicks and returning users app",
+    "in my shop i watch which shelves people walk past, how do i watch that inside an app"
+  ],
+  "examples": [
+    {
+      "work": "Mixpanel",
+      "kind": "software",
+      "year": null,
+      "how": "Product teams examine events, funnels and retention."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Behavioral analytics",
+      "url": "https://en.wikipedia.org/wiki/Behavioral_analytics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "# The Amplitude Guide to Product Analytics",
+      "url": "https://amplitude.com/guides/product-analytics.md",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Product Analytics 101: Definition, Metrics & Tools",
+      "url": "https://www.splunk.com/en_us/blog/learn/product-analytics",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "What is product analytics? The complete guide",
+      "url": "https://www.optimizely.com/field-notes/articles/what-is-product-analytics",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Deep Dives • 25 min read",
+      "url": "https://fullstory.com/product-analytics",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "ultimate guide product analytics",
+      "url": "https://snowplow.io/blog/ultimate-guide-product-analytics",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "product analytics",
+      "url": "https://techtarget.com/whatis/definition/product-analytics",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

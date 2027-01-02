@@ -1,0 +1,31 @@
+{
+  "term": "Working in small batches",
+  "aka": ["Small batches", "small batch delivery", "small batch size"],
+  "meaning": "The team cuts its work into little pieces, each finished and put out within hours or days, so that no huge change piles up.",
+  "definition": "Practice of slicing work into increments completable and deployable within days, shortening feedback loops.",
+  "phrases": [
+    "our changes are huge and take weeks to review",
+    "split a big feature into pieces we can ship every day",
+    "launching everything at once made the fault impossible to find",
+    "our branch has grown for two months and nobody dares to merge it",
+    "toyota makes few parts at a time instead of whole piles, can programmers do that",
+    "i finish one little thing, put it out by the evening and start the next tomorrow",
+    "little changes, finished daily",
+    "how do you eat an elephant, bite by bite, and how does a software team"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Working in small batches",
+      "url": "https://dora.dev/capabilities/working-in-small-batches/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "octopus.com",
+      "url": "https://octopus.com/devops/ci-cd/ci-cd-pipeline/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

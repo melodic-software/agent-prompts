@@ -1,0 +1,31 @@
+{
+  "term": "Threat hunting",
+  "aka": ["Cyber threat hunting"],
+  "meaning": "Security experts actively search a company's systems for intruders who got in unnoticed, without waiting for any alarm to go off.",
+  "definition": "Proactive search of networks, endpoints and logs for threats that existing defenses have missed.",
+  "phrases": [
+    "no alarms, but maybe hackers are already inside, how do we look",
+    "have experts search for hidden intruders instead of waiting for warnings",
+    "analyst had a hunch and dug through months of records until something turned up",
+    "antivirus says all fine but i don't believe it, someone should go looking",
+    "like the crew in alien searching the ship with trackers, but for a hacker in our network",
+    "no alarms today, so i dig through old logins to see if anyone sneaked by",
+    "proactive search for hidden hackers",
+    "gamekeeper who walks the woods looking for poachers instead of waiting for a shot, but with computers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "learn.microsoft.com",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/security/monitor-threats",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cyber threat hunting",
+      "url": "https://en.wikipedia.org/wiki/Cyber_threat_hunting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

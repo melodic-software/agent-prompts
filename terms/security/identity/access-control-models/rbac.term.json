@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "ANSI INCITS 359",
-      "kind": "standard",
-      "year": 2004,
-      "how": "Standardizes the model of users, roles and permissions."
-    },
-    {
       "work": "Discord",
       "kind": "software",
       "year": null,
@@ -31,12 +25,6 @@
       "kind": "software",
       "year": null,
       "how": "Roles and role bindings decide who may change what in a cluster."
-    },
-    {
-      "work": "WordPress",
-      "kind": "software",
-      "year": null,
-      "how": "Users are administrators, editors, authors, contributors or subscribers."
     }
   ],
   "sources": [

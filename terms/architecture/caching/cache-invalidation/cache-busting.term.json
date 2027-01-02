@@ -13,20 +13,7 @@
     "new url after css update",
     "put a new number on the box so people do not reach for last week's, with website files"
   ],
-  "examples": [
-    {
-      "work": "Ruby on Rails",
-      "kind": "software",
-      "year": null,
-      "how": "Its asset pipeline adds fingerprints to file names."
-    },
-    {
-      "work": "webpack",
-      "kind": "software",
-      "year": null,
-      "how": "Can write a content hash into the names of output files."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Texture settings - TexturePacker",

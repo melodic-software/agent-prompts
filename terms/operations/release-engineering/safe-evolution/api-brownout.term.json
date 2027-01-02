@@ -13,14 +13,7 @@
     "short planned outages before removal",
     "water company shuts the old pipe for an hour, to see who still hangs on it"
   ],
-  "examples": [
-    {
-      "work": "GitHub",
-      "kind": "website",
-      "year": null,
-      "how": "Briefly disabled password authentication before removing it for good."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "GitHub Blog: Token authentication requirements for Git operations",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Brownout (software engineering) (Wikipedia)",
+      "title": "Brownout (software engineering)",
       "url": "https://en.wikipedia.org/wiki/Brownout_(software_engineering)",
       "kind": "reference",
       "checked": "2027-01-01"

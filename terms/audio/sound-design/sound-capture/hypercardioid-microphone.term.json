@@ -1,0 +1,50 @@
+{
+  "term": "Hypercardioid microphone",
+  "aka": ["hypercardioid"],
+  "meaning": "A device for capturing voices hears a narrow area in front, rejects the sides strongly, but still picks up a little from directly behind.",
+  "definition": "Directional microphone with a tighter front pickup than cardioid and a small rear lobe.",
+  "phrases": [
+    "mic that isolates one voice better than a normal stage mic",
+    "record indoor film speech from above without room echo",
+    "where to put the stage monitor so the mic doesn't squeal",
+    "indoors the long stick mic sounds hollow, which short one still aims tightly",
+    "the audix om7 that loud bands use so the drums stay out of the vocals",
+    "a bit to the side my voice is gone, but behind it hears a little",
+    "narrow front pickup, small rear leak",
+    "like a horse with blinders that still notices a bit of what is behind it"
+  ],
+  "examples": [
+    {
+      "work": "Beyerdynamic M 160",
+      "kind": "device",
+      "year": null,
+      "how": "A ribbon microphone with this narrow pickup pattern."
+    }
+  ],
+  "sources": [
+    {
+      "title": "cmtext.com",
+      "url": "https://cmtext.com/studio/chapter2_mics4.php",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Microphone",
+      "url": "https://en.wikipedia.org/wiki/Microphone",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "filmdaft.com",
+      "url": "https://filmdaft.com/what-are-microphone-polar-patterns-definition/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "teachmeaudio.com",
+      "url": "https://www.teachmeaudio.com/glossary",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "The Sims",
-      "kind": "game",
-      "year": 2000,
-      "how": "Characters show what they want or think as pictures overhead."
-    },
-    {
       "work": "Garfield",
       "kind": "comic",
       "year": 1978,
       "how": "The cat's remarks are thoughts, not spoken words."
-    },
-    {
-      "work": "Peanuts",
-      "kind": "comic",
-      "year": 1950,
-      "how": "Snoopy's thoughts are shown to the reader."
     }
   ],
   "sources": [
@@ -43,12 +31,6 @@
     {
       "title": "Speech balloon",
       "url": "https://en.wikipedia.org/wiki/Speech_balloon",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "wikipedia.com",
-      "url": "https://www.wikipedia.com/wiki/Splash_panel",
       "kind": "reference",
       "checked": "2027-01-01"
     }

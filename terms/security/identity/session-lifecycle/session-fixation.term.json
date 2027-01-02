@@ -13,20 +13,7 @@
     "attacker picks session id before login",
     "crook gives you a locker he has the spare key for and waits"
   ],
-  "examples": [
-    {
-      "work": "Session Fixation Vulnerability in Web-based Applications",
-      "kind": "paper",
-      "year": 2002,
-      "how": "Early paper that describes the attack and its remedies"
-    },
-    {
-      "work": "OWASP Web Security Testing Guide",
-      "kind": "website",
-      "year": null,
-      "how": "Includes a test for this weakness"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Session fixation",

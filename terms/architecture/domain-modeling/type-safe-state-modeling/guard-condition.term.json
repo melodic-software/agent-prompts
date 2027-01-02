@@ -13,20 +13,7 @@
     "condition on transition arrow",
     "the bouncer only lets you into the next room if you are eighteen"
   ],
-  "examples": [
-    {
-      "work": "SCXML",
-      "kind": "standard",
-      "year": 2015,
-      "how": "Gives transitions a condition attribute"
-    },
-    {
-      "work": "XState",
-      "kind": "software",
-      "year": null,
-      "how": "Lets transitions carry checks that allow or block them"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Stately: Guards",

@@ -13,20 +13,7 @@
     "from label back to real numbers",
     "the letter says main street 2 to 8, which doors exactly does that mean"
   ],
-  "examples": [
-    {
-      "work": "Principles of Program Analysis",
-      "kind": "book",
-      "year": 1999,
-      "how": "Gives the meaning of simplified values in terms of real ones."
-    },
-    {
-      "work": "Abstract Interpretation: A Unified Lattice Model (Cousot and Cousot)",
-      "kind": "paper",
-      "year": 1977,
-      "how": "One of the two mappings between exact and simplified values."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Static Program Analysis, Møller and Schwartzbach",

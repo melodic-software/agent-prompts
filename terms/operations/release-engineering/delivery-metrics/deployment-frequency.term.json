@@ -13,31 +13,18 @@
     "releases per week, team number",
     "bakers bake every morning, how regularly do programmers put out fresh stuff"
   ],
-  "examples": [
-    {
-      "work": "Accelerate",
-      "kind": "book",
-      "year": 2018,
-      "how": "Uses it as one of four measures of software delivery."
-    },
-    {
-      "work": "10+ Deploys Per Day (Velocity conference talk)",
-      "kind": "event",
-      "year": 2009,
-      "how": "Flickr's John Allspaw and Paul Hammond explained their many daily deployments."
-    }
-  ],
+  "examples": [],
   "sources": [
+    {
+      "title": "DORA's software delivery performance metrics",
+      "url": "https://dora.dev/guides/dora-metrics/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
     {
       "title": "GitOps",
       "url": "https://en.wikipedia.org/wiki/GitOps",
       "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "DORA's software delivery performance metrics",
-      "url": "https://dora.dev/guides/dora-metrics/",
-      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

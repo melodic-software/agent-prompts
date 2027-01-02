@@ -13,26 +13,7 @@
     "central catalog of event formats compatibility",
     "one drawer with the official blank forms so every office fills in the same one"
   ],
-  "examples": [
-    {
-      "work": "Apicurio Registry",
-      "kind": "software",
-      "year": null,
-      "how": "Open source registry for schemas and API descriptions."
-    },
-    {
-      "work": "AWS Glue",
-      "kind": "software",
-      "year": null,
-      "how": "Includes a registry for the schemas of data streams."
-    },
-    {
-      "work": "Confluent Schema Registry",
-      "kind": "software",
-      "year": null,
-      "how": "Stores Avro, Protobuf and JSON schemas for Kafka topics."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Schema Registry - Confluent Documentation",

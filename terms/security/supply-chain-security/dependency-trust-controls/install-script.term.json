@@ -13,26 +13,7 @@
     "code runs while adding package",
     "mom, the toy switched itself on while i unwrapped it, only it's a code library"
   ],
-  "examples": [
-    {
-      "work": "Shai-Hulud npm worm",
-      "kind": "event",
-      "year": 2025,
-      "how": "Malicious packages ran their code through an install hook and stole credentials."
-    },
-    {
-      "work": "eslint-scope compromise",
-      "kind": "event",
-      "year": 2018,
-      "how": "A malicious version stole npm tokens from a postinstall script."
-    },
-    {
-      "work": "npm",
-      "kind": "software",
-      "year": null,
-      "how": "Runs the install commands that packages declare, unless told to ignore them."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Scripts - npm Docs",

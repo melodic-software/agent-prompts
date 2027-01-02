@@ -13,20 +13,7 @@
     "one vocabulary for coders and customers",
     "the boss, the computer guy and the paper should all say the same word"
   ],
-  "examples": [
-    {
-      "work": "Implementing Domain-Driven Design",
-      "kind": "book",
-      "year": 2013,
-      "how": "Treats it as a pillar, valid within one bounded context."
-    },
-    {
-      "work": "Domain-Driven Design",
-      "kind": "book",
-      "year": 2003,
-      "how": "Eric Evans introduces it and uses it throughout."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Use domain analysis to model microservices",

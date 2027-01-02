@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Mr. Robot",
-      "kind": "series",
-      "year": 2015,
-      "how": "Follows an engineer who protects companies by day and hacks by night"
-    },
-    {
       "work": "ISO/IEC 27001",
       "kind": "standard",
       "year": 2005,
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Information security, Wikipedia",
+      "title": "Information security",
       "url": "https://en.wikipedia.org/wiki/Information_security",
       "kind": "reference",
       "checked": "2027-01-01"

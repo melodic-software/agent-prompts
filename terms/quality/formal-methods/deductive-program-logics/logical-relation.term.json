@@ -13,20 +13,7 @@
     "type by type definition of alikeness",
     "two cooks are equal if equal ingredients give equal dishes, and so on up, as a proof"
   ],
-  "examples": [
-    {
-      "work": "Types and Programming Languages",
-      "kind": "book",
-      "year": 2002,
-      "how": "Uses the method to prove that typed programs terminate."
-    },
-    {
-      "work": "Types, Abstraction and Parametric Polymorphism",
-      "kind": "paper",
-      "year": 1983,
-      "how": "Reynolds relates different implementations of the same abstract type."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Parametricity, Philip Wadler",

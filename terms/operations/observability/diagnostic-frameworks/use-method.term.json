@@ -13,20 +13,7 @@
     "utilization saturation errors per hardware part",
     "car mechanic goes part by part: overloaded, jammed or broken? now the same for a server"
   ],
-  "examples": [
-    {
-      "work": "Systems Performance: Enterprise and the Cloud",
-      "kind": "book",
-      "year": 2013,
-      "how": "Brendan Gregg explains the method among other ways to analyze performance."
-    },
-    {
-      "work": "Thinking Methodically about Performance",
-      "kind": "paper",
-      "year": 2012,
-      "how": "Brendan Gregg presents the method in ACM Queue."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "grafana.com",

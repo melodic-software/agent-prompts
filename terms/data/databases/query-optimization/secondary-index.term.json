@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "Designing Data-Intensive Applications",
-      "kind": "book",
-      "year": 2017,
-      "how": "Explains how to split them across partitions."
-    },
-    {
       "work": "Amazon DynamoDB",
       "kind": "software",
       "year": null,
       "how": "Lets tables be queried by attributes other than the primary key."
-    },
-    {
-      "work": "MySQL",
-      "kind": "software",
-      "year": null,
-      "how": "In InnoDB, every index other than the clustered one is of this kind."
     }
   ],
   "sources": [

@@ -20,18 +20,6 @@
   ],
   "examples": [
     {
-      "work": "Datadog",
-      "kind": "software",
-      "year": null,
-      "how": "Runs scripted browser and API tests on a schedule."
-    },
-    {
-      "work": "Grafana",
-      "kind": "software",
-      "year": null,
-      "how": "Grafana Cloud offers checks that run from several places."
-    },
-    {
       "work": "Pingdom",
       "kind": "software",
       "year": null,
@@ -40,7 +28,7 @@
   ],
   "sources": [
     {
-      "title": "Synthetic monitoring | Wikipedia",
+      "title": "Synthetic monitoring",
       "url": "https://en.wikipedia.org/wiki/Synthetic_monitoring",
       "kind": "reference",
       "checked": "2027-01-01"

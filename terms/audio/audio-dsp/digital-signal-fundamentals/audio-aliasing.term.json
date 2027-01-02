@@ -1,0 +1,43 @@
+{
+  "term": "Audio aliasing",
+  "aka": ["aliasing", "foldover"],
+  "meaning": "In digital sound, very high notes come back as wrong, lower tones that do not fit the music; a rising tone suddenly seems to slide down again.",
+  "definition": "Aliasing in which frequencies above the Nyquist frequency fold back as false lower frequencies.",
+  "phrases": [
+    "my synth makes strange out of tune tones on high notes",
+    "a sweep goes up and then comes back down in my recording",
+    "harsh metallic whistles after I lowered the sample rate",
+    "high notes on my plugin get ugly extra tones that aren't in the chord",
+    "wagon wheels turning backwards in westerns, but for high notes",
+    "i slide up higher and higher and a second tone comes down to meet me",
+    "wrong mirrored tones digital sound",
+    "the computer can't count fast enough, so the piccolo becomes a wrong low whistle"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "izotope.com",
+      "url": "https://izotope.com/community/blog/digital-audio-basics-sample-rate-and-bit-depth",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "cmtext.com",
+      "url": "https://cmtext.com/digital_audio/chapter5_nyquist.php",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Aliasing",
+      "url": "https://en.wikipedia.org/wiki/Aliasing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "acoustic-glossary.co.uk",
+      "url": "https://www.acoustic-glossary.co.uk/definitions-a.htm",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

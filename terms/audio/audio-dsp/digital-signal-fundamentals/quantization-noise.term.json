@@ -1,0 +1,43 @@
+{
+  "term": "Quantization noise",
+  "aka": [],
+  "meaning": "The faint grit or hiss that appears because a digital recording must round every measurement to the nearest available step; fewer steps make it louder.",
+  "definition": "Error signal from rounding samples to discrete quantization levels, heard as noise or distortion.",
+  "phrases": [
+    "quiet parts get grainy and fuzzy in my 8-bit sounds",
+    "why does a recording with fewer bits hiss more",
+    "old sampler gives drums a gritty, rough sound",
+    "i saved my piano with 8 bits and the fade ends like sandpaper",
+    "the samples in old amiga games have a dusty fizz, where does it come from",
+    "i turn up a very soft spot and hear fuzz that follows the note",
+    "fuzz from rounding the samples",
+    "rounding every price to whole dollars makes errors, what do you hear when sound is rounded"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "izotope.com",
+      "url": "https://izotope.com/community/blog/digital-audio-basics-sample-rate-and-bit-depth",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "tonmeister.ca",
+      "url": "https://www.tonmeister.ca/main/textbook/intro_to_sound_recordingch9.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Quantization (signal processing)",
+      "url": "https://en.wikipedia.org/wiki/Quantization_(signal_processing)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "masteringbox.com",
+      "url": "https://www.masteringbox.com/learn/bit-depth",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

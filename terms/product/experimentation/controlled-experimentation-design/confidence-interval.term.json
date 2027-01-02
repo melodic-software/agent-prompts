@@ -13,20 +13,7 @@
     "number with plausible low and high",
     "carpenters say two meters, give or take a finger, what's that for survey results"
   ],
-  "examples": [
-    {
-      "work": "Outline of a Theory of Statistical Estimation",
-      "kind": "paper",
-      "year": 1937,
-      "how": "Jerzy Neyman's paper that set out the theory of these intervals"
-    },
-    {
-      "work": "ggplot2",
-      "kind": "software",
-      "year": null,
-      "how": "Draws a shaded confidence band around a smoothed trend line"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Confidence Limits for the Mean - NIST/SEMATECH e-Handbook of Statistical Methods",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Confidence interval - Wikipedia",
+      "title": "Confidence interval",
       "url": "https://en.wikipedia.org/wiki/Confidence_interval",
       "kind": "reference",
       "checked": "2027-01-01"

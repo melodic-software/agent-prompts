@@ -13,20 +13,7 @@
     "missed bug no warning",
     "airport gate doesn't beep although there is a knife in the bag"
   ],
-  "examples": [
-    {
-      "work": "The Matter of Heartbleed",
-      "kind": "paper",
-      "year": 2014,
-      "how": "Studies a serious OpenSSL flaw that had stayed unnoticed for about two years."
-    },
-    {
-      "work": "OWASP Benchmark",
-      "kind": "software",
-      "year": null,
-      "how": "Measures how many planted weaknesses a scanner misses."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "False positives and false negatives",

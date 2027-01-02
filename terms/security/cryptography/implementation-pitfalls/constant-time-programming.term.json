@@ -13,20 +13,7 @@
     "no secret dependent branches or lookups",
     "baker who needs exactly as long for every cake so nobody can guess the recipe"
   ],
-  "examples": [
-    {
-      "work": "Timing Attacks on Implementations of Diffie-Hellman, RSA, DSS, and Other Systems",
-      "kind": "paper",
-      "year": 1996,
-      "how": "Paul Kocher shows the attack that this style prevents."
-    },
-    {
-      "work": "BearSSL",
-      "kind": "software",
-      "year": null,
-      "how": "TLS library designed to be constant-time by default."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Why Constant-Time Crypto?",

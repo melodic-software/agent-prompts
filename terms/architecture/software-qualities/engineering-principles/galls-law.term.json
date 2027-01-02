@@ -1,0 +1,44 @@
+{
+  "term": "Gall's law",
+  "aka": [],
+  "meaning": "Huge systems planned all at once never seem to work. The ones that do work started as something small that worked and grew from there.",
+  "definition": "Systems design rule of thumb: working complex systems evolve from working simple ones, not from scratch.",
+  "phrases": [
+    "why do giant projects built from scratch always fail",
+    "saying that working big systems grow out of small working ones",
+    "government website launched all at once and collapsed on day one",
+    "they want to design the perfect platform for three years and then switch it on, help",
+    "the web began as a few linked pages at cern and grew, is there a rule about that",
+    "i planned my dream game with everything in it and nothing ever ran",
+    "start small and working, then grow",
+    "nobody can build a grown oak, you plant an acorn, who said that about systems"
+  ],
+  "examples": [
+    {
+      "work": "Systemantics",
+      "kind": "book",
+      "year": 1975,
+      "how": "John Gall's book on how systems fail, where the rule comes from"
+    },
+    {
+      "work": "World Wide Web",
+      "kind": "software",
+      "year": null,
+      "how": "Grew from a simple way to link documents into a vast platform"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gall's law",
+      "url": "https://en.wikipedia.org/wiki/Gall's_law",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "sre.google",
+      "url": "https://sre.google/workbook/simplicity/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "term": "Card account updater",
+  "aka": ["account updater", "automatic card updater"],
+  "meaning": "When your bank sends you a new piece of plastic with a new number or date, your subscriptions keep working although you told nobody.",
+  "definition": "Card network service that sends merchants replacement numbers and expiry dates for stored cards.",
+  "phrases": [
+    "got a new bank card but subscriptions still charge it somehow",
+    "want fewer failed payments when customers' cards expire",
+    "streaming service knew my new card number without me entering it",
+    "my card ran out and i expected every subscription to fail, but none did",
+    "visa passes my replacement card on to shops that charge me monthly",
+    "site shows the last four digits of the replacement card and i never typed them",
+    "replacement card details sent to merchants",
+    "i moved and the mailman told all my magazines the address, but for bank cards"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Visa Account Updater",
+      "url": "https://developer.visa.com/capabilities/vau",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "account updater",
+      "url": "https://docs.recurly.com/docs/account-updater",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Account Updater",
+      "url": "https://docs.prioritycommerce.com/pce-product-hub/docs/accept-payments-account-updater",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "What is a card account updater (CAU)? What businesses need to know",
+      "url": "https://stripe.com/nz/resources/more/what-is-a-card-account-updater-what-businesses-need-to-know",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

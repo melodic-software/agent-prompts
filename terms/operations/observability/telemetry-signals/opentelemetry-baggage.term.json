@@ -13,14 +13,7 @@
     "custom key value travels with request",
     "like a note pinned to a child's jacket that every teacher along the way can read"
   ],
-  "examples": [
-    {
-      "work": "OpenTelemetry",
-      "kind": "software",
-      "year": null,
-      "how": "Its APIs set, read and pass on such key-value pairs."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Baggage, OpenTelemetry",

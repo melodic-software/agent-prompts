@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "CSP Is Dead, Long Live CSP!",
-      "kind": "paper",
-      "year": 2016,
-      "how": "Shows that most policies could be bypassed, and proposes stricter ones."
-    },
-    {
       "work": "GitHub",
       "kind": "website",
       "year": null,
@@ -41,7 +35,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "en.wikipedia.org",
+      "title": "Content Security Policy",
       "url": "https://en.wikipedia.org/wiki/Content_Security_Policy",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,14 +13,7 @@
     "artificial records same statistics as original",
     "stunt doubles for our patient files"
   ],
-  "examples": [
-    {
-      "work": "Synthea",
-      "kind": "software",
-      "year": null,
-      "how": "Generates medical records of invented patients."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "arxiv.org",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Synthetic data (Wikipedia)",
+      "title": "Synthetic data",
       "url": "https://en.wikipedia.org/wiki/Synthetic_data",
       "kind": "reference",
       "checked": "2027-01-01"

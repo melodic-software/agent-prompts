@@ -13,20 +13,7 @@
     "separate models for reads and writes",
     "one counter to hand things in, another to ask for information, like at city hall"
   ],
-  "examples": [
-    {
-      "work": "Implementing Domain-Driven Design",
-      "kind": "book",
-      "year": 2013,
-      "how": "Presents it as one architecture for domain models."
-    },
-    {
-      "work": "Axon Framework",
-      "kind": "software",
-      "year": null,
-      "how": "Separates command handling from query handling."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CQRS pattern - Azure Architecture Center",

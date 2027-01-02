@@ -13,14 +13,7 @@
     "exits on startup, restarts, exits",
     "toddler stands up, falls over, stands up, falls over, all afternoon"
   ],
-  "examples": [
-    {
-      "work": "Kubernetes",
-      "kind": "software",
-      "year": null,
-      "how": "Keeps restarting a failing container and counts its restarts."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Pod Lifecycle (Kubernetes documentation)",

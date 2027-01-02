@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Efficient and robust approximate nearest neighbor search using Hierarchical Navigable Small World graphs",
-      "kind": "paper",
-      "year": 2016,
-      "how": "Introduced the method."
-    },
-    {
-      "work": "Faiss",
-      "kind": "software",
-      "year": null,
-      "how": "Includes it among its indexes for similarity search."
-    },
-    {
       "work": "pgvector",
       "kind": "software",
       "year": null,

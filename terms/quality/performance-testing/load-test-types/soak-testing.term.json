@@ -1,0 +1,37 @@
+{
+  "term": "Soak testing",
+  "aka": ["Soak test", "endurance test", "endurance testing", "longevity testing"],
+  "meaning": "Everything works well for an hour, but after a day or two the program slows down or crashes. So you keep it running for many hours and watch.",
+  "definition": "Long-duration load test under typical production load, exposing leaks and gradual degradation.",
+  "phrases": [
+    "server gets slower every day until we restart it",
+    "check that the game survives running all weekend",
+    "memory keeps filling up overnight on a shop kiosk",
+    "we restart the program every three days, want to catch that before release",
+    "patriot missile whose clock was off after a hundred hours switched on, test against that",
+    "i leave the test on from friday to monday and look at the memory line",
+    "leave it running for days",
+    "mattress factory rolls a drum over the bed all week, i need that for an app"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "grafana.com",
+      "url": "https://grafana.com/docs/k6/latest/testing-guides/test-types/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "learn.microsoft.com",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/design-guides/testing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Soak testing",
+      "url": "https://en.wikipedia.org/wiki/Soak_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

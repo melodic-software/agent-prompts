@@ -13,14 +13,7 @@
     "hearing point on camera or player",
     "where did they hide the microphone that my game figure hears with"
   ],
-  "examples": [
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "A component, by default on the main camera, receives the sounds of the scene."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Unity Manual: Audio Listener",

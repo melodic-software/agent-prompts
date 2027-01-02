@@ -13,20 +13,7 @@
     "message order and format rules document",
     "kids with walkie talkies agree when to say over and who answers, but written for computers"
   ],
-  "examples": [
-    {
-      "work": "RFC 9293: Transmission Control Protocol",
-      "kind": "standard",
-      "year": 2022,
-      "how": "It defines the messages and states of a TCP connection."
-    },
-    {
-      "work": "RFC 793: Transmission Control Protocol",
-      "kind": "standard",
-      "year": 1981,
-      "how": "The earlier TCP standard describes connections with a state diagram."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 793: Transmission Control Protocol",

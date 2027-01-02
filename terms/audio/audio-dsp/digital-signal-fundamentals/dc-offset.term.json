@@ -13,14 +13,7 @@
     "silent line not at zero",
     "the wiggly line is sitting too high on its page, even when nobody makes a sound"
   ],
-  "examples": [
-    {
-      "work": "Audacity",
-      "kind": "software",
-      "year": null,
-      "how": "Its Normalize effect can remove the shift before it sets the level."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "FFmpeg filters documentation",

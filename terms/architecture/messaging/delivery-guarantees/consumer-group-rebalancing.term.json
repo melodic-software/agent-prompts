@@ -13,20 +13,7 @@
     "redistribute partitions when reader joins",
     "a card player leaves the table, so the cards are collected and dealt again"
   ],
-  "examples": [
-    {
-      "work": "Kafka: The Definitive Guide",
-      "kind": "book",
-      "year": 2017,
-      "how": "Describes what triggers rebalances and how they interrupt reading."
-    },
-    {
-      "work": "Apache Kafka",
-      "kind": "software",
-      "year": null,
-      "how": "Redistributes partitions when consumers join or leave a group."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Kafka Consumer Design (Confluent)",

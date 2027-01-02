@@ -13,29 +13,10 @@
     "accidental behavior, users rely on it",
     "everybody takes the shortcut over the lawn, now you can't fence it, but for an api"
   ],
-  "examples": [
-    {
-      "work": "Software Engineering at Google",
-      "kind": "book",
-      "year": 2020,
-      "how": "Explains the law as a central problem of changing shared code"
-    },
-    {
-      "work": "xkcd 1172: Workflow",
-      "kind": "comic",
-      "year": 2013,
-      "how": "A user complains that a fix removed the overheating he relied on"
-    },
-    {
-      "work": "Go",
-      "kind": "software",
-      "year": null,
-      "how": "Varies map iteration order so that programs cannot rely on it"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Hyrum's law – Wikipedia",
+      "title": "Hyrum's law",
       "url": "https://en.wikipedia.org/wiki/Hyrum's_law",
       "kind": "reference",
       "checked": "2027-01-01"

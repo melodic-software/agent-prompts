@@ -13,20 +13,7 @@
     "call targets from instantiated classes only",
     "only count actors who were really hired, not everyone in the casting book, for method calls"
   ],
-  "examples": [
-    {
-      "work": "Fast Static Analysis of C++ Virtual Function Calls",
-      "kind": "paper",
-      "year": 1996,
-      "how": "Bacon and Sweeney compare it with other ways to resolve calls."
-    },
-    {
-      "work": "Go tools",
-      "kind": "software",
-      "year": null,
-      "how": "The Go project offers a package that builds call graphs this way."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Package rta, Go Packages",

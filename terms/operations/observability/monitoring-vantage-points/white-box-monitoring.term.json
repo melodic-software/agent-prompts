@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Site Reliability Engineering",
-      "kind": "book",
-      "year": 2016,
-      "how": "Defines the term and compares it with black-box monitoring."
-    },
-    {
       "work": "Prometheus",
       "kind": "software",
       "year": null,
@@ -29,14 +23,14 @@
   ],
   "sources": [
     {
-      "title": "Monitoring Distributed Systems - Google SRE Book",
-      "url": "https://sre.google/sre-book/monitoring-distributed-systems/",
-      "kind": "trade",
+      "title": "dora.dev",
+      "url": "https://dora.dev/capabilities/monitoring-and-observability/",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "dora.dev",
-      "url": "https://dora.dev/capabilities/monitoring-and-observability/",
+      "title": "Monitoring Distributed Systems - Google SRE Book",
+      "url": "https://sre.google/sre-book/monitoring-distributed-systems/",
       "kind": "trade",
       "checked": "2027-01-01"
     }

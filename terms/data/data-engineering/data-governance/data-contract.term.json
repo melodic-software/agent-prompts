@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Driving Data Quality with Data Contracts, by Andrew Jones",
-      "kind": "book",
-      "year": 2023,
-      "how": "The whole book explains how to introduce and run them."
-    },
-    {
       "work": "Open Data Contract Standard",
       "kind": "standard",
       "year": 2023,
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "en.wikipedia.org",
+      "title": "Data contract",
       "url": "https://en.wikipedia.org/wiki/Data_contract",
       "kind": "reference",
       "checked": "2027-01-01"

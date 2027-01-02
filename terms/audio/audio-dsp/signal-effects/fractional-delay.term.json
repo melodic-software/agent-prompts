@@ -13,14 +13,7 @@
     "read between two stored samples",
     "the sound should wait three and a half ticks, not three and not four"
   ],
-  "examples": [
-    {
-      "work": "Splitting the Unit Delay",
-      "kind": "paper",
-      "year": 1996,
-      "how": "Overview article of filter designs for delays between samples."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "FFmpeg filters documentation",
@@ -35,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Karplus-Strong string synthesis",
+      "title": "Karplus-Strong algorithm",
       "url": "https://en.wikipedia.org/wiki/Karplus-Strong_algorithm",
       "kind": "reference",
       "checked": "2027-01-01"

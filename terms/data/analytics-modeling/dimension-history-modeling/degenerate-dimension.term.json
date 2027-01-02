@@ -13,25 +13,18 @@
     "receipt number without own table",
     "the cloakroom tag says only 57, but it keeps my coat and hat together"
   ],
-  "examples": [
-    {
-      "work": "The Data Warehouse Toolkit",
-      "kind": "book",
-      "year": 1996,
-      "how": "Uses the receipt number of a shop sale as an example."
-    }
-  ],
+  "examples": [],
   "sources": [
-    {
-      "title": "Degenerate dimension – Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Degenerate_dimension",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
     {
       "title": "Degenerate Dimensions – Kimball Group",
       "url": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/degenerate-dimension/",
-      "kind": "trade",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Degenerate dimension",
+      "url": "https://en.wikipedia.org/wiki/Degenerate_dimension",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

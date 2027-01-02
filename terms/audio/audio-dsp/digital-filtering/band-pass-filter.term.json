@@ -13,20 +13,7 @@
     "cut bass and treble together",
     "a sandwich without the bread, only the filling of the sound"
   ],
-  "examples": [
-    {
-      "work": "Wish You Were Here",
-      "kind": "music",
-      "year": 1975,
-      "how": "The opening guitar of Pink Floyd's song sounds like a small radio."
-    },
-    {
-      "work": "Dunlop Cry Baby",
-      "kind": "device",
-      "year": null,
-      "how": "Wah pedal that sweeps a resonant midrange peak with the foot."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Web Audio API (W3C)",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Band-pass filter - Wikipedia",
+      "title": "Band-pass filter",
       "url": "https://en.wikipedia.org/wiki/Band-pass_filter",
       "kind": "reference",
       "checked": "2027-01-01"

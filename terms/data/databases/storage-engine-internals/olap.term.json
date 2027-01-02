@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "TPC-H",
-      "kind": "standard",
-      "year": 1999,
-      "how": "Benchmark of business questions over large tables."
-    },
-    {
       "work": "ClickHouse",
       "kind": "software",
       "year": null,

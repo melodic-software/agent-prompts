@@ -13,26 +13,7 @@
     "pod networking plugin spec",
     "one wall socket for all brands of lamp, only for hooking up pod networks"
   ],
-  "examples": [
-    {
-      "work": "Calico",
-      "kind": "software",
-      "year": null,
-      "how": "Provides pod networking and network policy through such a plugin."
-    },
-    {
-      "work": "Cilium",
-      "kind": "software",
-      "year": null,
-      "how": "Connects pods as a plugin of this kind."
-    },
-    {
-      "work": "Kubernetes",
-      "kind": "software",
-      "year": null,
-      "how": "Relies on plugins of this standard for pod networking."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CNI: the Container Network Interface",

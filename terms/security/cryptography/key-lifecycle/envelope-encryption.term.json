@@ -13,20 +13,7 @@
     "data key locked by master key",
     "each suitcase has its own key, tied to the handle in a box only the boss opens"
   ],
-  "examples": [
-    {
-      "work": "AWS Key Management Service",
-      "kind": "software",
-      "year": null,
-      "how": "Hands out data keys together with a copy encrypted under a master key."
-    },
-    {
-      "work": "Google Cloud KMS",
-      "kind": "software",
-      "year": null,
-      "how": "Central keys protect the data keys that encrypt stored data."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Envelope encryption, Google Cloud KMS",

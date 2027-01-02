@@ -1,0 +1,50 @@
+{
+  "term": "Feature creep",
+  "aka": ["creeping featurism", "featuritis"],
+  "meaning": "The product keeps getting more and more functions that nobody planned, until it is late, bloated and hard to use.",
+  "definition": "Excessive, ongoing addition of product features beyond what was planned or users need.",
+  "phrases": [
+    "Our simple app got so many extras that nobody understands it now",
+    "How do I stop people from adding one more thing before launch?",
+    "Film where an army vehicle gets new demands until it makes no sense",
+    "our note app now has chat, maps and a calendar, and users are leaving",
+    "homer simpson designs a car with everything he wants and ruins the company",
+    "every update brings new buttons and i cannot find print anymore",
+    "too many functions bloated software",
+    "pocket knife got so many blades that it no longer fits in any pocket"
+  ],
+  "examples": [
+    {
+      "work": "Duke Nukem Forever",
+      "kind": "game",
+      "year": 2011,
+      "how": "Chasing new technology and ideas helped delay it for over a decade."
+    },
+    {
+      "work": "The Pentagon Wars",
+      "kind": "film",
+      "year": 1998,
+      "how": "A troop carrier collects new demands until it hardly fits its purpose."
+    }
+  ],
+  "sources": [
+    {
+      "title": "feature creep",
+      "url": "https://www.shopify.com/partners/blog/feature-creep",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Feature creep",
+      "url": "https://en.wikipedia.org/wiki/Feature_creep",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "feature creep the bane of our existence",
+      "url": "https://ixdf.org/literature/article/feature-creep-the-bane-of-our-existence?ep=ux-planet",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

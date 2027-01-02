@@ -1,0 +1,37 @@
+{
+  "term": "Taint sanitizer",
+  "aka": ["Sanitizer"],
+  "meaning": "The step in the code after which a security scanner regards untrusted input as harmless, because it was escaped, converted or checked there.",
+  "definition": "Function or check that taint analysis treats as making tainted data safe for a given taint sink.",
+  "phrases": [
+    "scanner still complains although I escape the user input",
+    "want to tell the security scanner that my cleaning function is safe",
+    "where does suspicious data stop being suspicious on its way to the database",
+    "false alarm because the tool doesn't know our escapeHtml makes the text harmless",
+    "put dompurify in the middle and the codeql warning about innerhtml goes away",
+    "the trail in the report stops at the line where i turn the text into a number",
+    "cleaning step that ends the tracking",
+    "washing hands between raw chicken and salad, the spot in code where the dirt is gone"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Pysa: Overview, Pyre",
+      "url": "https://pyre-check.org/docs/pysa-basics/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "fuzzingbook.org",
+      "url": "https://www.fuzzingbook.org/html/InformationFlow.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "docs.semgrep.dev",
+      "url": "https://docs.semgrep.dev/writing-rules/glossary",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

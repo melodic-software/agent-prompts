@@ -13,20 +13,7 @@
     "no mutex shared structure coding",
     "a roundabout instead of a traffic light, everyone keeps rolling, for program threads"
   ],
-  "examples": [
-    {
-      "work": "C++ Concurrency in Action",
-      "kind": "book",
-      "year": 2012,
-      "how": "Devotes a chapter to designing lock-free data structures."
-    },
-    {
-      "work": "The Art of Multiprocessor Programming",
-      "kind": "book",
-      "year": 2008,
-      "how": "Builds lists, queues and stacks that work without locks."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "C++ Core Guidelines",

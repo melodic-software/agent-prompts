@@ -13,20 +13,7 @@
     "version fingerprint in http response",
     "batch number on the milk carton, same number means same milk, for files on the web"
   ],
-  "examples": [
-    {
-      "work": "RFC 9110: HTTP Semantics",
-      "kind": "standard",
-      "year": 2022,
-      "how": "Defines the header and how two of its values are compared."
-    },
-    {
-      "work": "Amazon S3",
-      "kind": "software",
-      "year": null,
-      "how": "Returns one for each stored object."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "MDN: ETag header",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: HTTP ETag",
+      "title": "HTTP ETag",
       "url": "https://en.wikipedia.org/wiki/HTTP_ETag",
       "kind": "reference",
       "checked": "2027-01-01"

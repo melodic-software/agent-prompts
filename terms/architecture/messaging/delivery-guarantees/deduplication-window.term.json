@@ -13,20 +13,7 @@
     "how long repeats are ignored",
     "bouncer remembers my face for an hour, after that i count as a new guest"
   ],
-  "examples": [
-    {
-      "work": "Amazon SQS",
-      "kind": "software",
-      "year": null,
-      "how": "Ordered queues ignore repeats that arrive within five minutes."
-    },
-    {
-      "work": "Azure Service Bus",
-      "kind": "software",
-      "year": null,
-      "how": "Remembers message identifiers for a period that can be set."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Duplicate detection (Azure Service Bus)",

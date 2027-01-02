@@ -27,12 +27,6 @@
       "how": "Written noises appear on screen in fights and music scenes."
     },
     {
-      "work": "Comix Zone",
-      "kind": "game",
-      "year": 1995,
-      "how": "Blows and smashes make comic words appear."
-    },
-    {
       "work": "Batman",
       "kind": "series",
       "year": 1966,
@@ -41,16 +35,22 @@
   ],
   "sources": [
     {
+      "title": "soundofcomics.sdsu.edu",
+      "url": "https://soundofcomics.sdsu.edu/?p=38",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
       "title": "Glossary of comics terminology",
       "url": "https://en.wikipedia.org/wiki/Glossary_of_comics_terminology",
       "kind": "reference",
       "checked": "2027-01-01"
     },
     {
-      "title": "wikipedia.com",
-      "url": "https://wikipedia.com/wiki/Comic",
-      "kind": "reference",
-      "checked": "2027-01-01"
+      "title": "BLOG Comic Sound Effects",
+      "url": "https://gamesradar.com/blog-comic-sound-effects",
+      "kind": "trade",
+      "checked": "2027-01-02"
     }
   ]
 }

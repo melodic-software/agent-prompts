@@ -13,20 +13,7 @@
     "running service has its own id",
     "name tag for the nightly backup program so other systems know it's him calling"
   ],
-  "examples": [
-    {
-      "work": "Kubernetes",
-      "kind": "software",
-      "year": null,
-      "how": "Gives running programs an identity through service accounts"
-    },
-    {
-      "work": "Microsoft Entra Workload ID",
-      "kind": "software",
-      "year": null,
-      "how": "Manages identities for applications and services"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "What are workload identities?, Microsoft Entra",

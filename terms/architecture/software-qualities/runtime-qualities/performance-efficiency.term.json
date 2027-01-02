@@ -13,20 +13,7 @@
     "fast, light on memory and power",
     "a small car that goes quick and hardly drinks petrol, now as a program"
   ],
-  "examples": [
-    {
-      "work": "ISO/IEC 25010:2023",
-      "kind": "standard",
-      "year": 2023,
-      "how": "Names it among the nine product quality characteristics"
-    },
-    {
-      "work": "AWS Well-Architected Framework",
-      "kind": "website",
-      "year": null,
-      "how": "Has a pillar with this name for cloud systems"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Backends for Frontends pattern",

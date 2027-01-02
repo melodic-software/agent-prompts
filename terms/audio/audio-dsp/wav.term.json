@@ -1,0 +1,49 @@
+{
+  "term": "WAV",
+  "aka": ["Waveform Audio File Format", "WAVE"],
+  "meaning": "Large sound file that keeps every detail of a recording and that nearly every computer program opens.",
+  "definition": "Audio file format that usually holds uncompressed PCM samples.",
+  "phrases": [
+    "big sound file that opens in every program",
+    "which file type should I export my song in without losing quality",
+    "my recordings take ten megabytes per minute",
+    "the studio asked me to send my mix without any compression",
+    "like the windows startup chime files in the media folder",
+    "my three minute recording is thirty megabytes and opens anywhere",
+    "uncompressed windows sound file",
+    "teacher: the plain big sound file from the computer recorder"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Media container formats (file types) - Media | MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Containers",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mic Dictionary – need an audio definition? Find it here",
+      "url": "https://www.dpamicrophones.com/dictionary/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "P : Sound and Vibration Terms and Definitions",
+      "url": "https://www.acoustic-glossary.co.uk/definitions-p.htm",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Electronic Music Production Glossary: The Killer List of Every Term You Need",
+      "url": "https://www.edmprod.com/electronic-music-production-glossary/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

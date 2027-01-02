@@ -13,26 +13,7 @@
     "sliced vectors coded piece by piece",
     "police sketch: nose 4, eyes 12, mouth 7, and you nearly have the face"
   ],
-  "examples": [
-    {
-      "work": "DiskANN: Fast Accurate Billion-point Nearest Neighbor Search on a Single Node",
-      "kind": "paper",
-      "year": 2019,
-      "how": "Keeps compressed vectors in memory and full ones on disk."
-    },
-    {
-      "work": "Product Quantization for Nearest Neighbor Search",
-      "kind": "paper",
-      "year": 2011,
-      "how": "Introduces the method for searching large collections of vectors."
-    },
-    {
-      "work": "Faiss",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as a main way to compress vector indexes."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Product Quantization for Nearest Neighbor Search",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Vector quantization - Wikipedia",
+      "title": "Vector quantization",
       "url": "https://en.wikipedia.org/wiki/Vector_quantization",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,20 +13,7 @@
     "resend until confirmed, duplicates possible",
     "postman who brings the letter again until someone signs, sometimes you end up with two"
   ],
-  "examples": [
-    {
-      "work": "MQTT 3.1.1",
-      "kind": "standard",
-      "year": 2014,
-      "how": "Defines it as quality of service level 1."
-    },
-    {
-      "work": "Amazon SQS",
-      "kind": "software",
-      "year": null,
-      "how": "Standard queues may deliver a message more than once."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Message Delivery Guarantees for Apache Kafka (Confluent)",

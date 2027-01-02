@@ -13,14 +13,7 @@
     "temporary pass for app requests",
     "like a festival wristband, show it at each stage and nobody asks your name"
   ],
-  "examples": [
-    {
-      "work": "OAuth 2.0 (RFC 6749)",
-      "kind": "standard",
-      "year": 2012,
-      "how": "Defines how apps obtain and use these tokens."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 6749: The OAuth 2.0 Authorization Framework",

@@ -13,14 +13,7 @@
     "unify spelling before checking paths",
     "first turn all nicknames into real names, then look at the guest list"
   ],
-  "examples": [
-    {
-      "work": "Nimda",
-      "kind": "event",
-      "year": 2001,
-      "how": "The worm used specially encoded paths to get past web server checks"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CWE-180: Incorrect Behavior Order: Validate Before Canonicalize",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Canonicalization, Wikipedia",
+      "title": "Canonicalization",
       "url": "https://en.wikipedia.org/wiki/Canonicalization",
       "kind": "reference",
       "checked": "2027-01-01"

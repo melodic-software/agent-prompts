@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "TweetDeck worm",
-      "kind": "event",
-      "year": 2014,
-      "how": "A tweet containing a script made viewers' accounts repost it"
-    },
-    {
       "work": "Samy worm",
       "kind": "event",
       "year": 2005,
@@ -29,7 +23,7 @@
   ],
   "sources": [
     {
-      "title": "Cross-site scripting, Wikipedia",
+      "title": "Cross-site scripting",
       "url": "https://en.wikipedia.org/wiki/Cross-site_scripting",
       "kind": "reference",
       "checked": "2027-01-01"

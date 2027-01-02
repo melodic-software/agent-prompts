@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Helix Jump",
-      "kind": "game",
-      "year": 2018,
-      "how": "Shows full-screen ads between attempts."
-    },
-    {
       "work": "Words With Friends",
       "kind": "game",
       "year": 2009,
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Interstitial webpage",
+      "title": "Interstitial ad",
       "url": "https://en.wikipedia.org/wiki/Interstitial_ad",
       "kind": "reference",
       "checked": "2027-01-01"

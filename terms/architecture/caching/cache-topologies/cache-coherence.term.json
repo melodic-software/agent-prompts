@@ -13,14 +13,7 @@
     "multicore private copies stay in agreement",
     "three secretaries each with their own copy of the calendar, how does a chip handle that"
   ],
-  "examples": [
-    {
-      "work": "A Primer on Memory Consistency and Cache Coherence",
-      "kind": "book",
-      "year": 2011,
-      "how": "Textbook that explains the protocols behind it."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Linux kernel memory barriers",

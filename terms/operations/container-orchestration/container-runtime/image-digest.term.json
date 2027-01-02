@@ -13,20 +13,7 @@
     "pin image by hash, not tag",
     "go by someone's dna, because anybody can wear the same name badge"
   ],
-  "examples": [
-    {
-      "work": "Docker",
-      "kind": "software",
-      "year": null,
-      "how": "Pulling an image prints its sha256 value."
-    },
-    {
-      "work": "Kubernetes",
-      "kind": "software",
-      "year": null,
-      "how": "Workloads can name an image by hash instead of by tag."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Images",

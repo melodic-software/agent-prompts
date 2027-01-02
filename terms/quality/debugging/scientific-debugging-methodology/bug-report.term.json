@@ -19,12 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Stores and tracks them for projects such as Firefox."
-    },
-    {
-      "work": "GitHub",
-      "kind": "website",
-      "year": null,
-      "how": "Projects collect them as issues, often with a template."
     }
   ],
   "sources": [
@@ -35,10 +29,22 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "dev.to",
-      "url": "https://dev.to/natasha_ramzan/bug-reporting-and-documentation-in-game-testing-4g97",
-      "kind": "community",
-      "checked": "2027-01-01"
+      "title": "fedoraproject.org",
+      "url": "https://fedoraproject.org/wiki/Category:Debugging",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "reporting bugs",
+      "url": "https://xdebug.org/reporting-bugs",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "<a id=\"evaluate-the-bug\"></a>",
+      "url": "https://ubuntu.com/project/docs/contributors/bug-fix/evalute-the-bug.md",
+      "kind": "official",
+      "checked": "2027-01-02"
     }
   ]
 }

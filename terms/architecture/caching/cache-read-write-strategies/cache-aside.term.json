@@ -13,14 +13,7 @@
     "app fills redis after a miss",
     "i look in the fridge, else i walk to the shop myself and restock the fridge"
   ],
-  "examples": [
-    {
-      "work": "Scaling Memcache at Facebook",
-      "kind": "paper",
-      "year": 2013,
-      "how": "Describes web servers that fill memcache themselves after a miss."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Cache-Aside pattern - Azure Architecture Center",

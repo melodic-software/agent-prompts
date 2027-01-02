@@ -13,20 +13,7 @@
     "destroy key, files become unreadable",
     "locksmith melts the only key instead of emptying the unbreakable safe"
   ],
-  "examples": [
-    {
-      "work": "NIST SP 800-88 Rev. 1",
-      "kind": "standard",
-      "year": 2014,
-      "how": "Describes cryptographic erase as a way to sanitize storage media."
-    },
-    {
-      "work": "iPhone",
-      "kind": "device",
-      "year": null,
-      "how": "Erasing it discards the keys that protect its stored data."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Event Sourcing pattern",

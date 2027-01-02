@@ -13,25 +13,18 @@
     "what does one line mean",
     "do we count loaves or slices, baker asks before writing the list"
   ],
-  "examples": [
-    {
-      "work": "The Data Warehouse Toolkit",
-      "kind": "book",
-      "year": 1996,
-      "how": "Makes stating it the second of four design steps."
-    }
-  ],
+  "examples": [],
   "sources": [
-    {
-      "title": "Fact table - Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Fact_table",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
     {
       "title": "Grain – Kimball Group",
       "url": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/grain/",
-      "kind": "trade",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fact table",
+      "url": "https://en.wikipedia.org/wiki/Fact_table",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

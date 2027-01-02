@@ -13,20 +13,7 @@
     "ordered feed of inserts, updates, deletes",
     "the shop's notebook where every price correction is written down, not just today's price list"
   ],
-  "examples": [
-    {
-      "work": "Apache Flink",
-      "kind": "software",
-      "year": null,
-      "how": "Its table queries produce results as streams of changes."
-    },
-    {
-      "work": "Kafka Streams",
-      "kind": "software",
-      "year": null,
-      "how": "Reads a table as a stream of updates per key."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Apache Flink: Upsert Kafka SQL Connector",

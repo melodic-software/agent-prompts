@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Doxygen",
-      "kind": "software",
-      "year": null,
-      "how": "Can draw the calls between functions in generated documentation."
-    },
-    {
       "work": "KCachegrind",
       "kind": "software",
       "year": null,
@@ -35,15 +29,15 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Call graph",
-      "url": "https://en.wikipedia.org/wiki/Call_graph",
-      "kind": "reference",
+      "title": "Greybox Fuzzing - The Fuzzing Book",
+      "url": "https://www.fuzzingbook.org/html/GreyboxFuzzer.html",
+      "kind": "academic",
       "checked": "2027-01-01"
     },
     {
-      "title": "Greybox Fuzzing - The Fuzzing Book",
-      "url": "https://www.fuzzingbook.org/html/GreyboxFuzzer.html",
-      "kind": "trade",
+      "title": "Call graph",
+      "url": "https://en.wikipedia.org/wiki/Call_graph",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

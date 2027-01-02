@@ -13,20 +13,7 @@
     "plain word matching, no understanding",
     "a search like a parrot, it knows my words but not what i mean"
   ],
-  "examples": [
-    {
-      "work": "Apache Lucene",
-      "kind": "software",
-      "year": null,
-      "how": "Provides word-based search for many other products."
-    },
-    {
-      "work": "Elasticsearch",
-      "kind": "software",
-      "year": null,
-      "how": "Ranks text by matching words in its standard full-text search."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Full-text search",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Semantic search - Wikipedia",
+      "title": "Semantic search",
       "url": "https://en.wikipedia.org/wiki/Semantic_search",
       "kind": "reference",
       "checked": "2027-01-01"

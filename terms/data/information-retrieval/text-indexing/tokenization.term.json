@@ -13,20 +13,7 @@
     "chop text into words",
     "like slicing sausage, but where do i put the knife in mother-in-law"
   ],
-  "examples": [
-    {
-      "work": "Introduction to Information Retrieval",
-      "kind": "book",
-      "year": 2008,
-      "how": "Discusses apostrophes, hyphens and languages without spaces."
-    },
-    {
-      "work": "Apache Lucene",
-      "kind": "software",
-      "year": null,
-      "how": "Cuts text into tokens as the first main step of indexing."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Tokenization algorithms, Hugging Face Transformers",

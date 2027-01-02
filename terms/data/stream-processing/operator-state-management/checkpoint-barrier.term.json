@@ -13,20 +13,7 @@
     "divider between records triggers a save",
     "that plastic bar on the supermarket belt between my shopping and the next person's, but for data"
   ],
-  "examples": [
-    {
-      "work": "Lightweight Asynchronous Snapshots for Distributed Dataflows",
-      "kind": "paper",
-      "year": 2015,
-      "how": "Describes markers that divide the stream into stages."
-    },
-    {
-      "work": "Apache Flink",
-      "kind": "software",
-      "year": null,
-      "how": "Sends these markers through the job for every snapshot."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Apache Flink: Stateful Stream Processing",

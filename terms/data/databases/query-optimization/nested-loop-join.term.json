@@ -13,20 +13,7 @@
     "each row against every row join",
     "for each wedding guest i read the whole gift list from the top once more"
   ],
-  "examples": [
-    {
-      "work": "Microsoft SQL Server",
-      "kind": "software",
-      "year": null,
-      "how": "Shows it as \"Nested Loops\" in execution plans."
-    },
-    {
-      "work": "PostgreSQL",
-      "kind": "software",
-      "year": null,
-      "how": "Shows it as \"Nested Loop\" in query plans."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Oracle: Query Optimizer Concepts",

@@ -1,0 +1,38 @@
+{
+  "term": "Hit point",
+  "aka": ["sync point"],
+  "meaning": "An exact moment in a film, such as a punch, a cut or a door slam, that the music is written to land on.",
+  "definition": "Moment in the picture that the score is timed to accent.",
+  "phrases": [
+    "moment in the scene where the music has to land exactly",
+    "make my trailer music strike when the logo appears",
+    "orchestra crashes at the very instant the monster shows up",
+    "the thunderclap comes half a second after my door slams, how do i plan that",
+    "film trailers where the boom comes right as the title slams in",
+    "he throws a fist and bang, the trumpets are right there",
+    "timecode where music must match action",
+    "fireworks technician asks: which second of the film gets the big musical bang"
+  ],
+  "examples": [
+    {
+      "work": "King Kong",
+      "kind": "film",
+      "year": 1933,
+      "how": "Max Steiner's score places accents on actions in the picture."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Film score",
+      "url": "https://en.wikipedia.org/wiki/Film_score",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "timusic.net",
+      "url": "https://www.timusic.net/debreved/conducting-part-4/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

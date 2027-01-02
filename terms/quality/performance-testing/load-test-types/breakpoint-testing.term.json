@@ -13,14 +13,7 @@
     "increase traffic until it crashes",
     "truck driver asks how much you can load on a server before the axle goes"
   ],
-  "examples": [
-    {
-      "work": "Grafana k6",
-      "kind": "software",
-      "year": null,
-      "how": "Its documentation describes this as one of the standard load test types."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Breakpoint testing, Grafana k6 documentation",

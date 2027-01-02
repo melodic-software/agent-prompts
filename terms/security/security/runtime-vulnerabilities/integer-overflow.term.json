@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Bitcoin value overflow incident",
-      "kind": "event",
-      "year": 2010,
-      "how": "A faulty sum created billions of bitcoins before it was undone"
-    },
-    {
       "work": "Pac-Man",
       "kind": "game",
       "year": 1980,
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Integer overflow, Wikipedia",
+      "title": "Integer overflow",
       "url": "https://en.wikipedia.org/wiki/Integer_overflow",
       "kind": "reference",
       "checked": "2027-01-01"

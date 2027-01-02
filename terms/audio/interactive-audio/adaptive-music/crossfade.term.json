@@ -13,20 +13,7 @@
     "overlap end and start of songs",
     "film cutter wants the soft dissolve from one picture to the next, for the sound"
   ],
-  "examples": [
-    {
-      "work": "Abbey Road by The Beatles",
-      "kind": "music",
-      "year": 1969,
-      "how": "On side two, \"You Never Give Me Your Money\" blends into \"Sun King\"."
-    },
-    {
-      "work": "Spotify",
-      "kind": "software",
-      "year": null,
-      "how": "A playback setting overlaps the end of one song with the next."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "manual.audacityteam.org",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Fade (audio engineering)",
+      "title": "Crossfade (audio engineering)",
       "url": "https://en.wikipedia.org/wiki/Crossfade_(audio_engineering)",
       "kind": "reference",
       "checked": "2027-01-01"

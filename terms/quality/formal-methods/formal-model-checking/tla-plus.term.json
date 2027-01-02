@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "How Amazon Web Services Uses Formal Methods",
-      "kind": "paper",
-      "year": 2015,
-      "how": "Engineers report subtle design bugs found in cloud services."
-    },
-    {
-      "work": "In Search of an Understandable Consensus Algorithm",
-      "kind": "paper",
-      "year": 2014,
-      "how": "The authors of Raft also wrote a formal specification in it."
-    },
-    {
       "work": "Specifying Systems",
       "kind": "book",
       "year": 2002,
@@ -35,15 +23,15 @@
   ],
   "sources": [
     {
-      "title": "TLA+",
-      "url": "https://en.wikipedia.org/wiki/TLA%2B",
-      "kind": "reference",
+      "title": "The TLA+ Home Page",
+      "url": "https://lamport.azurewebsites.net/tla/tla.html",
+      "kind": "academic",
       "checked": "2027-01-01"
     },
     {
-      "title": "The TLA+ Home Page",
-      "url": "https://lamport.azurewebsites.net/tla/tla.html",
-      "kind": "trade",
+      "title": "TLA+",
+      "url": "https://en.wikipedia.org/wiki/TLA%2B",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

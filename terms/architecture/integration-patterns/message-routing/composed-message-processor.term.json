@@ -13,20 +13,7 @@
     "split, route each piece, merge again",
     "garage sends the tires, paint and engine to different people, then it's one car again"
   ],
-  "examples": [
-    {
-      "work": "Enterprise Integration Patterns",
-      "kind": "book",
-      "year": 2003,
-      "how": "Shows it with an order checked against two inventory systems"
-    },
-    {
-      "work": "Apache Camel",
-      "kind": "software",
-      "year": null,
-      "how": "Documents it as a splitter, a router and an aggregator combined"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Composed Message Processor - Apache Camel",

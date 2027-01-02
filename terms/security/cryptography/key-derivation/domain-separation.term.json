@@ -13,20 +13,7 @@
     "purpose label mixed into hash",
     "cloakroom ticket must not get me into the cinema, so print its use on every ticket"
   ],
-  "examples": [
-    {
-      "work": "RFC 9380: Hashing to Elliptic Curves",
-      "kind": "standard",
-      "year": 2023,
-      "how": "Requires a tag that separates different uses of the hash."
-    },
-    {
-      "work": "FIPS 202: SHA-3 Standard",
-      "kind": "standard",
-      "year": 2015,
-      "how": "Appends different suffix bits for its hash and extendable-output functions."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 9380: Hashing to Elliptic Curves",

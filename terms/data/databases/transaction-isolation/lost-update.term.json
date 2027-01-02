@@ -13,20 +13,7 @@
     "last save wins, earlier edit gone",
     "mom and dad both rewrote the old shopping list, now dad's milk is missing"
   ],
-  "examples": [
-    {
-      "work": "Designing Data-Intensive Applications",
-      "kind": "book",
-      "year": 2017,
-      "how": "Explains the error and compares ways to prevent it."
-    },
-    {
-      "work": "A Critique of ANSI SQL Isolation Levels",
-      "kind": "paper",
-      "year": 1995,
-      "how": "Describes it among the errors that the standard had left out."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "A Critique of ANSI SQL Isolation Levels",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "en.wikipedia.org",
+      "title": "Concurrency control",
       "url": "https://en.wikipedia.org/wiki/Concurrency_control",
       "kind": "reference",
       "checked": "2027-01-01"

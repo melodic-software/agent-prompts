@@ -13,32 +13,7 @@
     "accept delayed events after result",
     "homework is due friday, but i take it till monday and correct the grade"
   ],
-  "examples": [
-    {
-      "work": "Streaming Systems",
-      "kind": "book",
-      "year": 2018,
-      "how": "Explains it as the limit on how long windows are kept."
-    },
-    {
-      "work": "Apache Beam",
-      "kind": "software",
-      "year": null,
-      "how": "Lets a pipeline set how long stragglers still count."
-    },
-    {
-      "work": "Apache Flink",
-      "kind": "software",
-      "year": null,
-      "how": "Lets a window accept stragglers for a chosen time."
-    },
-    {
-      "work": "Kafka Streams",
-      "kind": "software",
-      "year": null,
-      "how": "Calls it the grace period of a window."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Apache Beam Programming Guide",

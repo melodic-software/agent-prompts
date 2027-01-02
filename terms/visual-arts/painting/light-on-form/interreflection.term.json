@@ -13,20 +13,7 @@
     "two facing walls brighten each other",
     "why is my yellow cup more yellow on the inside"
   ],
-  "examples": [
-    {
-      "work": "A Ray Tracing Solution for Diffuse Interreflection",
-      "kind": "paper",
-      "year": 1988,
-      "how": "Calculates efficiently how matte surfaces light each other."
-    },
-    {
-      "work": "Modeling the Interaction of Light Between Diffuse Surfaces",
-      "kind": "paper",
-      "year": 1984,
-      "how": "Simulates light exchanged between the walls of a box."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Analyzing and Improving the Skin Tone Consistency and Bias in Implicit 3D Relightable Face Generators",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Photon mapping - Wikipedia",
+      "title": "Photon mapping",
       "url": "https://en.wikipedia.org/wiki/Photon_mapping",
       "kind": "reference",
       "checked": "2027-01-01"

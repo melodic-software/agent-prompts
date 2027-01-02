@@ -13,20 +13,7 @@
     "prefilled starter repo generator",
     "like a baking box with everything measured out, for new programs at work"
   ],
-  "examples": [
-    {
-      "work": "CNCF Platforms White Paper",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Lists such templates with documentation among the capabilities of a platform."
-    },
-    {
-      "work": "Backstage",
-      "kind": "software",
-      "year": null,
-      "how": "Software templates create new projects from a form in the portal."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Backstage Software Templates",

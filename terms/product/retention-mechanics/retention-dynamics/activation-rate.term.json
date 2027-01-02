@@ -1,0 +1,31 @@
+{
+  "term": "Activation rate",
+  "aka": ["user activation rate"],
+  "meaning": "Out of everyone who signs up, the percentage who get as far as the first truly useful action instead of looking around and leaving.",
+  "definition": "Percentage of new signups who reach the activation event within a set time.",
+  "phrases": [
+    "what percent of sign-ups actually get started with the product",
+    "many people register but few ever do anything useful, how to measure",
+    "number for how many new accounts finish their first real project",
+    "thousands register and most never reach the part that is worth it",
+    "share of new slack teams that really begin chatting after registering",
+    "chart says 1000 registered and 230 finished the first step",
+    "registrations reaching first success, percentage",
+    "of all the people who join the gym, how many ever lift a weight"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What is a good activation rate",
+      "url": "https://www.lennysnewsletter.com/p/what-is-a-good-activation-rate",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "activation metrics",
+      "url": "https://posthog.com/pocket-guides/data-stack/activation-metrics.md",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -13,20 +13,7 @@
     "deep compare nested objects contents",
     "two copies of harry potter are the same book to me, why not to the computer"
   ],
-  "examples": [
-    {
-      "work": "Kotlin",
-      "kind": "software",
-      "year": null,
-      "how": "Its == operator compares contents, while === compares references."
-    },
-    {
-      "work": "Python",
-      "kind": "software",
-      "year": null,
-      "how": "Comparing two lists with == compares their elements."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Equality - Kotlin documentation",

@@ -13,26 +13,7 @@
     "group activity until user goes quiet",
     "a chat with my friend is one talk until nobody writes for an hour"
   ],
-  "examples": [
-    {
-      "work": "Streaming Systems",
-      "kind": "book",
-      "year": 2018,
-      "how": "Uses it as the main example of windows that depend on the data."
-    },
-    {
-      "work": "The Dataflow Model",
-      "kind": "paper",
-      "year": 2015,
-      "how": "Shows windows that merge as events of one key arrive."
-    },
-    {
-      "work": "Google Analytics",
-      "kind": "software",
-      "year": null,
-      "how": "Ends a visit after a period without activity."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Windows (Apache Flink)",

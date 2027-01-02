@@ -13,14 +13,7 @@
     "maxsim over word vectors",
     "question and text prepare alone and meet only at the end, word against word"
   ],
-  "examples": [
-    {
-      "work": "ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT",
-      "kind": "paper",
-      "year": 2020,
-      "how": "Introduced the method under this name."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "ColPali (Hugging Face)",

@@ -19,12 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "FIFO queues keep order within each message group ID."
-    },
-    {
-      "work": "Google Cloud Pub/Sub",
-      "kind": "software",
-      "year": null,
-      "how": "Publishers set an ordering key to get related messages in order."
     }
   ],
   "sources": [

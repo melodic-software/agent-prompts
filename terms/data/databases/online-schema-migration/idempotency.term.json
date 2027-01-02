@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "RFC 9110: HTTP Semantics",
-      "kind": "standard",
-      "year": 2022,
-      "how": "Defines which request methods may be repeated without additional effect."
-    },
-    {
       "work": "Ansible",
       "kind": "software",
       "year": null,
       "how": "Most modules change a machine only if it is not yet as described."
-    },
-    {
-      "work": "Stripe API",
-      "kind": "software",
-      "year": null,
-      "how": "Accepts a key so that a repeated payment request charges once."
     }
   ],
   "sources": [

@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Amazon",
-      "kind": "website",
-      "year": null,
-      "how": "Results can be narrowed by brand, price and other properties."
-    },
-    {
-      "work": "eBay",
-      "kind": "website",
-      "year": null,
-      "how": "Results can be narrowed by condition, brand, price and more."
-    },
-    {
       "work": "WorldCat",
       "kind": "website",
       "year": null,
@@ -35,7 +23,7 @@
   ],
   "sources": [
     {
-      "title": "Faceted search, Wikipedia",
+      "title": "Faceted search",
       "url": "https://en.wikipedia.org/wiki/Faceted_search",
       "kind": "reference",
       "checked": "2027-01-01"

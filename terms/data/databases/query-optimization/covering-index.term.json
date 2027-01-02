@@ -13,20 +13,7 @@
     "index containing all queried columns",
     "telephone list that also shows the birthday, so i never have to pull the person's file"
   ],
-  "examples": [
-    {
-      "work": "Microsoft SQL Server",
-      "kind": "software",
-      "year": null,
-      "how": "Lets indexes carry included nonkey columns."
-    },
-    {
-      "work": "PostgreSQL",
-      "kind": "software",
-      "year": null,
-      "how": "Supports extra columns through INCLUDE."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Index-only scans and covering indexes (PostgreSQL documentation)",

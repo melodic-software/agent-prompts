@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "Barry Lyndon",
-      "kind": "film",
-      "year": 1975,
-      "how": "Candlelit scenes keep only a thin slice of the room sharp."
-    },
-    {
       "work": "Citizen Kane",
       "kind": "film",
       "year": 1941,
       "how": "Many scenes stay sharp from the foreground to the far wall."
-    },
-    {
-      "work": "iPhone",
-      "kind": "device",
-      "year": null,
-      "how": "Portrait mode imitates a shallow sharp zone by blurring the background."
     }
   ],
   "sources": [
@@ -41,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Depth of field - Wikipedia",
+      "title": "Depth of field",
       "url": "https://en.wikipedia.org/wiki/Depth_of_field",
       "kind": "reference",
       "checked": "2027-01-01"

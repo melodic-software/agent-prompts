@@ -19,18 +19,6 @@
       "kind": "standard",
       "year": 1992,
       "how": "Requires simulated terminal operators to pause between transactions."
-    },
-    {
-      "work": "Apache JMeter",
-      "kind": "software",
-      "year": null,
-      "how": "Timers add pauses between the requests of a simulated user."
-    },
-    {
-      "work": "Locust",
-      "kind": "software",
-      "year": null,
-      "how": "Simulated users wait a chosen time between their tasks."
     }
   ],
   "sources": [

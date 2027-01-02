@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "OpenTelemetry",
-      "kind": "software",
-      "year": null,
-      "how": "Defines it as an instrument for current values that should not be summed."
-    },
-    {
       "work": "Prometheus",
       "kind": "software",
       "year": null,
       "how": "One of its basic metric types, next to counter, histogram and summary."
-    },
-    {
-      "work": "StatsD",
-      "kind": "software",
-      "year": null,
-      "how": "Accepts it as one of its simple metric types."
     }
   ],
   "sources": [

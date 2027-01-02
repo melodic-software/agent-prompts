@@ -13,23 +13,10 @@
     "access other user's record by id",
     "hotel where my room card opens every other room too, but for an online shop"
   ],
-  "examples": [
-    {
-      "work": "First American Financial data exposure",
-      "kind": "event",
-      "year": 2019,
-      "how": "Changing a number in a document link opened other customers' files."
-    },
-    {
-      "work": "OWASP API Security Top 10",
-      "kind": "standard",
-      "year": 2019,
-      "how": "Ranks it first among the risks for APIs."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Insecure direct object reference, Wikipedia",
+      "title": "Insecure direct object reference",
       "url": "https://en.wikipedia.org/wiki/Insecure_direct_object_reference",
       "kind": "reference",
       "checked": "2027-01-01"

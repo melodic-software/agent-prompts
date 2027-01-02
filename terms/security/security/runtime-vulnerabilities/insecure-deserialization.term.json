@@ -13,20 +13,7 @@
     "loading stored objects runs strangers' code",
     "a stranger's saved game is like instant soup, add water and the poison wakes up"
   ],
-  "examples": [
-    {
-      "work": "React2Shell",
-      "kind": "event",
-      "year": 2025,
-      "how": "Crafted messages to React Server Components ran code on servers"
-    },
-    {
-      "work": "Python",
-      "kind": "software",
-      "year": null,
-      "how": "Its manual warns against loading pickle data from untrusted sources"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Deserialization Cheat Sheet, OWASP",

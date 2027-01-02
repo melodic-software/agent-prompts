@@ -1,0 +1,43 @@
+{
+  "term": "Window function",
+  "aka": ["windowing function"],
+  "meaning": "A bell-shaped fade laid over a short slice of sound before analyzing its pitches, so that the cut edges do not smear false pitches over the result.",
+  "definition": "Tapering function multiplied with a signal segment before Fourier analysis to reduce spectral leakage.",
+  "phrases": [
+    "why does one pure tone show up as many frequencies in my analysis",
+    "what do Hann, Hamming and Blackman mean in the spectrum settings",
+    "fade slice edges before calculating frequencies",
+    "my frequency chart is smeared because i chopped the sound hard at both ends",
+    "the bell curve named after the austrian weather man von hann, used on slices of sound",
+    "i multiply each chunk by a hill shape so it starts and ends at zero",
+    "bell fade on analysis slice",
+    "dark edges and a bright middle like old photos, on a bit of sound before measuring"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "cmtext.com",
+      "url": "https://cmtext.com/synthesis/chapter4_pv.php",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ccrma.stanford.edu",
+      "url": "https://ccrma.stanford.edu/~jos/sasp/Spectrum_Analysis_Windows.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "tonmeister.ca",
+      "url": "https://www.tonmeister.ca/main/textbook/intro_to_sound_recordingch10.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Window function",
+      "url": "https://en.wikipedia.org/wiki/Window_function",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

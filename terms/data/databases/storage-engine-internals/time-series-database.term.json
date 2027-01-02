@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Gorilla: A Fast, Scalable, In-Memory Time Series Database",
-      "kind": "paper",
-      "year": 2015,
-      "how": "Describes Facebook's store for monitoring data and its compression."
-    },
-    {
       "work": "InfluxDB",
       "kind": "software",
       "year": null,

@@ -13,26 +13,7 @@
     "forbid dependencies between code folders",
     "house plan where the kitchen must never open straight into the bathroom, but for code"
   ],
-  "examples": [
-    {
-      "work": "ArchUnit",
-      "kind": "software",
-      "year": null,
-      "how": "Tests check which Java packages may use each other."
-    },
-    {
-      "work": "ESLint",
-      "kind": "software",
-      "year": null,
-      "how": "A built-in rule forbids chosen imports."
-    },
-    {
-      "work": "Nx",
-      "kind": "software",
-      "year": null,
-      "how": "A lint rule controls which projects may use each other."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "pkg.go.dev",

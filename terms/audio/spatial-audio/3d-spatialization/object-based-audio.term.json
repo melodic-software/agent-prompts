@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Gravity",
-      "kind": "film",
-      "year": 2013,
-      "how": "Voices and sounds move around the audience in its Dolby Atmos mix."
-    },
-    {
-      "work": "Brave",
-      "kind": "film",
-      "year": 2012,
-      "how": "First feature film released with a Dolby Atmos mix."
-    },
-    {
       "work": "Dolby Atmos",
       "kind": "software",
       "year": null,
@@ -35,14 +23,26 @@
   ],
   "sources": [
     {
-      "title": "Dolby Atmos (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Dolby_Atmos",
-      "kind": "reference",
-      "checked": "2027-01-01"
+      "title": "View in English",
+      "url": "https://developer-mdn.apple.com/videos/play/meet-with-apple/223/",
+      "kind": "official",
+      "checked": "2027-01-02"
     },
     {
-      "title": "Sound design",
-      "url": "https://EN.wikipedia.com/wiki/Sound_design",
+      "title": "object based audio",
+      "url": "https://frl.nyu.edu/object-based-audio",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Research project: Describing sound scenes for next-generation audio",
+      "url": "https://southampton.ac.uk/vaae/research/projects/vaae-describing-sound-scenes-for-next-generation-audio.page",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Dolby Atmos",
+      "url": "https://en.wikipedia.org/wiki/Dolby_Atmos",
       "kind": "reference",
       "checked": "2027-01-01"
     }

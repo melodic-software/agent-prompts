@@ -13,20 +13,7 @@
     "visitors by percentage, two versions",
     "the policeman at the fork sends nine cars left and one right, can a website do that"
   ],
-  "examples": [
-    {
-      "work": "Google App Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Can divide visitors between versions of an application"
-    },
-    {
-      "work": "Istio",
-      "kind": "software",
-      "year": null,
-      "how": "Routes requests to service versions by weight"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "HTTP traffic splitting",

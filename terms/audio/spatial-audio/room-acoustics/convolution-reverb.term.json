@@ -13,14 +13,7 @@
     "put recorded room echo on voice",
     "can i put my singing inside a teapot afterwards, a real teapot"
   ],
-  "examples": [
-    {
-      "work": "Altiverb",
-      "kind": "software",
-      "year": null,
-      "how": "Plug-in with a library of sampled real spaces."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Live Audio Effect Reference (Ableton Reference Manual)",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Convolution reverb (Wikipedia)",
+      "title": "Convolution reverb",
       "url": "https://en.wikipedia.org/wiki/Convolution_reverb",
       "kind": "reference",
       "checked": "2027-01-01"

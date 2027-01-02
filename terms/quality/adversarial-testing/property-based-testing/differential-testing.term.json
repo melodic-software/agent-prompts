@@ -13,20 +13,7 @@
     "same question, two programs, compare answers",
     "like asking two accountants separately and digging in only when their numbers disagree"
   ],
-  "examples": [
-    {
-      "work": "Finding and Understanding Bugs in C Compilers",
-      "kind": "paper",
-      "year": 2011,
-      "how": "The same random programs go through several compilers."
-    },
-    {
-      "work": "Differential Testing for Software",
-      "kind": "paper",
-      "year": 1998,
-      "how": "It describes comparing several C compilers on the same programs."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "arxiv.org",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Differential testing - Wikipedia",
+      "title": "Differential testing",
       "url": "https://en.wikipedia.org/wiki/Differential_testing",
       "kind": "reference",
       "checked": "2027-01-01"

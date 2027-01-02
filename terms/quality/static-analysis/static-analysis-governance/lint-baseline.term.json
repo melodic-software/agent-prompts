@@ -13,26 +13,7 @@
     "skip old warnings, report new only",
     "photographing the scratches on a rental car before driving off, so only new ones count"
   ],
-  "examples": [
-    {
-      "work": "Android Studio",
-      "kind": "software",
-      "year": null,
-      "how": "Its lint tool can record existing issues and report only new ones."
-    },
-    {
-      "work": "detekt",
-      "kind": "software",
-      "year": null,
-      "how": "Can store existing Kotlin findings in a file so that only new ones appear."
-    },
-    {
-      "work": "PHPStan",
-      "kind": "software",
-      "year": null,
-      "how": "Can write current errors to a file and ignore them in later runs."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "The Baseline, PHPStan",

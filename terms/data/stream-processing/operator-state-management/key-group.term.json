@@ -13,14 +13,7 @@
     "fixed bins of customers per worker",
     "when a new teacher starts, whole school classes move over to her, never single pupils"
   ],
-  "examples": [
-    {
-      "work": "Apache Flink",
-      "kind": "software",
-      "year": null,
-      "how": "Uses it to distribute remembered data when a job is rescaled."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Apache Flink: Stateful Stream Processing",

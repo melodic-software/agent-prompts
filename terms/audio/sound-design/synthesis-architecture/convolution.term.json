@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Web Audio API",
-      "kind": "standard",
-      "year": 2021,
-      "how": "Provides a node that applies it to sound in web pages."
-    },
-    {
-      "work": "Altiverb",
-      "kind": "software",
-      "year": null,
-      "how": "Reverb plugin that applies the recorded acoustics of real places."
-    },
-    {
       "work": "Logic Pro",
       "kind": "software",
       "year": null,
@@ -41,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Convolution - Wikipedia",
+      "title": "Convolution",
       "url": "https://en.wikipedia.org/wiki/Convolution",
       "kind": "reference",
       "checked": "2027-01-01"

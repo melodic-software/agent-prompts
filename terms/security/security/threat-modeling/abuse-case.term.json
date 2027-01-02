@@ -13,23 +13,10 @@
     "user story from attacker's view",
     "grandma always asks what a crook could do with it, is there a written form for that"
   ],
-  "examples": [
-    {
-      "work": "Software Security: Building Security In",
-      "kind": "book",
-      "year": 2006,
-      "how": "Presents these scenarios as one of its recommended security practices."
-    },
-    {
-      "work": "Using Abuse Case Models for Security Requirements Analysis",
-      "kind": "paper",
-      "year": 1999,
-      "how": "Introduces the idea as a way to find security requirements."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Abuse case, Wikipedia",
+      "title": "Abuse case",
       "url": "https://en.wikipedia.org/wiki/Abuse_case",
       "kind": "reference",
       "checked": "2027-01-01"

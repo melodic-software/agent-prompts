@@ -13,23 +13,10 @@
     "earlier behavior, less noise, faster answer",
     "running coach: i judge kids against their earlier times, not by the stopwatch alone"
   ],
-  "examples": [
-    {
-      "work": "Improving the Sensitivity of Online Controlled Experiments by Utilizing Pre-Experiment Data",
-      "kind": "paper",
-      "year": 2013,
-      "how": "The paper by Microsoft researchers that introduced the method"
-    },
-    {
-      "work": "Statsig",
-      "kind": "software",
-      "year": null,
-      "how": "Experiment platform that offers it to make results more precise"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "A/B testing - Wikipedia",
+      "title": "A/B testing",
       "url": "https://en.wikipedia.org/wiki/A/B_testing",
       "kind": "reference",
       "checked": "2027-01-01"

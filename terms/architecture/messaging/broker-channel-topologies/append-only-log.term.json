@@ -1,0 +1,38 @@
+{
+  "term": "Append-only log",
+  "aka": ["commit log"],
+  "meaning": "New records are only ever added at the end, in order, and never changed. Anyone can read from any position and replay everything that happened.",
+  "definition": "Immutable, ordered record sequence extended only at its end, each record keeping a fixed offset.",
+  "phrases": [
+    "keep every event in order and never change old entries",
+    "let several programs read the same stream of events at their own pace",
+    "our order history was overwritten and we cannot replay what happened",
+    "two services disagree on what came first, we need one sequence everybody reads from",
+    "kafka, where every reader remembers how far he has got",
+    "new lines only show up at the bottom and the old ones never move",
+    "event sequence replay from position",
+    "on our ship we write line under line in the book and never tear out a page"
+  ],
+  "examples": [
+    {
+      "work": "Apache Kafka",
+      "kind": "software",
+      "year": null,
+      "how": "Stores each topic partition as an ordered sequence that only grows."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Queues (RabbitMQ)",
+      "url": "https://www.rabbitmq.com/docs/queues",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "hazelcast.com",
+      "url": "https://hazelcast.com/blog/designing-an-evergreen-cache-with-change-data-capture/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

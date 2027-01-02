@@ -13,14 +13,7 @@
     "block everything except what's listed",
     "mum's rule: if i didn't say yes, the answer is no"
   ],
-  "examples": [
-    {
-      "work": "AWS IAM",
-      "kind": "software",
-      "year": null,
-      "how": "Refuses requests unless a policy allows them."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Enable a default deny policy for Kubernetes pods",

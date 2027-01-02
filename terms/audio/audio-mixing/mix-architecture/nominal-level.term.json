@@ -1,0 +1,43 @@
+{
+  "term": "Nominal level",
+  "aka": ["nominal operating level"],
+  "meaning": "The normal working strength that audio equipment is designed for: well above the hiss, but with enough space left before loud moments distort.",
+  "definition": "Operating level that audio equipment is designed for, between noise floor and clipping.",
+  "phrases": [
+    "what strength should my signal normally have on the meter",
+    "connecting home gear to studio gear is far too quiet",
+    "usual target on the meter that is neither hissy nor distorted",
+    "i don't know where the needle should hover most of the time",
+    "plus 4 or minus 10 switch on the back of audio gear",
+    "the needle swings around the zero mark and the manual says that is right",
+    "standard working level audio equipment",
+    "electrician, sockets have 230 volts, what do studio devices expect from each other"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "izotope.com",
+      "url": "https://izotope.com/community/blog/headroom-how-to-set-levels-mixing-and-mastering",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "dpamicrophones.com",
+      "url": "https://www.dpamicrophones.com/dictionary/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "tonmeister.ca",
+      "url": "https://www.tonmeister.ca/main/textbook/intro_to_sound_recordingch11.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Nominal level",
+      "url": "https://en.wikipedia.org/wiki/Nominal_level",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

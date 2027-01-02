@@ -1,0 +1,31 @@
+{
+  "term": "API key",
+  "aka": [],
+  "meaning": "To let my program use an online service, I copy one long secret string from its website and send it along with every request.",
+  "definition": "Secret string identifying and authenticating a calling application or project, sent with API requests.",
+  "phrases": [
+    "long secret string I must paste in to use a weather service",
+    "give each customer's program its own string so we can count usage",
+    "I accidentally published the secret string for my chatbot's service",
+    "the map service refuses my program and says i need a long code from them",
+    "openai, where i get a code starting with sk and see it only once",
+    "i signed up and they gave me 40 random characters to paste into my code",
+    "secret code for using online service",
+    "like the customer number i give the wholesaler with every order, but for my program"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "API key",
+      "url": "https://en.wikipedia.org/wiki/API_key",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "simplelocalize.io",
+      "url": "https://simplelocalize.io/blog/posts/custom-integration-for-simplelocalize/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

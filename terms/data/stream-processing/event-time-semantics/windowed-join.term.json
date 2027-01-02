@@ -13,20 +13,7 @@
     "match two feeds per time block",
     "kids with the same shirt number only become partners if they came to the same lesson"
   ],
-  "examples": [
-    {
-      "work": "Apache Flink",
-      "kind": "software",
-      "year": null,
-      "how": "Joins two streams on a key within common windows."
-    },
-    {
-      "work": "Kafka Streams",
-      "kind": "software",
-      "year": null,
-      "how": "Joins two streams if their timestamps are close enough."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Joining (Apache Flink)",

@@ -13,26 +13,7 @@
     "mode with sub-modes inside",
     "i am at school and there in math, and the fire alarm ends both"
   ],
-  "examples": [
-    {
-      "work": "SCXML",
-      "kind": "standard",
-      "year": 2015,
-      "how": "Allows states to be nested within states"
-    },
-    {
-      "work": "Statecharts: A Visual Formalism for Complex Systems",
-      "kind": "paper",
-      "year": 1987,
-      "how": "Introduces nested states to tame large diagrams"
-    },
-    {
-      "work": "XState",
-      "kind": "software",
-      "year": null,
-      "how": "Lets a state contain child states"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "State Chart XML (SCXML)",

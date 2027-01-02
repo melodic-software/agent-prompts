@@ -19,12 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Ships with a list of root certificates that it trusts."
-    },
-    {
-      "work": "Windows",
-      "kind": "software",
-      "year": null,
-      "how": "Keeps trusted root certificates in its own store."
     }
   ],
   "sources": [
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Trust anchor, Wikipedia",
+      "title": "Trust anchor",
       "url": "https://en.wikipedia.org/wiki/Trust_anchor",
       "kind": "reference",
       "checked": "2027-01-01"

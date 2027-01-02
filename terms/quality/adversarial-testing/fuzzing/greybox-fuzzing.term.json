@@ -13,25 +13,18 @@
     "crash finder guided by code reached",
     "hide and seek where somebody only calls warmer or colder, but for software crashes"
   ],
-  "examples": [
-    {
-      "work": "American Fuzzy Lop (AFL)",
-      "kind": "software",
-      "year": null,
-      "how": "It steers random changes by light feedback from the program."
-    }
-  ],
+  "examples": [],
   "sources": [
-    {
-      "title": "Fuzzing, Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Fuzzing",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
     {
       "title": "Greybox Fuzzing - The Fuzzing Book",
       "url": "https://www.fuzzingbook.org/html/GreyboxFuzzer.html",
-      "kind": "trade",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fuzzing",
+      "url": "https://en.wikipedia.org/wiki/Fuzzing",
+      "kind": "reference",
       "checked": "2027-01-01"
     },
     {

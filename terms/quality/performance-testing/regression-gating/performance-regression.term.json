@@ -13,20 +13,7 @@
     "new version slower than before",
     "car came back from the garage and now drinks more fuel, my app did the same"
   ],
-  "examples": [
-    {
-      "work": "Chromium",
-      "kind": "software",
-      "year": null,
-      "how": "Its developers watch performance graphs for slowdowns after changes."
-    },
-    {
-      "work": "Firefox",
-      "kind": "software",
-      "year": null,
-      "how": "Its developers track slowdowns found by automated tests."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Software regression",

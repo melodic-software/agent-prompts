@@ -13,17 +13,10 @@
     "data-only classes, logic in services",
     "like dolls, these objects look like people but cannot do anything"
   ],
-  "examples": [
-    {
-      "work": "Implementing Domain-Driven Design",
-      "kind": "book",
-      "year": 2013,
-      "how": "Warns about it and shows how to move behavior into objects."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Anemic domain model (Wikipedia)",
+      "title": "Anemic domain model",
       "url": "https://en.wikipedia.org/wiki/Anemic_domain_model",
       "kind": "reference",
       "checked": "2027-01-01"

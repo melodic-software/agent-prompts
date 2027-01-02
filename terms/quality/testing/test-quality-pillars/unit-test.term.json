@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Unit Testing Principles, Practices, and Patterns",
-      "kind": "book",
-      "year": 2020,
-      "how": "Explains what makes such a test valuable"
-    },
-    {
       "work": "JUnit",
       "kind": "software",
       "year": null,
@@ -35,7 +29,7 @@
   ],
   "sources": [
     {
-      "title": "en.wikipedia.org",
+      "title": "Unit testing",
       "url": "https://en.wikipedia.org/wiki/Unit_testing",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -1,0 +1,50 @@
+{
+  "term": "Resource utilization",
+  "aka": ["utilization"],
+  "meaning": "What share of the processor and memory we pay for is really busy? I want one percentage that shows whether machines are mostly idle or nearly full.",
+  "definition": "Share of available compute, memory or other capacity actually used over a period.",
+  "phrases": [
+    "our servers seem to do nothing most of the day",
+    "percentage of the server that is really being used",
+    "how busy should a server be before we need another one",
+    "boss asks whether we really need all forty machines or if they just sit around",
+    "task manager shows cpu 4 percent and memory 30 percent, is that good",
+    "the little gauge on the dashboard hovers around 12 percent all day",
+    "cpu memory busy percentage average",
+    "hotel people count how many rooms are taken, i need that for our computers"
+  ],
+  "examples": [
+    {
+      "work": "Windows Task Manager",
+      "kind": "software",
+      "year": null,
+      "how": "Shows processor, memory and disk use as percentages."
+    }
+  ],
+  "sources": [
+    {
+      "title": "learn.microsoft.com",
+      "url": "https://learn.microsoft.com/en-us/previous-versions/msp-n-p/bb924356(v=pandp.10)",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "docs.cloud.google.com",
+      "url": "https://docs.cloud.google.com/kubernetes-engine/docs/concepts/about-custom-compute-classes",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Archer Rohloff Security Privacy",
+      "url": "https://web.njit.edu/~rohloff/papers/2015/Archer_Rohloff_Security_Privacy.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The USE Method - Brendan Gregg",
+      "url": "https://www.brendangregg.com/usemethod.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

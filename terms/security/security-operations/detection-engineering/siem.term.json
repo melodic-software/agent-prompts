@@ -13,26 +13,7 @@
     "collect all logs, detect attacks, alarm",
     "sounds like seem or sim, security people say it all the time, something with logs"
   ],
-  "examples": [
-    {
-      "work": "Microsoft Sentinel",
-      "kind": "software",
-      "year": null,
-      "how": "Cloud service that collects security records and raises alerts."
-    },
-    {
-      "work": "Splunk Enterprise Security",
-      "kind": "software",
-      "year": null,
-      "how": "Searches and links security records from many sources."
-    },
-    {
-      "work": "Wazuh",
-      "kind": "software",
-      "year": null,
-      "how": "Open-source platform that collects and analyzes security records."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "NIST SP 800-92: Guide to Computer Security Log Management",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Security information and event management (Wikipedia)",
+      "title": "Security information and event management",
       "url": "https://en.wikipedia.org/wiki/Security_information_and_event_management",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,23 +13,10 @@
     "algorithm that shrinks failing input automatically",
     "take ingredients out of the recipe by machine until only the one causing the rash remains"
   ],
-  "examples": [
-    {
-      "work": "Simplifying and Isolating Failure-Inducing Input",
-      "kind": "paper",
-      "year": 2002,
-      "how": "Presents the method for shrinking failing inputs."
-    },
-    {
-      "work": "Yesterday, My Program Worked. Today, It Does Not. Why?",
-      "kind": "paper",
-      "year": 1999,
-      "how": "Uses it to find the code changes that cause a failure."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Delta debugging, Wikipedia",
+      "title": "Delta debugging",
       "url": "https://en.wikipedia.org/wiki/Delta_debugging",
       "kind": "reference",
       "checked": "2027-01-01"

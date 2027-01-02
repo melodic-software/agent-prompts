@@ -13,20 +13,7 @@
     "run once before main container",
     "stage hands put up the chairs and leave, only then does the band come on"
   ],
-  "examples": [
-    {
-      "work": "Kubernetes Patterns",
-      "kind": "book",
-      "year": 2019,
-      "how": "Describes it as a pattern of its own for separating setup work."
-    },
-    {
-      "work": "Istio",
-      "kind": "software",
-      "year": null,
-      "how": "Can use one to set up traffic redirection before the application starts."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Init Containers",

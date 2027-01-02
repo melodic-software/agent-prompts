@@ -13,20 +13,7 @@
     "lock first, then edit",
     "barber's chair, sit down and it's yours, next customer waits till you get up"
   ],
-  "examples": [
-    {
-      "work": "Hibernate ORM",
-      "kind": "software",
-      "year": null,
-      "how": "Offers lock modes that reserve rows in the database."
-    },
-    {
-      "work": "Ruby on Rails",
-      "kind": "software",
-      "year": null,
-      "how": "Active Record can lock a row while it is being changed."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Microsoft Learn: Transaction locking and row versioning guide",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Mutex - Wikipedia",
+      "title": "Mutex",
       "url": "https://en.wikipedia.org/wiki/Mutex",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Software Requirements",
-      "kind": "book",
-      "year": 1999,
-      "how": "Karl Wiegers recommends one as part of documenting requirements."
-    },
-    {
       "work": "Oracle Database",
       "kind": "software",
       "year": null,
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Data dictionary - Wikipedia",
+      "title": "Data dictionary",
       "url": "https://en.wikipedia.org/wiki/Data_dictionary",
       "kind": "reference",
       "checked": "2027-01-01"

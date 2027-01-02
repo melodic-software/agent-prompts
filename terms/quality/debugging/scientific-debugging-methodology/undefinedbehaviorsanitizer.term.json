@@ -13,20 +13,7 @@
     "detect illegal c operations at runtime",
     "referee who whistles when my c code does something the rulebook says nothing about"
   ],
-  "examples": [
-    {
-      "work": "Clang",
-      "kind": "software",
-      "year": null,
-      "how": "The compiler can build these checks into a program."
-    },
-    {
-      "work": "GCC",
-      "kind": "software",
-      "year": null,
-      "how": "Offers the checks as a build option."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "UndefinedBehaviorSanitizer, Clang documentation",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Fuzzing, Wikipedia",
+      "title": "Fuzzing",
       "url": "https://en.wikipedia.org/wiki/Fuzzing",
       "kind": "reference",
       "checked": "2027-01-01"

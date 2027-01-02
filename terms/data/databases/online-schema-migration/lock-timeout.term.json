@@ -13,20 +13,7 @@
     "maximum wait for blocked row",
     "i knock on the bathroom door for two minutes, then go to the neighbors"
   ],
-  "examples": [
-    {
-      "work": "MySQL",
-      "kind": "software",
-      "year": null,
-      "how": "Its InnoDB engine ends overlong waits for a row with an error."
-    },
-    {
-      "work": "PostgreSQL",
-      "kind": "software",
-      "year": null,
-      "how": "Has a setting that limits each wait for a lock."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "InnoDB error handling, MySQL reference manual",

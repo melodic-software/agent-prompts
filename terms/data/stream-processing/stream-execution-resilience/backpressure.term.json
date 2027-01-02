@@ -19,18 +19,6 @@
       "kind": "standard",
       "year": 2015,
       "how": "Defines how a receiver tells a sender how much it can take."
-    },
-    {
-      "work": "Apache Flink",
-      "kind": "software",
-      "year": null,
-      "how": "Shows in its web interface which steps are slowed down."
-    },
-    {
-      "work": "Node.js",
-      "kind": "software",
-      "year": null,
-      "how": "Its streams signal when a writer should pause."
     }
   ],
   "sources": [
@@ -47,7 +35,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "en.wikipedia.org",
+      "title": "Back pressure",
       "url": "https://en.wikipedia.org/wiki/Back_pressure",
       "kind": "reference",
       "checked": "2027-01-01"

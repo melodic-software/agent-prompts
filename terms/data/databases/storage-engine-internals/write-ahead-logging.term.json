@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "ARIES: A Transaction Recovery Method Supporting Fine-Granularity Locking and Partial Rollbacks Using Write-Ahead Logging",
-      "kind": "paper",
-      "year": 1992,
-      "how": "Describes an influential recovery method based on it."
-    },
-    {
       "work": "PostgreSQL",
       "kind": "software",
       "year": null,

@@ -13,20 +13,7 @@
     "voluntary us cyber risk guide",
     "insurance man asks which american guideline we follow for cyber risk, something with five or six verbs"
   ],
-  "examples": [
-    {
-      "work": "NIST Cybersecurity Framework 2.0",
-      "kind": "standard",
-      "year": 2024,
-      "how": "Added Govern to the original five functions."
-    },
-    {
-      "work": "NIST Cybersecurity Framework 1.0",
-      "kind": "standard",
-      "year": 2014,
-      "how": "First edition, aimed at critical infrastructure."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Cybersecurity Framework (NIST)",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "NIST Cybersecurity Framework (Wikipedia)",
+      "title": "NIST Cybersecurity Framework",
       "url": "https://en.wikipedia.org/wiki/NIST_Cybersecurity_Framework",
       "kind": "reference",
       "checked": "2027-01-01"

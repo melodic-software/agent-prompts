@@ -13,32 +13,7 @@
     "one meaning per word inside border",
     "football is one thing in england and another in america, so say where you are"
   ],
-  "examples": [
-    {
-      "work": "Learning Domain-Driven Design",
-      "kind": "book",
-      "year": 2021,
-      "how": "Explains how to find and size them."
-    },
-    {
-      "work": "Building Microservices",
-      "kind": "book",
-      "year": 2015,
-      "how": "Uses them to find good borders for services."
-    },
-    {
-      "work": "Implementing Domain-Driven Design",
-      "kind": "book",
-      "year": 2013,
-      "how": "Builds its example company from several of them."
-    },
-    {
-      "work": "Domain-Driven Design",
-      "kind": "book",
-      "year": 2003,
-      "how": "Introduces the concept."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Domain-driven design",

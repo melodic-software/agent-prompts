@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Web Authentication Level 1",
-      "kind": "standard",
-      "year": 2019,
-      "how": "The first W3C Recommendation of the interface"
-    },
-    {
-      "work": "GitHub",
-      "kind": "website",
-      "year": null,
-      "how": "Accepts passkeys and security keys at sign-in"
-    },
-    {
       "work": "YubiKey",
       "kind": "device",
       "year": null,

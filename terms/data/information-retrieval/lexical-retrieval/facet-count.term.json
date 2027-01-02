@@ -13,20 +13,7 @@
     "how many items behind each filter",
     "like the sign at a car park, 14 spaces on level two, but for filters"
   ],
-  "examples": [
-    {
-      "work": "Apache Solr",
-      "kind": "software",
-      "year": null,
-      "how": "Returns the number of matches for each value of a field."
-    },
-    {
-      "work": "eBay",
-      "kind": "website",
-      "year": null,
-      "how": "Shows item numbers beside many filter choices in search results."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Faceting, Apache Solr Reference Guide",

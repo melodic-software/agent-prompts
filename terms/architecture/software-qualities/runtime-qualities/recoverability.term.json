@@ -1,0 +1,31 @@
+{
+  "term": "Recoverability",
+  "aka": [],
+  "meaning": "After a crash or outage, the system and the data it was working on can be brought back to a good state, soon enough.",
+  "definition": "Reliability subcharacteristic: ability to restore affected data and desired system state after interruption or failure.",
+  "phrases": [
+    "server died, how do we get the data and service back quickly",
+    "want the program to restore my work after a power cut",
+    "database was deleted by mistake and the backups turned out useless",
+    "how long until we're back with all orders if the data center burns down tonight",
+    "word offers me the unsaved document again after it crashed",
+    "it fell over, came up again after a minute and nothing was missing",
+    "back after crash, data intact, fast",
+    "when i die in my game i start at the last save point, do servers have that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Using RocksDB State Backend in Apache Flink: When and How",
+      "url": "https://flink.apache.org/2021/01/18/using-rocksdb-state-backend-in-apache-flink-when-and-how/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "learn.microsoft.com",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/reliability/reliability-test",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Infrastructure as Code",
-      "kind": "book",
-      "year": 2016,
-      "how": "Kief Morris explains principles and patterns of the practice."
-    },
-    {
       "work": "AWS CloudFormation",
       "kind": "software",
       "year": null,
@@ -41,7 +35,7 @@
   ],
   "sources": [
     {
-      "title": "Wikipedia: Infrastructure as code",
+      "title": "Infrastructure as code",
       "url": "https://en.wikipedia.org/wiki/Infrastructure_as_code",
       "kind": "reference",
       "checked": "2027-01-01"

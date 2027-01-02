@@ -13,20 +13,7 @@
     "stored copy outdated after edit",
     "once the cook changes a price, all the printed menus must be collected"
   ],
-  "examples": [
-    {
-      "work": "Scaling Memcache at Facebook",
-      "kind": "paper",
-      "year": 2013,
-      "how": "Describes deleting cached items after the database changes."
-    },
-    {
-      "work": "Amazon CloudFront",
-      "kind": "software",
-      "year": null,
-      "how": "Lets operators invalidate files before they expire."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Redis: Cache invalidation",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Cache invalidation - Wikipedia",
+      "title": "Cache invalidation",
       "url": "https://en.wikipedia.org/wiki/Cache_invalidation",
       "kind": "reference",
       "checked": "2027-01-01"

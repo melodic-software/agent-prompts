@@ -13,14 +13,7 @@
     "blank bit before mp3 starts",
     "i cut films and the sound slips a little late once i save it as aac"
   ],
-  "examples": [
-    {
-      "work": "LAME",
-      "kind": "software",
-      "year": null,
-      "how": "Writes the number of added samples into the MP3 so players can skip them."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "LAME Technical FAQ",

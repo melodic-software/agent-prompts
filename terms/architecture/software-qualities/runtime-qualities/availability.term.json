@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Site Reliability Engineering",
-      "kind": "book",
-      "year": 2016,
-      "how": "Explains how Google sets and measures targets for it"
-    },
-    {
-      "work": "ISO/IEC 25010",
-      "kind": "standard",
-      "year": 2011,
-      "how": "Lists it as a subcharacteristic of reliability"
-    },
-    {
       "work": "Amazon S3",
       "kind": "software",
       "year": null,
@@ -35,7 +23,7 @@
   ],
   "sources": [
     {
-      "title": "Availability (Wikipedia)",
+      "title": "Availability",
       "url": "https://en.wikipedia.org/wiki/Availability",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,20 +13,7 @@
     "forecast traffic, boot machines early",
     "a baker lights the second oven before the sunday crowd, can my website do that"
   ],
-  "examples": [
-    {
-      "work": "Amazon EC2 Auto Scaling",
-      "kind": "software",
-      "year": null,
-      "how": "Can forecast load from history and launch instances ahead of it."
-    },
-    {
-      "work": "Google Compute Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Its autoscaler can use forecasts to add machines early."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Amazon EC2 Auto Scaling: Predictive scaling",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: Autoscaling",
+      "title": "Autoscaling",
       "url": "https://en.wikipedia.org/wiki/Autoscaling",
       "kind": "reference",
       "checked": "2027-01-01"

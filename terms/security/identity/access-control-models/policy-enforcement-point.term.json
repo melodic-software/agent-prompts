@@ -13,20 +13,7 @@
     "gateway asks, then blocks or forwards",
     "border guard doesn't write the law, he phones and then lifts the barrier or not"
   ],
-  "examples": [
-    {
-      "work": "NIST SP 800-207: Zero Trust Architecture",
-      "kind": "standard",
-      "year": 2020,
-      "how": "Places it between the user and the protected resource."
-    },
-    {
-      "work": "XACML 3.0",
-      "kind": "standard",
-      "year": 2013,
-      "how": "Names it as the part that carries out access decisions."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "NIST SP 800-207: Zero Trust Architecture",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Attribute-based access control",
+      "title": "Attribute-Based Access Control",
       "url": "https://en.wikipedia.org/wiki/Attribute-Based_Access_Control",
       "kind": "reference",
       "checked": "2027-01-01"

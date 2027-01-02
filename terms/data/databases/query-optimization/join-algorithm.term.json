@@ -13,14 +13,7 @@
     "nested loop, hash, merge, which when",
     "ways to pair up socks from two baskets, and which is quickest"
   ],
-  "examples": [
-    {
-      "work": "PostgreSQL",
-      "kind": "software",
-      "year": null,
-      "how": "Its query plans name the method chosen for each pair of tables."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Join algorithm",

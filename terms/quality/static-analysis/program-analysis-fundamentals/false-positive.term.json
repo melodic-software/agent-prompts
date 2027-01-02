@@ -13,26 +13,7 @@
     "warning without a real bug",
     "my scanner is the boy who cried wolf and there is no wolf"
   ],
-  "examples": [
-    {
-      "work": "Lessons from Building Static Analysis Tools at Google",
-      "kind": "paper",
-      "year": 2018,
-      "how": "Explains why developers stop trusting tools with many wrong reports."
-    },
-    {
-      "work": "Why Don't Software Developers Use Static Analysis Tools to Find Bugs?",
-      "kind": "paper",
-      "year": 2013,
-      "how": "Developers name wrong reports as a reason to avoid such tools."
-    },
-    {
-      "work": "SonarQube",
-      "kind": "software",
-      "year": null,
-      "how": "Reviewers can mark a reported issue this way."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "False positives and false negatives",

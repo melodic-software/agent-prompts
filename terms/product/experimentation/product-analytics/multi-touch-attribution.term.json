@@ -1,0 +1,37 @@
+{
+  "term": "Multi-touch attribution",
+  "aka": ["MTA"],
+  "meaning": "Before buying, someone saw a video, an email and a search result from you; this method gives each of them part of the credit for the sale.",
+  "definition": "Attribution model dividing credit for a conversion among several touchpoints on the buyer's path.",
+  "phrases": [
+    "which of our commercials and emails deserves credit for the sale?",
+    "stop giving all the credit to the last click",
+    "customer saw a video, then an email, then bought",
+    "facebook and google both claim the same sale, how do i split it fairly",
+    "in ice hockey the passers get a point too, not only the scorer, for ads",
+    "the report says 40 percent video, 30 percent email, 30 percent search for one order",
+    "splitting sale credit across several ads",
+    "good soup, how much was the salt, the onions, the stock, but for adverts"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "docs.gamesight.io",
+      "url": "https://docs.gamesight.io/docs/attribution",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Multi-touch attribution",
+      "url": "https://en.wikipedia.org/wiki/Multi-touch_attribution",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "appsflyer.com",
+      "url": "https://www.appsflyer.com/glossary/last-click-attribution/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

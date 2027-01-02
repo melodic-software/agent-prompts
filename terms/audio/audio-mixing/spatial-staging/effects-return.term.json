@@ -1,0 +1,31 @@
+{
+  "term": "Effects return",
+  "aka": ["FX return", "aux return"],
+  "meaning": "The place on a mixing desk where only the echo or reverb comes back in, with its own volume control, to be blended with the untouched sound.",
+  "definition": "Console input or channel bringing a shared effect's wet output back into the mix.",
+  "phrases": [
+    "where does the reverb come back into the mixer",
+    "turn down only the echo without touching the singer's own volume",
+    "socket on my band's mixing desk for the sound from the echo box",
+    "i sent the singer to the reverb box but hear nothing back, where do i plug its output",
+    "church sound desk with one slider that raises just the hall for everybody",
+    "i pull one slider down and the hall is gone but the voices stay",
+    "echo comes back on own channel",
+    "the cable goes out to the echo machine, and through which door does it come home"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Aux-send",
+      "url": "https://en.wikipedia.org/wiki/Aux-send",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "theproaudiofiles.com",
+      "url": "https://theproaudiofiles.com/vocal-reverb/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

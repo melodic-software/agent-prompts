@@ -13,20 +13,7 @@
     "one index, multiple columns, order",
     "postman's list sorted by street, then house number, in a single book"
   ],
-  "examples": [
-    {
-      "work": "MySQL",
-      "kind": "software",
-      "year": null,
-      "how": "Uses them for filters that start with the leftmost columns."
-    },
-    {
-      "work": "PostgreSQL",
-      "kind": "software",
-      "year": null,
-      "how": "Supports them under the name multicolumn indexes."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "PostgreSQL: Multicolumn Indexes",

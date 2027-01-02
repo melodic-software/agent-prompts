@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "The Sandman",
-      "kind": "comic",
-      "year": 1989,
-      "how": "Todd Klein gives characters their own balloons and letter shapes."
-    },
-    {
       "work": "Asterix",
       "kind": "comic",
       "year": 1959,
@@ -29,16 +23,28 @@
   ],
   "sources": [
     {
+      "title": "19 Lettering",
+      "url": "https://pressbooks.cuny.edu/illustration/chapter/lettering/",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
       "title": "Glossary of comics terminology",
       "url": "https://en.wikipedia.org/wiki/Glossary_of_comics_terminology",
       "kind": "reference",
       "checked": "2027-01-01"
     },
     {
-      "title": "wikipedia.com",
-      "url": "https://www.wikipedia.com/wiki/Splash_panel",
+      "title": "RESEARCH STARTER",
+      "url": "https://www.ebsco.com/research-starters/literature-and-writing/lettering-comics",
       "kind": "reference",
-      "checked": "2027-01-01"
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "lettering in comics",
+      "url": "https://bookriot.com/lettering-in-comics/",
+      "kind": "trade",
+      "checked": "2027-01-02"
     }
   ]
 }

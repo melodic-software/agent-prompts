@@ -13,20 +13,7 @@
     "same row, two values, one transaction",
     "the question on the blackboard was altered while i was still copying it down"
   ],
-  "examples": [
-    {
-      "work": "A Critique of ANSI SQL Isolation Levels",
-      "kind": "paper",
-      "year": 1995,
-      "how": "Analyzes it together with the other errors, also as fuzzy read."
-    },
-    {
-      "work": "SQL-92",
-      "kind": "standard",
-      "year": 1992,
-      "how": "Defines isolation levels by whether this error is possible."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "A Critique of ANSI SQL Isolation Levels",

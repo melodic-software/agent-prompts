@@ -13,20 +13,7 @@
     "separate code line for version",
     "this book is only proofread for print while the author already writes the next one"
   ],
-  "examples": [
-    {
-      "work": "Chromium",
-      "kind": "software",
-      "year": null,
-      "how": "Each milestone gets its own branch for the last repairs."
-    },
-    {
-      "work": "Kubernetes",
-      "kind": "software",
-      "year": null,
-      "how": "Each minor version has a branch that receives its patches."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Patterns for Managing Source Code Branches",

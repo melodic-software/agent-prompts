@@ -19,12 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Ends one transaction as the deadlock victim."
-    },
-    {
-      "work": "PostgreSQL",
-      "kind": "software",
-      "year": null,
-      "how": "Aborts one of the transactions when it finds a deadlock."
     }
   ],
   "sources": [

@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Site Reliability Engineering",
-      "kind": "book",
-      "year": 2016,
-      "how": "Bases Google's handling of outages on this emergency structure."
-    },
-    {
       "work": "National Incident Management System",
       "kind": "standard",
       "year": 2004,
@@ -29,7 +23,7 @@
   ],
   "sources": [
     {
-      "title": "Incident Command System, Wikipedia",
+      "title": "Incident Command System",
       "url": "https://en.wikipedia.org/wiki/Incident_Command_System",
       "kind": "reference",
       "checked": "2027-01-01"

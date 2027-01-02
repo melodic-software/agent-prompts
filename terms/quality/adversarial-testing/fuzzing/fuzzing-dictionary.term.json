@@ -1,0 +1,31 @@
+{
+  "term": "Fuzzing dictionary",
+  "aka": ["fuzz dictionary", "dictionary"],
+  "meaning": "My random-input crash finder never guesses the special words a file format needs. I want to give it a list of them to sprinkle in.",
+  "definition": "List of format keywords and byte sequences that a fuzzer splices into its inputs.",
+  "phrases": [
+    "random input never contains the right keywords",
+    "give my crash finder a list of special words to use",
+    "random testing of an SQL database never produces SELECT or WHERE",
+    "my crash hunt never stumbles on the magic words the file needs",
+    "text file for afl with -x, full of bits like <html> and <body>",
+    "i write down words the program knows and the random tester mixes them in",
+    "word list for random crash tester",
+    "a monkey on a typewriter never writes 'password', so hand it some ready-made words"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "libFuzzer documentation",
+      "url": "https://llvm.org/docs/LibFuzzer.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "fuzzingbook.org",
+      "url": "https://www.fuzzingbook.org/html/GreyboxGrammarFuzzer.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

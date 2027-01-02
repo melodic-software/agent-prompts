@@ -13,14 +13,7 @@
     "request header with my copy's date",
     "any post for me after tuesday? if not, do not bother coming"
   ],
-  "examples": [
-    {
-      "work": "RFC 9110: HTTP Semantics",
-      "kind": "standard",
-      "year": 2022,
-      "how": "Defines the header and when a server must ignore it."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 9110: HTTP Semantics",

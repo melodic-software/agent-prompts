@@ -19,12 +19,6 @@
       "kind": "paper",
       "year": 1975,
       "how": "Saltzer and Schroeder name it among their design principles."
-    },
-    {
-      "work": "Android",
-      "kind": "software",
-      "year": null,
-      "how": "Apps must ask before they use the camera, contacts or location."
     }
   ],
   "sources": [
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Principle of least privilege (Wikipedia)",
+      "title": "Principle of least privilege",
       "url": "https://en.wikipedia.org/wiki/Principle_of_least_privilege",
       "kind": "reference",
       "checked": "2027-01-01"

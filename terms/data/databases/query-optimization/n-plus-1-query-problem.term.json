@@ -13,20 +13,7 @@
     "too many selects inside template loop",
     "shopping with a list of twenty items and driving home after each one"
   ],
-  "examples": [
-    {
-      "work": "Hibernate ORM",
-      "kind": "software",
-      "year": null,
-      "how": "Loading related objects on demand in a loop can cause it."
-    },
-    {
-      "work": "Ruby on Rails",
-      "kind": "software",
-      "year": null,
-      "how": "Its guide explains the fault and how to load related records together."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Hibernate ORM User Guide",

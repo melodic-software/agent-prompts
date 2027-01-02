@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "The Case for Partial Indexes",
-      "kind": "paper",
-      "year": 1989,
-      "how": "Michael Stonebraker argues for indexing only some rows of a table."
-    },
-    {
       "work": "PostgreSQL",
       "kind": "software",
       "year": null,
@@ -47,7 +41,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: Partial index",
+      "title": "Partial index",
       "url": "https://en.wikipedia.org/wiki/Partial_index",
       "kind": "reference",
       "checked": "2027-01-01"

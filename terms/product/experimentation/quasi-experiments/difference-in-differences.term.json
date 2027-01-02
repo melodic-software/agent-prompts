@@ -1,0 +1,31 @@
+{
+  "term": "Difference-in-differences",
+  "aka": ["DiD", "diff-in-diff"],
+  "meaning": "Compare how much one place changed after a new rule with how much a similar place without it changed meanwhile, and take the gap between the two changes.",
+  "definition": "Quasi-experimental estimator subtracting the control group's before-after change from the treatment group's.",
+  "phrases": [
+    "Only one city got the change; how do I measure its effect?",
+    "Sales rose everywhere, but more where we launched; how much was us?",
+    "That study comparing fast-food jobs in New Jersey and Pennsylvania",
+    "our town got a bus line, the next didn't, both grew, how much was the bus",
+    "john snow comparing london homes before and after one water company moved its pipe",
+    "two lines run side by side, one bends up, i measure the extra gap",
+    "before and after, with comparison town",
+    "my boy grew 5 cm on vitamins, his twin 3 without, so is it 2"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2210.07970.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Difference in differences",
+      "url": "https://en.wikipedia.org/wiki/Difference_in_differences",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

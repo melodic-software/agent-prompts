@@ -13,14 +13,7 @@
     "old client, new server mismatch",
     "grandpa speaks the old dialect and the kids the new one, our programs have the same trouble"
   ],
-  "examples": [
-    {
-      "work": "Kubernetes",
-      "kind": "software",
-      "year": null,
-      "how": "Publishes a policy on how far its components may differ"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Version Skew Policy",

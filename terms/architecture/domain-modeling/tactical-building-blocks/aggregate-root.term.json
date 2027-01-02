@@ -13,20 +13,7 @@
     "single entry object guards the cluster",
     "at that office you only speak to the receptionist, never to the people behind her"
   ],
-  "examples": [
-    {
-      "work": "Implementing Domain-Driven Design",
-      "kind": "book",
-      "year": 2013,
-      "how": "Gives rules for choosing and referring to it."
-    },
-    {
-      "work": "Domain-Driven Design",
-      "kind": "book",
-      "year": 2003,
-      "how": "Introduces it as the guard of a group of objects."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Design a microservice domain model",

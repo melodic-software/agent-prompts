@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "xUnit Test Patterns",
-      "kind": "book",
-      "year": 2007,
-      "how": "Describes the pattern as a remedy for duplicated test code."
-    },
-    {
       "work": "JUnit",
       "kind": "software",
       "year": null,
@@ -47,7 +41,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Unit testing - Wikipedia",
+      "title": "Unit test",
       "url": "https://en.wikipedia.org/wiki/Unit_test",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -1,0 +1,37 @@
+{
+  "term": "Arrange-Act-Assert",
+  "aka": ["AAA", "AAA pattern"],
+  "meaning": "Every small automatic check is laid out in the same three blocks: first prepare the situation, then do the one thing, then look whether the result is right.",
+  "definition": "Test structure in three phases: set up preconditions, perform the action, verify the outcome.",
+  "phrases": [
+    "my checks are a jumble, setup and verification all mixed together",
+    "a simple three-part layout so that each test reads the same",
+    "code review said to split the test into prepare, do and verify",
+    "can't see in my test where the preparation ends and the real thing starts",
+    "microsoft's c# samples split each test with three small remarks",
+    "first i make a cart, then i add an apple, then i look at the total",
+    "setup, do, verify order in tests",
+    "in science class we wrote preparation, experiment, observation, do programmers have that too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Unit test basics",
+      "url": "https://learn.microsoft.com/en-us/visualstudio/test/unit-test-basics",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "arrange act assert",
+      "url": "https://docs.unity.com/en-us/engine/current/manual/programming-environment/test-framework-introduction/overview/general-introduction/arrange-act-assert",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Arrange Act Assert",
+      "url": "https://github.com/testdouble/contributing-tests/wiki/Arrange-Act-Assert",
+      "kind": "community",
+      "checked": "2027-01-02"
+    }
+  ]
+}

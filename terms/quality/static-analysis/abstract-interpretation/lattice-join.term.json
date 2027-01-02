@@ -13,20 +13,7 @@
     "merge both branches' facts, smallest cover",
     "two witnesses disagree, so i write the tightest sentence that is true for either one"
   ],
-  "examples": [
-    {
-      "work": "Principles of Program Analysis",
-      "kind": "book",
-      "year": 1999,
-      "how": "Combines the facts of different paths."
-    },
-    {
-      "work": "Abstract Interpretation: A Unified Lattice Model (Cousot and Cousot)",
-      "kind": "paper",
-      "year": 1977,
-      "how": "Combines the facts of different paths."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Data flow analysis: an informal introduction (Clang documentation)",

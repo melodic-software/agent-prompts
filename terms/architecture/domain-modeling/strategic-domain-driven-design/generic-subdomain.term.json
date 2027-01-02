@@ -13,26 +13,7 @@
     "standard part, buy off the shelf",
     "a restaurant does not forge its own forks"
   ],
-  "examples": [
-    {
-      "work": "Learning Domain-Driven Design",
-      "kind": "book",
-      "year": 2021,
-      "how": "Compares the three types of subdomains"
-    },
-    {
-      "work": "Implementing Domain-Driven Design",
-      "kind": "book",
-      "year": 2013,
-      "how": "Uses it to sort the parts of a business"
-    },
-    {
-      "work": "Domain-Driven Design",
-      "kind": "book",
-      "year": 2003,
-      "how": "Advises to separate it from the core"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Use domain analysis to model microservices",

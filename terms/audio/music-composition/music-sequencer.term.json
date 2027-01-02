@@ -1,0 +1,51 @@
+{
+  "term": "Music sequencer",
+  "aka": ["sequencer"],
+  "meaning": "A tool that stores which notes to play and when, lets you change them on a grid or list, and then plays them back by itself.",
+  "definition": "Device or software that records, edits and plays back music as note and performance data.",
+  "phrases": [
+    "Program where I place notes on a grid and it plays them",
+    "I cannot play piano but want to build a tune note by note",
+    "Making your own song with little icons in Mario Paint",
+    "i have the tune in my head but my fingers can't play it, can a machine",
+    "fl studio row of buttons that light up one after another",
+    "i click little squares, press play, and the computer plays my song",
+    "program notes, machine plays them",
+    "grandpa's self-playing piano with paper holes, but i punch the holes on a screen"
+  ],
+  "examples": [
+    {
+      "work": "LittleBigPlanet 2",
+      "kind": "game",
+      "year": 2011,
+      "how": "Players build music for their levels by placing notes on a grid."
+    },
+    {
+      "work": "Mario Paint",
+      "kind": "game",
+      "year": 1992,
+      "how": "Players place small icons on a staff to compose tunes."
+    },
+    {
+      "work": "Ableton Live",
+      "kind": "software",
+      "year": null,
+      "how": "Producers draw notes on a grid and launch them as loops."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Music sequencer",
+      "url": "https://en.wikipedia.org/wiki/Music_sequencer",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "teachmeaudio.com",
+      "url": "https://www.teachmeaudio.com/glossary",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

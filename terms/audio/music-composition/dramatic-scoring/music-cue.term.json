@@ -1,0 +1,50 @@
+{
+  "term": "Music cue",
+  "aka": ["cue"],
+  "meaning": "One single stretch of background music in a film or game, written for a certain moment, with its own start, end and number on a list.",
+  "definition": "Continuous piece of score for a specific passage of a film, show or game.",
+  "phrases": [
+    "What do you call one piece of background music in a film?",
+    "I need a list of every moment where music starts and stops",
+    "The separate bit of music written just for the Psycho shower scene",
+    "how do i label each separate bit of score so the studio finds it",
+    "the bit written just for jack sparrow sailing in on his sinking boat",
+    "music begins when she opens the letter and ends when she shuts the door",
+    "single numbered piece of score",
+    "caterer thinking in courses: what is one serving of film music called"
+  ],
+  "examples": [
+    {
+      "work": "Psycho",
+      "kind": "film",
+      "year": 1960,
+      "how": "The shower murder has its own piece of shrieking strings."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Film score",
+      "url": "https://en.wikipedia.org/wiki/Film_score",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://www.gamedeveloper.com/audio/design-with-music-in-mind-a-guide-to-adaptive-audio-for-game-designers",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "derek-lieu.com",
+      "url": "https://www.derek-lieu.com/blog/2021/3/7/elevating-your-editing-advanced",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "mariowiki.com",
+      "url": "https://www.mariowiki.com/Mario_%26_Luigi:_Superstar_Saga_%2B_Bowser%27s_Minions",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

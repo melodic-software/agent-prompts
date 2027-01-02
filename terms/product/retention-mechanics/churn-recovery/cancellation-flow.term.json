@@ -1,0 +1,49 @@
+{
+  "term": "Cancellation flow",
+  "aka": ["cancel flow"],
+  "meaning": "The series of screens you click through to end a paid plan, from the first button to the final confirmation.",
+  "definition": "Sequence of steps for canceling a subscription, often including an exit question or save offer.",
+  "phrases": [
+    "how many screens before I can finally stop paying",
+    "want a fair, short way for customers to quit their plan",
+    "streaming service asks if I am sure on every page when I leave",
+    "customers get angry because they cannot find the way out of our subscription",
+    "amazon prime made me go through page after page to quit",
+    "i click end membership, then continue, then an offer, then continue again",
+    "quitting a subscription, page by page",
+    "maze with a hidden exit when i only want to get out of my gym app"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "developer.android.com",
+      "url": "https://developer.android.com/google/play/billing/retention-offers",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "# Retention rules",
+      "url": "https://docs.stripe.com/billing/retention/rules",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Cancellation and churn prevention flows",
+      "url": "https://docs.recurly.com/docs/cancellation-and-churn-prevention-flows",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "cancellation flows surveys",
+      "url": "https://developer.paddle.com/concepts/retain/cancellation-flows-surveys",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Bold Commerce",
+      "url": "https://boldcommerce.com/shopify/blog/how-to-build-a-cancellation-flow-that-actually-saves-subscribers",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

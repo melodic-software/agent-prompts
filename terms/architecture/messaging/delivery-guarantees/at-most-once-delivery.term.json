@@ -13,20 +13,7 @@
     "no retries, no duplicates, loss okay",
     "kid shouts it across the street a single time, heard or not"
   ],
-  "examples": [
-    {
-      "work": "MQTT 3.1.1",
-      "kind": "standard",
-      "year": 2014,
-      "how": "Defines it as quality of service level 0."
-    },
-    {
-      "work": "Apache Kafka",
-      "kind": "software",
-      "year": null,
-      "how": "Results when a consumer commits its position before processing."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Message Delivery Guarantees for Apache Kafka (Confluent)",

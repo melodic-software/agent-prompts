@@ -13,20 +13,7 @@
     "one bit per dimension, tiny vectors",
     "like turning a gray photo into pure black and white to save space"
   ],
-  "examples": [
-    {
-      "work": "Faiss",
-      "kind": "software",
-      "year": null,
-      "how": "Library that includes indexes for vectors made of bits."
-    },
-    {
-      "work": "Qdrant",
-      "kind": "software",
-      "year": null,
-      "how": "Vector database that offers one-bit compression of stored vectors."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Dense vector field type, Elasticsearch documentation",

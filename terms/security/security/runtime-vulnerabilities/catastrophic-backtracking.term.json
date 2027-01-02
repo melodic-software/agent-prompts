@@ -13,20 +13,7 @@
     "nested plus regex never finishes",
     "like trying every way to cut a sausage before saying no, but with text search"
   ],
-  "examples": [
-    {
-      "work": "Cloudflare outage of July 2019",
-      "kind": "event",
-      "year": 2019,
-      "how": "A firewall pattern exhausted the processors and took many websites down."
-    },
-    {
-      "work": "Stack Overflow outage of July 2016",
-      "kind": "event",
-      "year": 2016,
-      "how": "A whitespace-trimming pattern choked on one post and stopped the site."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Catastrophic Backtracking, Regular-Expressions.info",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "ReDoS (Wikipedia)",
+      "title": "ReDoS",
       "url": "https://en.wikipedia.org/wiki/ReDoS",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,17 +13,10 @@
     "spoiled saved copy served to all",
     "somebody spat in the big soup pot and now each bowl served from it is bad"
   ],
-  "examples": [
-    {
-      "work": "Practical Web Cache Poisoning",
-      "kind": "paper",
-      "year": 2018,
-      "how": "Demonstrates the attack against real websites."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Cache poisoning, Wikipedia",
+      "title": "Cache poisoning",
       "url": "https://en.wikipedia.org/wiki/Cache_poisoning",
       "kind": "reference",
       "checked": "2027-01-01"

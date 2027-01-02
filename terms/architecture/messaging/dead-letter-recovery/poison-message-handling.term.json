@@ -13,20 +13,7 @@
     "delivery count limit then quarantine message",
     "how does a bottling plant kick a crooked bottle off the belt without stopping"
   ],
-  "examples": [
-    {
-      "work": "Amazon SQS",
-      "kind": "software",
-      "year": null,
-      "how": "A redrive policy moves messages away after too many receives."
-    },
-    {
-      "work": "Windows Communication Foundation",
-      "kind": "software",
-      "year": null,
-      "how": "Offers settings for poison messages in queued communication."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Poison Message Handling - WCF",

@@ -13,14 +13,7 @@
     "server loads internal address for stranger",
     "i may not enter the staff kitchen, so the waiter fetches the note for me"
   ],
-  "examples": [
-    {
-      "work": "OWASP Top 10:2021",
-      "kind": "standard",
-      "year": 2021,
-      "how": "Lists it as a category of its own."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Server-side request forgery",

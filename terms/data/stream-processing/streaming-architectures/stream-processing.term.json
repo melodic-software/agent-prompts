@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Streaming Systems",
-      "kind": "book",
-      "year": 2018,
-      "how": "Covers the ideas and practice of computing on endless data."
-    },
-    {
-      "work": "Designing Data-Intensive Applications",
-      "kind": "book",
-      "year": 2017,
-      "how": "Devotes a chapter to it, right after batch processing."
-    },
-    {
       "work": "Apache Flink",
       "kind": "software",
       "year": null,
@@ -53,7 +41,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Stream processing (Wikipedia)",
+      "title": "Stream processing",
       "url": "https://en.wikipedia.org/wiki/Stream_processing",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,14 +13,7 @@
     "standard attribute names traces metrics",
     "like latin plant names, so every gardener means the same flower, for monitoring fields"
   ],
-  "examples": [
-    {
-      "work": "OpenTelemetry",
-      "kind": "software",
-      "year": null,
-      "how": "Publishes the agreed names for web, database, messaging and other data."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Semantic Conventions, OpenTelemetry",

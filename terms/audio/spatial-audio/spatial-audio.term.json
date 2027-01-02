@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "Half-Life: Alyx",
-      "kind": "game",
-      "year": 2020,
-      "how": "Sounds stay in place around you while you turn your head."
-    },
-    {
       "work": "Hellblade: Senua's Sacrifice",
       "kind": "game",
       "year": 2017,
       "how": "Voices seem to move closely around your head in headphones."
-    },
-    {
-      "work": "PUBG: Battlegrounds",
-      "kind": "game",
-      "year": 2017,
-      "how": "Shots and footsteps tell you where other players are."
     }
   ],
   "sources": [
@@ -47,7 +35,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "3D audio effect (Wikipedia)",
+      "title": "3D audio",
       "url": "https://en.wikipedia.org/wiki/3D_audio",
       "kind": "reference",
       "checked": "2027-01-01"

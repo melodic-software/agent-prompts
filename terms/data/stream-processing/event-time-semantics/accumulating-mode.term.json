@@ -13,26 +13,7 @@
     "each update contains whole running sum",
     "like the odometer in my car, not the distance since the last stop"
   ],
-  "examples": [
-    {
-      "work": "Streaming Systems",
-      "kind": "book",
-      "year": 2018,
-      "how": "Shows how full results replace earlier ones for the same window."
-    },
-    {
-      "work": "The Dataflow Model",
-      "kind": "paper",
-      "year": 2015,
-      "how": "Describes it as one of three ways to refine window results."
-    },
-    {
-      "work": "Apache Beam",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as a choice when a window sends several results."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Apache Beam Programming Guide",

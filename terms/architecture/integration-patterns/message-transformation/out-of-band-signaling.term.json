@@ -13,14 +13,7 @@
     "control channel apart from voice, ss7",
     "theatre crew whispers over headsets so the audience never hears the instructions"
   ],
-  "examples": [
-    {
-      "work": "File Transfer Protocol (RFC 959)",
-      "kind": "standard",
-      "year": 1985,
-      "how": "Uses one connection for commands and another for the files."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Defending Against Indirect Prompt Injection Attacks With Spotlighting",

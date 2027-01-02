@@ -1,0 +1,31 @@
+{
+  "term": "MIDI timecode",
+  "aka": ["MTC"],
+  "meaning": "A running clock signal sent between music equipment and computers so that they all stay at the same hour, minute, second and frame.",
+  "definition": "MIDI messages that carry SMPTE timecode to synchronize devices.",
+  "phrases": [
+    "keep my music software and external recorder running at the same position",
+    "send clock position over a keyboard cable to other studio gear",
+    "lights and backing music drift apart during the show",
+    "my tape machine and sequencer need to start at the same spot",
+    "like syncing a light show to the song in ableton",
+    "a running hours minutes seconds frames counter appears on the other device",
+    "sync devices clock over midi",
+    "film editor: sending the picture's clock down the keyboard cable"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Synchronizing with Link, Tempo Follower, and MIDI — Ableton Reference Manual Version 12 | Ableton",
+      "url": "https://www.ableton.com/en/live-manual/12/synchronizing-with-link-tempo-follower-and-midi/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MIDI Chapter Three: SysEx Extensions",
+      "url": "https://cmtext.com/MIDI/chapter3_sysex_extensions.php",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

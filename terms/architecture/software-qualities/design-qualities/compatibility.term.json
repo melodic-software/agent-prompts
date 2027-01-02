@@ -1,0 +1,44 @@
+{
+  "term": "Compatibility",
+  "aka": [],
+  "meaning": "Different products, devices or versions work together, or in the same surroundings, without conflicts or special fixes.",
+  "definition": "Quality attribute covering coexistence in a shared environment and interoperability with other products.",
+  "phrases": [
+    "will this printer work with my old computer",
+    "the new version cannot open files from the other program",
+    "want our product to work alongside whatever customers already have",
+    "i bought a charger, a screen and a laptop and they refuse to go together",
+    "steam deck shows a green check when a game will work on it",
+    "i plug it in and the computer says this device is not supported",
+    "do these two products work together",
+    "do the cheap bricks from the other brand fit on my lego, but for computers"
+  ],
+  "examples": [
+    {
+      "work": "Wine",
+      "kind": "software",
+      "year": null,
+      "how": "Lets many Windows programs run on other operating systems"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Product quality |",
+      "url": "https://www.scielo.br/j/sdeb/a/FJXQhtgNM3S5qvGHNfLMk3Q/abstract/?lang=en",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Software incompatibility",
+      "url": "https://en.wikipedia.org/wiki/Software_incompatibility",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "ISO/IEC 25010 (ISO 25000 portal)",
+      "url": "https://iso25000.com/index.php/en/iso-25000-standards/iso-25010",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,14 +13,7 @@
     "shortcut table for long joins",
     "direct flight instead of changing planes five times, but between our tables"
   ],
-  "examples": [
-    {
-      "work": "Building a Scalable Data Warehouse with Data Vault 2.0",
-      "kind": "book",
-      "year": 2015,
-      "how": "Covers such helper tables for faster queries."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Bridge tables – AutomateDV documentation",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Data vault modeling - Wikipedia",
+      "title": "Data vault modeling",
       "url": "https://en.wikipedia.org/wiki/Data_vault_modeling",
       "kind": "reference",
       "checked": "2027-01-01"

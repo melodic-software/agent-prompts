@@ -13,20 +13,7 @@
     "sabotage code see if tests notice",
     "put pretend thieves in my code and see if the guards notice"
   ],
-  "examples": [
-    {
-      "work": "PIT",
-      "kind": "software",
-      "year": null,
-      "how": "Changes compiled Java code and reports which changes the tests missed."
-    },
-    {
-      "work": "Stryker",
-      "kind": "software",
-      "year": null,
-      "how": "Does the same for JavaScript, C# and Scala projects."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "PIT Mutation Testing",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Mutation testing (Wikipedia)",
+      "title": "Mutation testing",
       "url": "https://en.wikipedia.org/wiki/Mutation_testing",
       "kind": "reference",
       "checked": "2027-01-01"

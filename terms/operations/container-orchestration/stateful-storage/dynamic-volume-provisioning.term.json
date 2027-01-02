@@ -1,0 +1,31 @@
+{
+  "term": "Dynamic volume provisioning",
+  "aka": ["dynamic provisioning"],
+  "meaning": "When an app asks for storage space, a matching disk is created automatically at that moment, and nobody has to prepare disks in advance.",
+  "definition": "On-demand volume creation from a StorageClass when a PersistentVolumeClaim requests storage.",
+  "phrases": [
+    "app should get its own disk automatically when it asks for storage",
+    "I have to create every disk by hand before a database can start",
+    "my app is stuck waiting for storage that no administrator has prepared",
+    "developers open a ticket and wait two days until the storage admin makes a volume",
+    "on eks i create a claim and an ebs volume pops up in my aws account",
+    "i write 20 gb in yaml and seconds later the volume is simply there",
+    "storageclass creates volumes on demand",
+    "vending machine for hard drives instead of asking the man in the warehouse"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Dynamic Volume Provisioning",
+      "url": "https://kubernetes.io/docs/concepts/storage/dynamic-provisioning/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "docs.cloud.google.com",
+      "url": "https://docs.cloud.google.com/kubernetes-engine/docs/concepts/about-custom-compute-classes",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

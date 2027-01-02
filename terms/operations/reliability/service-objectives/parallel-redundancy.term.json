@@ -13,20 +13,7 @@
     "duplicate parts running, one is enough",
     "belt and suspenders, pants only fall if both give up"
   ],
-  "examples": [
-    {
-      "work": "RAID 1",
-      "kind": "software",
-      "year": null,
-      "how": "Keeps the same data on two disks, so one may fail."
-    },
-    {
-      "work": "Twin-engine airliner",
-      "kind": "device",
-      "year": null,
-      "how": "Can keep flying and land safely after one of its two engines fails."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Parallel or redundant model (NIST/SEMATECH e-Handbook)",

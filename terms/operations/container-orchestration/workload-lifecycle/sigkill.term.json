@@ -13,29 +13,16 @@
     "end program at once, cannot catch",
     "pull the plug on one single program, no goodbye, no packing"
   ],
-  "examples": [
-    {
-      "work": "Docker",
-      "kind": "software",
-      "year": null,
-      "how": "Its stop command sends it when the container does not end in time."
-    },
-    {
-      "work": "Kubernetes",
-      "kind": "software",
-      "year": null,
-      "how": "Sends it to containers that are still running after the grace period."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "signal(7), Linux manual page",
       "url": "https://man7.org/linux/man-pages/man7/signal.7.html",
-      "kind": "reference",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "en.wikipedia.org",
+      "title": "Signal (IPC)",
       "url": "https://en.wikipedia.org/wiki/Signal_(IPC)",
       "kind": "reference",
       "checked": "2027-01-01"

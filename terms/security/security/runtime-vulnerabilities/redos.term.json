@@ -13,23 +13,10 @@
     "nested plus signs regex endless time",
     "the checker walks back to the start of the maze at each letter and never finishes"
   ],
-  "examples": [
-    {
-      "work": "Cloudflare outage",
-      "kind": "event",
-      "year": 2019,
-      "how": "A new firewall pattern used up the processors, without any attacker."
-    },
-    {
-      "work": "Stack Overflow outage",
-      "kind": "event",
-      "year": 2016,
-      "how": "A post with very many spaces overloaded a trimming pattern."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "ReDoS (Wikipedia)",
+      "title": "ReDoS",
       "url": "https://en.wikipedia.org/wiki/ReDoS",
       "kind": "reference",
       "checked": "2027-01-01"

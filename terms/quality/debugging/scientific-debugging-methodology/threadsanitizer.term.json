@@ -13,20 +13,7 @@
     "find data races automatically c++ build",
     "two people write on the same whiteboard at once, i want an alarm for that in code"
   ],
-  "examples": [
-    {
-      "work": "Clang",
-      "kind": "software",
-      "year": null,
-      "how": "The compiler can build this check into a program."
-    },
-    {
-      "work": "Go",
-      "kind": "software",
-      "year": null,
-      "how": "Its race detector is based on this tool."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "ThreadSanitizer, Clang documentation",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Race condition (Wikipedia)",
+      "title": "Race condition",
       "url": "https://en.wikipedia.org/wiki/Race_condition",
       "kind": "reference",
       "checked": "2027-01-01"

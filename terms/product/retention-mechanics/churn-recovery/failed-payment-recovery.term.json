@@ -13,14 +13,7 @@
     "rescue subscription after declined card",
     "canteen lady lets me bring the lunch money tomorrow instead of sending me away hungry"
   ],
-  "examples": [
-    {
-      "work": "Stripe Billing",
-      "kind": "software",
-      "year": null,
-      "how": "Combines automatic retries and customer emails after declined subscription charges."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Revenue recovery",

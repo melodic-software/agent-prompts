@@ -15,27 +15,15 @@
   ],
   "examples": [
     {
-      "work": "Statecharts: A Visual Formalism for Complex Systems",
-      "kind": "paper",
-      "year": 1987,
-      "how": "David Harel introduces them, using a digital watch as the example."
-    },
-    {
       "work": "Stateflow",
       "kind": "software",
       "year": null,
       "how": "Engineers draw and simulate control logic with nested and parallel states."
-    },
-    {
-      "work": "XState",
-      "kind": "software",
-      "year": null,
-      "how": "JavaScript library that runs such diagrams as application logic."
     }
   ],
   "sources": [
     {
-      "title": "State diagram - Wikipedia",
+      "title": "State diagram",
       "url": "https://en.wikipedia.org/wiki/State_diagram",
       "kind": "reference",
       "checked": "2027-01-01"

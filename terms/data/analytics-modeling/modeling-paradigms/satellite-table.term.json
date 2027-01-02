@@ -13,14 +13,7 @@
     "dated descriptions separate from key",
     "patient number on the folder, and dated sheets with the changing details clipped behind it"
   ],
-  "examples": [
-    {
-      "work": "Building a Scalable Data Warehouse with Data Vault 2.0",
-      "kind": "book",
-      "year": 2015,
-      "how": "Describes it as one of the three basic table types."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Point In Time tables - AutomateDV documentation",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Data vault modeling - Wikipedia",
+      "title": "Data vault modeling",
       "url": "https://en.wikipedia.org/wiki/Data_vault_modeling",
       "kind": "reference",
       "checked": "2027-01-01"

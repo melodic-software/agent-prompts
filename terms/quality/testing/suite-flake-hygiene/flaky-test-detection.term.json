@@ -13,20 +13,7 @@
     "list tests with inconsistent results automatically",
     "which of my robot checkers are moody, sometimes yes, sometimes no, find them all"
   ],
-  "examples": [
-    {
-      "work": "iDFlakies",
-      "kind": "paper",
-      "year": 2019,
-      "how": "Presents a framework that reruns tests in different orders."
-    },
-    {
-      "work": "DeFlaker",
-      "kind": "paper",
-      "year": 2018,
-      "how": "Presents a way to recognize such failures without reruns."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Flaky test management, Cypress documentation",

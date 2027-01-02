@@ -13,26 +13,7 @@
     "pair events from two live feeds",
     "left and right shoes come down two conveyor belts and i have to find the pairs"
   ],
-  "examples": [
-    {
-      "work": "Designing Data-Intensive Applications",
-      "kind": "book",
-      "year": 2017,
-      "how": "Explains it with searches and the clicks that follow them."
-    },
-    {
-      "work": "Apache Spark Structured Streaming",
-      "kind": "software",
-      "year": null,
-      "how": "Can match two streams, with limits on how long it waits."
-    },
-    {
-      "work": "Kafka Streams",
-      "kind": "software",
-      "year": null,
-      "how": "Matches records of two streams within a time window."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Structured Streaming Programming Guide (Apache Spark)",

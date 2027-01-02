@@ -13,20 +13,7 @@
     "find lasting jump in noisy chart",
     "my blood pressure diary goes up and down, from which week is it really higher"
   ],
-  "examples": [
-    {
-      "work": "Hunter: Using Change Point Detection to Hunt for Performance Regressions",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Presents a tool that finds lasting shifts in benchmark results."
-    },
-    {
-      "work": "The Use of Change Point Detection to Identify Software Performance Regressions in a Continuous Integration System",
-      "kind": "paper",
-      "year": 2020,
-      "how": "MongoDB engineers describe finding slowdowns in their nightly test results."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Towards effective assessment of steady state performance in Java software",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Change detection",
+      "title": "Change point detection",
       "url": "https://en.wikipedia.org/wiki/Change_point_detection",
       "kind": "reference",
       "checked": "2027-01-01"

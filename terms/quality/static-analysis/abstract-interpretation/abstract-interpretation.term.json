@@ -13,20 +13,7 @@
     "run program on approximate values proof",
     "i only track dry or wet, not each raindrop, and still prove the cellar stays dry"
   ],
-  "examples": [
-    {
-      "work": "Abstract Interpretation: A Unified Lattice Model (Cousot and Cousot)",
-      "kind": "paper",
-      "year": 1977,
-      "how": "The paper that founded the theory."
-    },
-    {
-      "work": "Astrée",
-      "kind": "software",
-      "year": null,
-      "how": "Proves the absence of runtime errors in C programs."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Static Program Analysis, Møller and Schwartzbach",

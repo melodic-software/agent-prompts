@@ -13,20 +13,7 @@
     "http header with browser storage rules",
     "sticker on the food box that says who may keep it and until when"
   ],
-  "examples": [
-    {
-      "work": "RFC 9111: HTTP Caching",
-      "kind": "standard",
-      "year": 2022,
-      "how": "Defines the header and its directives."
-    },
-    {
-      "work": "Chrome DevTools",
-      "kind": "software",
-      "year": null,
-      "how": "Shows the header among the response headers of a request."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 9111: HTTP Caching",

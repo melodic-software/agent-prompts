@@ -1,0 +1,31 @@
+{
+  "term": "Test oracle",
+  "aka": ["oracle"],
+  "meaning": "Whatever tells you the right answer, so that you can judge whether the program's result is correct: a specification, an older version, a known formula.",
+  "definition": "Source of expected results used to judge whether a test passes.",
+  "phrases": [
+    "how do I know whether the program's answer is even correct",
+    "need a trusted source of right answers to compare results with",
+    "checking a weather simulation when nobody knows the true result",
+    "program says 41.7, no idea if that is right, who tells me",
+    "like the solutions at the back of the maths book, but for software",
+    "i work it out by hand and hold the program's result against it",
+    "where expected results come from",
+    "but how does the test itself know what the right answer is"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "fuzzingbook.org",
+      "url": "https://www.fuzzingbook.org/html/APIFuzzer.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Test oracle",
+      "url": "https://en.wikipedia.org/wiki/Test_oracle",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

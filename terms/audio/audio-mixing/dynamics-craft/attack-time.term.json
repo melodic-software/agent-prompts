@@ -13,14 +13,7 @@
     "how soon the squashing starts",
     "how quickly does the bouncer grab the loud guy, as a knob for drums"
   ],
-  "examples": [
-    {
-      "work": "Universal Audio 1176",
-      "kind": "device",
-      "year": null,
-      "how": "Studio compressor known for very fast response, with a knob for this setting."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "FFmpeg filters documentation",
@@ -35,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Dynamic range compression (Wikipedia)",
+      "title": "Dynamic range compression",
       "url": "https://en.wikipedia.org/wiki/Dynamic_range_compression",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,14 +13,7 @@
     "uncover people behind anonymized data",
     "pull the mask off the people in a table that was supposed to hide them"
   ],
-  "examples": [
-    {
-      "work": "AOL search data release",
-      "kind": "event",
-      "year": 2006,
-      "how": "Reporters traced a numbered user to a real woman through her searches."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "De-Identification of Personal Information",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Data re-identification (Wikipedia)",
+      "title": "Data re-identification",
       "url": "https://en.wikipedia.org/wiki/Data_re-identification",
       "kind": "reference",
       "checked": "2027-01-01"

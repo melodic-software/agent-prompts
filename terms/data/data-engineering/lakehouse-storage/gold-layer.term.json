@@ -13,20 +13,7 @@
     "report ready summary tables, final stage",
     "after washing and chopping comes the plated dish, what is that step for company numbers"
   ],
-  "examples": [
-    {
-      "work": "Databricks",
-      "kind": "software",
-      "year": null,
-      "how": "Its documentation recommends bronze, silver and gold stages for a lakehouse."
-    },
-    {
-      "work": "Microsoft Fabric",
-      "kind": "software",
-      "year": null,
-      "how": "Its guidance organizes lakehouse data in the same three stages."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Microsoft Learn: Medallion lakehouse architecture",

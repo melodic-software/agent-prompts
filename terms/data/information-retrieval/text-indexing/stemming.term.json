@@ -1,0 +1,31 @@
+{
+  "term": "Stemming",
+  "aka": [],
+  "meaning": "Word endings are chopped off by simple rules, so a search for 'connected' also finds 'connecting' and 'connection', even if what remains is not a real word.",
+  "definition": "Rule-based removal of affixes to reduce related words to a stem, not necessarily a real word.",
+  "phrases": [
+    "search for 'running' should also find 'runs'",
+    "cut off endings like -ing and -ed before matching words",
+    "why does the search index contain odd stumps like 'comput'",
+    "looking up 'fishing' brings nothing from pages that say 'fished'",
+    "porter's rules from 1980 that turn 'ponies' into 'poni'",
+    "the program made 'happi' out of both happy and happiness",
+    "trim word endings by rule",
+    "like pruning: snip the twigs off a word until only the trunk is left"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "docs.aws.amazon.com",
+      "url": "https://docs.aws.amazon.com/glossary/latest/reference/glos-chap.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Stemming",
+      "url": "https://en.wikipedia.org/wiki/Stemming",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

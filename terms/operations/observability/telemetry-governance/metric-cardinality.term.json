@@ -13,20 +13,7 @@
     "number of unique label combinations",
     "like a shoe shop where color times size times model decides how many boxes, for measurements"
   ],
-  "examples": [
-    {
-      "work": "Grafana Cloud",
-      "kind": "software",
-      "year": null,
-      "how": "Shows which metrics and labels create the most series."
-    },
-    {
-      "work": "Prometheus",
-      "kind": "software",
-      "year": null,
-      "how": "Every combination of labels is stored as its own time series."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Instrumentation, Prometheus",

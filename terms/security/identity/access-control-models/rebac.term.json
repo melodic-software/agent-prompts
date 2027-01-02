@@ -13,26 +13,7 @@
     "access through ownership, membership, folder links",
     "come in the treehouse if you're a friend of somebody in my brother's club"
   ],
-  "examples": [
-    {
-      "work": "Zanzibar: Google's Consistent, Global Authorization System",
-      "kind": "paper",
-      "year": 2019,
-      "how": "Describes access checks across Google services based on stored relations"
-    },
-    {
-      "work": "Google Drive",
-      "kind": "website",
-      "year": null,
-      "how": "Access to a folder passes on to the files inside it"
-    },
-    {
-      "work": "OpenFGA",
-      "kind": "software",
-      "year": null,
-      "how": "Open source engine that answers access questions from stored relationships"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Relationship-based access control",

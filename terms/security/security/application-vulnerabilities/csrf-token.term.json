@@ -19,17 +19,11 @@
       "kind": "software",
       "year": null,
       "how": "Requires a hidden value in forms that change data"
-    },
-    {
-      "work": "Ruby on Rails",
-      "kind": "software",
-      "year": null,
-      "how": "Adds a hidden value to its forms and checks it on submission"
     }
   ],
   "sources": [
     {
-      "title": "Cross-site request forgery, Wikipedia",
+      "title": "Cross-site request forgery",
       "url": "https://en.wikipedia.org/wiki/Cross-site_request_forgery",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,20 +13,7 @@
     "look up missing fields, append them",
     "pharmacist gets a half filled prescription and rings the doctor for the rest first"
   ],
-  "examples": [
-    {
-      "work": "Enterprise Integration Patterns",
-      "kind": "book",
-      "year": 2003,
-      "how": "Explains how to add data the original sender does not have"
-    },
-    {
-      "work": "Apache Camel",
-      "kind": "software",
-      "year": null,
-      "how": "Its enrich step adds data from another source to a message"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Enrich - Apache Camel",

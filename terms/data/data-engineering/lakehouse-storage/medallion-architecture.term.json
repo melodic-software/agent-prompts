@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Databricks",
-      "kind": "software",
-      "year": null,
-      "how": "Its documentation recommends bronze, silver and gold layers."
-    },
-    {
       "work": "Microsoft Fabric",
       "kind": "software",
       "year": null,
@@ -35,10 +29,16 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Databricks: What is the medallion lakehouse architecture?",
-      "url": "https://docs.databricks.com/aws/en/lakehouse/medallion",
+      "title": "What is medallion architecture?",
+      "url": "https://cloud.google.com/discover/what-is-medallion-architecture?hl=en",
       "kind": "official",
-      "checked": "2027-01-01"
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "docs.databricks.com",
+      "url": "https://docs.databricks.com/aws/en/lakehouse/medallion.html",
+      "kind": "official",
+      "checked": "2027-01-02"
     }
   ]
 }

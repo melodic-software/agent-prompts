@@ -13,26 +13,7 @@
     "database chooses least expensive plan itself",
     "moving company boss who estimates every way of loading the truck before picking one, for queries"
   ],
-  "examples": [
-    {
-      "work": "Access Path Selection in a Relational Database Management System",
-      "kind": "paper",
-      "year": 1979,
-      "how": "Describes the pioneering optimizer of IBM's System R."
-    },
-    {
-      "work": "Oracle Database",
-      "kind": "software",
-      "year": null,
-      "how": "Replaced its older rule-based optimizer with one."
-    },
-    {
-      "work": "PostgreSQL",
-      "kind": "software",
-      "year": null,
-      "how": "Its planner picks the plan with the lowest estimated cost."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Oracle: Query Optimizer Concepts",

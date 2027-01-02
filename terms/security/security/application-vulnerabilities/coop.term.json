@@ -13,20 +13,7 @@
     "header against opener windows from elsewhere",
     "door between my flat and the neighbour's, i want it walled up, but for browser tabs"
   ],
-  "examples": [
-    {
-      "work": "Firefox",
-      "kind": "software",
-      "year": null,
-      "how": "Requires it before pages may share memory between threads."
-    },
-    {
-      "work": "Godot",
-      "kind": "software",
-      "year": null,
-      "how": "Web exports that use threads need this header from the server."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "HTML Standard",

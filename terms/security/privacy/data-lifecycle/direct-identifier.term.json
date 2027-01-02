@@ -1,0 +1,37 @@
+{
+  "term": "Direct identifier",
+  "aka": [],
+  "meaning": "A detail that points to one particular person on its own, such as a full name, email address or passport number.",
+  "definition": "Attribute that identifies a person by itself, such as name or social security number.",
+  "phrases": [
+    "which columns name a person outright and must go first",
+    "a single detail like a passport number that reveals who someone is",
+    "research file still contains names and phone numbers of participants",
+    "interviews go to the university tomorrow, what has to be blacked out first",
+    "license number a policeman types in and at once knows it is you",
+    "there is a column with emails, so i know exactly who each line is",
+    "name, email, passport number columns",
+    "my dog's chip number means this dog and no other, same for people"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "De-Identification of Personal Information",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ir/2015/NIST.IR.8053.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Protecting Human Subject Identifiers",
+      "url": "https://guides.library.jhu.edu/protecting_identifiers/definitions",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "fpf visual guide to practical data deid",
+      "url": "https://its.weill.cornell.edu/sites/default/files/fpf_visual-guide-to-practical-data-deid.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    }
+  ]
+}

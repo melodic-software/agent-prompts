@@ -13,20 +13,7 @@
     "intruder deleted event history",
     "burglar polishing his fingerprints off the door handle, what's that on a computer"
   ],
-  "examples": [
-    {
-      "work": "Hacknet",
-      "kind": "game",
-      "year": 2015,
-      "how": "Players delete log files before they leave a hacked computer."
-    },
-    {
-      "work": "Uplink",
-      "kind": "game",
-      "year": 2001,
-      "how": "Players delete connection logs so that they are not traced."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Disable or Modify Tools: Clear Windows Event Logs",

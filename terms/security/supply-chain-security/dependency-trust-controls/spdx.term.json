@@ -19,12 +19,6 @@
       "kind": "standard",
       "year": 2021,
       "how": "The international standard that publishes version 2.2.1 of the format."
-    },
-    {
-      "work": "Linux kernel",
-      "kind": "software",
-      "year": null,
-      "how": "Its source files name their license with the standard's short identifiers."
     }
   ],
   "sources": [
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: Software Package Data Exchange",
+      "title": "Software Package Data Exchange",
       "url": "https://en.wikipedia.org/wiki/Software_Package_Data_Exchange",
       "kind": "reference",
       "checked": "2027-01-01"

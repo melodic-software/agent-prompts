@@ -13,20 +13,7 @@
     "automatic node count, pending pods trigger",
     "hotel opens another floor when all rooms are taken and closes it in the off season"
   ],
-  "examples": [
-    {
-      "work": "Google Kubernetes Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Resizes groups of nodes according to what the workloads request."
-    },
-    {
-      "work": "Karpenter",
-      "kind": "software",
-      "year": null,
-      "how": "Starts nodes that suit waiting pods and removes unneeded ones."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Node Autoscaling",

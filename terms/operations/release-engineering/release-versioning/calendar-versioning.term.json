@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "JetBrains IDEs",
-      "kind": "software",
-      "year": null,
-      "how": "Main releases are numbered by year and a counter."
-    },
-    {
-      "work": "pip",
-      "kind": "software",
-      "year": null,
-      "how": "Its versions begin with the two-digit year."
-    },
-    {
       "work": "Ubuntu",
       "kind": "software",
       "year": null,
@@ -41,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "en.wikipedia.org",
+      "title": "Software versioning",
       "url": "https://en.wikipedia.org/wiki/Software_versioning",
       "kind": "reference",
       "checked": "2027-01-01"

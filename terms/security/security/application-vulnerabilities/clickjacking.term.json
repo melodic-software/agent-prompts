@@ -13,23 +13,10 @@
     "transparent frame over fake button",
     "i signed a birthday card, but below lay a contract and carbon paper"
   ],
-  "examples": [
-    {
-      "work": "RFC 7034: HTTP Header Field X-Frame-Options",
-      "kind": "standard",
-      "year": 2013,
-      "how": "Documents a header that lets sites refuse to be framed."
-    },
-    {
-      "work": "Busting Frame Busting",
-      "kind": "paper",
-      "year": 2010,
-      "how": "Studies how websites tried to prevent it with scripts, and failed."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Clickjacking, Wikipedia",
+      "title": "Clickjacking",
       "url": "https://en.wikipedia.org/wiki/Clickjacking",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -1,0 +1,37 @@
+{
+  "term": "Benjamini–Hochberg procedure",
+  "aka": ["BH procedure"],
+  "meaning": "We checked hundreds of results at once. Sort them by how convincing they look and keep those under a rising cutoff, so only a small share of keepers are flukes.",
+  "definition": "Multiple testing correction that controls the false discovery rate by comparing ranked p-values with rising thresholds.",
+  "phrases": [
+    "I tested 500 things; how do I keep false finds to about 5%?",
+    "The strict fix for many tests throws away nearly all my real findings",
+    "Rank p-values and compare each with its own rising limit",
+    "i'm screening 10,000 genes and can live with a few wrong ones, not many",
+    "dna chip studies sort thousands of genes and cut the list somewhere, but where",
+    "i line results up from smallest to biggest and draw a slanted line through",
+    "many tests, ranked, few false finds",
+    "gold panning: five pebbles among a hundred nuggets are fine, where do i stop"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "microsoft.com",
+      "url": "https://www.microsoft.com/en-us/research/articles/treatment-effect-assessment-at-scale-accounting-for-correlated-metrics-and-metric-relevance-in-modern-experimentation/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Benjamini–Hochberg procedure",
+      "url": "https://en.wikipedia.org/wiki/Benjamini%E2%80%93Hochberg_procedure",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "statsig.com",
+      "url": "https://www.statsig.com/glossary/bonferroni-test",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

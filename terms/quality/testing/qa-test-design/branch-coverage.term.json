@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Coverage.py",
-      "kind": "software",
-      "year": null,
-      "how": "Can measure branches in addition to executed lines of Python code."
-    },
-    {
       "work": "JaCoCo",
       "kind": "software",
       "year": null,

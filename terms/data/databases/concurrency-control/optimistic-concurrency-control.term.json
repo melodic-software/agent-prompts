@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "RFC 9110: HTTP Semantics",
-      "kind": "standard",
-      "year": 2022,
-      "how": "If-Match lets a server refuse an update based on an outdated copy."
-    },
-    {
-      "work": "On Optimistic Methods for Concurrency Control",
-      "kind": "paper",
-      "year": 1981,
-      "how": "Kung and Robinson propose checking transactions at the end instead of locking."
-    },
-    {
       "work": "Kubernetes",
       "kind": "software",
       "year": null,
@@ -47,7 +35,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: Optimistic concurrency control",
+      "title": "Optimistic concurrency control",
       "url": "https://en.wikipedia.org/wiki/Optimistic_concurrency_control",
       "kind": "reference",
       "checked": "2027-01-01"

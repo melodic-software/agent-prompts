@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Patterns of Enterprise Application Architecture",
-      "kind": "book",
-      "year": 2002,
-      "how": "Describes the pattern and four ways to build it"
-    },
-    {
-      "work": "Entity Framework Core",
-      "kind": "software",
-      "year": null,
-      "how": "Can load related data when a property is first read"
-    },
-    {
       "work": "Hibernate",
       "kind": "software",
       "year": null,

@@ -19,12 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Restores saved state after a failure so that results count once."
-    },
-    {
-      "work": "Apache Pulsar",
-      "kind": "software",
-      "year": null,
-      "how": "Combines deduplication and transactions so that effects happen once."
     }
   ],
   "sources": [

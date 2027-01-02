@@ -1,0 +1,25 @@
+{
+  "term": "Voice virtualization",
+  "aka": ["virtualization"],
+  "meaning": "Noises too far away or too quiet to hear are not calculated, but the game remembers them, so they return at the right place when you approach.",
+  "definition": "Tracking an inaudible or low-priority voice without rendering it, so it can resume when audible.",
+  "phrases": [
+    "distant radio continues its song correctly when I come back",
+    "save computing power on noises that nobody can hear",
+    "huge open world with thousands of noisy things and no slowdown",
+    "my city has 2000 humming lamps and the processor chokes although i hear only five",
+    "the wwise option for what happens to noises once they drop below hearing level",
+    "i leave the jukebox room, come back later, and the tune is further along",
+    "skip silent far noises, keep their place",
+    "the clock ticks on in the game's head even when nobody is in the room"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Audio, Unity Manual",
+      "url": "https://docs.unity3d.com/Manual/class-AudioManager.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

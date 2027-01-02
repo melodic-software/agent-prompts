@@ -13,26 +13,7 @@
     "delays pitches differently same loudness",
     "a doorman who lets everybody in but makes some wait longer"
   ],
-  "examples": [
-    {
-      "work": "Natural Sounding Artificial Reverberation",
-      "kind": "paper",
-      "year": 1962,
-      "how": "Manfred Schroeder builds artificial reverberation from such filters and comb filters."
-    },
-    {
-      "work": "Freeverb",
-      "kind": "software",
-      "year": null,
-      "how": "Passes its reverb through several of these filters in series."
-    },
-    {
-      "work": "MXR Phase 90",
-      "kind": "device",
-      "year": null,
-      "how": "Guitar phaser pedal that chains several analog stages of this type."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Allpass Filters - Physical Audio Signal Processing, Julius O. Smith III",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "All-pass filter - Wikipedia",
+      "title": "All-pass filter",
       "url": "https://en.wikipedia.org/wiki/All-pass_filter",
       "kind": "reference",
       "checked": "2027-01-01"

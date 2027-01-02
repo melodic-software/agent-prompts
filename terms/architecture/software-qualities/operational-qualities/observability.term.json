@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Observability Engineering",
-      "kind": "book",
-      "year": 2022,
-      "how": "A book about the practice by Majors, Fong-Jones and Miranda."
-    },
-    {
       "work": "Grafana",
       "kind": "software",
       "year": null,
@@ -35,7 +29,7 @@
   ],
   "sources": [
     {
-      "title": "Observability (software), Wikipedia",
+      "title": "Observability (software)",
       "url": "https://en.wikipedia.org/wiki/Observability_(software)",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,14 +13,7 @@
     "separate server layer per client app",
     "something called best friends forever where every app has its own little server"
   ],
-  "examples": [
-    {
-      "work": "Building Microservices",
-      "kind": "book",
-      "year": 2015,
-      "how": "Discusses it among the ways to serve user interfaces."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Backends for Frontends pattern",

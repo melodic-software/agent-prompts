@@ -13,14 +13,7 @@
     "cookie javascript cannot read",
     "cookie in a locked tin, the browser carries it but scripts get no nibble"
   ],
-  "examples": [
-    {
-      "work": "HTTP State Management Mechanism (RFC 6265)",
-      "kind": "standard",
-      "year": 2011,
-      "how": "Defines the attribute that hides cookies from scripts."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "HTTP cookie",

@@ -13,26 +13,7 @@
     "two-way messaging question then answer",
     "like a walkie-talkie, i ask, say over, and the other one talks back"
   ],
-  "examples": [
-    {
-      "work": "Enterprise Integration Patterns",
-      "kind": "book",
-      "year": 2003,
-      "how": "Describes it as a pattern with two messages and two channels."
-    },
-    {
-      "work": "NATS",
-      "kind": "software",
-      "year": null,
-      "how": "Offers request-reply on top of its publish-subscribe messaging."
-    },
-    {
-      "work": "ZeroMQ",
-      "kind": "software",
-      "year": null,
-      "how": "Has a pair of socket types for requests and replies."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Publisher-Subscriber pattern - Azure Architecture Center",

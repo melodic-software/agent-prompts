@@ -13,14 +13,7 @@
     "all entry points for hackers",
     "house with doors, windows, cat flap and chimney, what do computer people call all that together"
   ],
-  "examples": [
-    {
-      "work": "Measuring Relative Attack Surfaces",
-      "kind": "paper",
-      "year": 2003,
-      "how": "Proposes comparing systems by how much they expose."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Attack surface, NIST glossary",
@@ -35,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Attack surface, Wikipedia",
+      "title": "Attack surface",
       "url": "https://en.wikipedia.org/wiki/Attack_surface",
       "kind": "reference",
       "checked": "2027-01-01"

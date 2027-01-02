@@ -13,20 +13,7 @@
     "regions with and without advertising compared",
     "farmer: fertilizer on the north field, none on the south, but with billboards"
   ],
-  "examples": [
-    {
-      "work": "Measuring Ad Effectiveness Using Geo Experiments",
-      "kind": "paper",
-      "year": 2011,
-      "how": "Google researchers describe how to test ads by region"
-    },
-    {
-      "work": "GeoLift",
-      "kind": "software",
-      "year": null,
-      "how": "Meta's open-source tool for planning and measuring tests by region"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "GeoLift",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Branded content (Wikipedia)",
+      "title": "Branded content",
       "url": "https://en.wikipedia.org/wiki/Branded_content",
       "kind": "reference",
       "checked": "2027-01-01"

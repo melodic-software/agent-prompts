@@ -13,20 +13,7 @@
     "force loop estimate to settle quickly",
     "kid gets bored counting and just says a gazillion, so the counting is over"
   ],
-  "examples": [
-    {
-      "work": "Abstract Interpretation: A Unified Lattice Model for Static Analysis of Programs",
-      "kind": "paper",
-      "year": 1977,
-      "how": "Introduces widening to approximate fixpoints in finite time."
-    },
-    {
-      "work": "Astrée",
-      "kind": "software",
-      "year": null,
-      "how": "Uses widening to analyze loops in embedded C code."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Static Program Analysis, Møller and Schwartzbach",

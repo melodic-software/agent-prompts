@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "CUTE: A Concolic Unit Testing Engine for C",
-      "kind": "paper",
-      "year": 2005,
-      "how": "It introduces the name and tests C code this way."
-    },
-    {
       "work": "DART: Directed Automated Random Testing",
       "kind": "paper",
       "year": 2005,
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Concolic testing - Wikipedia",
+      "title": "Concolic testing",
       "url": "https://en.wikipedia.org/wiki/Concolic_testing",
       "kind": "reference",
       "checked": "2027-01-01"

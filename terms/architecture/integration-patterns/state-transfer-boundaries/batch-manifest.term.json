@@ -13,20 +13,7 @@
     "list of files with expected counts",
     "the truck driver's note says twelve pallets, so you count before signing, for data"
   ],
-  "examples": [
-    {
-      "work": "BagIt File Packaging Format (RFC 8493)",
-      "kind": "standard",
-      "year": 2018,
-      "how": "Packages carry a list of their files with checksums"
-    },
-    {
-      "work": "Amazon Redshift",
-      "kind": "software",
-      "year": null,
-      "how": "Loading can use a list that names exactly the files to load"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Using a manifest to specify data files - Amazon Redshift",

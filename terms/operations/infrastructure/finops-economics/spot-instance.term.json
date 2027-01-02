@@ -19,18 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Sells unused capacity at a discount and can interrupt it."
-    },
-    {
-      "work": "Azure Virtual Machines",
-      "kind": "software",
-      "year": null,
-      "how": "Offers unused capacity at a discount, with eviction when it is needed."
-    },
-    {
-      "work": "Google Compute Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Offers discounted virtual machines that may be stopped at any time."
     }
   ],
   "sources": [

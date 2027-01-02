@@ -13,17 +13,10 @@
     "bubbles arrows storage information path drawing",
     "like a plumbing plan, but for information instead of water"
   ],
-  "examples": [
-    {
-      "work": "Microsoft Threat Modeling Tool",
-      "kind": "software",
-      "year": null,
-      "how": "You draw the system this way, and it suggests threats"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Data-flow diagram, Wikipedia",
+      "title": "Data-flow diagram",
       "url": "https://en.wikipedia.org/wiki/Data-flow_diagram",
       "kind": "reference",
       "checked": "2027-01-01"

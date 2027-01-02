@@ -13,26 +13,7 @@
     "change secret keys on schedule",
     "put a new padlock on the shed every spring, even if nobody broke in"
   ],
-  "examples": [
-    {
-      "work": "DNSSEC root key rollover",
-      "kind": "event",
-      "year": 2018,
-      "how": "The internet's root signing key was replaced for the first time."
-    },
-    {
-      "work": "AWS Key Management Service",
-      "kind": "software",
-      "year": null,
-      "how": "Can replace key material on a schedule automatically."
-    },
-    {
-      "work": "Google Cloud KMS",
-      "kind": "software",
-      "year": null,
-      "how": "Keeps several versions of a key and can add new ones automatically."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Re-wrap data, HashiCorp Vault",

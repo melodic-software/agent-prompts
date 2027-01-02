@@ -1,0 +1,31 @@
+{
+  "term": "Day-1 retention",
+  "aka": ["D1 retention"],
+  "meaning": "Of everyone who tried the app for the first time yesterday, the percentage who opened it again today.",
+  "definition": "N-day retention for day 1: share of new users returning the day after first use.",
+  "phrases": [
+    "how many people come back the day after installing",
+    "most players try my game once and never open it again",
+    "want a quick check whether the first visit to my app was good",
+    "ads bring many installs but the next morning nobody is there",
+    "mobile game studios are happy when forty percent are there the next morning",
+    "100 installed on monday, 35 opened it on tuesday, what is that 35 called",
+    "back the next day, percentage",
+    "made a friend at the playground, is he there again tomorrow"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "create.roblox.com",
+      "url": "https://create.roblox.com/docs/production/analytics/retention",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "docs.unity.com",
+      "url": "https://docs.unity.com/en-us/engine/6000.7/manual/glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

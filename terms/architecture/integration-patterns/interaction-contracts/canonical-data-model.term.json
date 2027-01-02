@@ -13,17 +13,10 @@
     "neutral shared format between all applications",
     "everyone at the meeting speaks a different language, so all translate into english"
   ],
-  "examples": [
-    {
-      "work": "Enterprise Integration Patterns",
-      "kind": "book",
-      "year": 2003,
-      "how": "Describes a common format to limit translations between applications"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Canonical model - Wikipedia",
+      "title": "Canonical model",
       "url": "https://en.wikipedia.org/wiki/Canonical_model",
       "kind": "reference",
       "checked": "2027-01-01"

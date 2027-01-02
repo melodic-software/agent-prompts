@@ -13,20 +13,7 @@
     "tests do not influence each other",
     "every test should wash its hands and use a clean plate"
   ],
-  "examples": [
-    {
-      "work": "Cypress",
-      "kind": "software",
-      "year": null,
-      "how": "Clears browser state before each test by default"
-    },
-    {
-      "work": "Playwright",
-      "kind": "software",
-      "year": null,
-      "how": "Gives each test its own fresh browser context"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Isolation - Playwright",

@@ -13,20 +13,7 @@
     "long run speed after startup",
     "marathon pace at kilometer 20, not the first sprint, how do i get that for code"
   ],
-  "examples": [
-    {
-      "work": "Virtual Machine Warmup Blows Hot and Cold",
-      "kind": "paper",
-      "year": 2017,
-      "how": "Questions whether programs reliably reach it."
-    },
-    {
-      "work": "Java Microbenchmark Harness",
-      "kind": "software",
-      "year": null,
-      "how": "Separates warm-up rounds from the measured rounds."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Virtual Machine Warmup Blows Hot and Cold",

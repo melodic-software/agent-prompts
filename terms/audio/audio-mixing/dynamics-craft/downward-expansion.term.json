@@ -13,14 +13,7 @@
     "quiet parts quieter, not silent",
     "i need the reverse of squashing, whatever is already small should get smaller"
   ],
-  "examples": [
-    {
-      "work": "OBS Studio",
-      "kind": "software",
-      "year": null,
-      "how": "Offers a filter for this that streamers use on microphones."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Live Audio Effect Reference (Ableton Reference Manual)",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Dynamic range compression (Wikipedia)",
+      "title": "Dynamic range compression",
       "url": "https://en.wikipedia.org/wiki/Dynamic_range_compression",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -1,0 +1,44 @@
+{
+  "term": "Scope creep",
+  "aka": ["requirements creep"],
+  "meaning": "The job keeps growing through small extra wishes that nobody formally approved, while the deadline and the money stay the same.",
+  "definition": "Uncontrolled growth of project scope without matching changes to time, cost or resources.",
+  "phrases": [
+    "client keeps asking for just one more little thing",
+    "how to stop a job from getting bigger after we agreed on it",
+    "new bathroom turned into redoing the whole house",
+    "i quoted for five pages and now i am building a whole shop for free",
+    "berlin airport got bigger and bigger plans while it was already being built",
+    "every phone call ends with oh, and could you also",
+    "uncontrolled growth of agreed work",
+    "first i only watched the kid, now also dog, dishes and laundry, same pay"
+  ],
+  "examples": [
+    {
+      "work": "The Pentagon Wars",
+      "kind": "film",
+      "year": 1998,
+      "how": "Generals keep adding demands until a troop carrier becomes something else."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Scope creep",
+      "url": "https://en.wikipedia.org/wiki/Scope_creep",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "jamasoftware.com",
+      "url": "https://www.jamasoftware.com/requirements-management-guide/requirements-gathering-and-management-processes/managing-project-scope-why-it-matters-and-best-practices/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ixdf.org",
+      "url": "https://ixdf.org/literature/topics/hierarchical-task-analysis",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

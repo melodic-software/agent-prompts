@@ -13,20 +13,7 @@
     "computed 3d effect for headphones",
     "3d glasses for the ears without buying special gear"
   ],
-  "examples": [
-    {
-      "work": "Apple Music",
-      "kind": "software",
-      "year": null,
-      "how": "Plays Dolby Atmos music over ordinary headphones with a sense of space."
-    },
-    {
-      "work": "Resonance Audio",
-      "kind": "software",
-      "year": null,
-      "how": "Turns positioned sounds into headphone sound for VR."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Steam Audio C API: Programmer's Guide",

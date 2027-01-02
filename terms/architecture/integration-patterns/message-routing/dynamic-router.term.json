@@ -13,20 +13,7 @@
     "receivers announce their rules at runtime",
     "the new postman tells the sorting office himself which streets he does from today"
   ],
-  "examples": [
-    {
-      "work": "Enterprise Integration Patterns",
-      "kind": "book",
-      "year": 2003,
-      "how": "Describes a router configured by messages from its destinations"
-    },
-    {
-      "work": "Apache Camel",
-      "kind": "software",
-      "year": null,
-      "how": "Its version decides the next destination again after every step"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Dynamic Router - Apache Camel",

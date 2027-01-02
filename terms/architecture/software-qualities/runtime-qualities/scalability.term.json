@@ -13,26 +13,7 @@
     "more users, more machines, same speed",
     "a lemonade stand that could serve the whole city if i just add tables"
   ],
-  "examples": [
-    {
-      "work": "ISO/IEC 25010:2023",
-      "kind": "standard",
-      "year": 2023,
-      "how": "Adds it as a part of flexibility."
-    },
-    {
-      "work": "Designing Data-Intensive Applications",
-      "kind": "book",
-      "year": 2017,
-      "how": "Explains how data systems cope with growing load."
-    },
-    {
-      "work": "Pokémon GO",
-      "kind": "game",
-      "year": 2016,
-      "how": "Far more players than planned overloaded its servers at launch."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "arxiv.org",
@@ -47,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Scalability (Wikipedia)",
+      "title": "Scalability",
       "url": "https://en.wikipedia.org/wiki/Scalability",
       "kind": "reference",
       "checked": "2027-01-01"

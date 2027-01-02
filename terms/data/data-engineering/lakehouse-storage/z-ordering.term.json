@@ -13,20 +13,7 @@
     "multi column layout to skip files",
     "zigzag path through a grid so that neighbours in both directions stay close together"
   ],
-  "examples": [
-    {
-      "work": "Delta Lake: High-Performance ACID Table Storage over Cloud Object Stores",
-      "kind": "paper",
-      "year": 2020,
-      "how": "Describes the technique for skipping files on several columns."
-    },
-    {
-      "work": "Delta Lake",
-      "kind": "software",
-      "year": null,
-      "how": "Can rewrite table files in this order while compacting them."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Databricks: Data skipping for Delta Lake",

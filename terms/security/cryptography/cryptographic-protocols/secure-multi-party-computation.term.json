@@ -13,20 +13,7 @@
     "joint calculation private inputs no middleman",
     "kids find out who got the most candy without anyone showing their bag"
   ],
-  "examples": [
-    {
-      "work": "Secure Multiparty Computation Goes Live",
-      "kind": "paper",
-      "year": 2009,
-      "how": "Reports on a Danish sugar beet auction whose bids stayed secret."
-    },
-    {
-      "work": "Protocols for Secure Computations",
-      "kind": "paper",
-      "year": 1982,
-      "how": "Andrew Yao asks how two millionaires can compare their wealth secretly."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "arxiv.org",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Secure multi-party computation, Wikipedia",
+      "title": "Secure multi-party computation",
       "url": "https://en.wikipedia.org/wiki/Secure_multi-party_computation",
       "kind": "reference",
       "checked": "2027-01-01"

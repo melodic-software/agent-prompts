@@ -13,20 +13,7 @@
     "downstream team gets say in priorities",
     "the restaurant tells the farmer what it needs next season, and he plants it"
   ],
-  "examples": [
-    {
-      "work": "Learning Domain-Driven Design",
-      "kind": "book",
-      "year": 2021,
-      "how": "Compares it with other relationships between teams."
-    },
-    {
-      "work": "Domain-Driven Design",
-      "kind": "book",
-      "year": 2003,
-      "how": "Describes it among the relationships between models."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Domain-Driven Design Reference",
@@ -35,10 +22,16 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Context Mapping (DDD Crew)",
-      "url": "https://github.com/ddd-crew/context-mapping",
+      "title": "platform ux domain driven design concepts in enterprise ux",
+      "url": "https://www.uxmatters.com/mt/archives/2019/03/platform-ux-domain-driven-design-concepts-in-enterprise-ux.php",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "github.com",
+      "url": "https://gist.github.com/natalie-o-perret/6d765dbd15a351c295bd8fe124dad188",
       "kind": "community",
-      "checked": "2027-01-01"
+      "checked": "2027-01-02"
     }
   ]
 }

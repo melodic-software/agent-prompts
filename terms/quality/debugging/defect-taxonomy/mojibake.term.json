@@ -1,0 +1,31 @@
+{
+  "term": "Mojibake",
+  "aka": ["garbled text"],
+  "meaning": "Text turns into nonsense like “cafÃ©” because the file was opened with the wrong table of letters, although nothing in the file is damaged.",
+  "definition": "Garbled text caused by decoding bytes with a character encoding other than the one used to encode them.",
+  "phrases": [
+    "my é turned into Ã© after importing the file",
+    "fix Japanese text that shows as random symbols",
+    "email from abroad is full of strange letters and symbols",
+    "names with umlauts come out garbled after i opened the customer list in excel",
+    "old web pages where every apostrophe showed up as â€™",
+    "there is a capital a with a hat in front of every pound sign",
+    "garbled letters after opening file",
+    "the computer talks alien instead of showing grandpa's russian letter"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Mojibake",
+      "url": "https://en.wikipedia.org/wiki/Mojibake",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "simplelocalize.io",
+      "url": "https://simplelocalize.io/blog/posts/unicode-localization-guide/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

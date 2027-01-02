@@ -13,20 +13,7 @@
     "cause before effect event sorting",
     "family tree: grandma before mom before me, but cousins are neither before nor after"
   ],
-  "examples": [
-    {
-      "work": "Designing Data-Intensive Applications",
-      "kind": "book",
-      "year": 2017,
-      "how": "Explains how ordering and causality are related."
-    },
-    {
-      "work": "Time, Clocks, and the Ordering of Events in a Distributed System",
-      "kind": "paper",
-      "year": 1978,
-      "how": "Defines the happens-before relation on which it rests."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Verified Causal Broadcast with Liquid Haskell (arXiv)",

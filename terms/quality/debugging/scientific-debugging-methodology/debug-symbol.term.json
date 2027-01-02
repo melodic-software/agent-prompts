@@ -13,23 +13,10 @@
     "map addresses to function names lines",
     "like a city map without street names, where do i get the names for this program"
   ],
-  "examples": [
-    {
-      "work": "GDB",
-      "kind": "software",
-      "year": null,
-      "how": "Reads them to show names and lines instead of addresses."
-    },
-    {
-      "work": "Visual Studio",
-      "kind": "software",
-      "year": null,
-      "how": "Writes them to a separate file beside the program."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Debug symbol, Wikipedia",
+      "title": "Debug symbol",
       "url": "https://en.wikipedia.org/wiki/Debug_symbol",
       "kind": "reference",
       "checked": "2027-01-01"

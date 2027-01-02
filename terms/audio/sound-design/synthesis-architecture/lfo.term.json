@@ -13,23 +13,10 @@
     "invisible slow wave moving a knob",
     "like the swell that lifts my boat up and down, but for a tone"
   ],
-  "examples": [
-    {
-      "work": "Scary Monsters and Nice Sprites",
-      "kind": "music",
-      "year": 2010,
-      "how": "The bass wobbles and growls through rhythmic modulation."
-    },
-    {
-      "work": "Serum",
-      "kind": "software",
-      "year": null,
-      "how": "Offers several drawable LFOs that can move most settings."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Low-frequency oscillation",
+      "title": "Low-frequency oscillator",
       "url": "https://en.wikipedia.org/wiki/Low-frequency_oscillator",
       "kind": "reference",
       "checked": "2027-01-01"

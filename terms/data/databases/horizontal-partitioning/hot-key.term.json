@@ -13,20 +13,7 @@
     "one popular item overloads cache node",
     "everybody in class wants the same crayon while the other boxes sit untouched"
   ],
-  "examples": [
-    {
-      "work": "Designing Data-Intensive Applications",
-      "kind": "book",
-      "year": 2017,
-      "how": "Describes celebrity accounts that overload one partition."
-    },
-    {
-      "work": "Redis",
-      "kind": "software",
-      "year": null,
-      "how": "Its command-line tool can search for the most requested keys."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "ar5iv.labs.arxiv.org",

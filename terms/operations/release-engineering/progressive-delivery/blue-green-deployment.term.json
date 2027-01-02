@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Continuous Delivery",
-      "kind": "book",
-      "year": 2010,
-      "how": "Describes two identical environments and a switch of the router."
-    },
-    {
       "work": "AWS CodeDeploy",
       "kind": "software",
       "year": null,
@@ -35,7 +29,7 @@
   ],
   "sources": [
     {
-      "title": "Wikipedia: Blue-green deployment",
+      "title": "Blue-green deployment",
       "url": "https://en.wikipedia.org/wiki/Blue-green_deployment",
       "kind": "reference",
       "checked": "2027-01-01"

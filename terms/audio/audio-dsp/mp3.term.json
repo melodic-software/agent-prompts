@@ -1,0 +1,31 @@
+{
+  "term": "MP3",
+  "aka": ["MPEG-1 Audio Layer III", "MPEG Audio Layer III"],
+  "meaning": "Small song file that made music easy to download by throwing away sound most people would not notice.",
+  "definition": "Lossy audio format that uses perceptual coding to reduce file size.",
+  "phrases": [
+    "small song file everybody downloaded around 2000",
+    "make a song small enough to send by email",
+    "cymbals sound swishy after I shrank the file",
+    "my phone is full and i need my songs to take less room",
+    "like the files people swapped on napster and loaded onto ipods",
+    "the song is only a few megabytes but sounds nearly the same",
+    "lossy compressed music file everyone uses",
+    "mum: those little music files you put on a stick for the car"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of digital audio",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_digital_audio",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Media container formats (file types) - Media | MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Containers",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

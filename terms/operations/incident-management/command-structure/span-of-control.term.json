@@ -1,0 +1,44 @@
+{
+  "term": "Span of control",
+  "aka": ["manageable span of control"],
+  "meaning": "How many people one leader directly supervises, kept to a handful in an emergency so that the leader does not lose track.",
+  "definition": "Number of direct reports per supervisor, kept small in incident command.",
+  "phrases": [
+    "how many people can one leader handle during an emergency",
+    "fifteen people report to me and I cannot keep up",
+    "fire crews split into groups once a leader has too many",
+    "i lead twelve helpers at once in this flood and lose the overview",
+    "the roman army had one leader per tent of eight, is there a rule for emergencies",
+    "she has five people around her, the sixth gets a new team leader",
+    "maximum number of people per boss",
+    "in kindergarten i can watch eight kids, not thirty, how is that with rescue crews"
+  ],
+  "examples": [
+    {
+      "work": "National Incident Management System",
+      "kind": "standard",
+      "year": 2004,
+      "how": "Lists it among the management principles for emergency response."
+    }
+  ],
+  "sources": [
+    {
+      "title": "fema.gov",
+      "url": "https://www.fema.gov/sites/default/files/2020-07/fema_nims_doctrine-2017.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Span of control",
+      "url": "https://en.wikipedia.org/wiki/Span_of_control",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "docs.pagerduty.com",
+      "url": "https://docs.pagerduty.com/ops-guides/incident-response-guide/glossary",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

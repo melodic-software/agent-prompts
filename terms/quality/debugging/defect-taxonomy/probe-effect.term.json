@@ -1,0 +1,43 @@
+{
+  "term": "Probe effect",
+  "aka": ["observer effect"],
+  "meaning": "Adding measurements or extra output to a program changes its timing, so the measured program no longer behaves like the original.",
+  "definition": "Unintended change in system behavior caused by measuring it, such as timing shifts from instrumentation.",
+  "phrases": [
+    "adding print lines makes the fault disappear",
+    "how do I measure my program without slowing it and changing the result",
+    "attaching a debugger makes the two threads stop colliding",
+    "with the profiler on, the timing is so different that my numbers mean nothing",
+    "checking tire pressure lets some air out, same with measuring my program",
+    "as soon as i log every step, the two tasks no longer run at the same moment",
+    "measuring changes program timing",
+    "kids act differently when the teacher is in the room, and so does my software when measured"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "advopsys lecture 2 2 probe effect",
+      "url": "https://www.cl.cam.ac.uk/teaching/2223/AOS/advopsys-lecture-2-2-probe-effect.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Out-Of-Place debugging: a debugging architecture to reduce debugging interference",
+      "url": "https://arxiv.org/pdf/1811.02034",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Probe effect",
+      "url": "https://en.wikipedia.org/wiki/Probe_effect",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "www.rapitasystems.com",
+      "url": "https://www.rapitasystems.com/node/139",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

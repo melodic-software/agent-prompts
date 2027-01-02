@@ -13,14 +13,7 @@
     "remove low rumble keep voice",
     "a sieve that catches the fat low sounds and lets the thin ones through"
   ],
-  "examples": [
-    {
-      "work": "Mackie 1202-VLZ",
-      "kind": "device",
-      "year": null,
-      "how": "Small mixer with a low-cut switch on its microphone channels."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Live Audio Effect Reference (Ableton Reference Manual)",
@@ -35,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "High-pass filter - Wikipedia",
+      "title": "High-pass filter",
       "url": "https://en.wikipedia.org/wiki/High-pass_filter",
       "kind": "reference",
       "checked": "2027-01-01"

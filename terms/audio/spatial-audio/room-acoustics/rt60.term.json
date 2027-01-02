@@ -13,20 +13,7 @@
     "seconds until hall is silent",
     "how do i prove with a number that the gym is too echoey to sing in"
   ],
-  "examples": [
-    {
-      "work": "Deep Listening",
-      "kind": "music",
-      "year": 1989,
-      "how": "Recorded in a cistern known for an extremely long decay."
-    },
-    {
-      "work": "Boston Symphony Hall",
-      "kind": "building",
-      "year": 1900,
-      "how": "Wallace Sabine calculated its decay in advance, a first for concert halls."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Pyroomacoustics: Room Simulation",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Reverberation (Wikipedia)",
+      "title": "Reverberation time",
       "url": "https://en.wikipedia.org/wiki/Reverberation_time",
       "kind": "reference",
       "checked": "2027-01-01"

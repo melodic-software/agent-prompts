@@ -13,20 +13,7 @@
     "ping servers, remove dead ones",
     "nurse walks past each bed and asks if you are all right, but for computers"
   ],
-  "examples": [
-    {
-      "work": "Docker",
-      "kind": "software",
-      "year": null,
-      "how": "An image can define a command that tests its container."
-    },
-    {
-      "work": "Kubernetes",
-      "kind": "software",
-      "year": null,
-      "how": "Probes containers and restarts those that stop responding."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Health checks for Application Load Balancer target groups (AWS)",

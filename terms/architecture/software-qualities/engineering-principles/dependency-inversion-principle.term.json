@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Clean Architecture",
-      "kind": "book",
-      "year": 2017,
-      "how": "Robert C. Martin makes it central to the structure of systems"
-    },
-    {
       "work": "Agile Software Development, Principles, Patterns, and Practices",
       "kind": "book",
       "year": 2002,
@@ -29,7 +23,7 @@
   ],
   "sources": [
     {
-      "title": "Dependency inversion principle (Wikipedia)",
+      "title": "Dependency inversion principle",
       "url": "https://en.wikipedia.org/wiki/Dependency_inversion_principle",
       "kind": "reference",
       "checked": "2027-01-01"

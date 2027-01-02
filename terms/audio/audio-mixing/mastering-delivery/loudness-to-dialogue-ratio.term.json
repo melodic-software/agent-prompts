@@ -1,0 +1,31 @@
+{
+  "term": "Loudness-to-dialogue ratio",
+  "aka": ["loudness-to-dialog ratio", "LDR"],
+  "meaning": "A number that tells how much louder a whole film is than its talking; if it is high, you turn up the whispers and then the explosions blast you.",
+  "definition": "Difference between a program's integrated loudness and its dialogue loudness, in loudness units.",
+  "phrases": [
+    "measure how much louder the whole movie is than the talking",
+    "turn up for the talking, then the action scenes blast me",
+    "is my film's speech too quiet compared with everything together",
+    "viewers complain about quiet voices, i want proof in one figure for the full film",
+    "netflix action films that bury the actors, is there a value that predicts it",
+    "i measure the film once complete and once only while they talk, then subtract",
+    "whole film versus voices gap",
+    "hearing aid fitter wants a score for movies where speech sinks below everything else"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "EBU R 128 s4: Loudness in cinematic content",
+      "url": "https://tech.ebu.ch/docs/r/r128s4.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "dpamicrophones.com",
+      "url": "https://www.dpamicrophones.com/dictionary/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

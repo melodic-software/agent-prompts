@@ -13,20 +13,7 @@
     "let app act for me, limited",
     "gave the neighbour a note so she can fetch my parcel, same with apps"
   ],
-  "examples": [
-    {
-      "work": "OAuth 2.0 (RFC 6749)",
-      "kind": "standard",
-      "year": 2012,
-      "how": "Lets an application obtain limited access on a user's behalf."
-    },
-    {
-      "work": "Google Account",
-      "kind": "website",
-      "year": null,
-      "how": "Shows which outside apps have access to the user's data."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Understanding delegated access",

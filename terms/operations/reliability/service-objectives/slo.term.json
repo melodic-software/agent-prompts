@@ -13,26 +13,7 @@
     "internal reliability goal, percent per month",
     "bus company aims for 95 of 100 buses on time, what is that for a website"
   ],
-  "examples": [
-    {
-      "work": "Implementing Service Level Objectives",
-      "kind": "book",
-      "year": 2020,
-      "how": "A whole book by Alex Hidalgo about setting and using them."
-    },
-    {
-      "work": "The Site Reliability Workbook",
-      "kind": "book",
-      "year": 2018,
-      "how": "Explains how to set them and act on them."
-    },
-    {
-      "work": "Site Reliability Engineering",
-      "kind": "book",
-      "year": 2016,
-      "how": "Devotes a chapter to choosing targets for a service."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Observability primer | OpenTelemetry",

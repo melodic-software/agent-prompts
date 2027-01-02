@@ -13,31 +13,12 @@
     "open work, speed and output numbers",
     "i count cars on the road, travel time and exits, can an office do that with tasks"
   ],
-  "examples": [
-    {
-      "work": "Actionable Agile Metrics for Predictability",
-      "kind": "book",
-      "year": 2015,
-      "how": "Explains how to measure and forecast work from start and finish dates."
-    },
-    {
-      "work": "Jira",
-      "kind": "software",
-      "year": null,
-      "how": "Its reports chart how long items take and how many are open."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "The Kanban Guide",
       "url": "https://kanbanguides.org/english/",
       "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "The Official Guide to the Kanban Method",
-      "url": "https://kanban.university/kanban-guide/",
-      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

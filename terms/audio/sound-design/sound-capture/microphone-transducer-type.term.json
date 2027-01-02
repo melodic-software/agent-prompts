@@ -1,0 +1,50 @@
+{
+  "term": "Microphone transducer type",
+  "aka": ["microphone type"],
+  "meaning": "The physical way a recording device turns vibrations into electricity, such as a moving coil, a charged plate or a metal strip, which shapes sound, toughness and sensitivity.",
+  "definition": "Microphone classification by how the transducer converts sound into an electrical signal.",
+  "phrases": [
+    "why do studio and stage singers use such different recording devices",
+    "which kind suits loud drums and which suits soft whispers",
+    "difference between moving coil and charged plate for recording voices",
+    "the shop offers so many mics and i don't get what differs on the inside",
+    "why did elvis's stage mic and his studio mic work differently inside",
+    "one needs power, one doesn't, one tears when i blow into it, why",
+    "coil, plate or ribbon inside mic",
+    "petrol, diesel or electric i know, but what engines do mics have"
+  ],
+  "examples": [
+    {
+      "work": "Neumann U 87",
+      "kind": "device",
+      "year": null,
+      "how": "A condenser microphone, common in studios."
+    },
+    {
+      "work": "Shure SM58",
+      "kind": "device",
+      "year": null,
+      "how": "A dynamic vocal microphone, common on stages."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Microphone",
+      "url": "https://en.wikipedia.org/wiki/Microphone",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "masteringbox.com",
+      "url": "https://www.masteringbox.com/learn/microphone-polar-patterns",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "theproaudiofiles.com",
+      "url": "https://theproaudiofiles.com/mic-specs/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

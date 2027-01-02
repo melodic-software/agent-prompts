@@ -13,20 +13,7 @@
     "fewest changes between two strings",
     "biologist here, how many letters differ between two pieces of dna, with gaps"
   ],
-  "examples": [
-    {
-      "work": "Introduction to Information Retrieval",
-      "kind": "book",
-      "year": 2008,
-      "how": "Uses it to correct misspelled search words."
-    },
-    {
-      "work": "Elasticsearch",
-      "kind": "software",
-      "year": null,
-      "how": "Lets a search allow a small number of letter changes."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Search Engines: Information Retrieval in Practice",
@@ -35,13 +22,13 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Edit distance, Wikipedia",
+      "title": "Edit distance",
       "url": "https://en.wikipedia.org/wiki/Edit_distance",
       "kind": "reference",
       "checked": "2027-01-01"
     },
     {
-      "title": "gamedeveloper.com",
+      "title": "Sponsored By",
       "url": "https://gamedeveloper.com/design/word-game-mechanics",
       "kind": "trade",
       "checked": "2027-01-01"

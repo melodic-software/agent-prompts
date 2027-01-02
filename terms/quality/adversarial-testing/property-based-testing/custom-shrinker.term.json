@@ -13,20 +13,7 @@
     "own trimming function for failing input",
     "like pruning a bonsai, i want to decide where the failing example gets cut"
   ],
-  "examples": [
-    {
-      "work": "Kotest",
-      "kind": "software",
-      "year": null,
-      "how": "Users can supply their own simplification for a type."
-    },
-    {
-      "work": "QuickCheck",
-      "kind": "software",
-      "year": null,
-      "how": "Users can define how values of their own types get simpler."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Property Test Shrinking | Kotest",

@@ -13,14 +13,7 @@
     "other tenant slows our server",
     "when the upstairs flat showers my water goes cold, only with computers"
   ],
-  "examples": [
-    {
-      "work": "Building Multi-Tenant SaaS Architectures",
-      "kind": "book",
-      "year": 2024,
-      "how": "Discusses how one tenant's load can harm others that share the same resources."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Azure Architecture Center: Noisy Neighbor antipattern",
@@ -35,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: Multitenancy",
+      "title": "Multitenancy",
       "url": "https://en.wikipedia.org/wiki/Multitenancy",
       "kind": "reference",
       "checked": "2027-01-01"

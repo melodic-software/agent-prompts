@@ -13,14 +13,7 @@
     "outage review, no culprit, learn together",
     "when a window breaks i ask my pupils what happened, not who was naughty"
   ],
-  "examples": [
-    {
-      "work": "Site Reliability Engineering",
-      "kind": "book",
-      "year": 2016,
-      "how": "Devotes a chapter to this way of learning from failure."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "PagerDuty Postmortem Guide: The Blameless Postmortem",

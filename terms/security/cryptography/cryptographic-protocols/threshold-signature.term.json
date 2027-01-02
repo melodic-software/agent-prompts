@@ -13,14 +13,7 @@
     "several approvers combined into single signature",
     "three people hold the pen together and one name comes out on the paper"
   ],
-  "examples": [
-    {
-      "work": "FROST (RFC 9591)",
-      "kind": "standard",
-      "year": 2024,
-      "how": "Describes how a group jointly creates one Schnorr signature."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 9591: The Flexible Round-Optimized Schnorr Threshold (FROST) Protocol for Two-Round Schnorr Signatures",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Threshold cryptosystem, Wikipedia",
+      "title": "Threshold cryptosystem",
       "url": "https://en.wikipedia.org/wiki/Threshold_cryptosystem",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,26 +13,7 @@
     "sound samples in bundles",
     "baking one cookie at a time is silly, do a whole tray of sound"
   ],
-  "examples": [
-    {
-      "work": "Web Audio API",
-      "kind": "standard",
-      "year": 2021,
-      "how": "Renders sound in fixed groups of samples."
-    },
-    {
-      "work": "JUCE",
-      "kind": "software",
-      "year": null,
-      "how": "Plugins built with it receive their audio as blocks."
-    },
-    {
-      "work": "Pure Data",
-      "kind": "software",
-      "year": null,
-      "how": "Visual audio language that computes its signals in blocks."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Web Audio API (W3C)",

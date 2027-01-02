@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "SoundField microphone",
-      "kind": "device",
-      "year": null,
-      "how": "Microphone with four capsules that records the full sphere."
-    },
-    {
       "work": "YouTube",
       "kind": "website",
       "year": null,
@@ -41,7 +35,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Ambisonics (Wikipedia)",
+      "title": "Ambisonics",
       "url": "https://en.wikipedia.org/wiki/Ambisonics",
       "kind": "reference",
       "checked": "2027-01-01"

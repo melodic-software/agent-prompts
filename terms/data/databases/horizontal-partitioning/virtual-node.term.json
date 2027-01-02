@@ -13,26 +13,7 @@
     "many small hash ranges per server",
     "instead of one big slice, each child gets many crumbs from all over the cake"
   ],
-  "examples": [
-    {
-      "work": "Dynamo: Amazon's Highly Available Key-value Store",
-      "kind": "paper",
-      "year": 2007,
-      "how": "Gives each machine several positions on the ring."
-    },
-    {
-      "work": "Apache Cassandra",
-      "kind": "software",
-      "year": null,
-      "how": "Each server can own many small ranges of the ring."
-    },
-    {
-      "work": "Riak KV",
-      "kind": "software",
-      "year": null,
-      "how": "Divides its ring into equal parts that the servers share."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Apache Cassandra documentation: Dynamo",

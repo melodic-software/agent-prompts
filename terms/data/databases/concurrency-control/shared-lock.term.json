@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "The Notions of Consistency and Predicate Locks in a Database System",
-      "kind": "paper",
-      "year": 1976,
-      "how": "Distinguishes shared from exclusive access in its locking rules."
-    },
-    {
       "work": "Microsoft SQL Server",
       "kind": "software",
       "year": null,
       "how": "Lists it as mode S among its lock modes."
-    },
-    {
-      "work": "MySQL",
-      "kind": "software",
-      "year": null,
-      "how": "InnoDB takes one on rows read with SELECT ... FOR SHARE."
     }
   ],
   "sources": [

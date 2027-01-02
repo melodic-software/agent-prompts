@@ -1,0 +1,31 @@
+{
+  "term": "PriorityClass",
+  "aka": ["pod priority class", "priority class"],
+  "meaning": "A named importance level with a number that you define once and attach to programs, so the system knows which should get a place first.",
+  "definition": "Cluster object mapping a name to a priority value that pods reference.",
+  "phrases": [
+    "How do I mark the payment service as more important than reports?",
+    "Define levels like critical and low for everything we run",
+    "Urgent programs wait in line behind unimportant batch jobs",
+    "how do i tell the cluster that login matters more than the nightly report",
+    "kubernetes has system-node-critical built in, can i make my own",
+    "i write a yaml with value: 1000000 and then use its name in my pods",
+    "pod importance number, named object",
+    "wristbands at the hospital, red goes before yellow, yellow before green"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Pod Priority and Preemption",
+      "url": "https://kubernetes.io/docs/concepts/scheduling-eviction/pod-priority-preemption/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "docs.cloud.google.com",
+      "url": "https://docs.cloud.google.com/kubernetes-engine/docs/concepts/about-dynamic-resource-allocation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

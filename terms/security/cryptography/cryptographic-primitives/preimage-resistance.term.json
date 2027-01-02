@@ -13,14 +13,7 @@
     "hash cannot be reversed to input",
     "here is a footprint, now build me a foot that fits it exactly"
   ],
-  "examples": [
-    {
-      "work": "SHA-3 Standard (FIPS 202)",
-      "kind": "standard",
-      "year": 2015,
-      "how": "Lists the expected strength of each function against this attack."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Preimage resistance, NIST CSRC Glossary",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Preimage attack, Wikipedia",
+      "title": "Preimage attack",
       "url": "https://en.wikipedia.org/wiki/Preimage_attack",
       "kind": "reference",
       "checked": "2027-01-01"

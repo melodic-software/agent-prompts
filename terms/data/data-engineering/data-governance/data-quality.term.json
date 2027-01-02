@@ -13,20 +13,7 @@
     "are our records any good overall",
     "is this address book in good enough shape to send invoices from"
   ],
-  "examples": [
-    {
-      "work": "ISO/IEC 25012",
-      "kind": "standard",
-      "year": 2008,
-      "how": "Defines a general model of characteristics for judging data."
-    },
-    {
-      "work": "Great Expectations",
-      "kind": "software",
-      "year": null,
-      "how": "Runs automatic checks on tables and reports which ones fail."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Validate form input (Angular)",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Data quality - Wikipedia",
+      "title": "Data quality",
       "url": "https://en.wikipedia.org/wiki/Data_quality",
       "kind": "reference",
       "checked": "2027-01-01"

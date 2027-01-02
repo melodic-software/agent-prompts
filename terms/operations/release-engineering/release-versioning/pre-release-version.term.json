@@ -13,14 +13,7 @@
     "unfinished early edition for testers",
     "advance copy of a book that still has typos, how do program makers mark that"
   ],
-  "examples": [
-    {
-      "work": "Minecraft",
-      "kind": "game",
-      "year": 2009,
-      "how": "Java Edition players can try pre-releases before many updates."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Semantic Versioning 2.0.0",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "en.wikipedia.org",
+      "title": "Software versioning",
       "url": "https://en.wikipedia.org/wiki/Software_versioning",
       "kind": "reference",
       "checked": "2027-01-01"

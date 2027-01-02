@@ -13,32 +13,7 @@
     "is data up to noon complete",
     "teacher decides that all homework up to friday has surely been handed in by now"
   ],
-  "examples": [
-    {
-      "work": "Streaming Systems",
-      "kind": "book",
-      "year": 2018,
-      "how": "Devotes a chapter to how these markers are made and passed on."
-    },
-    {
-      "work": "MillWheel",
-      "kind": "paper",
-      "year": 2013,
-      "how": "Uses a low watermark to track how complete the incoming data is."
-    },
-    {
-      "work": "Apache Beam",
-      "kind": "software",
-      "year": null,
-      "how": "Tracks with them when a window's data should have arrived."
-    },
-    {
-      "work": "Apache Flink",
-      "kind": "software",
-      "year": null,
-      "how": "Uses these markers to decide when windows are complete."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Apache Beam Programming Guide",

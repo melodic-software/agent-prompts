@@ -13,17 +13,10 @@
     "one failure triggers the next",
     "one cook goes home sick, the others get too much work and faint too"
   ],
-  "examples": [
-    {
-      "work": "Northeast blackout",
-      "kind": "event",
-      "year": 2003,
-      "how": "Power line failures spread across the northeastern United States and Ontario."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Cascading failure (Wikipedia)",
+      "title": "Cascading failure",
       "url": "https://en.wikipedia.org/wiki/Cascading_failure",
       "kind": "reference",
       "checked": "2027-01-01"

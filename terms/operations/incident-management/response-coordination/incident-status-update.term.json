@@ -13,14 +13,7 @@
     "short outage message, known so far",
     "pilot tells us why we're circling and when he'll speak again, but for websites"
   ],
-  "examples": [
-    {
-      "work": "Atlassian Statuspage",
-      "kind": "software",
-      "year": null,
-      "how": "Companies publish short notices here while an outage runs."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Computer Security Incident Handling Guide (NIST SP 800-61 Rev. 2)",

@@ -13,20 +13,7 @@
     "toughest compiler setting for types",
     "teacher who no longer accepts 'thing' as an answer, but for my typescript"
   ],
-  "examples": [
-    {
-      "work": "mypy",
-      "kind": "software",
-      "year": null,
-      "how": "Offers a strict option for checking Python type hints."
-    },
-    {
-      "work": "TypeScript",
-      "kind": "software",
-      "year": null,
-      "how": "One compiler option turns on a family of stricter checks."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Getting started, mypy documentation",

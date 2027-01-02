@@ -13,14 +13,7 @@
     "hash random string before login redirect",
     "pixie something, the extra step for logins in phone apps"
   ],
-  "examples": [
-    {
-      "work": "RFC 7636: Proof Key for Code Exchange",
-      "kind": "standard",
-      "year": 2015,
-      "how": "Defines the method for apps on users' devices."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 7636: Proof Key for Code Exchange by OAuth Public Clients",

@@ -13,20 +13,7 @@
     "leaf, intermediate, root",
     "mayor vouches for the clerk, king vouches for the mayor, but for websites"
   ],
-  "examples": [
-    {
-      "work": "RFC 5280",
-      "kind": "standard",
-      "year": 2008,
-      "how": "Defines how such certificate paths are built up and validated."
-    },
-    {
-      "work": "Firefox",
-      "kind": "software",
-      "year": null,
-      "how": "Its certificate viewer shows the site, intermediate and root certificates in tabs."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 5280: Internet X.509 Public Key Infrastructure Certificate and CRL Profile",

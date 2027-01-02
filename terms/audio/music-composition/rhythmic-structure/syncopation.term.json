@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "The Sting",
-      "kind": "film",
-      "year": 1973,
-      "how": "Its ragtime piano score puts melody accents between the steady bass notes."
-    },
-    {
-      "work": "Superstition",
-      "kind": "music",
-      "year": 1972,
-      "how": "Stevie Wonder's keyboard riff keeps landing between the drum beats."
-    },
-    {
       "work": "Maple Leaf Rag",
       "kind": "music",
       "year": 1899,
@@ -44,12 +32,6 @@
       "title": "Pacing, The Level Design Book",
       "url": "https://book.leveldesignbook.com/process/preproduction/pacing",
       "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "dev.to",
-      "url": "https://dev.to/hermeshorizon/designing-rhythm-game-difficulty-how-we-scaled-from-80-to-140-bpm-across-5-elemental-realms-2bi7",
-      "kind": "community",
       "checked": "2027-01-01"
     }
   ]

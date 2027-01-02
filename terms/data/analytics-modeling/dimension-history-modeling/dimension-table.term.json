@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "The Data Warehouse Toolkit",
-      "kind": "book",
-      "year": 1996,
-      "how": "Builds every example from fact and dimension tables."
-    },
-    {
       "work": "Power BI",
       "kind": "software",
       "year": null,
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Dimension (data warehouse) - Wikipedia",
+      "title": "Dimension (data warehouse)",
       "url": "https://en.wikipedia.org/wiki/Dimension_(data_warehouse)",
       "kind": "reference",
       "checked": "2027-01-01"

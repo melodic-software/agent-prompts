@@ -1,0 +1,31 @@
+{
+  "term": "OAuth scope",
+  "aka": ["Token scope"],
+  "meaning": "The list on an approval page that says what a connected app may do with your account, such as read your calendar but not delete anything.",
+  "definition": "Named permission requested by a client and attached to an access token, limiting its access.",
+  "phrases": [
+    "App asks to read my email when it only needs my name",
+    "Limit a connected app to reading, so that it cannot change anything",
+    "Approval page listed 'view your files' and 'edit your files' separately",
+    "users get scared off because our connect screen asks for way too many rights",
+    "github token page with checkboxes like repo, gist and read:user",
+    "there's a space separated list like email profile calendar.readonly in the login link",
+    "permissions list for connected app",
+    "babysitter may use the kitchen but not my bedroom, same for linked apps"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "OAuth Scopes",
+      "url": "https://oauth.net/2/scope/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "docs.pagerduty.com",
+      "url": "https://docs.pagerduty.com/llms.txt",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

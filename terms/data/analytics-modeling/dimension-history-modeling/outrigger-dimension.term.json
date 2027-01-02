@@ -13,25 +13,18 @@
     "customer list pointing to date list",
     "each house file refers to a neighborhood file, so not every house describes the neighborhood again"
   ],
-  "examples": [
-    {
-      "work": "The Data Warehouse Toolkit",
-      "kind": "book",
-      "year": 1996,
-      "how": "Permits them in moderation, for example for dates."
-    }
-  ],
+  "examples": [],
   "sources": [
-    {
-      "title": "Dimension (data warehouse) - Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Dimension_(data_warehouse)",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
     {
       "title": "Outrigger Dimensions - Kimball Group",
       "url": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/outrigger-dimension/",
-      "kind": "trade",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dimension (data warehouse)",
+      "url": "https://en.wikipedia.org/wiki/Dimension_(data_warehouse)",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

@@ -1,0 +1,37 @@
+{
+  "term": "Trade study",
+  "aka": ["trade-off study", "trade-off analysis"],
+  "meaning": "Engineers compare several workable designs against criteria agreed beforehand, such as weight, cost and risk, and document why one was chosen and the others dropped.",
+  "definition": "Structured engineering comparison of feasible alternatives against agreed criteria, ending in a documented recommendation.",
+  "phrases": [
+    "compare three engine designs fairly before we commit to one",
+    "document why we rejected the other technical options",
+    "how do space engineers choose between competing designs",
+    "two teams fight over battery or fuel cell and we need a fair written comparison",
+    "how nasa weighed several ways of landing on the moon before picking one",
+    "table with our possible builds on top and points for weight, cost and danger",
+    "scored comparison of engineering options",
+    "like a consumer magazine testing washing machines, but for parts of a satellite"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "microsoft.github.io",
+      "url": "https://microsoft.github.io/code-with-engineering-playbook/design/design-reviews/trade-studies/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "nasa.gov",
+      "url": "https://www.nasa.gov/reference/system-engineering-handbook-appendix/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Trade study",
+      "url": "https://en.wikipedia.org/wiki/Trade_study",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

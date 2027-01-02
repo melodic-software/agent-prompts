@@ -13,20 +13,7 @@
     "drop repeated messages by id",
     "grandma gets the same postcard twice and throws the second one away unread"
   ],
-  "examples": [
-    {
-      "work": "Amazon SQS",
-      "kind": "software",
-      "year": null,
-      "how": "Ordered queues drop repeats with the same identifier for a while."
-    },
-    {
-      "work": "Azure Service Bus",
-      "kind": "software",
-      "year": null,
-      "how": "Can discard messages whose identifier it has already seen."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Duplicate detection (Azure Service Bus)",

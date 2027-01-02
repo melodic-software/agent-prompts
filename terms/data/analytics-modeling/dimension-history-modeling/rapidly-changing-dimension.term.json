@@ -13,25 +13,18 @@
     "customer details changing too often history",
     "my lambs weigh something else every day, must i write a new animal card each time"
   ],
-  "examples": [
-    {
-      "work": "The Data Warehouse Toolkit",
-      "kind": "book",
-      "year": 1996,
-      "how": "Discusses very large customer tables with frequent changes."
-    }
-  ],
+  "examples": [],
   "sources": [
-    {
-      "title": "Slowly changing dimension - Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Slowly_changing_dimension",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
     {
       "title": "Kimball Dimensional Modeling Techniques - Kimball Group",
       "url": "https://www.kimballgroup.com/wp-content/uploads/2013/08/2013.09-Kimball-Dimensional-Modeling-Techniques11.pdf",
-      "kind": "trade",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Slowly changing dimension",
+      "url": "https://en.wikipedia.org/wiki/Slowly_changing_dimension",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

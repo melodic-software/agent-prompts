@@ -15,27 +15,15 @@
   ],
   "examples": [
     {
-      "work": "Effective Java",
-      "kind": "book",
-      "year": 2001,
-      "how": "Advises programmers to favor it, with worked examples"
-    },
-    {
       "work": "Design Patterns",
       "kind": "book",
       "year": 1994,
       "how": "States it as a principle of object-oriented design"
-    },
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Game objects gain their behavior from attached components"
     }
   ],
   "sources": [
     {
-      "title": "Composition over inheritance (Wikipedia)",
+      "title": "Composition over inheritance",
       "url": "https://en.wikipedia.org/wiki/Composition_over_inheritance",
       "kind": "reference",
       "checked": "2027-01-01"

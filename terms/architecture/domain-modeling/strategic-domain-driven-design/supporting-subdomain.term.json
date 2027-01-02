@@ -13,20 +13,7 @@
     "necessary, custom-made, not our strength",
     "my bakery's flour order sheet is homemade and simple, the bread is what counts"
   ],
-  "examples": [
-    {
-      "work": "Learning Domain-Driven Design",
-      "kind": "book",
-      "year": 2021,
-      "how": "Compares it with the two other types and recommends simple solutions."
-    },
-    {
-      "work": "Implementing Domain-Driven Design",
-      "kind": "book",
-      "year": 2013,
-      "how": "Places it beside the core when dividing a business."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Use domain analysis to model microservices",

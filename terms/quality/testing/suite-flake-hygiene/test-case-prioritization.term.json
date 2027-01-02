@@ -13,14 +13,7 @@
     "order tests likely failures first",
     "put the urgent letters on top, but deliver all my tests anyway"
   ],
-  "examples": [
-    {
-      "work": "Jest",
-      "kind": "software",
-      "year": null,
-      "how": "Tends to start with tests that failed before or take long."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Regression testing",

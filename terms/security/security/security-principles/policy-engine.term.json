@@ -13,20 +13,7 @@
     "central yes or no access judge",
     "the referee who knows the whole rule book and only says yes or no"
   ],
-  "examples": [
-    {
-      "work": "NIST SP 800-207",
-      "kind": "standard",
-      "year": 2020,
-      "how": "Makes it responsible for the final decision to grant access."
-    },
-    {
-      "work": "Open Policy Agent",
-      "kind": "software",
-      "year": null,
-      "how": "Programs ask it whether an action is allowed by written rules."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "NIST SP 800-207: Zero Trust Architecture",

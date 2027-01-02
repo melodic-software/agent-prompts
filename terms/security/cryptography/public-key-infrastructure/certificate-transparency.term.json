@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Certificate Transparency (RFC 6962)",
-      "kind": "standard",
-      "year": 2013,
-      "how": "Describes the logs, their proofs and the signed timestamps."
-    },
-    {
       "work": "crt.sh",
       "kind": "website",
       "year": null,

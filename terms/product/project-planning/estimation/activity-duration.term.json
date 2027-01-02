@@ -1,0 +1,31 @@
+{
+  "term": "Activity duration",
+  "aka": ["duration", "task duration"],
+  "meaning": "How many working days pass between starting one job in a plan and finishing it, waiting included, no matter how few hours anyone actually spends on it.",
+  "definition": "Working time from a task's start to its finish, whether or not anyone is busy throughout.",
+  "phrases": [
+    "two hours of work but it takes four days to finish",
+    "how long a job occupies the calendar, not the hours worked",
+    "painting a room takes three days because the coats must dry",
+    "my boss asks why a three hour task fills a whole week in the calendar",
+    "the length of a bar in microsoft project, as opposed to its work column",
+    "i drew a bar from monday to thursday because the glue has to set",
+    "elapsed time per task, not effort",
+    "bread takes me all day although my hands are busy for twenty minutes"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "apm.org.uk",
+      "url": "https://www.apm.org.uk/resources/glossary/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Critical path method",
+      "url": "https://en.wikipedia.org/wiki/Critical_path_method",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

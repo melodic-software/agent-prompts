@@ -13,14 +13,7 @@
     "map edited code to affected tests",
     "if this street closes, which bus lines care, same question for my tests"
   ],
-  "examples": [
-    {
-      "work": "Azure Pipelines",
-      "kind": "software",
-      "year": null,
-      "how": "Can run only the tests that a code change affects"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Use Test Impact Analysis - Microsoft Learn",

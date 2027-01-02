@@ -13,14 +13,7 @@
     "git take single commit from elsewhere",
     "can i fish out only the good bit from his work and leave the rest"
   ],
-  "examples": [
-    {
-      "work": "Git",
-      "kind": "software",
-      "year": null,
-      "how": "Has a command of this name that applies existing commits elsewhere."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Git documentation: git-cherry-pick",

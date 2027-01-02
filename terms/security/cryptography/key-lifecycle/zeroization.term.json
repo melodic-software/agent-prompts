@@ -13,20 +13,7 @@
     "overwrite keys in memory after use",
     "wipe the blackboard right after the secret, don't just leave the classroom"
   ],
-  "examples": [
-    {
-      "work": "FIPS 140-3",
-      "kind": "standard",
-      "year": 2019,
-      "how": "Requires cryptographic modules to be able to erase their unprotected keys."
-    },
-    {
-      "work": "libsodium",
-      "kind": "software",
-      "year": null,
-      "how": "Offers a function that clears memory and is not optimized away."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Zeroization, NIST CSRC Glossary",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Zeroisation, Wikipedia",
+      "title": "Zeroisation",
       "url": "https://en.wikipedia.org/wiki/Zeroisation",
       "kind": "reference",
       "checked": "2027-01-01"

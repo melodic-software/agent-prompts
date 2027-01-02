@@ -19,12 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Learns a noise sample and then lowers it throughout."
-    },
-    {
-      "work": "iZotope RX",
-      "kind": "software",
-      "year": null,
-      "how": "Offers several modules against background noise."
     }
   ],
   "sources": [
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Noise gate (Wikipedia)",
+      "title": "Noise gate",
       "url": "https://en.wikipedia.org/wiki/Noise_gate",
       "kind": "reference",
       "checked": "2027-01-01"

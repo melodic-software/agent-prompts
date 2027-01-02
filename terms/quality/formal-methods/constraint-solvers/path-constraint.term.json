@@ -13,20 +13,7 @@
     "conditions collected along one execution route",
     "choose your own adventure book, you need the sword and no horse to land on page 90"
   ],
-  "examples": [
-    {
-      "work": "Symbolic Execution and Program Testing",
-      "kind": "paper",
-      "year": 1976,
-      "how": "James King's paper builds up a path condition during execution."
-    },
-    {
-      "work": "KLEE",
-      "kind": "software",
-      "year": null,
-      "how": "Collects constraints along paths and solves them to generate test cases."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "arxiv.org",

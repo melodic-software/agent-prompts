@@ -1,0 +1,37 @@
+{
+  "term": "Multiband dynamics",
+  "aka": ["multiband dynamics processing"],
+  "meaning": "Bass, middle and treble each get their own automatic volume control, which can either shrink or widen the gap between loud and quiet in that range alone.",
+  "definition": "Dynamics processing that compresses or expands separate frequency bands independently.",
+  "phrases": [
+    "whole song gets quieter every time the bass hits",
+    "control the loudness of bass and treble separately and automatically",
+    "electronic music with an extremely dense, bright, in-your-face sound",
+    "only the bass jumps around in my mix, calm it automatically and leave the rest alone",
+    "that ott plugin every dubstep producer puts on everything, what kind of effect is it",
+    "the plugin shows three columns and each one pumps on its own",
+    "separate squashing for bass, mid, treble",
+    "three helpers, one each for deep, middle and high, all turning down whenever their part shouts"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Live Audio Effect Reference - Ableton Reference Manual",
+      "url": "https://www.ableton.com/en/live-manual/12/live-audio-effect-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "borisfx.com",
+      "url": "https://borisfx.com/blog/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "edmprod.com",
+      "url": "https://www.edmprod.com/electronic-music-production-glossary/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,20 +13,7 @@
     "callback destination inside request message",
     "stamped envelope with my own name tucked into the letter so they can write back"
   ],
-  "examples": [
-    {
-      "work": "Enterprise Integration Patterns",
-      "kind": "book",
-      "year": 2003,
-      "how": "Describes the idea as the Return Address pattern."
-    },
-    {
-      "work": "RabbitMQ",
-      "kind": "software",
-      "year": null,
-      "how": "Messages have a reply-to property, used in its remote procedure call tutorial."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Event-driven architecture style - Microsoft Learn",

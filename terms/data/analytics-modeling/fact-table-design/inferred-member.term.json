@@ -13,14 +13,7 @@
     "dummy customer row, completed later",
     "put a tag saying guest on the chair until we know who is coming"
   ],
-  "examples": [
-    {
-      "work": "SQL Server Integration Services",
-      "kind": "software",
-      "year": null,
-      "how": "Its wizard for changing dimensions supports such placeholder rows."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Slowly Changing Dimension Transformation – Microsoft Learn",
@@ -31,7 +24,7 @@
     {
       "title": "Late Arriving Dimensions - Kimball Group",
       "url": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/late-arriving-dimension/",
-      "kind": "trade",
+      "kind": "official",
       "checked": "2027-01-01"
     }
   ]

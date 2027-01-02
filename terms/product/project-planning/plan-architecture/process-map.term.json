@@ -1,0 +1,62 @@
+{
+  "term": "Process map",
+  "aka": ["process flowchart"],
+  "meaning": "A drawing with boxes and arrows that shows every step of how work really gets done, in order, so that you can see where it waits, repeats or goes wrong.",
+  "definition": "Flowchart of the steps, decisions and handoffs that turn a request into a result.",
+  "phrases": [
+    "draw how an order moves through our office step by step",
+    "find out where our paperwork gets stuck or done twice",
+    "diagram of boxes and arrows on the wall at a hospital",
+    "new colleague asks how a complaint gets handled and nobody can explain it all",
+    "visio drawing with a lane for each department and diamonds for yes or no",
+    "we stuck yellow notes in a row on the wall, from request to invoice",
+    "office workflow drawing with bottlenecks",
+    "something like a metro plan for how a parcel travels through our warehouse"
+  ],
+  "examples": [
+    {
+      "work": "Business Process Model and Notation",
+      "kind": "standard",
+      "year": 2004,
+      "how": "Defines shared symbols for drawing the steps of business work."
+    },
+    {
+      "work": "Microsoft Visio",
+      "kind": "software",
+      "year": null,
+      "how": "Offers templates and shapes for drawing how work flows."
+    }
+  ],
+  "sources": [
+    {
+      "title": "An introduction to process mapping",
+      "url": "https://www.oracle.com/customer-hub/construction-engineering/playbook/ar03-an-introduction-to-process-mapping/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Published in For Teams",
+      "url": "https://www.notion.com/blog/process-mapping",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "- Resource library",
+      "url": "https://figma.com/resource-library/what-is-process-mapping/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Business process mapping",
+      "url": "https://en.wikipedia.org/wiki/Business_process_mapping",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Transform teamwork with Confluence. See why Confluence is the content collaboration hub for all teams.Get it free",
+      "url": "https://www.atlassian.com/work-management/project-management/process-mapping",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

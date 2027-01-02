@@ -13,26 +13,7 @@
     "warn about forgotten enum cases",
     "the bus must not leave before every child has a seat, but for code branches"
   ],
-  "examples": [
-    {
-      "work": "Rust",
-      "kind": "software",
-      "year": null,
-      "how": "A match expression that misses a case does not compile."
-    },
-    {
-      "work": "Swift",
-      "kind": "software",
-      "year": null,
-      "how": "A switch must cover every possible value."
-    },
-    {
-      "work": "TypeScript",
-      "kind": "software",
-      "year": null,
-      "how": "Assigning the remaining case to \"never\" reveals unhandled union members."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Narrowing - TypeScript documentation",

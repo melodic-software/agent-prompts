@@ -13,14 +13,7 @@
     "seconds browser may reuse file",
     "parking ticket for a picture, good for so many seconds from the moment you got it"
   ],
-  "examples": [
-    {
-      "work": "RFC 9111: HTTP Caching",
-      "kind": "standard",
-      "year": 2022,
-      "how": "Defines the directive for both requests and responses."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 9111: HTTP Caching",

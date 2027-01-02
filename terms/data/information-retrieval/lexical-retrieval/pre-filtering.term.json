@@ -13,20 +13,7 @@
     "restrict candidates first, rank afterwards",
     "like a bouncer checking ids at the door, and the talent show happens inside"
   ],
-  "examples": [
-    {
-      "work": "Azure AI Search",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as one mode for filters in vector queries."
-    },
-    {
-      "work": "Weaviate",
-      "kind": "software",
-      "year": null,
-      "how": "Builds a list of allowed objects before the vector search."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Filtering",

@@ -13,26 +13,7 @@
     "staff directory pushes users to apps",
     "skim? skimming? the thing that copies our staff list into all the apps"
   ],
-  "examples": [
-    {
-      "work": "SCIM Protocol (RFC 7644)",
-      "kind": "standard",
-      "year": 2015,
-      "how": "Defines the web requests for managing users and groups"
-    },
-    {
-      "work": "Microsoft Entra ID",
-      "kind": "software",
-      "year": null,
-      "how": "Uses it to manage accounts in connected applications"
-    },
-    {
-      "work": "Slack",
-      "kind": "software",
-      "year": null,
-      "how": "Lets companies manage members from their directory"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 7644: System for Cross-domain Identity Management: Protocol",

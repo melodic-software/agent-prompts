@@ -13,26 +13,7 @@
     "boosted trees for ordering search results",
     "sounds like a greek letter and a supermarket, it sorts search hits"
   ],
-  "examples": [
-    {
-      "work": "From RankNet to LambdaRank to LambdaMART: An Overview",
-      "kind": "paper",
-      "year": 2010,
-      "how": "Explains how the algorithm grew out of two earlier ones."
-    },
-    {
-      "work": "LightGBM",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as an objective for ranking tasks."
-    },
-    {
-      "work": "XGBoost",
-      "kind": "software",
-      "year": null,
-      "how": "Its ranking objectives use this algorithm."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Learning to Rank",

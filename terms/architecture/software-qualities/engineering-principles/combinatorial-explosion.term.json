@@ -1,0 +1,31 @@
+{
+  "term": "Combinatorial explosion",
+  "aka": [],
+  "meaning": "Each new choice multiplies the number of possible mixes, so a handful of options soon gives more cases than anyone could ever check.",
+  "definition": "Rapid, typically exponential or factorial, growth in possible cases as elements or options are combined.",
+  "phrases": [
+    "ten on-off settings already give over a thousand versions to test",
+    "why can't a computer just try every possible chess game",
+    "each added option doubles our test cases and we cannot keep up",
+    "our sofa comes in 12 fabrics, 8 legs and 30 sizes, we can't photograph every version",
+    "rubik's cube has 43 quintillion positions from so few pieces, what is that effect called",
+    "i wrote a program that tries all orders of 20 cities and it never finishes",
+    "too many possible combinations to test",
+    "ten shirts, ten trousers, ten hats, and suddenly my doll has a thousand outfits"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Combinatorial explosion",
+      "url": "https://en.wikipedia.org/wiki/Combinatorial_explosion",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "docs.semgrep.dev",
+      "url": "https://docs.semgrep.dev/writing-rules/pattern-syntax",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

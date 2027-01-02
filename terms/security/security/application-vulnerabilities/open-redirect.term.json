@@ -13,14 +13,7 @@
     "trusted link forwards to any site",
     "the taxi has the bank's logo but drives wherever the note says"
   ],
-  "examples": [
-    {
-      "work": "OWASP Top 10 2013",
-      "kind": "standard",
-      "year": 2013,
-      "how": "Lists unvalidated redirects and forwards as its tenth risk."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CWE-601: Open Redirect",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Open redirect (Wikipedia)",
+      "title": "Open redirect",
       "url": "https://en.wikipedia.org/wiki/Open_redirect",
       "kind": "reference",
       "checked": "2027-01-01"

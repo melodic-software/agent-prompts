@@ -1,0 +1,31 @@
+{
+  "term": "Test scope",
+  "aka": [],
+  "meaning": "How much of the program one check is meant to cover: a single function, a few parts working together, or the whole app from end to end.",
+  "definition": "Amount of code a test is meant to validate, from one unit to the whole system.",
+  "phrases": [
+    "does this check cover one function or the whole app",
+    "decide how much of the program a single check should exercise",
+    "Google's book separates how much code a check covers from its resources",
+    "team argues whether a test should go through one class or half the program",
+    "like zooming in google maps, one house, the street or the whole town",
+    "this one only touches a single function, that one runs through all layers",
+    "amount of code exercised per test",
+    "is this test looking at one finger or the whole body"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Testing Overview - Software Engineering at Google",
+      "url": "https://abseil.io/resources/swe-book/html/ch11.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "jamasoftware.com",
+      "url": "https://www.jamasoftware.com/requirements-management-guide/requirements-validation-and-verification/system-integration-testing/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,23 +13,10 @@
     "outage follow-up task with owner",
     "after the kitchen fire we wrote: dad buys a fire blanket by sunday"
   ],
-  "examples": [
-    {
-      "work": "The Site Reliability Workbook",
-      "kind": "book",
-      "year": 2018,
-      "how": "Compares weak and strong follow-up tasks in sample postmortems."
-    },
-    {
-      "work": "Site Reliability Engineering",
-      "kind": "book",
-      "year": 2016,
-      "how": "Its example postmortem includes a table of follow-up tasks."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Root cause analysis, Wikipedia",
+      "title": "Root cause analysis",
       "url": "https://en.wikipedia.org/wiki/Root_cause_analysis",
       "kind": "reference",
       "checked": "2027-01-01"

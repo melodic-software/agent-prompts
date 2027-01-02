@@ -13,14 +13,7 @@
     "indirect details that combine to identify",
     "half a fingerprint kind of information, like shoe size plus street"
   ],
-  "examples": [
-    {
-      "work": "Simple Demographics Often Identify People Uniquely",
-      "kind": "paper",
-      "year": 2000,
-      "how": "Shows that postcode, sex and birth date single out most Americans."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "De-Identification of Personal Information",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Quasi-identifier (Wikipedia)",
+      "title": "Quasi-identifier",
       "url": "https://en.wikipedia.org/wiki/Quasi-identifier",
       "kind": "reference",
       "checked": "2027-01-01"

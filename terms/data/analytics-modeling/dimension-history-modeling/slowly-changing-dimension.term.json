@@ -19,12 +19,6 @@
       "kind": "book",
       "year": 1996,
       "how": "Introduces numbered methods for changed descriptions."
-    },
-    {
-      "work": "dbt",
-      "kind": "software",
-      "year": null,
-      "how": "Its snapshots keep earlier versions of changing rows."
     }
   ],
   "sources": [
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Slowly changing dimension - Wikipedia",
+      "title": "Slowly changing dimension",
       "url": "https://en.wikipedia.org/wiki/Slowly_changing_dimension",
       "kind": "reference",
       "checked": "2027-01-01"

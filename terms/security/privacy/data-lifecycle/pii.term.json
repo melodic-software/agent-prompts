@@ -13,14 +13,7 @@
     "name address phone passport details term",
     "three letters for details about a person, pie or pil or something"
   ],
-  "examples": [
-    {
-      "work": "NIST SP 800-122",
-      "kind": "standard",
-      "year": 2010,
-      "how": "A United States guide to protecting the confidentiality of such information."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "De-Identification of Personal Information",
@@ -35,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Personal data (Wikipedia)",
+      "title": "Personal data",
       "url": "https://en.wikipedia.org/wiki/Personal_data",
       "kind": "reference",
       "checked": "2027-01-01"

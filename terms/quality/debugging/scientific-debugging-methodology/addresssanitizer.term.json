@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "AddressSanitizer: A Fast Address Sanity Checker",
-      "kind": "paper",
-      "year": 2012,
-      "how": "Introduces the tool and its way of marking forbidden memory."
-    },
-    {
       "work": "Chromium",
       "kind": "software",
       "year": null,
@@ -41,7 +35,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Code sanitizer, Wikipedia",
+      "title": "Code sanitizer",
       "url": "https://en.wikipedia.org/wiki/Code_sanitizer",
       "kind": "reference",
       "checked": "2027-01-01"

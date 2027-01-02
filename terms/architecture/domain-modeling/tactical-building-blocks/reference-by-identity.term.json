@@ -13,20 +13,7 @@
     "store only id, not the object",
     "in our filing cabinet we write 'see folder 212' instead of stapling the other file in"
   ],
-  "examples": [
-    {
-      "work": "Implementing Domain-Driven Design",
-      "kind": "book",
-      "year": 2013,
-      "how": "Vaughn Vernon states it as a rule of thumb for aggregates."
-    },
-    {
-      "work": "Effective Aggregate Design",
-      "kind": "paper",
-      "year": 2011,
-      "how": "Vaughn Vernon explains it with a Scrum product and its backlog items."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Use tactical DDD to design microservices",

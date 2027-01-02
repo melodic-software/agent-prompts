@@ -1,0 +1,31 @@
+{
+  "term": "Minimum detectable effect",
+  "aka": ["MDE"],
+  "meaning": "Before a test, you decide how small an improvement it should still be able to notice reliably; the smaller that is, the more people you need.",
+  "definition": "Smallest true effect a test of given sample size detects at chosen power and significance level.",
+  "phrases": [
+    "how many visitors do I need to notice a 1% improvement",
+    "my test found nothing, was the difference just too small",
+    "sample size calculator asks for the smallest change I care about",
+    "we get 500 visitors a week, what size of win could we even spot",
+    "evan miller's calculator has a box for it next to the baseline rate",
+    "i type in 2 percent and it wants 40,000 people, for 10 percent only a few",
+    "smallest difference our test can see",
+    "my kitchen scale can't notice a grain of rice, what's that limit for surveys"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "create.roblox.com",
+      "url": "https://create.roblox.com/docs/production/experiments",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sample Size Calculator",
+      "url": "https://www.evanmiller.org/ab-testing/sample-size.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

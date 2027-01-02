@@ -19,12 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Its package tool checks signed package lists before installing."
-    },
-    {
-      "work": "Git",
-      "kind": "software",
-      "year": null,
-      "how": "Can check whether commits and tags were signed with a known key."
     }
   ],
   "sources": [
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Digital signature, Wikipedia",
+      "title": "Digital signature",
       "url": "https://en.wikipedia.org/wiki/Digital_signature",
       "kind": "reference",
       "checked": "2027-01-01"

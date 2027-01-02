@@ -13,26 +13,7 @@
     "decentralized workflow through events only",
     "dancers who take their cue from each other with nobody in front giving orders"
   ],
-  "examples": [
-    {
-      "work": "Microservices Patterns",
-      "kind": "book",
-      "year": 2018,
-      "how": "Compares sagas based on events with sagas run by a coordinator."
-    },
-    {
-      "work": "Building Microservices",
-      "kind": "book",
-      "year": 2015,
-      "how": "Discusses it against central control of business processes."
-    },
-    {
-      "work": "BPMN 2.0",
-      "kind": "standard",
-      "year": 2011,
-      "how": "Includes diagrams for message exchanges between participants."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Choreography pattern - Azure Architecture Center",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Service choreography - Wikipedia",
+      "title": "Service choreography",
       "url": "https://en.wikipedia.org/wiki/Service_choreography",
       "kind": "reference",
       "checked": "2027-01-01"

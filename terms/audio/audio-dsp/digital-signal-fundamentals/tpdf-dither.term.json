@@ -1,0 +1,43 @@
+{
+  "term": "TPDF dither",
+  "aka": ["triangular probability density function dither", "triangular dither", "TPDF dithering"],
+  "meaning": "Adding a tiny hiss, made from two random numbers summed, before saving music with fewer bits, so quiet fades end in smooth hiss instead of gritty crackle.",
+  "definition": "Dither with triangular probability density function, two quantization steps peak to peak.",
+  "phrases": [
+    "which random noise to add when exporting a 24-bit mix to 16-bit",
+    "quiet fade-outs turn gritty in my CD master",
+    "noise shaped like two dice added together for bit reduction",
+    "my piano tail crumbles at 16 bits, which kind of added hiss cures it cleanly",
+    "audacity offers rectangle, triangle or shaped at export, what is the middle one good for",
+    "my fade now ends in a soft steady hiss instead of crumbs",
+    "two random numbers before rounding",
+    "newspaper photos sprinkle dots to hide stripes, i want two sprinkles on music before rounding"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "faustlibraries.grame.fr",
+      "url": "https://faustlibraries.grame.fr/libs/misceffects/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "tonmeister.ca",
+      "url": "https://www.tonmeister.ca/main/textbook/intro_to_sound_recordingch9.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dither",
+      "url": "https://en.wikipedia.org/wiki/Dither",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "masteringbox.com",
+      "url": "https://www.masteringbox.com/learn/audio-dithering",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

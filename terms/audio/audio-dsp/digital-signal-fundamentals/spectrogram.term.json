@@ -15,28 +15,10 @@
   ],
   "examples": [
     {
-      "work": "Doom soundtrack (Mick Gordon)",
-      "kind": "music",
-      "year": 2016,
-      "how": "Hidden symbols appear when one track is viewed as such a picture."
-    },
-    {
-      "work": "Windowlicker (Aphex Twin)",
-      "kind": "music",
-      "year": 1999,
-      "how": "The record hides pictures that are visible only in this view."
-    },
-    {
       "work": "Audacity",
       "kind": "software",
       "year": null,
       "how": "Can show a track this way instead of as a waveform."
-    },
-    {
-      "work": "Merlin Bird ID",
-      "kind": "software",
-      "year": null,
-      "how": "Shows recorded bird calls as a scrolling picture."
     }
   ],
   "sources": [
@@ -53,7 +35,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: Spectrogram",
+      "title": "Spectrogram",
       "url": "https://en.wikipedia.org/wiki/Spectrogram",
       "kind": "reference",
       "checked": "2027-01-01"

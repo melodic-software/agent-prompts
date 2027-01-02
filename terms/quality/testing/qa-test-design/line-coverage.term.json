@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Codecov",
-      "kind": "website",
-      "year": null,
-      "how": "Shows covered and uncovered lines of a proposed change."
-    },
-    {
-      "work": "Istanbul",
-      "kind": "software",
-      "year": null,
-      "how": "Reports lines, statements, functions and branches for JavaScript."
-    },
-    {
       "work": "JaCoCo",
       "kind": "software",
       "year": null,

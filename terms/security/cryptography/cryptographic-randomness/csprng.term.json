@@ -18,12 +18,6 @@
   ],
   "examples": [
     {
-      "work": "Debian OpenSSL vulnerability",
-      "kind": "event",
-      "year": 2008,
-      "how": "A faulty seed left only a small number of possible keys."
-    },
-    {
       "work": "Linux",
       "kind": "software",
       "year": null,

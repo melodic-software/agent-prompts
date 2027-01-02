@@ -13,20 +13,7 @@
     "parts of a business, separate problems",
     "bakery, tills and stockroom of one supermarket, do i plan software for each separately"
   ],
-  "examples": [
-    {
-      "work": "Learning Domain-Driven Design",
-      "kind": "book",
-      "year": 2021,
-      "how": "Begins by analyzing a company's areas and sorting them into three types."
-    },
-    {
-      "work": "Implementing Domain-Driven Design",
-      "kind": "book",
-      "year": 2013,
-      "how": "Separates areas of the business from the software contexts."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Use domain analysis to model microservices",

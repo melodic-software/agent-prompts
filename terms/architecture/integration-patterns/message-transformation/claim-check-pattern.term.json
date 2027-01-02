@@ -13,20 +13,7 @@
     "store payload elsewhere, pass reference",
     "cloakroom number for my coat, but with big files between programs"
   ],
-  "examples": [
-    {
-      "work": "Enterprise Integration Patterns",
-      "kind": "book",
-      "year": 2003,
-      "how": "Explains it with the ticket for checked luggage"
-    },
-    {
-      "work": "Amazon SQS Extended Client Library",
-      "kind": "software",
-      "year": null,
-      "how": "Keeps large message contents in Amazon S3 and queues a reference"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Claim-Check pattern - Azure Architecture Center",

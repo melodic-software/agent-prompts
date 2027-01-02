@@ -13,26 +13,7 @@
     "increase update percentage step by step",
     "why does my sister get the new whatsapp look weeks before me"
   ],
-  "examples": [
-    {
-      "work": "CrowdStrike outage",
-      "kind": "event",
-      "year": 2024,
-      "how": "A faulty update reached computers worldwide at once, without such steps"
-    },
-    {
-      "work": "App Store",
-      "kind": "software",
-      "year": null,
-      "how": "Developers can spread an automatic app update over seven days"
-    },
-    {
-      "work": "Google Play",
-      "kind": "software",
-      "year": null,
-      "how": "Developers can release an app update to a percentage of users"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Release app updates with staged rollouts",

@@ -13,14 +13,7 @@
     "seal release by login, short-lived certificate",
     "hotel cards die after a day so losing one is fine, for stamping software"
   ],
-  "examples": [
-    {
-      "work": "Sigstore",
-      "kind": "software",
-      "year": null,
-      "how": "Its tools sign with an identity and short-lived certificates."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Cosign signing overview - Sigstore documentation",

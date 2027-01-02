@@ -13,26 +13,7 @@
     "hand over request, carry on working",
     "i leave a note on his desk instead of standing beside him until he answers"
   ],
-  "examples": [
-    {
-      "work": "Enterprise Integration Patterns",
-      "kind": "book",
-      "year": 2003,
-      "how": "Built around systems that exchange messages without waiting for each other"
-    },
-    {
-      "work": "Apache Kafka",
-      "kind": "software",
-      "year": null,
-      "how": "Producers write to a log that consumers read at their own pace"
-    },
-    {
-      "work": "RabbitMQ",
-      "kind": "software",
-      "year": null,
-      "how": "Queues hold messages until a receiving program takes them"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Communication in a microservice architecture",
@@ -47,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Message passing - Wikipedia",
+      "title": "Message passing",
       "url": "https://en.wikipedia.org/wiki/Message_passing",
       "kind": "reference",
       "checked": "2027-01-01"

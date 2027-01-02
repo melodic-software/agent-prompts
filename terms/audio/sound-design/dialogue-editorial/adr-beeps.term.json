@@ -1,0 +1,31 @@
+{
+  "term": "ADR beeps",
+  "aka": ["three beeps", "beep cue"],
+  "meaning": "Evenly spaced short tones count an actor in at the studio, so that they start speaking exactly where the next one would have sounded.",
+  "definition": "Countdown tones, usually three evenly spaced, that cue an actor to start an ADR line on the next beat.",
+  "phrases": [
+    "short tones before the actor repeats a line in the studio",
+    "my actor always starts late when rerecording speech to picture",
+    "pip pip pip and then the person talks in the recording booth",
+    "she comes in too early every time, what signal tells her when to talk",
+    "like the start lights in mario kart, toot toot toot, then the actor speaks",
+    "i heard little tones in the headphones and right after them i had to speak",
+    "countdown tones before speaking to film",
+    "our conductor taps one two three for us, what do voice people get"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "www.premiumbeat.com",
+      "url": "https://www.premiumbeat.com/blog/wp-json/wp/v2/posts/40940",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "filmdaft.com",
+      "url": "https://filmdaft.com/adr-dubbing-and-looping-in-film-explained-by-a-pro/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,20 +13,7 @@
     "flood of second attempts after error",
     "everyone redials when the radio hotline is busy, so nobody ever gets through"
   ],
-  "examples": [
-    {
-      "work": "Pokémon GO",
-      "kind": "game",
-      "year": 2016,
-      "how": "At launch, client retries added traffic spikes to already overloaded servers."
-    },
-    {
-      "work": "Site Reliability Engineering",
-      "kind": "book",
-      "year": 2016,
-      "how": "Explains how retries can turn a small overload into an outage."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Retry Storm antipattern (Microsoft Azure Architecture Center)",

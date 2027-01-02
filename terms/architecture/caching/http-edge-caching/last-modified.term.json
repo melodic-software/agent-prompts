@@ -13,14 +13,7 @@
     "response header with file change date",
     "note under the notice that says edited on tuesday, but for files on the web"
   ],
-  "examples": [
-    {
-      "work": "RFC 9110: HTTP Semantics",
-      "kind": "standard",
-      "year": 2022,
-      "how": "Defines the header and how a server should choose the date."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 9110: HTTP Semantics",

@@ -13,20 +13,7 @@
     "shared model private data never leaves",
     "every grandma improves the cake at home and mails only tips, never her secret recipe"
   ],
-  "examples": [
-    {
-      "work": "Communication-Efficient Learning of Deep Networks from Decentralized Data",
-      "kind": "paper",
-      "year": 2016,
-      "how": "Introduces the name and the averaging of models trained on devices."
-    },
-    {
-      "work": "Gboard",
-      "kind": "software",
-      "year": null,
-      "how": "Improves typing suggestions with training on people's phones."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Communication-Efficient Learning of Deep Networks from Decentralized Data",

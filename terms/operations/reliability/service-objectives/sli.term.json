@@ -13,23 +13,10 @@
     "good requests divided by all requests",
     "doctor takes pulse and temperature, which reading do we take from a website"
   ],
-  "examples": [
-    {
-      "work": "The Site Reliability Workbook",
-      "kind": "book",
-      "year": 2018,
-      "how": "Shows how to choose and calculate them, with worked examples."
-    },
-    {
-      "work": "Site Reliability Engineering",
-      "kind": "book",
-      "year": 2016,
-      "how": "Defines them as the basis of targets and agreements."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Service level indicator (Wikipedia)",
+      "title": "Service-level indicator",
       "url": "https://en.wikipedia.org/wiki/Service-level_indicator",
       "kind": "reference",
       "checked": "2027-01-01"

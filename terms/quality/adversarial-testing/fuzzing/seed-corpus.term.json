@@ -13,20 +13,7 @@
     "starter files for random crash tester",
     "sourdough needs a starter, which starter files does my junk-throwing test tool need"
   ],
-  "examples": [
-    {
-      "work": "Go",
-      "kind": "software",
-      "year": null,
-      "how": "Its built-in fuzzing reads starting inputs from code and test files."
-    },
-    {
-      "work": "OSS-Fuzz",
-      "kind": "software",
-      "year": null,
-      "how": "Projects can supply one as an archive for each fuzz target."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Go Fuzzing - The Go Programming Language",
@@ -37,12 +24,6 @@
     {
       "title": "libFuzzer documentation",
       "url": "https://llvm.org/docs/LibFuzzer.html",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Setting up a new project - OSS-Fuzz",
-      "url": "https://google.github.io/oss-fuzz/getting-started/new-project-guide/",
       "kind": "official",
       "checked": "2027-01-01"
     }

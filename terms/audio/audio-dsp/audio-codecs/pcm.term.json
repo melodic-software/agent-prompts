@@ -1,0 +1,38 @@
+{
+  "term": "PCM",
+  "aka": ["pulse-code modulation"],
+  "meaning": "Sound stored in the plainest digital way: a long list of numbers, each saying how high the wave was at one moment, without any shrinking.",
+  "definition": "Digital representation of a signal as quantized amplitude samples taken at uniform intervals.",
+  "phrases": [
+    "what is actually inside a WAV file",
+    "store sound as plain numbers without shrinking it",
+    "TV menu asks which digital sound output to use for the soundbar",
+    "my microcontroller spits out a row of numbers from the mic, what format is this",
+    "my sonos app shows three letters instead of dolby when the tv sends simple stereo",
+    "i opened the sound in a hex viewer, just wave heights one after another",
+    "plain list of wave heights",
+    "a nurse writes down the fever every hour, what is that for sound"
+  ],
+  "examples": [
+    {
+      "work": "Compact Disc",
+      "kind": "device",
+      "year": null,
+      "how": "Stores stereo music as plain 16-bit samples."
+    }
+  ],
+  "sources": [
+    {
+      "title": "dpamicrophones.com",
+      "url": "https://www.dpamicrophones.com/dictionary/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pulse-code modulation",
+      "url": "https://en.wikipedia.org/wiki/Pulse-code_modulation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

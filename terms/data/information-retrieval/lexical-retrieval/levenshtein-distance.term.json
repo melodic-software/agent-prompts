@@ -13,14 +13,7 @@
     "insert delete replace letters minimum count",
     "how many letters do i rub out or write new until house says mouse"
   ],
-  "examples": [
-    {
-      "work": "PostgreSQL",
-      "kind": "software",
-      "year": null,
-      "how": "An extension offers a function that computes it."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Levenshtein distance",

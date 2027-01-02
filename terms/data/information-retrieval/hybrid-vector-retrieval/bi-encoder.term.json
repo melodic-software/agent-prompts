@@ -13,26 +13,7 @@
     "encode query and document separately",
     "like a dating site where everyone fills in a form alone and the forms get compared"
   ],
-  "examples": [
-    {
-      "work": "Dense Passage Retrieval for Open-Domain Question Answering",
-      "kind": "paper",
-      "year": 2020,
-      "how": "Uses separate encoders for questions and passages."
-    },
-    {
-      "work": "Sentence-BERT",
-      "kind": "paper",
-      "year": 2019,
-      "how": "Encodes each sentence separately so that sentence vectors can be compared."
-    },
-    {
-      "work": "Sentence Transformers",
-      "kind": "software",
-      "year": null,
-      "how": "Python library for training and using such models."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Retrieve and re-rank, Sentence Transformers documentation",

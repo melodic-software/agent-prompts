@@ -1,0 +1,37 @@
+{
+  "term": "Remote backend",
+  "aka": [],
+  "meaning": "The file in which our setup tool remembers what it has built should live in shared online storage, not on one colleague's laptop.",
+  "definition": "Shared storage holding an infrastructure as code tool's state outside individual workstations.",
+  "phrases": [
+    "where should a team keep the Terraform state file",
+    "colleague's laptop died with the only record of our cloud setup",
+    "share the setup tool's memory file between teammates and the pipeline",
+    "new teammate ran the setup and it wanted to create everything a second time",
+    "terraform writes a tfstate next to my code, can it sit in an s3 bucket instead",
+    "after the run a big json file appears in my directory and my coworkers don't have it",
+    "store tfstate in shared bucket",
+    "the plan of what we already built hangs in one worker's van, not in the office"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Terraform documentation: Backend configuration",
+      "url": "https://developer.hashicorp.com/terraform/language/backend",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "microsoft.github.io",
+      "url": "https://microsoft.github.io/code-with-engineering-playbook/code-reviews/recipes/terraform/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "octopus.com",
+      "url": "https://octopus.com/devops/devsecops/terraform-secrets-risks/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

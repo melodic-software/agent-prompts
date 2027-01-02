@@ -13,26 +13,7 @@
     "bug search across function calls",
     "detective who follows the money from house to house instead of searching just one house"
   ],
-  "examples": [
-    {
-      "work": "Compilers: Principles, Techniques, and Tools",
-      "kind": "book",
-      "year": 1986,
-      "how": "Has a chapter on it."
-    },
-    {
-      "work": "CodeQL",
-      "kind": "software",
-      "year": null,
-      "how": "Can follow data through many functions."
-    },
-    {
-      "work": "Infer",
-      "kind": "software",
-      "year": null,
-      "how": "Finds bugs that span several functions."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Static Analyzer Options, GCC manual",

@@ -1,0 +1,31 @@
+{
+  "term": "Pre-delay",
+  "aka": ["reverb pre-delay"],
+  "meaning": "I want a short gap between the sung word and the start of its room sound, so that the voice stays clear and close although the space is large.",
+  "definition": "Delay between the direct sound and the onset of reverb.",
+  "phrases": [
+    "big hall sound on vocals without blurring the words",
+    "make the echoing room start slightly after the voice",
+    "singer sounds pushed to the back when I add room sound",
+    "as soon as i add a hall my singer drowns, but i want the hall",
+    "i clap in a cathedral and the answer comes a moment later, which reverb knob is that",
+    "i turn it from 0 to 80 milliseconds and the room comes after the word",
+    "reverb starts later than voice",
+    "thunder follows lightning after a moment, the room should follow my singer that way"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Live Audio Effect Reference (Ableton Reference Manual)",
+      "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "cmtext.com",
+      "url": "https://cmtext.com/studio/chapter2_effects.php",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

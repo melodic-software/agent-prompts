@@ -13,14 +13,7 @@
     "memory that holds sound briefly",
     "a conveyor belt for sound: goes on here, drops off there a moment later, nothing changed"
   ],
-  "examples": [
-    {
-      "work": "Lexicon Delta T-101",
-      "kind": "device",
-      "year": null,
-      "how": "Early digital studio unit that held sound back by a chosen time."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Live Audio Effect Reference (Ableton Reference Manual)",
@@ -35,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "en.wikipedia.org",
+      "title": "Digital delay line",
       "url": "https://en.wikipedia.org/wiki/Digital_delay_line",
       "kind": "reference",
       "checked": "2027-01-01"

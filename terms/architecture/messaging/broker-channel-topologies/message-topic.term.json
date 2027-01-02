@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "MQTT 3.1.1",
-      "kind": "standard",
-      "year": 2014,
-      "how": "Devices publish and subscribe to topic names."
-    },
-    {
       "work": "Amazon SNS",
       "kind": "software",
       "year": null,

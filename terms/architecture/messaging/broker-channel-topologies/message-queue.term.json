@@ -1,0 +1,50 @@
+{
+  "term": "Message queue",
+  "aka": ["queue"],
+  "meaning": "A waiting line between programs: one drops off work, which is kept until another picks it up, and each piece goes to only one taker.",
+  "definition": "Channel that holds messages until a consumer processes them, each going to one consumer.",
+  "phrases": [
+    "store jobs somewhere until a worker has time for them",
+    "website slows down because it does heavy work during each click",
+    "ticket sale opens and orders come in faster than we can process",
+    "sign-up page waits until the welcome mail is sent, i want to hand that off",
+    "like order slips on the rail in a restaurant kitchen, a free cook takes the next",
+    "i put a task in on one side and another program takes it out later",
+    "buffer tasks between two programs",
+    "mailbox for computers where each letter goes to just one reader"
+  ],
+  "examples": [
+    {
+      "work": "Amazon SQS",
+      "kind": "software",
+      "year": null,
+      "how": "Offers queues as a cloud service."
+    },
+    {
+      "work": "IBM MQ",
+      "kind": "software",
+      "year": null,
+      "how": "Connects business applications through queues."
+    },
+    {
+      "work": "RabbitMQ",
+      "kind": "software",
+      "year": null,
+      "how": "Stores messages in queues until consumers take them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "fuzzingbook.org",
+      "url": "https://www.fuzzingbook.org/html/WebFuzzer.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Message queue",
+      "url": "https://en.wikipedia.org/wiki/Message_queue",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

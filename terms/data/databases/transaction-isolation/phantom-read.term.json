@@ -13,26 +13,7 @@
     "same condition twice, extra rows",
     "teacher counts the kids on the bus twice, and one more has climbed in meanwhile"
   ],
-  "examples": [
-    {
-      "work": "Designing Data-Intensive Applications",
-      "kind": "book",
-      "year": 2017,
-      "how": "Explains how they lead to write skew, for example in room bookings."
-    },
-    {
-      "work": "A Critique of ANSI SQL Isolation Levels",
-      "kind": "paper",
-      "year": 1995,
-      "how": "Discusses how the SQL standard defines this anomaly and its gaps."
-    },
-    {
-      "work": "SQL-92",
-      "kind": "standard",
-      "year": 1992,
-      "how": "One of the three phenomena that define its isolation levels."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "PostgreSQL documentation: Transaction Isolation",

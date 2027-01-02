@@ -1,0 +1,31 @@
+{
+  "term": "Shuffle sharding",
+  "aka": [],
+  "meaning": "Each customer gets their own random handful of servers from a big pool, so one troublemaker hardly ever takes down all the servers of another.",
+  "definition": "Isolation technique giving each customer a random subset of resources, minimizing full overlap between customers.",
+  "phrases": [
+    "one bad customer should not take down everyone else",
+    "give each customer a different mix of servers, like hands of cards",
+    "an attack on one website did not affect the others nearby",
+    "noisy clients should only hurt themselves, but i cannot give everyone a private machine",
+    "amazon route 53 gives every domain its own combination of four name servers",
+    "i got machines 2, 5 and 7, my neighbor has 1, 5 and 8",
+    "random server subset for every client",
+    "each child at camp gets two random helpers, so one wild kid rarely tires out yours"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Shuffle Sharding: Massive and Magical Fault Isolation (AWS)",
+      "url": "https://aws.amazon.com/blogs/architecture/shuffle-sharding-massive-and-magical-fault-isolation/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "kubernetes.io",
+      "url": "https://kubernetes.io/docs/reference/glossary/?all=true",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

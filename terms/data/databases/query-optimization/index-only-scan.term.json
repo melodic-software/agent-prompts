@@ -19,12 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Shows it in query plans as \"Index Only Scan\"."
-    },
-    {
-      "work": "SQLite",
-      "kind": "software",
-      "year": null,
-      "how": "Reports a covering index in its query plan."
     }
   ],
   "sources": [

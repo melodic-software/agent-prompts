@@ -13,26 +13,7 @@
     "fixed users wait then ask again",
     "three kids on one slide, nobody climbs up again before sliding down, test like that"
   ],
-  "examples": [
-    {
-      "work": "Open Versus Closed: A Cautionary Tale",
-      "kind": "paper",
-      "year": 2006,
-      "how": "Compares both ways of creating load and shows how results differ."
-    },
-    {
-      "work": "Apache JMeter",
-      "kind": "software",
-      "year": null,
-      "how": "Each thread normally waits for a response before its next request."
-    },
-    {
-      "work": "wrk",
-      "kind": "software",
-      "year": null,
-      "how": "Each connection waits for its response before sending the next request."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Open and closed models, Grafana k6 documentation",

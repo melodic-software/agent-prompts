@@ -13,20 +13,7 @@
     "approve before production deploy secrets",
     "bank vault opens only when the manager turns his key, i want that for our website"
   ],
-  "examples": [
-    {
-      "work": "GitHub Actions",
-      "kind": "software",
-      "year": null,
-      "how": "Deployments to an environment can wait for required reviewers."
-    },
-    {
-      "work": "GitLab CI/CD",
-      "kind": "software",
-      "year": null,
-      "how": "Only chosen people or groups may deploy to such an environment."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Protected environments (GitLab Docs)",

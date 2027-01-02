@@ -13,14 +13,7 @@
     "real world noise level number",
     "from which reading on the workshop gauge do my guys need ear protection"
   ],
-  "examples": [
-    {
-      "work": "NIOSH Sound Level Meter",
-      "kind": "software",
-      "year": null,
-      "how": "Phone app that measures how loud the surroundings are."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "pmc.ncbi.nlm.nih.gov",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Sound pressure (Wikipedia)",
+      "title": "Sound pressure",
       "url": "https://en.wikipedia.org/wiki/Sound_pressure",
       "kind": "reference",
       "checked": "2027-01-01"

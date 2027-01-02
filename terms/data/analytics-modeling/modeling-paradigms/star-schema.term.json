@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "The Data Warehouse Toolkit",
-      "kind": "book",
-      "year": 1996,
-      "how": "Teaches this layout through examples from many industries."
-    },
-    {
       "work": "Power BI",
       "kind": "software",
       "year": null,
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Star schema - Wikipedia",
+      "title": "Star schema",
       "url": "https://en.wikipedia.org/wiki/Star_schema",
       "kind": "reference",
       "checked": "2027-01-01"

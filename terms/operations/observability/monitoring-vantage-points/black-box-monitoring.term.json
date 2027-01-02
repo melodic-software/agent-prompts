@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Site Reliability Engineering",
-      "kind": "book",
-      "year": 2016,
-      "how": "Defines it and contrasts it with monitoring from the inside."
-    },
-    {
       "work": "Pingdom",
       "kind": "website",
       "year": null,
@@ -28,6 +22,12 @@
     }
   ],
   "sources": [
+    {
+      "title": "dora.dev",
+      "url": "https://dora.dev/capabilities/monitoring-and-observability/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
     {
       "title": "Alerting | Prometheus",
       "url": "https://prometheus.io/docs/practices/alerting/",
@@ -37,12 +37,6 @@
     {
       "title": "Monitoring Distributed Systems - Google SRE Book",
       "url": "https://sre.google/sre-book/monitoring-distributed-systems/",
-      "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "dora.dev",
-      "url": "https://dora.dev/capabilities/monitoring-and-observability/",
       "kind": "trade",
       "checked": "2027-01-01"
     }

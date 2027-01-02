@@ -1,0 +1,43 @@
+{
+  "term": "Big data",
+  "aka": [],
+  "meaning": "So much information, arriving so fast and in so many forms, that an ordinary computer or program cannot cope with it.",
+  "definition": "Data whose volume, velocity or variety exceeds what conventional data tools can process.",
+  "phrases": [
+    "information far too large for one computer",
+    "billions of sensor readings arriving every day",
+    "our records outgrew every normal tool we have",
+    "our database server chokes because logs pour in every second",
+    "what netflix has from millions of people pressing play and pause",
+    "the dashboard never finishes loading, there are billions of rows",
+    "huge fast varied data too large",
+    "my gran says the internet collects mountains of stuff about everyone"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Google SRE - Managing Data Processing Pipelines: Challenges",
+      "url": "https://sre.google/sre-book/data-processing-pipelines/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/1803.06336",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Science (IEKO)",
+      "url": "https://www.isko.org/cyclo/science.htm",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

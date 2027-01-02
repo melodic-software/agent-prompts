@@ -13,14 +13,7 @@
     "limit 20 offset 400 page number",
     "count forty books along the shelf every time, then take the next ten"
   ],
-  "examples": [
-    {
-      "work": "GitLab",
-      "kind": "software",
-      "year": null,
-      "how": "Its programming interface offers numbered pages for most lists."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "REST API, GitLab documentation",

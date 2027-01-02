@@ -19,12 +19,6 @@
       "kind": "standard",
       "year": 2014,
       "how": "The W3C recommendation that specified the mechanism."
-    },
-    {
-      "work": "Amazon S3",
-      "kind": "software",
-      "year": null,
-      "how": "Storage owners can set which sites may read their files."
     }
   ],
   "sources": [
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Cross-origin resource sharing, Wikipedia",
+      "title": "Cross-origin resource sharing",
       "url": "https://en.wikipedia.org/wiki/Cross-origin_resource_sharing",
       "kind": "reference",
       "checked": "2027-01-01"

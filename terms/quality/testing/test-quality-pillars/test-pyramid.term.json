@@ -13,20 +13,7 @@
     "many small few large tests ratio",
     "the food triangle from school, only my colleague drew it about tests"
   ],
-  "examples": [
-    {
-      "work": "Software Engineering at Google",
-      "kind": "book",
-      "year": 2020,
-      "how": "Recommends a mix with mostly small, narrow tests"
-    },
-    {
-      "work": "Succeeding with Agile",
-      "kind": "book",
-      "year": 2009,
-      "how": "Mike Cohn presents the three-layer model"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "The Practical Test Pyramid",
@@ -37,12 +24,6 @@
     {
       "title": "Just Say No to More End-to-End Tests, Google Testing Blog",
       "url": "https://testing.googleblog.com/2015/04/just-say-no-to-more-end-to-end-tests.html",
-      "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "abseil.io",
-      "url": "https://abseil.io/resources/swe-book/html/ch14.html",
       "kind": "trade",
       "checked": "2027-01-01"
     }

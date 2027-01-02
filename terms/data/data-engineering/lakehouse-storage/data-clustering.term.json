@@ -13,20 +13,7 @@
     "keep similar rows together on disk",
     "all the socks in one aisle, so you needn't walk through the whole warehouse"
   ],
-  "examples": [
-    {
-      "work": "Google BigQuery",
-      "kind": "software",
-      "year": null,
-      "how": "Tables can be clustered by chosen columns to reduce the data read."
-    },
-    {
-      "work": "Snowflake",
-      "kind": "software",
-      "year": null,
-      "how": "Large tables can have a clustering key that guides how rows are stored."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Micro-partitions & Data Clustering, Snowflake documentation",

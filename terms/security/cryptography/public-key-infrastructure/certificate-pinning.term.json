@@ -1,0 +1,37 @@
+{
+  "term": "Certificate pinning",
+  "aka": ["Cert pinning"],
+  "meaning": "An app remembers exactly which identity document or key its own server uses and refuses any other, even one that the device would normally trust.",
+  "definition": "Client restriction accepting only preconfigured certificates or public keys for a server, not any trusted authority's.",
+  "phrases": [
+    "banking app refuses to connect when I inspect its traffic through my proxy",
+    "make my mobile app accept only our own server's certificate",
+    "app stopped working for everyone after we replaced the server certificate",
+    "hacker at the cafe has a trusted fake, our app should still say no",
+    "chrome had google's own keys built in and that exposed the diginotar fakes",
+    "i installed my own trusted root on the phone but this one app still refuses",
+    "hardcode server key in app",
+    "the bouncer lets in this one face only, however good your id looks"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "learn.microsoft.com",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/security/encryption",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTTP Public Key Pinning",
+      "url": "https://en.wikipedia.org/wiki/HTTP_Public_Key_Pinning",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "crowdstrike.com",
+      "url": "https://www.crowdstrike.com/en-us/blog/how-agentic-tool-chain-attacks-threaten-ai-agent-security/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,20 +13,7 @@
     "lock official code, force approvals",
     "newspaper editor here: nothing gets printed without sign-off and spell check, can code have that"
   ],
-  "examples": [
-    {
-      "work": "GitHub",
-      "kind": "website",
-      "year": null,
-      "how": "Repository settings let administrators require reviews and checks for a branch."
-    },
-    {
-      "work": "GitLab",
-      "kind": "website",
-      "year": null,
-      "how": "Protected branches limit who may push and merge."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "About protected branches - GitHub Docs",

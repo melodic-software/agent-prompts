@@ -13,17 +13,10 @@
     "functions outsiders depend on",
     "once the phone number is on ten thousand leaflets you cannot change it, for code"
   ],
-  "examples": [
-    {
-      "work": "Refactoring",
-      "kind": "book",
-      "year": 1999,
-      "how": "Martin Fowler warns that such interfaces are hard to change."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Wikipedia: Serverless computing",
+      "title": "Serverless computing",
       "url": "https://en.wikipedia.org/wiki/Serverless_computing",
       "kind": "reference",
       "checked": "2027-01-01"

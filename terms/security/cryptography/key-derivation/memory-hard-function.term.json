@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Stronger Key Derivation via Sequential Memory-Hard Functions",
-      "kind": "paper",
-      "year": 2009,
-      "how": "Colin Percival introduces the idea and scrypt."
-    },
-    {
-      "work": "Bitwarden",
-      "kind": "software",
-      "year": null,
-      "how": "Offers Argon2id for protecting the master password."
-    },
-    {
       "work": "Litecoin",
       "kind": "software",
       "year": null,

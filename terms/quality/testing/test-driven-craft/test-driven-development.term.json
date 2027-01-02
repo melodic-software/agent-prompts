@@ -13,17 +13,10 @@
     "tests guide design small steps",
     "climb the code like a wall, hook first, then the next step up"
   ],
-  "examples": [
-    {
-      "work": "Test-Driven Development: By Example",
-      "kind": "book",
-      "year": 2002,
-      "how": "Kent Beck teaches the practice through worked examples"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Test-driven development - Wikipedia",
+      "title": "Test-driven development",
       "url": "https://en.wikipedia.org/wiki/Test-driven_development",
       "kind": "reference",
       "checked": "2027-01-01"

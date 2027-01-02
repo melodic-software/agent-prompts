@@ -13,23 +13,10 @@
     "error of a formula, straight-line approximation",
     "zoom in on a hill and it looks flat, can that tell how unsure i am"
   ],
-  "examples": [
-    {
-      "work": "Applying the Delta Method in Metric Analytics",
-      "kind": "paper",
-      "year": 2018,
-      "how": "Shows how to use it for the metrics of online experiments"
-    },
-    {
-      "work": "Stata",
-      "kind": "software",
-      "year": null,
-      "how": "Uses it for standard errors of nonlinear combinations of estimates"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Delta method - Wikipedia",
+      "title": "Delta method",
       "url": "https://en.wikipedia.org/wiki/Delta_method",
       "kind": "reference",
       "checked": "2027-01-01"

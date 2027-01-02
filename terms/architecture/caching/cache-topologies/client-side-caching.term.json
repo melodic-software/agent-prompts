@@ -13,20 +13,7 @@
     "store responses on user's device",
     "keep the phone book at home instead of calling directory assistance every time"
   ],
-  "examples": [
-    {
-      "work": "Google Chrome",
-      "kind": "software",
-      "year": null,
-      "how": "Keeps downloaded files on the device for later visits."
-    },
-    {
-      "work": "Redis",
-      "kind": "software",
-      "year": null,
-      "how": "Can tell clients when values that they hold have changed."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Client-side caching reference - Redis Docs",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "File locking - Wikipedia",
+      "title": "File locking",
       "url": "https://en.wikipedia.org/wiki/File_locking",
       "kind": "reference",
       "checked": "2027-01-01"

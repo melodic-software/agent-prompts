@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Chrome DevTools",
-      "kind": "software",
-      "year": null,
-      "how": "Lets you pause a script only if an expression is true."
-    },
-    {
       "work": "Visual Studio",
       "kind": "software",
       "year": null,
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Breakpoint, Wikipedia",
+      "title": "Breakpoint",
       "url": "https://en.wikipedia.org/wiki/Breakpoint",
       "kind": "reference",
       "checked": "2027-01-01"

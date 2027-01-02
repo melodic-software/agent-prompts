@@ -13,20 +13,7 @@
     "keyword lookup locked cloud data",
     "librarian finds my book by a secret sticker without being able to read any title"
   ],
-  "examples": [
-    {
-      "work": "Practical Techniques for Searches on Encrypted Data",
-      "kind": "paper",
-      "year": 2000,
-      "how": "An early scheme for finding words in encrypted documents."
-    },
-    {
-      "work": "MongoDB Queryable Encryption",
-      "kind": "software",
-      "year": null,
-      "how": "Lets applications query encrypted fields that the server cannot read."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "seny thesis",

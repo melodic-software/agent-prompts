@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Access Path Selection in a Relational Database Management System",
-      "kind": "paper",
-      "year": 1979,
-      "how": "The System R optimizer estimates costs from stored figures about tables and indexes."
-    },
-    {
-      "work": "Oracle Database",
-      "kind": "software",
-      "year": null,
-      "how": "The DBMS_STATS package gathers them for the optimizer."
-    },
-    {
       "work": "PostgreSQL",
       "kind": "software",
       "year": null,

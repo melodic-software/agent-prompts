@@ -1,0 +1,37 @@
+{
+  "term": "Modularization",
+  "aka": [],
+  "meaning": "Taking a large tangled program and dividing it into separate parts with clear borders, so each can be understood, changed and tested without digging through the rest.",
+  "definition": "Decomposition of a system into modules with clear responsibilities, defined interfaces and information hiding.",
+  "phrases": [
+    "every change touches the whole codebase, how do we divide it up",
+    "split a big app project into independent parts step by step",
+    "our phone app takes forever to build because everything is in one piece",
+    "two people cannot work on our app at once without stepping on each other",
+    "android project where login, map and chat each get their own gradle part",
+    "i cut the ten thousand line file into pieces with clear edges",
+    "cut big program into separate parts",
+    "tidy the wardrobe into boxes with labels so you need not empty everything, for code"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "learn.microsoft.com",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/operational-excellence/infrastructure-as-code-design",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Modular Monolith: A Primer",
+      "url": "https://www.kamilgrzybek.com/blog/posts/modular-monolith-primer",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "simplelocalize.io",
+      "url": "https://simplelocalize.io/blog/posts/namespace/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

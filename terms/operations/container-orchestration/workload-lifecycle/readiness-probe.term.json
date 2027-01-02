@@ -13,14 +13,7 @@
     "traffic only when app says yes",
     "taxi with its roof light off, engine is on but please don't wave me down"
   ],
-  "examples": [
-    {
-      "work": "Kubernetes",
-      "kind": "software",
-      "year": null,
-      "how": "Pods receive service traffic only while this check succeeds."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Liveness, Readiness, and Startup Probes",

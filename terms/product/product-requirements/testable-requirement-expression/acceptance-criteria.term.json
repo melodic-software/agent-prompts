@@ -13,14 +13,7 @@
     "conditions for signing off one ticket",
     "before i paint the room we agree what you will look at before paying"
   ],
-  "examples": [
-    {
-      "work": "User Stories Applied",
-      "kind": "book",
-      "year": 2004,
-      "how": "Pairs each story with the tests that decide whether it is accepted."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Example Mapping - Cucumber documentation",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Acceptance criteria - Wikipedia",
+      "title": "Acceptance criteria",
       "url": "https://en.wikipedia.org/wiki/Acceptance_criteria",
       "kind": "reference",
       "checked": "2027-01-01"

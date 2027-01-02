@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Matter",
-      "kind": "standard",
-      "year": 2022,
-      "how": "Lets smart home devices of different brands work together"
-    },
-    {
-      "work": "HL7 FHIR",
-      "kind": "standard",
-      "year": 2014,
-      "how": "Defines how health care systems exchange patient data"
-    },
-    {
       "work": "Email",
       "kind": "software",
       "year": null,
@@ -35,7 +23,7 @@
   ],
   "sources": [
     {
-      "title": "Interoperability – Wikipedia",
+      "title": "Interoperability",
       "url": "https://en.wikipedia.org/wiki/Interoperability",
       "kind": "reference",
       "checked": "2027-01-01"

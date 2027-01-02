@@ -13,20 +13,7 @@
     "saw value before commit, then rollback",
     "newspaper printed a quote from a draft that was withdrawn, but with records in a computer"
   ],
-  "examples": [
-    {
-      "work": "Designing Data-Intensive Applications",
-      "kind": "book",
-      "year": 2017,
-      "how": "Explains it as one of the anomalies that read committed prevents."
-    },
-    {
-      "work": "Microsoft SQL Server",
-      "kind": "software",
-      "year": null,
-      "how": "Allows it under the read uncommitted level and the NOLOCK hint."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Microsoft Learn: Transaction locking and row versioning guide",

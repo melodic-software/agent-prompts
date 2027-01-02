@@ -13,26 +13,7 @@
     "rewind stream reprocess old events",
     "play the tape from tuesday once more so the new clerk hears every order"
   ],
-  "examples": [
-    {
-      "work": "Amazon EventBridge",
-      "kind": "software",
-      "year": null,
-      "how": "Can send archived events again for a chosen period."
-    },
-    {
-      "work": "Apache Kafka",
-      "kind": "software",
-      "year": null,
-      "how": "Consumers can go back to an earlier position and read again."
-    },
-    {
-      "work": "Stripe",
-      "kind": "website",
-      "year": null,
-      "how": "Lets developers resend webhook events."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Archiving and replaying events (Amazon EventBridge)",

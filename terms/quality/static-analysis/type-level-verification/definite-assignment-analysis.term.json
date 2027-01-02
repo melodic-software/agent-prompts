@@ -13,20 +13,7 @@
     "variable maybe empty compile error",
     "don't let me ice the cake if on some days no cake was baked"
   ],
-  "examples": [
-    {
-      "work": "The Java Language Specification",
-      "kind": "standard",
-      "year": 1996,
-      "how": "A whole chapter defines the rules for local variables."
-    },
-    {
-      "work": "C# compiler",
-      "kind": "software",
-      "year": null,
-      "how": "Rejects the use of local variables that may be unset."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Java Language Specification, chapter 16: Definite Assignment",

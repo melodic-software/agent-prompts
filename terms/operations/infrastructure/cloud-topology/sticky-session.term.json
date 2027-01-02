@@ -13,20 +13,7 @@
     "same user same backend cookie",
     "always the same hairdresser because she knows my hair, but for web servers"
   ],
-  "examples": [
-    {
-      "work": "AWS Elastic Load Balancing",
-      "kind": "software",
-      "year": null,
-      "how": "Offers stickiness as a setting for a group of servers."
-    },
-    {
-      "work": "HAProxy",
-      "kind": "software",
-      "year": null,
-      "how": "Can pin a visitor to one backend server with a cookie."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "HTTP Load Balancing, NGINX documentation",
@@ -37,12 +24,6 @@
     {
       "title": "Apache module mod_proxy",
       "url": "https://httpd.apache.org/docs/2.4/mod/mod_proxy.html",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "NGINX: Using nginx as HTTP load balancer",
-      "url": "https://nginx.org/en/docs/http/load_balancing.html",
       "kind": "official",
       "checked": "2027-01-01"
     }

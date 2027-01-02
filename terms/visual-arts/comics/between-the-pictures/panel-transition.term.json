@@ -13,14 +13,7 @@
     "kinds of jumps between comic images",
     "i edit films, what is a cut called when it's in a comic"
   ],
-  "examples": [
-    {
-      "work": "Understanding Comics",
-      "kind": "comic",
-      "year": 1993,
-      "how": "Presents six kinds and compares how often different comics use them."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "arxiv.org",
@@ -29,8 +22,8 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "wikipedia.com",
-      "url": "https://wikipedia.com/wiki/Comic",
+      "title": "Comic",
+      "url": "https://en.wikipedia.org/wiki/Comic",
       "kind": "reference",
       "checked": "2027-01-01"
     }

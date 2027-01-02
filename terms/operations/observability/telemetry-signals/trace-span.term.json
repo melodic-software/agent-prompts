@@ -13,26 +13,7 @@
     "single timed operation within a trace",
     "one leg of a relay race with start and finish time, but for a web request"
   ],
-  "examples": [
-    {
-      "work": "Dapper, a Large-Scale Distributed Systems Tracing Infrastructure",
-      "kind": "paper",
-      "year": 2010,
-      "how": "Describes spans as the nodes of a trace tree."
-    },
-    {
-      "work": "Jaeger",
-      "kind": "software",
-      "year": null,
-      "how": "Draws each span as a bar on a timeline."
-    },
-    {
-      "work": "Zipkin",
-      "kind": "software",
-      "year": null,
-      "how": "Shows the spans of a request below each other."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Traces | OpenTelemetry",

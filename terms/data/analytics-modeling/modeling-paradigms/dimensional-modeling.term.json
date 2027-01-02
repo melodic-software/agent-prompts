@@ -13,25 +13,18 @@
     "design database for reports, not apps",
     "a reporter would build tables from what happened, then who, where and when"
   ],
-  "examples": [
-    {
-      "work": "The Data Warehouse Toolkit",
-      "kind": "book",
-      "year": 1996,
-      "how": "Ralph Kimball's standard textbook on the method."
-    }
-  ],
+  "examples": [],
   "sources": [
-    {
-      "title": "Dimensional modeling – Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Dimensional_modeling",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
     {
       "title": "Dimensional Modeling Techniques – Kimball Group",
       "url": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/",
-      "kind": "trade",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dimensional modeling",
+      "url": "https://en.wikipedia.org/wiki/Dimensional_modeling",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

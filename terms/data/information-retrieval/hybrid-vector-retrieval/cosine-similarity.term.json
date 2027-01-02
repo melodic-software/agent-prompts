@@ -13,20 +13,7 @@
     "angle between two vectors score",
     "two people point at the same star, it does not matter how long their arms are"
   ],
-  "examples": [
-    {
-      "work": "Introduction to Information Retrieval",
-      "kind": "book",
-      "year": 2008,
-      "how": "Uses it to compare documents and queries as vectors."
-    },
-    {
-      "work": "scikit-learn",
-      "kind": "software",
-      "year": null,
-      "how": "Includes a function that computes it for pairs of vectors."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Dense vector field type, Elasticsearch documentation",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Cosine similarity, Wikipedia",
+      "title": "Cosine similarity",
       "url": "https://en.wikipedia.org/wiki/Cosine_similarity",
       "kind": "reference",
       "checked": "2027-01-01"

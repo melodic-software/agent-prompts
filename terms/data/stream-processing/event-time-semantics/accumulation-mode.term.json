@@ -13,20 +13,7 @@
     "repeated results: total, difference or correction",
     "do you tell me only today's gossip or the whole story again, i get to pick"
   ],
-  "examples": [
-    {
-      "work": "Streaming Systems",
-      "kind": "book",
-      "year": 2018,
-      "how": "Treats it as the question of how refinements of results relate."
-    },
-    {
-      "work": "Apache Beam",
-      "kind": "software",
-      "year": null,
-      "how": "Requires a choice when a window gets its own trigger."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Apache Beam Programming Guide",

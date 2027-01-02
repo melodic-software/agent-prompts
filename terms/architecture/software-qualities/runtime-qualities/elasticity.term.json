@@ -19,12 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "The \"Elastic\" in its name refers to capacity that follows demand"
-    },
-    {
-      "work": "Kubernetes",
-      "kind": "software",
-      "year": null,
-      "how": "Can add or remove copies of a program as load changes"
     }
   ],
   "sources": [
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Elasticity (computing) (Wikipedia)",
+      "title": "Elasticity (computing)",
       "url": "https://en.wikipedia.org/wiki/Elasticity_(computing)",
       "kind": "reference",
       "checked": "2027-01-01"

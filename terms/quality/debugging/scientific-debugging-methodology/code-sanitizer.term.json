@@ -19,12 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Offers several as build options, one for each error class."
-    },
-    {
-      "work": "GCC",
-      "kind": "software",
-      "year": null,
-      "how": "Supports several of them through its build options."
     }
   ],
   "sources": [
@@ -41,7 +35,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Code sanitizer, Wikipedia",
+      "title": "Code sanitizer",
       "url": "https://en.wikipedia.org/wiki/Code_sanitizer",
       "kind": "reference",
       "checked": "2027-01-01"

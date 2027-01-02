@@ -19,18 +19,6 @@
       "kind": "standard",
       "year": 2018,
       "how": "Sets out how to design and test such sources."
-    },
-    {
-      "work": "Cloudflare lava lamp wall",
-      "kind": "device",
-      "year": null,
-      "how": "Camera pictures of moving lava lamps add unpredictability to key generation."
-    },
-    {
-      "work": "Linux kernel",
-      "kind": "software",
-      "year": null,
-      "how": "Collects unpredictable timing of hardware events for its random number generator."
     }
   ],
   "sources": [
@@ -41,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Entropy (computing)",
+      "title": "Entropy source",
       "url": "https://en.wikipedia.org/wiki/Entropy_source",
       "kind": "reference",
       "checked": "2027-01-01"

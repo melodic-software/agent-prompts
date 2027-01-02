@@ -13,20 +13,7 @@
     "link minified javascript to original code",
     "a dictionary that turns the squashed gibberish back into what i wrote"
   ],
-  "examples": [
-    {
-      "work": "Chrome DevTools",
-      "kind": "software",
-      "year": null,
-      "how": "Shows the original files when a page supplies the mapping."
-    },
-    {
-      "work": "Firefox",
-      "kind": "software",
-      "year": null,
-      "how": "Its debugger can display original sources instead of generated ones."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Source map format specification",

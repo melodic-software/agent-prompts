@@ -13,20 +13,7 @@
     "tiny filler words everywhere in text",
     "as a bricklayer i'd call them the mortar words: is, at, on, of"
   ],
-  "examples": [
-    {
-      "work": "Introduction to Information Retrieval",
-      "kind": "book",
-      "year": 2008,
-      "how": "Discusses lists of common words and why search engines now keep them."
-    },
-    {
-      "work": "Natural Language Toolkit (NLTK)",
-      "kind": "software",
-      "year": null,
-      "how": "Provides lists of such common words for several languages."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Search Engines: Information Retrieval in Practice",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Stop word - Wikipedia",
+      "title": "Stop word",
       "url": "https://en.wikipedia.org/wiki/Stop_word",
       "kind": "reference",
       "checked": "2027-01-01"

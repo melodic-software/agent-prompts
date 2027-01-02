@@ -1,0 +1,49 @@
+{
+  "term": "Formal methods",
+  "aka": [],
+  "meaning": "Using strict mathematics, not just trying things out, to describe what a system must do and show that it does.",
+  "definition": "Mathematically rigorous techniques for specifying, developing and verifying software and hardware.",
+  "phrases": [
+    "how do engineers make sure train control software can never fail",
+    "using math instead of trial runs to check a design",
+    "ways to describe exactly what a program must do, without ambiguity",
+    "a bug in our pacemaker would kill people, testing alone isn't enough",
+    "how the paris driverless metro line 14 software was proven safe",
+    "pages of set symbols describing what a program should do before coding",
+    "mathematical specification proof safety critical software",
+    "as a lift inspector, can software be calculated like a bridge"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Formal Methods: Just Good Engineering Practice? - Marc's Blog",
+      "url": "https://brooker.co.za/blog/2024/04/17/formal.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design by Contract and Assertions",
+      "url": "https://www.eiffel.org/doc/solutions/Design_by_Contract_and_Assertions",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "hal.science",
+      "url": "https://hal.science/hal-01657536/document",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Writings of Leslie Lamport",
+      "url": "https://lamport.azurewebsites.net/pubs/pubs.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

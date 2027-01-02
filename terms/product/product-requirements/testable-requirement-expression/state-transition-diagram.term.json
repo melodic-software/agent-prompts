@@ -19,12 +19,6 @@
       "kind": "standard",
       "year": 1997,
       "how": "Includes a diagram type for states and transitions."
-    },
-    {
-      "work": "Statecharts: A Visual Formalism for Complex Systems",
-      "kind": "paper",
-      "year": 1987,
-      "how": "David Harel adds nesting and parallel states, using a digital watch as example."
     }
   ],
   "sources": [
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "State diagram - Wikipedia",
+      "title": "State diagram",
       "url": "https://en.wikipedia.org/wiki/State_diagram",
       "kind": "reference",
       "checked": "2027-01-01"

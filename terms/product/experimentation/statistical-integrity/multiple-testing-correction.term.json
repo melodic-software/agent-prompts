@@ -13,17 +13,10 @@
     "raise the bar for many questions",
     "the more lottery tickets you buy, the less one win should impress me"
   ],
-  "examples": [
-    {
-      "work": "Neural Correlates of Interspecies Perspective Taking in the Post-Mortem Atlantic Salmon",
-      "kind": "paper",
-      "year": 2009,
-      "how": "A dead salmon shows \"brain activity\" until the many tests are corrected."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Multiple comparisons problem",
+      "title": "Multiple testing correction",
       "url": "https://en.wikipedia.org/wiki/Multiple_testing_correction",
       "kind": "reference",
       "checked": "2027-01-01"

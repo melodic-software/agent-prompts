@@ -1,0 +1,50 @@
+{
+  "term": "Noise gate",
+  "aka": ["noise gating", "gate", "audio gate"],
+  "meaning": "I want the microphone to go silent by itself whenever I stop talking, so that my keyboard, fan and room are not heard in the pauses.",
+  "definition": "Dynamics processor that mutes or strongly attenuates signals falling below a threshold.",
+  "phrases": [
+    "cut my fan noise automatically when I am not talking",
+    "my voice chat cuts off quiet starts of my words",
+    "make drum microphones silent between the hits",
+    "my teammates hear my mechanical keyboard between sentences",
+    "discord slider where the mic only opens above a certain volume",
+    "a little light goes green when i speak and off when i'm quiet",
+    "auto mute mic below certain volume",
+    "sound fence or noise door, the thing that shuts my mic when i say nothing"
+  ],
+  "examples": [
+    {
+      "work": "In the Air Tonight",
+      "kind": "music",
+      "year": 1981,
+      "how": "Gates cut off the drums' room sound in Phil Collins's famous fill."
+    }
+  ],
+  "sources": [
+    {
+      "title": "dpamicrophones.com",
+      "url": "https://www.dpamicrophones.com/dictionary/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Noise gate",
+      "url": "https://en.wikipedia.org/wiki/Noise_gate",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "theatrecrafts.com",
+      "url": "https://theatrecrafts.com/pages/home/topics/sound/glossary/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "teachmeaudio.com",
+      "url": "https://www.teachmeaudio.com/mixing/equipment/dynamic-processors/noise-gate",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

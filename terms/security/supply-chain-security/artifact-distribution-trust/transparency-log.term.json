@@ -13,20 +13,7 @@
     "public signature list, never erased",
     "land registry clerk: everybody may look, no page can be torn out, for software seals"
   ],
-  "examples": [
-    {
-      "work": "Sigstore: Software Signing for Everybody",
-      "kind": "paper",
-      "year": 2022,
-      "how": "Describes a signing service that records signatures in a public log."
-    },
-    {
-      "work": "RFC 6962: Certificate Transparency",
-      "kind": "standard",
-      "year": 2013,
-      "how": "Describes public logs for the certificates of websites."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Sigstore Docs: Rekor overview",

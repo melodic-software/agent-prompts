@@ -1,0 +1,31 @@
+{
+  "term": "Audience retention",
+  "aka": ["audience retention curve", "audience retention graph"],
+  "meaning": "A falling line that shows, second by second, how many of the people who started a video are still watching and where the others leave.",
+  "definition": "Share of a video's viewers still watching at each moment, usually shown as a curve.",
+  "phrases": [
+    "where in my video do people stop watching",
+    "keep viewers until the end instead of losing them halfway",
+    "YouTube graph that drops sharply in the first seconds",
+    "viewers drop off somewhere in my tutorials and i want to see at which minute",
+    "youtube studio curve with little spikes where people rewatched a bit",
+    "the line starts at 100 and slides down the longer my clip runs",
+    "percentage still watching over time",
+    "can i measure in which minute people walk out of my play, only for videos"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Measure key moments for audience retention",
+      "url": "https://support.google.com/youtube/answer/9314415",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "derek-lieu.com",
+      "url": "https://www.derek-lieu.com/blog/2019/10/2/editing-an-engaging-trailer-opening",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

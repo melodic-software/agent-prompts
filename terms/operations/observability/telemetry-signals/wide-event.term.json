@@ -13,20 +13,7 @@
     "single rich record per request",
     "like a hospital discharge letter, everything on one sheet instead of twenty sticky notes, for requests"
   ],
-  "examples": [
-    {
-      "work": "Observability Engineering",
-      "kind": "book",
-      "year": 2022,
-      "how": "Recommends events with many fields as the basis of observability."
-    },
-    {
-      "work": "Honeycomb",
-      "kind": "software",
-      "year": null,
-      "how": "Is built around searching events with many fields."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Fast and flexible observability with canonical log lines | Stripe",

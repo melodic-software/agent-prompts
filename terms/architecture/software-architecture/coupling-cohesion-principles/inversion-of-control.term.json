@@ -15,27 +15,15 @@
   ],
   "examples": [
     {
-      "work": "Design Patterns",
-      "kind": "book",
-      "year": 1994,
-      "how": "Describes how frameworks call the code that you write."
-    },
-    {
       "work": "Spring Framework",
       "kind": "software",
       "year": null,
       "how": "Its container creates and connects the objects of an application."
-    },
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "The engine calls functions such as Start and Update in your scripts."
     }
   ],
   "sources": [
     {
-      "title": "Inversion of control - Wikipedia",
+      "title": "Inversion of control",
       "url": "https://en.wikipedia.org/wiki/Inversion_of_control",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -1,0 +1,43 @@
+{
+  "term": "Session-based test management",
+  "aka": ["SBTM", "session-based testing"],
+  "meaning": "Let people hunt for faults freely, but in fixed, undisturbed blocks of time, each with a stated mission, written notes and a talk about the results afterwards.",
+  "definition": "Method of managing exploratory testing in chartered, timeboxed, uninterrupted sessions with debriefs.",
+  "phrases": [
+    "how to keep track of free-form bug hunting",
+    "manager wants to know what testers did without scripted steps",
+    "ninety-minute bug hunts with a goal and a talk afterwards",
+    "my testers poke around all day and i can't tell what was looked at",
+    "james and jonathan bach's method with timed bug hunts and a debrief",
+    "phone off, ninety minutes, one goal, notes, then i tell my lead",
+    "timeboxed bug hunts notes debrief",
+    "bug hunting like diving, one goal per dive, a logbook and a chat afterwards"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "stqe sbtm",
+      "url": "https://www.ida.liu.se/~TDDD04/labs/2019/exploratory_testing/stqe-sbtm.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Session-based testing",
+      "url": "https://en.wikipedia.org/wiki/Session-based_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "session based test management",
+      "url": "https://www.infoq.com/articles/session-based-test-management",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Session-Based Test Management Software with TestRail",
+      "url": "https://www.testrail.com/blog/session-based-test-management-software-with-testrail/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Deployment rework rate",
+  "aka": ["rework rate"],
+  "meaning": "We want to know what share of our updates to the live system were not planned, but pushed out only to repair a fault that users had run into.",
+  "definition": "DORA metric: share of deployments that are unplanned, made in response to production incidents.",
+  "phrases": [
+    "how many of our releases only repair earlier mistakes",
+    "we ship a lot, but half of it is unplanned bug fixing",
+    "measure of unplanned updates caused by problems in the live system",
+    "half our updates are emergency repairs nobody planned, i want to show that to my boss",
+    "the fifth dora number that was added later, about unplanned fixes",
+    "i go through last month's updates and mark the ones that were only quick repairs",
+    "share of unplanned fix releases",
+    "my garage counts cars that come back after a bad repair, do software teams count that too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DORA's software delivery performance metrics",
+      "url": "https://dora.dev/guides/dora-metrics/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "deployment frequency",
+      "url": "https://sourcegraph.com/blog/deployment-frequency.md",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -13,20 +13,7 @@
     "human labels for search results",
     "like a wine taster, but for hits: look, think, give it 0 to 3"
   ],
-  "examples": [
-    {
-      "work": "Introduction to Information Retrieval",
-      "kind": "book",
-      "year": 2008,
-      "how": "Explains how assessors label documents to evaluate search systems."
-    },
-    {
-      "work": "Text Retrieval Conference (TREC)",
-      "kind": "event",
-      "year": 1992,
-      "how": "Assessors label documents so that research systems can be compared."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Search Engines: Information Retrieval in Practice",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Relevance (information retrieval) - Wikipedia",
+      "title": "Relevance (information retrieval)",
       "url": "https://en.wikipedia.org/wiki/Relevance_(information_retrieval)",
       "kind": "reference",
       "checked": "2027-01-01"

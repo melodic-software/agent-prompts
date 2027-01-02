@@ -1,0 +1,44 @@
+{
+  "term": "Time stretching",
+  "aka": [
+    "time-scale modification",
+    "TSM",
+    "audio time stretching",
+    "time stretch",
+    "time compression and expansion"
+  ],
+  "meaning": "Making a recording play slower or faster while voices and notes keep their normal pitch.",
+  "definition": "Changing a signal's duration or tempo without changing its pitch.",
+  "phrases": [
+    "slow down a guitar solo for practice without making it lower",
+    "podcast at double speed without chipmunk voices",
+    "fit a drum loop to my song's tempo and keep its key",
+    "my voiceover is 32 seconds, the ad slot is 30, squeeze it without a squeaky voice",
+    "youtube at one and a half speed keeps the voices normal, how",
+    "i drag the clip longer and she sings slower but on the same note",
+    "slower song, same key",
+    "dance teacher needs slower music for beginners, but the singer mustn't sound like a sleepy bear"
+  ],
+  "examples": [
+    {
+      "work": "Ableton Live",
+      "kind": "software",
+      "year": null,
+      "how": "Its warping fits recordings to the tempo of the song."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ableton.com",
+      "url": "https://www.ableton.com/en/live-manual/12/live-instrument-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sound effect",
+      "url": "https://en.wikipedia.org/wiki/Sound_effect",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

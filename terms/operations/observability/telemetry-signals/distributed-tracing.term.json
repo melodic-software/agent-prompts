@@ -13,26 +13,7 @@
     "request path across microservices timeline tool",
     "one patient's way through all hospital departments with waiting times, but for a click"
   ],
-  "examples": [
-    {
-      "work": "Dapper, a Large-Scale Distributed Systems Tracing Infrastructure",
-      "kind": "paper",
-      "year": 2010,
-      "how": "Google describes how it follows requests through its own services."
-    },
-    {
-      "work": "Jaeger",
-      "kind": "software",
-      "year": null,
-      "how": "Shows each request as a timeline of nested steps."
-    },
-    {
-      "work": "Zipkin",
-      "kind": "software",
-      "year": null,
-      "how": "Collects timing data from services and looks up single requests."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Observability primer | OpenTelemetry",

@@ -1,0 +1,31 @@
+{
+  "term": "Operational profile",
+  "aka": [],
+  "meaning": "A list of what the different kinds of users do with a system and how often, so that tests copy the real mix.",
+  "definition": "Set of a system's user types and operations with their probabilities of occurrence, guiding test distribution.",
+  "phrases": [
+    "how often do people search, browse or buy, so tests match reality",
+    "decide which features to test most, based on real use",
+    "my test only logs in, but real customers do many different things",
+    "have a month of logs and want percentages per kind of action before we plan tests",
+    "john musa's idea from the phone company, test most what people use most",
+    "a table with 60 percent look, 30 percent search, 10 percent pay",
+    "who does what how often",
+    "i sell 50 coffees, 20 cakes, 3 soups a day, testers need such a tally too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Monitoring Informed Testing for IoT",
+      "url": "https://arxiv.org/pdf/1812.05776",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Software reliability testing",
+      "url": "https://en.wikipedia.org/wiki/Software_reliability_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

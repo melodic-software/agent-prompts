@@ -1,0 +1,31 @@
+{
+  "term": "Transition requirement",
+  "aka": [],
+  "meaning": "Something needed only while switching from an old system to a new one, such as moving the records, training staff or running both side by side, and useless afterwards.",
+  "definition": "Temporary requirement for moving from the current state to the future state, obsolete once complete.",
+  "phrases": [
+    "moving customer records to the new system before the old shuts down",
+    "what we need only during the changeover, not afterwards",
+    "staff training and running both systems until the switch is complete",
+    "old and new software must run side by side for a month, where to note that",
+    "sweden switched to driving on the right in 1967, all that work just for the change",
+    "we copy all the old files over once and then nobody needs that tool again",
+    "needs only during system changeover",
+    "boxes and a van, useless once you live in the new house, software version"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "BUFQI",
+      "url": "https://en.wikipedia.org/wiki/BUFQI",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "jamasoftware.com",
+      "url": "https://www.jamasoftware.com/requirements-management-guide/writing-requirements/project-requirements/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

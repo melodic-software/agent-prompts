@@ -13,20 +13,7 @@
     "race two tiny code snippets",
     "stopwatch only for tying one shoelace, not for the whole morning, but in python"
   ],
-  "examples": [
-    {
-      "work": "Google Benchmark",
-      "kind": "software",
-      "year": null,
-      "how": "Times small functions in C++ code."
-    },
-    {
-      "work": "Java Microbenchmark Harness",
-      "kind": "software",
-      "year": null,
-      "how": "Runs and times small pieces of Java code."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "PEP 492",

@@ -13,20 +13,7 @@
     "swap token for different audience",
     "money changer style, i hand in dollars and get pesos, but login passes"
   ],
-  "examples": [
-    {
-      "work": "RFC 8693: OAuth 2.0 Token Exchange",
-      "kind": "standard",
-      "year": 2020,
-      "how": "Defines the request and the response."
-    },
-    {
-      "work": "Keycloak",
-      "kind": "software",
-      "year": null,
-      "how": "Can swap one token for another for a different client."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 8693: OAuth 2.0 Token Exchange",

@@ -13,20 +13,7 @@
     "scene brightness scale fixed sensitivity",
     "i plan office lights in lux, what number do render people use instead"
   ],
-  "examples": [
-    {
-      "work": "Moving Frostbite to Physically Based Rendering",
-      "kind": "paper",
-      "year": 2014,
-      "how": "Uses the scale for its camera and light units."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Exposure settings can be given on this scale."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "dev.epicgames.com",

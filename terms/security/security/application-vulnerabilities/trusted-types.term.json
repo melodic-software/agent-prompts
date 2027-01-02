@@ -13,14 +13,7 @@
     "browser forbids raw strings innerhtml",
     "the printer only takes sheets with the proofreader's stamp, plain ones get spat out"
   ],
-  "examples": [
-    {
-      "work": "Google Chrome",
-      "kind": "software",
-      "year": null,
-      "how": "Enforces the rule for sites that ask for it."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "HTML Standard: Scripting",

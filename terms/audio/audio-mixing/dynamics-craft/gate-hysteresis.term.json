@@ -13,14 +13,7 @@
     "separate open and close levels",
     "heating engineer, my thermostat goes on at 19 and off at 21, does a microphone mute do that"
   ],
-  "examples": [
-    {
-      "work": "Logic Pro",
-      "kind": "software",
-      "year": null,
-      "how": "Its noise gate has a control for the gap between opening and closing."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Live Audio Effect Reference (Ableton Reference Manual)",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Noise gate (Wikipedia)",
+      "title": "Noise gate",
       "url": "https://en.wikipedia.org/wiki/Noise_gate",
       "kind": "reference",
       "checked": "2027-01-01"

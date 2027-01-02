@@ -13,20 +13,7 @@
     "string equality check no early exit",
     "teacher who always reads the whole test before saying wrong, so nobody learns which answer failed"
   ],
-  "examples": [
-    {
-      "work": "Node.js",
-      "kind": "software",
-      "year": null,
-      "how": "Its crypto module offers timingSafeEqual."
-    },
-    {
-      "work": "Python",
-      "kind": "software",
-      "year": null,
-      "how": "Its standard library offers compare_digest for checking secrets."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "secrets: Generate secure random numbers for managing secrets",

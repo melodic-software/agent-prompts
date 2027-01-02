@@ -13,20 +13,7 @@
     "ask many at once, merge answers",
     "mother asks the whole family chat who can babysit and takes the best reply"
   ],
-  "examples": [
-    {
-      "work": "Enterprise Integration Patterns",
-      "kind": "book",
-      "year": 2003,
-      "how": "Describes it with the example of requesting quotes from several vendors."
-    },
-    {
-      "work": "Elasticsearch",
-      "kind": "software",
-      "year": null,
-      "how": "Sends a search to several shards and merges their results."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "MongoDB Manual: Routing with mongos",

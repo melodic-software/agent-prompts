@@ -1,0 +1,31 @@
+{
+  "term": "Alert fatigue",
+  "aka": ["pager fatigue", "alarm fatigue", "notification fatigue"],
+  "meaning": "So many warnings go off, most of them pointless, that people stop reacting and miss the one that matters.",
+  "definition": "Responder desensitization from excessive, mostly unimportant alerts, slowing or preventing response.",
+  "phrases": [
+    "my team ignores warnings because most of them mean nothing",
+    "how to stop people tuning out constant beeping and messages",
+    "hospital monitors beep all day and nurses no longer react",
+    "i muted the monitoring chat because it pings all day, then missed the real one",
+    "the boy who cried wolf, but it's our servers crying",
+    "my phone buzzes again and i swipe it away without reading",
+    "too many alarms, nobody listens",
+    "the car beeps for belt, lane and door, i don't even hear it anymore"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Alarm fatigue",
+      "url": "https://en.wikipedia.org/wiki/Alarm_fatigue",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "atlassian.com",
+      "url": "https://www.atlassian.com/incident-management/on-call/alert-fatigue",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

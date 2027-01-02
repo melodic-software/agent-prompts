@@ -13,14 +13,7 @@
     "surround to stereo keep speech",
     "pour six glasses into two without spilling any, with the sound of a film"
   ],
-  "examples": [
-    {
-      "work": "VLC media player",
-      "kind": "software",
-      "year": null,
-      "how": "Plays films with surround sound through two speakers."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "developer.android.com",
@@ -35,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Downmixing (Wikipedia)",
+      "title": "Downmixing",
       "url": "https://en.wikipedia.org/wiki/Downmixing",
       "kind": "reference",
       "checked": "2027-01-01"

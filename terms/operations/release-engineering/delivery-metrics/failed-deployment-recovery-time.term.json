@@ -13,25 +13,18 @@
     "average repair time after bad release",
     "how fast is the team back on its feet after it trips over its own update"
   ],
-  "examples": [
-    {
-      "work": "Accelerate State of DevOps Report 2023",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Uses this metric in place of the broader time to restore service."
-    }
-  ],
+  "examples": [],
   "sources": [
+    {
+      "title": "DORA's software delivery performance metrics",
+      "url": "https://dora.dev/guides/dora-metrics/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
     {
       "title": "GitOps",
       "url": "https://en.wikipedia.org/wiki/GitOps",
       "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "DORA's software delivery performance metrics",
-      "url": "https://dora.dev/guides/dora-metrics/",
-      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

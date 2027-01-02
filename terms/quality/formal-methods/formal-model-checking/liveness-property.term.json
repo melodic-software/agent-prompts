@@ -1,0 +1,44 @@
+{
+  "term": "Liveness property",
+  "aka": ["liveness"],
+  "meaning": "A promise that something good will happen sooner or later, such as every request getting an answer; no finite wait can show that it is broken.",
+  "definition": "Property stating that something good eventually happens; no finite execution prefix can violate it.",
+  "phrases": [
+    "guarantee that every waiting process gets its turn at some point",
+    "my system never does anything wrong, but also never finishes",
+    "rule that says \"eventually\" instead of \"never\"",
+    "nothing is ever violated, but the elevator just never comes",
+    "dining philosophers, each one should get to eat one day",
+    "i wait and wait and can never say it failed, because it might still come",
+    "good thing must happen someday",
+    "like the promise we will go to the zoo one day, but for software"
+  ],
+  "examples": [
+    {
+      "work": "Principles of Model Checking",
+      "kind": "book",
+      "year": 2008,
+      "how": "Textbook that contrasts it with the other main kind of property."
+    }
+  ],
+  "sources": [
+    {
+      "title": "lamport.azurewebsites.net",
+      "url": "https://lamport.azurewebsites.net/tla/book-21-07-04.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Liveness property",
+      "url": "https://en.wikipedia.org/wiki/Liveness_property",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "brooker.co.za",
+      "url": "https://brooker.co.za/blog/2026/12/08/incorrectness.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

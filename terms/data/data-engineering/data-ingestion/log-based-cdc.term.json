@@ -13,20 +13,7 @@
     "read binlog to copy row changes",
     "reading the ship's logbook rather than waking the crew every hour to ask what's new"
   ],
-  "examples": [
-    {
-      "work": "Designing Data-Intensive Applications",
-      "kind": "book",
-      "year": 2017,
-      "how": "Explains how change capture from logs keeps other systems in step."
-    },
-    {
-      "work": "Debezium",
-      "kind": "software",
-      "year": null,
-      "how": "Reads database logs and publishes each row change as an event."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Debezium Features - Debezium Documentation",

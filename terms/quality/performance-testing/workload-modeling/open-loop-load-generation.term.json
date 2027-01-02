@@ -13,20 +13,7 @@
     "constant new requests never waiting",
     "post keeps landing in the box though i haven't opened last week's letters, test like that"
   ],
-  "examples": [
-    {
-      "work": "Open Versus Closed: A Cautionary Tale",
-      "kind": "paper",
-      "year": 2006,
-      "how": "Shows how strongly the choice between both models changes results."
-    },
-    {
-      "work": "Grafana k6",
-      "kind": "software",
-      "year": null,
-      "how": "Offers modes that start iterations at a set rate."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Open and closed models, Grafana k6 documentation",

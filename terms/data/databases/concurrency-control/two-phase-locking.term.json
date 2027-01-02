@@ -13,20 +13,7 @@
     "acquire all locks before releasing any",
     "climbing rule: going up you only grab holds, coming down you only let go"
   ],
-  "examples": [
-    {
-      "work": "Designing Data-Intensive Applications",
-      "kind": "book",
-      "year": 2017,
-      "how": "Presents it as one way to achieve serializable transactions."
-    },
-    {
-      "work": "The Notions of Consistency and Predicate Locks in a Database System",
-      "kind": "paper",
-      "year": 1976,
-      "how": "Introduces the two phases and shows why they are needed."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "arxiv.org",

@@ -13,25 +13,18 @@
     "stock sum over days wrong",
     "twenty hotel guests tonight and the same twenty tomorrow are not forty guests"
   ],
-  "examples": [
-    {
-      "work": "The Data Warehouse Toolkit",
-      "kind": "book",
-      "year": 1996,
-      "how": "Uses account balances and stock levels as examples."
-    }
-  ],
+  "examples": [],
   "sources": [
-    {
-      "title": "Fact table - Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Fact_table",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
     {
       "title": "Additive, Semi-Additive, and Non-Additive Facts - Kimball Group",
       "url": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/additive-semi-additive-non-additive-fact/",
-      "kind": "trade",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fact table",
+      "url": "https://en.wikipedia.org/wiki/Fact_table",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

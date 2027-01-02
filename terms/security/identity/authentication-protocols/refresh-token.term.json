@@ -13,20 +13,7 @@
     "long-lasting second token after login",
     "season card you show at the booth to get today's day ticket"
   ],
-  "examples": [
-    {
-      "work": "The OAuth 2.0 Authorization Framework (RFC 6749)",
-      "kind": "standard",
-      "year": 2012,
-      "how": "Defines the token and the request that exchanges it"
-    },
-    {
-      "work": "Auth0",
-      "kind": "software",
-      "year": null,
-      "how": "Can issue them to apps that need long sign-ins"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 6749: The OAuth 2.0 Authorization Framework",

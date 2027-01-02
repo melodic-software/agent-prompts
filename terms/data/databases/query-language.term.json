@@ -1,0 +1,37 @@
+{
+  "term": "Query language",
+  "aka": [],
+  "meaning": "The special written commands you use to ask a stored collection of information a precise question, such as all orders above 100.",
+  "definition": "Formal language for requesting, and often changing, data in a database or information system.",
+  "phrases": [
+    "commands to ask stored information precise questions",
+    "how do I write show all orders over 100",
+    "what kind of language is SQL",
+    "i want only last months unpaid invoices out of the system",
+    "the select from where stuff you type into mysql",
+    "i type a line in a black console and a table of results comes back",
+    "formal commands to fetch stored data",
+    "office worker asks how to talk to the records computer in its own words"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ciir.cs.umass.edu",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "hci.rwth-aachen.de",
+      "url": "https://hci.rwth-aachen.de/publications/huch2013a.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,20 +13,7 @@
     "top key protects lower keys",
     "the key to the key cabinet, not to any room"
   ],
-  "examples": [
-    {
-      "work": "AWS Key Management Service",
-      "kind": "software",
-      "year": null,
-      "how": "Keys held by the service protect the data keys of applications."
-    },
-    {
-      "work": "BitLocker",
-      "kind": "software",
-      "year": null,
-      "how": "One key protects the key that encrypts the drive."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Key encryption key, NIST glossary",

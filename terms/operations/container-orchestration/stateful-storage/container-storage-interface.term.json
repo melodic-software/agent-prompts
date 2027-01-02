@@ -29,10 +29,16 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Container Storage Interface (CSI) for Kubernetes GA",
-      "url": "https://kubernetes.io/blog/2019/01/15/container-storage-interface-ga/",
-      "kind": "official",
-      "checked": "2027-01-01"
+      "title": "supercharging kubernetes storage with csi",
+      "url": "https://blogs.vmware.com/tanzu/supercharging-kubernetes-storage-with-csi/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Zum Hauptinhalt springen",
+      "url": "https://www.netapp.com/de/learn/cvo-blg-container-storage-interface-the-foundation-of-k8s-storage/",
+      "kind": "trade",
+      "checked": "2027-01-02"
     }
   ]
 }

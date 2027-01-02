@@ -13,26 +13,7 @@
     "choose tone spot, amount and width",
     "a tailor takes in the sleeve at one spot only, do that to a song's tone"
   ],
-  "examples": [
-    {
-      "work": "Parametric Equalization",
-      "kind": "paper",
-      "year": 1972,
-      "how": "George Massenburg's paper presents the concept to audio engineers."
-    },
-    {
-      "work": "Equalizer APO",
-      "kind": "software",
-      "year": null,
-      "how": "Applies freely set bands to all sound of a Windows computer."
-    },
-    {
-      "work": "FabFilter Pro-Q",
-      "kind": "software",
-      "year": null,
-      "how": "Bands are dots that you drag on a frequency curve."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Spectral Selection, Audacity Manual",
@@ -47,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Equalization (audio) - Wikipedia",
+      "title": "Equalization (audio)",
       "url": "https://en.wikipedia.org/wiki/Equalization_(audio)",
       "kind": "reference",
       "checked": "2027-01-01"

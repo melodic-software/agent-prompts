@@ -13,14 +13,7 @@
     "serializable but later write seen first",
     "someone gets the reply without the question, like letters arriving in the wrong order"
   ],
-  "examples": [
-    {
-      "work": "CockroachDB",
-      "kind": "software",
-      "year": null,
-      "how": "Its makers describe this anomaly as possible under its consistency model."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CockroachDB's consistency model",

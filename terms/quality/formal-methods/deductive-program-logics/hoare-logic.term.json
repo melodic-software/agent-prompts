@@ -13,31 +13,18 @@
     "proof rules assignment sequence while",
     "bookkeeping for programs, each line must follow from the one before by a fixed rule"
   ],
-  "examples": [
-    {
-      "work": "An Axiomatic Basis for Computer Programming",
-      "kind": "paper",
-      "year": 1969,
-      "how": "Tony Hoare's paper that introduced the rules."
-    },
-    {
-      "work": "Software Foundations",
-      "kind": "website",
-      "year": null,
-      "how": "Online textbook that teaches the rules with machine-checked proofs."
-    }
-  ],
+  "examples": [],
   "sources": [
+    {
+      "title": "The Writings of Leslie Lamport",
+      "url": "https://lamport.azurewebsites.net/pubs/pubs.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
     {
       "title": "Hoare logic",
       "url": "https://en.wikipedia.org/wiki/Hoare_logic",
       "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "The Writings of Leslie Lamport",
-      "url": "https://lamport.azurewebsites.net/pubs/pubs.html",
-      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

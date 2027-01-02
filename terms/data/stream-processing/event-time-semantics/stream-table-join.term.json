@@ -13,26 +13,7 @@
     "fill in details on passing events",
     "receptionist looks up every arriving guest in the book and writes the room number on the card"
   ],
-  "examples": [
-    {
-      "work": "Designing Data-Intensive Applications",
-      "kind": "book",
-      "year": 2017,
-      "how": "Explains it as enriching activity events with user profiles."
-    },
-    {
-      "work": "Kafka Streams",
-      "kind": "software",
-      "year": null,
-      "how": "Can enrich a stream from a continuously updated table."
-    },
-    {
-      "work": "ksqlDB",
-      "kind": "software",
-      "year": null,
-      "how": "Lets users write it as an SQL join."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Join Event Streams with ksqlDB",

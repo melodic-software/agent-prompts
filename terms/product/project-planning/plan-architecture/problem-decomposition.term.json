@@ -1,0 +1,31 @@
+{
+  "term": "Problem decomposition",
+  "aka": ["decomposition"],
+  "meaning": "The task is too big to grasp at once, so you break it into smaller questions that you can answer one by one, and then put the answers together.",
+  "definition": "Splitting a complex problem into smaller subproblems solved separately, then combined.",
+  "phrases": [
+    "how to start when a task feels too big to solve",
+    "break a hard question into small ones I can actually answer",
+    "teacher told us to split the puzzle into smaller parts first",
+    "i stare at the assignment and do not know where to begin",
+    "fermi's question about piano tuners in chicago, guess people, pianos and hours separately",
+    "i write the big question on top and little ones under it like a tree",
+    "complex task into subproblems",
+    "how do you eat an elephant, one bite at a time, but for thinking"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "In Search of an Understandable Consensus Algorithm (Extended Version)",
+      "url": "https://raft.github.io/raft.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "web.mit.edu",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/14-recursion/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,20 +13,7 @@
     "many embeddings per document",
     "one blurry group photo or a portrait of each person, same question for my documents"
   ],
-  "examples": [
-    {
-      "work": "MUVERA: Multi-Vector Retrieval via Fixed Dimensional Encodings",
-      "kind": "paper",
-      "year": 2024,
-      "how": "Proposes a faster way to search documents that have many vectors each."
-    },
-    {
-      "work": "ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT",
-      "kind": "paper",
-      "year": 2020,
-      "how": "Keeps one vector for every token of a passage."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "ColPali (Hugging Face)",

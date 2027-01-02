@@ -13,20 +13,7 @@
     "announce happenings, others react later",
     "newspaper does not phone each reader, it prints the news and people react, for programs"
   ],
-  "examples": [
-    {
-      "work": "Fundamentals of Software Architecture",
-      "kind": "book",
-      "year": 2020,
-      "how": "Describes the style with its broker and mediator forms."
-    },
-    {
-      "work": "Apache Kafka",
-      "kind": "software",
-      "year": null,
-      "how": "Often carries the events between the parts of such systems."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Event-driven architecture style - Microsoft Learn",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Event-driven architecture - Wikipedia",
+      "title": "Event-driven architecture",
       "url": "https://en.wikipedia.org/wiki/Event-driven_architecture",
       "kind": "reference",
       "checked": "2027-01-01"

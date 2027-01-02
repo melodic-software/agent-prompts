@@ -15,24 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Death Stranding",
-      "kind": "game",
-      "year": 2019,
-      "how": "The hero drinks a real brand of energy drink in his room."
-    },
-    {
-      "work": "The Truman Show",
-      "kind": "film",
-      "year": 1998,
-      "how": "Characters praise products in the middle of conversations, as satire."
-    },
-    {
-      "work": "Wayne's World",
-      "kind": "film",
-      "year": 1992,
-      "how": "The heroes mock the practice while holding up branded products."
-    },
-    {
       "work": "E.T. the Extra-Terrestrial",
       "kind": "film",
       "year": 1982,
@@ -41,16 +23,22 @@
   ],
   "sources": [
     {
+      "title": "product placement",
+      "url": "https://www.shopify.com/id/blog/product-placement",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
       "title": "Product placement",
       "url": "https://en.wikipedia.org/wiki/Product_placement",
       "kind": "reference",
       "checked": "2027-01-01"
     },
     {
-      "title": "Advertising in video games",
-      "url": "https://en.wikipedia.com/wiki/Promogame",
+      "title": "Product Placement",
+      "url": "https://www.ebsco.com/research-starters/business-and-management/product-placement",
       "kind": "reference",
-      "checked": "2027-01-01"
+      "checked": "2027-01-02"
     }
   ]
 }

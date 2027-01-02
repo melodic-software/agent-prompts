@@ -13,20 +13,7 @@
     "per pod traffic handler, envoy",
     "bodyguard walks next to me everywhere and opens all my mail first"
   ],
-  "examples": [
-    {
-      "work": "Istio",
-      "kind": "software",
-      "year": null,
-      "how": "Its sidecar mode places an Envoy proxy beside each workload."
-    },
-    {
-      "work": "Linkerd",
-      "kind": "software",
-      "year": null,
-      "how": "Runs a small proxy of its own beside each pod."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Istio: Architecture",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "en.wikipedia.org",
+      "title": "Sidecar proxy",
       "url": "https://en.wikipedia.org/wiki/Sidecar_proxy",
       "kind": "reference",
       "checked": "2027-01-01"

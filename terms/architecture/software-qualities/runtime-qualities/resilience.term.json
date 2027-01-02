@@ -13,20 +13,7 @@
     "survive failures, keep core running, recover",
     "a boxer who takes a punch, wobbles and keeps fighting, but as a system"
   ],
-  "examples": [
-    {
-      "work": "Release It!",
-      "kind": "book",
-      "year": 2007,
-      "how": "Teaches patterns that stop failures from spreading."
-    },
-    {
-      "work": "Chaos Monkey",
-      "kind": "software",
-      "year": null,
-      "how": "Netflix tool that switches off running servers to prove the service copes."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Gray failures (AWS whitepaper: Advanced Multi-AZ Resilience Patterns)",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "High availability",
+      "title": "5 nines",
       "url": "https://www.wikipedia.org/wiki/5_nines",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,20 +13,7 @@
     "api expectations written by callers",
     "my restaurant tells the farm exactly which tomatoes, and they check every box against that"
   ],
-  "examples": [
-    {
-      "work": "Building Microservices",
-      "kind": "book",
-      "year": 2015,
-      "how": "Recommends consumer-driven contracts to reduce end-to-end tests."
-    },
-    {
-      "work": "Pact",
-      "kind": "software",
-      "year": null,
-      "how": "Tool family that records consumer expectations and verifies them against the provider."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Pact documentation",

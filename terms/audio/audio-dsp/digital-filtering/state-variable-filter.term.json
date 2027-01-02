@@ -1,0 +1,31 @@
+{
+  "term": "state-variable filter",
+  "aka": ["SVF"],
+  "meaning": "One tone-shaping circuit or piece of code that delivers the lows, the middle and the highs of a sound at the same time, each on its own output.",
+  "definition": "Filter topology built on two integrators, giving simultaneous low-pass, band-pass and high-pass outputs.",
+  "phrases": [
+    "one synth module with separate low, band and high outputs at once",
+    "tone control that stays stable when I sweep it very fast in code",
+    "circuit with two integrators that splits off bass and treble together",
+    "one knob should blend my synth from dark to bright, with all versions ready at once",
+    "the oberheim sem fades from dark to bright on one knob, which circuit does that",
+    "three jacks on one box: boomy, nasal and thin, all from the same sound",
+    "low, band, high outputs together",
+    "a dairy machine with separate spouts for cream and milk, but it sorts tones"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "faustlibraries.grame.fr",
+      "url": "https://faustlibraries.grame.fr/libs/filters/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "State variable filter",
+      "url": "https://en.wikipedia.org/wiki/State_variable_filter",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

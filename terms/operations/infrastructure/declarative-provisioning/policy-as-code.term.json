@@ -13,20 +13,7 @@
     "company rules as automatic tests",
     "as a lawyer i'd love laws that check themselves before anyone signs"
   ],
-  "examples": [
-    {
-      "work": "HashiCorp Sentinel",
-      "kind": "software",
-      "year": null,
-      "how": "Checks planned infrastructure changes against written rules before they are applied."
-    },
-    {
-      "work": "Open Policy Agent",
-      "kind": "software",
-      "year": null,
-      "how": "Evaluates rules written in the language Rego and returns decisions."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "HashiCorp Sentinel: Policy as Code",

@@ -13,25 +13,18 @@
     "customer data comes after sale",
     "the guest is already eating and reception still has no idea who he is"
   ],
-  "examples": [
-    {
-      "work": "The Data Warehouse Toolkit",
-      "kind": "book",
-      "year": 1996,
-      "how": "Explains placeholder rows for descriptions that are not known yet."
-    }
-  ],
+  "examples": [],
   "sources": [
-    {
-      "title": "Early-arriving fact - Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Early-arriving_fact",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
     {
       "title": "Late Arriving Dimensions - Kimball Group",
       "url": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/late-arriving-dimension/",
-      "kind": "trade",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Early-arriving fact",
+      "url": "https://en.wikipedia.org/wiki/Early-arriving_fact",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

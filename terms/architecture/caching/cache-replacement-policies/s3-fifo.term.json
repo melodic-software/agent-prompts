@@ -13,17 +13,10 @@
     "three static queues against one-hit wonders",
     "not the amazon storage one, the other s3 with three queues for memory"
   ],
-  "examples": [
-    {
-      "work": "FIFO queues are all you need for cache eviction",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Introduces the algorithm and compares it with other eviction algorithms."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Cache replacement policies (Wikipedia)",
+      "title": "Cache replacement policies",
       "url": "https://en.wikipedia.org/wiki/Cache_replacement_policies",
       "kind": "reference",
       "checked": "2027-01-01"

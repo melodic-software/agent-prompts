@@ -13,26 +13,7 @@
     "one next state per letter, recognizer",
     "board game without choices, each letter names the only square you can go to"
   ],
-  "examples": [
-    {
-      "work": "Compilers: Principles, Techniques, and Tools",
-      "kind": "book",
-      "year": 1986,
-      "how": "Uses these machines to split source code into tokens."
-    },
-    {
-      "work": "Finite Automata and Their Decision Problems",
-      "kind": "paper",
-      "year": 1959,
-      "how": "Rabin and Scott's classic paper on finite machines and their variants."
-    },
-    {
-      "work": "Flex",
-      "kind": "software",
-      "year": null,
-      "how": "Generates text scanners driven by such a machine."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "UAX #29: Unicode Text Segmentation",

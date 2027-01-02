@@ -1,0 +1,37 @@
+{
+  "term": "Secondary on-call",
+  "aka": ["secondary responder", "backup on-call"],
+  "meaning": "The backup person for emergency duty, whose phone rings only if the first one does not answer or needs help.",
+  "definition": "Backup on-call responder who covers unacknowledged pages and assists the primary on-call.",
+  "phrases": [
+    "what if the person on emergency duty sleeps through the alarm",
+    "need a backup for whoever answers alarms this week",
+    "I am second in line for emergencies tonight",
+    "i'm alone on duty this weekend, what if my battery dies",
+    "the understudy who only plays if the star is ill, but for night alarms",
+    "my phone stays quiet unless the first colleague doesn't pick up",
+    "reserve person for alarms, second call",
+    "spare goalkeeper on the bench, what's he called when it's about servers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Being On-Call (Site Reliability Engineering)",
+      "url": "https://sre.google/sre-book/being-on-call/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "docs.pagerduty.com",
+      "url": "https://docs.pagerduty.com/incident-management/schedules/schedule-examples",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "atlassian.com",
+      "url": "https://www.atlassian.com/incident-management/on-call",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

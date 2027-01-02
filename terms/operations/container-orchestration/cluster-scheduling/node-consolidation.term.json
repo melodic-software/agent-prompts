@@ -1,0 +1,31 @@
+{
+  "term": "Node consolidation",
+  "aka": ["workload consolidation", "cluster consolidation"],
+  "meaning": "Many rented machines are half empty, so the running programs are moved closer together and the machines that are no longer needed are switched off.",
+  "definition": "Repacking pods onto fewer or cheaper nodes and removing the surplus.",
+  "phrases": [
+    "our cloud servers are mostly idle, pack the programs onto fewer machines",
+    "automatically remove half-empty servers to lower the bill",
+    "Karpenter keeps replacing my servers with fewer or cheaper ones",
+    "twelve nodes at 15 percent load each, our cloud bill is silly, squeeze them together",
+    "google gke has an optimize-utilization profile that clears out nearly empty nodes sooner",
+    "at night i see pods being shifted and afterwards three nodes are gone",
+    "merge underused nodes, delete leftovers",
+    "last guests in the restaurant get moved to one room so the others can be locked"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Disruption: Karpenter documentation",
+      "url": "https://karpenter.sh/docs/concepts/disruption/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "docs.cloud.google.com",
+      "url": "https://docs.cloud.google.com/kubernetes-engine/docs/concepts/about-custom-compute-classes",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

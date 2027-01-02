@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Theaters",
-      "kind": "photo",
-      "year": 1978,
-      "how": "Hiroshi Sugimoto records a whole film per picture; the screen glows white."
-    },
-    {
       "work": "Boulevard du Temple",
       "kind": "photo",
       "year": 1838,
@@ -29,16 +23,22 @@
   ],
   "sources": [
     {
-      "title": "Long-exposure photography - Wikipedia",
+      "title": "How to capture long exposure photos:",
+      "url": "https://www.adobe.com/uk/creativecloud/photography/technique/long-exposure.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Long-exposure photography",
       "url": "https://en.wikipedia.org/wiki/Long-exposure_photography",
       "kind": "reference",
       "checked": "2027-01-01"
     },
     {
-      "title": "en.wikipedia.com",
-      "url": "https://en.wikipedia.com/wiki/Prevalent",
-      "kind": "reference",
-      "checked": "2027-01-01"
+      "title": "The Ultimate Guide to Learning Photography: Long Exposure",
+      "url": "https://www.creativelive.com/learn/photography-guides/long-exposure",
+      "kind": "trade",
+      "checked": "2027-01-02"
     }
   ]
 }

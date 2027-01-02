@@ -1,0 +1,37 @@
+{
+  "term": "Event-driven invalidation",
+  "aka": ["event-based invalidation"],
+  "meaning": "As soon as the original data changes, a message goes out that makes every system throw away its outdated copy, instead of waiting until the copy gets too old.",
+  "definition": "Cache invalidation triggered by data change events, whose consumers remove or refresh affected entries.",
+  "phrases": [
+    "throw away old copies automatically the moment the price changes",
+    "other services still show old data after we update a product",
+    "send a message on every change so that stored copies get removed",
+    "stock count is wrong in five services for minutes, they should hear about a sale immediately",
+    "kafka topic says product updated and every service drops its entry",
+    "i change a price and a second later all the other apps forget the old one",
+    "pub/sub message clears old entries",
+    "bell rings when the menu changes, and every waiter tears up his notes"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Redis: Cache invalidation",
+      "url": "https://redis.io/glossary/cache-invalidation/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "New:Upstash has a remote MCP server",
+      "url": "https://upstash.com/kb/cache-invalidation",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Data invalidation",
+      "url": "https://www.ibm.com/docs/SSTVLU_7.1.1/com.ibm.websphere.extremescale.doc/cxsinvalid.html",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

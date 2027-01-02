@@ -13,20 +13,7 @@
     "ask issuer if token still active",
     "teacher phones home to ask if this sick note is real and still counts"
   ],
-  "examples": [
-    {
-      "work": "OAuth 2.0 Token Introspection (RFC 7662)",
-      "kind": "standard",
-      "year": 2015,
-      "how": "Defines the request and its answer"
-    },
-    {
-      "work": "Keycloak",
-      "kind": "software",
-      "year": null,
-      "how": "Offers an address where services can check tokens"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 7662: OAuth 2.0 Token Introspection",

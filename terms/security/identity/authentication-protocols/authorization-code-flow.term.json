@@ -13,14 +13,7 @@
     "swap one-time code for permission",
     "like a cloakroom slip you hand in once at the back door for the real thing"
   ],
-  "examples": [
-    {
-      "work": "OAuth 2.0 (RFC 6749)",
-      "kind": "standard",
-      "year": 2012,
-      "how": "Defines this flow as one of its grants."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 6749: The OAuth 2.0 Authorization Framework",

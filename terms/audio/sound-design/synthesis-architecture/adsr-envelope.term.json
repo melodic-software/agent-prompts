@@ -1,0 +1,43 @@
+{
+  "term": "ADSR envelope",
+  "aka": ["ADSR", "attack decay sustain release"],
+  "meaning": "You decide how quickly a note swells when a key is pressed, how far it settles, how loud it stays, and how slowly it fades after letting go.",
+  "definition": "Envelope with attack, decay, sustain and release stages, shaping a parameter, typically amplitude, over each note.",
+  "phrases": [
+    "my synth note stops too suddenly when I release the key",
+    "make a keyboard sound fade in slowly like strings",
+    "the four sliders on a synthesizer that shape each note",
+    "my piano patch sounds like an organ because it never dies away",
+    "the part of a roland juno that decides how a note comes and goes",
+    "i let go of the key but the sound hangs on far too long",
+    "note start, hold and fade settings",
+    "a tone sprouts, grows, stays and wilts like my tomatoes, where do i set that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "ableton.com",
+      "url": "https://www.ableton.com/en/live-manual/12/live-instrument-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "faustlibraries.grame.fr",
+      "url": "https://faustlibraries.grame.fr/libs/envelopes/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ADSR envelope",
+      "url": "https://en.wikipedia.org/wiki/ADSR_envelope",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "teachmeaudio.com",
+      "url": "https://www.teachmeaudio.com/recording/sound-reproduction/envelopes",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

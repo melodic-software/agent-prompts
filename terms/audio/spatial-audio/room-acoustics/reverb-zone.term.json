@@ -1,0 +1,25 @@
+{
+  "term": "Reverb zone",
+  "aka": ["reverb volume"],
+  "meaning": "When you walk into a marked area in a game, such as a cave, all sounds start to ring like in that place, and stop when you leave.",
+  "definition": "Defined region of a game level that applies a reverb setting while the audio listener is inside.",
+  "phrases": [
+    "footsteps should sound echoey only when the player is inside the cave",
+    "change the room sound when the character enters a building",
+    "games where walking into a tunnel makes everything ring",
+    "only the sewer part of my map should ring, not the street above",
+    "the unity sphere you put in a cave, with presets like bathroom and hangar",
+    "i step over a line into the church and my shoes get all boomy",
+    "area in level with own echo",
+    "can i draw a circle on the map where everybody sounds like in the shower"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Unity Manual: Reverb Zones",
+      "url": "https://docs.unity3d.com/Manual/class-AudioReverbZone.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

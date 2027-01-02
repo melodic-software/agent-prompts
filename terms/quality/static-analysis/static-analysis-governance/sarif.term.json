@@ -13,26 +13,7 @@
     "standard file for scanner results",
     "the sheriff file that the code scanner exports, or seraph, something like that"
   ],
-  "examples": [
-    {
-      "work": "SARIF Version 2.1.0",
-      "kind": "standard",
-      "year": 2020,
-      "how": "The OASIS standard that defines the format."
-    },
-    {
-      "work": "CodeQL",
-      "kind": "software",
-      "year": null,
-      "how": "Can write its analysis results in this format."
-    },
-    {
-      "work": "GitHub code scanning",
-      "kind": "software",
-      "year": null,
-      "how": "Accepts these files from other tools and shows their findings."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Static Analysis Results Interchange Format (SARIF) Version 2.1.0, OASIS",

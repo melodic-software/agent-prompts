@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "ISO 31700-1",
-      "kind": "standard",
-      "year": 2023,
-      "how": "Sets requirements for consumer products and services that follow this approach."
-    },
-    {
       "work": "General Data Protection Regulation",
       "kind": "standard",
       "year": 2016,
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Privacy by design (Wikipedia)",
+      "title": "Privacy by design",
       "url": "https://en.wikipedia.org/wiki/Privacy_by_design",
       "kind": "reference",
       "checked": "2027-01-01"

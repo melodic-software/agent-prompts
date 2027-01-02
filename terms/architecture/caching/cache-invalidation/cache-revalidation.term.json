@@ -13,20 +13,7 @@
     "check stale copy with server",
     "phone the shop to ask if last week's price list still counts before i use it"
   ],
-  "examples": [
-    {
-      "work": "RFC 9111: HTTP Caching",
-      "kind": "standard",
-      "year": 2022,
-      "how": "Defines how caches validate stored responses."
-    },
-    {
-      "work": "Next.js",
-      "kind": "software",
-      "year": null,
-      "how": "Uses the word for refreshing stored pages and data."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Keeping things fresh with stale-while-revalidate, web.dev",

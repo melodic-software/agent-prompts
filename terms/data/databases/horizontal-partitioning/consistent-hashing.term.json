@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Dynamo: Amazon's Highly Available Key-value Store",
-      "kind": "paper",
-      "year": 2007,
-      "how": "Partitions data this way, with virtual nodes."
-    },
-    {
-      "work": "Consistent Hashing and Random Trees",
-      "kind": "paper",
-      "year": 1997,
-      "how": "Introduces the technique for web caches."
-    },
-    {
       "work": "Apache Cassandra",
       "kind": "software",
       "year": null,
@@ -41,13 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "par.nsf.gov",
-      "url": "https://par.nsf.gov/servlets/purl/10297716",
-      "kind": "academic",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Consistent hashing (Wikipedia)",
+      "title": "Consistent hashing",
       "url": "https://en.wikipedia.org/wiki/Consistent_hashing",
       "kind": "reference",
       "checked": "2027-01-01"

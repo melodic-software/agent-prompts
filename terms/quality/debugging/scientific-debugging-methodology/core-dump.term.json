@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "GDB",
-      "kind": "software",
-      "year": null,
-      "how": "Opens one to show where the program stopped."
-    },
-    {
       "work": "Linux",
       "kind": "software",
       "year": null,
@@ -29,14 +23,14 @@
   ],
   "sources": [
     {
-      "title": "Core dump, Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Core_dump",
-      "kind": "reference",
+      "title": "core(5), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man5/core.5.html",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "core(5), Linux manual page",
-      "url": "https://man7.org/linux/man-pages/man5/core.5.html",
+      "title": "Core dump",
+      "url": "https://en.wikipedia.org/wiki/Core_dump",
       "kind": "reference",
       "checked": "2027-01-01"
     }

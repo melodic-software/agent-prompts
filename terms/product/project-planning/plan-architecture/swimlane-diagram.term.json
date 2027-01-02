@@ -1,0 +1,56 @@
+{
+  "term": "Swimlane diagram",
+  "aka": ["cross-functional flowchart"],
+  "meaning": "A drawing of a procedure with one row for each person or department, so you see who does each step and where work changes hands.",
+  "definition": "Flowchart divided into lanes per person, team or system, placing each step with its performer.",
+  "phrases": [
+    "chart with rows for each department and arrows crossing between them",
+    "show who does which step when an order comes in",
+    "find where work gets handed back and forth between teams",
+    "nobody knows whose turn it is in our approval process, want to draw it",
+    "microsoft visio template with horizontal bands for customer, sales and warehouse",
+    "boxes and arrows that jump from one stripe to another stripe",
+    "flow chart split by responsible person",
+    "nurse wants to draw a patient's path, one strip each for reception, doctor and lab"
+  ],
+  "examples": [
+    {
+      "work": "BPMN",
+      "kind": "standard",
+      "year": 2004,
+      "how": "Uses pools and lanes to show who performs each step."
+    },
+    {
+      "work": "Improving Performance",
+      "kind": "book",
+      "year": 1990,
+      "how": "Rummler and Brache use charts with a band for each function."
+    },
+    {
+      "work": "Microsoft Visio",
+      "kind": "software",
+      "year": null,
+      "how": "Offers templates for flowcharts divided into bands by role."
+    }
+  ],
+  "sources": [
+    {
+      "title": "- Resource library",
+      "url": "https://www.figma.com/resource-library/what-is-a-swimlane-diagram/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Swimlane",
+      "url": "https://en.wikipedia.org/wiki/Swimlane",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "swimlane diagram",
+      "url": "https://www.atlassian.com/work-management/project-management/project-planning/swimlane-diagram",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

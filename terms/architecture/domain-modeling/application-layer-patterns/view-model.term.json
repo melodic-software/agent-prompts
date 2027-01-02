@@ -13,20 +13,7 @@
     "class with ready-to-show page data",
     "kitchen sends out a finished plate, not the whole pantry, for web pages"
   ],
-  "examples": [
-    {
-      "work": "Android Jetpack",
-      "kind": "software",
-      "year": null,
-      "how": "Offers a class that holds the state of a screen."
-    },
-    {
-      "work": "ASP.NET Core",
-      "kind": "software",
-      "year": null,
-      "how": "Controllers commonly pass such an object to a page template."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Views in ASP.NET Core MVC",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Model-view-viewmodel",
+      "title": "Model–view–viewmodel",
       "url": "https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel",
       "kind": "reference",
       "checked": "2027-01-01"

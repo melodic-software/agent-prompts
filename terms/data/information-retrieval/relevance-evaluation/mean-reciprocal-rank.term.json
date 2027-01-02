@@ -13,14 +13,7 @@
     "one divided by position, averaged",
     "quiz show host asking, how do i score how early the right guess came"
   ],
-  "examples": [
-    {
-      "work": "MS MARCO",
-      "kind": "website",
-      "year": null,
-      "how": "Its passage ranking leaderboard compares systems by this measure."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Distractor Generation in Multiple-Choice Tasks: A Survey of Methods, Datasets, and Evaluation",

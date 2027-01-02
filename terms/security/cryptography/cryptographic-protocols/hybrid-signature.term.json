@@ -13,14 +13,7 @@
     "old and quantum proof signing together",
     "stamp the letter with the wax seal and the new hologram, a faker has to copy both"
   ],
-  "examples": [
-    {
-      "work": "Terminology for Post-Quantum Traditional Hybrid Schemes (RFC 9794)",
-      "kind": "standard",
-      "year": 2025,
-      "how": "Defines the vocabulary for combining classical and post-quantum algorithms."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Hybrid signature spectrums",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Post-quantum cryptography, Wikipedia",
+      "title": "Post-quantum cryptography",
       "url": "https://en.wikipedia.org/wiki/Post-quantum_cryptography",
       "kind": "reference",
       "checked": "2027-01-01"

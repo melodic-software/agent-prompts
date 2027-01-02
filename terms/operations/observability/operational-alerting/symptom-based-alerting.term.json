@@ -13,20 +13,7 @@
     "page on user impact, not machines",
     "fire brigade: come when somebody smells smoke, not because the oven is on"
   ],
-  "examples": [
-    {
-      "work": "Site Reliability Engineering",
-      "kind": "book",
-      "year": 2016,
-      "how": "Its monitoring chapter separates symptoms from causes."
-    },
-    {
-      "work": "Prometheus",
-      "kind": "software",
-      "year": null,
-      "how": "Its documentation advises alerting on symptoms that hurt users."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Alerting | Prometheus",
@@ -37,7 +24,7 @@
     {
       "title": "dora.dev",
       "url": "https://dora.dev/capabilities/monitoring-and-observability/",
-      "kind": "trade",
+      "kind": "official",
       "checked": "2027-01-01"
     }
   ]

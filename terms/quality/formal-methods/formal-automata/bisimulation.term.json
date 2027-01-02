@@ -1,0 +1,44 @@
+{
+  "term": "Bisimulation",
+  "aka": [],
+  "meaning": "Two systems count as the same if each can copy any move the other makes, and after every move they can still keep copying each other.",
+  "definition": "Binary relation between state transition systems whose related states simulate each other's transitions.",
+  "phrases": [
+    "are these two state diagrams the same if nobody can tell them apart",
+    "replace a big model with a smaller one that behaves identically",
+    "two machines that mirror each other step for step",
+    "i rewrote the vending machine logic and want to show no user could ever notice",
+    "robin milner's coffee and tea machine that takes a coin and then may not let you choose",
+    "two graphs, i move in one, you answer in the other, and you never get stuck",
+    "same behavior, mutual imitation, state graphs",
+    "copycat game between two robots where neither ever runs out of answers"
+  ],
+  "examples": [
+    {
+      "work": "Principles of Model Checking",
+      "kind": "book",
+      "year": 2008,
+      "how": "Uses it to compare and shrink system models."
+    }
+  ],
+  "sources": [
+    {
+      "title": "mcrl2.org",
+      "url": "https://www.mcrl2.org/web/user_manual/fundamentals/basic_modelling.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bisimulation",
+      "url": "https://en.wikipedia.org/wiki/Bisimulation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "plato.stanford.edu",
+      "url": "https://plato.stanford.edu/entries/logic-dynamic/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

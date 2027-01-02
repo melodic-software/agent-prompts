@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "LinkedIn data breach",
-      "kind": "event",
-      "year": 2012,
-      "how": "Leaked hashes lacked it, so many passwords were cracked quickly."
-    },
-    {
       "work": "bcrypt",
       "kind": "software",
       "year": null,
@@ -29,7 +23,7 @@
   ],
   "sources": [
     {
-      "title": "Salt (cryptography), Wikipedia",
+      "title": "Salt (cryptography)",
       "url": "https://en.wikipedia.org/wiki/Salt_(cryptography)",
       "kind": "reference",
       "checked": "2027-01-01"

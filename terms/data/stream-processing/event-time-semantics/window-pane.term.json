@@ -13,26 +13,7 @@
     "numbered deliveries for the same hour",
     "not the glass one, more the early, main and late edition of the same newspaper"
   ],
-  "examples": [
-    {
-      "work": "Streaming Systems",
-      "kind": "book",
-      "year": 2018,
-      "how": "Uses the word for each result that a window sends out."
-    },
-    {
-      "work": "The Dataflow Model",
-      "kind": "paper",
-      "year": 2015,
-      "how": "Discusses how successive results of one window relate."
-    },
-    {
-      "work": "Apache Beam",
-      "kind": "software",
-      "year": null,
-      "how": "Gives each result details such as its index and timing."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Apache Beam Programming Guide",

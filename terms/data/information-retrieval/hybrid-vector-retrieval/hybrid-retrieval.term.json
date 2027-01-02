@@ -13,20 +13,7 @@
     "keywords plus meaning, one list",
     "like asking the strict clerk and the clever one, then putting their tips together"
   ],
-  "examples": [
-    {
-      "work": "Azure AI Search",
-      "kind": "software",
-      "year": null,
-      "how": "Runs text and vector queries together and merges the results."
-    },
-    {
-      "work": "Weaviate",
-      "kind": "software",
-      "year": null,
-      "how": "Combines keyword and vector search in one query."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Hybrid search",

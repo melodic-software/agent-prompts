@@ -13,14 +13,7 @@
     "balanced pods per zone, max skew",
     "pour the juice so no glass gets more than a finger above the others"
   ],
-  "examples": [
-    {
-      "work": "Kubernetes",
-      "kind": "software",
-      "year": null,
-      "how": "Pods can declare how evenly they are spread across zones and nodes."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Pod Topology Spread Constraints",

@@ -13,20 +13,7 @@
     "aes every block alone same output",
     "every same lego brick gets the same paint, so you still see it is a house"
   ],
-  "examples": [
-    {
-      "work": "Adobe data breach",
-      "kind": "event",
-      "year": 2013,
-      "how": "Leaked passwords had been encrypted this way, so equal ones were visible."
-    },
-    {
-      "work": "Encryptic (xkcd 1286)",
-      "kind": "comic",
-      "year": 2013,
-      "how": "Jokes that leaked passwords with equal blocks make a giant crossword."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "NIST SP 800-38A: Recommendation for Block Cipher Modes of Operation",

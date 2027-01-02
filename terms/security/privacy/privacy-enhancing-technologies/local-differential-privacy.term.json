@@ -13,20 +13,7 @@
     "randomized answers on device, correct totals",
     "class poll where everybody sometimes fibs, but the teacher still gets the right count"
   ],
-  "examples": [
-    {
-      "work": "RAPPOR: Randomized Aggregatable Privacy-Preserving Ordinal Response",
-      "kind": "paper",
-      "year": 2014,
-      "how": "Google's method for collecting browser statistics through randomized answers."
-    },
-    {
-      "work": "iOS",
-      "kind": "software",
-      "year": null,
-      "how": "Randomizes some usage data on the device before it reaches Apple."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Federated Analytics: Collaborative Data Science without Data Collection",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Local differential privacy (Wikipedia)",
+      "title": "Local differential privacy",
       "url": "https://en.wikipedia.org/wiki/Local_differential_privacy",
       "kind": "reference",
       "checked": "2027-01-01"

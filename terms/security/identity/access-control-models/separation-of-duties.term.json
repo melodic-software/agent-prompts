@@ -13,20 +13,7 @@
     "same person can't request and approve",
     "one kid cuts the cake and the other picks first, but for office money"
   ],
-  "examples": [
-    {
-      "work": "NIST SP 800-53",
-      "kind": "standard",
-      "year": 2005,
-      "how": "Lists it among its access controls"
-    },
-    {
-      "work": "SAP Access Control",
-      "kind": "software",
-      "year": null,
-      "how": "Finds users who hold conflicting business permissions"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "PCI SSC Glossary",

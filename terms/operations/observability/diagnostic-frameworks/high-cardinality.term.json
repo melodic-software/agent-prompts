@@ -13,20 +13,7 @@
     "field with very many unique values",
     "phone book versus traffic light: a list where nearly every entry is different"
   ],
-  "examples": [
-    {
-      "work": "Observability Engineering",
-      "kind": "book",
-      "year": 2022,
-      "how": "Explains why fields with many unique values matter for finding problems."
-    },
-    {
-      "work": "Honeycomb",
-      "kind": "software",
-      "year": null,
-      "how": "Lets engineers group events by fields such as user ID."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "High cardinality, Honeycomb documentation",

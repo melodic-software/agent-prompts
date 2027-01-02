@@ -1,0 +1,49 @@
+{
+  "term": "Dataset",
+  "aka": ["data set"],
+  "meaning": "A bundle of records that belong together, such as all weather readings of a year, downloaded and studied as one package.",
+  "definition": "Collection of related data treated as one unit for analysis, exchange or model training.",
+  "phrases": [
+    "download a collection of labeled photos for training",
+    "all weather measurements of one year in one package",
+    "where to get example records to practice analysis",
+    "i want to try machine learning but have nothing to feed it",
+    "the titanic passenger list everyone uses on kaggle",
+    "i downloaded a zip with thousands of rows about iris flowers",
+    "collection of related records for analysis",
+    "my child needs a pile of numbers about dogs for a school project"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Hitchhiker’s Guide to Scaling Law Estimation",
+      "url": "https://arxiv.org/html/2410.11840v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "techpolicylab.uw.edu",
+      "url": "https://techpolicylab.uw.edu/wp-content/uploads/2026/02/2508.17465v1.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data documents (IEKO)",
+      "url": "https://www.isko.org/cyclo/data_documents.htm",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "bura.brunel.ac.uk",
+      "url": "https://bura.brunel.ac.uk/bitstream/2438/30775/1/FulltextThesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

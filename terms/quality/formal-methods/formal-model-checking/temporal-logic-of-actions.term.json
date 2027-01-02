@@ -13,31 +13,18 @@
     "primed variables, step formula, lamport",
     "diary rule that compares every page with the next page, forever"
   ],
-  "examples": [
-    {
-      "work": "Specifying Systems",
-      "kind": "book",
-      "year": 2002,
-      "how": "Leslie Lamport builds his specification language on this logic."
-    },
-    {
-      "work": "The Temporal Logic of Actions",
-      "kind": "paper",
-      "year": 1994,
-      "how": "Leslie Lamport presents the logic and its proof rules."
-    }
-  ],
+  "examples": [],
   "sources": [
+    {
+      "title": "The Writings of Leslie Lamport",
+      "url": "https://lamport.azurewebsites.net/pubs/pubs.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
     {
       "title": "Temporal logic of actions",
       "url": "https://en.wikipedia.org/wiki/Temporal_logic_of_actions",
       "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "The Writings of Leslie Lamport",
-      "url": "https://lamport.azurewebsites.net/pubs/pubs.html",
-      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

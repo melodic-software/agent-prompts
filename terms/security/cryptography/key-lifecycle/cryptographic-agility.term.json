@@ -13,14 +13,7 @@
     "swap encryption algorithm easily later",
     "build the door so that you can change the lock without buying a new door"
   ],
-  "examples": [
-    {
-      "work": "RFC 7696",
-      "kind": "standard",
-      "year": 2015,
-      "how": "Gives guidelines for making internet protocols able to change algorithms."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 7696: Guidelines for Cryptographic Algorithm Agility and Selecting Mandatory-to-Implement Algorithms",

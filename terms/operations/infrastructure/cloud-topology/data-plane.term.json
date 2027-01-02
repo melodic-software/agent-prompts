@@ -13,20 +13,7 @@
     "part that forwards actual traffic",
     "the trains and rails, not the dispatcher's office, in computer networks"
   ],
-  "examples": [
-    {
-      "work": "Envoy",
-      "kind": "software",
-      "year": null,
-      "how": "Carries the traffic between services in many service meshes."
-    },
-    {
-      "work": "Istio",
-      "kind": "software",
-      "year": null,
-      "how": "Separates the proxies that carry traffic from the part that configures them."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Control planes and data planes, AWS Fault Isolation Boundaries",

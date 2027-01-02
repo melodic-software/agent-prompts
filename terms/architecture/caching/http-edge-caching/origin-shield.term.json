@@ -13,20 +13,7 @@
     "single cdn hub before my server",
     "all branch shops order through one central warehouse so the farmer gets a single call"
   ],
-  "examples": [
-    {
-      "work": "Amazon CloudFront",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as an optional additional layer in front of the origin."
-    },
-    {
-      "work": "Fastly",
-      "kind": "software",
-      "year": null,
-      "how": "Lets customers choose one location that fetches for all the others."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Amazon CloudFront: Origin Shield",

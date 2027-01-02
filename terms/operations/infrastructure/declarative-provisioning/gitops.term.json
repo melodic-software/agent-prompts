@@ -1,0 +1,31 @@
+{
+  "term": "GitOps",
+  "aka": [],
+  "meaning": "The wanted state of all our servers is written in files with full change history. A program keeps comparing and makes the real servers match those files.",
+  "definition": "Operating model in which agents continuously reconcile running systems with declarative desired state held in Git.",
+  "phrases": [
+    "I changed a server by hand and something changed it back",
+    "change servers only through reviewed files, never by hand",
+    "Argo CD says the cluster is out of sync with the files",
+    "nobody knows who changed what on our servers, want it all written down and applied by itself",
+    "flux watches our repository and sets up the cluster like it says there",
+    "i merge a text file and a minute later the servers look like the file says",
+    "repository controls cluster state automatically",
+    "a thermostat holds the temperature i set, want that for a room of servers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "OpenGitOps",
+      "url": "https://opengitops.dev/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "octopus.com",
+      "url": "https://octopus.com/devops/gitops/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

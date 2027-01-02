@@ -1,0 +1,49 @@
+{
+  "term": "Quasi-experiment",
+  "aka": ["quasi-experimental design"],
+  "meaning": "You want to know whether a change caused something but cannot assign people by lottery, so you compare groups that already differ, such as two towns.",
+  "definition": "Study estimating causal effects without random assignment, using nonequivalent comparison groups or before-after data.",
+  "phrases": [
+    "we can't randomly split customers, how do we still measure the effect",
+    "prove a new law worked by comparing it with a neighboring state",
+    "one school got the program and another did not, can I compare",
+    "the boss already chose which stores get the new layout, can i still learn something",
+    "television reached one canadian town years after its neighbors, researchers compared the kids",
+    "people picked their own group, so i compare the ones who look most alike",
+    "comparison without drawing lots",
+    "vet here: can't draw lots, so i compare farms that vaccinate with others"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Quasi-Experimental Research",
+      "url": "https://open.maricopa.edu/brownresearchmethods/part/quasi-experimental-research/",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "quasiexperimental design",
+      "url": "https://sk.sagepub.com/ency/edvol/embed/researchdesign/chpt/quasiexperimental-design",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "writing.colostate.edu",
+      "url": "https://writing.colostate.edu/guides/pdfs/guide64.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Quasi-experiment",
+      "url": "https://en.wikipedia.org/wiki/Quasi-experiment",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RESEARCH STARTER",
+      "url": "https://www.ebsco.com/research-starters/health-and-medicine/quasi-experimental-designs",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

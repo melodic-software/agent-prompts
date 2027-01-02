@@ -13,20 +13,7 @@
     "score question and text jointly, slow",
     "like a judge who hears both sides in the same room, not from separate letters"
   ],
-  "examples": [
-    {
-      "work": "Passage Re-ranking with BERT",
-      "kind": "paper",
-      "year": 2019,
-      "how": "Feeds query and passage together into BERT to score passages."
-    },
-    {
-      "work": "Sentence Transformers",
-      "kind": "software",
-      "year": null,
-      "how": "Python library with ready models that score pairs of texts."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Retrieve and re-rank, Sentence Transformers documentation",

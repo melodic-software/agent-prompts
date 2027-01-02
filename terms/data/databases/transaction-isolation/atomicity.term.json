@@ -13,20 +13,7 @@
     "everything or nothing, no halves",
     "both say yes or nobody is married, i want that for saving data"
   ],
-  "examples": [
-    {
-      "work": "Designing Data-Intensive Applications",
-      "kind": "book",
-      "year": 2017,
-      "how": "Discusses it as the ability to abort and discard all writes."
-    },
-    {
-      "work": "SQLite",
-      "kind": "software",
-      "year": null,
-      "how": "Its transactions apply completely or not at all, even after power loss."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "arxiv.org",

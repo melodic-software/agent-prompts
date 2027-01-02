@@ -1,0 +1,39 @@
+{
+  "term": "Step sequencer",
+  "aka": [],
+  "meaning": "A row of boxes, one for each short slice of time. You switch boxes on, and the machine plays them from left to right, over and over, as a beat.",
+  "definition": "Sequencer that plays sounds assigned to equal time steps in a repeating loop.",
+  "phrases": [
+    "drum machine with sixteen buttons that light up one after another",
+    "I want to build a beat by switching squares on and off",
+    "putting notes on a grid in Mario Paint to make a tune",
+    "i can't drum in time, i'd rather tap in squares and let it loop",
+    "the part of fl studio where you click little buttons to place kicks and snares",
+    "a light runs along the sixteen pads and goes boom at each lit one",
+    "grid buttons looping beat maker",
+    "looks like the punch card on my loom, only it makes drum sounds"
+  ],
+  "examples": [
+    {
+      "work": "Roland TR-808",
+      "kind": "device",
+      "year": null,
+      "how": "Sixteen buttons along the bottom set where each drum hits."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ableton.com",
+      "url": "https://www.ableton.com/en/live-manual/12/using-push-2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Step sequencer",
+      "url": "https://en.wikipedia.org/wiki/Step_sequencer",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

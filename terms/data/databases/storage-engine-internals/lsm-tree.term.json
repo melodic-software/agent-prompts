@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "The Log-Structured Merge-Tree (LSM-Tree)",
-      "kind": "paper",
-      "year": 1996,
-      "how": "Introduces the structure and its name."
-    },
-    {
       "work": "Apache Cassandra",
       "kind": "software",
       "year": null,

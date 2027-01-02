@@ -19,12 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Reads and changes data pages in this memory area."
-    },
-    {
-      "work": "MySQL",
-      "kind": "software",
-      "year": null,
-      "how": "Its InnoDB engine caches table and index data this way."
     }
   ],
   "sources": [
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "mmap (Wikipedia)",
+      "title": "Mmap",
       "url": "https://en.wikipedia.org/wiki/Mmap",
       "kind": "reference",
       "checked": "2027-01-01"

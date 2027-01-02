@@ -13,20 +13,7 @@
     "send now arrive at set time",
     "give the postman a birthday card today and he brings it on the right day"
   ],
-  "examples": [
-    {
-      "work": "Amazon SQS",
-      "kind": "software",
-      "year": null,
-      "how": "Messages in standard queues can have their own delay."
-    },
-    {
-      "work": "Azure Service Bus",
-      "kind": "software",
-      "year": null,
-      "how": "Senders can set a time at which a message becomes available."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Message sequencing and timestamps - Azure Service Bus",

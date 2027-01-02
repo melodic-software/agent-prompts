@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "Diablo IV Server Slam",
-      "kind": "event",
-      "year": 2023,
-      "how": "Players were invited to put the servers under load before launch."
-    },
-    {
       "work": "Apache JMeter",
       "kind": "software",
       "year": null,
       "how": "Simulates many users of a website or service."
-    },
-    {
-      "work": "Locust",
-      "kind": "software",
-      "year": null,
-      "how": "Simulates crowds of users described in Python code."
     }
   ],
   "sources": [

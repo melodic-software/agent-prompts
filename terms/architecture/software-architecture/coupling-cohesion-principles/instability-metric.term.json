@@ -13,20 +13,7 @@
     "arrows out divided by all arrows",
     "does this part lean on others or do others lean on it, as a grade"
   ],
-  "examples": [
-    {
-      "work": "Fundamentals of Software Architecture",
-      "kind": "book",
-      "year": 2020,
-      "how": "Explains it together with abstractness and the main sequence."
-    },
-    {
-      "work": "NDepend",
-      "kind": "software",
-      "year": null,
-      "how": "Plots packages by instability and abstractness."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "ArchUnit User Guide",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Software package metrics - Wikipedia",
+      "title": "Software package metrics",
       "url": "https://en.wikipedia.org/wiki/Software_package_metrics",
       "kind": "reference",
       "checked": "2027-01-01"

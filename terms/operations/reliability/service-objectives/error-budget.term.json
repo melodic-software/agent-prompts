@@ -1,0 +1,37 @@
+{
+  "term": "Error budget",
+  "aka": [],
+  "meaning": "The amount of failure a team allows itself per month: while some is left, it may release new things quickly; once it is used up, stability comes first.",
+  "definition": "Allowed unreliability over a period: 100 percent minus the SLO.",
+  "phrases": [
+    "how much may go wrong each month before we stop releasing features",
+    "developers want speed, operators want stability, need a fair rule",
+    "how many failed requests are still acceptable this month",
+    "we never release because something might break, how much breakage is okay",
+    "google's sre teams get a small allowance of outages and can spend it on new features",
+    "the chart on the wall says 12 minutes left this month, then no more experiments",
+    "monthly allowance of failures",
+    "pocket money for mistakes, when it's gone you have to behave"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "learn.microsoft.com",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/reliability/reliability-test",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Implementing SLOs",
+      "url": "https://sre.google/workbook/implementing-slos/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "github.com",
+      "url": "https://github.com/cncf/tag-observability/blob/main/whitepaper.md",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

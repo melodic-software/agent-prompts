@@ -1,0 +1,31 @@
+{
+  "term": "Total float",
+  "aka": ["float", "slack", "total slack"],
+  "meaning": "How many days a task may start late or take longer before it pushes back the finish of the whole project.",
+  "definition": "Time a task can slip without delaying the project finish.",
+  "phrases": [
+    "how late can this task be without moving the launch",
+    "which tasks in my plan have spare days",
+    "schedule software shows some bars can slide, others cannot",
+    "painter is sick for three days, does that delay the finished house or not",
+    "microsoft project column showing how many days a job can slip without moving the end",
+    "some jobs in my schedule can wait a week and nothing bad happens",
+    "spare days before whole project slips",
+    "bride asks how long the cake can wait before the wedding day is in danger"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "apm.org.uk",
+      "url": "https://www.apm.org.uk/resources/glossary/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Float (project management)",
+      "url": "https://en.wikipedia.org/wiki/Float_(project_management)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

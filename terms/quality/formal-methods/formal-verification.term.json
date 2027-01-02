@@ -1,0 +1,31 @@
+{
+  "term": "Formal verification",
+  "aka": [],
+  "meaning": "Showing with a watertight mathematical argument that a program always does what was written down, for every possible case.",
+  "definition": "Mathematical proof that a system satisfies its formal specification.",
+  "phrases": [
+    "prove that my code is correct for every possible input",
+    "tests pass, but I need certainty that it can never go wrong",
+    "how chip makers show a circuit is right before they build it",
+    "we lost millions because our smart contract had one unnoticed case",
+    "after the pentium division bug, how intel made sure it was right",
+    "i write rules beside the code and a tool says proved or failed",
+    "mathematical proof code matches specification",
+    "like a geometry proof, but showing a program never misbehaves"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Writings of Leslie Lamport",
+      "url": "https://lamport.azurewebsites.net/pubs/pubs.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

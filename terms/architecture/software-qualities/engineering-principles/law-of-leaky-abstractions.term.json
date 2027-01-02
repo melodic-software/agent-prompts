@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Hibernate",
-      "kind": "software",
-      "year": null,
-      "how": "Hides SQL, yet slow queries still force developers to study it"
-    },
-    {
       "work": "Joel on Software",
       "kind": "website",
       "year": null,
@@ -29,7 +23,7 @@
   ],
   "sources": [
     {
-      "title": "Leaky abstraction – Wikipedia",
+      "title": "Leaky abstraction",
       "url": "https://en.wikipedia.org/wiki/Leaky_abstraction",
       "kind": "reference",
       "checked": "2027-01-01"

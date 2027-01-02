@@ -1,0 +1,31 @@
+{
+  "term": "N-day retention",
+  "aka": ["day-N retention", "classic retention"],
+  "meaning": "The share of newcomers who come back on exactly a given date after their first visit, not merely at some time before or after it.",
+  "definition": "Share of new users active on exactly the Nth day after first use.",
+  "phrases": [
+    "count who returns on one exact date after signing up",
+    "compare groups of newcomers by return on fixed dates",
+    "analytics chart falls from 100 percent, one point for each date",
+    "two analysts disagree, one includes later visits and the other only that single date",
+    "amplitude can count return on that date only, or on that date and later",
+    "i type in 3 or 14 and see who was back on precisely that date",
+    "back on precise date, percentage",
+    "librarian ticks only who shows up on the 14th, the 13th does not count"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "learn.microsoft.com",
+      "url": "https://learn.microsoft.com/en-us/xbox/playfab/live-service-management/game-configuration/experiments/scorecard-metrics",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "appsflyer.com",
+      "url": "https://www.appsflyer.com/glossary/retention-rate/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

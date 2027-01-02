@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Bigtable: A Distributed Storage System for Structured Data",
-      "kind": "paper",
-      "year": 2006,
-      "how": "Uses them to avoid disk reads for absent data."
-    },
-    {
-      "work": "Space/Time Trade-offs in Hash Coding with Allowable Errors",
-      "kind": "paper",
-      "year": 1970,
-      "how": "Burton Bloom's paper that introduced the idea."
-    },
-    {
       "work": "Apache Cassandra",
       "kind": "software",
       "year": null,

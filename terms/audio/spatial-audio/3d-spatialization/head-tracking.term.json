@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "AirPods Pro",
-      "kind": "device",
-      "year": null,
-      "how": "Sensors in the earbuds keep film sound in front of the screen."
-    },
-    {
       "work": "Meta Quest",
       "kind": "device",
       "year": null,
@@ -31,12 +25,6 @@
     {
       "title": "Degrees of freedom",
       "url": "https://developers.google.com/vr/discover/degrees-of-freedom",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "developer.android.com",
-      "url": "https://developer.android.com/media/grow/spatial-audio?hl=en",
       "kind": "official",
       "checked": "2027-01-01"
     }

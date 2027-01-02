@@ -13,14 +13,7 @@
     "equal steps to new volume",
     "an escalator for the volume: same speed all the way up, then it stops"
   ],
-  "examples": [
-    {
-      "work": "Web Audio API",
-      "kind": "standard",
-      "year": 2021,
-      "how": "Lets a control move in a straight line to a value over time."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "docs.rs",

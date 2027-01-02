@@ -15,24 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Streaming Systems",
-      "kind": "book",
-      "year": 2018,
-      "how": "Builds its whole approach on this distinction."
-    },
-    {
-      "work": "The Dataflow Model",
-      "kind": "paper",
-      "year": 2015,
-      "how": "Separates when events happened from when they are handled."
-    },
-    {
-      "work": "Apache Beam",
-      "kind": "software",
-      "year": null,
-      "how": "Assigns records to windows by their own timestamps."
-    },
-    {
       "work": "Apache Flink",
       "kind": "software",
       "year": null,

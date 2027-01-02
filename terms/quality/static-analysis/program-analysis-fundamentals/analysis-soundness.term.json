@@ -13,20 +13,7 @@
     "never misses an error, overwarns",
     "smoke detector that howls at toast but never sleeps through a real fire"
   ],
-  "examples": [
-    {
-      "work": "In Defense of Soundiness: A Manifesto",
-      "kind": "paper",
-      "year": 2015,
-      "how": "Argues that practical analyzers deliberately give up this guarantee for some features."
-    },
-    {
-      "work": "Astrée",
-      "kind": "software",
-      "year": null,
-      "how": "Designed to report every possible runtime error of the kinds it covers."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "The Checker Framework Manual",

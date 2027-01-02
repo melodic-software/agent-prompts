@@ -13,20 +13,7 @@
     "identity stays, attributes change",
     "my dog got a haircut and a new collar, but he is still my dog"
   ],
-  "examples": [
-    {
-      "work": "Implementing Domain-Driven Design",
-      "kind": "book",
-      "year": 2013,
-      "how": "Devotes a chapter to identity and behavior."
-    },
-    {
-      "work": "Domain-Driven Design",
-      "kind": "book",
-      "year": 2003,
-      "how": "Distinguishes objects by identity from objects by value."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Use tactical DDD to design microservices",

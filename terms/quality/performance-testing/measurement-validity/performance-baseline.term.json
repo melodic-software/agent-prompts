@@ -1,0 +1,31 @@
+{
+  "term": "Performance baseline",
+  "aka": ["baseline"],
+  "meaning": "Before changing anything, you write down how fast the system is today, so that later you can tell whether it became faster or slower.",
+  "definition": "Reference measurements of performance under known conditions, against which later results are compared.",
+  "phrases": [
+    "is our app slower than before, we never noted the old speed",
+    "record today's speed so I can compare after the update",
+    "new database version, need the old numbers to compare against",
+    "we move to a new server soon and want proof later that it got better",
+    "before photo in a diet ad, but for how quick our app is",
+    "i write down all loading times today before i touch anything",
+    "before numbers to compare later",
+    "nurse takes your normal pulse first so she notices changes, do programs get that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Establish a performance baseline, SQL Server",
+      "url": "https://learn.microsoft.com/en-us/sql/relational-databases/performance/establish-a-performance-baseline",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "figma.com",
+      "url": "https://www.figma.com/resource-library/website-migration-checklist/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

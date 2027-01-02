@@ -13,14 +13,7 @@
     "lateness in milliseconds per frequency",
     "everybody starts together but the heavy ones arrive later, like deep notes through my box"
   ],
-  "examples": [
-    {
-      "work": "Room EQ Wizard",
-      "kind": "software",
-      "year": null,
-      "how": "Draws it as a graph from a speaker or room measurement."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "FFmpeg filters documentation",

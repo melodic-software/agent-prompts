@@ -1,0 +1,49 @@
+{
+  "term": "Edge computing",
+  "aka": ["edge compute"],
+  "meaning": "Data is handled close to where people or machines are, on many small sites or on the spot, instead of traveling to one faraway data center.",
+  "definition": "Distributed computing model placing compute and storage near data sources and users to reduce latency.",
+  "phrases": [
+    "process camera footage in the shop instead of sending it far away",
+    "answers take too long because the data center is on another continent",
+    "factory machines must keep deciding when the internet connection drops",
+    "oil rig has a weak satellite link, the analysis must happen out there",
+    "chick-fil-a runs small computer clusters in every restaurant",
+    "the camera itself counts the people and sends only the number",
+    "local processing instead of distant cloud",
+    "village doctor treats it on the spot, only hard cases go to the big hospital"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "understanding the foundations of edge computing infrastructure",
+      "url": "https://www.suse.com/blog/understanding-the-foundations-of-edge-computing-infrastructure/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "cloud edge computing beyond the data center",
+      "url": "https://www.openstack.org/edge-computing/cloud-edge-computing-beyond-the-data-center/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Edge computing",
+      "url": "https://en.wikipedia.org/wiki/Edge_computing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is edge computing?",
+      "url": "https://www.cisco.com/c/en/us/solutions/enterprise-networks/edge-computing.html?dtid=osscdc000283",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "AI robots moving parts in a factory",
+      "url": "https://www.ibm.com/cloud/architecture/architectures/edge-computing/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

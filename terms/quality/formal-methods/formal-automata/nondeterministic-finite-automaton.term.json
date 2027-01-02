@@ -13,26 +13,7 @@
     "several possible moves, same letter, acceptor",
     "maze walker who splits into copies at each fork, and one copy at the exit is enough"
   ],
-  "examples": [
-    {
-      "work": "Regular Expression Search Algorithm",
-      "kind": "paper",
-      "year": 1968,
-      "how": "Ken Thompson searches text by following all possible matches at once."
-    },
-    {
-      "work": "Finite Automata and Their Decision Problems",
-      "kind": "paper",
-      "year": 1959,
-      "how": "Rabin and Scott introduce machines with several possible next moves."
-    },
-    {
-      "work": "RE2",
-      "kind": "software",
-      "year": null,
-      "how": "This regular expression library can run a pattern by tracking a set of states."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Nondeterministic finite automaton",

@@ -13,20 +13,7 @@
     "automated test for system qualities",
     "a smoke detector for the structure of a program"
   ],
-  "examples": [
-    {
-      "work": "Building Evolutionary Architectures",
-      "kind": "book",
-      "year": 2017,
-      "how": "Introduces the idea and builds its approach on it."
-    },
-    {
-      "work": "ArchUnit",
-      "kind": "software",
-      "year": null,
-      "how": "Lets Java teams write structure rules as tests."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Software architecture",

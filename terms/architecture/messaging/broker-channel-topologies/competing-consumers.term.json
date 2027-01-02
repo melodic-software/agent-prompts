@@ -13,20 +13,7 @@
     "several workers share one job list",
     "three elves at one pile of wish lists, each grabs the next letter when done"
   ],
-  "examples": [
-    {
-      "work": "Enterprise Integration Patterns",
-      "kind": "book",
-      "year": 2003,
-      "how": "Describes it as a named pattern for processing messages in parallel."
-    },
-    {
-      "work": "RabbitMQ",
-      "kind": "software",
-      "year": null,
-      "how": "Several consumers on one queue share its messages."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Competing Consumers pattern (Azure Architecture Center)",

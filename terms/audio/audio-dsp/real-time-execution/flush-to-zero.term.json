@@ -19,12 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "The compiler has an option to turn this on for single-precision calculations."
-    },
-    {
-      "work": "PyTorch",
-      "kind": "software",
-      "year": null,
-      "how": "A function switches it on for calculations on the processor."
     }
   ],
   "sources": [

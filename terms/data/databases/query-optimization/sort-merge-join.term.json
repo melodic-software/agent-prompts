@@ -13,26 +13,7 @@
     "match two ordered tables in one pass",
     "two card stacks in number order, flip from both and keep the pairs"
   ],
-  "examples": [
-    {
-      "work": "Access Path Selection in a Relational Database Management System",
-      "kind": "paper",
-      "year": 1979,
-      "how": "Weighs merging scans against nested loops when choosing a plan."
-    },
-    {
-      "work": "Apache Spark",
-      "kind": "software",
-      "year": null,
-      "how": "Uses it to join large distributed tables."
-    },
-    {
-      "work": "PostgreSQL",
-      "kind": "software",
-      "year": null,
-      "how": "Shows it as Merge Join in query plans."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "PostgreSQL documentation: Planner/Optimizer",

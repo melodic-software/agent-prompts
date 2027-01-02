@@ -13,23 +13,10 @@
     "speed, safety, reliability demands for software",
     "i don't ask whether the car drives but how thirsty, loud and safe it is"
   ],
-  "examples": [
-    {
-      "work": "ISO/IEC 25010",
-      "kind": "standard",
-      "year": 2011,
-      "how": "Its model of software qualities often serves as a checklist for them."
-    },
-    {
-      "work": "Software Requirements",
-      "kind": "book",
-      "year": 1999,
-      "how": "Karl Wiegers treats quality attributes as requirements in their own right."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Non-functional requirement - Wikipedia",
+      "title": "Non-functional requirement",
       "url": "https://en.wikipedia.org/wiki/Non-functional_requirement",
       "kind": "reference",
       "checked": "2027-01-01"

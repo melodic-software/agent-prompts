@@ -13,14 +13,7 @@
     "saving to two places without guarantee",
     "i put the appointment in the wall calendar and in my phone, and forget one of them"
   ],
-  "examples": [
-    {
-      "work": "Designing Data-Intensive Applications",
-      "kind": "book",
-      "year": 2017,
-      "how": "Explains how the two systems drift apart through races and failures."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Online migrations at scale",

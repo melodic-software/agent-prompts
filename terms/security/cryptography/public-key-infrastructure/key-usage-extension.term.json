@@ -13,20 +13,7 @@
     "certificate allowed purposes field bits",
     "employee badge says may open doors but may not print new badges"
   ],
-  "examples": [
-    {
-      "work": "RFC 5280",
-      "kind": "standard",
-      "year": 2008,
-      "how": "Defines this field and its permitted values for internet certificates."
-    },
-    {
-      "work": "Firefox",
-      "kind": "software",
-      "year": null,
-      "how": "Its certificate viewer lists the permitted uses of a key."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 5280: Internet X.509 Public Key Infrastructure Certificate and CRL Profile",

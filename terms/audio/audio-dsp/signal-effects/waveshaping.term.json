@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Web Audio API",
-      "kind": "standard",
-      "year": 2021,
-      "how": "Includes a node that distorts sound with a curve."
-    },
-    {
       "work": "Ableton Live",
       "kind": "software",
       "year": null,
@@ -41,7 +35,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: Waveshaper",
+      "title": "Waveshaper",
       "url": "https://en.wikipedia.org/wiki/Waveshaper",
       "kind": "reference",
       "checked": "2027-01-01"

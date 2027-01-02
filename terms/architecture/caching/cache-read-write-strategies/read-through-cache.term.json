@@ -13,26 +13,7 @@
     "store loads missing data itself",
     "i ask the librarian, and if she lacks the book she orders it herself and hands it over"
   ],
-  "examples": [
-    {
-      "work": "Amazon DynamoDB Accelerator",
-      "kind": "software",
-      "year": null,
-      "how": "Loads missing items from DynamoDB on behalf of the application."
-    },
-    {
-      "work": "Caffeine",
-      "kind": "software",
-      "year": null,
-      "how": "Its loading cache computes missing entries with a given function."
-    },
-    {
-      "work": "Oracle Coherence",
-      "kind": "software",
-      "year": null,
-      "how": "Loads missing entries from a data source through a cache store."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Cache-Aside pattern - Azure Architecture Center",

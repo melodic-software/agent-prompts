@@ -1,0 +1,44 @@
+{
+  "term": "Invariant property",
+  "aka": [],
+  "meaning": "A rule about a program that must hold for every possible input, or at every moment while it runs, such as: the stock count is never negative.",
+  "definition": "Property that holds for all valid inputs or states.",
+  "phrases": [
+    "something about my program should always be true, whatever data I feed it",
+    "I want to state a rule that no input may ever break",
+    "shop inventory must never drop below zero, what is such a rule called",
+    "i keep fixing single cases, which statement about my code may never be false",
+    "in tetris two blocks can never overlap, i need such a law for my code",
+    "no matter which list i sort, it has as many items as before",
+    "statement true for every input",
+    "a law for my program, like a triangle always has three corners"
+  ],
+  "examples": [
+    {
+      "work": "TLA+",
+      "kind": "software",
+      "year": null,
+      "how": "Its model checker searches for reachable states that break a stated invariant."
+    }
+  ],
+  "sources": [
+    {
+      "title": "hal.science",
+      "url": "https://hal.science/hal-01657536/document",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Learn TLA+: Writing an Invariant",
+      "url": "https://learntla.com/core/invariants.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "brooker.co.za",
+      "url": "https://brooker.co.za/blog/2023/07/28/ds-testing.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

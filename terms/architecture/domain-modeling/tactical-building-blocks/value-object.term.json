@@ -13,20 +13,7 @@
     "small unchangeable thing compared by contents",
     "a paint color is the same color no matter which can it came from"
   ],
-  "examples": [
-    {
-      "work": "Domain-Driven Design",
-      "kind": "book",
-      "year": 2003,
-      "how": "Sets it against entities, which have an identity."
-    },
-    {
-      "work": "Patterns of Enterprise Application Architecture",
-      "kind": "book",
-      "year": 2002,
-      "how": "Describes it with money and date ranges as typical examples."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Value object",

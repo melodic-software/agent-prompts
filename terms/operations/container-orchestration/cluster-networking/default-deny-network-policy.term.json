@@ -13,20 +13,7 @@
     "whitelist pod traffic, drop the rest",
     "all doors in the building locked, and people get keys only for rooms they need"
   ],
-  "examples": [
-    {
-      "work": "Calico",
-      "kind": "software",
-      "year": null,
-      "how": "Its documentation recommends starting from such a policy."
-    },
-    {
-      "work": "Kubernetes",
-      "kind": "software",
-      "year": null,
-      "how": "Documentation gives ready examples for incoming and outgoing traffic."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Network Policies",

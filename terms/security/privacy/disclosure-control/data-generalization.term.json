@@ -13,14 +13,7 @@
     "broader categories instead of exact values",
     "witness only said a tall man from the north, can a table be that vague"
   ],
-  "examples": [
-    {
-      "work": "Achieving k-Anonymity Privacy Protection Using Generalization and Suppression",
-      "kind": "paper",
-      "year": 2002,
-      "how": "Latanya Sweeney combines both techniques to protect published records."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "De-Identification of Personal Information",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "k-anonymity",
+      "title": "K-anonymity",
       "url": "https://en.wikipedia.org/wiki/K-anonymity",
       "kind": "reference",
       "checked": "2027-01-01"

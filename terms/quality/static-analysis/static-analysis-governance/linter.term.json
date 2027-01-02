@@ -25,12 +25,6 @@
       "kind": "software",
       "year": null,
       "how": "Reports errors and style problems in Python code."
-    },
-    {
-      "work": "Ruff",
-      "kind": "software",
-      "year": null,
-      "how": "Checks Python code against a large set of rules."
     }
   ],
   "sources": [
@@ -47,7 +41,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Lint (software)",
+      "title": "Linter (software)",
       "url": "https://en.wikipedia.org/wiki/Linter_(software)",
       "kind": "reference",
       "checked": "2027-01-01"

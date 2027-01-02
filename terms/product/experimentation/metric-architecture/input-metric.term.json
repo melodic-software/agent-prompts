@@ -1,0 +1,37 @@
+{
+  "term": "Input metric",
+  "aka": ["driver metric", "controllable input metric"],
+  "meaning": "Instead of staring at final revenue, a team tracks something it can directly change this week, such as how many items are in stock, which then moves the big result.",
+  "definition": "Metric a team can directly influence that drives an output metric.",
+  "phrases": [
+    "revenue is down but the team doesn't know what to work on",
+    "what number can my team move directly this week",
+    "how does Amazon pick numbers that teams can act on",
+    "telling my team to raise profit doesn't help, what can they do on monday",
+    "weight watchers has you count points every day, not just stare at the scale",
+    "we count calls made and shelves filled, the money comes later",
+    "controllable number that drives results",
+    "football coach: i can't train goals, but i can train passes and count them"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Goodhart's Law Isn't as Useful as You Might Think",
+      "url": "https://commoncog.com/goodharts-law-not-useful/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Input vs Output Metrics in Experimentation: How to Choose What to Measure",
+      "url": "https://convert.com/blog/optimization/input-vs-output-metrics-experimentation",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "How to maximize KPIs with input metrics",
+      "url": "https://www.optimizely.com/field-notes/articles/maximize-kpis-input-metrics",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

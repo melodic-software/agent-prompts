@@ -13,20 +13,7 @@
     "match names by sound not letters",
     "catherine and kathryn belong in the same drawer because you say them the same"
   ],
-  "examples": [
-    {
-      "work": "MySQL",
-      "kind": "software",
-      "year": null,
-      "how": "Has a built-in function that returns the Soundex code of a text."
-    },
-    {
-      "work": "PostgreSQL",
-      "kind": "software",
-      "year": null,
-      "how": "An extension offers Soundex and Metaphone functions."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Search Engines: Information Retrieval in Practice",

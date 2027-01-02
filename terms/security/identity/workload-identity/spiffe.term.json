@@ -13,20 +13,7 @@
     "open standard naming programs across clouds",
     "spiffy something, like a passport office for programs"
   ],
-  "examples": [
-    {
-      "work": "Istio",
-      "kind": "software",
-      "year": null,
-      "how": "Names services in its mesh in this format"
-    },
-    {
-      "work": "SPIRE",
-      "kind": "software",
-      "year": null,
-      "how": "Issues the identities that the standard defines"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "SPIFFE Overview",

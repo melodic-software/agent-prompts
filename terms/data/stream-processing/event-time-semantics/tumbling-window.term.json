@@ -13,26 +13,7 @@
     "equal time blocks, no overlap",
     "cut the day into same-size slices of bread, every crumb belongs to one slice"
   ],
-  "examples": [
-    {
-      "work": "Streaming Systems",
-      "kind": "book",
-      "year": 2018,
-      "how": "Presents it under the name fixed windows."
-    },
-    {
-      "work": "Apache Flink",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as one of its ready-made window types."
-    },
-    {
-      "work": "Azure Stream Analytics",
-      "kind": "software",
-      "year": null,
-      "how": "Has it as a function in its query language."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Windows (Apache Flink)",

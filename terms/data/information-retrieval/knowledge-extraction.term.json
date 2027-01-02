@@ -1,0 +1,31 @@
+{
+  "term": "Knowledge extraction",
+  "aka": [],
+  "meaning": "Having a computer read articles and pull out facts, such as who founded which company, in a form other programs can use.",
+  "definition": "Derivation of structured, machine-readable knowledge from text, databases or other sources.",
+  "phrases": [
+    "pull facts out of thousands of articles automatically",
+    "turn documents into a network of people and companies",
+    "get who works where from plain text",
+    "i have piles of reports and want the names and deals as a table",
+    "how google builds those info boxes about people from web text",
+    "the program highlights a person and a company and draws a line between",
+    "structured facts from unstructured text",
+    "journalist wants a computer to list who paid whom from leaked papers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2602.07525",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

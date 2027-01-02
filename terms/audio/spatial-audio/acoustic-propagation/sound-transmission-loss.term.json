@@ -1,0 +1,31 @@
+{
+  "term": "Sound transmission loss",
+  "aka": ["transmission loss", "STL", "sound reduction index"],
+  "meaning": "How many decibels a wall, door or window takes away from a noise on its way to the other side; the higher the number, the quieter the next room.",
+  "definition": "Frequency-dependent decibel measure of how much a building element reduces sound passing through it.",
+  "phrases": [
+    "how many decibels does this door keep out",
+    "compare walls by how well they block noise from next door",
+    "number for how soundproof a window is at each pitch",
+    "must prove the wall is good enough against the piano studio, which value counts",
+    "window brochure said 32 db against street noise, is that a lot",
+    "i measure 90 on the drum side and 45 behind the wall, what's the difference called",
+    "decibels stopped by wall or door",
+    "carpenter wants to compare two doors by how much shouting they hold back"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Sound transmission class",
+      "url": "https://en.wikipedia.org/wiki/Sound_transmission_class",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "acoustic-glossary.co.uk",
+      "url": "https://www.acoustic-glossary.co.uk/sound-insulation.htm",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

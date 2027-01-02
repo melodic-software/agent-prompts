@@ -1,0 +1,31 @@
+{
+  "term": "Soft dependency",
+  "aka": ["non-critical dependency"],
+  "meaning": "Another service that ours uses but can do without: if it goes down, we lose an extra, and the main job still works.",
+  "definition": "Dependency whose failure degrades a service without stopping its core function.",
+  "phrases": [
+    "shop should still sell when the recommendations service is down",
+    "which of the services we call can fail without hurting us",
+    "product page loads fine, only the reviews are missing",
+    "checkout must not crash just because the review stars cannot be loaded",
+    "google maps offline still gives me the route, only without live traffic",
+    "weather box on the homepage stays empty and everything else is fine",
+    "nice to have service, not required",
+    "pizza without olives is still pizza, which parts of our app are olives"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Implement graceful degradation to transform applicable hard dependencies into soft dependencies (AWS)",
+      "url": "https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/rel_mitigate_interaction_failure_graceful_degradation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "how to identify and map service dependencies",
+      "url": "https://gremlin.com/blog/how-to-identify-and-map-service-dependencies",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

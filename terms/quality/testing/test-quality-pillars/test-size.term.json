@@ -13,37 +13,12 @@
     "small medium large tests resource limits",
     "parcels are s, m or l by the room they take, tests like that"
   ],
-  "examples": [
-    {
-      "work": "Software Engineering at Google",
-      "kind": "book",
-      "year": 2020,
-      "how": "Defines small, medium and large tests by their resources"
-    },
-    {
-      "work": "How Google Tests Software",
-      "kind": "book",
-      "year": 2012,
-      "how": "Describes small, medium and large tests"
-    },
-    {
-      "work": "Bazel",
-      "kind": "software",
-      "year": null,
-      "how": "Test rules declare a size that sets default limits"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Command-Line Reference",
       "url": "https://bazel.build/reference/command-line-reference",
       "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Testing Overview - Software Engineering at Google",
-      "url": "https://abseil.io/resources/swe-book/html/ch11.html",
-      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

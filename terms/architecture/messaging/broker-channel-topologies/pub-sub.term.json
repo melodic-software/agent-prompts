@@ -15,24 +15,6 @@
   ],
   "examples": [
     {
-      "work": "MQTT 3.1.1",
-      "kind": "standard",
-      "year": 2014,
-      "how": "Devices publish and subscribe to topics through a broker."
-    },
-    {
-      "work": "Enterprise Integration Patterns",
-      "kind": "book",
-      "year": 2003,
-      "how": "Describes the publish-subscribe channel as a pattern."
-    },
-    {
-      "work": "Google Cloud Pub/Sub",
-      "kind": "software",
-      "year": null,
-      "how": "Publishers send to topics, and subscriptions receive the messages."
-    },
-    {
       "work": "Redis",
       "kind": "software",
       "year": null,

@@ -13,14 +13,7 @@
     "noschedule on node, exception on pod",
     "staff only sign on the door, and only people with the badge may walk in"
   ],
-  "examples": [
-    {
-      "work": "Kubernetes",
-      "kind": "software",
-      "year": null,
-      "how": "Control plane nodes commonly carry a taint against ordinary workloads."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Taints and Tolerations",

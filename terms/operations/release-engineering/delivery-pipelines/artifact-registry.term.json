@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Google Artifact Registry",
-      "kind": "software",
-      "year": null,
-      "how": "Stores container images and language packages for deployment."
-    },
-    {
-      "work": "JFrog Artifactory",
-      "kind": "software",
-      "year": null,
-      "how": "Stores and serves built packages of many formats."
-    },
-    {
       "work": "Sonatype Nexus Repository",
       "kind": "software",
       "year": null,
@@ -41,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: Binary repository manager",
+      "title": "Binary repository manager",
       "url": "https://en.wikipedia.org/wiki/Binary_repository_manager",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,14 +13,7 @@
     "read only adapter for evidence drives",
     "like gloves for a detective, so he leaves no marks of his own on the hard drive"
   ],
-  "examples": [
-    {
-      "work": "Tableau Forensic Bridge",
-      "kind": "device",
-      "year": null,
-      "how": "Connects evidence drives to a computer for reading only."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Guide to Integrating Forensic Techniques into Incident Response (NIST SP 800-86)",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Forensic disk controller (Wikipedia)",
+      "title": "Forensic disk controller",
       "url": "https://en.wikipedia.org/wiki/Forensic_disk_controller",
       "kind": "reference",
       "checked": "2027-01-01"

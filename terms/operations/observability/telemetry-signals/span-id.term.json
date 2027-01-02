@@ -13,20 +13,7 @@
     "unique code per step, parent reference",
     "each page of a travel diary has its own number and says which page came before"
   ],
-  "examples": [
-    {
-      "work": "Dapper, a Large-Scale Distributed Systems Tracing Infrastructure",
-      "kind": "paper",
-      "year": 2010,
-      "how": "Explains how span and parent identifiers rebuild the tree of calls."
-    },
-    {
-      "work": "Zipkin",
-      "kind": "software",
-      "year": null,
-      "how": "Each recorded span carries its own identifier and that of its parent."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Traces | OpenTelemetry",

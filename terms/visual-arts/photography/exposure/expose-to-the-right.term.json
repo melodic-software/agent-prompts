@@ -1,0 +1,43 @@
+{
+  "term": "Expose to the right",
+  "aka": ["ETTR", "Exposing to the right"],
+  "meaning": "Deliberately taking a digital photo as bright as possible without losing detail in the brightest parts, then darkening it on the computer for cleaner shadows.",
+  "definition": "Raw exposure technique pushing the histogram as far right as possible without clipping important highlights.",
+  "phrases": [
+    "overly bright photo on purpose, darkened later for less grain",
+    "how bright can I shoot before the clouds lose detail",
+    "trick of pushing the brightness graph toward its bright end",
+    "dark areas get so grainy when i lift them, can i prevent that while shooting",
+    "landscape youtubers who make the picture too pale in camera and fix it at home",
+    "the hump in my camera's graph should almost touch the far side, they said",
+    "brighter capture less grain trick",
+    "like recording as loud as possible without crackling, but with light"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "docs.darktable.org",
+      "url": "https://docs.darktable.org/usermanual/5.8/en/module-reference/processing-modules/negadoctor/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Exposing to the right",
+      "url": "https://en.wikipedia.org/wiki/Exposing_to_the_right",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "slrlounge.com",
+      "url": "https://www.slrlounge.com/glossary/histogram-definition-photography/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "filmdaft.com",
+      "url": "https://filmdaft.com/what-is-a-histogram-definition-and-how-to-read-it-for-exposure/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,20 +13,7 @@
     "mirrored rooms grid exact wall bounces",
     "endless copies of me between two salon mirrors, somebody uses that to calculate echo"
   ],
-  "examples": [
-    {
-      "work": "Image Method for Efficiently Simulating Small-Room Acoustics",
-      "kind": "paper",
-      "year": 1979,
-      "how": "Allen and Berkley introduce the computer version for rectangular rooms."
-    },
-    {
-      "work": "Pyroomacoustics",
-      "kind": "software",
-      "year": null,
-      "how": "Simulates room responses for research in Python."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Pyroomacoustics: Room Simulation",

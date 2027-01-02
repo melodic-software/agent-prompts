@@ -13,14 +13,7 @@
     "six letter check for work cards",
     "sounds like putting money into stocks but it's about writing good tickets"
   ],
-  "examples": [
-    {
-      "work": "User Stories Applied",
-      "kind": "book",
-      "year": 2004,
-      "how": "Mike Cohn explains good stories by the six letters."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "handbook.gitlab.com",
@@ -29,15 +22,15 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "INVEST (mnemonic) - Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/INVEST_(mnemonic)",
-      "kind": "reference",
+      "title": "Working in small batches",
+      "url": "https://dora.dev/capabilities/working-in-small-batches/",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "Working in small batches",
-      "url": "https://dora.dev/capabilities/working-in-small-batches/",
-      "kind": "trade",
+      "title": "INVEST (mnemonic)",
+      "url": "https://en.wikipedia.org/wiki/INVEST_(mnemonic)",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

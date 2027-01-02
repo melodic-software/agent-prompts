@@ -13,26 +13,7 @@
     "local front copy of cluster data",
     "central warehouse is fine, but the screws i need daily lie on my own bench"
   ],
-  "examples": [
-    {
-      "work": "Apache Ignite",
-      "kind": "software",
-      "year": null,
-      "how": "Nodes can keep recently used entries of partitioned data locally."
-    },
-    {
-      "work": "Hazelcast",
-      "kind": "software",
-      "year": null,
-      "how": "Clients and members can keep local copies of entries from distributed maps."
-    },
-    {
-      "work": "Oracle Coherence",
-      "kind": "software",
-      "year": null,
-      "how": "Combines a small local cache with a large distributed one."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Hazelcast: Near Cache",

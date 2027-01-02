@@ -13,26 +13,7 @@
     "trace one field through all tables",
     "where does this one ingredient come from, not the whole dish, in our chain of spreadsheets"
   ],
-  "examples": [
-    {
-      "work": "Databricks Unity Catalog",
-      "kind": "software",
-      "year": null,
-      "how": "It records which columns feed which other columns."
-    },
-    {
-      "work": "dbt",
-      "kind": "software",
-      "year": null,
-      "how": "Its catalog can show how single columns flow through models."
-    },
-    {
-      "work": "OpenLineage",
-      "kind": "software",
-      "year": null,
-      "how": "A part of the specification describes the input fields of each output field."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Column-level lineage, dbt documentation",

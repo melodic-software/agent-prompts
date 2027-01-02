@@ -13,20 +13,7 @@
     "fabricated users fabricated requests test",
     "can i hire movie extras who act like shoppers in my web shop"
   ],
-  "examples": [
-    {
-      "work": "Locust",
-      "kind": "software",
-      "year": null,
-      "how": "Python scripts define the behavior of simulated users."
-    },
-    {
-      "work": "YCSB",
-      "kind": "software",
-      "year": null,
-      "how": "Generates artificial mixes of reads and writes to compare databases."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Session (web analytics)",

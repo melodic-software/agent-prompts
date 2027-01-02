@@ -25,12 +25,6 @@
       "kind": "standard",
       "year": 2011,
       "how": "Highly recommends it for car software at the highest safety level."
-    },
-    {
-      "work": "SQLite",
-      "kind": "software",
-      "year": null,
-      "how": "Its developers report testing the core library to this level."
     }
   ],
   "sources": [
@@ -41,7 +35,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Modified condition/decision coverage (Wikipedia)",
+      "title": "Modified condition/decision coverage",
       "url": "https://en.wikipedia.org/wiki/Modified_condition%2Fdecision_coverage",
       "kind": "reference",
       "checked": "2027-01-01"

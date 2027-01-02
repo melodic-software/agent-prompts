@@ -13,20 +13,7 @@
     "straight line between points formula",
     "carpenter here, like a stretched string between two nails, but with numbers"
   ],
-  "examples": [
-    {
-      "work": "Faiss",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as a basic measure for comparing vectors."
-    },
-    {
-      "work": "pgvector",
-      "kind": "software",
-      "year": null,
-      "how": "Provides it as a distance operator in PostgreSQL."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Clustering performance evaluation, scikit-learn",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Euclidean distance, Wikipedia",
+      "title": "Euclidean distance",
       "url": "https://en.wikipedia.org/wiki/Euclidean_distance",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -1,0 +1,43 @@
+{
+  "term": "Surround sound",
+  "aka": [],
+  "meaning": "Sound that comes from the front, sides and back of the room, as in a cinema, instead of only from the front.",
+  "definition": "Multichannel sound reproduced by speakers placed around the listener.",
+  "phrases": [
+    "hear cars pass behind me while watching a movie",
+    "speakers all around the room like in a cinema",
+    "what does 5.1 on my receiver mean",
+    "i want my living room to feel like i am inside the movie",
+    "the dolby trailer in cinemas where noises fly around you",
+    "a helicopter seemed to circle behind my seat",
+    "speakers all around home theatre",
+    "the round-about sound where bangs come from behind you"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Programmer’s Guide — Steam Audio C API documentation",
+      "url": "https://valvesoftware.github.io/steam-audio/doc/capi/guide.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Spatialization Overview in Unreal Engine | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/spatialization-overview-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sound – Moving Pictures",
+      "url": "https://uark.pressbooks.pub/movingpictures/chapter/sound/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mic Dictionary – need an audio definition? Find it here",
+      "url": "https://www.dpamicrophones.com/dictionary/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

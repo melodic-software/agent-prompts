@@ -1,0 +1,37 @@
+{
+  "term": "Multitenancy",
+  "aka": ["multitenant architecture"],
+  "meaning": "Many customer companies use the same running program and machines at once, yet each sees only its own data, like renters in one apartment building.",
+  "definition": "Software architecture in which shared instances serve multiple isolated customers, called tenants.",
+  "phrases": [
+    "serve many client companies from one installation without mixing their data",
+    "do we need a separate copy of our software for every customer",
+    "one customer could suddenly see another customer's invoices in our online app",
+    "updating forty separate installations for forty clients is killing us",
+    "salesforce runs thousands of firms on the same system, and none sees the others",
+    "i see my company after login, she uses the same address and sees hers",
+    "one app, many separate client companies",
+    "like post office boxes: one building, and everybody has the key to their own"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Multitenancy",
+      "url": "https://en.wikipedia.org/wiki/Multitenancy",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "trophy.so",
+      "url": "https://trophy.so/blog/white-label-gamification-platforms",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "builder.aws.com",
+      "url": "https://builder.aws.com/content/3EuRcgkTP1MI0c7zM8W6HL3WIqA/avoiding-insurmountable-queue-backlogs",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,14 +13,7 @@
     "xml import reads files from server",
     "my form says 'insert page from your secret folder here' and the clerk really does it"
   ],
-  "examples": [
-    {
-      "work": "OWASP Top 10:2017",
-      "kind": "standard",
-      "year": 2017,
-      "how": "Lists it as a category of its own."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "XML external entity attack",

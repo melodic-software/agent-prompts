@@ -1,0 +1,31 @@
+{
+  "term": "Configuration drift",
+  "aka": ["infrastructure drift", "drift", "config drift"],
+  "meaning": "Servers that were set up the same slowly become different from each other or from the written plan, because people make small changes by hand.",
+  "definition": "Divergence of infrastructure's actual configuration from its declared or intended configuration, often through manual changes.",
+  "phrases": [
+    "two servers should be identical but only one shows the error",
+    "get servers back to how our files describe them",
+    "someone made a quick fix directly on the server last night",
+    "same install on ten machines last year, today each behaves a little differently",
+    "puppet keeps resetting servers because they wander off from their setup",
+    "i changed only one tiny line on the machine itself, who would notice",
+    "identical machines growing apart",
+    "same haircut for all the brothers in january, all different by summer"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "HashiCorp: Manage resource drift",
+      "url": "https://developer.hashicorp.com/terraform/tutorials/state/resource-drift",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "martinfowler.com",
+      "url": "https://martinfowler.com/bliki/ConfigurationSynchronization.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

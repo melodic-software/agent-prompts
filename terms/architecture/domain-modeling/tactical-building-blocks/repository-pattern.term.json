@@ -13,26 +13,7 @@
     "collection-like class hiding the sql",
     "librarian fetches and shelves the books, i never enter the storeroom, same for data"
   ],
-  "examples": [
-    {
-      "work": "Domain-Driven Design",
-      "kind": "book",
-      "year": 2003,
-      "how": "Eric Evans gives aggregates this kind of access."
-    },
-    {
-      "work": "Patterns of Enterprise Application Architecture",
-      "kind": "book",
-      "year": 2002,
-      "how": "Catalogs it among the object-relational mapping patterns."
-    },
-    {
-      "work": "Spring Data",
-      "kind": "software",
-      "year": null,
-      "how": "Developers declare collection-like interfaces, and the framework supplies the data access."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Design the infrastructure persistence layer",

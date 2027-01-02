@@ -13,17 +13,10 @@
     "streaming only, reprocess history from log",
     "one kitchen for today's orders and yesterday's, instead of two kitchens cooking the same recipe"
   ],
-  "examples": [
-    {
-      "work": "Questioning the Lambda Architecture",
-      "kind": "paper",
-      "year": 2014,
-      "how": "Article by Jay Kreps that proposes the idea and its name."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Lambda architecture (Wikipedia)",
+      "title": "Lambda architecture",
       "url": "https://en.wikipedia.org/wiki/Lambda_architecture",
       "kind": "reference",
       "checked": "2027-01-01"

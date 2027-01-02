@@ -13,26 +13,7 @@
     "random examples against a general rule",
     "maths teacher here, claim holds for all numbers, computer should hunt a counterexample"
   ],
-  "examples": [
-    {
-      "work": "QuickCheck: A Lightweight Tool for Random Testing of Haskell Programs",
-      "kind": "paper",
-      "year": 2000,
-      "how": "The paper that made the approach widely known."
-    },
-    {
-      "work": "fast-check",
-      "kind": "software",
-      "year": null,
-      "how": "Brings this way of testing to JavaScript and TypeScript."
-    },
-    {
-      "work": "Hypothesis",
-      "kind": "software",
-      "year": null,
-      "how": "A widely used Python library for this way of testing."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Hypothesis documentation",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Software testing (Wikipedia)",
+      "title": "Software testing",
       "url": "https://en.wikipedia.org/wiki/Software_testing",
       "kind": "reference",
       "checked": "2027-01-01"

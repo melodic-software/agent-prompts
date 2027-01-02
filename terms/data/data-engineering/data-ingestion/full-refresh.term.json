@@ -13,20 +13,7 @@
     "wipe table, reload everything each run",
     "cleaning the blackboard and writing out the whole lesson again rather than fixing one line"
   ],
-  "examples": [
-    {
-      "work": "Airbyte",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as a sync mode beside incremental sync."
-    },
-    {
-      "work": "dbt",
-      "kind": "software",
-      "year": null,
-      "how": "Has an option that rebuilds incremental models from the beginning."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "full_refresh - dbt Developer Hub",

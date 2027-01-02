@@ -13,14 +13,7 @@
     "access-control-allow-origin header too permissive",
     "receptionist tells my private stuff to any visitor who gives any company name"
   ],
-  "examples": [
-    {
-      "work": "We Still Don't Have Secure Cross-Domain Requests: an Empirical Study of CORS",
-      "kind": "paper",
-      "year": 2018,
-      "how": "Measures how often real websites make such mistakes."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Cross-origin resource sharing (CORS), PortSwigger Web Security Academy",

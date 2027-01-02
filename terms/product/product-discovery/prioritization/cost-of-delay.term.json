@@ -1,0 +1,31 @@
+{
+  "term": "Cost of delay",
+  "aka": ["CoD"],
+  "meaning": "How much money or benefit is lost for every week that something is finished later, used to decide what to do first.",
+  "definition": "Economic measure of value lost per unit of time that work is delivered later, used for sequencing.",
+  "phrases": [
+    "what does it cost us each week this feature isn't out",
+    "put a price on waiting so we can order our work",
+    "we launched after the holidays and missed most of the sales",
+    "both projects are useful, but one loses us money each month that it sits",
+    "our halloween costumes were ready in november, what is the lost money from being late called",
+    "i write next to each task how many euros we lose per week of waiting",
+    "money lost by finishing late",
+    "farmer here, each week the harvest waits some of it rots, what is that price"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Cost of delay",
+      "url": "https://en.wikipedia.org/wiki/Cost_of_delay",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "kromatic.com",
+      "url": "https://kromatic.com/real-startup-book/5-out-of-the-box/scorecards/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

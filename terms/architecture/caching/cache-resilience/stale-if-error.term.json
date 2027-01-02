@@ -13,20 +13,7 @@
     "old copy instead of error page",
     "if today's newspaper does not arrive, my kiosk hands out yesterday's, can a website do that"
   ],
-  "examples": [
-    {
-      "work": "RFC 5861: HTTP Cache-Control Extensions for Stale Content",
-      "kind": "standard",
-      "year": 2010,
-      "how": "Defines the directive."
-    },
-    {
-      "work": "Fastly",
-      "kind": "software",
-      "year": null,
-      "how": "Can serve stale content when the origin fails."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 5861: HTTP Cache-Control Extensions for Stale Content",

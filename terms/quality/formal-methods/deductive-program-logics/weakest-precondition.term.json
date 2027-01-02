@@ -1,0 +1,31 @@
+{
+  "term": "Weakest precondition",
+  "aka": ["WP"],
+  "meaning": "Working backward from the result you want, the least demanding condition at the start that still guarantees that the code ends with this result.",
+  "definition": "Least restrictive precondition guaranteeing that a program terminates satisfying a given postcondition.",
+  "phrases": [
+    "work backward from the wanted result to what the input must satisfy",
+    "least strict demand on the input so my code still works",
+    "how do program verifiers turn code into a formula to prove",
+    "i know what should come out, what is the minimum i have to ask of the input",
+    "dijkstra's book a discipline of programming with two small letters in front of each statement",
+    "i start at the last line and put the expression in for x, going up line by line",
+    "backward from goal, minimal starting condition",
+    "what is the least money i need this morning to still have ten euros tonight"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "cmu-program-analysis.github.io",
+      "url": "https://cmu-program-analysis.github.io/2024/resources/program-analysis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Predicate transformer semantics",
+      "url": "https://en.wikipedia.org/wiki/Predicate_transformer_semantics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

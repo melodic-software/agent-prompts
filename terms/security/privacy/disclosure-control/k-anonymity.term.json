@@ -13,20 +13,7 @@
     "minimum group size lookalike rows",
     "a lion cannot pick out one zebra when enough of them look alike"
   ],
-  "examples": [
-    {
-      "work": "k-Anonymity: A Model for Protecting Privacy",
-      "kind": "paper",
-      "year": 2002,
-      "how": "Latanya Sweeney's paper defines the model."
-    },
-    {
-      "work": "Have I Been Pwned",
-      "kind": "website",
-      "year": null,
-      "how": "Password checks send only part of a hash, hiding it among many."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "De-Identification of Personal Information",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "k-anonymity",
+      "title": "K-anonymity",
       "url": "https://en.wikipedia.org/wiki/K-anonymity",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,26 +13,7 @@
     "central yes or no permission service",
     "video referee only says goal or no goal, somebody else blows the whistle"
   ],
-  "examples": [
-    {
-      "work": "NIST SP 800-207: Zero Trust Architecture",
-      "kind": "standard",
-      "year": 2020,
-      "how": "Splits it into a policy engine and a policy administrator."
-    },
-    {
-      "work": "XACML 3.0",
-      "kind": "standard",
-      "year": 2013,
-      "how": "Names it as one of the parts of an access control system."
-    },
-    {
-      "work": "Open Policy Agent",
-      "kind": "software",
-      "year": null,
-      "how": "Answers other programs' questions about whether something is allowed."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "NIST SP 800-207: Zero Trust Architecture",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Attribute-based access control",
+      "title": "Attribute-Based Access Control",
       "url": "https://en.wikipedia.org/wiki/Attribute-Based_Access_Control",
       "kind": "reference",
       "checked": "2027-01-01"

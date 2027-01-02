@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Semantic Versioning 2.0.0",
-      "kind": "standard",
-      "year": 2013,
-      "how": "The document that sets out the rules"
-    },
-    {
-      "work": "Cargo",
-      "kind": "software",
-      "year": null,
-      "how": "Rust's package tool reads version numbers by these rules"
-    },
-    {
       "work": "npm",
       "kind": "software",
       "year": null,
@@ -41,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "en.wikipedia.org",
+      "title": "Software versioning",
       "url": "https://en.wikipedia.org/wiki/Software_versioning",
       "kind": "reference",
       "checked": "2027-01-01"

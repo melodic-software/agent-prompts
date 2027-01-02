@@ -13,20 +13,7 @@
     "minimum pause between scaling actions",
     "after you turn the dial, hands off for five minutes and let it settle"
   ],
-  "examples": [
-    {
-      "work": "Amazon EC2 Auto Scaling",
-      "kind": "software",
-      "year": null,
-      "how": "Simple scaling policies wait for it before the next action."
-    },
-    {
-      "work": "KEDA",
-      "kind": "software",
-      "year": null,
-      "how": "Waits for it after the last activity before scaling to zero."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Scaling cooldowns for Amazon EC2 Auto Scaling",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: Autoscaling",
+      "title": "Autoscaling",
       "url": "https://en.wikipedia.org/wiki/Autoscaling",
       "kind": "reference",
       "checked": "2027-01-01"

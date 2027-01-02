@@ -13,20 +13,7 @@
     "new employee accounts setup all systems",
     "like a coat peg with my name on the first school day, but for logins"
   ],
-  "examples": [
-    {
-      "work": "Microsoft Entra ID",
-      "kind": "software",
-      "year": null,
-      "how": "Can create and update accounts in connected applications"
-    },
-    {
-      "work": "Okta",
-      "kind": "software",
-      "year": null,
-      "how": "Can create accounts in connected applications for new staff"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "What is app provisioning in Microsoft Entra ID?",

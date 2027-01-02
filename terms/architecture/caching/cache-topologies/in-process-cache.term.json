@@ -13,20 +13,7 @@
     "results kept in application's own ram",
     "program knows it by heart instead of walking to the filing cabinet, but forgets it overnight"
   ],
-  "examples": [
-    {
-      "work": "Caffeine",
-      "kind": "software",
-      "year": null,
-      "how": "A Java library that keeps entries in the memory of the application."
-    },
-    {
-      "work": "Guava",
-      "kind": "software",
-      "year": null,
-      "how": "Includes a cache class that lives inside a Java program."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Microsoft Learn: Caching guidance",

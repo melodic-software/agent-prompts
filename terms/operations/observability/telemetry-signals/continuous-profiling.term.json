@@ -13,26 +13,7 @@
     "always-on function cpu memory sampling production",
     "like a fitness watch worn day and night that shows which muscle burns the energy"
   ],
-  "examples": [
-    {
-      "work": "Google-Wide Profiling",
-      "kind": "paper",
-      "year": 2010,
-      "how": "Describes constant profiling across the machines of Google's data centers."
-    },
-    {
-      "work": "Grafana Pyroscope",
-      "kind": "software",
-      "year": null,
-      "how": "Stores profiles over time and displays them as flame graphs."
-    },
-    {
-      "work": "Parca",
-      "kind": "software",
-      "year": null,
-      "how": "Collects profiles of running programs all the time."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Cloud Profiler overview (Google Cloud)",
@@ -43,12 +24,6 @@
     {
       "title": "grafana.com",
       "url": "https://grafana.com/docs/pyroscope/latest/introduction/continuous-profiling/",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Profile-guided optimization",
-      "url": "https://go.dev/doc/pgo",
       "kind": "official",
       "checked": "2027-01-01"
     }

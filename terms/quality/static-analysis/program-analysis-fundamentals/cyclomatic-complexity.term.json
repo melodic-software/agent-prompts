@@ -13,26 +13,7 @@
     "count decision points in function",
     "one plus the number of forks tells how many ways lead through my maze"
   ],
-  "examples": [
-    {
-      "work": "A Complexity Measure (McCabe)",
-      "kind": "paper",
-      "year": 1976,
-      "how": "The paper that introduced the metric."
-    },
-    {
-      "work": "ESLint",
-      "kind": "software",
-      "year": null,
-      "how": "A built-in rule limits it for each function."
-    },
-    {
-      "work": "SonarQube",
-      "kind": "software",
-      "year": null,
-      "how": "Reports it for functions and files."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "C++ Core Guidelines",

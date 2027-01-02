@@ -13,26 +13,7 @@
     "samples setting lag versus crackle",
     "buckets for sound, small ones run dry and big ones take ages to fill"
   ],
-  "examples": [
-    {
-      "work": "Ableton Live",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it in the audio settings, depending on the driver."
-    },
-    {
-      "work": "FL Studio",
-      "kind": "software",
-      "year": null,
-      "how": "Shows a buffer length setting in its audio options."
-    },
-    {
-      "work": "REAPER",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it in the audio device preferences."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Low Latency Audio - Microsoft Learn",

@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Learning Domain-Driven Design",
-      "kind": "book",
-      "year": 2021,
-      "how": "Recommends it for simple business logic."
-    },
-    {
       "work": "Patterns of Enterprise Application Architecture",
       "kind": "book",
       "year": 2002,
@@ -29,7 +23,7 @@
   ],
   "sources": [
     {
-      "title": "Anemic domain model (Wikipedia)",
+      "title": "Anemic domain model",
       "url": "https://en.wikipedia.org/wiki/Anemic_domain_model",
       "kind": "reference",
       "checked": "2027-01-01"

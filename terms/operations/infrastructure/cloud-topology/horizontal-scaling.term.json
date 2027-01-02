@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "MapReduce: Simplified Data Processing on Large Clusters",
-      "kind": "paper",
-      "year": 2004,
-      "how": "Google describes spreading data processing over large numbers of ordinary machines."
-    },
-    {
       "work": "Kubernetes",
       "kind": "software",
       "year": null,
@@ -41,7 +35,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: Scalability",
+      "title": "Horizontal scaling",
       "url": "https://en.wikipedia.org/wiki/Horizontal_scaling",
       "kind": "reference",
       "checked": "2027-01-01"

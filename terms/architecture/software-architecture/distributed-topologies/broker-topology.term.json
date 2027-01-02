@@ -13,20 +13,7 @@
     "message chain without a conductor",
     "like gossip in a village, each one hears something and tells something new, for computer systems"
   ],
-  "examples": [
-    {
-      "work": "Fundamentals of Software Architecture",
-      "kind": "book",
-      "year": 2020,
-      "how": "Compares it with the mediator topology."
-    },
-    {
-      "work": "Software Architecture Patterns",
-      "kind": "book",
-      "year": 2015,
-      "how": "Describes it as one of two event-driven topologies."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Event-driven architecture style - Microsoft Learn",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Event-driven architecture - Wikipedia",
+      "title": "Event-driven architecture",
       "url": "https://en.wikipedia.org/wiki/Event-driven_architecture",
       "kind": "reference",
       "checked": "2027-01-01"

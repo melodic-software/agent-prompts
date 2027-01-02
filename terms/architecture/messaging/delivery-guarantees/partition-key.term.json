@@ -13,20 +13,7 @@
     "hash field chooses stream shard",
     "which letter of your surname decides at which counter you line up"
   ],
-  "examples": [
-    {
-      "work": "Amazon Kinesis Data Streams",
-      "kind": "software",
-      "year": null,
-      "how": "Each record carries a partition key that determines its shard."
-    },
-    {
-      "work": "Apache Kafka",
-      "kind": "software",
-      "year": null,
-      "how": "The default partitioner hashes the message key to choose a partition."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Amazon Kinesis Data Streams terminology and concepts",

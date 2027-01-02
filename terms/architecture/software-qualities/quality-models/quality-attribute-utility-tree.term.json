@@ -13,20 +13,7 @@
     "goals branch into ranked concrete examples",
     "a family tree, but of what we want from the system, marked urgent and tricky"
   ],
-  "examples": [
-    {
-      "work": "Evaluating Software Architectures",
-      "kind": "book",
-      "year": 2001,
-      "how": "Uses the tree as a step of its architecture evaluation method."
-    },
-    {
-      "work": "Software Architecture in Practice",
-      "kind": "book",
-      "year": 1998,
-      "how": "Shows the tree as a way to gather and rank key requirements."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "arc42 documentation, section 10: Quality requirements",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Architecture tradeoff analysis method (Wikipedia)",
+      "title": "Architecture tradeoff analysis method",
       "url": "https://en.wikipedia.org/wiki/Architecture_tradeoff_analysis_method",
       "kind": "reference",
       "checked": "2027-01-01"

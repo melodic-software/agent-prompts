@@ -13,14 +13,7 @@
     "period a saved response stays good",
     "best before date minus baking date, but for a web page"
   ],
-  "examples": [
-    {
-      "work": "RFC 9111: HTTP Caching",
-      "kind": "standard",
-      "year": 2022,
-      "how": "Defines how caches calculate it and compare it with the age."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 9111: HTTP Caching",

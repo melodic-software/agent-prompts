@@ -13,23 +13,10 @@
     "boss of the outage response",
     "who is the conductor in an emergency, the one without an instrument"
   ],
-  "examples": [
-    {
-      "work": "The Site Reliability Workbook",
-      "kind": "book",
-      "year": 2018,
-      "how": "Shows the role at work in real outage case studies."
-    },
-    {
-      "work": "PagerDuty Incident Response",
-      "kind": "website",
-      "year": null,
-      "how": "Public guide with training material for this role."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Incident commander (Wikipedia)",
+      "title": "Incident commander",
       "url": "https://en.wikipedia.org/wiki/Incident_commander",
       "kind": "reference",
       "checked": "2027-01-01"

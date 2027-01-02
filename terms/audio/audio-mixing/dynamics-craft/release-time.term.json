@@ -13,20 +13,7 @@
     "how fast volume recovers afterwards",
     "locksmith, doors have a screw for how quickly they swing back, where is that on a leveler"
   ],
-  "examples": [
-    {
-      "work": "Teletronix LA-2A",
-      "kind": "device",
-      "year": null,
-      "how": "It has no knob for this; its light-sensitive cell sets the recovery."
-    },
-    {
-      "work": "UREI 1176",
-      "kind": "device",
-      "year": null,
-      "how": "One of its front-panel knobs sets how fast the compression recovers."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Live Audio Effect Reference (Ableton Reference Manual)",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Dynamic range compression (Wikipedia)",
+      "title": "Dynamic range compression",
       "url": "https://en.wikipedia.org/wiki/Dynamic_range_compression",
       "kind": "reference",
       "checked": "2027-01-01"

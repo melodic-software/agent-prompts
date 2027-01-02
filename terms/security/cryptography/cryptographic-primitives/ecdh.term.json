@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "TLS 1.3 (RFC 8446)",
-      "kind": "standard",
-      "year": 2018,
-      "how": "Offers it for agreeing on the keys of a connection."
-    },
-    {
       "work": "Signal",
       "kind": "software",
       "year": null,
@@ -37,12 +31,6 @@
     {
       "title": "RFC 8446: The Transport Layer Security (TLS) Protocol Version 1.3",
       "url": "https://www.rfc-editor.org/rfc/rfc8446",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Hybrid key exchange in TLS 1.3",
-      "url": "https://datatracker.ietf.org/doc/draft-ietf-tls-hybrid-design/",
       "kind": "official",
       "checked": "2027-01-01"
     },

@@ -13,20 +13,7 @@
     "after-outage report and lessons",
     "the coach shows us the lost match again and we talk, do website people do that"
   ],
-  "examples": [
-    {
-      "work": "GitLab database outage",
-      "kind": "event",
-      "year": 2017,
-      "how": "The company published a detailed account of its data loss."
-    },
-    {
-      "work": "Site Reliability Engineering",
-      "kind": "book",
-      "year": 2016,
-      "how": "Explains the practice and includes a complete sample document."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Site Reliability Engineering: Postmortem Culture",

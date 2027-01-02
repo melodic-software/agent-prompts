@@ -1,0 +1,31 @@
+{
+  "term": "Sound source width",
+  "aka": ["source width"],
+  "meaning": "A waterfall or river should sound as broad as it looks, filling a wide area in front of you, not like a tiny dot in space.",
+  "definition": "Perceived breadth of a sound source, as opposed to a single point in space.",
+  "phrases": [
+    "my river sounds like it comes from one tiny point",
+    "make a waterfall sound wide when the player stands close to it",
+    "big sound should surround me near and shrink to a dot far away",
+    "the ocean on my map is one speaker in the bay and you can hear it's a dot",
+    "at niagara falls the roar came from everywhere ahead, in my game it's a dot",
+    "i walk up to the crowd and the cheering opens up until it fills the whole front",
+    "wide noise for big things",
+    "my forty singers should be as broad as the stage, not come out of one mouth"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "docs.unity.com",
+      "url": "https://docs.unity.com/en-us/engine/6000.7/manual/audio/optimization/memory-build-size/sample-rate-channels",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "link.springer.com",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-030-17207-7_2",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

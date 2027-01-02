@@ -13,26 +13,7 @@
     "rolling average over recent minutes",
     "looking out of a moving train, i always see the same length of landscape, just a bit further"
   ],
-  "examples": [
-    {
-      "work": "Streaming Systems",
-      "kind": "book",
-      "year": 2018,
-      "how": "Shows it beside fixed windows and sessions as a basic kind."
-    },
-    {
-      "work": "Apache Flink",
-      "kind": "software",
-      "year": null,
-      "how": "Offers windows with a set size and a smaller slide."
-    },
-    {
-      "work": "Kafka Streams",
-      "kind": "software",
-      "year": null,
-      "how": "Offers windows that move with the records' timestamps."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Windows (Apache Flink)",

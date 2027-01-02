@@ -13,20 +13,7 @@
     "atomic inside, eventually correct outside",
     "the money in the till must add up at once, the bank may hear of it tomorrow"
   ],
-  "examples": [
-    {
-      "work": "Implementing Domain-Driven Design",
-      "kind": "book",
-      "year": 2013,
-      "how": "Treats it as the main reason for the size of object groups."
-    },
-    {
-      "work": "Effective Aggregate Design",
-      "kind": "paper",
-      "year": 2011,
-      "how": "Derives small object groups from true business rules."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Event Sourcing pattern",

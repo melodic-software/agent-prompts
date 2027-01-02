@@ -13,14 +13,7 @@
     "always off by same amount",
     "my clock is five minutes fast, looking at it twice doesn't help"
   ],
-  "examples": [
-    {
-      "work": "An Introduction to Error Analysis",
-      "kind": "book",
-      "year": 1982,
-      "how": "John Taylor's textbook separates it from the random kind."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 7679: A One-Way Delay Metric for IP Performance Metrics (IPPM)",

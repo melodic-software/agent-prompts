@@ -13,14 +13,7 @@
     "fewer extras instead of total crash",
     "car goes into limp mode and crawls to the garage, same idea for software"
   ],
-  "examples": [
-    {
-      "work": "Netflix",
-      "kind": "website",
-      "year": null,
-      "how": "Can show general suggestions when the personalized ones are unavailable."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Implement graceful degradation to transform applicable hard dependencies into soft dependencies (AWS)",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Fault tolerance (Wikipedia)",
+      "title": "Fault tolerance",
       "url": "https://en.wikipedia.org/wiki/Fault_tolerance",
       "kind": "reference",
       "checked": "2027-01-01"

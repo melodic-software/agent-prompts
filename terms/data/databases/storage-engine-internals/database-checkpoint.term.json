@@ -13,20 +13,7 @@
     "flush dirty pages to disk periodically",
     "shopkeeper copying the scribbled notes into the proper ledger several times a day"
   ],
-  "examples": [
-    {
-      "work": "PostgreSQL",
-      "kind": "software",
-      "year": null,
-      "how": "Runs checkpoints at intervals and when much log has been written."
-    },
-    {
-      "work": "SQLite",
-      "kind": "software",
-      "year": null,
-      "how": "Moves changes from its write-ahead log into the main file."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "WAL configuration (PostgreSQL documentation)",

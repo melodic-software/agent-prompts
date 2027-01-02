@@ -1,0 +1,44 @@
+{
+  "term": "Tiered pricing",
+  "aka": ["pricing tiers", "plan tiers", "tiered packaging"],
+  "meaning": "A product is sold in several packages side by side, such as a small, a middle and a large one, each with more features at a higher price.",
+  "definition": "Selling a product in fixed packages with ascending features, limits and prices.",
+  "phrases": [
+    "three columns with prices and check marks, which one do I need",
+    "sell the same product to small and big customers",
+    "basic, standard and premium choices on a streaming site",
+    "small shops find us too expensive and big firms would pay far more",
+    "car wash sign with a bronze, a silver and a gold program",
+    "columns next to each other, the right one has the most ticks and costs most",
+    "small medium large packages software",
+    "popcorn sizes at the cinema, how do i do that for my app"
+  ],
+  "examples": [
+    {
+      "work": "Dropbox",
+      "kind": "software",
+      "year": null,
+      "how": "Sells plans with different storage and features."
+    },
+    {
+      "work": "Netflix",
+      "kind": "software",
+      "year": null,
+      "how": "Sells several plans that differ in price and viewing features."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tiered pricing 101 - Stripe",
+      "url": "https://stripe.com/resources/more/tiered-pricing-101-a-guide-for-a-strategic-approach",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "kromatic.com",
+      "url": "https://kromatic.com/real-startup-book/2-evaluative-market-experiments/value-proposition-test/extended-landing-page-smoke-test/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

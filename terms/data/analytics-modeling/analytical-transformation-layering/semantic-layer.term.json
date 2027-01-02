@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "dbt",
-      "kind": "software",
-      "year": null,
-      "how": "Teams serve shared metrics to several tools."
-    },
-    {
       "work": "Looker",
       "kind": "software",
       "year": null,
@@ -41,7 +35,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Semantic layer - Wikipedia",
+      "title": "Semantic layer",
       "url": "https://en.wikipedia.org/wiki/Semantic_layer",
       "kind": "reference",
       "checked": "2027-01-01"

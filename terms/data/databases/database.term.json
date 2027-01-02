@@ -1,0 +1,49 @@
+{
+  "term": "Database",
+  "aka": ["DB"],
+  "meaning": "Where an app keeps all its customers, orders or posts, so they can be found, changed and still be there tomorrow.",
+  "definition": "Organized, persistent collection of data that software queries and updates.",
+  "phrases": [
+    "where does an app store all its users and orders",
+    "spreadsheet got too big and several people edit it",
+    "save information so it survives a restart and is searchable",
+    "my app forgets all sign-ups whenever the server restarts",
+    "where instagram keeps every post so you can scroll back years",
+    "i fill in a form and my entry appears again next week",
+    "persistent organised data store apps query",
+    "librarian asks for an electronic filing cabinet programs can search"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "vldb.org",
+      "url": "https://www.vldb.org/pvldb/vol10/p1718-carbone.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Architecture strategies for designing for simplicity and efficiency - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/reliability/simplify",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reporting Database",
+      "url": "https://martinfowler.com/bliki/ReportingDatabase.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tackling the Cache Invalidation and Cache Stampede Problem in Valkey with Debezium Platform - Percona",
+      "url": "https://www.percona.com/?p=35288",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

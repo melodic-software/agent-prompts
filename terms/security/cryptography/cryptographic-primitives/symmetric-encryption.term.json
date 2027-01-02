@@ -13,20 +13,7 @@
     "one shared key both directions fast",
     "one front door key, mum has it and i have it, it locks and opens"
   ],
-  "examples": [
-    {
-      "work": "FIPS 197 (AES)",
-      "kind": "standard",
-      "year": 2001,
-      "how": "Defines the most widely used cipher of this kind."
-    },
-    {
-      "work": "BitLocker",
-      "kind": "software",
-      "year": null,
-      "how": "Encrypts whole Windows drives with a cipher of this kind."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 9420: The Messaging Layer Security (MLS) Protocol",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Symmetric-key algorithm, Wikipedia",
+      "title": "Symmetric-key algorithm",
       "url": "https://en.wikipedia.org/wiki/Symmetric-key_algorithm",
       "kind": "reference",
       "checked": "2027-01-01"

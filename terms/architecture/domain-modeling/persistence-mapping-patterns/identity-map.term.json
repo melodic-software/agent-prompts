@@ -13,26 +13,7 @@
     "already loaded records, same instance",
     "a cloakroom that never gives out two coats for one ticket"
   ],
-  "examples": [
-    {
-      "work": "Patterns of Enterprise Application Architecture",
-      "kind": "book",
-      "year": 2002,
-      "how": "Describes it among the object-relational patterns"
-    },
-    {
-      "work": "Entity Framework Core",
-      "kind": "software",
-      "year": null,
-      "how": "Tracks one instance per key within a context"
-    },
-    {
-      "work": "Hibernate",
-      "kind": "software",
-      "year": null,
-      "how": "Keeps one object per row within a session"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Identity map pattern",

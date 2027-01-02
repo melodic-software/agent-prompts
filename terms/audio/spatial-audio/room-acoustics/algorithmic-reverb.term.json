@@ -1,0 +1,31 @@
+{
+  "term": "Algorithmic reverb",
+  "aka": [],
+  "meaning": "Artificial room echo made purely by a calculation with many repeating, fading copies, not by a recording of a real hall; size and length can be turned freely.",
+  "definition": "Reverb synthesized by delay lines, filters and feedback rather than from a measured impulse response.",
+  "phrases": [
+    "fake hall echo computed from scratch with knobs for size and length",
+    "add room echo to a voice without using much processor power",
+    "echo effect that does not need recordings of real churches",
+    "recorded halls eat my processor and i can't change their size, want something with dials",
+    "lexicon box from the eighties that made every singer float in a big hall",
+    "i turn the size knob and the singer goes from closet to cathedral",
+    "computed echo adjustable size decay",
+    "can numbers alone invent a church that nobody ever built"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Live Audio Effect Reference (Ableton Reference Manual)",
+      "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "theproaudiofiles.com",
+      "url": "https://theproaudiofiles.com/basics-of-sound-design/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

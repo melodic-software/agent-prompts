@@ -13,20 +13,7 @@
     "database for streams of facts",
     "an archive room where papers only come in and none is ever corrected or thrown out"
   ],
-  "examples": [
-    {
-      "work": "KurrentDB",
-      "kind": "software",
-      "year": null,
-      "how": "Is a database made for storing streams of events"
-    },
-    {
-      "work": "Marten",
-      "kind": "software",
-      "year": null,
-      "how": "Turns PostgreSQL into a place for event streams"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Event Sourcing pattern",

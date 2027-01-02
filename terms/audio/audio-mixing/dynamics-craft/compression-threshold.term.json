@@ -13,14 +13,7 @@
     "point where volume squeezing starts",
     "traffic cop question, at what loudness does the speed camera flash and the fine begin"
   ],
-  "examples": [
-    {
-      "work": "dbx 160",
-      "kind": "device",
-      "year": null,
-      "how": "Compressor with a knob for this level and lights showing whether it is exceeded."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Live Audio Effect Reference (Ableton Reference Manual)",
@@ -35,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Dynamic range compression (Wikipedia)",
+      "title": "Dynamic range compression",
       "url": "https://en.wikipedia.org/wiki/Dynamic_range_compression",
       "kind": "reference",
       "checked": "2027-01-01"

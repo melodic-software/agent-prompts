@@ -13,26 +13,7 @@
     "store changes instead of current state",
     "a diary from which you can work out how somebody is doing today"
   ],
-  "examples": [
-    {
-      "work": "Learning Domain-Driven Design",
-      "kind": "book",
-      "year": 2021,
-      "how": "Presents it as a way to model time"
-    },
-    {
-      "work": "Axon Framework",
-      "kind": "software",
-      "year": null,
-      "how": "Rebuilds aggregates from their stored events"
-    },
-    {
-      "work": "Marten",
-      "kind": "software",
-      "year": null,
-      "how": "Stores events in PostgreSQL as the source of truth"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Event Sourcing pattern",

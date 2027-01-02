@@ -13,20 +13,7 @@
     "window stuck, no reaction, force quit",
     "the computer fell asleep with its eyes open, says grandma"
   ],
-  "examples": [
-    {
-      "work": "Android",
-      "kind": "software",
-      "year": null,
-      "how": "Offers to close an app that has not answered for some seconds."
-    },
-    {
-      "work": "Microsoft Windows",
-      "kind": "software",
-      "year": null,
-      "how": "Marks windows that stop answering as \"Not Responding\"."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "arxiv.org",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Hang (computing), Wikipedia",
+      "title": "Hang (computing)",
       "url": "https://en.wikipedia.org/wiki/Hang_(computing)",
       "kind": "reference",
       "checked": "2027-01-01"

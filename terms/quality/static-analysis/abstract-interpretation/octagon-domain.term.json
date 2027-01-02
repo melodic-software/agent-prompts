@@ -1,0 +1,31 @@
+{
+  "term": "Octagon domain",
+  "aka": ["Octagon abstract domain"],
+  "meaning": "Tracking pairs of number variables through limits on their sum or difference, so the possible values form an area with only straight and diagonal edges.",
+  "definition": "Relational abstract domain of constraints ±x ±y ≤ c between pairs of variables.",
+  "phrases": [
+    "checker should know that i is never larger than n",
+    "want limits on x plus y and x minus y without heavy computation",
+    "diagonal-edged shapes in a lecture about proving code safe",
+    "plain min and max is too weak for my proof but full polyhedra take forever",
+    "antoine miné's paper about cheap constraints between two variables at a time",
+    "the drawing shows a box with its four corners cut off around the dots",
+    "eight sided region for variable pairs",
+    "the stop sign shape that programmers put around numbers, not the square one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Octagon Abstract Domain, Antoine Miné",
+      "url": "https://arxiv.org/abs/cs/0703084",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "hal.science",
+      "url": "https://hal.science/hal-01657536/document",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

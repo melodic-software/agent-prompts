@@ -1,0 +1,50 @@
+{
+  "term": "Mid-side recording",
+  "aka": ["mid-side", "M/S", "MS stereo"],
+  "meaning": "Capturing left and right with one device aimed forward and another that hears only left and right, so that the width can still be made narrower or wider afterward.",
+  "definition": "Coincident stereo technique matrixing a forward mid microphone with a sideways figure-8, allowing adjustable width.",
+  "phrases": [
+    "change how wide a recording sounds after it was made",
+    "left and right recording that still works on a single speaker",
+    "two recorders in one spot, one facing forward, one facing sideways",
+    "my choir came out too wide, next time i want to choose that later",
+    "zoom h2n setting where one part faces you and another listens to both sides",
+    "i turn one knob and the recorded piano grows from narrow to room-sized",
+    "front mic plus sideways mic",
+    "can i zoom out after the concert, not the photo but the recording's width"
+  ],
+  "examples": [
+    {
+      "work": "Zoom H2n",
+      "kind": "device",
+      "year": null,
+      "how": "Handheld recorder with a built-in mid-side mode."
+    }
+  ],
+  "sources": [
+    {
+      "title": "cmtext.com",
+      "url": "https://cmtext.com/studio/chapter2_mics5.php",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "link.springer.com",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-030-17207-7_1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Stereophonic sound",
+      "url": "https://en.wikipedia.org/wiki/Stereophonic_sound",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "teachmeaudio.com",
+      "url": "https://www.teachmeaudio.com/recording/microphones/stereo-microphone-technique",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,20 +13,7 @@
     "database and message broker out of sync",
     "secretary writes the date in the calendar, gets a call, and forgets to tell the boss"
   ],
-  "examples": [
-    {
-      "work": "Microservices Patterns",
-      "kind": "book",
-      "year": 2018,
-      "how": "Explains why saving data and sending a message must be one unit."
-    },
-    {
-      "work": "Designing Data-Intensive Applications",
-      "kind": "book",
-      "year": 2017,
-      "how": "Shows how writing to several systems separately makes them disagree."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Transactional outbox pattern - AWS Prescriptive Guidance",

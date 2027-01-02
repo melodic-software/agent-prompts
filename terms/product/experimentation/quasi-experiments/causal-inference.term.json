@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "Causal Inference: The Mixtape",
-      "kind": "book",
-      "year": 2021,
-      "how": "Teaches the main methods with worked examples from social science"
-    },
-    {
       "work": "The Book of Why",
       "kind": "book",
       "year": 2018,
       "how": "Judea Pearl explains cause and effect to general readers"
-    },
-    {
-      "work": "DoWhy",
-      "kind": "software",
-      "year": null,
-      "how": "Python library for estimating and testing cause-and-effect claims"
     }
   ],
   "sources": [
@@ -47,7 +35,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Causal inference - Wikipedia",
+      "title": "Causal inference",
       "url": "https://en.wikipedia.org/wiki/Causal_inference",
       "kind": "reference",
       "checked": "2027-01-01"

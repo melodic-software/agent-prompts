@@ -13,14 +13,7 @@
     "linux library functions with @ labels",
     "the hardware store sells the old and the new screw under one name with different tags"
   ],
-  "examples": [
-    {
-      "work": "GNU C Library",
-      "kind": "software",
-      "year": null,
-      "how": "Labels its functions so that older Linux programs keep working"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Symbol Versioning",

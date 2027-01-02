@@ -13,20 +13,7 @@
     "one page note technical choice",
     "a doctor writes in the file why this pill and not the other, programmers should too"
   ],
-  "examples": [
-    {
-      "work": "Fundamentals of Software Architecture",
-      "kind": "book",
-      "year": 2020,
-      "how": "Describes its structure and when to write one."
-    },
-    {
-      "work": "adr-tools",
-      "kind": "software",
-      "year": null,
-      "how": "Command-line tool that creates and links the numbered files."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Architectural decision",

@@ -13,20 +13,7 @@
     "throwaway docker database for tests",
     "pop-up tent database for my java tests, up for one night, then packed away"
   ],
-  "examples": [
-    {
-      "work": "Quarkus",
-      "kind": "software",
-      "year": null,
-      "how": "Starts needed services automatically in development and tests"
-    },
-    {
-      "work": "Spring Boot",
-      "kind": "software",
-      "year": null,
-      "how": "Has built-in support for connecting tests to such containers"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Testcontainers",
@@ -35,10 +22,28 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Testcontainers for Java",
-      "url": "https://java.testcontainers.org/",
+      "title": "docs.docker.com",
+      "url": "https://docs.docker.com/testcontainers/",
       "kind": "official",
-      "checked": "2027-01-01"
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "docs.spring.io",
+      "url": "https://docs.spring.io/spring-boot/reference/testing/testcontainers.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Building true-to-production integration tests with Testcontainers",
+      "url": "https://openliberty.io/guides/testcontainers.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "IntelliJ IDEA Java Testing Tutorials",
+      "url": "https://blog.jetbrains.com/idea/2024/12/testing-spring-boot-applications-using-testcontainers/",
+      "kind": "trade",
+      "checked": "2027-01-02"
     }
   ]
 }

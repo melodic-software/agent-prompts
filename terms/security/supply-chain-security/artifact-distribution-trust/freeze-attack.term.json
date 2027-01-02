@@ -13,30 +13,11 @@
     "old update list served on purpose",
     "grandpa is handed yesterday's paper every morning so he never reads about the recall"
   ],
-  "examples": [
-    {
-      "work": "A Look in the Mirror: Attacks on Package Managers",
-      "kind": "paper",
-      "year": 2008,
-      "how": "Shows how malicious mirrors can keep clients on outdated packages."
-    },
-    {
-      "work": "The Update Framework",
-      "kind": "software",
-      "year": null,
-      "how": "Names the attack and counters it with metadata that expires."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Security - The Update Framework",
       "url": "https://theupdateframework.io/docs/security/",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "The Update Framework Specification",
-      "url": "https://theupdateframework.github.io/specification/latest/",
       "kind": "official",
       "checked": "2027-01-01"
     }

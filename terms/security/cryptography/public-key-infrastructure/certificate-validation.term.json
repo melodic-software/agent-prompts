@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "The Most Dangerous Code in the World: Validating SSL Certificates in Non-Browser Software",
-      "kind": "paper",
-      "year": 2012,
-      "how": "Shows that many programs performed these checks wrongly or not at all."
-    },
-    {
       "work": "curl",
       "kind": "software",
       "year": null,

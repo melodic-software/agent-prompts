@@ -13,20 +13,7 @@
     "choose traces after completion errors slow",
     "photographer: shoot everything, look at the end, keep only the interesting pictures, for requests"
   ],
-  "examples": [
-    {
-      "work": "Observability Engineering",
-      "kind": "book",
-      "year": 2022,
-      "how": "Compares sampling decisions at the start and end of a request."
-    },
-    {
-      "work": "OpenTelemetry Collector",
-      "kind": "software",
-      "year": null,
-      "how": "A processor can hold traces and choose by status or latency."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Sampling | OpenTelemetry",

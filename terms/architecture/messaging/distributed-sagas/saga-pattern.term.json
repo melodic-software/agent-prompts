@@ -13,20 +13,7 @@
     "chain of steps undo across services",
     "calling off the band and returning the cake when the wedding hall says no"
   ],
-  "examples": [
-    {
-      "work": "Microservices Patterns",
-      "kind": "book",
-      "year": 2018,
-      "how": "Devotes a chapter to managing transactions with sagas."
-    },
-    {
-      "work": "Sagas",
-      "kind": "paper",
-      "year": 1987,
-      "how": "Introduced the idea for long-lived database transactions."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Saga design pattern - Azure Architecture Center",

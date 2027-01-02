@@ -13,14 +13,7 @@
     "api token valid only few minutes",
     "milk with a best before of ten minutes, so there's no point stealing it"
   ],
-  "examples": [
-    {
-      "work": "Best Current Practice for OAuth 2.0 Security (RFC 9700)",
-      "kind": "standard",
-      "year": 2025,
-      "how": "Discusses limiting what a leaked access token can do"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Refresh Token Rotation, Auth0 Docs",

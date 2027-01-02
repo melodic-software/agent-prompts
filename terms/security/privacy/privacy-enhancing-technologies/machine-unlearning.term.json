@@ -13,20 +13,7 @@
     "erase learned facts from trained model",
     "can you make the robot not know my name any more"
   ],
-  "examples": [
-    {
-      "work": "NeurIPS 2023 Machine Unlearning Challenge",
-      "kind": "event",
-      "year": 2023,
-      "how": "Teams competed to make a face model forget chosen pictures."
-    },
-    {
-      "work": "Who's Harry Potter? Approximate Unlearning in LLMs",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Tries to make a language model forget the Harry Potter books."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Machine Unlearning",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Machine unlearning - Wikipedia",
+      "title": "Machine unlearning",
       "url": "https://en.wikipedia.org/wiki/Machine_unlearning",
       "kind": "reference",
       "checked": "2027-01-01"

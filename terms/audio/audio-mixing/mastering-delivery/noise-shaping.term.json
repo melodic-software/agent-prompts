@@ -1,0 +1,44 @@
+{
+  "term": "Noise shaping",
+  "aka": [],
+  "meaning": "When sound is stored with fewer bits, the unavoidable hiss is pushed up to very high pitches, where ears are less sensitive, so it seems quieter.",
+  "definition": "Error feedback that moves quantization noise spectrally to less audible or later filtered frequencies.",
+  "phrases": [
+    "move the hiss of a 16-bit export to where nobody hears it",
+    "quiet fade-outs sound grainy after I export for CD",
+    "how can one-bit audio discs sound clean at all",
+    "my 16-bit version hisses, can the hiss go where ears are nearly deaf",
+    "what did sony's super bit mapping on old cds do with the hiss",
+    "with another export option the hiss graph sinks in the middle and rises at the right",
+    "push hiss into inaudible highs",
+    "sweep the dust under the rug where nobody looks, but it is sound dust"
+  ],
+  "examples": [
+    {
+      "work": "Super Audio CD",
+      "kind": "standard",
+      "year": 1999,
+      "how": "Its one-bit audio moves most of the noise above the hearing range."
+    }
+  ],
+  "sources": [
+    {
+      "title": "faustlibraries.grame.fr",
+      "url": "https://faustlibraries.grame.fr/libs/misceffects/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "tonmeister.ca",
+      "url": "https://www.tonmeister.ca/main/textbook/intro_to_sound_recordingch9.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Noise shaping",
+      "url": "https://en.wikipedia.org/wiki/Noise_shaping",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

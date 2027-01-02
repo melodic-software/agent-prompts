@@ -13,26 +13,7 @@
     "blessed default way to ship code",
     "like marked ski slopes, leave them and no rescue comes for you, but for programmers"
   ],
-  "examples": [
-    {
-      "work": "Platform Engineering",
-      "kind": "book",
-      "year": 2024,
-      "how": "Discusses paved paths as a way to serve common developer needs."
-    },
-    {
-      "work": "CNCF Platforms White Paper",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Names golden path templates and documentation among the capabilities of a platform."
-    },
-    {
-      "work": "Spotify Engineering blog",
-      "kind": "website",
-      "year": null,
-      "how": "Explains how supported routes reduced fragmentation among Spotify's engineering teams."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Red Hat: What is a Golden Path for software development?",

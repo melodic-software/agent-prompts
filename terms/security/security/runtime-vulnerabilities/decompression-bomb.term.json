@@ -13,14 +13,7 @@
     "small zip huge contents crashes computer",
     "like those bath capsules that grow into a sponge dinosaur, but it eats the hard drive"
   ],
-  "examples": [
-    {
-      "work": "A better zip bomb",
-      "kind": "paper",
-      "year": 2019,
-      "how": "Shows a small archive that expands hugely without nested archives"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CWE-409: Improper Handling of Highly Compressed Data",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Zip bomb, Wikipedia",
+      "title": "Zip bomb",
       "url": "https://en.wikipedia.org/wiki/Zip_bomb",
       "kind": "reference",
       "checked": "2027-01-01"

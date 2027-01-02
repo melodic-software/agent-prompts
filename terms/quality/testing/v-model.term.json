@@ -1,0 +1,31 @@
+{
+  "term": "V-model",
+  "aka": [],
+  "meaning": "A project plan where every planning stage on the way down has a matching check on the way up.",
+  "definition": "Software development life cycle model pairing each specification and design phase with a test level.",
+  "phrases": [
+    "project diagram that goes down through design and up through checks",
+    "plan the checks at the same time as the requirements",
+    "process for car or medical software where each stage has its own check",
+    "auditors want proof each requirement was checked at the matching stage",
+    "the iso 26262 car safety process chart with two slanted sides",
+    "boxes slope down to coding then climb back up with dotted lines across",
+    "design on left testing on right",
+    "the check mark shaped project plan thing, like a letter"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Software Design Specification: Definition and Template",
+      "url": "https://www.jamasoftware.com/requirements-management-guide/writing-requirements/software-design-specification/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

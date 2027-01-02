@@ -13,26 +13,7 @@
     "select rows as of earlier timestamp",
     "the delorean from back to the future, but for visiting last week's customer table"
   ],
-  "examples": [
-    {
-      "work": "Delta Lake: High-Performance ACID Table Storage over Cloud Object Stores",
-      "kind": "paper",
-      "year": 2020,
-      "how": "Describes querying past versions through the log."
-    },
-    {
-      "work": "BigQuery",
-      "kind": "software",
-      "year": null,
-      "how": "Can query a table as it was within a recent window."
-    },
-    {
-      "work": "Snowflake",
-      "kind": "software",
-      "year": null,
-      "how": "Lets queries read changed or deleted data within a retention period."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Snowflake: Understanding & using Time Travel",

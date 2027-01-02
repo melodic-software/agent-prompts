@@ -13,25 +13,18 @@
     "combine small yes no columns",
     "kitchen drawer with batteries, string and candles, because a drawer each would be silly"
   ],
-  "examples": [
-    {
-      "work": "The Data Warehouse Toolkit",
-      "kind": "book",
-      "year": 1996,
-      "how": "Recommends it for leftover flags and indicators."
-    }
-  ],
+  "examples": [],
   "sources": [
-    {
-      "title": "Dimension (data warehouse) - Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Dimension_(data_warehouse)",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
     {
       "title": "Junk Dimensions – Kimball Group",
       "url": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/junk-dimension/",
-      "kind": "trade",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dimension (data warehouse)",
+      "url": "https://en.wikipedia.org/wiki/Dimension_(data_warehouse)",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

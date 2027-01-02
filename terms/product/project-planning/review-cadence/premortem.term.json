@@ -1,0 +1,37 @@
+{
+  "term": "Premortem",
+  "aka": ["project premortem"],
+  "meaning": "Before the work starts, the group pretends that it has already gone horribly wrong. Each person writes down what caused the disaster, so that hidden worries come out in time.",
+  "definition": "Risk exercise imagining the project has already failed, listing likely causes and strengthening the plan.",
+  "phrases": [
+    "meeting where we imagine our plan already failed and say why",
+    "how to get people to admit their doubts before we start",
+    "exercise before a product launch to find what could go wrong",
+    "everybody nods at my plan and i fear they are hiding doubts",
+    "gary klein's exercise that kahneman praises in thinking, fast and slow",
+    "boss says it is next year and it all flopped, now write down the reason",
+    "imagine failure beforehand team exercise",
+    "an autopsy while the patient is still alive, but with a business idea"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "microsoft.github.io",
+      "url": "https://microsoft.github.io/code-with-engineering-playbook/design/design-reviews/recipes/engineering-feasibility-spikes/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pre-mortem",
+      "url": "https://en.wikipedia.org/wiki/Pre-mortem",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "thedecisionlab.com",
+      "url": "https://thedecisionlab.com/biases/optimism-bias",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

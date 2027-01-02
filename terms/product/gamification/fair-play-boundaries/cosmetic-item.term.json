@@ -1,0 +1,62 @@
+{
+  "term": "Cosmetic item",
+  "aka": ["cosmetic", "vanity item"],
+  "meaning": "Hats, outfits or colors that change only how my character looks and give no advantage at all.",
+  "definition": "Item that changes only appearance or audio, with no gameplay advantage.",
+  "phrases": [
+    "does this expensive outfit make me stronger or just prettier",
+    "sell things to players that do not affect who wins",
+    "Team Fortress 2 hats, what do they actually do",
+    "i want to reward players with something pretty that does not make fights unfair",
+    "fortnite banana suit, do i run faster in it",
+    "i put a silly duck on my head and my numbers stayed the same",
+    "only style, no extra power",
+    "a spoiler glued on a family car, looks fast, drives the same"
+  ],
+  "examples": [
+    {
+      "work": "Fortnite",
+      "kind": "game",
+      "year": 2017,
+      "how": "Outfits, gliders and dances change appearance but not strength."
+    },
+    {
+      "work": "Overwatch",
+      "kind": "game",
+      "year": 2016,
+      "how": "Skins, sprays and victory poses personalize the heroes."
+    },
+    {
+      "work": "League of Legends",
+      "kind": "game",
+      "year": 2009,
+      "how": "Skins give champions another look and other effects."
+    },
+    {
+      "work": "Team Fortress 2",
+      "kind": "game",
+      "year": 2007,
+      "how": "Hats became a famous way to decorate the classes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "dev.epicgames.com",
+      "url": "https://dev.epicgames.com/documentation/en-us/fortnite/fortnite-glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Skin (video games)",
+      "url": "https://en.wikipedia.org/wiki/Skin_(video_games)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "temtem.wiki.gg",
+      "url": "https://temtem.wiki.gg/wiki/Default",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

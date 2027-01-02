@@ -13,17 +13,10 @@
     "only talk to direct neighbours",
     "do not ask your friend's friend's cousin for sugar, ask next door, in code"
   ],
-  "examples": [
-    {
-      "work": "The Pragmatic Programmer",
-      "kind": "book",
-      "year": 1999,
-      "how": "Recommends it as a way to reduce coupling."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Law of Demeter - Wikipedia",
+      "title": "Law of Demeter",
       "url": "https://en.wikipedia.org/wiki/Law_of_Demeter",
       "kind": "reference",
       "checked": "2027-01-01"

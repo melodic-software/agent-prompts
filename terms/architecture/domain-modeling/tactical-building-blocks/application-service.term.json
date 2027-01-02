@@ -13,26 +13,7 @@
     "thin coordinator without business rules",
     "a film director who plays no part himself, he only tells everyone when to act"
   ],
-  "examples": [
-    {
-      "work": "Implementing Domain-Driven Design",
-      "kind": "book",
-      "year": 2013,
-      "how": "Devotes a chapter to the application around the model."
-    },
-    {
-      "work": "Domain-Driven Design",
-      "kind": "book",
-      "year": 2003,
-      "how": "Separates services by application, domain and infrastructure layer."
-    },
-    {
-      "work": "ABP Framework",
-      "kind": "software",
-      "year": null,
-      "how": "Provides base classes for them."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Application Services (ABP documentation)",

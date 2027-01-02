@@ -1,0 +1,31 @@
+{
+  "term": "Resource request",
+  "aka": ["container resource request"],
+  "meaning": "The amount of memory and processor time a program asks to have set aside; it is used to choose a machine with enough room, and the program may use more.",
+  "definition": "Declared CPU or memory need that the scheduler reserves when choosing a node.",
+  "phrases": [
+    "Tell the system how much memory my program needs before placing it",
+    "Too many programs land on one machine because none states its needs",
+    "New program is refused although the machines are hardly doing anything",
+    "how do i make sure my pod only goes where there are 2 gb left for it",
+    "kubernetes line with cpu 100m that the scheduler counts, not the one that caps",
+    "i write 500m and 256mi in the yaml and that much gets reserved on a node",
+    "reserved cpu memory used for placement",
+    "reserve a table for six, so the restaurant seats us where six fit"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Resource Management for Pods and Containers",
+      "url": "https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "docs.cloud.google.com",
+      "url": "https://docs.cloud.google.com/kubernetes-engine/docs/concepts/node-auto-provisioning",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

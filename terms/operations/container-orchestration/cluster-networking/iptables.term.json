@@ -13,20 +13,7 @@
     "linux firewall rules command line",
     "bouncer with a numbered guest list on my raspberry pi, top line counts first"
   ],
-  "examples": [
-    {
-      "work": "Docker",
-      "kind": "software",
-      "year": null,
-      "how": "Creates such rules on Linux to publish container ports."
-    },
-    {
-      "work": "Kubernetes",
-      "kind": "software",
-      "year": null,
-      "how": "Its kube-proxy can use these rules to route traffic to services."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "The netfilter.org iptables project",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "iptables",
+      "title": "Iptables",
       "url": "https://en.wikipedia.org/wiki/Iptables",
       "kind": "reference",
       "checked": "2027-01-01"

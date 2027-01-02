@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "ARC: A Self-Tuning, Low Overhead Replacement Cache",
-      "kind": "paper",
-      "year": 2003,
-      "how": "Nimrod Megiddo and Dharmendra Modha introduce the policy."
-    },
-    {
       "work": "ZFS",
       "kind": "software",
       "year": null,
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Adaptive replacement cache - Wikipedia",
+      "title": "Adaptive replacement cache",
       "url": "https://en.wikipedia.org/wiki/Adaptive_replacement_cache",
       "kind": "reference",
       "checked": "2027-01-01"

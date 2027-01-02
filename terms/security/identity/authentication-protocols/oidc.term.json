@@ -13,26 +13,7 @@
     "social login standard with id token",
     "one kid vouches at the gate: yes that's tom, here's a note signed by me"
   ],
-  "examples": [
-    {
-      "work": "OpenID Connect Core 1.0",
-      "kind": "standard",
-      "year": 2014,
-      "how": "Defines the login and the signed ID token."
-    },
-    {
-      "work": "GitHub Actions",
-      "kind": "software",
-      "year": null,
-      "how": "Build jobs can obtain signed identity tokens for cloud logins."
-    },
-    {
-      "work": "Google Sign-In",
-      "kind": "software",
-      "year": null,
-      "how": "Tells websites who the user is through this standard."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "OpenID Connect Core 1.0",

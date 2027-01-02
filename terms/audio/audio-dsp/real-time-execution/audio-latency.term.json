@@ -13,20 +13,7 @@
     "late sound after key press",
     "my computer piano is slow to answer, like a phone call to australia"
   ],
-  "examples": [
-    {
-      "work": "Rocksmith",
-      "kind": "game",
-      "year": 2011,
-      "how": "Players plug in a real guitar, so delay is immediately noticeable."
-    },
-    {
-      "work": "GarageBand",
-      "kind": "software",
-      "year": null,
-      "how": "Players hear instruments through the computer and may notice the delay."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Low Latency Audio - Microsoft Learn",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Latency (audio) - Wikipedia",
+      "title": "Latency (audio)",
       "url": "https://en.wikipedia.org/wiki/Latency_(audio)",
       "kind": "reference",
       "checked": "2027-01-01"

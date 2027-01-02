@@ -1,0 +1,37 @@
+{
+  "term": "Fallback",
+  "aka": [],
+  "meaning": "A second, usually simpler way to get the job done, used when the first one does not work, such as showing a saved copy when live data is missing.",
+  "definition": "Alternative, often degraded, path used when the preferred one is unavailable.",
+  "phrases": [
+    "show something else when the live data cannot be loaded",
+    "plan B in code when the first service does not answer",
+    "preferred font is missing, so the page uses the next one",
+    "the map service is gone sometimes, i'd rather show a plain picture than nothing",
+    "netflix shows everyone the same popular films when the personal list can't be loaded",
+    "no photo came, so there is a grey box with the name in it",
+    "second choice when first fails",
+    "no butter in the house, so i take oil, how does a program do that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Avoiding fallback in distributed systems (Amazon Builders' Library)",
+      "url": "https://aws.amazon.com/builders-library/avoiding-fallback-in-distributed-systems/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "developers.meta.com",
+      "url": "https://developers.meta.com/vr/design/interactions-input-hierarchy",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "simplelocalize.io",
+      "url": "https://simplelocalize.io/blog/posts/fallback-languages-regional-variants/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

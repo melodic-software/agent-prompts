@@ -13,23 +13,10 @@
     "several modules connected together test",
     "everyone in the band plays well alone, does the code sound right together"
   ],
-  "examples": [
-    {
-      "work": "Unit Testing Principles, Practices, and Patterns",
-      "kind": "book",
-      "year": 2020,
-      "how": "Devotes a part to testing code together with its database and other systems."
-    },
-    {
-      "work": "Testcontainers",
-      "kind": "software",
-      "year": null,
-      "how": "Starts real databases and message brokers in containers for such tests."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Integration testing (Wikipedia)",
+      "title": "Integration testing",
       "url": "https://en.wikipedia.org/wiki/Integration_testing",
       "kind": "reference",
       "checked": "2027-01-01"

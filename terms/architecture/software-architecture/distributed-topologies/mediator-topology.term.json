@@ -13,14 +13,7 @@
     "central boss steering every event step",
     "wedding planner calls cook, band and driver one after another, which software setup is that"
   ],
-  "examples": [
-    {
-      "work": "Fundamentals of Software Architecture",
-      "kind": "book",
-      "year": 2020,
-      "how": "Compares it with the broker topology of event-driven architecture."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Event-driven architecture style - Microsoft Learn",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Event-driven architecture - Wikipedia",
+      "title": "Event-driven architecture",
       "url": "https://en.wikipedia.org/wiki/Event-driven_architecture",
       "kind": "reference",
       "checked": "2027-01-01"

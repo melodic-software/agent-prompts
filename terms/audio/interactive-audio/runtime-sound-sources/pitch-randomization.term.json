@@ -1,0 +1,31 @@
+{
+  "term": "Pitch randomization",
+  "aka": ["random pitch"],
+  "meaning": "The same recording plays a tiny bit higher or lower each time, so that repeated shots or steps do not sound like a machine.",
+  "definition": "Small random pitch offset applied at each playback trigger to reduce audible repetition.",
+  "phrases": [
+    "the same gunshot over and over sounds robotic",
+    "make one recording sound slightly higher or lower each time it plays",
+    "coins I collect all make an identical noise and it gets annoying",
+    "i have just one laser file and it sounds like a typewriter when i keep firing",
+    "minecraft, picking things up goes plop a bit differently every time",
+    "same pop, but sometimes squeakier, sometimes deeper",
+    "one sample, slightly varied tone height",
+    "like people saying hello, same word but never quite the same voice"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "doc.photonengine.com",
+      "url": "https://doc.photonengine.com/fusion/v2/industries-samples/industries-addons/fusion-industries-addons-feedback",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sponsored By",
+      "url": "https://gamedeveloper.com/audio/the-power-of-pitch-shifting",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

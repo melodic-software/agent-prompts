@@ -1,0 +1,43 @@
+{
+  "term": "Equivalence partitioning",
+  "aka": ["equivalence class partitioning"],
+  "meaning": "You cannot try every possible value, so you sort them into groups that the program should treat alike, and try only one value from each group.",
+  "definition": "Test design technique that divides inputs into classes handled alike and tests a representative of each.",
+  "phrases": [
+    "too many possible ages to try, which few are enough",
+    "choose a few inputs that stand for all the others",
+    "ticket price depends on age group, do I have to check every age",
+    "boss wants every number from 1 to 10000 tried, surely a handful would do",
+    "post office prices go by weight band, one parcel per band should do",
+    "i try one negative number, one normal one, one huge one, done",
+    "one sample value per range",
+    "teacher here, i quiz one pupil from each level instead of the whole class"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Equivalence class partitioning",
+      "url": "https://learn.microsoft.com/en-us/archive/blogs/imtesty/equivalence-class-partitioning",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Inferring Equivalence Classes from Legacy Undocumented Embedded Binaries for ISO 26262-Compliant Testing",
+      "url": "https://arxiv.org/pdf/2604.22673",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Equivalence partitioning",
+      "url": "https://en.wikipedia.org/wiki/Equivalence_partitioning",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Challenge",
+      "url": "https://www.atlassian.com/blog/archives/equivalence-partitioning-in-practice-part-1$",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Resubscription",
+  "aka": ["resubscribe", "subscription reactivation"],
+  "meaning": "Someone who had canceled signs up and pays again for the same service, ideally with their old account, settings and history still there.",
+  "definition": "Restarting a paid subscription after cancellation or expiry.",
+  "phrases": [
+    "I canceled last year and want my old account back",
+    "let former customers start paying again with one click",
+    "my watch list was still there when I came back to Netflix",
+    "quit my membership months ago, how do i get going again without starting from zero",
+    "took xbox game pass again after a year and my saves were still there",
+    "button says welcome back, i enter my card and everything is like before",
+    "restart cancelled membership same login",
+    "my library card ran out, they still knew my name, can our web shop do that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Subscriptions, Google Play Billing",
+      "url": "https://developer.android.com/google/play/billing/subscriptions",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "create.roblox.com",
+      "url": "https://create.roblox.com/docs/production/monetization/roblox-plus",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

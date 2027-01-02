@@ -13,14 +13,7 @@
     "search by meaning using vectors only",
     "like a good librarian who gets what i mean though i say it all wrong"
   ],
-  "examples": [
-    {
-      "work": "Dense Passage Retrieval for Open-Domain Question Answering",
-      "kind": "paper",
-      "year": 2020,
-      "how": "Shows learned vectors beating keyword search at finding answer passages."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Retrieve and re-rank, Sentence Transformers documentation",

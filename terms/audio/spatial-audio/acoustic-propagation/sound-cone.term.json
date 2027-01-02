@@ -13,14 +13,7 @@
     "loud only inside front angle",
     "a torch beam where noise comes out instead of light"
   ],
-  "examples": [
-    {
-      "work": "Web Audio API",
-      "kind": "standard",
-      "year": 2021,
-      "how": "Its panner has inner angle, outer angle and outer volume."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Sound Cones (Microsoft Learn)",

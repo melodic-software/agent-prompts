@@ -13,14 +13,7 @@
     "haskell random test library, the original",
     "haskell thing with a name like speedy test, tries your laws by itself"
   ],
-  "examples": [
-    {
-      "work": "QuickCheck: A Lightweight Tool for Random Testing of Haskell Programs",
-      "kind": "paper",
-      "year": 2000,
-      "how": "Claessen and Hughes present the library and its design."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "QuickCheck - Hackage",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "QuickCheck - Wikipedia",
+      "title": "QuickCheck",
       "url": "https://en.wikipedia.org/wiki/QuickCheck",
       "kind": "reference",
       "checked": "2027-01-01"

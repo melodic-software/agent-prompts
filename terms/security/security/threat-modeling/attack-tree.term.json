@@ -13,23 +13,10 @@
     "hacker goal split into steps diagram",
     "like planning a bank robbery on the wall with strings, only we are the bank"
   ],
-  "examples": [
-    {
-      "work": "Threat Modeling: Designing for Security",
-      "kind": "book",
-      "year": 2014,
-      "how": "Devotes a chapter to building and using them."
-    },
-    {
-      "work": "Secrets and Lies",
-      "kind": "book",
-      "year": 2000,
-      "how": "Explains the method to a general audience."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Attack tree, Wikipedia",
+      "title": "Attack tree",
       "url": "https://en.wikipedia.org/wiki/Attack_tree",
       "kind": "reference",
       "checked": "2027-01-01"

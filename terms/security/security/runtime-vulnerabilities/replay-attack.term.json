@@ -13,20 +13,7 @@
     "record signal, send again later",
     "the parrot heard the password at the door and repeats it without knowing what it means"
   ],
-  "examples": [
-    {
-      "work": "Stuxnet",
-      "kind": "event",
-      "year": 2010,
-      "how": "It played recorded normal readings to operators while machines were damaged."
-    },
-    {
-      "work": "Sneakers",
-      "kind": "film",
-      "year": 1992,
-      "how": "The team plays a recorded voice to a voice-controlled door."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Replay attack (NIST glossary)",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Replay attack (Wikipedia)",
+      "title": "Replay attack",
       "url": "https://en.wikipedia.org/wiki/Replay_attack",
       "kind": "reference",
       "checked": "2027-01-01"

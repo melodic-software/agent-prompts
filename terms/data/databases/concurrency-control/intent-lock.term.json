@@ -13,20 +13,7 @@
     "is and ix table locks",
     "sign at the hotel entrance, some room is occupied, so don't tear the building down"
   ],
-  "examples": [
-    {
-      "work": "Microsoft SQL Server",
-      "kind": "software",
-      "year": null,
-      "how": "Places them on pages and tables above locked rows."
-    },
-    {
-      "work": "MySQL",
-      "kind": "software",
-      "year": null,
-      "how": "InnoDB sets them on a table before it locks rows."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Microsoft Learn: Transaction locking and row versioning guide",

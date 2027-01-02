@@ -1,0 +1,50 @@
+{
+  "term": "Sonata form",
+  "aka": ["sonata-allegro form", "first-movement form"],
+  "meaning": "A movement presents two contrasting ideas, pulls them apart through restless keys, then brings both back settled in the home key, like conflict and resolution.",
+  "definition": "Form of exposition, development and recapitulation, setting themes in contrasting keys, then resolving to tonic.",
+  "phrases": [
+    "first part returns at the end, after a stormy middle that changes everything",
+    "how is the opening movement of a classical symphony usually organized",
+    "Beethoven symphony introduces themes, twists them, then brings them back",
+    "i have a bold theme and a gentle one, how do i make them fight and reconcile",
+    "eine kleine nachtmusik opening, the tune leaves, gets tossed about, comes home",
+    "two tunes come in, there is a wild part, then both come back as friends",
+    "two themes, stormy middle, return",
+    "is it true that symphonies go like romantic comedies, meet, big trouble, home together"
+  ],
+  "examples": [
+    {
+      "work": "Symphony No. 5 (Beethoven)",
+      "kind": "music",
+      "year": 1808,
+      "how": "The first movement grows from four notes through conflict to return."
+    }
+  ],
+  "sources": [
+    {
+      "title": "digital.lib.washington.edu",
+      "url": "https://digital.lib.washington.edu/researchworks/bitstreams/e0e2f447-6e0c-4953-a6a6-493548620965/download",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sonata form",
+      "url": "https://en.wikipedia.org/wiki/Sonata_form",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "lilypond.org",
+      "url": "https://lilypond.org/doc/v2.24/Documentation/music-glossary-big-page.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "alanbelkinmusic.com",
+      "url": "https://alanbelkinmusic.com/counterpoint-contrapuntal-forms/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

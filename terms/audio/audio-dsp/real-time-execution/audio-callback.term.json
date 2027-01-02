@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Core Audio",
-      "kind": "software",
-      "year": null,
-      "how": "Apple's audio system pulls sound through render functions supplied by programs."
-    },
-    {
-      "work": "JUCE",
-      "kind": "software",
-      "year": null,
-      "how": "Audio framework that repeatedly calls the program's block-processing function."
-    },
-    {
       "work": "PortAudio",
       "kind": "software",
       "year": null,

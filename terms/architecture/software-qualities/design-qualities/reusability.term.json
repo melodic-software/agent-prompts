@@ -13,26 +13,7 @@
     "write once, use in many projects",
     "grandma's basic dough goes into pizza, buns and pie, i want code like that"
   ],
-  "examples": [
-    {
-      "work": "Ariane 5 flight 501",
-      "kind": "event",
-      "year": 1996,
-      "how": "Failed after software taken over from Ariane 4 met different flight conditions."
-    },
-    {
-      "work": "Design Patterns",
-      "kind": "book",
-      "year": 1994,
-      "how": "Collects designs for object-oriented software that can serve again."
-    },
-    {
-      "work": "npm",
-      "kind": "software",
-      "year": null,
-      "how": "Lets developers share packages and install them in many projects."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "C++ Core Guidelines",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Reusability (Wikipedia)",
+      "title": "Reusability",
       "url": "https://en.wikipedia.org/wiki/Reusability",
       "kind": "reference",
       "checked": "2027-01-01"

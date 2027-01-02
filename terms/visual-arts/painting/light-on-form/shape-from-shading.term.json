@@ -13,20 +13,7 @@
     "see depth from light and dark",
     "my robot's camera sees gray patches, how can it know what bulges"
   ],
-  "examples": [
-    {
-      "work": "Perception of shape from shading",
-      "kind": "paper",
-      "year": 1988,
-      "how": "Ramachandran shows how shaded discs look like bumps or hollows."
-    },
-    {
-      "work": "Shape from Shading: A Method for Obtaining the Shape of a Smooth Opaque Object from One View",
-      "kind": "paper",
-      "year": 1970,
-      "how": "Horn's thesis computes a surface from the shading in one image."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "pmc.ncbi.nlm.nih.gov",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Shading, Wikipedia",
+      "title": "Shading",
       "url": "https://en.wikipedia.org/wiki/Shading",
       "kind": "reference",
       "checked": "2027-01-01"

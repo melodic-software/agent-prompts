@@ -1,0 +1,31 @@
+{
+  "term": "Landing page smoke test",
+  "aka": ["landing page test"],
+  "meaning": "You put a simple advertisement online for a product you have not built yet, send visitors to it, and count how many sign up.",
+  "definition": "Demand experiment advertising an unbuilt product on a web page and measuring sign-ups or purchase attempts.",
+  "phrases": [
+    "find out if anyone wants my product before I build it",
+    "web page with only a pitch and an email box, nothing behind it",
+    "run a few ads to an invented offer and count the clicks",
+    "is there any demand for my dog yoga course? i don't want to film it yet",
+    "buffer's first website only had a plans page and a box for your email",
+    "i click an ad, the site says 'be the first to know', and there's no product",
+    "ad and signup page before product",
+    "like hanging up posters for a concert that isn't booked and counting who asks for tickets"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "4.4.8 Value Proposition Test - Landing Page",
+      "url": "https://kromatic.com/real-startup-book/2-evaluative-market-experiments/value-proposition-test/landing-page-smoke-test/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Landing Page Test",
+      "url": "https://www.producttalk.org/glossary-discovery-landing-page-test/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

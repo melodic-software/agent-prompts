@@ -1,0 +1,31 @@
+{
+  "term": "MTTD",
+  "aka": ["mean time to detect", "mean time to detection"],
+  "meaning": "The average time between something starting to break and the team, or its monitoring, first noticing it.",
+  "definition": "Metric: mean time from the onset of a failure or attack to its detection.",
+  "phrases": [
+    "our systems are broken for an hour before anybody notices",
+    "how to measure how quickly we notice that something is broken",
+    "security report says intruders stayed unseen for months on average",
+    "customers tell us about failures before our own monitoring does, how long are we blind",
+    "marriott was hacked for four years before anyone saw it, what's our number",
+    "it broke at 9:00, the alarm came at 9:25, what's that gap usually",
+    "average delay until someone notices",
+    "minutes from first smoke to the beep, averaged over all our fires"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Reducing MTTD, AWS Whitepaper",
+      "url": "https://docs.aws.amazon.com/whitepapers/latest/availability-and-beyond-improving-resilience/reducing-mttd.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "atlassian.com",
+      "url": "https://www.atlassian.com/incident-management/kpis",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

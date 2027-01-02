@@ -1,0 +1,37 @@
+{
+  "term": "DAU/MAU ratio",
+  "aka": ["stickiness", "stickiness ratio", "DAU/MAU"],
+  "meaning": "Of everyone who used the app this month, what share opens it on a typical day? It shows whether using it has become a daily habit.",
+  "definition": "Engagement metric dividing daily active users by monthly active users.",
+  "phrases": [
+    "Do people open our app every day or just once a month?",
+    "One number for how much of a habit our app is",
+    "Divide the people active today by those active this month",
+    "is our app part of people's day or forgotten in a folder",
+    "facebook tells investors that about two thirds of its people come back every day",
+    "3000 today, 10000 this month, so 30 percent",
+    "share of month's users here today",
+    "of everyone who came to the library this month, how many on a normal day"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "unity.com",
+      "url": "https://unity.com/glossary/daily-active-users",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Power User Curve",
+      "url": "https://andrewchen.com/power-user-curve/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "adapty.io",
+      "url": "https://adapty.io/glossary/monthly-active-users-mau/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

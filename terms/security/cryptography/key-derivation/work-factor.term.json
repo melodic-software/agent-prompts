@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "A Future-Adaptable Password Scheme",
-      "kind": "paper",
-      "year": 1999,
-      "how": "Introduces bcrypt, whose cost can grow with faster computers."
-    },
-    {
       "work": "bcrypt",
       "kind": "software",
       "year": null,
@@ -29,7 +23,7 @@
   ],
   "sources": [
     {
-      "title": "bcrypt, Wikipedia",
+      "title": "Bcrypt",
       "url": "https://en.wikipedia.org/wiki/Bcrypt",
       "kind": "reference",
       "checked": "2027-01-01"

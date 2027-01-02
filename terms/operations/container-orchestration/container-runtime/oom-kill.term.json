@@ -13,14 +13,7 @@
     "program ended by force, ram full",
     "did the computer kick my program out because it ate too much memory"
   ],
-  "examples": [
-    {
-      "work": "Kubernetes",
-      "kind": "software",
-      "year": null,
-      "how": "Shows a status for containers that were ended at their memory limit."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Assign Memory Resources to Containers and Pods - Kubernetes",

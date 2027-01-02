@@ -13,14 +13,7 @@
     "untrusted tenants, virtual machine level separation",
     "prison cells, not office cubicles, for the people who rent space on our servers"
   ],
-  "examples": [
-    {
-      "work": "AWS Fargate",
-      "kind": "software",
-      "year": null,
-      "how": "Runs each customer's tasks or pods in their own isolated environment."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Tenant Isolation: Amazon EKS Best Practices",

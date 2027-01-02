@@ -13,20 +13,7 @@
     "distortion plugin higher internal rate",
     "chop the sound into finer slices before you burn it, then glue it back"
   ],
-  "examples": [
-    {
-      "work": "FabFilter Pro-L 2",
-      "kind": "software",
-      "year": null,
-      "how": "Limiter plugin that offers it as a selectable quality option."
-    },
-    {
-      "work": "Philips CD100",
-      "kind": "device",
-      "year": null,
-      "how": "Early CD player that used it in the conversion to analog."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Live Audio Effect Reference (Ableton Reference Manual)",

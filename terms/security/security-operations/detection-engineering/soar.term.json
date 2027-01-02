@@ -13,20 +13,7 @@
     "automatic reaction to security alarms",
     "something with eagles or flying, security robots that do chores after an alarm"
   ],
-  "examples": [
-    {
-      "work": "Cortex XSOAR",
-      "kind": "software",
-      "year": null,
-      "how": "Runs automated workflows across many security tools."
-    },
-    {
-      "work": "Splunk SOAR",
-      "kind": "software",
-      "year": null,
-      "how": "Runs automated workflows when security alerts arrive."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Automation in Microsoft Sentinel",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Security orchestration (Wikipedia)",
+      "title": "Security orchestration",
       "url": "https://en.wikipedia.org/wiki/Security_orchestration",
       "kind": "reference",
       "checked": "2027-01-01"

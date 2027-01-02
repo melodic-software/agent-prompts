@@ -1,0 +1,37 @@
+{
+  "term": "Activation event",
+  "aka": ["activation milestone"],
+  "meaning": "The one early action that shows a newcomer has really got the point of a product, and after which people are far more likely to stay.",
+  "definition": "Defined user action, possibly repeated, marking a new user's first real value from a product.",
+  "phrases": [
+    "which early action tells me a new user will stick around",
+    "want one clear sign that a newcomer truly got started",
+    "team chat app where people stay once they have sent some messages",
+    "some newcomers stay and some vanish, which step makes the difference",
+    "facebook noticed that people stick once they have seven friends in ten days",
+    "i put a file in, saw it on my phone, and suddenly i understood the thing",
+    "key first step that hooks newcomers",
+    "the moment a kid rides the bike alone and throws away the training wheels, for apps"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What is a good activation rate",
+      "url": "https://www.lennysnewsletter.com/p/what-is-a-good-activation-rate",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "activation metrics",
+      "url": "https://posthog.com/pocket-guides/data-stack/activation-metrics.md",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "On this page",
+      "url": "https://amplitude.com/docs/data/data-assistant-user-solutions/activation-event-audit",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

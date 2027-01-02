@@ -13,14 +13,7 @@
     "tell proxy which request details matter",
     "same pizza number with or without cheese, the warming box has to keep them apart"
   ],
-  "examples": [
-    {
-      "work": "RFC 9110: HTTP Semantics",
-      "kind": "standard",
-      "year": 2022,
-      "how": "Defines the header field."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 9110: HTTP Semantics",

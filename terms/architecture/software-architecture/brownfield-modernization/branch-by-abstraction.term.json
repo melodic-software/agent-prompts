@@ -13,14 +13,7 @@
     "swap big part behind wrapper gradually",
     "same light switch on the wall while the electrician rewires the house room by room"
   ],
-  "examples": [
-    {
-      "work": "Continuous Delivery",
-      "kind": "book",
-      "year": 2010,
-      "how": "Recommends it for large changes without branching."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Branch By Abstraction",

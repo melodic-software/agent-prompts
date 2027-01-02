@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Designing Data-Intensive Applications",
-      "kind": "book",
-      "year": 2017,
-      "how": "Explains weak and strong levels with everyday examples."
-    },
-    {
-      "work": "A Critique of ANSI SQL Isolation Levels",
-      "kind": "paper",
-      "year": 1995,
-      "how": "Shows that the standard's definitions are ambiguous."
-    },
-    {
       "work": "PostgreSQL",
       "kind": "software",
       "year": null,

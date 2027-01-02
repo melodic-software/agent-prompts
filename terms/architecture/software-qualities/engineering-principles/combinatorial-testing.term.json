@@ -1,0 +1,31 @@
+{
+  "term": "Combinatorial testing",
+  "aka": [],
+  "meaning": "Faults often appear only when certain settings meet; instead of trying every possible mix, people try a small chosen set in which every few settings meet at least once.",
+  "definition": "Testing of parameter interactions using systematically selected combinations of values.",
+  "phrases": [
+    "ten options with five choices each, impossible to try them all",
+    "choose few setups that still catch faults between settings",
+    "crash only with this browser, this language and dark mode together",
+    "printer has paper sizes, colors, trays and two-sided, we can't try all mixes",
+    "nist found most faults come from just a few settings meeting",
+    "bold works, big works, but bold and big in a list crashes",
+    "interacting options, small clever selection",
+    "two pills are fine alone but bad together, how do you look for that in software"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Practical Combinatorial Testing",
+      "url": "https://csrc.nist.gov/pubs/sp/800/142/final",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "fuzzingbook.org",
+      "url": "https://www.fuzzingbook.org/html/ConfigurationFuzzer.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

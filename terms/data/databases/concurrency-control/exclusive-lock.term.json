@@ -19,12 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Uses exclusive locks for inserts, updates and deletes."
-    },
-    {
-      "work": "MySQL",
-      "kind": "software",
-      "year": null,
-      "how": "InnoDB locks rows exclusively when they are updated or deleted."
     }
   ],
   "sources": [

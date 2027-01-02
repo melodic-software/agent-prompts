@@ -1,0 +1,45 @@
+{
+  "term": "Daily streak",
+  "aka": ["streak"],
+  "meaning": "A number shows how many days in a row you have done something, and missing a single day sets it back to zero.",
+  "definition": "Count of consecutive days of use or activity, reset when a day is missed.",
+  "phrases": [
+    "counter of days in a row that resets if I skip one",
+    "want people to practice every day without a break",
+    "language app with a flame and a number I am afraid to lose",
+    "i was sick on sunday and lost my 200 after all those months",
+    "snapchat fire next to my friend's name with a number that must not die",
+    "little flame and a 37, grey until i have done something today",
+    "unbroken run of days, number grows",
+    "crossing off every box on the wall calendar and never leaving a gap"
+  ],
+  "examples": [
+    {
+      "work": "Wordle",
+      "kind": "game",
+      "year": 2021,
+      "how": "Statistics show the current and longest run of solved days."
+    },
+    {
+      "work": "Duolingo",
+      "kind": "software",
+      "year": null,
+      "how": "A flame counts consecutive days of lessons."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Duolingo Blog: How the streak builds habit",
+      "url": "https://blog.duolingo.com/how-duolingo-streak-builds-habit/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "trophy.so",
+      "url": "https://trophy.so/blog/how-to-add-gamification-to-a-react-native-app",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "TLS 1.3 (RFC 8446)",
-      "kind": "standard",
-      "year": 2018,
-      "how": "Every protected record is encrypted with a different per-record value."
-    },
-    {
       "work": "Bitcoin",
       "kind": "software",
       "year": null,
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Cryptographic nonce, Wikipedia",
+      "title": "Cryptographic nonce",
       "url": "https://en.wikipedia.org/wiki/Cryptographic_nonce",
       "kind": "reference",
       "checked": "2027-01-01"

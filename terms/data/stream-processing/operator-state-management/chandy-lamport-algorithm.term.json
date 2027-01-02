@@ -13,20 +13,7 @@
     "global picture markers running system",
     "photograph a flock of birds with several cameras so no bird is missing or counted twice"
   ],
-  "examples": [
-    {
-      "work": "Distributed Snapshots: Determining Global States of Distributed Systems",
-      "kind": "paper",
-      "year": 1985,
-      "how": "Introduces the algorithm."
-    },
-    {
-      "work": "Apache Flink",
-      "kind": "software",
-      "year": null,
-      "how": "Its checkpoints use a variant with barriers in the data stream."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Apache Flink: Stateful Stream Processing",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Chandy-Lamport algorithm (Wikipedia)",
+      "title": "Chandy-Lamport algorithm",
       "url": "https://en.wikipedia.org/wiki/Chandy-Lamport_algorithm",
       "kind": "reference",
       "checked": "2027-01-01"

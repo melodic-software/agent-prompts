@@ -1,0 +1,31 @@
+{
+  "term": "Overall evaluation criterion",
+  "aka": ["OEC"],
+  "meaning": "Before a test, you agree on one score, often blended from several numbers, that decides which version wins, so nobody argues afterward.",
+  "definition": "Agreed metric, often a weighted composite, by which controlled experiments are judged.",
+  "phrases": [
+    "sales went up but visits went down, which version wins",
+    "combine several results into one score to decide a test",
+    "search engine test: more searches per person, is that good or bad",
+    "after every test two departments each pick the number that makes them right",
+    "bing had a bug that raised searches and ad money, so they needed a better yardstick",
+    "we add clicks, purchases and returns with weights and get one final grade",
+    "agreed final score picks winner",
+    "figure skating has many marks but one total decides the medal"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Controlled experiments on the web: survey and practical guide",
+      "url": "https://ai.stanford.edu/~ronnyk/2009controlledExperimentsOnTheWebSurvey.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "exp-platform.com",
+      "url": "https://www.exp-platform.com/Documents/GuideControlledExperiments.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,20 +13,7 @@
     "store results by hash of data",
     "shelf without titles, where a book's own text decides which spot it gets"
   ],
-  "examples": [
-    {
-      "work": "Bazel",
-      "kind": "software",
-      "year": null,
-      "how": "Its remote cache stores build outputs under the hash of their content."
-    },
-    {
-      "work": "npm",
-      "kind": "software",
-      "year": null,
-      "how": "Keeps downloaded packages in a local store addressed by their hashes."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Build Systems à la Carte",

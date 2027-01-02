@@ -13,20 +13,7 @@
     "many rebuild the same expired entry",
     "one cookie jar is empty and all the kids run to the kitchen together"
   ],
-  "examples": [
-    {
-      "work": "Optimal Probabilistic Cache Stampede Prevention",
-      "kind": "paper",
-      "year": 2015,
-      "how": "Analyzes refreshing entries early at random to prevent the rush."
-    },
-    {
-      "work": "Scaling Memcache at Facebook",
-      "kind": "paper",
-      "year": 2013,
-      "how": "Treats the same rush under the name thundering herd."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Request collapsing (Fastly Documentation)",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Cache stampede (Wikipedia)",
+      "title": "Cache stampede",
       "url": "https://en.wikipedia.org/wiki/Cache_stampede",
       "kind": "reference",
       "checked": "2027-01-01"

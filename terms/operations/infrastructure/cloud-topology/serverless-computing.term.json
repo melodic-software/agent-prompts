@@ -19,17 +19,11 @@
       "kind": "software",
       "year": null,
       "how": "Runs uploaded functions in response to events and charges for use."
-    },
-    {
-      "work": "Cloudflare Workers",
-      "kind": "software",
-      "year": null,
-      "how": "Runs small programs on the provider's network without servers to manage."
     }
   ],
   "sources": [
     {
-      "title": "Wikipedia: Serverless computing",
+      "title": "Serverless computing",
       "url": "https://en.wikipedia.org/wiki/Serverless_computing",
       "kind": "reference",
       "checked": "2027-01-01"

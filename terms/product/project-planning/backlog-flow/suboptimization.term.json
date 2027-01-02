@@ -1,0 +1,31 @@
+{
+  "term": "Suboptimization",
+  "aka": ["local optimization"],
+  "meaning": "One department or step gets better at its own job, yet the overall result gets worse, because the improvement causes trouble elsewhere.",
+  "definition": "Improving one part of a system by its own measure at the whole system's expense.",
+  "phrases": [
+    "each department hits its targets but the company does worse",
+    "we sped up one step and everything got slower overall",
+    "artists deliver faster now, but the programmers drown in rework",
+    "purchasing saved money on cheap parts and now our repairs cost double",
+    "factory novel where the robots look super efficient but the plant still loses money",
+    "my team looks great on paper but everyone after us is struggling",
+    "local improvement hurts whole company",
+    "like a rowing boat where one guy pulls extra hard and we go in circles"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Sub-optimization, Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/SUBOPTIM.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "octopus.com",
+      "url": "https://octopus.com/devops/metrics/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

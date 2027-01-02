@@ -1,0 +1,31 @@
+{
+  "term": "RDF",
+  "aka": ["Resource Description Framework"],
+  "meaning": "Writing every fact as a tiny three-part sentence, such as Paris, is capital of, France, so that websites and programs can link them.",
+  "definition": "W3C data model that expresses facts as subject-predicate-object triples.",
+  "phrases": [
+    "store facts as three part statements",
+    "link facts from different websites so machines understand",
+    "standard for describing things on the semantic web",
+    "two museums describe the same painter differently and their data should connect",
+    "the format behind wikidata style linked facts and turtle files",
+    "i see lines with three web addresses each ending in a dot",
+    "subject predicate object triples w3c",
+    "child version, every fact is who, does what, to whom"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Simple Knowledge Organization System (SKOS) (IEKO)",
+      "url": "https://www.isko.org/cyclo/skos.htm",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

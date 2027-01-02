@@ -13,31 +13,12 @@
     "finished tasks per week count",
     "baker asks how many loaves leave the shop daily, not how many are baking"
   ],
-  "examples": [
-    {
-      "work": "Kanban Guide",
-      "kind": "standard",
-      "year": 2020,
-      "how": "Names it as one of four required measures of flow."
-    },
-    {
-      "work": "Actionable Agile Metrics for Predictability",
-      "kind": "book",
-      "year": 2015,
-      "how": "Shows how counts of finished items support forecasts."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "The Kanban Guide",
       "url": "https://kanbanguides.org/english/",
       "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "The Official Guide to the Kanban Method",
-      "url": "https://kanban.university/kanban-guide/",
-      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

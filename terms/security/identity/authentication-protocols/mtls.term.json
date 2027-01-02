@@ -13,20 +13,7 @@
     "both sides show certificates connection",
     "the doorman shows me his badge and i must show him mine before we talk"
   ],
-  "examples": [
-    {
-      "work": "Cloudflare Access",
-      "kind": "software",
-      "year": null,
-      "how": "Can require a client certificate before a device reaches an application."
-    },
-    {
-      "work": "Istio",
-      "kind": "software",
-      "year": null,
-      "how": "Gives services certificates and secures the traffic between them on both sides."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 8705: OAuth 2.0 Mutual-TLS Client Authentication",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Mutual authentication, Wikipedia",
+      "title": "Mutual authentication",
       "url": "https://en.wikipedia.org/wiki/Mutual_authentication",
       "kind": "reference",
       "checked": "2027-01-01"

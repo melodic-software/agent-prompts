@@ -19,18 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Policies on a table filter rows for each user."
-    },
-    {
-      "work": "SQL Server",
-      "kind": "software",
-      "year": null,
-      "how": "Security policies filter rows with a predicate function."
-    },
-    {
-      "work": "Supabase",
-      "kind": "software",
-      "year": null,
-      "how": "Uses database policies to decide which rows each user can access."
     }
   ],
   "sources": [

@@ -1,0 +1,31 @@
+{
+  "term": "Sequential testing",
+  "aka": ["sequential analysis", "sequential hypothesis testing"],
+  "meaning": "You want to check a test's results as they come in and end it early when they are clear, using math that keeps such early looks honest.",
+  "definition": "Hypothesis testing on accumulating data that permits early stopping while controlling the false positive rate.",
+  "phrases": [
+    "how can I check my test daily without fooling myself",
+    "end an experiment early when the winner is obvious, but correctly",
+    "medical trial that checks data at planned points and may end early",
+    "we can't wait four weeks if it clearly hurts us, but i don't want to cheat",
+    "pfizer's vaccine study looked at its numbers after a set count of infections",
+    "the chart has two curved borders, when my line crosses one i may stop",
+    "early looks allowed, still valid",
+    "a best of seven series ends at four wins, how do trials do that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "microsoft.com",
+      "url": "https://www.microsoft.com/en-us/research/articles/for-event-based-a-b-tests-why-they-are-special/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sequential analysis",
+      "url": "https://en.wikipedia.org/wiki/Sequential_analysis",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

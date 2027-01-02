@@ -19,12 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Removes items by this principle when its memory is full."
-    },
-    {
-      "work": "Redis",
-      "kind": "software",
-      "year": null,
-      "how": "Offers approximate versions among its eviction policies."
     }
   ],
   "sources": [
@@ -41,7 +35,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Cache replacement policies (Wikipedia)",
+      "title": "Cache replacement policies",
       "url": "https://en.wikipedia.org/wiki/Cache_replacement_policies",
       "kind": "reference",
       "checked": "2027-01-01"

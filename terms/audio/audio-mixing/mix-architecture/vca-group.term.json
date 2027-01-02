@@ -1,0 +1,38 @@
+{
+  "term": "VCA group",
+  "aka": ["DCA group"],
+  "meaning": "One fader that remotely moves the levels of several channels together, keeping their balance, although no sound passes through it.",
+  "definition": "Channels controlled by one master fader through a control signal, without summing their audio.",
+  "phrases": [
+    "one fader to turn down all drums without combining them into one channel",
+    "I want to move many faders together and keep their balance",
+    "live sound desk where one fader controls the whole band's channels",
+    "turn the choir up and down without touching twelve sliders one by one",
+    "that master track in pro tools with no audio on it that moves other faders",
+    "i push one slider and all the drum mics get louder but nothing is routed there",
+    "remote control fader without any audio",
+    "like a boss who tells all the volume knobs to go down together"
+  ],
+  "examples": [
+    {
+      "work": "Pro Tools",
+      "kind": "software",
+      "year": null,
+      "how": "VCA master tracks control the faders of a group."
+    }
+  ],
+  "sources": [
+    {
+      "title": "cmtext.com",
+      "url": "https://cmtext.com/studio/chapter2_mixers6.php",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mixing console",
+      "url": "https://en.wikipedia.org/wiki/Mixing_console",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

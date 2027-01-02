@@ -1,0 +1,31 @@
+{
+  "term": "RICE scoring",
+  "aka": ["RICE framework", "RICE score"],
+  "meaning": "Ranking ideas by a number: how many people benefit, times how much, times how sure we are, divided by the work it takes.",
+  "definition": "Prioritization score: reach times impact times confidence, divided by effort.",
+  "phrases": [
+    "formula to rank feature ideas by users helped and work needed",
+    "everyone argues about which feature to build first, need a fair number",
+    "spreadsheet that divides benefit and certainty by effort for each idea",
+    "the loudest boss always wins, i want a calculation for what we build next",
+    "the spreadsheet from intercom for deciding what goes on the roadmap",
+    "i multiply three columns, divide by the months of work, and sort from big to small",
+    "users times benefit divided by work",
+    "that food-named score for projects, something with grains"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RICE: Simple prioritization for product managers (Intercom)",
+      "url": "https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RICE framework: What it is and how to use it",
+      "url": "https://www.atlassian.com/fr/agile/product-management/rice-framework",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

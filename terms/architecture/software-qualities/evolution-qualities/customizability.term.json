@@ -1,0 +1,38 @@
+{
+  "term": "Customizability",
+  "aka": [],
+  "meaning": "Users or customers can make a product their own by changing its look, layout, shortcuts or workflows to suit their taste and way of working.",
+  "definition": "Degree to which users or customers can tailor a product's appearance, behavior or workflows.",
+  "phrases": [
+    "want to rearrange the toolbar and make my own shortcuts",
+    "each client wants the product tailored to their own way of working",
+    "editor that people reshape until it looks nothing like the original",
+    "i use the same three buttons all day, want them in front and the rest gone",
+    "world of warcraft players who move every bar and window where they like it",
+    "i changed the colors and put the menu on the left because i like it so",
+    "make it my own, themes, shortcuts",
+    "pimp my ride, but for the program i work in all day"
+  ],
+  "examples": [
+    {
+      "work": "GNU Emacs",
+      "kind": "software",
+      "year": null,
+      "how": "Users reshape the editor with their own Lisp code"
+    }
+  ],
+  "sources": [
+    {
+      "title": "eprints.whiterose.ac.uk",
+      "url": "https://eprints.whiterose.ac.uk/211999/1/IMX_Weavr_Overlay.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Customizability (arc42 Quality Model)",
+      "url": "https://quality.arc42.org/qualities/customizability",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

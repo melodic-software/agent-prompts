@@ -13,20 +13,7 @@
     "owasp json parts list standard",
     "that tornado-sounding file type that says what an app is made of"
   ],
-  "examples": [
-    {
-      "work": "ECMA-424",
-      "kind": "standard",
-      "year": 2024,
-      "how": "Ecma International published the format as a standard under this number."
-    },
-    {
-      "work": "OWASP Dependency-Track",
-      "kind": "software",
-      "year": null,
-      "how": "Imports these component lists and watches them for known vulnerabilities."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CycloneDX specification overview",

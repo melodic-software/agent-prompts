@@ -13,20 +13,7 @@
     "only embed resources that opted in",
     "class photo only with kids whose parents signed yes, but for pictures on a page"
   ],
-  "examples": [
-    {
-      "work": "Firefox",
-      "kind": "software",
-      "year": null,
-      "how": "Requires it before pages may share memory between threads."
-    },
-    {
-      "work": "Godot",
-      "kind": "software",
-      "year": null,
-      "how": "Web exports that use threads need this header from the server."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Making your website cross-origin isolated using COOP and COEP",

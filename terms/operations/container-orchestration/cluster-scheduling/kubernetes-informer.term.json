@@ -13,20 +13,7 @@
     "watch plus cache, event callbacks",
     "friend follows the news for me and rings when something about my street comes up"
   ],
-  "examples": [
-    {
-      "work": "Programming Kubernetes",
-      "kind": "book",
-      "year": 2019,
-      "how": "Teaches how to build controllers on it."
-    },
-    {
-      "work": "client-go",
-      "kind": "software",
-      "year": null,
-      "how": "Provides the shared version that many Kubernetes controllers are built on."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "cache package: client-go",

@@ -13,20 +13,7 @@
     "something happened, past tense, notify others",
     "the town crier shouts the baby is born, and everyone does their own thing with it"
   ],
-  "examples": [
-    {
-      "work": "Learning Domain-Driven Design",
-      "kind": "book",
-      "year": 2021,
-      "how": "Explains it as a building block of business logic"
-    },
-    {
-      "work": "Implementing Domain-Driven Design",
-      "kind": "book",
-      "year": 2013,
-      "how": "Gives it a chapter of its own"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Domain events: design and implementation",

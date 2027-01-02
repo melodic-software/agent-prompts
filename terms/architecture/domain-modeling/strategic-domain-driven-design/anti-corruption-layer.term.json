@@ -13,20 +13,7 @@
     "translation layer shields our own model",
     "an interpreter at the border so the neighbors' slang does not creep into our language"
   ],
-  "examples": [
-    {
-      "work": "Implementing Domain-Driven Design",
-      "kind": "book",
-      "year": 2013,
-      "how": "Shows it in code between two parts of a system."
-    },
-    {
-      "work": "Domain-Driven Design",
-      "kind": "book",
-      "year": 2003,
-      "how": "Introduces it as protection from other systems' models."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Anti-corruption Layer pattern - Azure Architecture Center",

@@ -13,14 +13,7 @@
     "hidden feature, live load test",
     "restaurant cooks the new menu for weeks on full evenings but doesn't serve it yet"
   ],
-  "examples": [
-    {
-      "work": "Launch of Facebook Chat",
-      "kind": "event",
-      "year": 2008,
-      "how": "Users' pages silently sent test traffic to the chat servers beforehand."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Martin Fowler: Dark Launching",

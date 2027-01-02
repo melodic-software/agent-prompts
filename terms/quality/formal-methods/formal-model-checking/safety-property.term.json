@@ -13,20 +13,7 @@
     "forbidden situation must not ever occur",
     "like do not touch the stove, once you did it the rule is broken for good"
   ],
-  "examples": [
-    {
-      "work": "Specifying Systems",
-      "kind": "book",
-      "year": 2002,
-      "how": "Leslie Lamport separates what may happen from what must happen."
-    },
-    {
-      "work": "Proving the Correctness of Multiprocess Programs",
-      "kind": "paper",
-      "year": 1977,
-      "how": "Leslie Lamport introduces safety and liveness for programs."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Consensus in the Presence of Partial Synchrony",

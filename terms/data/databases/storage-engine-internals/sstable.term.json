@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "Bigtable: A Distributed Storage System for Structured Data",
-      "kind": "paper",
-      "year": 2006,
-      "how": "Names the file format in which the system stores its data."
-    },
-    {
       "work": "Apache Cassandra",
       "kind": "software",
       "year": null,
       "how": "Stores table data on disk in such files."
-    },
-    {
-      "work": "RocksDB",
-      "kind": "software",
-      "year": null,
-      "how": "Writes its data as SST files."
     }
   ],
   "sources": [
@@ -43,12 +31,6 @@
     {
       "title": "hotcloud18 paper kadekodi",
       "url": "https://usenix.org/system/files/conference/hotcloud18/hotcloud18-paper-kadekodi.pdf",
-      "kind": "academic",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "HotCloud18 kadekodi",
-      "url": "https://www.pdl.cmu.edu/ftp/CloudComputing/HotCloud18-kadekodi.pdf",
       "kind": "academic",
       "checked": "2027-01-01"
     }

@@ -13,20 +13,7 @@
     "query automatically uses smaller table",
     "smart waiter brings the jug that's already poured and rarely goes to the cellar"
   ],
-  "examples": [
-    {
-      "work": "The Data Warehouse Toolkit",
-      "kind": "book",
-      "year": 1996,
-      "how": "Discusses redirecting queries to summaries without the user noticing."
-    },
-    {
-      "work": "Looker",
-      "kind": "software",
-      "year": null,
-      "how": "Sends queries to the smallest suitable summary table."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Aggregate awareness – Looker documentation",
@@ -35,15 +22,15 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Aggregate (data warehouse) – Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Aggregate_(data_warehouse)",
-      "kind": "reference",
+      "title": "Aggregate Fact Tables or OLAP Cubes – Kimball Group",
+      "url": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/aggregate-fact-table-cube/",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "Aggregate Fact Tables or OLAP Cubes – Kimball Group",
-      "url": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/aggregate-fact-table-cube/",
-      "kind": "trade",
+      "title": "Aggregate (data warehouse)",
+      "url": "https://en.wikipedia.org/wiki/Aggregate_(data_warehouse)",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

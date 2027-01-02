@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "DigiNotar breach",
-      "kind": "event",
-      "year": 2011,
-      "how": "A hacked Dutch authority issued false certificates, and browsers stopped trusting it."
-    },
-    {
       "work": "Let's Encrypt",
       "kind": "website",
       "year": null,
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Public key infrastructure, Wikipedia",
+      "title": "Public key infrastructure",
       "url": "https://en.wikipedia.org/wiki/Public_key_infrastructure",
       "kind": "reference",
       "checked": "2027-01-01"

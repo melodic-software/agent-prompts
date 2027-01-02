@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Serializable Snapshot Isolation in PostgreSQL",
-      "kind": "paper",
-      "year": 2012,
-      "how": "Reports how the technique was built into a production database."
-    },
-    {
-      "work": "Serializable Isolation for Snapshot Databases",
-      "kind": "paper",
-      "year": 2008,
-      "how": "Introduces the technique."
-    },
-    {
       "work": "PostgreSQL",
       "kind": "software",
       "year": null,

@@ -13,30 +13,11 @@
     "prove it is really you",
     "border guard: compare the face with the passport, but on a computer"
   ],
-  "examples": [
-    {
-      "work": "NIST SP 800-63",
-      "kind": "standard",
-      "year": 2004,
-      "how": "Sets requirements for proving identity online to United States agencies."
-    },
-    {
-      "work": "Windows Hello",
-      "kind": "software",
-      "year": null,
-      "how": "Checks a face, fingerprint or PIN before opening the computer."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "The Protection of Information in Computer Systems",
       "url": "https://web.mit.edu/Saltzer/www/publications/protection/Basic.html",
-      "kind": "academic",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "The Protection of Information in Computer Systems, University of Virginia copy",
-      "url": "https://www.cs.virginia.edu/~evans/cs551/saltzer/",
       "kind": "academic",
       "checked": "2027-01-01"
     },

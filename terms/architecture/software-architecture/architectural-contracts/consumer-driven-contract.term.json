@@ -13,20 +13,7 @@
     "users' expectations tested against the server",
     "like guests handing the caterer their allergy list, every new menu gets checked against it, for apis"
   ],
-  "examples": [
-    {
-      "work": "Building Microservices",
-      "kind": "book",
-      "year": 2015,
-      "how": "Recommends such tests to catch breaking changes between services."
-    },
-    {
-      "work": "Pact",
-      "kind": "software",
-      "year": null,
-      "how": "Generates contracts from consumer tests and checks them at the provider."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Pact documentation",

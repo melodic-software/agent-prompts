@@ -1,0 +1,31 @@
+{
+  "term": "Domain invariant",
+  "aka": ["Invariant", "Business invariant"],
+  "meaning": "A business rule that must hold true at every moment, such as \"a booking never has more guests than seats\"; any change that would break it is refused.",
+  "definition": "Business rule that must remain true whenever a change to the domain model is committed.",
+  "phrases": [
+    "a rule about my data that must never be broken",
+    "stop an order total from ever going over the credit limit",
+    "two people booked the last seat and now the flight is overfull",
+    "sometimes our stock goes below zero, and that should be impossible",
+    "chess never lets you leave your own king in check, whatever you try",
+    "i try to add a ninth person to the table for eight and the program says no",
+    "condition true before and after change",
+    "in our elevator never more than eight people, not even for a second"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Designing validations in the domain model layer",
+      "url": "https://learn.microsoft.com/en-us/dotnet/architecture/microservices/microservice-ddd-cqrs-patterns/domain-model-layer-validations",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "khorikov.org",
+      "url": "https://khorikov.org/posts/2022-06-06-validation-vs-invariants/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

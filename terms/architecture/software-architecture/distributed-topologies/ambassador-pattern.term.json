@@ -13,20 +13,7 @@
     "helper process for outgoing requests",
     "my secretary makes all my phone calls and redials when it is busy, apps need one too"
   ],
-  "examples": [
-    {
-      "work": "Designing Distributed Systems",
-      "kind": "book",
-      "year": 2018,
-      "how": "Gives it a chapter among the single-node patterns."
-    },
-    {
-      "work": "Design patterns for container-based distributed systems",
-      "kind": "paper",
-      "year": 2016,
-      "how": "Describes it beside the sidecar and adapter patterns."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Ambassador pattern",

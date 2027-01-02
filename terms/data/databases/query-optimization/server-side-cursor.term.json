@@ -13,20 +13,7 @@
     "stream huge query result in chunks",
     "like a waiter bringing one plate at a time instead of the entire buffet"
   ],
-  "examples": [
-    {
-      "work": "PostgreSQL",
-      "kind": "software",
-      "year": null,
-      "how": "DECLARE and FETCH read a result in portions."
-    },
-    {
-      "work": "Psycopg",
-      "kind": "software",
-      "year": null,
-      "how": "Named cursors leave the result on the server and fetch it in parts."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Psycopg documentation: Cursor types",

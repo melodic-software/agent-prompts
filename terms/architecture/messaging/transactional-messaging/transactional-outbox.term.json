@@ -13,20 +13,7 @@
     "event row in same database commit",
     "i write the sale and the warehouse note on one sheet, so neither gets lost"
   ],
-  "examples": [
-    {
-      "work": "Microservices Patterns",
-      "kind": "book",
-      "year": 2018,
-      "how": "Describes it as a way to send messages reliably from a service."
-    },
-    {
-      "work": "Debezium",
-      "kind": "software",
-      "year": null,
-      "how": "Includes a component that routes events from an outbox table."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Transactional outbox pattern - AWS Prescriptive Guidance",

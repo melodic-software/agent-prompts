@@ -13,14 +13,7 @@
     "friendly teams, one cluster, namespaces",
     "flatmates with name tags on the fridge shelves, not locks on each door"
   ],
-  "examples": [
-    {
-      "work": "Kubernetes",
-      "kind": "software",
-      "year": null,
-      "how": "Teams of one company often share a cluster through namespaces."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Multi-tenancy",

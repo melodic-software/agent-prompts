@@ -13,14 +13,7 @@
     "latency traffic errors saturation",
     "nurse checks pulse, temperature, breathing and pressure, what is the same for a website"
   ],
-  "examples": [
-    {
-      "work": "Site Reliability Engineering",
-      "kind": "book",
-      "year": 2016,
-      "how": "Google's book names the four in its chapter on monitoring."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "grafana.com",

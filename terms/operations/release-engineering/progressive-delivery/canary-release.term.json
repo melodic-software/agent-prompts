@@ -13,20 +13,7 @@
     "new version, few users, early warning",
     "miners took a little bird along to warn them, what is that with software"
   ],
-  "examples": [
-    {
-      "work": "Site Reliability Engineering",
-      "kind": "book",
-      "year": 2016,
-      "how": "Recommends trying changes on a small part of the servers first."
-    },
-    {
-      "work": "Argo Rollouts",
-      "kind": "software",
-      "year": null,
-      "how": "Raises the traffic share of a new version in defined steps."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Feature toggle",

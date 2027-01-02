@@ -13,20 +13,7 @@
     "remove one whistle only",
     "pull out a single weed and leave the lawn alone, for a beep in my recording"
   ],
-  "examples": [
-    {
-      "work": "2010 FIFA World Cup",
-      "kind": "event",
-      "year": 2010,
-      "how": "Broadcasters filtered out the constant tone of the vuvuzela horns."
-    },
-    {
-      "work": "Audacity",
-      "kind": "software",
-      "year": null,
-      "how": "Includes a notch filter for removing hum and whistles."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Live Audio Effect Reference (Ableton Reference Manual)",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Band-stop filter - Wikipedia",
+      "title": "Band-stop filter",
       "url": "https://en.wikipedia.org/wiki/Band-stop_filter",
       "kind": "reference",
       "checked": "2027-01-01"

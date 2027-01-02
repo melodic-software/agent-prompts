@@ -13,20 +13,7 @@
     "block key upload before it lands",
     "beep at the door before i walk out with my diary, for passwords in code"
   ],
-  "examples": [
-    {
-      "work": "GitHub",
-      "kind": "website",
-      "year": null,
-      "how": "Refuses uploads in which it recognizes a supported key or token."
-    },
-    {
-      "work": "GitLab",
-      "kind": "software",
-      "year": null,
-      "how": "Offers a server-side check that rejects uploads containing recognized keys."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "GitHub Docs: About push protection",

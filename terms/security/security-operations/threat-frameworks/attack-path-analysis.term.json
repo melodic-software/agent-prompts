@@ -13,20 +13,7 @@
     "chain of weaknesses to important system",
     "like tracing how water runs from roof to cellar and where to put one plug"
   ],
-  "examples": [
-    {
-      "work": "BloodHound",
-      "kind": "software",
-      "year": null,
-      "how": "Draws routes through account permissions in Active Directory as a graph."
-    },
-    {
-      "work": "Microsoft Defender for Cloud",
-      "kind": "software",
-      "year": null,
-      "how": "Lists possible routes from exposed cloud resources to critical ones."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Attack path analysis in Microsoft Defender for Cloud",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Threat model (Wikipedia)",
+      "title": "Threat model",
       "url": "https://en.wikipedia.org/wiki/Threat_model",
       "kind": "reference",
       "checked": "2027-01-01"
