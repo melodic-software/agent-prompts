@@ -25,7 +25,7 @@ test_cards_slice_validation() {
   assert_pass "valid prompts/cards catalog and atomic card pass without a ROOT.md link" \
     --prompts-dir "$dir/prompts"
 
-  dir="$(run_case_dir cards-guide-owner-pass)"
+  dir="$(run_case_dir cards-guide-background-pass)"
   add_cards_fixture "$dir"
   mkdir -p "$dir/guides"
   printf '# Guides\n\n- [Methods](methods.md)\n' >"$dir/guides/README.md"
@@ -95,7 +95,7 @@ test_cards_slice_validation() {
     "orphan card not cataloged" \
     --prompts-dir "$dir/prompts"
 
-  dir="$(run_case_dir cards-owner-is-card-fail)"
+  dir="$(run_case_dir cards-background-is-card-fail)"
   add_cards_fixture "$dir"
   replace_literal_in_file "$dir/prompts/cards/README.md" '[ROOT.md](../ROOT.md)' '[ground-truth.md](ground-truth.md)'
   assert_fail_match "card row whose Background is a card fails" \

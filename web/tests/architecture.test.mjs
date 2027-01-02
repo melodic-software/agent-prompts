@@ -582,14 +582,14 @@ describe("web architecture invariants", () => {
     assert.deepEqual(manifestGuidePaths, guideFiles);
   });
 
-  test("generated manifest covers every prompts/cards/<slug>.md card 1:1 with valid stages and owners", () => {
+  test("generated manifest covers every prompts/cards/<slug>.md card 1:1 with valid stages and backgrounds", () => {
     const cardsDir = path.join(repoDir, "prompts", "cards");
     const cardFiles = sorted(listMarkdown(cardsDir).map((name) => `prompts/cards/${name}`));
     const manifestCardPaths = sorted(manifest.cards.map((card) => card.path));
     assert.ok(cardFiles.length >= 1, "Expected at least one injectable prompt card");
     assert.deepEqual(manifestCardPaths, cardFiles);
 
-    const owners = new Map(
+    const backgrounds = new Map(
       [...manifest.rulesDocs, ...manifest.guides].map((doc) => [doc.path, doc.content]),
     );
     const seenSlugs = new Set();
@@ -606,7 +606,7 @@ describe("web architecture invariants", () => {
       );
       assert.ok(card.whenToUse.length > 0, `Card "${card.slug}" requires whenToUse`);
       assert.ok(
-        owners.has(card.backgroundPath),
+        backgrounds.has(card.backgroundPath),
         `Card "${card.slug}" backgroundPath "${card.backgroundPath}" is neither a rule nor a guide`,
       );
       const section = /#([^)]+)\)$/.exec(card.background)?.[1];
@@ -616,7 +616,7 @@ describe("web architecture invariants", () => {
           entry,
           `Card "${card.slug}" links to a section without the label "Entry (Guide)"`,
         );
-        const text = (owners.get(card.backgroundPath) ?? "")
+        const text = (backgrounds.get(card.backgroundPath) ?? "")
           .split(/^## /m)
           .find((part) => slugifyHeading(part.split("\n", 1)[0] ?? "") === section);
         assert.ok(text, `Card "${card.slug}" links to a missing section "${section}"`);
