@@ -65,7 +65,7 @@ export function formatCardList(cards: readonly PromptCard[], json: boolean): str
         whenToUse: card.whenToUse,
         words: card.words,
         path: card.path,
-        deepOwnerPath: card.deepOwnerPath,
+        backgroundPath: card.backgroundPath,
       })),
     );
   }

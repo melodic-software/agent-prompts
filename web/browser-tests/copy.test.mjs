@@ -37,14 +37,14 @@ describe("Copy", () => {
   });
 
   test("an open card leads to the guide that explains it", async (t) => {
-    const withGuide = manifest.cards.find(({ deepOwnerPath }) =>
-      deepOwnerPath.startsWith("guides/"),
+    const withGuide = manifest.cards.find(({ backgroundPath }) =>
+      backgroundPath.startsWith("guides/"),
     );
     const page = await open(t, { kind: "cards", card: withGuide.slug });
     await page.locator(`[data-card="${withGuide.slug}"] .reading a`).click();
     await page.waitForURL(/#\/guides\//);
     const [, section] = /#(.+)\)$/.exec(withGuide.background);
-    const slug = withGuide.deepOwnerPath.replace(/^guides\/|\.md$/g, "");
+    const slug = withGuide.backgroundPath.replace(/^guides\/|\.md$/g, "");
     assert.equal(new URL(page.url()).hash, `#/guides/${slug}?section=${section}`);
   });
 

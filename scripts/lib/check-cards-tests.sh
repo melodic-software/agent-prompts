@@ -6,7 +6,7 @@ add_cards_fixture() {
   cat >"$dir/prompts/cards/README.md" <<'EOF'
 # Injectable Prompt Cards
 
-| Stage | Card | Title | When to Use | Deep Owner |
+| Stage | Card | Title | When to Use | Background |
 | :--- | :--- | :--- | :--- | :--- |
 | `0 Discover` | [ground-truth.md](ground-truth.md) | Empirical grounding | Decisions and research | [ROOT.md](../ROOT.md) |
 EOF
@@ -25,13 +25,13 @@ test_cards_slice_validation() {
   assert_pass "valid prompts/cards catalog and atomic card pass without a ROOT.md link" \
     --prompts-dir "$dir/prompts"
 
-  dir="$(run_case_dir cards-guide-owner-pass)"
+  dir="$(run_case_dir cards-guide-background-pass)"
   add_cards_fixture "$dir"
   mkdir -p "$dir/guides"
   printf '# Guides\n\n- [Methods](methods.md)\n' >"$dir/guides/README.md"
   printf '# Methods\n\n## Research\n\nOpen the source.\n' >"$dir/guides/methods.md"
   replace_literal_in_file "$dir/prompts/cards/README.md" '[ROOT.md](../ROOT.md)' '[Research (Methods)](../../guides/methods.md#research)'
-  assert_pass "card row whose Deep Owner is a section of a guide passes" \
+  assert_pass "card row whose Background is a section of a guide passes" \
     --prompts-dir "$dir/prompts" --guides-dir "$dir/guides"
 
   dir="$(run_case_dir cards-orphan-fail)"
@@ -95,10 +95,10 @@ test_cards_slice_validation() {
     "orphan card not cataloged" \
     --prompts-dir "$dir/prompts"
 
-  dir="$(run_case_dir cards-owner-is-card-fail)"
+  dir="$(run_case_dir cards-background-is-card-fail)"
   add_cards_fixture "$dir"
   replace_literal_in_file "$dir/prompts/cards/README.md" '[ROOT.md](../ROOT.md)' '[ground-truth.md](ground-truth.md)'
-  assert_fail_match "card row whose Deep Owner is a card fails" \
+  assert_fail_match "card row whose Background is a card fails" \
     "orphan card not cataloged" \
     --prompts-dir "$dir/prompts"
 }
